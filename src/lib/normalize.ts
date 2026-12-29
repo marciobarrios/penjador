@@ -8,6 +8,7 @@ export function normalize(text: string): string {
     .replaceAll("ø", "o")
     .replaceAll("ł", "l")
     .replaceAll("đ", "d")
+    .replaceAll("ı", "i")
     .replaceAll("æ", "ae")
     .replaceAll("&", " and ")
     .replaceAll(/[^\p{L}\p{N}]+/gu, " ")
