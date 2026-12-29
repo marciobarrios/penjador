@@ -16,6 +16,8 @@ export default defineConfig({
     baseURL: `http://localhost:${port}`,
     locale: "es-ES",
     timezoneId: "Europe/Madrid",
+    // Sign-ins are limited per address and day, and each worker reads this file: give each its own.
+    extraHTTPHeaders: { "x-real-ip": `e2e-${crypto.randomUUID().slice(0, 12)}` },
     trace: "retain-on-failure",
   },
   webServer: { command: `bun run start -p ${port}`, port, reuseExistingServer: true },
