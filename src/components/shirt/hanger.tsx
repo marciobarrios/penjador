@@ -1,3 +1,4 @@
+import { useId } from "react";
 import type { ReactNode } from "react";
 
 type Layer = { color: string; width: number; x?: number; y?: number };
@@ -26,23 +27,45 @@ function Round({ d, layers }: { d: string; layers: ReadonlyArray<Layer> }) {
 }
 
 /**
- * The wire of the hook, drawn for a tube that goes from y = 12 to y = 22, which is where `rail-tube top-3` puts it.
- * It comes down in front of the tube at the tip and goes behind it on the way to the hanger, so that part is left out.
+ * The wire of the hook, in one piece, for a tube that goes from y = 12 to y = 22, where `rail-tube top-3` puts it.
+ * From the tip it goes up in front of the tube, rests on top, and comes down behind it to the hanger.
  */
-const TIP = "M10 28V20A10 10 0 0 1 26.3 12.2";
-const STEM = "M30.6 22C29.4 30 20 29.5 20 39V60";
+const WIRE = "M13 28V18.6A7 8.5 0 0 1 27 18.6C27 26 20 26.5 20 35V60";
+/** All but the stretch behind the tube, cut along its edges, a hair short so no gap opens when it swings. */
+const IN_SIGHT = "M0 0H40V12H20V21.6H40V60H0Z";
 
 function HookWire() {
+  const id = useId();
   return (
     <>
-      {/* Its shadow on the tube. */}
-      <path d="M12 12.5V21.5" fill="none" stroke="#000" strokeOpacity="0.22" strokeWidth="3" />
-      <Round d={STEM} layers={METAL} />
-      {/* The tube keeps the light from the wire right under it. */}
-      <path d="M30.6 22 29.6 25" fill="none" stroke="#000" strokeOpacity="0.3" strokeWidth="3.8" />
-      <Round d={TIP} layers={METAL} />
-      <circle cx="10" cy="28" fill="oklch(0.62 0.012 242)" r="1.9" />
-      <circle cx="9.5" cy="27.6" fill="oklch(0.9 0.006 240)" r="0.8" />
+      <defs>
+        <clipPath id={`${id}-sight`}>
+          <path d={IN_SIGHT} />
+        </clipPath>
+        <clipPath id={`${id}-tube`}>
+          <path d="M0 12H20V22H0Z" />
+        </clipPath>
+        <linearGradient gradientUnits="userSpaceOnUse" id={`${id}-shade`} x1="0" x2="0" y1="22" y2="29">
+          <stop offset="0" stopOpacity="0.5" />
+          <stop offset="1" stopOpacity="0" />
+        </linearGradient>
+      </defs>
+      {/* Its shadow on the tube, soft at the edges. */}
+      <g clipPath={`url(#${id}-tube)`} fill="none" stroke="#000" strokeOpacity="0.12">
+        <path d={WIRE} strokeWidth="5" transform="translate(1.6 0.6)" />
+        <path d={WIRE} strokeWidth="3" transform="translate(1.4 0.6)" />
+      </g>
+      <g clipPath={`url(#${id}-sight)`} strokeLinecap="round">
+        <Round d={WIRE} layers={METAL} />
+        {/* Coming out from behind, it is still in the shade of the tube. */}
+        <path
+          d="M27 18.6C27 26 20 26.5 20 35"
+          fill="none"
+          stroke={`url(#${id}-shade)`}
+          strokeLinecap="butt"
+          strokeWidth="3.8"
+        />
+      </g>
     </>
   );
 }
