@@ -3,6 +3,7 @@ import { toColors, toPattern } from "@/lib/domain";
 import type { Condition, KitKind, PhotoKind, ShirtState, Version, Visibility } from "@/lib/domain";
 import type { ShirtCard, ShirtDetail } from "@/lib/shirt";
 import { query, queryOne } from "./db";
+import { publicProfile } from "./visibility";
 
 /** Shirts the viewer in parameter $1 may see, for queries that name the tables `s` (shirts) and `p` (owner). */
 export const VISIBLE_SHIRT = `(s.owner_id = $1
@@ -13,7 +14,8 @@ export const CARD_COLUMNS = `s.id, s.state, s.visibility, s.player, s.number,
   c.name as club_name, c.slug as club_slug, c.country as club_country,
   k.slug as kit_slug, k.season_start, k.season_end, k.kind, k.maker, k.sponsor, k.colors, k.pattern,
   p.username, p.display_name, f.photo,
-  (select count(*)::int from likes l where l.shirt_id = s.id) as likes,
+  (select count(*)::int from likes l join profiles lp on lp.user_id = l.user_id
+    where l.shirt_id = s.id and (l.user_id = $1 or ${publicProfile("lp")})) as likes,
   exists (select 1 from likes l where l.shirt_id = s.id and l.user_id = $1) as liked`;
 export const CARD_JOINS = `join profiles p on p.user_id = s.owner_id
   join kits k on k.id = s.kit_id
