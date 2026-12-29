@@ -1,0 +1,61 @@
+{
+  "id": "stoke-city-1987-home",
+  "team": "Stoke City",
+  "season": "1987-88",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#c71e2c",
+      "bars": [
+        [254.7, 89.4],
+        [448.3, 89.4],
+        [641.9, 89.4]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c71e2c"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [67],
+      "width": 63
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [223],
+      "width": 70
+    }
+  ],
+  "collar": {
+    "color": "#fbfbfb"
+  },
+  "inside": "#fbfbfb",
+  "pieces": [
+    {
+      "piece": "makers/admiral",
+      "x": 366,
+      "y": 258,
+      "width": 54.4,
+      "color": "#c71e2c"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1987%E2%80%9388_Stoke_City_F.C._season&oldid=1388256008"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The crest is missing.",
+    "The logo of the sponsor, Cristal Tiles, is missing."
+  ]
+}

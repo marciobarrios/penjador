@@ -1,0 +1,40 @@
+{
+  "id": "rangers-1994-home",
+  "team": "Rangers",
+  "season": "1994-95",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#0930ab"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#0930ab"
+    }
+  ],
+  "collar": {
+    "color": "#0930ab"
+  },
+  "inside": "#0930ab",
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#fbfbfb"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_Rangers_F.C._season&oldid=1388242724"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The crest is missing.",
+    "The logo of the sponsor, McEwan's Lager, is missing.",
+    "The thin white lines at the end of the sleeves are missing."
+  ]
+}

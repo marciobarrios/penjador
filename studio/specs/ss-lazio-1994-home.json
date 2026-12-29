@@ -1,0 +1,51 @@
+{
+  "id": "ss-lazio-1994-home",
+  "team": "SS Lazio",
+  "season": "1994-95",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#7dbeff"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#79b8f7"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbfbfb",
+      "at": [17],
+      "width": 33
+    }
+  ],
+  "collar": {
+    "color": "#fbfbfb"
+  },
+  "inside": "#7dbeff",
+  "cuffs": "#fbfbfb",
+  "pieces": [
+    {
+      "piece": "makers/umbro",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#171717"
+    },
+    {
+      "piece": "crests/ss-lazio",
+      "x": 622,
+      "y": 262,
+      "width": 73.6
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_SS_Lazio_season&oldid=1388255790"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The logo of the sponsor, Banca di Roma, is missing."
+  ]
+}

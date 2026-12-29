@@ -1,0 +1,77 @@
+{
+  "id": "se-palmeiras-1996-home",
+  "team": "SE Palmeiras",
+  "season": "1996",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#006030"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#fbfbfb",
+      "bars": [
+        [224.9, 14.9],
+        [329.2, 14.9],
+        [433.4, 14.9],
+        [537.7, 14.9],
+        [641.9, 14.9],
+        [746.2, 14.9]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#006030"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbfbfb",
+      "at": [10],
+      "width": 20
+    }
+  ],
+  "collar": {
+    "color": "#009f50"
+  },
+  "inside": "#006030",
+  "cuffs": "#fbfbfb",
+  "pieces": [
+    {
+      "piece": "makers/reebok",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#fbfbfb",
+      "outline": {
+        "color": "#171717",
+        "width": 5
+      }
+    },
+    {
+      "piece": "crests/palmeiras",
+      "x": 622,
+      "y": 262,
+      "width": 84
+    },
+    {
+      "piece": "sponsors/parmalat",
+      "x": 493,
+      "y": 420,
+      "width": 186.2,
+      "color": "#fbfbfb"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1996_SE_Palmeiras_season&oldid=1389815607"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The sleeves have a design that could not be read.",
+    "The crest is from other years.",
+    "The thin lines of the sleeves are missing."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "borussia-dortmund-1998-home",
+  "team": "Borussia Dortmund",
+  "season": "1998-99",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fae235"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M150 361.5L284.5 496.5L284.5 820L150 820Z"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M761.1 361.5L840 820L716.4 820L701.5 496.5Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fae235"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#171717",
+      "at": [10],
+      "width": 20
+    }
+  ],
+  "collar": {
+    "color": "#171717"
+  },
+  "inside": "#fae235",
+  "cuffs": "#171717",
+  "pieces": [
+    {
+      "piece": "makers/nike",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#171717"
+    },
+    {
+      "piece": "crests/borussia-dortmund",
+      "x": 622,
+      "y": 262,
+      "width": 84
+    },
+    {
+      "piece": "sponsors/s-oliver",
+      "x": 493,
+      "y": 420,
+      "width": 330,
+      "color": "#171717"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1998%E2%80%9399_Borussia_Dortmund_season&oldid=1388477000"],
+  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt."]
+}

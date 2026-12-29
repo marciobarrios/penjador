@@ -1,0 +1,63 @@
+{
+  "id": "brighton-and-hove-albion-1996-home",
+  "team": "Brighton & Hove Albion",
+  "season": "1996-97",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#0023b2",
+      "bars": [
+        [254.7, 89.4],
+        [448.3, 89.4],
+        [641.9, 89.4]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#0023b2"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [7],
+      "width": 57
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [143],
+      "width": 72
+    }
+  ],
+  "collar": {
+    "color": "#fbfbfb"
+  },
+  "inside": "#fbfbfb",
+  "pieces": [
+    {
+      "piece": "makers/admiral",
+      "x": 366,
+      "y": 258,
+      "width": 54.4,
+      "color": "#0023b2"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Brighton_%26_Hove_Albion_F.C._season&oldid=1388309340"
+  ],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The crest is missing.",
+    "The logo of the sponsor, Sandtex, is missing."
+  ]
+}

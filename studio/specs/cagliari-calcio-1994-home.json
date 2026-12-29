@@ -1,0 +1,60 @@
+{
+  "id": "cagliari-calcio-1994-home",
+  "team": "Cagliari Calcio",
+  "season": "1994-95",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c0202c"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#252c7a",
+      "bars": [[493, 347]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#252c7a"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c0202c",
+      "at": [7],
+      "width": 13
+    }
+  ],
+  "collar": {
+    "color": "#252c7a",
+    "trims": [
+      {
+        "from": 0.8,
+        "to": 1.01,
+        "color": "#c0202c"
+      }
+    ]
+  },
+  "inside": "#c0202c",
+  "cuffs": "#c0202c",
+  "pieces": [
+    {
+      "piece": "makers/errea",
+      "x": 366,
+      "y": 258,
+      "width": 52,
+      "color": "#fbfbfb"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_Cagliari_Calcio_season&oldid=1388474582"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The logo of the maker is from other years.",
+    "The crest is missing.",
+    "The logo of the sponsor, Pecorino Sardo, is missing."
+  ]
+}

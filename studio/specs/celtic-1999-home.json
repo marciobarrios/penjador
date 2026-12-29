@@ -1,0 +1,83 @@
+{
+  "id": "celtic-1999-home",
+  "team": "Celtic",
+  "season": "1999-00",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#0f9735",
+      "bars": [
+        [40, 65],
+        [172.5, 27],
+        [307.5, 67.5],
+        [442.5, 67.5],
+        [577.5, 67.5],
+        [712.5, 107.5]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M150 307.5L254.7 307.5L239.8 361.5L150 375Z"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M731.3 307.5L840 307.5L840 375L746.2 375Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#0f9735",
+      "at": [103],
+      "width": 7
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#0f9735",
+      "at": [30],
+      "width": 33
+    }
+  ],
+  "collar": {
+    "color": "#171717"
+  },
+  "inside": "#fbfbfb",
+  "pieces": [
+    {
+      "piece": "makers/umbro",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#171717"
+    },
+    {
+      "piece": "sponsors/ntl",
+      "x": 493,
+      "y": 420,
+      "width": 301.2,
+      "color": "#171717"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1999%E2%80%932000_Celtic_F.C._season&oldid=1388277584"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The sleeves have a design that could not be read.",
+    "The crest is missing.",
+    "The hoops of the sleeves are missing or too thin.",
+    "The collar is black instead of green and white."
+  ]
+}

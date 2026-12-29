@@ -1,0 +1,28 @@
+{
+  "real-madrid-1989-home": { "cloth": "The chevrons of the shoulders and the purple edges are missing." },
+  "fc-bayern-munich-1985-home": { "cloth": "The three stripes stop at the shoulder: the sleeves have them too." },
+  "inter-milan-1984-home": { "cloth": "A piece of the black panel of the sponsor is left at one side." },
+  "manchester-city-1991-home": { "cloth": "The print is only a few loose pieces of the real one." },
+  "tottenham-hotspur-1990-home": { "cloth": "The navy line from the shoulder to the side is broken." },
+  "acf-fiorentina-1999-home": { "cloth": "The tape of the sleeves and the inner line of the sides are missing." },
+  "s-l-benfica-1987-home": { "cloth": "The sleeves have pink lines next to the three stripes." },
+  "cr-flamengo-1981-home": {
+    "cloth": "The hoops of the sleeves are not where they should be.",
+    "neck": "The red trim of the collar is missing."
+  },
+  "athletic-club-1996-home": { "cloth": "The tape with logos on the shoulders became pink lines." },
+  "besiktas-j-k-2002-home": { "cloth": "The thin lines at the sides are missing." },
+  "olympique-de-marseille-2001-home": { "cloth": "The blue lines along the seam of the sleeves are missing." },
+  "celtic-1999-home": {
+    "cloth": "The hoops of the sleeves are missing or too thin.",
+    "neck": "The collar is black instead of green and white."
+  },
+  "olympique-lyonnais-1999-home": {
+    "cloth": "Two stripes on the shoulders instead of three, and the blue line of the seam is missing."
+  },
+  "rangers-1994-home": { "cloth": "The thin white lines at the end of the sleeves are missing." },
+  "se-palmeiras-1996-home": { "cloth": "The thin lines of the sleeves are missing." },
+  "fc-porto-1994-home": { "neck": "It has a white polo collar, not a round blue one." },
+  "southampton-1985-home": { "neck": "It has a V with a checked trim, not a polo collar." },
+  "sunderland-1991-home": { "neck": "It has a red polo collar, not a round one." }
+}

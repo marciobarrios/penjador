@@ -1,0 +1,55 @@
+{
+  "id": "as-roma-1991-home",
+  "team": "AS Roma",
+  "season": "1991-92",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#810b19"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#ffa703",
+      "at": [17, 34, 51],
+      "width": 9
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#810b19"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#ffa703",
+      "at": [20],
+      "width": 40
+    }
+  ],
+  "collar": {
+    "color": "#ffa703"
+  },
+  "inside": "#810b19",
+  "cuffs": "#ffa703",
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#ffa703"
+    },
+    {
+      "piece": "sponsors/barilla",
+      "x": 493,
+      "y": 420,
+      "width": 293,
+      "color": "#ffa703"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_AS_Roma_season&oldid=1388258418"],
+  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt.", "The crest is missing."]
+}

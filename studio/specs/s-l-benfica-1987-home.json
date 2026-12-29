@@ -1,0 +1,64 @@
+{
+  "id": "s-l-benfica-1987-home",
+  "team": "S.L. Benfica",
+  "season": "1987-88",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#b20b21"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [17, 34, 51],
+      "width": 9
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#b20b21"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [17, 34, 51],
+      "width": 9
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#ee8080",
+      "at": [31],
+      "width": 9
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#ee8080",
+      "at": [49],
+      "width": 9
+    }
+  ],
+  "collar": {
+    "color": "#fbfbfb"
+  },
+  "inside": "#b20b21",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word",
+      "x": 366,
+      "y": 258,
+      "width": 53.5,
+      "color": "#fbfbfb"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1987%E2%80%9388_S.L._Benfica_season&oldid=1388443883"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The crest is missing.",
+    "The logo of the sponsor, FNAC, is missing.",
+    "The sleeves have pink lines next to the three stripes."
+  ]
+}

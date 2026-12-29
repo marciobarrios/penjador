@@ -1,0 +1,68 @@
+{
+  "id": "juventus-fc-1991-home",
+  "team": "Juventus FC",
+  "season": "1991-92",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#171717",
+      "bars": [
+        [150, 74.9],
+        [284.5, 59.6],
+        [403.6, 59.6],
+        [522.8, 59.6],
+        [641.9, 59.6],
+        [761.1, 78.9]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#171717"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [72],
+      "width": 54
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [170],
+      "width": 54
+    }
+  ],
+  "collar": {
+    "color": "#fbfbfb"
+  },
+  "inside": "#fbfbfb",
+  "pieces": [
+    {
+      "piece": "makers/kappa-omini",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#fbfbfb",
+      "outline": {
+        "color": "#171717",
+        "width": 5
+      }
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_Juventus_FC_season&oldid=1388258249"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The crest is missing.",
+    "The logo of the sponsor, UPIM, is missing."
+  ]
+}

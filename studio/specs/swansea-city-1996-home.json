@@ -1,0 +1,47 @@
+{
+  "id": "swansea-city-1996-home",
+  "team": "Swansea City",
+  "season": "1996-97",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#171717",
+      "at": [10],
+      "width": 20
+    }
+  ],
+  "collar": {
+    "color": "#171717"
+  },
+  "inside": "#fbfbfb",
+  "cuffs": "#171717",
+  "pieces": [
+    {
+      "piece": "makers/le-coq-sportif",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#171717"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Swansea_City_A.F.C._season&oldid=1388291706"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The logo of the maker is from other years.",
+    "The crest is missing.",
+    "The logo of the sponsor, South Wales Evening Post, is missing."
+  ]
+}

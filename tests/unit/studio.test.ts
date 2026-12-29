@@ -3,7 +3,7 @@ import { drawArtwork } from "../../studio/artwork.ts";
 import { changedShare } from "../../studio/baseline.ts";
 import { compose } from "../../studio/compose.ts";
 import type { Pixels } from "../../studio/compose.ts";
-import { pieceFile, readLibrary, readSpec, specIds, templateFolder } from "../../studio/files.ts";
+import { pieceFile, pieceNames, readLibrary, readSpec, specIds, templateFolder } from "../../studio/files.ts";
 import { PLANTED } from "../../studio/planted.ts";
 import type { Review } from "../../studio/review.ts";
 import { ASPECTS } from "../../studio/review.ts";
@@ -25,6 +25,17 @@ describe("specs", () => {
       await Promise.all(piecesOf(spec).map(pieceFile));
       for (const technique of TECHNIQUES) {
         expect(await Bun.file(`${templateFolder(technique, spec.cut)}/u.png`).exists()).toBe(true);
+      }
+    }
+  });
+
+  test("browsers can read every drawing of the library", async () => {
+    for (const name of await pieceNames()) {
+      const file = Bun.file(await pieceFile(name).catch(() => "none"));
+      if (file.name?.endsWith(".svg")) {
+        const svg = await file.text();
+        // Entities that Illustrator declares outside the drawing leave it blank, without an error.
+        expect(`${name} ${/&(?!amp;|lt;|gt;|quot;|apos;|#)[^;]*;/.exec(svg)?.[0] ?? "fine"}`).toBe(`${name} fine`);
       }
     }
   });

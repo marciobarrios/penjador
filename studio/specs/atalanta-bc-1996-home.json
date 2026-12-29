@@ -1,0 +1,68 @@
+{
+  "id": "atalanta-bc-1996-home",
+  "team": "Atalanta BC",
+  "season": "1996-97",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#0093e0"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#171717",
+      "bars": [
+        [254.7, 59.6],
+        [388.7, 59.6],
+        [537.7, 59.6],
+        [671.7, 59.6]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#171717"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#0093e0",
+      "at": [67],
+      "width": 63
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#0093e0",
+      "at": [223],
+      "width": 70
+    }
+  ],
+  "collar": {
+    "color": "#0093e0"
+  },
+  "inside": "#0093e0",
+  "pieces": [
+    {
+      "piece": "makers/asics-1977",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "crests/atalanta",
+      "x": 622,
+      "y": 262,
+      "width": 84
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Atalanta_BC_season&oldid=1388476841"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The logo of the maker is from other years.",
+    "The logo of the sponsor, Somet, is missing."
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "athletic-club-1996-home",
+  "team": "Athletic Club",
+  "season": "1996-97",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c71e2c"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#fbfbfb",
+      "bars": [
+        [254.7, 29.8],
+        [329.2, 29.7],
+        [403.6, 29.8],
+        [478.1, 29.8],
+        [552.6, 29.8],
+        [627.1, 29.7],
+        [701.5, 29.8]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f7c2c2",
+      "at": [-6],
+      "width": 30
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c71e2c",
+      "at": [31],
+      "width": 9
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c71e2c",
+      "at": [63],
+      "width": 36
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c71e2c",
+      "at": [143],
+      "width": 36
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c71e2c",
+      "at": [232],
+      "width": 52
+    }
+  ],
+  "collar": {
+    "color": "#fbfbfb"
+  },
+  "inside": "#c71e2c",
+  "pieces": [
+    {
+      "piece": "makers/kappa-omini",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#171717"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Athletic_Bilbao_season&oldid=1388482177"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The sleeves have a design that could not be read.",
+    "The crest is missing.",
+    "Wikipedia names no sponsor for that season: check whether it had one.",
+    "The tape with logos on the shoulders became pink lines."
+  ]
+}

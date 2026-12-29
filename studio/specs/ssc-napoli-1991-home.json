@@ -1,0 +1,49 @@
+{
+  "id": "ssc-napoli-1991-home",
+  "team": "SSC Napoli",
+  "season": "1991-92",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#5486be"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#5486be"
+    }
+  ],
+  "collar": {
+    "color": "#5486be",
+    "trims": [
+      {
+        "from": 0.8,
+        "to": 1.01,
+        "color": "#fbfbfb"
+      }
+    ]
+  },
+  "inside": "#5486be",
+  "pieces": [
+    {
+      "piece": "makers/umbro",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "sponsors/voiello",
+      "x": 493,
+      "y": 420,
+      "width": 267.9,
+      "color": "#fbfbfb"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_SSC_Napoli_season&oldid=1388258307"],
+  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt.", "The crest is missing."]
+}

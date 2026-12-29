@@ -2,10 +2,13 @@
 
 Crests and logos are trademarks of their owners. They are here to show what historical shirts looked like.
 
-| Pieces                                                                                | Source                                                                       |
-| ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| `makers/adidas-*`, `makers/asics-1977`, `makers/hummel-word`, `makers/umbro`          | Wikimedia Commons, cropped                                                   |
-| `sponsors/abn-amro`, `sponsors/jvc`, `sponsors/sharp`                                 | Wikimedia Commons, cropped                                                   |
-| `crests/netherlands-knvb`                                                             | The lion of the Royal Arms of the Netherlands, Wikimedia Commons, simplified |
-| `crests/germany-dfb-1990`                                                             | The eagle is from Wikimedia Commons                                          |
-| Everything else: the other crests, patterns, `makers/kappa-omini`, and other sponsors | Drawn for this project, simplified                                           |
+| Pieces                                                                                                                                                                       | Source                                                                                                  |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| `makers/adidas-*`, `makers/asics-1977`, `makers/hummel-word`, `makers/umbro`                                                                                                 | Wikimedia Commons, cropped                                                                              |
+| `sponsors/abn-amro`, `sponsors/jvc`, `sponsors/sharp`                                                                                                                        | Wikimedia Commons, cropped                                                                              |
+| `crests/netherlands-knvb`                                                                                                                                                    | The lion of the Royal Arms of the Netherlands, Wikimedia Commons, simplified                            |
+| `crests/germany-dfb-1990`                                                                                                                                                    | The eagle is from Wikimedia Commons                                                                     |
+| `makers/admiral`, `errea`, `fila`, `hummel`, `le-coq-sportif`, `lotto`, `macron`, `nike*`, `patrick`, `puma`, `reebok`, `adidas-bars`                                        | Wikimedia Commons, cropped. Often today's logo: `wikipedia/logos.ts` says for which years each is right |
+| `sponsors/barilla`, `brother`, `commodore`, `debitel`, `hitachi`, `lg`, `ntl`, `parmalat`, `revigres`, `s-oliver`, `tdk`, `toyota`, `viag-interkom`, `voiello`, `volkswagen` | Wikimedia Commons, cropped                                                                              |
+| `crests/ac-milan`, `atalanta`, `besiktas`, `bologna`, `borussia-dortmund`, `palmeiras`, `ss-lazio`, `udinese`, `vfb-stuttgart`                                               | Wikimedia Commons, cropped. They are today's crests                                                     |
+| Everything else: the other crests, patterns, `makers/kappa-omini`, and other sponsors                                                                                        | Drawn for this project, simplified                                                                      |

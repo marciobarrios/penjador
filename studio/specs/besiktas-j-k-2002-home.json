@@ -1,0 +1,49 @@
+{
+  "id": "besiktas-j-k-2002-home",
+  "team": "Beşiktaş J.K.",
+  "season": "2002-03",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    }
+  ],
+  "collar": {
+    "color": "#fbfbfb"
+  },
+  "inside": "#fbfbfb",
+  "pieces": [
+    {
+      "piece": "makers/puma",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#171717"
+    },
+    {
+      "piece": "crests/besiktas",
+      "x": 622,
+      "y": 262,
+      "width": 55.5
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Be%C5%9Fikta%C5%9F_J.K._season&oldid=1388255885"
+  ],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The print of the cloth is too fine to copy from Wikipedia's drawing.",
+    "The crest is from other years.",
+    "Wikipedia names no sponsor for that season: check whether it had one.",
+    "The thin lines at the sides are missing."
+  ]
+}
