@@ -3,7 +3,7 @@
   "team": "West Germany",
   "season": "1990",
   "kind": "home",
-  "status": "draft",
+  "status": "approved",
   "cut": "crew",
   "body": [
     {
@@ -21,8 +21,62 @@
       "color": "#fbfbf9"
     },
     {
-      "type": "pattern",
-      "piece": "patterns/germany-1990-ribbon"
+      "type": "group",
+      "clip": {
+        "x": 170,
+        "width": 635
+      },
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#141414",
+          "at": [32, 48.5, 65],
+          "width": 8.5
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#141414",
+          "path": "M190 50L212 96L300 206L300 286L212 176L162 52Z"
+        },
+        {
+          "type": "shape",
+          "color": "#d8202a",
+          "path": "M162 52L212 176L300 286L300 349L212 239L129 63Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f6b51e",
+          "path": "M129 63L212 239L300 349L300 416L212 306L98 70Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#141414",
+          "path": "M190 50L212 96L300 206L300 286L212 176L162 52Z"
+        },
+        {
+          "type": "shape",
+          "color": "#d8202a",
+          "path": "M162 52L212 176L300 286L300 349L212 239L129 63Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f6b51e",
+          "path": "M129 63L212 239L300 349L300 416L212 306L98 70Z"
+        }
+      ]
     }
   ],
   "collar": {
@@ -49,9 +103,5 @@
     "https://www.football365.com/news/world-cup-design-classics-germanys-1990-shirt",
     "https://footballshirtcollective.com/blogs/things-we-like/why-we-love-the-1988-91-west-germany-shirt"
   ],
-  "notes": [
-    "The ribbon is close to the original but not identical.",
-    "The crest is a simplified drawing.",
-    "Needs a reference picture of this shirt, to review it."
-  ]
+  "notes": ["The crest is a simplified drawing."]
 }
