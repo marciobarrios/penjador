@@ -1,0 +1,83 @@
+{
+  "id": "sunderland-1991-home",
+  "team": "Sunderland",
+  "season": "1991-92",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c71e2c"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#fbfbfb",
+      "bars": [
+        [150, 74.9],
+        [284.5, 59.6],
+        [403.6, 59.6],
+        [522.8, 59.6],
+        [641.9, 59.6],
+        [761.1, 78.9]
+      ]
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "patterns/hummel-chevron",
+      "color": "#171717",
+      "at": 16.5,
+      "width": 33,
+      "every": 36,
+      "starts": [20.5, 24.5]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c71e2c"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [21],
+      "width": 84
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [223],
+      "width": 70
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "patterns/hummel-chevron",
+      "color": "#171717",
+      "at": 16.5,
+      "width": 33,
+      "every": 36,
+      "starts": [20.5, 24.5]
+    }
+  ],
+  "collar": {
+    "color": "#c71e2c"
+  },
+  "inside": "#c71e2c",
+  "pieces": [
+    {
+      "piece": "makers/hummel",
+      "x": 366,
+      "y": 258,
+      "width": 59.8,
+      "color": "#171717"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_Sunderland_A.F.C._season&oldid=1388303821"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The crest is missing.",
+    "The logo of the sponsor, Vaux Breweries, is missing.",
+    "It has a red polo collar, not a round one."
+  ]
+}

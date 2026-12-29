@@ -1,0 +1,49 @@
+{
+  "id": "afc-bournemouth-1999-home",
+  "team": "AFC Bournemouth",
+  "season": "1999-00",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#171717"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#c71e2c",
+      "bars": [
+        [150, 104.7],
+        [418.5, 149],
+        [731.3, 108.7]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c71e2c"
+    }
+  ],
+  "collar": {
+    "color": "#171717"
+  },
+  "inside": "#171717",
+  "pieces": [
+    {
+      "piece": "makers/patrick",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#fbfbfb"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1999%E2%80%932000_AFC_Bournemouth_season&oldid=1388277673"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The crest is missing.",
+    "The logo of the sponsor, Seward Cars, is missing."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "tottenham-hotspur-1990-home",
+  "team": "Tottenham Hotspur",
+  "season": "1990-91",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "shape",
+      "color": "#10274c",
+      "path": "M299.4 40L314.3 132L254.7 172.5L239.8 240L224.9 550.5L150 145.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#10274c",
+      "path": "M671.7 40L840 145.5L840 550.5L746.2 388.5L746.2 199.5L731.3 145.5L671.7 118.5Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    }
+  ],
+  "collar": {
+    "color": "#fbfbfb"
+  },
+  "inside": "#fbfbfb",
+  "pieces": [
+    {
+      "piece": "makers/hummel",
+      "x": 366,
+      "y": 258,
+      "width": 59.8,
+      "color": "#10274c"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/w/index.php?title=1990%E2%80%9391_Tottenham_Hotspur_F.C._season&oldid=1388276059"
+  ],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The crest is missing.",
+    "The logo of the sponsor, Holsten, is missing.",
+    "The navy line from the shoulder to the side is broken."
+  ]
+}

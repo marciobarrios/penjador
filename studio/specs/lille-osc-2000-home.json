@@ -1,0 +1,39 @@
+{
+  "id": "lille-osc-2000-home",
+  "team": "Lille OSC",
+  "season": "2000-01",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#b00a21"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#b00a21"
+    }
+  ],
+  "collar": {
+    "color": "#b00a21"
+  },
+  "inside": "#b00a21",
+  "pieces": [
+    {
+      "piece": "makers/nike",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#fbfbfb"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=2000%E2%80%9301_Lille_OSC_season&oldid=1388488702"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The crest is missing.",
+    "The logo of the sponsor, ING Direct, is missing."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "fc-barcelona-1991-home",
+  "team": "FC Barcelona",
+  "season": "1991-92",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#122aa8"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#ae0720",
+      "bars": [
+        [284.5, 134],
+        [567.5, 134]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1a32b4"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#ae0720",
+      "at": [219],
+      "width": 79
+    }
+  ],
+  "collar": {
+    "color": "#1a32b4"
+  },
+  "inside": "#122aa8",
+  "pieces": [
+    {
+      "piece": "crests/barcelona-1992",
+      "x": 622,
+      "y": 262,
+      "width": 76.6
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_FC_Barcelona_season&oldid=1388444365"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The logo of Meyba is missing.",
+    "Wikipedia names no sponsor for that season: check whether it had one."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "leicester-city-2002-home",
+  "team": "Leicester City",
+  "season": "2002-03",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#0023b2"
+    },
+    {
+      "type": "shape",
+      "color": "#000477",
+      "path": "M150 415.5L269.6 442.5L269.6 820L150 820Z"
+    },
+    {
+      "type": "shape",
+      "color": "#000477",
+      "path": "M746.2 415.5L840 415.5L840 820L746.2 820L716.4 820L716.4 442.5Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#0023b2"
+    }
+  ],
+  "collar": {
+    "color": "#0023b2"
+  },
+  "inside": "#0023b2",
+  "pieces": [
+    {
+      "piece": "makers/le-coq-sportif",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "sponsors/lg",
+      "x": 493,
+      "y": 420,
+      "width": 238.4
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Leicester_City_F.C._season&oldid=1388261790"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The logo of the maker is from other years.",
+    "The crest is missing."
+  ]
+}

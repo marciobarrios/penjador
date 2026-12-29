@@ -1,0 +1,86 @@
+{
+  "id": "ac-milan-1982-home",
+  "team": "AC Milan",
+  "season": "1982-83",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c71e2c"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#171717",
+      "bars": [
+        [239.8, 29.8],
+        [299.4, 29.8],
+        [358.9, 29.8],
+        [418.5, 29.8],
+        [478.1, 29.8],
+        [537.7, 29.8],
+        [597.3, 29.8],
+        [656.8, 29.8],
+        [716.4, 29.8]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#171717"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c71e2c",
+      "at": [-6],
+      "width": 30
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c71e2c",
+      "at": [49],
+      "width": 27
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c71e2c",
+      "at": [112],
+      "width": 27
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c71e2c",
+      "at": [166],
+      "width": 27
+    }
+  ],
+  "collar": {
+    "color": "#171717"
+  },
+  "inside": "#c71e2c",
+  "pieces": [
+    {
+      "piece": "crests/ac-milan",
+      "x": 622,
+      "y": 262,
+      "width": 58.7
+    },
+    {
+      "piece": "sponsors/hitachi",
+      "x": 493,
+      "y": 420,
+      "width": 330,
+      "color": "#fbfbfb"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1982%E2%80%9383_AC_Milan_season&oldid=1388499461"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The sleeves have a design that could not be read.",
+    "The logo of Ennerre is missing.",
+    "The crest is from other years."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "vfl-wolfsburg-2001-home",
+  "team": "VfL Wolfsburg",
+  "season": "2001-02",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#7dd646"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M150 415.5L269.6 442.5L269.6 820L150 820Z"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M746.2 415.5L840 415.5L840 820L746.2 820L716.4 820L716.4 442.5Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#7dd646"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#171717",
+      "at": [7],
+      "width": 13
+    }
+  ],
+  "collar": {
+    "color": "#7dd646"
+  },
+  "inside": "#7dd646",
+  "cuffs": "#171717",
+  "pieces": [
+    {
+      "piece": "makers/puma",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#171717"
+    },
+    {
+      "piece": "sponsors/volkswagen",
+      "x": 493,
+      "y": 420,
+      "width": 105.1,
+      "color": "#171717"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=2001%E2%80%9302_VfL_Wolfsburg_season&oldid=1388263918"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The crest is missing.",
+    "The sponsor is from other years."
+  ]
+}

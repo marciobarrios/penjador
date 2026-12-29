@@ -1,0 +1,57 @@
+{
+  "id": "manchester-united-1995-home",
+  "team": "Manchester United",
+  "season": "1995-96",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#b71425"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#b71425"
+    }
+  ],
+  "collar": {
+    "color": "#171717",
+    "trims": [
+      {
+        "from": 0.8,
+        "to": 1.01,
+        "color": "#b71425"
+      }
+    ]
+  },
+  "inside": "#b71425",
+  "pieces": [
+    {
+      "piece": "makers/umbro",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "crests/manchester-united-1992",
+      "x": 622,
+      "y": 262,
+      "width": 84
+    },
+    {
+      "piece": "sponsors/sharp",
+      "x": 493,
+      "y": 420,
+      "width": 330,
+      "color": "#fbfbfb"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/w/index.php?title=1995%E2%80%9396_Manchester_United_F.C._season&oldid=1388241579"
+  ],
+  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt."]
+}

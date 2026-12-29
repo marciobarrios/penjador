@@ -68,7 +68,7 @@ function boxOf(svg: string, name: string): Piece["box"] {
   return [x, y, width, height];
 }
 
-async function readPiece(name: string): Promise<Piece> {
+export async function readPiece(name: string): Promise<Piece> {
   const file = await pieceFile(name);
   const bytes = await Bun.file(file).bytes();
   if (file.endsWith(".svg")) {
@@ -86,4 +86,10 @@ async function readPiece(name: string): Promise<Piece> {
 export async function readLibrary(specs: ReadonlyArray<Spec>): Promise<Library> {
   const names = [...new Set(specs.flatMap(piecesOf))];
   return new Map(await Promise.all(names.map(async (name) => [name, await readPiece(name)] as const)));
+}
+
+/** Every piece there is, such as crests/ajax-1990. */
+export async function pieceNames(): Promise<Set<string>> {
+  const files = await readdir(LIBRARY, { recursive: true });
+  return new Set(files.map((file) => file.replace(/\.(?:svg|webp)$/, "")));
 }

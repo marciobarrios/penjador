@@ -1,0 +1,56 @@
+{
+  "id": "acf-fiorentina-1999-home",
+  "team": "ACF Fiorentina",
+  "season": "1999-00",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#432686"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M150 375L254.7 402L254.7 820L150 820Z"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M761.1 375L840 820L746.2 820L731.3 402Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#432686"
+    }
+  ],
+  "collar": {
+    "color": "#432686"
+  },
+  "inside": "#432686",
+  "pieces": [
+    {
+      "piece": "makers/fila",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "sponsors/toyota",
+      "x": 493,
+      "y": 420,
+      "width": 330,
+      "color": "#fbfbfb"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1999%E2%80%932000_AC_Fiorentina_season&oldid=1389261053"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The crest is missing.",
+    "The tape of the sleeves and the inner line of the sides are missing."
+  ]
+}

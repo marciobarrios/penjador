@@ -7,6 +7,7 @@ import { REVIEW_MODEL, referenceFile, review } from "./review.ts";
 import { DEFAULT_TECHNIQUE } from "./settings.ts";
 import { piecesOf } from "./spec.ts";
 import { trial } from "./trial.ts";
+import { makeDrafts } from "./wikipedia/make.ts";
 
 const HELP = `bun run studio <command> [shirts, all if none is named]
 
@@ -17,6 +18,8 @@ const HELP = `bun run studio <command> [shirts, all if none is named]
   uses <piece>     which shirts have a piece of the library, such as crests/ajax-1990
   sheet            one picture with all of them, in studio/.out/sheet.webp
   review           asks a model to compare each shirt with its picture in studio/.references
+  draft <number>   writes drafts of shirts of the best known clubs from Wikipedia, one season of each
+                   (--force: also writes again the ones there are, unless approved)
   trial [models]   measures how many planted errors the reviewer finds`;
 
 async function which(names: ReadonlyArray<string>): Promise<Array<string>> {
@@ -140,6 +143,10 @@ switch (command) {
   }
   case "review": {
     await reviewAll(await which(names));
+    break;
+  }
+  case "draft": {
+    await makeDrafts(Number(names[0] ?? 1), rest.includes("--force"), console.log);
     break;
   }
   case "trial": {

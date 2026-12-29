@@ -1,0 +1,62 @@
+{
+  "id": "feyenoord-2002-home",
+  "team": "Feyenoord",
+  "season": "2002-03",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c71e2c"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#fbfbfb",
+      "bars": [[493, 347]]
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M150 40L314.3 40L314.3 105L150 105Z"
+    },
+    {
+      "type": "shape",
+      "color": "#c71e2c",
+      "path": "M671.7 40L840 40L840 105L671.7 105Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c71e2c",
+      "at": [10],
+      "width": 20
+    }
+  ],
+  "collar": {
+    "color": "#171717"
+  },
+  "inside": "#c71e2c",
+  "cuffs": "#c71e2c",
+  "pieces": [
+    {
+      "piece": "makers/kappa-omini",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#fbfbfb"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Feyenoord_season&oldid=1388451166"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The crest is missing.",
+    "The logo of the sponsor, Stad Rotterdam Verzekeringen, is missing."
+  ]
+}

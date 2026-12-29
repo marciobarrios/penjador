@@ -23,6 +23,7 @@ The app shows one of the two. `DEFAULT_TECHNIQUE` in `settings.ts` says which, a
 | `bun run studio uses <piece>`     | Which shirts have a piece                                                                        |
 | `bun run studio sheet [shirts]`   | One picture with all of them, `.out/sheet.webp`                                                  |
 | `bun run studio review [shirts]`  | A model compares each shirt with its picture in `.references/<id>.jpg` and lists the differences |
+| `bun run studio draft <number>`   | Writes drafts from Wikipedia: one season of each of the best known clubs. See below              |
 | `bun run studio trial [models]`   | Measures how many planted errors (`planted.ts`) the reviewer finds                               |
 
 The first time, `bunx playwright install chromium`: a browser draws the SVG.
@@ -50,6 +51,32 @@ It helps, but it does not replace looking. Measured in December 2026 with 33 pla
   tried), but not vertical stripes or sashes.
 - Of the eight things Gemini said about untouched shirts, three were true. The other five were about a reference
   206 pixels wide: use one of at least 600.
+
+## Drafts from Wikipedia
+
+`draft` reads the infobox of season articles ("1994–95 FC Barcelona season"), whose shirts are drawings of 38 × 59
+points in Commons. Code in `wikipedia/` turns them into layers, and `db/seed/kit-periods.json` says who made and who
+sponsored the shirt. No model is asked: Gemini 2.5 Flash took the contour of the neck for a black collar, and code does
+not. It keeps the drafts there are, which someone may have corrected; `--force` writes them again, unless approved.
+
+Measured in December 2026 with 50 clubs and one season of each between 1980 and 2002, picked by a hash:
+
+| Part                             | Right | Wrong, or of other years | Missing |
+| -------------------------------- | ----- | ------------------------ | ------- |
+| Cloth: colours, stripes, sleeves | 35    | 15                       | –       |
+| Neck: shape and colours          | 45    | 5                        | –       |
+| Logo of the maker                | 39    | 5                        | 6       |
+| Sponsor                          | 16    | 1                        | 26      |
+| Crest                            | 5     | 9                        | 36      |
+
+- Two came out with nothing to add, and 32 have both cloth and neck right.
+- In 7 more, Wikipedia names no sponsor for that season, which may be right or not.
+- Cloth and neck were compared by eye with Wikipedia's drawing, **not with the real shirts**: if the drawing is wrong,
+  so is the draft. `wikipedia/looked-at.json` says what is wrong in each one, and it goes to the notes of the spec.
+- The reader was improved while looking at these same 50, so expect somewhat worse from others.
+- What fails is thin: lines of one point, tapes with logos, prints, and sleeves with several designs.
+- Which years each logo is right for (`wikipedia/logos.ts`) was written from memory. Check it when approving.
+- Commons allows some 17 to 45 files every ten minutes. When it says no, wait and run it again.
 
 ## Adding a shirt
 

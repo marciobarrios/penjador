@@ -1,0 +1,60 @@
+{
+  "id": "vfb-stuttgart-2002-home",
+  "team": "VfB Stuttgart",
+  "season": "2002-03",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#c71e2c",
+      "bars": [[334.5, 189]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c71e2c",
+      "at": [7],
+      "width": 57
+    }
+  ],
+  "collar": {
+    "color": "#fbfbfb"
+  },
+  "inside": "#fbfbfb",
+  "pieces": [
+    {
+      "piece": "makers/puma",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#c71e2c"
+    },
+    {
+      "piece": "crests/vfb-stuttgart",
+      "x": 622,
+      "y": 262,
+      "width": 82.5
+    },
+    {
+      "piece": "sponsors/debitel",
+      "x": 493,
+      "y": 420,
+      "width": 330,
+      "color": "#fbfbfb"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_VfB_Stuttgart_season&oldid=1389795803"],
+  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt.", "The crest is from other years."]
+}

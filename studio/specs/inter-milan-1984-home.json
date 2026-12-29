@@ -1,0 +1,61 @@
+{
+  "id": "inter-milan-1984-home",
+  "team": "Inter Milan",
+  "season": "1984-85",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#0e31aa"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#171717",
+      "bars": [
+        [254.7, 89.4],
+        [448.3, 89.4],
+        [641.9, 89.4]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#171717",
+      "path": "M731.3 361.5L840 375L840 510L746.2 483Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#171717"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#0e31aa",
+      "at": [177],
+      "width": 61
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#0e31aa",
+      "at": [60],
+      "width": 53
+    }
+  ],
+  "collar": {
+    "color": "#0e31aa"
+  },
+  "inside": "#0e31aa",
+  "pieces": [],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1984%E2%80%9385_Inter_Milan_season&oldid=1388452850"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The sleeves have a design that could not be read.",
+    "The logo of Mecsport is missing.",
+    "The crest is missing.",
+    "The logo of the sponsor, Misura, is missing.",
+    "A piece of the black panel of the sponsor is left at one side."
+  ]
+}

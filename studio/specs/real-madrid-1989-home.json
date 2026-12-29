@@ -1,0 +1,40 @@
+{
+  "id": "real-madrid-1989-home",
+  "team": "Real Madrid",
+  "season": "1989-90",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    }
+  ],
+  "collar": {
+    "color": "#fbfbfb"
+  },
+  "inside": "#fbfbfb",
+  "pieces": [
+    {
+      "piece": "makers/hummel",
+      "x": 366,
+      "y": 258,
+      "width": 59.8,
+      "color": "#171717"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1989%E2%80%9390_Real_Madrid_CF_season&oldid=1388474111"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The crest is missing.",
+    "The logo of the sponsor, Reny Picot, is missing.",
+    "The chevrons of the shoulders and the purple edges are missing."
+  ]
+}

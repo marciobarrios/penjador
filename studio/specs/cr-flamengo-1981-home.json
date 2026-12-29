@@ -1,0 +1,57 @@
+{
+  "id": "cr-flamengo-1981-home",
+  "team": "CR Flamengo",
+  "season": "1981",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#171717"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#c71e2c",
+      "bars": [
+        [226.5, 148.5],
+        [523.5, 148.5]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c71e2c"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#171717",
+      "at": [47],
+      "width": 67
+    }
+  ],
+  "collar": {
+    "color": "#171717"
+  },
+  "inside": "#171717",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word",
+      "x": 366,
+      "y": 258,
+      "width": 53.5,
+      "color": "#fbfbfb"
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/w/index.php?title=1981_CR_Flamengo_season&oldid=1388467000"],
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "The sleeves have a design that could not be read.",
+    "The crest is missing.",
+    "Wikipedia names no sponsor for that season: check whether it had one.",
+    "The hoops of the sleeves are not where they should be.",
+    "The red trim of the collar is missing."
+  ]
+}
