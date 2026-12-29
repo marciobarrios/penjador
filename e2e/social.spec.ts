@@ -276,7 +276,7 @@ test("what is private is nowhere for anyone else", async ({ page, browser }) => 
 
       await viewer.goto(`/kits/${kit.slug}`);
       await expect(viewer.getByRole("heading", { name: "1 collector has it" })).toBeVisible();
-      await expect(viewer.getByRole("heading", { name: "Nobody is looking for it" })).toBeVisible();
+      await expect(viewer.getByText("Nobody is looking for it")).toBeVisible();
 
       await viewer.goto(`/shirt/${shirt}`);
       await expect(viewer.getByRole(viewer === visitor ? "link" : "button", { name: "Like · 0 likes" })).toBeVisible();

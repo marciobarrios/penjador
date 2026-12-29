@@ -33,7 +33,7 @@ export function LikeButton({
   const content = (
     <>
       <HeartIcon aria-hidden="true" className={cn(shown.isLiked && "fill-destructive text-destructive opacity-100")} />
-      <span className="tabular-nums">{shown.likes}</span>
+      {shown.likes > 0 && <span className="tabular-nums">{shown.likes}</span>}
     </>
   );
 

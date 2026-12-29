@@ -170,7 +170,7 @@ const DESIGNS: Record<
     thread: CHALK,
     motif: (thread) => (
       <>
-        <circle cx="48" cy="48" fill={thread} r="23" />
+        <circle cx="48" cy="48" fill={CHALK} r="23" stroke={thread} strokeWidth="2.500" />
         <path d="m48 39 9 6.500-3.400 10.500H42.400L39 45.500Z" fill={INK} />
         <path
           d="M48 39V26M57 45.500l12-4M53.600 56l7.400 10M42.400 56 35 66M39 45.500l-12-4"

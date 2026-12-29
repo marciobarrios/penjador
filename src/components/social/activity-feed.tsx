@@ -64,8 +64,11 @@ export function ActivityFeed({ events }: { events: ReadonlyArray<ActivityEvent> 
                   what,
                 })}
               </span>
+              {/* The server and the browser count from different moments, so "7 seconds ago" may differ. */}
               <span className="text-muted-foreground text-sm">
-                {format.relativeTime(new Date(event.at), now)}
+                <time dateTime={new Date(event.at).toISOString()} suppressHydrationWarning>
+                  {format.relativeTime(new Date(event.at), now)}
+                </time>
                 {event.isNew && <span className="sr-only"> · {t("new")}</span>}
               </span>
             </span>

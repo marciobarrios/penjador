@@ -54,7 +54,7 @@ export default async function SettingsPage() {
         <p className="text-muted-foreground">{t("deleteBody")}</p>
         <DeleteAccount username={viewer.username} />
       </Card>
-      <nav aria-label={t("more")} className="flex gap-4 text-muted-foreground text-sm">
+      <nav aria-label={t("more")} className="flex gap-4 text-muted-foreground text-sm sm:hidden">
         <Link className="underline-offset-4 hover:underline" href="/about">
           {nav("about")}
         </Link>

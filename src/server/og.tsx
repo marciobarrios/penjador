@@ -2,10 +2,14 @@ import "server-only";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
+import { createTranslator } from "next-intl";
 import type { ReactNode } from "react";
 import sharp from "sharp";
 import { KitDrawing } from "@/components/shirt/kit-art";
+import { defaultLocale, isLocale } from "@/i18n/config";
+import { messages } from "@/i18n/messages";
 import type { ShirtCard } from "@/lib/shirt";
+import { queryOne } from "./db";
 import { getPhoto } from "./storage";
 
 export const OG_SIZE = { width: 1200, height: 630 };
@@ -16,6 +20,17 @@ const WALL = "#f1f4f6";
 let font: Promise<Buffer> | undefined;
 const headingFont = () =>
   (font ??= readFile(join(process.cwd(), "src/server/fonts/sofia-sans-extra-condensed-800.ttf")));
+
+/**
+ * The words of a share picture are in the owner's language. Whoever asks for the picture is usually a crawler with
+ * none of its own.
+ */
+export async function ownerCopy(ownerId: string) {
+  const row = await queryOne<{ locale: string | null }>("select locale from profiles where user_id = $1", [ownerId]);
+  const stored = row?.locale ?? undefined;
+  const locale = isLocale(stored) ? stored : defaultLocale;
+  return createTranslator({ locale, messages: messages[locale] });
+}
 
 /** The shirt as a PNG the image renderer can draw: its photo, or the drawing from its colours. */
 export async function shirtPicture(shirt: ShirtCard, ownerId: string): Promise<string | null> {

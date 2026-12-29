@@ -1,7 +1,6 @@
-import { getTranslations } from "next-intl/server";
 import { z } from "zod";
 import { seasonLabel } from "@/lib/domain";
-import { Hanging, OG_SIZE, ogImage, shirtPicture } from "@/server/og";
+import { Hanging, OG_SIZE, ogImage, ownerCopy, shirtPicture } from "@/server/og";
 import { getShirt } from "@/server/shirts";
 
 export const size = OG_SIZE;
@@ -16,7 +15,7 @@ export default async function Image({ params }: { params: Promise<{ id: string }
   if (shirt === null) {
     return new Response(null, { status: 404 });
   }
-  const [picture, kinds] = await Promise.all([shirtPicture(shirt, shirt.ownerId), getTranslations("common.kind")]);
+  const [picture, t] = await Promise.all([shirtPicture(shirt, shirt.ownerId), ownerCopy(shirt.ownerId)]);
   const { club, kit } = shirt;
   return ogImage(
     <div style={{ display: "flex", width: "100%", height: "100%", padding: "46px 64px 0", gap: 56 }}>
@@ -24,7 +23,7 @@ export default async function Image({ params }: { params: Promise<{ id: string }
       <div style={{ display: "flex", flexDirection: "column", justifyContent: "center", flex: 1, paddingBottom: 40 }}>
         <div style={{ display: "flex", fontSize: club.name.length > 18 ? 82 : 112, lineHeight: 0.95 }}>{club.name}</div>
         <div style={{ display: "flex", fontSize: 64, marginTop: 12 }}>
-          {`${seasonLabel(kit.seasonStart, kit.seasonEnd)} · ${kinds(kit.kind)}`}
+          {`${seasonLabel(kit.seasonStart, kit.seasonEnd)} · ${t(`common.kind.${kit.kind}`)}`}
         </div>
         <div style={{ display: "flex", fontSize: 40, marginTop: 28, color: "#5a626d" }}>
           {`@${shirt.owner.username}`}

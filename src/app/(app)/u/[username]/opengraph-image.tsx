@@ -1,5 +1,4 @@
-import { getTranslations } from "next-intl/server";
-import { Hanging, OG_SIZE, ogImage, shirtPicture } from "@/server/og";
+import { Hanging, OG_SIZE, ogImage, ownerCopy, shirtPicture } from "@/server/og";
 import { getProfile } from "@/server/profiles";
 import { shirtsOf } from "@/server/shirts";
 
@@ -14,7 +13,7 @@ export default async function Image({ params }: { params: Promise<{ username: st
   if (profile === null) {
     return new Response(null, { status: 404 });
   }
-  const [shirts, t] = await Promise.all([shirtsOf(profile.id, null), getTranslations("social.people")]);
+  const [shirts, t] = await Promise.all([shirtsOf(profile.id, null), ownerCopy(profile.id)]);
   const owned = shirts.filter((shirt) => shirt.state === "owned");
   const pictures = await Promise.all(owned.slice(0, 4).map((shirt) => shirtPicture(shirt, profile.id)));
   return ogImage(
@@ -27,7 +26,7 @@ export default async function Image({ params }: { params: Promise<{ username: st
       <div style={{ display: "flex", flexDirection: "column", marginTop: 24 }}>
         <div style={{ display: "flex", fontSize: 96, lineHeight: 1 }}>{profile.displayName}</div>
         <div style={{ display: "flex", fontSize: 40, color: "#5a626d" }}>
-          {`@${profile.username} · ${t("count", { count: owned.length })}`}
+          {`@${profile.username} · ${t("social.people.count", { count: owned.length })}`}
         </div>
       </div>
     </div>,
