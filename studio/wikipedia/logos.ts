@@ -46,7 +46,7 @@ const SPONSORS: Record<string, Entry> = {
   Voiello: { piece: "sponsors/voiello" },
   TDK: { piece: "sponsors/tdk" },
   Barilla: { piece: "sponsors/barilla" },
-  "VIAG Interkom": { piece: "sponsors/viag-interkom" },
+  "VIAG Interkom": { piece: "sponsors/viag-interkom", colored: true },
   "s.Oliver": { piece: "sponsors/s-oliver" },
   Toyota: { piece: "sponsors/toyota" },
   LG: { piece: "sponsors/lg", colored: true },
