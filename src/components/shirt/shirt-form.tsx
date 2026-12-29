@@ -165,7 +165,7 @@ export function ShirtForm({
       </div>
       {range !== null && (
         <p className="rounded-lg bg-muted px-3 py-2 text-sm">
-          {t("check.range", {
+          {t(range.start === range.end ? "check.rangeOne" : "check.range", {
             club: values.club?.name ?? "",
             start: seasonLabel(range.start, range.start + 1),
             end: seasonLabel(range.end, range.end + 1),

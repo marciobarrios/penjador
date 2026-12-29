@@ -1,7 +1,7 @@
 import "server-only";
 import { generateText, Output } from "ai";
 import { z } from "zod";
-import { crossCheck, suggestSeason } from "@/lib/cross-check";
+import { checkAndSuggest } from "@/lib/cross-check";
 import type { CrossCheck } from "@/lib/cross-check";
 import { COLOR_NAMES, KIT_KINDS, PATTERNS } from "@/lib/domain";
 import type { Color, KitKind, Pattern } from "@/lib/domain";
@@ -100,14 +100,14 @@ export async function toSuggestion(reading: Reading): Promise<Suggestion> {
   const isNamedWearing = wearing.some(({ id }) => id === named?.id);
   const club = !isNamedWearing && wearing.length === 1 && only !== undefined ? only : named;
   const read = { season: reading.seasonStart, maker, sponsor };
-  const check = crossCheck(club === null ? [] : await periodsOf(club.id), read);
+  const { check, season } = checkAndSuggest(club === null ? [] : await periodsOf(club.id), read);
   const others = [...wearing, ...found].filter(({ id }) => id !== club?.id);
   return {
     isShirt: reading.isShirt,
     club: club === null ? null : pickClub(club),
     teamName: club === null ? reading.team : null,
     otherClubs: [...new Map(others.map((other) => [other.id, pickClub(other)])).values()].slice(0, 3),
-    season: suggestSeason(reading.seasonStart, check.range),
+    season,
     kind: reading.kind === "unknown" ? null : reading.kind,
     maker,
     sponsor,

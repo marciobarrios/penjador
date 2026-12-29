@@ -99,7 +99,8 @@
     "confirmed": "Cuadra con el catálogo",
     "conflict": "No cuadra con el catálogo",
     "unknown": "Sin verificar",
-    "range": "{club} llevó estas marcas entre {start} y {end}."
+    "range": "{club} llevó estas marcas entre {start} y {end}.",
+    "rangeOne": "{club} solo llevó estas marcas en {start}."
   },
   "detail": {
     "byLink": "Colgada por <link>{name}</link>",

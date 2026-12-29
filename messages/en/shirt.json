@@ -99,7 +99,8 @@
     "confirmed": "Matches the catalogue",
     "conflict": "Doesn't match the catalogue",
     "unknown": "Not verified",
-    "range": "{club} wore these brands between {start} and {end}."
+    "range": "{club} wore these brands between {start} and {end}.",
+    "rangeOne": "{club} only wore these brands in {start}."
   },
   "detail": {
     "byLink": "Hung up by <link>{name}</link>",

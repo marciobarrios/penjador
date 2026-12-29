@@ -100,3 +100,9 @@ export function suggestSeason(season: number | null, range: Years | null): numbe
   }
   return Math.min(Math.max(season, range.start), range.end);
 }
+
+/** The season to suggest and what the catalogue says of it, which may not be the one the model read. */
+export function checkAndSuggest(periods: ReadonlyArray<Period>, read: Parameters<typeof crossCheck>[1]) {
+  const season = suggestSeason(read.season, crossCheck(periods, read).range);
+  return { season, check: crossCheck(periods, { ...read, season }) };
+}

@@ -99,7 +99,8 @@
     "confirmed": "Quadra amb el catàleg",
     "conflict": "No quadra amb el catàleg",
     "unknown": "Sense verificar",
-    "range": "{club} va portar aquestes marques entre {start} i {end}."
+    "range": "{club} va portar aquestes marques entre {start} i {end}.",
+    "rangeOne": "{club} només va portar aquestes marques el {start}."
   },
   "detail": {
     "byLink": "Penjada per <link>{name}</link>",
