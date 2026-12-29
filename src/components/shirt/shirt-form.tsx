@@ -27,6 +27,11 @@ import { Verdict } from "./verdict";
 
 const NONE = "none";
 
+/** What is already filled in must be seen, above all when it was the AI. */
+const hasDetails = ({ player, number, size, labelCode, notes, price, condition, version, boughtOn }: ShirtValues) =>
+  [player, number, size, labelCode, notes, price].some((text) => text !== "") ||
+  [condition, version, boughtOn].some((value) => value !== null);
+
 export function ShirtForm({
   initial,
   suggestion,
@@ -188,9 +193,9 @@ export function ShirtForm({
 
       <div className="grid gap-5 sm:grid-cols-2">
         <Field>
-          <FieldLabel>{common("nav.rail")}</FieldLabel>
+          <FieldLabel>{t("form.state")}</FieldLabel>
           <OptionSelect
-            label={common("nav.rail")}
+            label={t("form.state")}
             onChange={(state) => set({ state })}
             options={SHIRT_STATES.map((value) => ({ value, label: common(`state.${value}`) }))}
             value={values.state}
@@ -207,7 +212,7 @@ export function ShirtForm({
         </Field>
       </div>
 
-      <Collapsible>
+      <Collapsible defaultOpen={hasDetails(initial)}>
         <CollapsibleTrigger className="group" render={<Button variant="ghost" />}>
           <ChevronDownIcon className="transition-transform group-data-panel-open:rotate-180" />
           {t("form.more")}

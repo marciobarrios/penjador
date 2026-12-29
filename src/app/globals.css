@@ -212,8 +212,9 @@
 /* The rail. Shirts turn sideways towards the ends, as they do when a rail is full. */
 @layer components {
   .rail {
-    --shirt-width: clamp(11rem, 24vw, 19rem);
-    --shirt-height: clamp(15rem, 48dvh, 30rem);
+    --shirt-width: clamp(13rem, 24vw, 19rem);
+    /* No taller than the photos get at this width, or the label would hang far below. */
+    --shirt-height: min(clamp(15rem, 48dvh, 30rem), calc(var(--shirt-width) * 1.4));
     scroll-snap-type: x proximity;
     scrollbar-width: none;
     perspective: 1400px;

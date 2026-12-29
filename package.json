@@ -13,7 +13,7 @@
     "typecheck": "next typegen && bun check",
     "test": "bun test tests/unit",
     "test:db": "bun test tests/db",
-    "test:e2e": "playwright test",
+    "test:e2e": "bun --env-file=.env.local playwright test",
     "db:migrate": "bun scripts/migrate.ts",
     "verify": "bun run typecheck && bun run lint && bun run format:check && bun run test"
   },

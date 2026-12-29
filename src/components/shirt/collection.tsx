@@ -74,8 +74,8 @@ export function Collection({
           {t("count", { count: shown.length })}
         </p>
         {inState.length > 1 && (
-          <div className="flex flex-1 flex-wrap items-center justify-end gap-2">
-            <div className="w-32">
+          <div className="order-last flex w-full items-center justify-end gap-2 md:order-none md:w-auto md:flex-1">
+            <div className="min-w-0 flex-1 md:w-32 md:flex-none">
               <OptionSelect
                 label={t("filter.decade")}
                 onChange={(decade) => setFilters({ ...filters, decade })}
@@ -89,7 +89,7 @@ export function Collection({
                 value={filters.decade}
               />
             </div>
-            <div className="w-40">
+            <div className="min-w-0 flex-1 md:w-40 md:flex-none">
               <OptionSelect
                 label={t("filter.club")}
                 onChange={(club) => setFilters({ ...filters, club })}
@@ -103,7 +103,7 @@ export function Collection({
                 value={filters.club}
               />
             </div>
-            <div className="w-32">
+            <div className="min-w-0 flex-1 md:w-32 md:flex-none">
               <OptionSelect
                 label={t("filter.maker")}
                 onChange={(maker) => setFilters({ ...filters, maker })}
@@ -117,23 +117,26 @@ export function Collection({
                 value={filters.maker}
               />
             </div>
-            <ToggleGroup
-              aria-label={t("view.label")}
-              onValueChange={(next) => {
-                if (next[0] === "rail" || next[0] === "grid") {
-                  setView(next[0]);
-                }
-              }}
-              value={[view]}
-            >
-              <ToggleGroupItem aria-label={t("view.rail")} value="rail">
-                <StretchHorizontalIcon />
-              </ToggleGroupItem>
-              <ToggleGroupItem aria-label={t("view.grid")} value="grid">
-                <LayoutGridIcon />
-              </ToggleGroupItem>
-            </ToggleGroup>
           </div>
+        )}
+        {inState.length > 1 && (
+          <ToggleGroup
+            aria-label={t("view.label")}
+            className="ms-auto md:ms-0"
+            onValueChange={(next) => {
+              if (next[0] === "rail" || next[0] === "grid") {
+                setView(next[0]);
+              }
+            }}
+            value={[view]}
+          >
+            <ToggleGroupItem aria-label={t("view.rail")} value="rail">
+              <StretchHorizontalIcon />
+            </ToggleGroupItem>
+            <ToggleGroupItem aria-label={t("view.grid")} value="grid">
+              <LayoutGridIcon />
+            </ToggleGroupItem>
+          </ToggleGroup>
         )}
       </div>
       {shown.length === 0 ? (

@@ -35,7 +35,7 @@ export function ShirtImage({
     <img
       alt={t("alt", words)}
       className={cn(
-        "max-h-full max-w-full object-contain",
+        "h-auto max-h-full w-auto max-w-full object-contain",
         photo.isCutout ? "drop-shadow-md" : "rounded-sm border-4 border-white bg-white shadow-md",
         className,
       )}

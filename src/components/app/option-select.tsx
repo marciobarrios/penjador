@@ -25,7 +25,7 @@ export function OptionSelect<Value extends string>({
       }}
       value={value}
     >
-      <SelectTrigger aria-label={label}>
+      <SelectTrigger aria-label={label} className="min-w-0">
         <SelectValue />
       </SelectTrigger>
       <SelectPopup>

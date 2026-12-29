@@ -8,9 +8,9 @@ import { done, fail, ok } from "@/lib/result";
 import type { Result } from "@/lib/result";
 import { searchClubs } from "@/server/clubs";
 import type { Club } from "@/server/clubs";
-import { query, transaction } from "@/server/db";
+import { transaction } from "@/server/db";
 import type { Db } from "@/server/db";
-import { findOrCreateKit } from "@/server/kits";
+import { dropUnusedKit, findOrCreateKit } from "@/server/kits";
 import { forgetCachedPhotos, shirtTag } from "@/server/photos";
 import { getViewer } from "@/server/session";
 import { deletePhotos } from "@/server/storage";
@@ -128,19 +128,27 @@ export async function updateShirt(id: string, input: ShirtInput): Promise<Result
   }
   const shirt = parsed.data;
   const removed = await transaction(async (db) => {
+    const current = await db.query<{ kit_id: number }>("select kit_id from shirts where id = $1 and owner_id = $2", [
+      id,
+      viewer.id,
+    ]);
+    const [before] = current.rows;
+    if (before === undefined) {
+      return null;
+    }
     const kitId = await findOrCreateKit(db, shirt, viewer.id);
     if (kitId === null) {
       return null;
     }
-    const { rowCount } = await db.query(
+    await db.query(
       `update shirts set kit_id = $1, state = $2, visibility = $3, player = $4, number = $5, size = $6,
          condition = $7, version = $8, long_sleeves = $9, label_code = $10, notes = $11, price_cents = $12,
          bought_on = $13
        where id = $14 and owner_id = $15`,
       [...shirtValues(kitId, shirt), id, viewer.id],
     );
-    if (rowCount !== 1) {
-      return null;
+    if (before.kit_id !== kitId) {
+      await dropUnusedKit(db, before.kit_id, viewer.id);
     }
     await attachPhotos(db, id, viewer.id, shirt.photos);
     const { rows } = await db.query<{ id: string }>(
@@ -168,12 +176,23 @@ export async function deleteShirt(id: string): Promise<Result> {
   if (!z.uuid().safeParse(id).success) {
     return fail("invalid");
   }
-  const photos = await query<{ id: string }>(
-    "select ph.id from photos ph join shirts s on s.id = ph.shirt_id where s.id = $1 and s.owner_id = $2",
-    [id, viewer.id],
-  );
-  const deleted = await query("delete from shirts where id = $1 and owner_id = $2 returning id", [id, viewer.id]);
-  if (deleted.length === 0) {
+  const photos = await transaction(async (db) => {
+    const { rows } = await db.query<{ id: string }>(
+      "select ph.id from photos ph join shirts s on s.id = ph.shirt_id where s.id = $1 and s.owner_id = $2",
+      [id, viewer.id],
+    );
+    const deleted = await db.query<{ kit_id: number }>(
+      "delete from shirts where id = $1 and owner_id = $2 returning kit_id",
+      [id, viewer.id],
+    );
+    const [shirt] = deleted.rows;
+    if (shirt === undefined) {
+      return null;
+    }
+    await dropUnusedKit(db, shirt.kit_id, viewer.id);
+    return rows;
+  });
+  if (photos === null) {
     return fail("not_found");
   }
   await Promise.all([

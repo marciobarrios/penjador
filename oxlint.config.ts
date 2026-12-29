@@ -9,7 +9,7 @@ export default defineConfig({
     ...(cloudflare.ignorePatterns ?? []),
     "src/components/ui/**",
     "src/hooks/use-media-query.ts",
-    ".next/**",
+    ".next*/**",
   ],
   jsPlugins: ["@shadcn/lint"],
   rules: {

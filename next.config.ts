@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
 
 const nextConfig: NextConfig = {
+  // Lets several builds of the same checkout live side by side.
+  distDir: process.env.NEXT_DIST_DIR ?? ".next",
   reactCompiler: true,
   typedRoutes: false,
   poweredByHeader: false,

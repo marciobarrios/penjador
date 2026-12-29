@@ -1,10 +1,11 @@
 import { defineConfig, devices } from "@playwright/test";
 
-const port = 3210;
+const port = Number(process.env.PORT ?? 3210);
 
 /** Runs against a production build and the dev branch of the database: `bun run build` first. */
 export default defineConfig({
   testDir: "e2e",
+  globalTeardown: "./e2e/clean-up.ts",
   fullyParallel: true,
   workers: 4,
   timeout: 30_000,
