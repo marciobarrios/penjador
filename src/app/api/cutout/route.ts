@@ -1,8 +1,8 @@
 import { z } from "zod";
 import { ok } from "@/lib/result";
+import { addCutout } from "@/server/add-cutout";
 import { queryOne } from "@/server/db";
 import { failure, withViewer } from "@/server/http";
-import { addCutout } from "@/server/photos";
 
 // Loading the two background models takes most of the first request, and photos wait for their turn.
 export const maxDuration = 120;
