@@ -7,7 +7,7 @@ import { useState } from "react";
 import { addShirt } from "@/actions/shirts";
 import { FileDrop } from "@/components/app/file-drop";
 import { useAction } from "@/components/app/use-action";
-import { Hanger } from "@/components/shirt/hanger";
+import { Hung } from "@/components/shirt/hanger";
 import { ShirtForm } from "@/components/shirt/shirt-form";
 import { usePhotos } from "@/components/shirt/use-photos";
 import { Button } from "@/components/ui/button";
@@ -76,26 +76,30 @@ export function AddShirt({ prefill }: { prefill?: ShirtValues }) {
   }
 
   const photo = photos.photos[0] ?? null;
+  const cutout = photo?.useCutout === true ? photo.cutout : null;
+  const shown = cutout ?? photo;
   const scan = step.name === "form" ? step.scan : null;
   return (
     <div className="mx-auto grid w-full max-w-6xl gap-10 px-4 pt-4 sm:px-6 lg:grid-cols-2">
       {(photo !== null || step.name === "uploading") && (
         <div className="relative flex flex-col items-center lg:sticky lg:top-6 lg:self-start">
           <div aria-hidden="true" className="rail-tube absolute inset-x-0 top-3" />
-          <div className="hang-in flex w-full flex-col items-center" key={`${photo?.id}-${photo?.useCutout}`}>
-            <Hanger className="h-20" />
-            <div className="rail-shirt -mt-6 flex w-full justify-center">
+          <div className="rail-single hang-in w-full" key={`${photo?.id}-${photo?.useCutout}`}>
+            <Hung
+              from={cutout === null ? "clip" : "shoulders"}
+              ratio={shown === null ? 3 / 4 : shown.width / shown.height}
+            >
               {photo === null ? (
-                <Skeleton className="h-full w-2/3" />
+                <Skeleton />
               ) : (
                 // oxlint-disable-next-line nextjs/no-img-element -- private, and already in the right size
                 <img
                   alt=""
-                  className="max-h-full max-w-full object-contain drop-shadow-md"
-                  src={photoUrl(photo.id, photo.useCutout ? "cutout" : "full")}
+                  className={cutout === null ? "border-4 border-white bg-white shadow-md" : "drop-shadow-md"}
+                  src={photoUrl(photo.id, cutout === null ? "full" : "cutout")}
                 />
               )}
-            </div>
+            </Hung>
           </div>
         </div>
       )}

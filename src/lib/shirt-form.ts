@@ -3,7 +3,7 @@ import type { Club } from "@/server/clubs";
 import type { Suggestion } from "@/server/identify";
 import type { ShirtDetail, ShirtPhoto } from "./shirt";
 
-export type FormPhoto = Pick<ShirtPhoto, "id" | "kind" | "cutout" | "useCutout"> & {
+export type FormPhoto = Pick<ShirtPhoto, "id" | "kind" | "width" | "height" | "cutout" | "useCutout"> & {
   /** The server is still working on the cutout. */
   isCutting?: boolean;
 };

@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { LikeButton } from "@/components/social/like-button";
 import type { ShirtCard } from "@/lib/shirt";
+import { cn } from "@/lib/utils";
 import { NeckLabel } from "./neck-label";
 import { ShirtImage } from "./shirt-image";
 
@@ -29,10 +30,19 @@ export function ShirtGrid({
             </span>
             <NeckLabel className="relative -mt-3" shirt={shirt} />
           </Link>
-          <div className="mt-1.5 flex min-w-0 items-center justify-center gap-1">
+          <div
+            className={cn(
+              "mt-1.5 flex min-w-0 items-center justify-center gap-1",
+              // Three things do not fit under a shirt on a phone: the name gets a line of its own.
+              action !== undefined && "flex-wrap",
+            )}
+          >
             {showOwner && (
               <Link
-                className="min-w-0 truncate text-muted-foreground text-sm underline-offset-4 hover:underline"
+                className={cn(
+                  "min-w-0 truncate text-muted-foreground text-sm underline-offset-4 hover:underline",
+                  action !== undefined && "w-full text-center",
+                )}
                 href={`/@${shirt.owner.username}`}
               >
                 @{shirt.owner.username}

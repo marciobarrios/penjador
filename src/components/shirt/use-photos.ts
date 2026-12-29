@@ -33,7 +33,7 @@ export function usePhotos(initial: ReadonlyArray<FormPhoto>): Photos {
       return result;
     }
     const isCutting = kind === "front" || kind === "back";
-    const photo: FormPhoto = { id: result.data.id, kind, cutout: null, useCutout: false, isCutting };
+    const photo: FormPhoto = { ...result.data, kind, cutout: null, useCutout: false, isCutting };
     change((current) => [...current, photo]);
     if (isCutting) {
       void cut(photo.id);

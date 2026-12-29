@@ -9,9 +9,7 @@ export default async function NotFound() {
   return (
     <div className="relative flex flex-1 flex-col items-center gap-3 pt-16 text-center">
       <div aria-hidden="true" className="rail-tube absolute inset-x-0 top-19" />
-      <div className="hang-in relative w-48">
-        <Hanger className="h-24" />
-      </div>
+      <Hanger className="hang-in relative" />
       <h1 className="px-4 font-extrabold text-4xl">{t("title")}</h1>
       <p className="px-4 text-muted-foreground">{t("body")}</p>
       <div className="mt-3 flex flex-wrap justify-center gap-2">

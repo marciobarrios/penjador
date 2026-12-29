@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
-import { Hanger } from "@/components/shirt/hanger";
-import { KitArt } from "@/components/shirt/kit-art";
+import { Hung } from "@/components/shirt/hanger";
+import { ART_RATIO, KitArt } from "@/components/shirt/kit-art";
 import { Button } from "@/components/ui/button";
 import type { Color, Pattern } from "@/lib/domain";
 
@@ -40,11 +40,10 @@ export async function Landing() {
         <div className="rail flex justify-center pb-10">
           {samples.map(({ colors, pattern }, index) => (
             <div className="rail-item shrink-0" key={pattern}>
-              <div className="hang-in flex flex-col items-center" style={{ animationDelay: `${index * 70}ms` }}>
-                <Hanger />
-                <div className="rail-shirt -mt-5 flex justify-center">
-                  <KitArt className="drop-shadow-md" colors={colors} pattern={pattern} />
-                </div>
+              <div className="hang-in" style={{ animationDelay: `${index * 70}ms` }}>
+                <Hung from="drawing" ratio={ART_RATIO}>
+                  <KitArt className="drop-shadow-md" colors={colors} hanger pattern={pattern} />
+                </Hung>
               </div>
             </div>
           ))}

@@ -3,11 +3,18 @@ import type { ReactNode } from "react";
 import { COLORS } from "@/lib/domain";
 import type { Color, Pattern } from "@/lib/domain";
 import { cn } from "@/lib/utils";
+import { SHOULDERS } from "./hanger";
 
-const BODY = "M77 14C92 30 148 30 163 14l30 10 41 50-31 31-17-15 2 152c-44 9-92 9-136 0l2-152-17 15L6 74l41-50Z";
+const BODY = "M77 14C88 42 152 42 163 14l30 10 41 50-31 31-17-15 2 152c-44 9-92 9-136 0l2-152-17 15L6 74l41-50Z";
 const LEFT_SLEEVE = "M47 24 6 74l31 31 17-15 6-56Z";
 const RIGHT_SLEEVE = "M193 24l41 50-31 31-17-15-6-56Z";
-const COLLAR = "M77 14C92 30 148 30 163 14l8 4c-16 25-86 25-102 0Z";
+const COLLAR = "M77 14C88 42 152 42 163 14l8 4c-14 37-88 37-102 0Z";
+/** What shows through the neck: the inside of the back, and its collar. */
+const INSIDE = "M77 14C92 8 148 8 163 14 152 42 88 42 77 14Z";
+const BACK_COLLAR = "M77 14C92 8 148 8 163 14c-14 7-72 7-86 0Z";
+
+/** Width divided by height. */
+export const ART_RATIO = 240 / 256;
 
 function range(count: number) {
   return Array.from({ length: count }, (_, index) => index);
@@ -70,6 +77,8 @@ type KitArtProps = {
   pattern: Pattern;
   title?: string;
   className?: string;
+  /** Draws the shoulders of a hanger inside, for shirts on a rail. */
+  hanger?: boolean;
 };
 
 /** A drawing of a shirt from its colours, for shirts without a photo. No crests or brands on purpose. */
@@ -78,7 +87,14 @@ export function KitArt(props: KitArtProps) {
 }
 
 /** The same drawing without hooks, to render it into share pictures. `clip` must be unique on the page. */
-export function KitDrawing({ colors, pattern, title, className, clip }: KitArtProps & { clip: string }) {
+export function KitDrawing({
+  colors,
+  pattern,
+  title,
+  className,
+  clip,
+  hanger = false,
+}: KitArtProps & { clip: string }) {
   const main = COLORS[colors[0] ?? "grey"];
   const second = COLORS[colors[1] ?? (colors[0] === "white" ? "grey" : "white")];
   const trim = COLORS[colors[2] ?? colors[1] ?? (colors[0] === "white" ? "grey" : "white")];
@@ -93,6 +109,15 @@ export function KitDrawing({ colors, pattern, title, className, clip }: KitArtPr
       <clipPath id={clip}>
         <path d={BODY} />
       </clipPath>
+      <path d={INSIDE} fill={main} />
+      <path d={INSIDE} fill="#000" fillOpacity="0.28" />
+      <path d={BACK_COLLAR} fill={trim} stroke="#000" strokeOpacity="0.18" />
+      <path d={BACK_COLLAR} fill="#000" fillOpacity="0.14" />
+      {hanger && (
+        <g className="fill-steel" transform="translate(52 2) scale(0.85)">
+          <path d={SHOULDERS} />
+        </g>
+      )}
       <g clipPath={`url(#${clip})`}>
         <rect fill={main} height="256" width="240" />
         {shapes(pattern, second)}

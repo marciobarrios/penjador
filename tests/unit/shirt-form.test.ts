@@ -28,8 +28,8 @@ it("needs a team and a whole year", () => {
 it("leaves the cutout to the server while it is not ready", () => {
   const club = { id: 7, slug: "x", name: "X", country: null, kind: "club" as const };
   const input = toInput({ ...emptyShirt, club, season: "1998" }, [
-    { id: "a", kind: "front", cutout: null, useCutout: false, isCutting: true },
-    { id: "b", kind: "back", cutout: { width: 1, height: 1 }, useCutout: false },
+    { id: "a", kind: "front", width: 3, height: 4, cutout: null, useCutout: false, isCutting: true },
+    { id: "b", kind: "back", width: 3, height: 4, cutout: { width: 1, height: 1 }, useCutout: false },
   ]);
   expect(input?.photos).toEqual([
     { id: "a", useCutout: null },

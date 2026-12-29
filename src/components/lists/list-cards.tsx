@@ -1,7 +1,8 @@
 import { LockIcon } from "lucide-react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { ShirtImage } from "@/components/shirt/shirt-image";
+import { Hanger } from "@/components/shirt/hanger";
+import { HungShirt } from "@/components/shirt/hung-shirt";
 import type { ListSummary } from "@/lib/lists";
 
 /** Lists as short rails: the first few shirts hang on each card. */
@@ -15,15 +16,16 @@ export function ListCards({ lists, showOwner = false }: { lists: ReadonlyArray<L
             className="group flex h-full flex-col overflow-hidden rounded-xl border bg-card outline-none transition-colors hover:border-input focus-visible:ring-2 focus-visible:ring-ring"
             href={`/lists/${list.id}`}
           >
-            <span aria-hidden="true" className="relative block bg-muted px-3 pt-7 pb-3">
+            <span aria-hidden="true" className="rail-small relative block bg-muted px-4 pb-5">
               <span className="rail-tube absolute inset-x-0 top-3" />
-              <span className="grid h-28 grid-cols-4 gap-2">
+              <span className="relative grid h-60 grid-cols-4 gap-3">
+                {list.covers.length === 0 && <Hanger className="col-span-4 mx-auto h-24 self-start opacity-40" />}
                 {list.covers.map((shirt) => (
                   <span
-                    className="flex min-w-0 items-start justify-center transition-transform duration-300 group-hover:translate-y-0.5"
+                    className="min-w-0 transition-transform duration-300 group-hover:translate-y-0.5"
                     key={shirt.id}
                   >
-                    <ShirtImage shirt={shirt} />
+                    <HungShirt shirt={shirt} />
                   </span>
                 ))}
               </span>

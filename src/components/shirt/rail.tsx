@@ -7,9 +7,8 @@ import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import type { ShirtCard } from "@/lib/shirt";
-import { Hanger } from "./hanger";
+import { HungShirt } from "./hung-shirt";
 import { NeckLabel } from "./neck-label";
-import { ShirtImage } from "./shirt-image";
 
 const MAX_SWAY = 5;
 
@@ -69,10 +68,7 @@ export function Rail({ shirts, end }: { shirts: ReadonlyArray<ShirtCard>; end?: 
                 className="rail-swing group flex flex-col items-center rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 href={`/shirt/${shirt.id}`}
               >
-                <Hanger />
-                <span className="rail-shirt -mt-5 flex w-full items-start justify-center transition-transform duration-300 group-hover:translate-y-1">
-                  <ShirtImage eager={index < 6} shirt={shirt} />
-                </span>
+                <HungShirt eager={index < 6} shirt={shirt} />
                 <NeckLabel className="relative -mt-4" shirt={shirt} />
               </Link>
             </div>

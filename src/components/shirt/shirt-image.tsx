@@ -10,11 +10,13 @@ export function ShirtImage({
   shirt,
   size = "card",
   eager = false,
+  hanger = false,
   className,
 }: {
   shirt: Pick<ShirtCard, "photo" | "club" | "kit">;
   size?: "card" | "full";
   eager?: boolean;
+  hanger?: boolean;
   className?: string;
 }) {
   const t = useTranslations("shirt.photo");
@@ -26,7 +28,15 @@ export function ShirtImage({
     kind: kinds(kit.kind).toLowerCase(),
   };
   if (photo === null) {
-    return <KitArt className={className} colors={kit.colors} pattern={kit.pattern} title={t("drawing", words)} />;
+    return (
+      <KitArt
+        className={className}
+        colors={kit.colors}
+        hanger={hanger}
+        pattern={kit.pattern}
+        title={t("drawing", words)}
+      />
+    );
   }
   const variant = photo.isCutout ? (size === "card" ? "cutout-card" : "cutout") : size;
   return (

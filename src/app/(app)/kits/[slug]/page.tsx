@@ -4,10 +4,10 @@ import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import type { ReactNode } from "react";
-import { Hanger } from "@/components/shirt/hanger";
-import { KitArt } from "@/components/shirt/kit-art";
+import { Hung } from "@/components/shirt/hanger";
+import { HungShirt } from "@/components/shirt/hung-shirt";
+import { ART_RATIO, KitArt } from "@/components/shirt/kit-art";
 import { ShirtGrid } from "@/components/shirt/shirt-grid";
-import { ShirtImage } from "@/components/shirt/shirt-image";
 import { PeopleList } from "@/components/social/people-list";
 import { ReportDialog } from "@/components/social/report-dialog";
 import { ShareButton } from "@/components/social/share-button";
@@ -82,20 +82,20 @@ export default async function KitPage({ params }: PageProps<"/kits/[slug]">) {
       <div className="grid gap-10 lg:grid-cols-5">
         <div className="relative flex flex-col items-center lg:col-span-3">
           <div aria-hidden="true" className="rail-tube absolute inset-x-0 top-3" />
-          <div className="hang-in flex w-full flex-col items-center">
-            <Hanger className="h-20" />
-            <div className="rail-shirt -mt-6 flex w-full items-start justify-center">
-              {photo === undefined ? (
+          <div className="hang-in rail-single w-full">
+            {photo === undefined ? (
+              <Hung from="drawing" ratio={ART_RATIO}>
                 <KitArt
                   className="drop-shadow-md"
                   colors={kit.colors}
+                  hanger
                   pattern={kit.pattern}
                   title={t("drawing", { club: kit.club.name, season, kind: common(`kind.${kit.kind}`).toLowerCase() })}
                 />
-              ) : (
-                <ShirtImage eager shirt={photo} size="full" />
-              )}
-            </div>
+              </Hung>
+            ) : (
+              <HungShirt eager shirt={photo} size="full" />
+            )}
           </div>
         </div>
         <div className="flex min-w-0 flex-col gap-6 lg:col-span-2 lg:pt-16">
@@ -168,10 +168,14 @@ export default async function KitPage({ params }: PageProps<"/kits/[slug]">) {
         <h2 className="font-extrabold text-3xl">{t("owners", { count: crowd.owners })}</h2>
         {crowd.shirts.length > 0 && <ShirtGrid shirts={crowd.shirts} showOwner />}
       </section>
-      <section className="flex flex-col gap-4">
-        <h2 className="font-extrabold text-3xl">{t("wanted", { count: crowd.wanted })}</h2>
-        {crowd.wanters.length > 0 && <PeopleList people={crowd.wanters} />}
-      </section>
+      {crowd.wanted === 0 ? (
+        <p className="text-muted-foreground">{t("wanted", { count: 0 })}</p>
+      ) : (
+        <section className="flex flex-col gap-4">
+          <h2 className="font-extrabold text-3xl">{t("wanted", { count: crowd.wanted })}</h2>
+          {crowd.wanters.length > 0 && <PeopleList people={crowd.wanters} />}
+        </section>
+      )}
     </div>
   );
 }

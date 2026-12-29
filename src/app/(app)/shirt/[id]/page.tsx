@@ -10,8 +10,7 @@ import { NeckLabel } from "@/components/shirt/neck-label";
 import { LikeButton } from "@/components/social/like-button";
 import { ReportDialog } from "@/components/social/report-dialog";
 import { ShareButton } from "@/components/social/share-button";
-import { Hanger } from "@/components/shirt/hanger";
-import { ShirtImage } from "@/components/shirt/shirt-image";
+import { HungShirt } from "@/components/shirt/hung-shirt";
 import { Button } from "@/components/ui/button";
 import { seasonLabel } from "@/lib/domain";
 import { kitSearchUrl, photoUrl } from "@/lib/shirt";
@@ -81,11 +80,8 @@ export default async function ShirtPage({ params }: PageProps<"/shirt/[id]">) {
     <div className="mx-auto grid w-full max-w-6xl gap-10 px-4 pt-4 sm:px-6 lg:grid-cols-5">
       <div className="relative flex flex-col items-center lg:col-span-3">
         <div aria-hidden="true" className="rail-tube absolute inset-x-0 top-3" />
-        <div className="hang-in flex w-full flex-col items-center">
-          <Hanger className="h-20" />
-          <div className="-mt-6 flex detail-shirt w-full items-start justify-center">
-            <ShirtImage eager shirt={shirt} size="full" />
-          </div>
+        <div className="rail-single hang-in w-full">
+          <HungShirt eager shirt={shirt} size="full" />
         </div>
         <NeckLabel className="relative -mt-3" shirt={shirt} />
       </div>
