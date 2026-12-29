@@ -4,7 +4,7 @@ import type { Suggestion, Usage } from "./identify";
 
 export const SCANS_PER_DAY = 20;
 /** For everyone together: about $3. The free Gateway credit is $5 a month for the whole Vercel team. */
-const SCANS_PER_MONTH = Number(process.env.SCANS_PER_MONTH ?? 1000);
+export const SCANS_PER_MONTH = Number(process.env.SCANS_PER_MONTH ?? 1000);
 
 type Taken = { ok: true; id: string } | { ok: false; error: "scan_day_limit" | "scan_month_limit" };
 

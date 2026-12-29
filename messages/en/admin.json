@@ -1,1 +1,394 @@
-{}
+{
+  "nav": {
+    "title": "Administration",
+    "overview": "Overview",
+    "reports": "Reports",
+    "catalogue": "Shirts",
+    "clubs": "Clubs",
+    "people": "People",
+    "invites": "Invites",
+    "scans": "Readings",
+    "log": "Change log",
+    "back": "Back to Penjador",
+    "groups": {
+      "today": "Today",
+      "catalogue": "Catalogue",
+      "community": "Community",
+      "system": "System"
+    }
+  },
+  "pager": {
+    "label": "Pages",
+    "total": "{count, plural, one {# result} other {# results}}",
+    "beyond": "This page is empty",
+    "page": "{page} of {pages}",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "photo": {
+    "none": "No photo",
+    "private": "Private photo"
+  },
+  "overview": {
+    "title": "Overview",
+    "description": "How Penjador is doing.",
+    "people": "People",
+    "shirts": "Shirts",
+    "pending": "Waiting for review",
+    "reports": "Open reports",
+    "scans": "Readings this month",
+    "ofLimit": "{count} / {limit}",
+    "cost": "AI cost this month",
+    "costHint": "In US dollars",
+    "clubKept": "Club kept",
+    "seasonKept": "Season kept",
+    "noneSaved": "No saved readings yet",
+    "keptOf": "{kept} of {of} saved without changes",
+    "lastDays": "Last 30 days",
+    "series": {
+      "scans": "Readings",
+      "shirts": "New shirts",
+      "people": "New people"
+    }
+  },
+  "kits": {
+    "title": "Shirts in the catalogue",
+    "description": "What people add waits here until you approve it.",
+    "search": "Search by team or year",
+    "statusLabel": "Status",
+    "allStatuses": "All statuses",
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "merged": "Merged"
+    },
+    "kind": "Kind",
+    "allKinds": "All kinds",
+    "emptyTitle": "Nothing here",
+    "emptyDescription": "No shirt matches these filters.",
+    "shirt": "Shirt",
+    "maker": "Maker",
+    "sponsor": "Sponsor",
+    "shirts": "Collected",
+    "shirtCount": "{count, plural, one {# shirt} other {# shirts}}",
+    "alike": "{count, plural, one {# look-alike} other {# look-alikes}}",
+    "approveSelected": "{count, plural, =0 {Approve selected} one {Approve #} other {Approve #}}",
+    "approvedToast": "Approved",
+    "selectHint": "Tick the pending ones you have checked.",
+    "selectAll": "Select all pending",
+    "select": "Select {name}"
+  },
+  "kit": {
+    "openClub": "Edit the club",
+    "mergedInto": "This entry was merged into <link>another one</link>. It only stays to point there.",
+    "shirts": "{count, plural, =0 {Nobody has it} one {# shirt uses it} other {# shirts use it}}",
+    "openShirt": "See the shirt",
+    "privateShirt": "Private shirt",
+    "created": "Added on {date} by {person}",
+    "catalogue": "the catalogue",
+    "openReference": "Open the reference",
+    "duplicates": "Possible duplicates",
+    "noDuplicates": "No other entry of this club looks like it.",
+    "mergeThat": "Bring it here",
+    "mergeThis": "Merge this one into it",
+    "mergeTarget": "Merge into another entry…",
+    "merge": "Merge",
+    "mergeTitle": "Merge these two entries?",
+    "mergeDescription": "{source} disappears from the catalogue and {target} stays. {count, plural, =0 {No shirt moves.} one {# shirt moves to it.} other {# shirts move to it.}} It cannot be undone.",
+    "merged": "Merged",
+    "approve": "Approve",
+    "approved": "Approved",
+    "club": "Team",
+    "season": "First year of the season",
+    "span": "Season",
+    "kind": "Kind",
+    "pattern": "Design",
+    "maker": "Maker",
+    "sponsor": "Sponsor",
+    "colors": "Colours",
+    "referenceUrl": "Reference link",
+    "referenceHint": "A page that shows this shirt.",
+    "saved": "Saved"
+  },
+  "clubs": {
+    "title": "Clubs",
+    "description": "Teams, their other names and who made and sponsored their shirts.",
+    "search": "Search for a team",
+    "new": "Add team",
+    "created": "Team added",
+    "create": "Add",
+    "emptyTitle": "No team found",
+    "emptyDescription": "Try another spelling, or add it.",
+    "name": "Name",
+    "country": "Country",
+    "countryHint": "Two letters, or gb-eng, gb-sct, gb-wls, gb-nir.",
+    "kits": "Shirts",
+    "periods": "Periods",
+    "kind": "Type",
+    "kinds": {
+      "club": "Club",
+      "national": "National team"
+    },
+    "aliases": "Other names",
+    "aliasesHint": "One per line. The search finds them.",
+    "colors": "Colours",
+    "saved": "Saved",
+    "kitCount": "{count, plural, =0 {No shirts in the catalogue} one {# shirt in the catalogue} other {# shirts in the catalogue}}",
+    "openKits": "See its shirts"
+  },
+  "periods": {
+    "title": "Makers and sponsors",
+    "add": "Add period",
+    "edit": "Edit period",
+    "kind": "Type",
+    "kinds": {
+      "maker": "Maker",
+      "sponsor": "Sponsor"
+    },
+    "value": "Name",
+    "startYear": "First season",
+    "endYear": "Last season",
+    "years": "Seasons",
+    "source": "Source link",
+    "saved": "Saved",
+    "empty": "Nothing yet. These periods are what a photo is checked against.",
+    "actions": "Actions",
+    "deleteTitle": "Delete {value}?",
+    "deleteDescription": "Photos will no longer be checked against this period.",
+    "deleted": "Deleted"
+  },
+  "people": {
+    "title": "People",
+    "description": "Everybody with an account.",
+    "search": "Name, username or whole email",
+    "filter": "Show",
+    "filters": {
+      "all": "Everybody",
+      "admins": "Admins",
+      "suspended": "Suspended"
+    },
+    "emptyTitle": "Nobody found",
+    "emptyDescription": "Try another search.",
+    "person": "Person",
+    "shirts": "Shirts",
+    "joined": "Joined",
+    "admin": "Admin",
+    "suspended": "Suspended"
+  },
+  "person": {
+    "admin": "Admin",
+    "suspendedSince": "Suspended on {date}",
+    "openProfile": "See profile",
+    "yourself": "This is you. Another admin has to change your role or suspend you.",
+    "email": "Email",
+    "joined": "Joined",
+    "invite": "Invite used",
+    "profile": "Profile",
+    "cost": "AI cost",
+    "numbers": {
+      "owned": "Owned",
+      "wishlist": "Wanted",
+      "privateShirts": "Private shirts",
+      "lists": "Lists",
+      "followers": "Followers",
+      "following": "Following",
+      "scans": "Readings",
+      "openReports": "Open reports"
+    },
+    "role": {
+      "admin": {
+        "button": "Make admin",
+        "confirm": "Make admin",
+        "title": "Make @{name} an admin?",
+        "description": "They will be able to change the catalogue, invite people and suspend accounts."
+      },
+      "member": {
+        "button": "Remove admin",
+        "confirm": "Remove admin",
+        "title": "Remove @{name} as admin?",
+        "description": "They keep their account and their shirts."
+      }
+    },
+    "roleChanged": "Role changed",
+    "suspend": "Suspend",
+    "suspendTitle": "Suspend @{name}?",
+    "suspendDescription": "They cannot use Penjador and nothing of theirs is shown until you restore them.",
+    "suspended": "Account suspended",
+    "restore": "Restore account",
+    "restored": "Account restored"
+  },
+  "invites": {
+    "title": "Invites",
+    "description": "Nobody gets in without one.",
+    "new": "New invite",
+    "newDescription": "You will get a link to send however you like.",
+    "ready": "Invite ready",
+    "readyDescription": "Send the link, or say the code out loud.",
+    "note": "Note, only for admins",
+    "maxUses": "Times it can be used",
+    "expiry": "Expires",
+    "expiryOptions": {
+      "7": "In 7 days",
+      "1": "Tomorrow",
+      "30": "In 30 days",
+      "never": "Never"
+    },
+    "role": "Joins as",
+    "roles": {
+      "member": "Member",
+      "admin": "Admin"
+    },
+    "link": "Invite link",
+    "copy": "Copy link",
+    "copied": "Copied",
+    "copyFailed": "Copy it by hand: {url}",
+    "revoke": "Revoke",
+    "revokeTitle": "Revoke {code}?",
+    "revokeDescription": "The link stops working. Accounts already created with it stay.",
+    "revoked": "Invite revoked",
+    "create": "Create invite",
+    "emptyTitle": "No invites yet",
+    "emptyDescription": "Create the first one and send it to somebody who collects shirts.",
+    "states": {
+      "open": "Open",
+      "used": "Used up",
+      "expired": "Expired",
+      "revoked": "Revoked"
+    },
+    "uses": "Used {uses} of {max}",
+    "noExpiry": "Does not expire",
+    "expires": "Expires on {date}",
+    "createdOn": "Created on {date} by {person}",
+    "commandLine": "the command line",
+    "usedBy": "Used by"
+  },
+  "scans": {
+    "title": "Readings",
+    "description": "Each photo the AI has read, and what the person did with the answer.",
+    "filter": "Result",
+    "filters": {
+      "all": "All results",
+      "done": "Read",
+      "corrected": "Corrected by the person",
+      "unsaved": "Read but not saved",
+      "failed": "Failed",
+      "refunded": "Not charged",
+      "running": "Running"
+    },
+    "emptyTitle": "No readings",
+    "emptyDescription": "Nothing matches this filter.",
+    "status": {
+      "running": "Running",
+      "done": "Read",
+      "failed": "Failed",
+      "refunded": "Not charged"
+    },
+    "unknownTeam": "Unknown team",
+    "deletedPerson": "Deleted account",
+    "read": "AI read:",
+    "notAShirt": "not a football shirt",
+    "check": "Cross-check:",
+    "parts": {
+      "club": "Team",
+      "maker": "Maker",
+      "sponsor": "Sponsor",
+      "season": "Season"
+    },
+    "verdicts": {
+      "confirmed": "matches",
+      "conflict": "does not match",
+      "unknown": "no data"
+    },
+    "person": "Saved:",
+    "notSaved": "not saved",
+    "kept": "kept",
+    "changed": "changed",
+    "privateShirt": "Private shirt"
+  },
+  "reports": {
+    "title": "Reports",
+    "description": "What people have told us is wrong.",
+    "filter": "Status",
+    "open": "Open",
+    "resolvedFilter": "Resolved",
+    "empty": {
+      "open": {
+        "title": "Nothing to review",
+        "description": "No report is waiting."
+      },
+      "resolved": {
+        "title": "No resolved reports",
+        "description": "What you resolve will show here."
+      }
+    },
+    "gone": "No longer exists",
+    "private": "Private content",
+    "reasons": {
+      "wrong_data": "Wrong data",
+      "offensive": "Offensive",
+      "not_theirs": "Not theirs",
+      "other": "Something else"
+    },
+    "targets": {
+      "shirt": "Shirt",
+      "profile": "Profile",
+      "list": "List",
+      "kit": "Catalogue"
+    },
+    "deletedPerson": "Deleted account",
+    "by": "Reported by {person}",
+    "owner": "Owner: {person}",
+    "resolvedBy": "Resolved on {date} by {person}",
+    "resolutions": {
+      "hide": "Make private",
+      "suspend": "Suspend account",
+      "done": "Mark as fixed",
+      "dismiss": "Dismiss"
+    },
+    "confirmTitle": {
+      "hide": "Make it private?",
+      "suspend": "Suspend this account?"
+    },
+    "consequences": {
+      "hide": "Only its owner will see it. They can make it public again.",
+      "suspend": "The owner cannot use Penjador and nothing of theirs is shown until you restore them."
+    },
+    "resolved": "Report resolved"
+  },
+  "log": {
+    "title": "Change log",
+    "description": "Every change made from the administration.",
+    "what": "Change",
+    "who": "Who",
+    "when": "When",
+    "commandLine": "Command line",
+    "emptyTitle": "No changes yet",
+    "emptyDescription": "What admins change will show here.",
+    "actions": {
+      "kit_update": "Shirt edited",
+      "kit_approve": "Shirt approved",
+      "kit_merge": "Shirts merged",
+      "club_create": "Team added",
+      "club_update": "Team edited",
+      "period_create": "Period added",
+      "period_update": "Period edited",
+      "period_delete": "Period deleted",
+      "user_suspend": "Account suspended",
+      "user_restore": "Account restored",
+      "user_role": "Role changed",
+      "invite_create": "Invite created",
+      "invite_revoke": "Invite revoked",
+      "report_resolve": "Report resolved"
+    },
+    "roles": {
+      "member": "member",
+      "admin": "admin"
+    },
+    "resolutions": {
+      "hide": "made private",
+      "suspend": "account suspended",
+      "done": "fixed",
+      "dismiss": "dismissed"
+    }
+  }
+}

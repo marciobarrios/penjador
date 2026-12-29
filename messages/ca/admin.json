@@ -1,1 +1,394 @@
-{}
+{
+  "nav": {
+    "title": "Administració",
+    "overview": "Resum",
+    "reports": "Denúncies",
+    "catalogue": "Samarretes",
+    "clubs": "Clubs",
+    "people": "Persones",
+    "invites": "Invitacions",
+    "scans": "Lectures",
+    "log": "Registre de canvis",
+    "back": "Torna a Penjador",
+    "groups": {
+      "today": "Avui",
+      "catalogue": "Catàleg",
+      "community": "Comunitat",
+      "system": "Sistema"
+    }
+  },
+  "pager": {
+    "label": "Pàgines",
+    "total": "{count, plural, one {# resultat} other {# resultats}}",
+    "beyond": "Aquesta pàgina és buida",
+    "page": "{page} de {pages}",
+    "previous": "Anterior",
+    "next": "Següent"
+  },
+  "photo": {
+    "none": "Sense foto",
+    "private": "Foto privada"
+  },
+  "overview": {
+    "title": "Resum",
+    "description": "Com va Penjador.",
+    "people": "Persones",
+    "shirts": "Samarretes",
+    "pending": "Pendents de revisar",
+    "reports": "Denúncies obertes",
+    "scans": "Lectures aquest mes",
+    "ofLimit": "{count} / {limit}",
+    "cost": "Cost d'IA aquest mes",
+    "costHint": "En dòlars",
+    "clubKept": "Club encertat",
+    "seasonKept": "Temporada encertada",
+    "noneSaved": "Encara no hi ha lectures desades",
+    "keptOf": "{kept} de {of} desades sense canvis",
+    "lastDays": "Els últims 30 dies",
+    "series": {
+      "scans": "Lectures",
+      "shirts": "Samarretes noves",
+      "people": "Persones noves"
+    }
+  },
+  "kits": {
+    "title": "Samarretes del catàleg",
+    "description": "El que afegeix la gent espera aquí fins que ho aprovis.",
+    "search": "Cerca per equip o any",
+    "statusLabel": "Estat",
+    "allStatuses": "Tots els estats",
+    "status": {
+      "pending": "Pendent",
+      "approved": "Aprovada",
+      "merged": "Fusionada"
+    },
+    "kind": "Tipus",
+    "allKinds": "Tots els tipus",
+    "emptyTitle": "Aquí no hi ha res",
+    "emptyDescription": "Cap samarreta coincideix amb aquests filtres.",
+    "shirt": "Samarreta",
+    "maker": "Marca",
+    "sponsor": "Patrocinador",
+    "shirts": "Penjades",
+    "shirtCount": "{count, plural, one {# samarreta} other {# samarretes}}",
+    "alike": "{count, plural, one {# semblant} other {# semblants}}",
+    "approveSelected": "{count, plural, =0 {Aprova la selecció} one {Aprova'n #} other {Aprova'n #}}",
+    "approvedToast": "Aprovades",
+    "selectHint": "Marca les pendents que ja has revisat.",
+    "selectAll": "Selecciona totes les pendents",
+    "select": "Selecciona {name}"
+  },
+  "kit": {
+    "openClub": "Edita el club",
+    "mergedInto": "Aquesta entrada es va fusionar amb <link>una altra</link>. Només es conserva per apuntar-hi.",
+    "shirts": "{count, plural, =0 {Ningú no la té} one {# samarreta l'utilitza} other {# samarretes l'utilitzen}}",
+    "openShirt": "Veure la samarreta",
+    "privateShirt": "Samarreta privada",
+    "created": "Afegida el {date} per {person}",
+    "catalogue": "el catàleg",
+    "openReference": "Obre la referència",
+    "duplicates": "Possibles duplicats",
+    "noDuplicates": "Cap altra entrada d'aquest club s'hi assembla.",
+    "mergeThat": "Porta-la aquí",
+    "mergeThis": "Fusiona aquesta amb ella",
+    "mergeTarget": "Fusiona amb una altra entrada…",
+    "merge": "Fusiona",
+    "mergeTitle": "Vols fusionar aquestes entrades?",
+    "mergeDescription": "{source} desapareix del catàleg i es queda {target}. {count, plural, =0 {No es mou cap samarreta.} one {# samarreta hi passa.} other {# samarretes hi passen.}} No es pot desfer.",
+    "merged": "Fusionades",
+    "approve": "Aprova",
+    "approved": "Aprovada",
+    "club": "Equip",
+    "season": "Any d'inici de la temporada",
+    "span": "Temporada",
+    "kind": "Tipus",
+    "pattern": "Disseny",
+    "maker": "Marca",
+    "sponsor": "Patrocinador",
+    "colors": "Colors",
+    "referenceUrl": "Enllaç de referència",
+    "referenceHint": "Una pàgina on es vegi aquesta samarreta.",
+    "saved": "Desada"
+  },
+  "clubs": {
+    "title": "Clubs",
+    "description": "Els equips, els seus altres noms i qui els ha vestit i patrocinat.",
+    "search": "Cerca un equip",
+    "new": "Afegeix un equip",
+    "created": "Equip afegit",
+    "create": "Afegeix",
+    "emptyTitle": "No s'ha trobat cap equip",
+    "emptyDescription": "Prova d'escriure'l diferent o afegeix-lo.",
+    "name": "Nom",
+    "country": "País",
+    "countryHint": "Dues lletres, o gb-eng, gb-sct, gb-wls, gb-nir.",
+    "kits": "Samarretes",
+    "periods": "Períodes",
+    "kind": "Tipus",
+    "kinds": {
+      "club": "Club",
+      "national": "Selecció"
+    },
+    "aliases": "Altres noms",
+    "aliasesHint": "Un per línia. La cerca els troba.",
+    "colors": "Colors",
+    "saved": "Desat",
+    "kitCount": "{count, plural, =0 {Cap samarreta al catàleg} one {# samarreta al catàleg} other {# samarretes al catàleg}}",
+    "openKits": "Veure les samarretes"
+  },
+  "periods": {
+    "title": "Marques i patrocinadors",
+    "add": "Afegeix un període",
+    "edit": "Edita el període",
+    "kind": "Tipus",
+    "kinds": {
+      "maker": "Marca",
+      "sponsor": "Patrocinador"
+    },
+    "value": "Nom",
+    "startYear": "Primera temporada",
+    "endYear": "Última temporada",
+    "years": "Temporades",
+    "source": "Enllaç a la font",
+    "saved": "Desat",
+    "empty": "Encara no n'hi ha. Amb aquests períodes es comprova cada foto.",
+    "actions": "Accions",
+    "deleteTitle": "Vols eliminar {value}?",
+    "deleteDescription": "Les fotos ja no es comprovaran amb aquest període.",
+    "deleted": "Eliminat"
+  },
+  "people": {
+    "title": "Persones",
+    "description": "Tothom qui té un compte.",
+    "search": "Nom, usuari o correu sencer",
+    "filter": "Mostra",
+    "filters": {
+      "all": "Tothom",
+      "admins": "Administradors",
+      "suspended": "Suspesos"
+    },
+    "emptyTitle": "No s'ha trobat ningú",
+    "emptyDescription": "Prova una altra cerca.",
+    "person": "Persona",
+    "shirts": "Samarretes",
+    "joined": "Alta",
+    "admin": "Admin",
+    "suspended": "Compte suspès"
+  },
+  "person": {
+    "admin": "Admin",
+    "suspendedSince": "Compte suspès el {date}",
+    "openProfile": "Veure el perfil",
+    "yourself": "Ets tu. El teu rol o una suspensió els ha de canviar un altre admin.",
+    "email": "Correu",
+    "joined": "Alta",
+    "invite": "Invitació usada",
+    "profile": "Perfil",
+    "cost": "Cost d'IA",
+    "numbers": {
+      "owned": "Té",
+      "wishlist": "Vol",
+      "privateShirts": "Samarretes privades",
+      "lists": "Llistes",
+      "followers": "Seguidors",
+      "following": "Seguint",
+      "scans": "Lectures",
+      "openReports": "Denúncies obertes"
+    },
+    "role": {
+      "admin": {
+        "button": "Fes-lo admin",
+        "confirm": "Fes-lo admin",
+        "title": "Vols que @{name} sigui admin?",
+        "description": "Podrà canviar el catàleg, convidar gent i suspendre comptes."
+      },
+      "member": {
+        "button": "Treu-li l'admin",
+        "confirm": "Treu-li l'admin",
+        "title": "Vols treure l'admin a @{name}?",
+        "description": "Conserva el compte i les samarretes."
+      }
+    },
+    "roleChanged": "Rol canviat",
+    "suspend": "Suspèn",
+    "suspendTitle": "Vols suspendre @{name}?",
+    "suspendDescription": "No podrà fer servir Penjador i no es veurà res seu fins que el restauris.",
+    "suspended": "Compte suspès",
+    "restore": "Restaura el compte",
+    "restored": "Compte restaurat"
+  },
+  "invites": {
+    "title": "Invitacions",
+    "description": "Sense invitació no hi entra ningú.",
+    "new": "Nova invitació",
+    "newDescription": "Tindràs un enllaç per enviar com vulguis.",
+    "ready": "Invitació a punt",
+    "readyDescription": "Envia l'enllaç o digues el codi de viva veu.",
+    "note": "Nota, només per als admins",
+    "maxUses": "Vegades que es pot usar",
+    "expiry": "Caduca",
+    "expiryOptions": {
+      "7": "D'aquí a 7 dies",
+      "1": "Demà",
+      "30": "D'aquí a 30 dies",
+      "never": "Mai"
+    },
+    "role": "Entra com a",
+    "roles": {
+      "member": "Membre",
+      "admin": "Admin"
+    },
+    "link": "Enllaç d'invitació",
+    "copy": "Copia l'enllaç",
+    "copied": "Copiat",
+    "copyFailed": "Copia'l a mà: {url}",
+    "revoke": "Anul·la",
+    "revokeTitle": "Vols anul·lar {code}?",
+    "revokeDescription": "L'enllaç deixarà de funcionar. Els comptes ja creats es queden.",
+    "revoked": "Invitació anul·lada",
+    "create": "Crea la invitació",
+    "emptyTitle": "Encara no hi ha invitacions",
+    "emptyDescription": "Crea la primera i envia-la a algú que col·leccioni samarretes.",
+    "states": {
+      "open": "Activa",
+      "used": "Gastada",
+      "expired": "Caducada",
+      "revoked": "Anul·lada"
+    },
+    "uses": "Usada {uses} de {max}",
+    "noExpiry": "No caduca",
+    "expires": "Caduca el {date}",
+    "createdOn": "Creada el {date} per {person}",
+    "commandLine": "la línia d'ordres",
+    "usedBy": "L'ha usada"
+  },
+  "scans": {
+    "title": "Lectures",
+    "description": "Cada foto que ha llegit la IA i què n'ha fet la persona.",
+    "filter": "Resultat",
+    "filters": {
+      "all": "Tots els resultats",
+      "done": "Llegides",
+      "corrected": "Corregides per la persona",
+      "unsaved": "Llegides sense desar",
+      "failed": "Fallides",
+      "refunded": "Sense cost",
+      "running": "En curs"
+    },
+    "emptyTitle": "No hi ha lectures",
+    "emptyDescription": "Res no coincideix amb aquest filtre.",
+    "status": {
+      "running": "En curs",
+      "done": "Llegida",
+      "failed": "Fallida",
+      "refunded": "Sense cost"
+    },
+    "unknownTeam": "Equip desconegut",
+    "deletedPerson": "Compte eliminat",
+    "read": "La IA ha llegit:",
+    "notAShirt": "no és una samarreta de futbol",
+    "check": "Comprovació:",
+    "parts": {
+      "club": "Equip",
+      "maker": "Marca",
+      "sponsor": "Patrocinador",
+      "season": "Temporada"
+    },
+    "verdicts": {
+      "confirmed": "quadra",
+      "conflict": "no quadra",
+      "unknown": "sense dades"
+    },
+    "person": "Desat:",
+    "notSaved": "no s'ha desat",
+    "kept": "igual",
+    "changed": "canviat",
+    "privateShirt": "Samarreta privada"
+  },
+  "reports": {
+    "title": "Denúncies",
+    "description": "El que la gent ens diu que no està bé.",
+    "filter": "Estat",
+    "open": "Obertes",
+    "resolvedFilter": "Resoltes",
+    "empty": {
+      "open": {
+        "title": "No hi ha res per revisar",
+        "description": "No hi ha cap denúncia pendent."
+      },
+      "resolved": {
+        "title": "No hi ha denúncies resoltes",
+        "description": "Aquí sortiran les que resolguis."
+      }
+    },
+    "gone": "Ja no existeix",
+    "private": "Contingut privat",
+    "reasons": {
+      "wrong_data": "Dades errònies",
+      "offensive": "Ofensiu",
+      "not_theirs": "No és seu",
+      "other": "Altres"
+    },
+    "targets": {
+      "shirt": "Samarreta",
+      "profile": "Perfil",
+      "list": "Llista",
+      "kit": "Catàleg"
+    },
+    "deletedPerson": "Compte eliminat",
+    "by": "Denunciat per {person}",
+    "owner": "De {person}",
+    "resolvedBy": "Resolta el {date} per {person}",
+    "resolutions": {
+      "hide": "Fes-ho privat",
+      "suspend": "Suspèn el compte",
+      "done": "Ja està arreglat",
+      "dismiss": "Descarta"
+    },
+    "confirmTitle": {
+      "hide": "Vols fer-ho privat?",
+      "suspend": "Vols suspendre aquest compte?"
+    },
+    "consequences": {
+      "hide": "Només el veurà qui l'ha publicat, que pot tornar-lo a fer públic.",
+      "suspend": "Qui l'ha publicat no podrà fer servir Penjador i no es veurà res seu fins que el restauris."
+    },
+    "resolved": "Denúncia resolta"
+  },
+  "log": {
+    "title": "Registre de canvis",
+    "description": "Tots els canvis fets des de l'administració.",
+    "what": "Canvi",
+    "who": "Qui",
+    "when": "Quan",
+    "commandLine": "Línia d'ordres",
+    "emptyTitle": "Encara no hi ha canvis",
+    "emptyDescription": "Aquí sortirà el que canviïn els admins.",
+    "actions": {
+      "kit_update": "Samarreta editada",
+      "kit_approve": "Samarreta aprovada",
+      "kit_merge": "Samarretes fusionades",
+      "club_create": "Equip afegit",
+      "club_update": "Equip editat",
+      "period_create": "Període afegit",
+      "period_update": "Període editat",
+      "period_delete": "Període eliminat",
+      "user_suspend": "Compte suspès",
+      "user_restore": "Compte restaurat",
+      "user_role": "Rol canviat",
+      "invite_create": "Invitació creada",
+      "invite_revoke": "Invitació anul·lada",
+      "report_resolve": "Denúncia resolta"
+    },
+    "roles": {
+      "member": "membre",
+      "admin": "admin"
+    },
+    "resolutions": {
+      "hide": "s'ha fet privat",
+      "suspend": "compte suspès",
+      "done": "arreglat",
+      "dismiss": "descartada"
+    }
+  }
+}

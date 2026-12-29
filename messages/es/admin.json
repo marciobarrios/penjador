@@ -1,1 +1,394 @@
-{}
+{
+  "nav": {
+    "title": "Administración",
+    "overview": "Resumen",
+    "reports": "Denuncias",
+    "catalogue": "Camisetas",
+    "clubs": "Clubes",
+    "people": "Personas",
+    "invites": "Invitaciones",
+    "scans": "Lecturas",
+    "log": "Registro de cambios",
+    "back": "Volver a Penjador",
+    "groups": {
+      "today": "Hoy",
+      "catalogue": "Catálogo",
+      "community": "Comunidad",
+      "system": "Sistema"
+    }
+  },
+  "pager": {
+    "label": "Páginas",
+    "total": "{count, plural, one {# resultado} other {# resultados}}",
+    "beyond": "Esta página está vacía",
+    "page": "{page} de {pages}",
+    "previous": "Anterior",
+    "next": "Siguiente"
+  },
+  "photo": {
+    "none": "Sin foto",
+    "private": "Foto privada"
+  },
+  "overview": {
+    "title": "Resumen",
+    "description": "Cómo va Penjador.",
+    "people": "Personas",
+    "shirts": "Camisetas",
+    "pending": "Pendientes de revisar",
+    "reports": "Denuncias abiertas",
+    "scans": "Lecturas este mes",
+    "ofLimit": "{count} / {limit}",
+    "cost": "Coste de IA este mes",
+    "costHint": "En dólares",
+    "clubKept": "Club acertado",
+    "seasonKept": "Temporada acertada",
+    "noneSaved": "Aún no hay lecturas guardadas",
+    "keptOf": "{kept} de {of} guardadas sin cambios",
+    "lastDays": "Los últimos 30 días",
+    "series": {
+      "scans": "Lecturas",
+      "shirts": "Camisetas nuevas",
+      "people": "Personas nuevas"
+    }
+  },
+  "kits": {
+    "title": "Camisetas del catálogo",
+    "description": "Lo que añade la gente espera aquí hasta que lo apruebes.",
+    "search": "Busca por equipo o año",
+    "statusLabel": "Estado",
+    "allStatuses": "Todos los estados",
+    "status": {
+      "pending": "Pendiente",
+      "approved": "Aprobada",
+      "merged": "Fusionada"
+    },
+    "kind": "Tipo",
+    "allKinds": "Todos los tipos",
+    "emptyTitle": "Aquí no hay nada",
+    "emptyDescription": "Ninguna camiseta coincide con estos filtros.",
+    "shirt": "Camiseta",
+    "maker": "Marca",
+    "sponsor": "Patrocinador",
+    "shirts": "Colgadas",
+    "shirtCount": "{count, plural, one {# camiseta} other {# camisetas}}",
+    "alike": "{count, plural, one {# parecida} other {# parecidas}}",
+    "approveSelected": "{count, plural, =0 {Aprobar selección} one {Aprobar #} other {Aprobar #}}",
+    "approvedToast": "Aprobadas",
+    "selectHint": "Marca las pendientes que ya has revisado.",
+    "selectAll": "Seleccionar todas las pendientes",
+    "select": "Seleccionar {name}"
+  },
+  "kit": {
+    "openClub": "Editar el club",
+    "mergedInto": "Esta entrada se fusionó con <link>otra</link>. Solo se conserva para apuntar a ella.",
+    "shirts": "{count, plural, =0 {Nadie la tiene} one {# camiseta la usa} other {# camisetas la usan}}",
+    "openShirt": "Ver la camiseta",
+    "privateShirt": "Camiseta privada",
+    "created": "Añadida el {date} por {person}",
+    "catalogue": "el catálogo",
+    "openReference": "Abrir la referencia",
+    "duplicates": "Posibles duplicados",
+    "noDuplicates": "Ninguna otra entrada de este club se le parece.",
+    "mergeThat": "Traerla aquí",
+    "mergeThis": "Fusionar esta con ella",
+    "mergeTarget": "Fusionar con otra entrada…",
+    "merge": "Fusionar",
+    "mergeTitle": "¿Fusionar estas entradas?",
+    "mergeDescription": "{source} desaparece del catálogo y se queda {target}. {count, plural, =0 {No se mueve ninguna camiseta.} one {# camiseta pasa a ella.} other {# camisetas pasan a ella.}} No se puede deshacer.",
+    "merged": "Fusionadas",
+    "approve": "Aprobar",
+    "approved": "Aprobada",
+    "club": "Equipo",
+    "season": "Año de inicio de la temporada",
+    "span": "Temporada",
+    "kind": "Tipo",
+    "pattern": "Diseño",
+    "maker": "Marca",
+    "sponsor": "Patrocinador",
+    "colors": "Colores",
+    "referenceUrl": "Enlace de referencia",
+    "referenceHint": "Una página donde se vea esta camiseta.",
+    "saved": "Guardada"
+  },
+  "clubs": {
+    "title": "Clubes",
+    "description": "Los equipos, sus otros nombres y quién los ha vestido y patrocinado.",
+    "search": "Busca un equipo",
+    "new": "Añadir equipo",
+    "created": "Equipo añadido",
+    "create": "Añadir",
+    "emptyTitle": "No se ha encontrado ningún equipo",
+    "emptyDescription": "Prueba a escribirlo de otra forma o añádelo.",
+    "name": "Nombre",
+    "country": "País",
+    "countryHint": "Dos letras, o gb-eng, gb-sct, gb-wls, gb-nir.",
+    "kits": "Camisetas",
+    "periods": "Periodos",
+    "kind": "Tipo",
+    "kinds": {
+      "club": "Club",
+      "national": "Selección"
+    },
+    "aliases": "Otros nombres",
+    "aliasesHint": "Uno por línea. El buscador los encuentra.",
+    "colors": "Colores",
+    "saved": "Guardado",
+    "kitCount": "{count, plural, =0 {Ninguna camiseta en el catálogo} one {# camiseta en el catálogo} other {# camisetas en el catálogo}}",
+    "openKits": "Ver sus camisetas"
+  },
+  "periods": {
+    "title": "Marcas y patrocinadores",
+    "add": "Añadir periodo",
+    "edit": "Editar periodo",
+    "kind": "Tipo",
+    "kinds": {
+      "maker": "Marca",
+      "sponsor": "Patrocinador"
+    },
+    "value": "Nombre",
+    "startYear": "Primera temporada",
+    "endYear": "Última temporada",
+    "years": "Temporadas",
+    "source": "Enlace a la fuente",
+    "saved": "Guardado",
+    "empty": "Todavía no hay. Con estos periodos se comprueba cada foto.",
+    "actions": "Acciones",
+    "deleteTitle": "¿Eliminar {value}?",
+    "deleteDescription": "Las fotos ya no se comprobarán con este periodo.",
+    "deleted": "Eliminado"
+  },
+  "people": {
+    "title": "Personas",
+    "description": "Todo el mundo que tiene cuenta.",
+    "search": "Nombre, usuario o correo entero",
+    "filter": "Mostrar",
+    "filters": {
+      "all": "Todo el mundo",
+      "admins": "Administradores",
+      "suspended": "Suspendidos"
+    },
+    "emptyTitle": "No se ha encontrado a nadie",
+    "emptyDescription": "Prueba otra búsqueda.",
+    "person": "Persona",
+    "shirts": "Camisetas",
+    "joined": "Alta",
+    "admin": "Admin",
+    "suspended": "Cuenta suspendida"
+  },
+  "person": {
+    "admin": "Admin",
+    "suspendedSince": "Cuenta suspendida el {date}",
+    "openProfile": "Ver el perfil",
+    "yourself": "Eres tú. Tu rol o una suspensión los tiene que cambiar otro admin.",
+    "email": "Correo",
+    "joined": "Alta",
+    "invite": "Invitación usada",
+    "profile": "Perfil",
+    "cost": "Coste de IA",
+    "numbers": {
+      "owned": "Tiene",
+      "wishlist": "Quiere",
+      "privateShirts": "Camisetas privadas",
+      "lists": "Listas",
+      "followers": "Seguidores",
+      "following": "Siguiendo",
+      "scans": "Lecturas",
+      "openReports": "Denuncias abiertas"
+    },
+    "role": {
+      "admin": {
+        "button": "Hacer admin",
+        "confirm": "Hacer admin",
+        "title": "¿Hacer admin a @{name}?",
+        "description": "Podrá cambiar el catálogo, invitar a gente y suspender cuentas."
+      },
+      "member": {
+        "button": "Quitar admin",
+        "confirm": "Quitar admin",
+        "title": "¿Quitar el admin a @{name}?",
+        "description": "Conserva la cuenta y las camisetas."
+      }
+    },
+    "roleChanged": "Rol cambiado",
+    "suspend": "Suspender",
+    "suspendTitle": "¿Suspender a @{name}?",
+    "suspendDescription": "No podrá usar Penjador y no se verá nada suyo hasta que le restaures.",
+    "suspended": "Cuenta suspendida",
+    "restore": "Restaurar la cuenta",
+    "restored": "Cuenta restaurada"
+  },
+  "invites": {
+    "title": "Invitaciones",
+    "description": "Sin invitación no entra nadie.",
+    "new": "Nueva invitación",
+    "newDescription": "Tendrás un enlace para enviar como quieras.",
+    "ready": "Invitación lista",
+    "readyDescription": "Envía el enlace o di el código en voz alta.",
+    "note": "Nota, solo para admins",
+    "maxUses": "Veces que se puede usar",
+    "expiry": "Caduca",
+    "expiryOptions": {
+      "7": "En 7 días",
+      "1": "Mañana",
+      "30": "En 30 días",
+      "never": "Nunca"
+    },
+    "role": "Entra como",
+    "roles": {
+      "member": "Miembro",
+      "admin": "Admin"
+    },
+    "link": "Enlace de invitación",
+    "copy": "Copiar enlace",
+    "copied": "Copiado",
+    "copyFailed": "Cópialo a mano: {url}",
+    "revoke": "Anular",
+    "revokeTitle": "¿Anular {code}?",
+    "revokeDescription": "El enlace dejará de funcionar. Las cuentas ya creadas se quedan.",
+    "revoked": "Invitación anulada",
+    "create": "Crear invitación",
+    "emptyTitle": "Todavía no hay invitaciones",
+    "emptyDescription": "Crea la primera y envíasela a alguien que coleccione camisetas.",
+    "states": {
+      "open": "Activa",
+      "used": "Gastada",
+      "expired": "Caducada",
+      "revoked": "Anulada"
+    },
+    "uses": "Usada {uses} de {max}",
+    "noExpiry": "No caduca",
+    "expires": "Caduca el {date}",
+    "createdOn": "Creada el {date} por {person}",
+    "commandLine": "la línea de comandos",
+    "usedBy": "La ha usado"
+  },
+  "scans": {
+    "title": "Lecturas",
+    "description": "Cada foto que ha leído la IA y qué ha hecho la persona.",
+    "filter": "Resultado",
+    "filters": {
+      "all": "Todos los resultados",
+      "done": "Leídas",
+      "corrected": "Corregidas por la persona",
+      "unsaved": "Leídas sin guardar",
+      "failed": "Fallidas",
+      "refunded": "Sin coste",
+      "running": "En curso"
+    },
+    "emptyTitle": "No hay lecturas",
+    "emptyDescription": "Nada coincide con este filtro.",
+    "status": {
+      "running": "En curso",
+      "done": "Leída",
+      "failed": "Fallida",
+      "refunded": "Sin coste"
+    },
+    "unknownTeam": "Equipo desconocido",
+    "deletedPerson": "Cuenta eliminada",
+    "read": "La IA leyó:",
+    "notAShirt": "no es una camiseta de fútbol",
+    "check": "Comprobación:",
+    "parts": {
+      "club": "Equipo",
+      "maker": "Marca",
+      "sponsor": "Patrocinador",
+      "season": "Temporada"
+    },
+    "verdicts": {
+      "confirmed": "cuadra",
+      "conflict": "no cuadra",
+      "unknown": "sin datos"
+    },
+    "person": "Guardado:",
+    "notSaved": "no se guardó",
+    "kept": "igual",
+    "changed": "cambiado",
+    "privateShirt": "Camiseta privada"
+  },
+  "reports": {
+    "title": "Denuncias",
+    "description": "Lo que la gente nos dice que no está bien.",
+    "filter": "Estado",
+    "open": "Abiertas",
+    "resolvedFilter": "Resueltas",
+    "empty": {
+      "open": {
+        "title": "No hay nada que revisar",
+        "description": "No hay ninguna denuncia pendiente."
+      },
+      "resolved": {
+        "title": "No hay denuncias resueltas",
+        "description": "Aquí saldrán las que resuelvas."
+      }
+    },
+    "gone": "Ya no existe",
+    "private": "Contenido privado",
+    "reasons": {
+      "wrong_data": "Datos erróneos",
+      "offensive": "Ofensivo",
+      "not_theirs": "No es suyo",
+      "other": "Otros"
+    },
+    "targets": {
+      "shirt": "Camiseta",
+      "profile": "Perfil",
+      "list": "Lista",
+      "kit": "Catálogo"
+    },
+    "deletedPerson": "Cuenta eliminada",
+    "by": "Denunciado por {person}",
+    "owner": "De {person}",
+    "resolvedBy": "Resuelta el {date} por {person}",
+    "resolutions": {
+      "hide": "Hacer privado",
+      "suspend": "Suspender la cuenta",
+      "done": "Ya está arreglado",
+      "dismiss": "Descartar"
+    },
+    "confirmTitle": {
+      "hide": "¿Hacerlo privado?",
+      "suspend": "¿Suspender esta cuenta?"
+    },
+    "consequences": {
+      "hide": "Solo lo verá quien lo publicó, que puede volver a hacerlo público.",
+      "suspend": "Quien lo publicó no podrá usar Penjador y no se verá nada suyo hasta que le restaures."
+    },
+    "resolved": "Denuncia resuelta"
+  },
+  "log": {
+    "title": "Registro de cambios",
+    "description": "Todos los cambios hechos desde la administración.",
+    "what": "Cambio",
+    "who": "Quién",
+    "when": "Cuándo",
+    "commandLine": "Línea de comandos",
+    "emptyTitle": "Todavía no hay cambios",
+    "emptyDescription": "Aquí saldrá lo que cambien los admins.",
+    "actions": {
+      "kit_update": "Camiseta editada",
+      "kit_approve": "Camiseta aprobada",
+      "kit_merge": "Camisetas fusionadas",
+      "club_create": "Equipo añadido",
+      "club_update": "Equipo editado",
+      "period_create": "Periodo añadido",
+      "period_update": "Periodo editado",
+      "period_delete": "Periodo eliminado",
+      "user_suspend": "Cuenta suspendida",
+      "user_restore": "Cuenta restaurada",
+      "user_role": "Rol cambiado",
+      "invite_create": "Invitación creada",
+      "invite_revoke": "Invitación anulada",
+      "report_resolve": "Denuncia resuelta"
+    },
+    "roles": {
+      "member": "miembro",
+      "admin": "admin"
+    },
+    "resolutions": {
+      "hide": "se ha hecho privado",
+      "suspend": "cuenta suspendida",
+      "done": "arreglado",
+      "dismiss": "descartada"
+    }
+  }
+}
