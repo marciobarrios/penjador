@@ -17,7 +17,7 @@ export async function GET(_request: Request, { params }: RouteContext<"/api/phot
   }
   if (!photo.is_public) {
     const viewer = await getViewer();
-    if (viewer === null || (viewer.id !== photo.owner_id && !viewer.isAdmin)) {
+    if (viewer === null || viewer.id !== photo.owner_id) {
       return notFound();
     }
   }
