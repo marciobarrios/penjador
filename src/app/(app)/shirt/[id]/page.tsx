@@ -5,12 +5,17 @@ import { notFound } from "next/navigation";
 import { getFormatter, getTranslations } from "next-intl/server";
 import type { ReactNode } from "react";
 import { z } from "zod";
+import { AddToList } from "@/components/lists/add-to-list";
 import { NeckLabel } from "@/components/shirt/neck-label";
+import { LikeButton } from "@/components/social/like-button";
+import { ReportDialog } from "@/components/social/report-dialog";
+import { ShareButton } from "@/components/social/share-button";
 import { Hanger } from "@/components/shirt/hanger";
 import { ShirtImage } from "@/components/shirt/shirt-image";
 import { Button } from "@/components/ui/button";
 import { seasonLabel } from "@/lib/domain";
 import { kitSearchUrl, photoUrl } from "@/lib/shirt";
+import { listChoices } from "@/server/lists";
 import { getViewer } from "@/server/session";
 import { getShirt } from "@/server/shirts";
 
@@ -27,12 +32,22 @@ async function load(params: Promise<{ id: string }>) {
 
 export async function generateMetadata({ params }: PageProps<"/shirt/[id]">): Promise<Metadata> {
   const { shirt } = await load(params);
-  return { title: `${shirt.club.name} ${seasonLabel(shirt.kit.seasonStart, shirt.kit.seasonEnd)}` };
+  const common = await getTranslations("common.kind");
+  const title = `${shirt.club.name} ${seasonLabel(shirt.kit.seasonStart, shirt.kit.seasonEnd)}`;
+  const description = [common(shirt.kit.kind), shirt.kit.maker, shirt.kit.sponsor, `@${shirt.owner.username}`]
+    .filter(Boolean)
+    .join(" · ");
+  return { title, description, openGraph: { title, description } };
 }
 
 export default async function ShirtPage({ params }: PageProps<"/shirt/[id]">) {
   const { shirt, viewer } = await load(params);
-  const [t, common, format] = await Promise.all([getTranslations("shirt"), getTranslations("common"), getFormatter()]);
+  const [t, common, format, lists] = await Promise.all([
+    getTranslations("shirt"),
+    getTranslations("common"),
+    getFormatter(),
+    viewer === null ? [] : listChoices(viewer.id, shirt.id),
+  ]);
   const { kit, club, purchase } = shirt;
   const season = seasonLabel(kit.seasonStart, kit.seasonEnd);
   const isOwn = viewer?.id === shirt.ownerId;
@@ -104,6 +119,18 @@ export default async function ShirtPage({ params }: PageProps<"/shirt/[id]">) {
             <Facts facts={owned.filter(isKnown)} />
           </section>
         )}
+        {shirt.kitStatus === "pending" && <p className="text-muted-foreground text-sm">{t("detail.pending")}</p>}
+        <div className="flex flex-wrap items-center gap-2">
+          <LikeButton
+            isLiked={shirt.likedByViewer}
+            likes={shirt.likes}
+            shirtId={shirt.id}
+            size="default"
+            variant="outline"
+          />
+          <AddToList lists={lists} shirtId={shirt.id} />
+          <ShareButton path={`/shirt/${shirt.id}`} title={`${club.name} ${season}`} />
+        </div>
         <div className="flex flex-wrap gap-2">
           {isOwn && (
             <Button render={<Link href={`/shirt/${shirt.id}/edit`} />}>
@@ -128,6 +155,11 @@ export default async function ShirtPage({ params }: PageProps<"/shirt/[id]">) {
             variant="outline"
           />
         </div>
+        {!isOwn && (
+          <div>
+            <ReportDialog id={shirt.id} path={`/shirt/${shirt.id}`} type="shirt" />
+          </div>
+        )}
         {shirt.photos.length > 1 && (
           <section className="flex flex-col gap-3">
             <h2 className="font-bold text-2xl">{t("detail.photos")}</h2>

@@ -17,6 +17,7 @@ import { scanPhoto } from "@/lib/api";
 import type { ErrorCode } from "@/lib/result";
 import { photoUrl } from "@/lib/shirt";
 import { emptyShirt, fromSuggestion } from "@/lib/shirt-form";
+import type { ShirtValues } from "@/lib/shirt-form";
 import type { Suggestion } from "@/server/identify";
 
 type Step =
@@ -25,11 +26,12 @@ type Step =
   | { name: "reading" }
   | { name: "form"; scan: { id: string; suggestion: Suggestion } | null };
 
-export function AddShirt() {
+export function AddShirt({ prefill }: { prefill?: ShirtValues }) {
   const t = useTranslations("shirt.add");
   const errors = useTranslations("common.errors");
   const router = useRouter();
-  const [step, setStep] = useState<Step>({ name: "start" });
+  // Starting from a catalogue entry there is nothing to read: the form opens filled in.
+  const [step, setStep] = useState<Step>(prefill === undefined ? { name: "start" } : { name: "form", scan: null });
   const { run, pending } = useAction();
   const photos = usePhotos([]);
   const showError = (error: ErrorCode) => toastManager.add({ type: "error", title: errors(error) });
@@ -108,7 +110,7 @@ export function AddShirt() {
               </p>
             )}
             <ShirtForm
-              initial={scan === null ? emptyShirt : fromSuggestion(scan.suggestion)}
+              initial={scan === null ? (prefill ?? emptyShirt) : fromSuggestion(scan.suggestion)}
               onSubmit={(input) =>
                 run(() => addShirt(input, scan?.id ?? null), {
                   success: t("added"),

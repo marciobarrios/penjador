@@ -24,7 +24,10 @@ const nextConfig: NextConfig = {
     },
   },
   async rewrites() {
-    return [{ source: "/@:username", destination: "/u/:username" }];
+    return [
+      { source: "/@:username", destination: "/u/:username" },
+      { source: "/@:username/:page(followers|following)", destination: "/u/:username/:page" },
+    ];
   },
   async headers() {
     return [
