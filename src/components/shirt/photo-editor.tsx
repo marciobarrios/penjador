@@ -9,21 +9,14 @@ import { Label } from "@/components/ui/label";
 import { Spinner } from "@/components/ui/spinner";
 import { Switch } from "@/components/ui/switch";
 import { toastManager } from "@/components/ui/toast";
-import { uploadPhoto } from "@/lib/api";
 import { PHOTO_KINDS } from "@/lib/domain";
 import type { PhotoKind } from "@/lib/domain";
 import { photoUrl } from "@/lib/shirt";
-import type { FormPhoto } from "@/lib/shirt-form";
+import type { Photos } from "./use-photos";
 
 const MAX = 8;
 
-export function PhotoEditor({
-  photos,
-  onChange,
-}: {
-  photos: ReadonlyArray<FormPhoto>;
-  onChange: (update: (photos: Array<FormPhoto>) => Array<FormPhoto>) => void;
-}) {
+export function PhotoEditor({ photos, change, upload }: Photos) {
   const t = useTranslations("shirt");
   const errors = useTranslations("common.errors");
   const [kind, setKind] = useState<PhotoKind>(photos.length === 0 ? "front" : "back");
@@ -31,14 +24,11 @@ export function PhotoEditor({
 
   async function add(file: File) {
     setIsUploading(true);
-    const result = await uploadPhoto(file, kind);
+    const result = await upload(file, kind);
     setIsUploading(false);
     if (!result.ok) {
       toastManager.add({ type: "error", title: errors(result.error) });
-      return;
     }
-    const { id, cutout } = result.data;
-    onChange((current) => [...current, { id, kind, cutout, useCutout: cutout !== null }]);
   }
 
   return (
@@ -56,7 +46,7 @@ export function PhotoEditor({
               <Button
                 aria-label={t("form.removePhoto")}
                 className="absolute top-1.5 right-1.5"
-                onClick={() => onChange((current) => current.filter(({ id }) => id !== photo.id))}
+                onClick={() => change((current) => current.filter(({ id }) => id !== photo.id))}
                 size="icon-xs"
                 variant="outline"
               >
@@ -64,12 +54,18 @@ export function PhotoEditor({
               </Button>
             </span>
             <span className="text-sm">{t(`photo.kind.${photo.kind}`)}</span>
+            {photo.isCutting === true && (
+              <span className="flex items-center gap-2 text-muted-foreground text-sm" role="status">
+                <Spinner />
+                {t("add.cutting")}
+              </span>
+            )}
             {photo.cutout !== null && (
               <Label className="font-normal">
                 <Switch
                   checked={photo.useCutout}
                   onCheckedChange={(useCutout) =>
-                    onChange((current) =>
+                    change((current) =>
                       current.map((other) => (other.id === photo.id ? { ...other, useCutout } : other)),
                     )
                   }

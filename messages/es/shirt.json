@@ -38,6 +38,7 @@
     }
   },
   "add": {
+    "uploading": "Subiendo la foto…",
     "title": "Añade una camiseta",
     "drop": "Haz o elige una foto",
     "dropHint": "Estira la camiseta o cuélgala, de frente y con buena luz. Si el fondo es de otro color, el recorte sale mejor.",

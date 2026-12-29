@@ -4,14 +4,10 @@ import sharp from "sharp";
 import type { PhotoKind } from "@/lib/domain";
 import { cutOut } from "./cutout";
 import { query, queryOne } from "./db";
-import { deletePhotos, putPhoto } from "./storage";
+import { deletePhotos, getPhoto, putPhoto } from "./storage";
 
-export type StoredPhoto = {
-  id: string;
-  width: number;
-  height: number;
-  cutout: { width: number; height: number } | null;
-};
+export type Size = { width: number; height: number };
+export type StoredPhoto = Size & { id: string };
 
 const FULL = 1600;
 const CUTOUT = 1200;
@@ -28,41 +24,48 @@ export async function storePhoto(ownerId: string, bytes: Uint8Array, kind: Photo
     .flatten({ background: "#ffffff" })
     .webp({ quality: 82 })
     .toBuffer({ resolveWithObject: true });
-  const cutout = kind === "front" || kind === "back" ? await tryCutOut(full.data) : null;
 
   const id = crypto.randomUUID();
-  await Promise.all([
-    putPhoto(ownerId, id, "full", full.data),
-    putPhoto(ownerId, id, "card", await card(full.data)),
-    ...(cutout === null
-      ? []
-      : [
-          putPhoto(ownerId, id, "cutout", cutout.image),
-          putPhoto(ownerId, id, "cutout-card", await card(cutout.image)),
-        ]),
-  ]);
-  await query(
-    `insert into photos (id, owner_id, kind, width, height, cutout_width, cutout_height, use_cutout)
-     values ($1, $2, $3, $4, $5, $6, $7, $8)`,
-    [id, ownerId, kind, full.info.width, full.info.height, cutout?.width, cutout?.height, cutout !== null],
-  );
-  return {
+  await Promise.all([putPhoto(ownerId, id, "full", full.data), putPhoto(ownerId, id, "card", await card(full.data))]);
+  await query("insert into photos (id, owner_id, kind, width, height) values ($1, $2, $3, $4, $5)", [
     id,
-    width: full.info.width,
-    height: full.info.height,
-    cutout: cutout === null ? null : { width: cutout.width, height: cutout.height },
-  };
+    ownerId,
+    kind,
+    full.info.width,
+    full.info.height,
+  ]);
+  return { id, width: full.info.width, height: full.info.height };
 }
 
-/** A shirt without a cutout is still worth saving. */
-async function tryCutOut(full: Buffer) {
-  try {
-    const smaller = await sharp(full).resize(CUTOUT, CUTOUT, { fit: "inside", withoutEnlargement: true }).toBuffer();
-    return await cutOut(smaller);
-  } catch (error) {
-    console.error("Cutout failed", error);
+/**
+ * Cuts the shirt out of a photo stored a moment ago. It takes seconds, so it is apart from the upload, and the shirt
+ * may already be saved when it ends: then the cutout replaces the photo there. Null when it does not come out well.
+ */
+export async function addCutout(ownerId: string, id: string): Promise<Size | null> {
+  const stored = await getPhoto(ownerId, id, "full");
+  if (stored === null) {
     return null;
   }
+  const smaller = await sharp(await stored.arrayBuffer())
+    .resize(CUTOUT, CUTOUT, { fit: "inside", withoutEnlargement: true })
+    .toBuffer();
+  const cutout = await cutOut(smaller);
+  if (cutout === null) {
+    return null;
+  }
+  const { image, width, height } = cutout;
+  await Promise.all([putPhoto(ownerId, id, "cutout", image), putPhoto(ownerId, id, "cutout-card", await card(image))]);
+  const updated = await queryOne(
+    `update photos set cutout_width = $3, cutout_height = $4, use_cutout = true where id = $1 and owner_id = $2
+     returning id`,
+    [id, ownerId, width, height],
+  );
+  if (updated === null) {
+    // Deleted in the meantime.
+    await deletePhotos([{ ownerId, id }]);
+    return null;
+  }
+  return { width, height };
 }
 
 /** Deletes photos that were uploaded but never saved with a shirt. */

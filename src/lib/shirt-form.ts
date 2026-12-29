@@ -3,7 +3,10 @@ import type { Club } from "@/server/clubs";
 import type { Suggestion } from "@/server/identify";
 import type { ShirtDetail, ShirtPhoto } from "./shirt";
 
-export type FormPhoto = Pick<ShirtPhoto, "id" | "kind" | "cutout" | "useCutout">;
+export type FormPhoto = Pick<ShirtPhoto, "id" | "kind" | "cutout" | "useCutout"> & {
+  /** The server is still working on the cutout. */
+  isCutting?: boolean;
+};
 
 /** The shirt as it is edited: numbers that can be half typed are text. */
 export type ShirtValues = Omit<
@@ -24,7 +27,6 @@ export type ShirtValues = Omit<
   season: string;
   isSingleYear: boolean;
   price: string;
-  photos: Array<FormPhoto>;
   maker: string;
   sponsor: string;
   player: string;
@@ -54,13 +56,11 @@ export const emptyShirt: ShirtValues = {
   notes: "",
   price: "",
   boughtOn: null,
-  photos: [],
 };
 
-export function fromSuggestion(suggestion: Suggestion, photos: Array<FormPhoto>): ShirtValues {
+export function fromSuggestion(suggestion: Suggestion): ShirtValues {
   return {
     ...emptyShirt,
-    photos,
     club: suggestion.club,
     season: suggestion.season === null ? "" : String(suggestion.season),
     isSingleYear: suggestion.club?.kind === "national",
@@ -98,7 +98,6 @@ export function fromShirt(shirt: ShirtDetail): ShirtValues {
     notes: shirt.notes,
     price: purchase === null || purchase.priceCents === null ? "" : String(purchase.priceCents / 100),
     boughtOn: purchase?.boughtOn ?? null,
-    photos: shirt.photos,
   };
 }
 
@@ -109,8 +108,8 @@ export function toCents(text: string): number | null {
 }
 
 /** What the server takes, or null when the team or the season are missing. */
-export function toInput(values: ShirtValues): ShirtInput | null {
-  const { club, season, isSingleYear, price, photos, ...rest } = values;
+export function toInput(values: ShirtValues, photos: ReadonlyArray<FormPhoto>): ShirtInput | null {
+  const { club, season, isSingleYear, price, ...rest } = values;
   if (club === null || !/^\d{4}$/.test(season)) {
     return null;
   }
@@ -121,6 +120,10 @@ export function toInput(values: ShirtValues): ShirtInput | null {
     seasonStart,
     seasonEnd: isSingleYear ? seasonStart : seasonStart + 1,
     priceCents: toCents(price),
-    photos: photos.map(({ id, useCutout }) => ({ id, useCutout })),
+    photos: photos.map(({ id, cutout, useCutout }) => ({
+      id,
+      // Not chosen yet: the server decides when the cutout is ready.
+      useCutout: cutout === null ? null : useCutout,
+    })),
   };
 }

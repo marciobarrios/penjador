@@ -15,12 +15,24 @@ it.each([
 
 it("needs a team and a whole year", () => {
   const club = { id: 7, slug: "x", name: "X", country: null, kind: "club" as const };
-  expect(toInput({ ...emptyShirt, season: "1998" })).toBeNull();
-  expect(toInput({ ...emptyShirt, club, season: "98" })).toBeNull();
-  expect(toInput({ ...emptyShirt, club, season: "1998" })).toMatchObject({
+  expect(toInput({ ...emptyShirt, season: "1998" }, [])).toBeNull();
+  expect(toInput({ ...emptyShirt, club, season: "98" }, [])).toBeNull();
+  expect(toInput({ ...emptyShirt, club, season: "1998" }, [])).toMatchObject({
     clubId: 7,
     seasonStart: 1998,
     seasonEnd: 1999,
   });
-  expect(toInput({ ...emptyShirt, club, season: "1998", isSingleYear: true })?.seasonEnd).toBe(1998);
+  expect(toInput({ ...emptyShirt, club, season: "1998", isSingleYear: true }, [])?.seasonEnd).toBe(1998);
+});
+
+it("leaves the cutout to the server while it is not ready", () => {
+  const club = { id: 7, slug: "x", name: "X", country: null, kind: "club" as const };
+  const input = toInput({ ...emptyShirt, club, season: "1998" }, [
+    { id: "a", kind: "front", cutout: null, useCutout: false, isCutting: true },
+    { id: "b", kind: "back", cutout: { width: 1, height: 1 }, useCutout: false },
+  ]);
+  expect(input?.photos).toEqual([
+    { id: "a", useCutout: null },
+    { id: "b", useCutout: false },
+  ]);
 });

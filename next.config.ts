@@ -8,12 +8,12 @@ const nextConfig: NextConfig = {
   typedRoutes: false,
   poweredByHeader: false,
   serverExternalPackages: ["onnxruntime-node", "sharp"],
-  // The upload route loads the background models from disk, and only runs on Linux.
+  // The cutout route loads the background models from disk, and only runs on Linux.
   outputFileTracingIncludes: {
-    "/api/photos": ["./models/*.onnx", "./node_modules/onnxruntime-node/bin/napi-v6/linux/x64/**"],
+    "/api/cutout": ["./models/*.onnx", "./node_modules/onnxruntime-node/bin/napi-v6/linux/x64/**"],
   },
   outputFileTracingExcludes: {
-    "/api/photos": [
+    "/api/cutout": [
       "./node_modules/onnxruntime-node/bin/napi-v6/{darwin,win32}/**",
       "./node_modules/onnxruntime-node/bin/napi-v6/linux/arm64/**",
     ],

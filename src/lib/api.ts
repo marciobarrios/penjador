@@ -1,4 +1,4 @@
-import type { StoredPhoto } from "@/server/photos";
+import type { Size, StoredPhoto } from "@/server/photos";
 import type { Suggestion } from "@/server/identify";
 import type { PhotoKind } from "./domain";
 import { fail } from "./result";
@@ -28,12 +28,10 @@ export async function uploadPhoto(file: File, kind: PhotoKind): Promise<Result<S
   );
 }
 
-export function scanPhoto(photoId: string): Promise<Result<{ scanId: string; suggestion: Suggestion }>> {
-  return answer(
-    fetch("/api/scan", {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({ photoId }),
-    }),
-  );
-}
+const post = (path: string, body: unknown) =>
+  fetch(path, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+
+export const cutPhoto = (photoId: string): Promise<Result<Size | null>> => answer(post("/api/cutout", { photoId }));
+
+export const scanPhoto = (photoId: string): Promise<Result<{ scanId: string; suggestion: Suggestion }>> =>
+  answer(post("/api/scan", { photoId }));

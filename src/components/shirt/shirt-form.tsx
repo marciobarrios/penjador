@@ -19,6 +19,7 @@ import { CONDITIONS, KIT_KINDS, PATTERNS, seasonLabel, SHIRT_STATES, VERSIONS, V
 import { toInput } from "@/lib/shirt-form";
 import type { ShirtValues } from "@/lib/shirt-form";
 import type { Suggestion } from "@/server/identify";
+import type { Photos } from "./use-photos";
 import { ClubPicker } from "./club-picker";
 import { ColorPicker } from "./color-picker";
 import { KitArt } from "./kit-art";
@@ -34,6 +35,7 @@ const hasDetails = ({ player, number, size, labelCode, notes, price, condition, 
 
 export function ShirtForm({
   initial,
+  photos,
   suggestion,
   submitLabel,
   pending,
@@ -41,6 +43,7 @@ export function ShirtForm({
   children,
 }: {
   initial: ShirtValues;
+  photos: Photos;
   /** What the AI read, to show next to each field how far to trust it. */
   suggestion?: Suggestion;
   submitLabel: string;
@@ -75,7 +78,7 @@ export function ShirtForm({
       className="flex w-full flex-col gap-5"
       onSubmit={(event) => {
         event.preventDefault();
-        const input = toInput(values);
+        const input = toInput(values, photos.photos);
         if (input === null) {
           toastManager.add({ type: "error", title: common("errors.invalid") });
           return;
@@ -302,10 +305,7 @@ export function ShirtForm({
 
       <div className="flex flex-col gap-2">
         <Label>{t("form.photos")}</Label>
-        <PhotoEditor
-          onChange={(update) => setValues((current) => ({ ...current, photos: update(current.photos) }))}
-          photos={values.photos}
-        />
+        <PhotoEditor {...photos} />
       </div>
 
       <div className="flex flex-wrap items-center gap-3">

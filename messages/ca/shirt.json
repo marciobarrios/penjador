@@ -38,6 +38,7 @@
     }
   },
   "add": {
+    "uploading": "Pujant la foto…",
     "title": "Afegeix una samarreta",
     "drop": "Fes o tria una foto",
     "dropHint": "Estira la samarreta o penja-la, de cara i amb bona llum. Si el fons és d'un altre color, el retall surt millor.",

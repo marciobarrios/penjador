@@ -16,7 +16,11 @@ async function sessionFor(file: string): Promise<InferenceSession> {
   if (existing !== undefined) {
     return existing;
   }
-  const created = InferenceSession.create(path.join(process.cwd(), "models", file));
+  const created = InferenceSession.create(path.join(process.cwd(), "models", file), {
+    // Keeping memory for the next run is faster, but takes 2.6 GB instead of 0.9. A function has 2.
+    enableCpuMemArena: false,
+    enableMemPattern: false,
+  });
   sessions.set(file, created);
   // A failed load must not be remembered, or every later photo would fail too.
   created.catch(() => sessions.delete(file));
@@ -39,9 +43,12 @@ async function maskFrom(model: Model, { data, width, height }: Pixels): Promise<
     }
   }
   const session = await sessionFor(model.file);
-  const output = await session.run({ [session.inputNames[0]]: new Tensor("float32", input, [1, 3, size, size]) });
+  const [name] = session.outputNames;
+  const output = await session.run({ [session.inputNames[0]]: new Tensor("float32", input, [1, 3, size, size]) }, [
+    name,
+  ]);
   // oxlint-disable-next-line typescript/no-unsafe-type-assertion -- what both models return
-  const values = output[session.outputNames[0]].data as Float32Array;
+  const values = output[name].data as Float32Array;
   const grey = Buffer.alloc(area);
   for (let pixel = 0; pixel < area; pixel++) {
     grey[pixel] = Math.max(0, Math.min(255, 255 * (values[pixel] ?? 0)));
@@ -53,6 +60,15 @@ async function maskFrom(model: Model, { data, width, height }: Pixels): Promise<
     .toBuffer();
 }
 
+let last: Promise<unknown> = Promise.resolve();
+
+/** One photo at a time: one function can serve several people, and two photos at once would not fit in its memory. */
+function inTurn<T>(work: () => Promise<T>): Promise<T> {
+  const turn = last.then(work, work);
+  last = turn.catch(() => null);
+  return turn;
+}
+
 /** Below this share of the photo, or above this share of blurry edge, the models lost the shirt. */
 const MIN_SOLID = 0.15;
 const MAX_UNSURE = 0.45;
@@ -61,7 +77,10 @@ const MAX_UNSURE = 0.45;
 export async function cutOut(photo: Buffer): Promise<{ image: Buffer; width: number; height: number } | null> {
   const { data, info } = await sharp(photo).removeAlpha().raw().toBuffer({ resolveWithObject: true });
   const pixels = { data, width: info.width, height: info.height };
-  const masks = await Promise.all(MODELS.map((model) => maskFrom(model, pixels)));
+  const masks = await inTurn(async () => {
+    const [small, large] = MODELS;
+    return [await maskFrom(small, pixels), await maskFrom(large, pixels)];
+  });
   const area = info.width * info.height;
   const alpha = Buffer.alloc(area);
   let solid = 0;

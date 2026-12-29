@@ -45,7 +45,7 @@ const shirtSchema = z
     notes: z.string().trim().max(2000),
     priceCents: z.number().int().min(0).max(100_000_000).nullable(),
     boughtOn: z.iso.date().nullable(),
-    photos: z.array(z.object({ id: z.uuid(), useCutout: z.boolean() })).max(8),
+    photos: z.array(z.object({ id: z.uuid(), useCutout: z.boolean().nullable() })).max(8),
   })
   .refine(({ seasonStart, seasonEnd }) => seasonEnd === seasonStart || seasonEnd === seasonStart + 1);
 export type ShirtInput = z.input<typeof shirtSchema>;
@@ -70,7 +70,7 @@ const shirtValues = (kitId: number, shirt: ParsedShirt) => [
 /** Attaches the person's own photos to the shirt, and only those. */
 async function attachPhotos(db: Db, shirtId: string, ownerId: string, photos: ParsedShirt["photos"]): Promise<void> {
   await db.query(
-    `update photos ph set shirt_id = $1, use_cutout = chosen.use_cutout and ph.cutout_width is not null
+    `update photos ph set shirt_id = $1, use_cutout = coalesce(chosen.use_cutout, ph.use_cutout) and ph.cutout_width is not null
      from unnest($3::uuid[], $4::boolean[]) as chosen (id, use_cutout)
      where ph.id = chosen.id and ph.owner_id = $2 and (ph.shirt_id is null or ph.shirt_id = $1)`,
     [shirtId, ownerId, photos.map(({ id }) => id), photos.map(({ useCutout }) => useCutout)],

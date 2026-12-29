@@ -9,21 +9,21 @@ import { FileDrop } from "@/components/app/file-drop";
 import { useAction } from "@/components/app/use-action";
 import { Hanger } from "@/components/shirt/hanger";
 import { ShirtForm } from "@/components/shirt/shirt-form";
+import { usePhotos } from "@/components/shirt/use-photos";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { toastManager } from "@/components/ui/toast";
-import { scanPhoto, uploadPhoto } from "@/lib/api";
+import { scanPhoto } from "@/lib/api";
 import type { ErrorCode } from "@/lib/result";
 import { photoUrl } from "@/lib/shirt";
 import { emptyShirt, fromSuggestion } from "@/lib/shirt-form";
-import type { FormPhoto } from "@/lib/shirt-form";
 import type { Suggestion } from "@/server/identify";
 
 type Step =
   | { name: "start" }
-  | { name: "cutting" }
-  | { name: "reading"; photo: FormPhoto }
-  | { name: "form"; photo: FormPhoto | null; scan: { id: string; suggestion: Suggestion } | null };
+  | { name: "uploading" }
+  | { name: "reading" }
+  | { name: "form"; scan: { id: string; suggestion: Suggestion } | null };
 
 export function AddShirt() {
   const t = useTranslations("shirt.add");
@@ -31,30 +31,31 @@ export function AddShirt() {
   const router = useRouter();
   const [step, setStep] = useState<Step>({ name: "start" });
   const { run, pending } = useAction();
+  const photos = usePhotos([]);
   const showError = (error: ErrorCode) => toastManager.add({ type: "error", title: errors(error) });
 
   async function read(file: File) {
-    setStep({ name: "cutting" });
-    const uploaded = await uploadPhoto(file, "front");
+    photos.change(() => []);
+    setStep({ name: "uploading" });
+    const uploaded = await photos.upload(file, "front");
     if (!uploaded.ok) {
       showError(uploaded.error);
       setStep({ name: "start" });
       return;
     }
-    const { id, cutout } = uploaded.data;
-    const photo: FormPhoto = { id, kind: "front", cutout, useCutout: cutout !== null };
-    setStep({ name: "reading", photo });
-    const scanned = await scanPhoto(id);
+    setStep({ name: "reading" });
+    // Meanwhile the shirt is being cut out.
+    const scanned = await scanPhoto(uploaded.data.id);
     if (!scanned.ok) {
       showError(scanned.error);
-      setStep({ name: "form", photo, scan: null });
+      setStep({ name: "form", scan: null });
       return;
     }
     const { scanId, suggestion } = scanned.data;
     if (!suggestion.isShirt) {
       toastManager.add({ type: "warning", title: t("notShirt") });
     }
-    setStep({ name: "form", photo, scan: { id: scanId, suggestion } });
+    setStep({ name: "form", scan: { id: scanId, suggestion } });
   }
 
   if (step.name === "start") {
@@ -63,7 +64,7 @@ export function AddShirt() {
         <h1 className="font-extrabold text-5xl">{t("title")}</h1>
         <FileDrop accept="image/*" hint={t("dropHint")} label={t("drop")} onFile={(file) => void read(file)} />
         <div className="flex flex-wrap items-center gap-3">
-          <Button onClick={() => setStep({ name: "form", photo: null, scan: null })} variant="outline">
+          <Button onClick={() => setStep({ name: "form", scan: null })} variant="outline">
             {t("manual")}
           </Button>
           <p className="text-muted-foreground text-sm">{t("manualHint")}</p>
@@ -72,15 +73,14 @@ export function AddShirt() {
     );
   }
 
-  const photo = step.name === "cutting" ? null : step.photo;
+  const photo = photos.photos[0] ?? null;
   const scan = step.name === "form" ? step.scan : null;
-  const photos = photo === null ? [] : [photo];
   return (
     <div className="mx-auto grid w-full max-w-6xl gap-10 px-4 pt-4 sm:px-6 lg:grid-cols-2">
-      {(photo !== null || step.name === "cutting") && (
+      {(photo !== null || step.name === "uploading") && (
         <div className="relative flex flex-col items-center lg:sticky lg:top-6 lg:self-start">
           <div aria-hidden="true" className="rail-tube absolute inset-x-0 top-3" />
-          <div className="hang-in flex w-full flex-col items-center" key={photo?.id ?? "empty"}>
+          <div className="hang-in flex w-full flex-col items-center" key={`${photo?.id}-${photo?.useCutout}`}>
             <Hanger className="h-20" />
             <div className="rail-shirt -mt-6 flex w-full justify-center">
               {photo === null ? (
@@ -108,7 +108,7 @@ export function AddShirt() {
               </p>
             )}
             <ShirtForm
-              initial={scan === null ? { ...emptyShirt, photos } : fromSuggestion(scan.suggestion, photos)}
+              initial={scan === null ? emptyShirt : fromSuggestion(scan.suggestion)}
               onSubmit={(input) =>
                 run(() => addShirt(input, scan?.id ?? null), {
                   success: t("added"),
@@ -116,17 +116,24 @@ export function AddShirt() {
                 })
               }
               pending={pending}
+              photos={photos}
               submitLabel={t("submit")}
               suggestion={scan?.suggestion}
             >
-              <Button onClick={() => setStep({ name: "start" })} variant="ghost">
+              <Button
+                onClick={() => {
+                  photos.change(() => []);
+                  setStep({ name: "start" });
+                }}
+                variant="ghost"
+              >
                 {t("newPhoto")}
               </Button>
             </ShirtForm>
           </>
         ) : (
           <div className="flex flex-col gap-4" role="status">
-            <p className="text-lg">{step.name === "cutting" ? t("cutting") : t("reading")}</p>
+            <p className="text-lg">{step.name === "uploading" ? t("uploading") : t("reading")}</p>
             <Skeleton className="h-10 w-full" />
             <Skeleton className="h-10 w-2/3" />
             <Skeleton className="h-10 w-1/2" />

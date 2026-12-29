@@ -4,15 +4,12 @@ import { queryOne } from "@/server/db";
 import { failure, withViewer } from "@/server/http";
 import { deleteForgottenPhotos, storePhoto } from "@/server/photos";
 
-// Loading the two background models takes most of the first request.
-export const maxDuration = 60;
-
 /** Vercel stops bodies over 4.5 MB. The browser shrinks photos long before that. */
 const MAX_BYTES = 4 * 1024 * 1024;
 /** Photos that wait for a shirt. Enough for one shirt with every angle, not for using this as a hard disk. */
 const MAX_WAITING = 40;
 
-/** Receives the bytes of one photo and cuts the shirt out of it. */
+/** Receives the bytes of one photo. */
 export const POST = (request: Request) =>
   withViewer(async (viewer) => {
     if (!/^image\/(?:jpeg|png|webp)$/.test(request.headers.get("content-type") ?? "")) {

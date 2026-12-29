@@ -38,6 +38,7 @@
     }
   },
   "add": {
+    "uploading": "Uploading the photo…",
     "title": "Add a shirt",
     "drop": "Take or choose a photo",
     "dropHint": "Lay the shirt flat or hang it up, facing you and well lit. A background in another colour gives a cleaner cutout.",
