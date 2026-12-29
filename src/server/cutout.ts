@@ -2,6 +2,7 @@ import "server-only";
 import path from "node:path";
 import { InferenceSession, Tensor } from "onnxruntime-node";
 import sharp from "sharp";
+import { shirtShape, unclearOutline } from "@/lib/mask";
 
 const MODELS = [
   { file: "u2netp.onnx", size: 320, mean: [0.485, 0.456, 0.406], std: [0.229, 0.224, 0.225] },
@@ -69,38 +70,36 @@ function inTurn<T>(work: () => Promise<T>): Promise<T> {
   return turn;
 }
 
-/** Below this share of the photo, or above this share of blurry edge, the models lost the shirt. */
-const MIN_SOLID = 0.15;
-const MAX_UNSURE = 0.45;
+/** Below this share of the photo, or above this share of unclear outline, the models lost the shirt. */
+const MIN_AREA = 0.12;
+const MAX_UNCLEAR = 0.14;
 
 /** Cuts the shirt out of its background and crops to it. Null when the result would look broken. */
 export async function cutOut(photo: Buffer): Promise<{ image: Buffer; width: number; height: number } | null> {
   const { data, info } = await sharp(photo).removeAlpha().raw().toBuffer({ resolveWithObject: true });
-  const pixels = { data, width: info.width, height: info.height };
-  const masks = await inTurn(async () => {
-    const [small, large] = MODELS;
-    return [await maskFrom(small, pixels), await maskFrom(large, pixels)];
+  const { width, height } = info;
+  const [small, large] = await inTurn(async () => {
+    const pixels = { data, width, height };
+    return [await maskFrom(MODELS[0], pixels), await maskFrom(MODELS[1], pixels)] as const;
   });
-  const area = info.width * info.height;
-  const alpha = Buffer.alloc(area);
-  let solid = 0;
-  let unsure = 0;
-  for (let pixel = 0; pixel < area; pixel++) {
-    // Each model misses parts that the other one finds, so the brightest wins.
-    const found = Math.max(...masks.map((mask) => mask[pixel] ?? 0)) / 255;
-    const opacity = Math.max(0, Math.min(1, (found - 0.2) / 0.6));
-    alpha[pixel] = opacity * 255;
-    if (opacity > 0.9) {
-      solid++;
-    } else if (opacity > 0.1) {
-      unsure++;
-    }
-  }
-  if (solid / area < MIN_SOLID || unsure / (solid + unsure) > MAX_UNSURE) {
+  // Each model misses parts that the other one finds, so the brightest wins.
+  const mask = { data: small.map((value, pixel) => Math.max(value, large[pixel] ?? 0)), width, height };
+  const shape = shirtShape(mask);
+  const area = shape.data.reduce((sum, value) => sum + value, 0);
+  if (area / shape.data.length < MIN_AREA || unclearOutline(mask, shape) > MAX_UNCLEAR) {
     return null;
   }
-  const cut = await sharp(data, { raw: { width: info.width, height: info.height, channels: 3 } })
-    .joinChannel(alpha, { raw: { width: info.width, height: info.height, channels: 1 } })
+  const soft = await sharp(Buffer.from(shape.data.map((value) => value * 255)), {
+    raw: { width, height, channels: 1 },
+  })
+    .blur(1.6)
+    .toColourspace("b-w")
+    .raw()
+    .toBuffer();
+  // A little inside the outline, so that no background shows around the shirt.
+  const alpha = Buffer.from(soft.map((value) => Math.max(0, Math.min(255, (value - 140) * 2.6))));
+  const cut = await sharp(data, { raw: { width, height, channels: 3 } })
+    .joinChannel(alpha, { raw: { width, height, channels: 1 } })
     .png()
     .toBuffer();
   const trimmed = await sharp(cut)

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import { Hung } from "@/components/shirt/hanger";
-import { ART_RATIO, KitArt } from "@/components/shirt/kit-art";
+import { KitArt } from "@/components/shirt/kit-art";
 import { Button } from "@/components/ui/button";
 import type { Color, Pattern } from "@/lib/domain";
 
@@ -41,7 +41,7 @@ export async function Landing() {
           {samples.map(({ colors, pattern }, index) => (
             <div className="rail-item shrink-0" key={pattern}>
               <div className="hang-in" style={{ animationDelay: `${index * 70}ms` }}>
-                <Hung from="drawing" ratio={ART_RATIO}>
+                <Hung>
                   <KitArt className="drop-shadow-md" colors={colors} hanger pattern={pattern} />
                 </Hung>
               </div>

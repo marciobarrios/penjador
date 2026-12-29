@@ -61,14 +61,14 @@ export function Rail({ shirts, end }: { shirts: ReadonlyArray<ShirtCard>; end?: 
         className="rail relative flex overflow-x-auto overscroll-x-contain px-4 pb-6 outline-none focus-visible:ring-2 focus-visible:ring-ring sm:px-10"
         ref={rail}
       >
-        {shirts.map((shirt, index) => (
+        {shirts.map((shirt) => (
           <li className="rail-item shrink-0" key={shirt.id}>
             <div className="rail-turn">
               <Link
                 className="rail-swing group flex flex-col items-center rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 href={`/shirt/${shirt.id}`}
               >
-                <HungShirt eager={index < 6} shirt={shirt} />
+                <HungShirt shirt={shirt} />
                 <NeckLabel className="relative -mt-4" shirt={shirt} />
               </Link>
             </div>

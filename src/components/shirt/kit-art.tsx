@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { COLORS } from "@/lib/domain";
 import type { Color, Pattern } from "@/lib/domain";
 import { cn } from "@/lib/utils";
-import { SHOULDERS } from "./hanger";
+import { Shoulders } from "./hanger";
 
 const BODY = "M77 14C88 42 152 42 163 14l30 10 41 50-31 31-17-15 2 152c-44 9-92 9-136 0l2-152-17 15L6 74l41-50Z";
 const LEFT_SLEEVE = "M47 24 6 74l31 31 17-15 6-56Z";
@@ -12,9 +12,6 @@ const COLLAR = "M77 14C88 42 152 42 163 14l8 4c-14 37-88 37-102 0Z";
 /** What shows through the neck: the inside of the back, and its collar. */
 const INSIDE = "M77 14C92 8 148 8 163 14 152 42 88 42 77 14Z";
 const BACK_COLLAR = "M77 14C92 8 148 8 163 14c-14 7-72 7-86 0Z";
-
-/** Width divided by height. */
-export const ART_RATIO = 240 / 256;
 
 function range(count: number) {
   return Array.from({ length: count }, (_, index) => index);
@@ -114,8 +111,8 @@ export function KitDrawing({
       <path d={BACK_COLLAR} fill={trim} stroke="#000" strokeOpacity="0.18" />
       <path d={BACK_COLLAR} fill="#000" fillOpacity="0.14" />
       {hanger && (
-        <g className="fill-steel" transform="translate(52 2) scale(0.85)">
-          <path d={SHOULDERS} />
+        <g transform="translate(52 2) scale(0.85)">
+          <Shoulders />
         </g>
       )}
       <g clipPath={`url(#${clip})`}>

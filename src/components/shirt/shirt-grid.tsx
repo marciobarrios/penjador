@@ -25,10 +25,11 @@ export function ShirtGrid({
             className="group flex flex-col items-center rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-ring"
             href={`/shirt/${shirt.id}`}
           >
-            <span className="flex aspect-square w-full items-center justify-center p-2 transition-transform duration-300 group-hover:-translate-y-1">
-              <ShirtImage shirt={shirt} />
-            </span>
-            <NeckLabel className="relative -mt-3" shirt={shirt} />
+            <ShirtImage
+              className="aspect-4/5 w-full transition-transform duration-300 group-hover:-translate-y-1"
+              shirt={shirt}
+            />
+            <NeckLabel className="relative -mt-4" shirt={shirt} />
           </Link>
           <div
             className={cn(

@@ -26,7 +26,7 @@ function byFrequency(values: ReadonlyArray<string>): Array<string> {
   return [...counts].toSorted((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([value]) => value);
 }
 
-/** Someone's shirts, on the rail or in a grid, with filters once there is something to filter. */
+/** Someone's shirts, on the rail or in a grid, which opens first when there are photos to see, with filters once there is something to filter. */
 export function Collection({
   shirts,
   isOwn,
@@ -39,7 +39,7 @@ export function Collection({
 }) {
   const t = useTranslations("shirt.rail");
   const [state, setState] = useState<ShirtState>("owned");
-  const [view, setView] = useState<"rail" | "grid">("rail");
+  const [view, setView] = useState<"rail" | "grid">(shirts.some(({ photo }) => photo !== null) ? "grid" : "rail");
   const [filters, setFilters] = useState(noFilters);
 
   const inState = shirts.filter((shirt) => shirt.state === state);

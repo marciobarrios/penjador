@@ -4,10 +4,9 @@ import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import type { ReactNode } from "react";
-import { Hung } from "@/components/shirt/hanger";
 import { HungShirt } from "@/components/shirt/hung-shirt";
-import { ART_RATIO, KitArt } from "@/components/shirt/kit-art";
 import { ShirtGrid } from "@/components/shirt/shirt-grid";
+import { ShirtImage } from "@/components/shirt/shirt-image";
 import { PeopleList } from "@/components/social/people-list";
 import { ReportDialog } from "@/components/social/report-dialog";
 import { ShareButton } from "@/components/social/share-button";
@@ -81,22 +80,16 @@ export default async function KitPage({ params }: PageProps<"/kits/[slug]">) {
     <div className="mx-auto flex w-full max-w-6xl flex-col gap-12 px-4 pt-4 sm:px-6">
       <div className="grid gap-10 lg:grid-cols-5">
         <div className="relative flex flex-col items-center lg:col-span-3">
-          <div aria-hidden="true" className="rail-tube absolute inset-x-0 top-3" />
-          <div className="hang-in rail-single w-full">
-            {photo === undefined ? (
-              <Hung from="drawing" ratio={ART_RATIO}>
-                <KitArt
-                  className="drop-shadow-md"
-                  colors={kit.colors}
-                  hanger
-                  pattern={kit.pattern}
-                  title={t("drawing", { club: kit.club.name, season, kind: common(`kind.${kit.kind}`).toLowerCase() })}
-                />
-              </Hung>
-            ) : (
-              <HungShirt eager shirt={photo} size="full" />
-            )}
-          </div>
+          {photo === undefined ? (
+            <>
+              <div aria-hidden="true" className="rail-tube absolute inset-x-0 top-3" />
+              <div className="hang-in rail-single w-full">
+                <HungShirt shirt={{ club: kit.club, kit }} />
+              </div>
+            </>
+          ) : (
+            <ShirtImage eager shirt={photo} size="full" />
+          )}
         </div>
         <div className="flex min-w-0 flex-col gap-6 lg:col-span-2 lg:pt-16">
           <header className="flex flex-col gap-1">
