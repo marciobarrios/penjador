@@ -1,0 +1,112 @@
+{
+  "rail": {
+    "empty": {
+      "title": "Encara no hi ha res penjat",
+      "own": "Comença per la samarreta que tens més a mà.",
+      "other": "Quan pengi alguna samarreta, la veuràs aquí.",
+      "filtered": "Cap samarreta amb aquest filtre."
+    },
+    "clear": "Treu els filtres",
+    "view": {
+      "label": "Vista",
+      "rail": "Penjador",
+      "grid": "Graella"
+    },
+    "owned": "Col·lecció",
+    "wishlist": "Desitjades",
+    "count": "{count, plural, =0 {Cap samarreta} one {# samarreta} other {# samarretes}}",
+    "filter": {
+      "decade": "Dècada",
+      "club": "Equip",
+      "maker": "Marca",
+      "all": "Totes"
+    },
+    "decade": "Anys {decade}",
+    "previous": "Samarretes anteriors",
+    "next": "Samarretes següents",
+    "label": "Samarretes penjades",
+    "private": "Només la veus tu"
+  },
+  "photo": {
+    "alt": "Samarreta de {club}, {season}, {kind}",
+    "drawing": "Dibuix de la samarreta de {club}, {season}, {kind}",
+    "kind": {
+      "front": "Davant",
+      "back": "Darrere",
+      "label": "Etiqueta",
+      "detail": "Detall"
+    }
+  },
+  "add": {
+    "title": "Afegeix una samarreta",
+    "drop": "Fes o tria una foto",
+    "dropHint": "Estira la samarreta o penja-la, de cara i amb bona llum. Si el fons és d'un altre color, el retall surt millor.",
+    "manual": "Sense foto",
+    "manualHint": "Ideal per a les que vols tenir.",
+    "cutting": "Retallant la samarreta…",
+    "reading": "Llegint l'escut, la marca i el patrocinador…",
+    "notShirt": "No hi veiem cap samarreta. Prova amb una altra foto o omple les dades a mà.",
+    "ai": "Dades suggerides per IA. Revisa-les abans de desar.",
+    "unknownTeam": "La IA hi llegeix «{team}», però no és al catàleg. Busca'l amb un altre nom.",
+    "otherClubs": "O potser és:",
+    "newPhoto": "Canvia la foto",
+    "submit": "Penja-la",
+    "added": "Penjada"
+  },
+  "edit": {
+    "title": "Edita la samarreta",
+    "saved": "Canvis desats",
+    "deleteTitle": "Vols eliminar aquesta samarreta?",
+    "deleteBody": "S'eliminaran també les fotos. No es pot desfer.",
+    "deleted": "Samarreta eliminada"
+  },
+  "form": {
+    "club": "Equip",
+    "clubPlaceholder": "Busca un club o una selecció",
+    "clubEmpty": "Cap equip amb aquest nom",
+    "season": "Temporada",
+    "seasonHint": "Escriu l'any en què comença",
+    "singleYear": "Un sol any",
+    "kind": "Equipació",
+    "maker": "Marca",
+    "sponsor": "Patrocinador",
+    "colors": "Colors (fins a tres)",
+    "pattern": "Disseny",
+    "player": "Jugador",
+    "number": "Dorsal",
+    "size": "Talla",
+    "condition": "Estat",
+    "version": "Versió",
+    "longSleeves": "Màniga llarga",
+    "labelCode": "Codi de l'etiqueta interior",
+    "notes": "Notes",
+    "notesHint": "D'on ve, qui te la va regalar, què la fa especial.",
+    "price": "Què et va costar (€)",
+    "priceHint": "Només ho veus tu.",
+    "boughtOn": "Data de compra",
+    "none": "Sense indicar",
+    "visibility": "Qui la pot veure",
+    "more": "Més detalls",
+    "photos": "Fotos",
+    "addPhoto": "Afegeix una foto",
+    "removePhoto": "Treu la foto",
+    "useCutout": "Retalla el fons",
+    "photoKind": "Què s'hi veu"
+  },
+  "check": {
+    "confirmed": "Quadra amb el catàleg",
+    "conflict": "No quadra amb el catàleg",
+    "unknown": "Sense verificar",
+    "range": "{club} va portar aquestes marques entre {start} i {end}."
+  },
+  "detail": {
+    "byLink": "Penjada per <link>{name}</link>",
+    "search": "Busca-la a Football Kit Archive",
+    "kit": "Veure-la al catàleg",
+    "pending": "Fitxa pendent de revisar",
+    "yours": "Només ho veus tu",
+    "paid": "Preu",
+    "bought": "Comprada",
+    "photos": "Fotos"
+  }
+}

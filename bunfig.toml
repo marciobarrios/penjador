@@ -1,0 +1,3 @@
+[test]
+# Playwright runs these.
+pathIgnorePatterns = ["e2e/**"]

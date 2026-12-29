@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "description": "La teva col·lecció de samarretes de futbol, penjada i a la vista."
+  },
+  "nav": {
+    "rail": "El meu penjador",
+    "explore": "Explora",
+    "lists": "Llistes",
+    "activity": "Activitat",
+    "add": "Afegeix samarreta",
+    "addShort": "Afegeix",
+    "settings": "Configuració",
+    "admin": "Administració",
+    "profile": "El meu perfil",
+    "signIn": "Entra",
+    "signOut": "Tanca la sessió",
+    "menu": "Menú del compte",
+    "about": "Sobre Penjador",
+    "privacy": "Privacitat",
+    "skip": "Ves al contingut"
+  },
+  "locale": {
+    "label": "Idioma",
+    "ca": "Català",
+    "es": "Castellano",
+    "en": "English"
+  },
+  "actions": {
+    "save": "Desa",
+    "cancel": "Cancel·la",
+    "delete": "Elimina",
+    "edit": "Edita",
+    "back": "Enrere",
+    "close": "Tanca",
+    "retry": "Torna-ho a provar",
+    "more": "Mostra'n més"
+  },
+  "errors": {
+    "signed_out": "La sessió s'ha tancat. Torna a entrar.",
+    "forbidden": "No tens permís per fer això.",
+    "invalid": "Hi ha alguna dada que no és vàlida. Revisa els camps.",
+    "not_found": "No ho hem trobat. Potser s'ha eliminat.",
+    "duplicate": "Ja existeix.",
+    "in_use": "No es pot eliminar perquè s'està fent servir.",
+    "bad_code": "El codi no és correcte o ha caducat.",
+    "too_many_attempts": "Massa intents. Espera una estona i torna-ho a provar.",
+    "invite_invalid": "Aquesta invitació no val: potser ja s'ha fet servir o ha caducat.",
+    "username_taken": "Aquest nom d'usuari no està disponible.",
+    "photo_type": "No podem llegir aquest fitxer. Prova amb una foto en JPG, PNG o WebP.",
+    "photo_too_large": "La foto pesa massa.",
+    "scan_day_limit": "Has arribat al límit de lectures d'avui. Pots omplir les dades a mà o tornar demà.",
+    "scan_month_limit": "La beta ha gastat totes les lectures d'aquest mes. Pots omplir les dades a mà.",
+    "scan_busy": "Hi ha molta gent alhora. Torna-ho a provar d'aquí a un minut.",
+    "scan_no_credit": "La lectura automàtica no està disponible ara. Pots omplir les dades a mà.",
+    "scan_failed": "No hem pogut llegir la foto. Torna-ho a provar o omple les dades a mà.",
+    "unexpected": "Alguna cosa ha fallat. Torna-ho a provar."
+  },
+  "errorPage": {
+    "title": "Alguna cosa ha fallat",
+    "body": "No és culpa teva. Torna-ho a provar i, si continua igual, torna més tard."
+  },
+  "notFound": {
+    "title": "Aquest penjador és buit",
+    "body": "La pàgina no existeix o és privada.",
+    "home": "Ves a l'inici"
+  },
+  "kind": {
+    "home": "Primera",
+    "away": "Segona",
+    "third": "Tercera",
+    "goalkeeper": "Porter",
+    "special": "Especial"
+  },
+  "condition": {
+    "new": "Nova amb etiquetes",
+    "excellent": "Excel·lent",
+    "good": "Bona",
+    "fair": "Usada",
+    "poor": "Molt gastada"
+  },
+  "version": {
+    "replica": "De botiga",
+    "player": "Versió jugador",
+    "match_worn": "Portada en partit",
+    "reissue": "Reedició"
+  },
+  "state": {
+    "owned": "La tinc",
+    "wishlist": "La vull"
+  },
+  "visibility": {
+    "public": "Pública",
+    "private": "Privada"
+  },
+  "pattern": {
+    "solid": "Llisa",
+    "stripes": "Ratlles verticals",
+    "pinstripes": "Ratlla fina",
+    "hoops": "Ratlles horitzontals",
+    "halves": "Meitats",
+    "quarters": "Quarters",
+    "sash": "Banda creuada",
+    "band": "Franja al pit",
+    "checks": "Quadres",
+    "sleeves": "Mànigues d'un altre color"
+  },
+  "color": {
+    "white": "Blanc",
+    "black": "Negre",
+    "grey": "Gris",
+    "red": "Vermell",
+    "maroon": "Grana",
+    "orange": "Taronja",
+    "yellow": "Groc",
+    "gold": "Daurat",
+    "green": "Verd",
+    "darkgreen": "Verd fosc",
+    "skyblue": "Blau cel",
+    "blue": "Blau",
+    "navy": "Blau marí",
+    "purple": "Lila",
+    "pink": "Rosa",
+    "brown": "Marró"
+  }
+}

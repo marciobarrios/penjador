@@ -1,0 +1,112 @@
+{
+  "rail": {
+    "empty": {
+      "title": "Todavía no hay nada colgado",
+      "own": "Empieza por la camiseta que tengas más a mano.",
+      "other": "Cuando cuelgue alguna camiseta, la verás aquí.",
+      "filtered": "Ninguna camiseta con este filtro."
+    },
+    "clear": "Quitar los filtros",
+    "view": {
+      "label": "Vista",
+      "rail": "Perchero",
+      "grid": "Cuadrícula"
+    },
+    "owned": "Colección",
+    "wishlist": "Deseadas",
+    "count": "{count, plural, =0 {Ninguna camiseta} one {# camiseta} other {# camisetas}}",
+    "filter": {
+      "decade": "Década",
+      "club": "Equipo",
+      "maker": "Marca",
+      "all": "Todas"
+    },
+    "decade": "Años {decade}",
+    "previous": "Camisetas anteriores",
+    "next": "Camisetas siguientes",
+    "label": "Camisetas colgadas",
+    "private": "Solo la ves tú"
+  },
+  "photo": {
+    "alt": "Camiseta de {club}, {season}, {kind}",
+    "drawing": "Dibujo de la camiseta de {club}, {season}, {kind}",
+    "kind": {
+      "front": "Delante",
+      "back": "Detrás",
+      "label": "Etiqueta",
+      "detail": "Detalle"
+    }
+  },
+  "add": {
+    "title": "Añade una camiseta",
+    "drop": "Haz o elige una foto",
+    "dropHint": "Estira la camiseta o cuélgala, de frente y con buena luz. Si el fondo es de otro color, el recorte sale mejor.",
+    "manual": "Sin foto",
+    "manualHint": "Ideal para las que quieres tener.",
+    "cutting": "Recortando la camiseta…",
+    "reading": "Leyendo el escudo, la marca y el patrocinador…",
+    "notShirt": "No vemos ninguna camiseta. Prueba con otra foto o rellena los datos a mano.",
+    "ai": "Datos sugeridos por IA. Revísalos antes de guardar.",
+    "unknownTeam": "La IA lee «{team}», pero no está en el catálogo. Búscalo con otro nombre.",
+    "otherClubs": "O quizá es:",
+    "newPhoto": "Cambiar la foto",
+    "submit": "Colgarla",
+    "added": "Colgada"
+  },
+  "edit": {
+    "title": "Edita la camiseta",
+    "saved": "Cambios guardados",
+    "deleteTitle": "¿Eliminar esta camiseta?",
+    "deleteBody": "También se eliminarán las fotos. No se puede deshacer.",
+    "deleted": "Camiseta eliminada"
+  },
+  "form": {
+    "club": "Equipo",
+    "clubPlaceholder": "Busca un club o una selección",
+    "clubEmpty": "Ningún equipo con ese nombre",
+    "season": "Temporada",
+    "seasonHint": "Escribe el año en que empieza",
+    "singleYear": "Un solo año",
+    "kind": "Equipación",
+    "maker": "Marca",
+    "sponsor": "Patrocinador",
+    "colors": "Colores (hasta tres)",
+    "pattern": "Diseño",
+    "player": "Jugador",
+    "number": "Dorsal",
+    "size": "Talla",
+    "condition": "Estado",
+    "version": "Versión",
+    "longSleeves": "Manga larga",
+    "labelCode": "Código de la etiqueta interior",
+    "notes": "Notas",
+    "notesHint": "De dónde viene, quién te la regaló, qué la hace especial.",
+    "price": "Lo que te costó (€)",
+    "priceHint": "Solo lo ves tú.",
+    "boughtOn": "Fecha de compra",
+    "none": "Sin indicar",
+    "visibility": "Quién puede verla",
+    "more": "Más detalles",
+    "photos": "Fotos",
+    "addPhoto": "Añadir una foto",
+    "removePhoto": "Quitar la foto",
+    "useCutout": "Recortar el fondo",
+    "photoKind": "Qué se ve"
+  },
+  "check": {
+    "confirmed": "Cuadra con el catálogo",
+    "conflict": "No cuadra con el catálogo",
+    "unknown": "Sin verificar",
+    "range": "{club} llevó estas marcas entre {start} y {end}."
+  },
+  "detail": {
+    "byLink": "Colgada por <link>{name}</link>",
+    "search": "Buscarla en Football Kit Archive",
+    "kit": "Verla en el catálogo",
+    "pending": "Ficha pendiente de revisar",
+    "yours": "Solo lo ves tú",
+    "paid": "Precio",
+    "bought": "Comprada",
+    "photos": "Fotos"
+  }
+}

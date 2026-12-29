@@ -1,0 +1,112 @@
+{
+  "rail": {
+    "empty": {
+      "title": "Nothing on the rail yet",
+      "own": "Start with the shirt closest to hand.",
+      "other": "Shirts will show up here once they're added.",
+      "filtered": "No shirts match this filter."
+    },
+    "clear": "Clear filters",
+    "view": {
+      "label": "View",
+      "rail": "Rail",
+      "grid": "Grid"
+    },
+    "owned": "Collection",
+    "wishlist": "Wishlist",
+    "count": "{count, plural, =0 {No shirts} one {# shirt} other {# shirts}}",
+    "filter": {
+      "decade": "Decade",
+      "club": "Team",
+      "maker": "Maker",
+      "all": "All"
+    },
+    "decade": "{decade}s",
+    "previous": "Previous shirts",
+    "next": "Next shirts",
+    "label": "Shirts on the rail",
+    "private": "Only you can see it"
+  },
+  "photo": {
+    "alt": "{club} shirt, {season}, {kind}",
+    "drawing": "Drawing of the {club} shirt, {season}, {kind}",
+    "kind": {
+      "front": "Front",
+      "back": "Back",
+      "label": "Label",
+      "detail": "Detail"
+    }
+  },
+  "add": {
+    "title": "Add a shirt",
+    "drop": "Take or choose a photo",
+    "dropHint": "Lay the shirt flat or hang it up, facing you and well lit. A background in another colour gives a cleaner cutout.",
+    "manual": "Without a photo",
+    "manualHint": "Handy for shirts on your wishlist.",
+    "cutting": "Cutting out the shirt…",
+    "reading": "Reading the crest, maker and sponsor…",
+    "notShirt": "We can't see a shirt here. Try another photo or fill in the details yourself.",
+    "ai": "Details suggested by AI. Check them before saving.",
+    "unknownTeam": "The AI reads “{team}”, but it's not in the catalogue. Try another name.",
+    "otherClubs": "Or maybe:",
+    "newPhoto": "Change photo",
+    "submit": "Hang it up",
+    "added": "It's on the rail"
+  },
+  "edit": {
+    "title": "Edit shirt",
+    "saved": "Changes saved",
+    "deleteTitle": "Delete this shirt?",
+    "deleteBody": "Its photos will be deleted too. You can't undo this.",
+    "deleted": "Shirt deleted"
+  },
+  "form": {
+    "club": "Team",
+    "clubPlaceholder": "Search for a club or national team",
+    "clubEmpty": "No team by that name",
+    "season": "Season",
+    "seasonHint": "Enter the year it starts",
+    "singleYear": "Single year",
+    "kind": "Kit",
+    "maker": "Maker",
+    "sponsor": "Sponsor",
+    "colors": "Colours (up to three)",
+    "pattern": "Design",
+    "player": "Player",
+    "number": "Number",
+    "size": "Size",
+    "condition": "Condition",
+    "version": "Version",
+    "longSleeves": "Long sleeves",
+    "labelCode": "Inner label code",
+    "notes": "Notes",
+    "notesHint": "Where it came from, who gave it to you, what makes it special.",
+    "price": "What you paid (€)",
+    "priceHint": "Only you can see this.",
+    "boughtOn": "Date bought",
+    "none": "Not set",
+    "visibility": "Who can see it",
+    "more": "More details",
+    "photos": "Photos",
+    "addPhoto": "Add a photo",
+    "removePhoto": "Remove photo",
+    "useCutout": "Remove background",
+    "photoKind": "What it shows"
+  },
+  "check": {
+    "confirmed": "Matches the catalogue",
+    "conflict": "Doesn't match the catalogue",
+    "unknown": "Not verified",
+    "range": "{club} wore these brands between {start} and {end}."
+  },
+  "detail": {
+    "byLink": "Hung up by <link>{name}</link>",
+    "search": "Look it up on Football Kit Archive",
+    "kit": "See it in the catalogue",
+    "pending": "Catalogue entry not reviewed yet",
+    "yours": "Only you can see this",
+    "paid": "Paid",
+    "bought": "Bought",
+    "photos": "Photos"
+  }
+}

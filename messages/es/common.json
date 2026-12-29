@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "description": "Tu colección de camisetas de fútbol, colgada y a la vista."
+  },
+  "nav": {
+    "rail": "Mi perchero",
+    "explore": "Explorar",
+    "lists": "Listas",
+    "activity": "Actividad",
+    "add": "Añadir camiseta",
+    "addShort": "Añadir",
+    "settings": "Ajustes",
+    "admin": "Administración",
+    "profile": "Mi perfil",
+    "signIn": "Entrar",
+    "signOut": "Cerrar sesión",
+    "menu": "Menú de la cuenta",
+    "about": "Sobre Penjador",
+    "privacy": "Privacidad",
+    "skip": "Ir al contenido"
+  },
+  "locale": {
+    "label": "Idioma",
+    "ca": "Català",
+    "es": "Castellano",
+    "en": "English"
+  },
+  "actions": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "back": "Atrás",
+    "close": "Cerrar",
+    "retry": "Reintentar",
+    "more": "Ver más"
+  },
+  "errors": {
+    "signed_out": "La sesión se ha cerrado. Vuelve a entrar.",
+    "forbidden": "No tienes permiso para hacer esto.",
+    "invalid": "Hay algún dato que no es válido. Revisa los campos.",
+    "not_found": "No lo hemos encontrado. Puede que se haya eliminado.",
+    "duplicate": "Ya existe.",
+    "in_use": "No se puede eliminar porque se está usando.",
+    "bad_code": "El código no es correcto o ha caducado.",
+    "too_many_attempts": "Demasiados intentos. Espera un rato y vuelve a probar.",
+    "invite_invalid": "Esta invitación no vale: puede que ya se haya usado o haya caducado.",
+    "username_taken": "Este nombre de usuario no está disponible.",
+    "photo_type": "No podemos leer este archivo. Prueba con una foto en JPG, PNG o WebP.",
+    "photo_too_large": "La foto pesa demasiado.",
+    "scan_day_limit": "Has llegado al límite de lecturas de hoy. Puedes rellenar los datos a mano o volver mañana.",
+    "scan_month_limit": "La beta ha gastado todas las lecturas de este mes. Puedes rellenar los datos a mano.",
+    "scan_busy": "Hay mucha gente a la vez. Vuelve a probar en un minuto.",
+    "scan_no_credit": "La lectura automática no está disponible ahora. Puedes rellenar los datos a mano.",
+    "scan_failed": "No hemos podido leer la foto. Vuelve a probar o rellena los datos a mano.",
+    "unexpected": "Algo ha fallado. Vuelve a probar."
+  },
+  "errorPage": {
+    "title": "Algo ha fallado",
+    "body": "No es culpa tuya. Vuelve a probar y, si sigue igual, vuelve más tarde."
+  },
+  "notFound": {
+    "title": "Este perchero está vacío",
+    "body": "La página no existe o es privada.",
+    "home": "Ir al inicio"
+  },
+  "kind": {
+    "home": "Primera",
+    "away": "Segunda",
+    "third": "Tercera",
+    "goalkeeper": "Portero",
+    "special": "Especial"
+  },
+  "condition": {
+    "new": "Nueva con etiquetas",
+    "excellent": "Excelente",
+    "good": "Buena",
+    "fair": "Usada",
+    "poor": "Muy gastada"
+  },
+  "version": {
+    "replica": "De tienda",
+    "player": "Versión jugador",
+    "match_worn": "Usada en partido",
+    "reissue": "Reedición"
+  },
+  "state": {
+    "owned": "La tengo",
+    "wishlist": "La quiero"
+  },
+  "visibility": {
+    "public": "Pública",
+    "private": "Privada"
+  },
+  "pattern": {
+    "solid": "Lisa",
+    "stripes": "Rayas verticales",
+    "pinstripes": "Raya fina",
+    "hoops": "Rayas horizontales",
+    "halves": "Mitades",
+    "quarters": "Cuartos",
+    "sash": "Banda cruzada",
+    "band": "Franja en el pecho",
+    "checks": "Cuadros",
+    "sleeves": "Mangas de otro color"
+  },
+  "color": {
+    "white": "Blanco",
+    "black": "Negro",
+    "grey": "Gris",
+    "red": "Rojo",
+    "maroon": "Granate",
+    "orange": "Naranja",
+    "yellow": "Amarillo",
+    "gold": "Dorado",
+    "green": "Verde",
+    "darkgreen": "Verde oscuro",
+    "skyblue": "Celeste",
+    "blue": "Azul",
+    "navy": "Azul marino",
+    "purple": "Morado",
+    "pink": "Rosa",
+    "brown": "Marrón"
+  }
+}

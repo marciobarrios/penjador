@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "description": "Your football shirt collection, hung up for all to see."
+  },
+  "nav": {
+    "rail": "My rail",
+    "explore": "Explore",
+    "lists": "Lists",
+    "activity": "Activity",
+    "add": "Add shirt",
+    "addShort": "Add",
+    "settings": "Settings",
+    "admin": "Admin",
+    "profile": "My profile",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "menu": "Account menu",
+    "about": "About Penjador",
+    "privacy": "Privacy",
+    "skip": "Skip to content"
+  },
+  "locale": {
+    "label": "Language",
+    "ca": "Català",
+    "es": "Castellano",
+    "en": "English"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "close": "Close",
+    "retry": "Try again",
+    "more": "Show more"
+  },
+  "errors": {
+    "signed_out": "You've been signed out. Sign in again.",
+    "forbidden": "You don't have permission to do that.",
+    "invalid": "Something isn't valid. Check the fields.",
+    "not_found": "We couldn't find it. It may have been deleted.",
+    "duplicate": "It already exists.",
+    "in_use": "It can't be deleted because it's in use.",
+    "bad_code": "That code is wrong or has expired.",
+    "too_many_attempts": "Too many attempts. Wait a while and try again.",
+    "invite_invalid": "This invite doesn't work: it may be used up or expired.",
+    "username_taken": "That username isn't available.",
+    "photo_type": "We can't read this file. Try a JPG, PNG or WebP photo.",
+    "photo_too_large": "The photo is too large.",
+    "scan_day_limit": "You've reached today's reading limit. Fill in the details yourself or come back tomorrow.",
+    "scan_month_limit": "The beta has used all its readings this month. You can fill in the details yourself.",
+    "scan_busy": "It's busy right now. Try again in a minute.",
+    "scan_no_credit": "Automatic reading isn't available right now. You can fill in the details yourself.",
+    "scan_failed": "We couldn't read the photo. Try again or fill in the details yourself.",
+    "unexpected": "Something went wrong. Try again."
+  },
+  "errorPage": {
+    "title": "Something went wrong",
+    "body": "It's not your fault. Try again, and if it keeps happening, come back later."
+  },
+  "notFound": {
+    "title": "Nothing on this hanger",
+    "body": "The page doesn't exist or is private.",
+    "home": "Go home"
+  },
+  "kind": {
+    "home": "Home",
+    "away": "Away",
+    "third": "Third",
+    "goalkeeper": "Goalkeeper",
+    "special": "Special"
+  },
+  "condition": {
+    "new": "New with tags",
+    "excellent": "Excellent",
+    "good": "Good",
+    "fair": "Fair",
+    "poor": "Worn out"
+  },
+  "version": {
+    "replica": "Replica",
+    "player": "Player issue",
+    "match_worn": "Match worn",
+    "reissue": "Reissue"
+  },
+  "state": {
+    "owned": "I own it",
+    "wishlist": "I want it"
+  },
+  "visibility": {
+    "public": "Public",
+    "private": "Private"
+  },
+  "pattern": {
+    "solid": "Plain",
+    "stripes": "Stripes",
+    "pinstripes": "Pinstripes",
+    "hoops": "Hoops",
+    "halves": "Halves",
+    "quarters": "Quarters",
+    "sash": "Sash",
+    "band": "Chest band",
+    "checks": "Checks",
+    "sleeves": "Contrast sleeves"
+  },
+  "color": {
+    "white": "White",
+    "black": "Black",
+    "grey": "Grey",
+    "red": "Red",
+    "maroon": "Maroon",
+    "orange": "Orange",
+    "yellow": "Yellow",
+    "gold": "Gold",
+    "green": "Green",
+    "darkgreen": "Dark green",
+    "skyblue": "Sky blue",
+    "blue": "Blue",
+    "navy": "Navy",
+    "purple": "Purple",
+    "pink": "Pink",
+    "brown": "Brown"
+  }
+}

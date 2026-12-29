@@ -1,0 +1,33 @@
+import Link from "next/link";
+import type { ShirtCard } from "@/lib/shirt";
+import { NeckLabel } from "./neck-label";
+import { ShirtImage } from "./shirt-image";
+
+/** The same shirts as the rail, for finding one among many. */
+export function ShirtGrid({ shirts, showOwner = false }: { shirts: ReadonlyArray<ShirtCard>; showOwner?: boolean }) {
+  return (
+    <ul className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+      {shirts.map((shirt) => (
+        <li className="min-w-0" key={shirt.id}>
+          <Link
+            className="group flex flex-col items-center rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            href={`/shirt/${shirt.id}`}
+          >
+            <span className="flex aspect-square w-full items-center justify-center p-2 transition-transform duration-300 group-hover:-translate-y-1">
+              <ShirtImage shirt={shirt} />
+            </span>
+            <NeckLabel className="relative -mt-3" shirt={shirt} />
+          </Link>
+          {showOwner && (
+            <Link
+              className="mt-1.5 block truncate text-center text-muted-foreground text-sm underline-offset-4 hover:underline"
+              href={`/@${shirt.owner.username}`}
+            >
+              @{shirt.owner.username}
+            </Link>
+          )}
+        </li>
+      ))}
+    </ul>
+  );
+}

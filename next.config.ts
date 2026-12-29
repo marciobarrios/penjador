@@ -1,0 +1,42 @@
+import type { NextConfig } from "next";
+import createNextIntlPlugin from "next-intl/plugin";
+
+const nextConfig: NextConfig = {
+  reactCompiler: true,
+  typedRoutes: false,
+  poweredByHeader: false,
+  serverExternalPackages: ["onnxruntime-node", "sharp"],
+  // The upload route loads the background models from disk, and only runs on Linux.
+  outputFileTracingIncludes: {
+    "/api/photos": ["./models/*.onnx", "./node_modules/onnxruntime-node/bin/napi-v6/linux/x64/**"],
+  },
+  outputFileTracingExcludes: {
+    "/api/photos": [
+      "./node_modules/onnxruntime-node/bin/napi-v6/{darwin,win32}/**",
+      "./node_modules/onnxruntime-node/bin/napi-v6/linux/arm64/**",
+    ],
+  },
+  turbopack: {
+    rules: {
+      "*.css": { loaders: ["@tailwindcss/turbopack"], as: "*.css" },
+    },
+  },
+  async rewrites() {
+    return [{ source: "/@:username", destination: "/u/:username" }];
+  },
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "x-content-type-options", value: "nosniff" },
+          { key: "referrer-policy", value: "strict-origin-when-cross-origin" },
+          { key: "x-frame-options", value: "DENY" },
+          { key: "permissions-policy", value: "geolocation=(), microphone=()" },
+        ],
+      },
+    ];
+  },
+};
+
+export default createNextIntlPlugin("./src/i18n/request.ts")(nextConfig);

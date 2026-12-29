@@ -1,0 +1,63 @@
+{
+  "name": "penjador",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "bun lint",
+    "format": "bun fmt",
+    "format:check": "bun fmt --check",
+    "typecheck": "next typegen && bun check",
+    "test": "bun test tests/unit",
+    "test:db": "bun test tests/db",
+    "test:e2e": "playwright test",
+    "db:migrate": "bun scripts/migrate.ts",
+    "verify": "bun run typecheck && bun run lint && bun run format:check && bun run test"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.10.0",
+    "@neon/auth": "^0.10.0",
+    "@vercel/functions": "^4.0.8",
+    "ai": "^7.1.22",
+    "aws4fetch": "^1.0.20",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "cn": "^0.5.2",
+    "lucide-react": "^1.96.0",
+    "motion": "^15.0.3",
+    "next": "16.5.3",
+    "next-intl": "^4.17.5",
+    "onnxruntime-node": "^1.31.1",
+    "pg": "^8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "sharp": "^0.35.6",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/oxlint-config": "^0.4.0",
+    "@playwright/test": "^1.66.1",
+    "@shadcn/lint": "^0.2.5",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/bun": "^1.5.0",
+    "@types/node": "26",
+    "@types/pg": "^8.23.1",
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "@vercel/config": "^0.16.5",
+    "babel-plugin-react-compiler": "1.0.0",
+    "oxlint": "^1.100.0",
+    "tailwindcss": "4.3.3",
+    "tw-animate-css": "^1.5.0",
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": "26.x"
+  },
+  "packageManager": "bun@1.5.0"
+}

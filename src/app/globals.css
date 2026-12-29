@@ -1,0 +1,316 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-flag: var(--flag);
+  --color-flag-foreground: var(--ink);
+  --color-steel: var(--steel);
+  --color-label: var(--label);
+  --color-label-foreground: var(--label-foreground);
+  --animate-skeleton: skeleton 2s -1s infinite linear;
+  --animate-caret-blink: 1s ease-out infinite caret-blink;
+  --animate-toast-success-odd: toast-success-odd 0.32s cubic-bezier(0.5, 1, 0.89, 1);
+  --animate-toast-success-even: toast-success-even 0.32s cubic-bezier(0.5, 1, 0.89, 1);
+  --animate-toast-error-odd: toast-error-odd 0.28s cubic-bezier(0.5, 1, 0.89, 1);
+  --animate-toast-error-even: toast-error-even 0.28s cubic-bezier(0.5, 1, 0.89, 1);
+  --font-heading: var(--font-heading);
+  --font-mono: ui-monospace, monospace;
+  --font-sans: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar: var(--sidebar);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-ring: var(--ring);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-input: var(--input);
+  --color-foreground: var(--foreground);
+  --color-destructive: var(--destructive);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-background: var(--background);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-warning: var(--warning);
+  --color-success-foreground: var(--success-foreground);
+  --color-success: var(--success);
+  --color-info-foreground: var(--info-foreground);
+  --color-info: var(--info);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+  @keyframes skeleton {
+    to {
+      background-position: -200% 0;
+    }
+  }
+  @keyframes caret-blink {
+    0%,
+    70%,
+    to {
+      opacity: 1;
+    }
+    20%,
+    50% {
+      opacity: 0;
+    }
+  }
+  @keyframes toast-success-odd {
+    0% {
+      scale: 1;
+    }
+    30% {
+      scale: 1.025;
+    }
+    60% {
+      scale: 0.99;
+    }
+    100% {
+      scale: 1;
+    }
+  }
+  @keyframes toast-error-odd {
+    0% {
+      translate: 0 0;
+    }
+    25% {
+      translate: -3px 0;
+    }
+    50% {
+      translate: 3px 0;
+    }
+    75% {
+      translate: -3px 0;
+    }
+    100% {
+      translate: 0 0;
+    }
+  }
+  @keyframes toast-success-even {
+    0% {
+      scale: 1;
+    }
+    30% {
+      scale: 1.025;
+    }
+    60% {
+      scale: 0.99;
+    }
+    100% {
+      scale: 1;
+    }
+  }
+  @keyframes toast-error-even {
+    0% {
+      translate: 0 0;
+    }
+    25% {
+      translate: -3px 0;
+    }
+    50% {
+      translate: 3px 0;
+    }
+    75% {
+      translate: -3px 0;
+    }
+    100% {
+      translate: 0 0;
+    }
+  }
+}
+
+:root {
+  /* A changing room: pale walls, a steel rail and dark ink. The linesman's yellow marks what matters. */
+  --wall: oklch(0.968 0.004 220);
+  --ink: oklch(0.22 0.018 245);
+  --flag: oklch(0.87 0.178 97);
+  --steel: oklch(0.72 0.012 240);
+  /* Woven neck labels. */
+  --label: oklch(0.24 0.02 245);
+  --label-foreground: oklch(0.96 0.01 95);
+
+  --background: var(--wall);
+  --foreground: var(--ink);
+  --card: var(--color-white);
+  --card-foreground: var(--ink);
+  --popover: var(--color-white);
+  --popover-foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: var(--color-white);
+  --secondary: oklch(0.22 0.018 245 / 7%);
+  --secondary-foreground: var(--ink);
+  --muted: oklch(0.22 0.018 245 / 5%);
+  --muted-foreground: oklch(0.47 0.016 245);
+  --accent: oklch(0.22 0.018 245 / 6%);
+  --accent-foreground: var(--ink);
+  --border: oklch(0.22 0.018 245 / 12%);
+  --input: oklch(0.22 0.018 245 / 20%);
+  --ring: oklch(0.55 0.14 245);
+  --destructive: var(--color-red-600);
+  --destructive-foreground: var(--color-red-700);
+  --info: oklch(0.55 0.14 245);
+  --info-foreground: oklch(0.42 0.12 245);
+  --success: var(--color-emerald-600);
+  --success-foreground: var(--color-emerald-800);
+  --warning: var(--color-amber-500);
+  --warning-foreground: var(--color-amber-800);
+  --radius: 0.5rem;
+  --sidebar: var(--color-white);
+  --sidebar-foreground: oklch(0.38 0.016 245);
+  --sidebar-accent: oklch(0.22 0.018 245 / 7%);
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-border: var(--border);
+  --sidebar-primary: var(--ink);
+  --sidebar-primary-foreground: var(--color-white);
+  --sidebar-ring: var(--ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  code,
+  kbd,
+  samp,
+  pre {
+    font-family: var(--font-mono);
+  }
+  html {
+    @apply font-sans;
+  }
+}
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-heading);
+    text-wrap: balance;
+  }
+}
+
+/* The rail. Shirts turn sideways towards the ends, as they do when a rail is full. */
+@layer components {
+  .rail {
+    --shirt-width: clamp(11rem, 24vw, 19rem);
+    --shirt-height: clamp(15rem, 48dvh, 30rem);
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+    perspective: 1400px;
+  }
+  .rail::-webkit-scrollbar {
+    display: none;
+  }
+  .rail-item {
+    width: var(--shirt-width);
+    scroll-snap-align: center;
+  }
+  .rail-item + .rail-item {
+    margin-inline-start: calc(var(--shirt-width) * -0.1);
+  }
+  .rail-shirt {
+    height: var(--shirt-height);
+  }
+  .detail-shirt {
+    height: min(68dvh, 42rem);
+  }
+  .above-home-bar {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  /* Swings from the hook when the rail moves. rail.tsx sets --sway. */
+  .rail-swing {
+    transform-origin: 50% 0;
+    rotate: var(--sway, 0deg);
+    transition: rotate 600ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .rail-tube {
+    height: 0.625rem;
+    border-radius: 999px;
+    background: linear-gradient(
+      to bottom,
+      oklch(0.6 0.012 240),
+      oklch(0.95 0.004 240) 28%,
+      oklch(0.78 0.01 240) 55%,
+      oklch(0.5 0.014 240)
+    );
+    box-shadow: 0 0.5rem 0.75rem -0.25rem oklch(0.22 0.018 245 / 22%);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view(inline)) {
+      .rail-turn {
+        animation: rail-turn linear both;
+        animation-timeline: view(inline);
+      }
+    }
+    .hang-in {
+      transform-origin: 50% 0;
+      animation: hang-in 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+  }
+
+  /* A woven label: fine horizontal threads and a folded seam at both ends. */
+  .woven {
+    background-color: var(--label);
+    background-image: repeating-linear-gradient(to bottom, oklch(1 0 0 / 5%) 0 1px, transparent 1px 3px);
+    color: var(--label-foreground);
+    box-shadow:
+      inset 3px 0 0 oklch(1 0 0 / 10%),
+      inset -3px 0 0 oklch(1 0 0 / 10%),
+      0 1px 2px oklch(0.22 0.018 245 / 25%);
+  }
+
+  /* The checks of a linesman's flag. */
+  .flag-checks {
+    background: conic-gradient(var(--flag) 25%, var(--ink) 0 50%, var(--flag) 0 75%, var(--ink) 0) 0 0 / 0.75rem 0.75rem;
+  }
+}
+
+@keyframes rail-turn {
+  0% {
+    transform: rotateY(62deg) scale(0.94);
+  }
+  32%,
+  68% {
+    transform: rotateY(0) scale(1);
+  }
+  100% {
+    transform: rotateY(-62deg) scale(0.94);
+  }
+}
+@keyframes hang-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-2rem) rotate(-7deg);
+  }
+  45% {
+    opacity: 1;
+    transform: translateY(0) rotate(4deg);
+  }
+  72% {
+    transform: rotate(-1.8deg);
+  }
+  100% {
+    transform: rotate(0);
+  }
+}
