@@ -1,0 +1,425 @@
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import { expect, test } from "@playwright/test";
+import type { Page, Request } from "@playwright/test";
+import sharp from "sharp";
+import { addClub, newEmail, signInAsMember, sql } from "./helpers";
+import type { Member } from "./helpers";
+
+// Nothing here approves, merges or edits a real catalogue entry: every test makes its own clubs.
+
+/** Sign-in codes are limited per network. Each browser here pretends to have its own, so runs do not add up. */
+const network = () => ({ "x-real-ip": `e2e-${crypto.randomUUID().slice(0, 12)}` });
+test.use({ locale: "en-GB", extraHTTPHeaders: network() });
+
+const unique = () => crypto.randomUUID().slice(0, 8);
+
+async function signInAsAdmin(page: Page, name = "Laia Admin"): Promise<Member> {
+  const admin = await signInAsMember(page, name);
+  await sql("update profiles set role = 'admin' where user_id = $1", [admin.id]);
+  return admin;
+}
+
+async function addKit(clubId: number, season: number, kind = "home", status = "pending"): Promise<number> {
+  const [kit] = await sql<{ id: number }>(
+    `insert into kits (slug, club_id, season_start, season_end, kind, status)
+     values ($1, $2, $3, $3 + 1, $4, $5) returning id`,
+    [`e2e-${unique()}`, clubId, season, kind, status],
+  );
+  return kit?.id ?? 0;
+}
+
+async function addShirt(ownerId: string, kitId: number, visibility = "public"): Promise<string> {
+  const [shirt] = await sql<{ id: string }>(
+    "insert into shirts (owner_id, kit_id, visibility) values ($1, $2, $3) returning id",
+    [ownerId, kitId, visibility],
+  );
+  return shirt?.id ?? "";
+}
+
+const kitRow = async (id: number) => {
+  const [kit] = await sql<{ status: string; merged_into: number | null }>(
+    "select status, merged_into from kits where id = $1",
+    [id],
+  );
+  return kit;
+};
+
+/** Runs `act` and returns the server action it called, to call it again as somebody else. */
+async function actionOf(page: Page, act: () => Promise<void>): Promise<Request> {
+  const sent = page.waitForRequest((request) => request.headers()["next-action"] !== undefined);
+  await act();
+  const request = await sent;
+  await request.response();
+  return request;
+}
+
+async function replay(page: Page, request: Request, body = request.postData() ?? ""): Promise<string> {
+  const headers = request.headers();
+  const response = await page.request.post(request.url(), {
+    headers: {
+      "next-action": headers["next-action"] ?? "",
+      "content-type": headers["content-type"] ?? "",
+      accept: "text/x-component",
+      origin: new URL(request.url()).origin,
+    },
+    data: body,
+  });
+  return response.text();
+}
+
+/** Confirms, and waits for the dialog to go: while it is open, the page behind it has no roles to look for. */
+async function confirm(page: Page, name: string): Promise<void> {
+  await page.getByRole("alertdialog").getByRole("button", { name }).click();
+  await expect(page.getByRole("alertdialog")).toHaveCount(0);
+}
+
+test("members and visitors get a 404 everywhere and cannot call the actions", async ({ page, browser }) => {
+  await signInAsAdmin(page);
+  const club = await addClub(`Rovers ${unique()}`);
+  const kit = await addKit(club.id, 1990);
+  const memberPage = await browser.newPage({ locale: "en-GB", extraHTTPHeaders: network() });
+  const member = await signInAsMember(memberPage);
+  const visitor = await browser.newPage({ locale: "en-GB", extraHTTPHeaders: network() });
+
+  const paths = [
+    "/admin",
+    "/admin/catalogue",
+    `/admin/catalogue/${kit}`,
+    "/admin/clubs",
+    `/admin/clubs/${club.id}`,
+    "/admin/people",
+    `/admin/people/${member.id}`,
+    "/admin/invites",
+    "/admin/scans",
+    "/admin/reports",
+    "/admin/log",
+  ];
+  for (const other of [memberPage, visitor]) {
+    for (const path of paths) {
+      const response = await other.goto(path);
+      expect(response?.status(), path).toBe(404);
+      // Not even the title says what is there.
+      await expect(other).not.toHaveTitle(/Overview|Shirts|Clubs|People|Invites|Readings|Reports|Change log/);
+    }
+  }
+
+  await page.goto(`/admin/catalogue/${kit}`);
+  const approve = await actionOf(page, () => page.getByRole("button", { name: "Approve", exact: true }).click());
+  await page.goto(`/admin/people/${member.id}`);
+  const suspend = await actionOf(page, async () => {
+    await page.getByRole("button", { name: "Suspend", exact: true }).click();
+    await confirm(page, "Suspend");
+  });
+  await sql("update kits set status = 'pending' where id = $1", [kit]);
+  await sql("update profiles set suspended_at = null where user_id = $1", [member.id]);
+
+  for (const request of [approve, suspend]) {
+    expect(await replay(memberPage, request)).toContain('"error":"forbidden"');
+    expect(await replay(visitor, request)).toContain('"error":"signed_out"');
+  }
+  expect((await kitRow(kit))?.status).toBe("pending");
+  expect(await sql("select 1 from profiles where user_id = $1 and suspended_at is null", [member.id])).toHaveLength(1);
+  // The same request does work for an admin, so the refusals above are about who asked.
+  expect(await replay(page, approve)).toContain('"ok":true');
+  expect((await kitRow(kit))?.status).toBe("approved");
+  await memberPage.close();
+  await visitor.close();
+});
+
+test("entries are approved one by one or several at once", async ({ page }) => {
+  const admin = await signInAsAdmin(page);
+  const club = await addClub(`Wanderers ${unique()}`);
+  const kits = await Promise.all([addKit(club.id, 1984), addKit(club.id, 1990), addKit(club.id, 1996)]);
+
+  await page.goto(`/admin/catalogue/${kits[0]}`);
+  await page.getByRole("button", { name: "Approve", exact: true }).click();
+  await expect(page.getByText("Approved").first()).toBeVisible();
+  await expect(page.getByRole("button", { name: "Approve", exact: true })).toHaveCount(0);
+
+  await page.goto(`/admin/catalogue?q=${encodeURIComponent(club.name)}&status=pending`);
+  await expect(page.getByRole("row")).toHaveCount(3);
+  await page.getByRole("checkbox", { name: "Select all pending" }).click();
+  await page.getByRole("button", { name: "Approve 2" }).click();
+  await expect(page.getByText("No shirt matches these filters.")).toBeVisible();
+  for (const kit of kits) {
+    expect((await kitRow(kit))?.status).toBe("approved");
+  }
+  expect(await sql("select 1 from admin_log where admin_id = $1 and action = 'kit_approve'", [admin.id])).toHaveLength(
+    3,
+  );
+});
+
+test("merging moves the shirts, leaves no chains and copes with the one-per-season rule", async ({ page }) => {
+  const admin = await signInAsAdmin(page);
+  const club = await addClub(`United ${unique()}`);
+  const stays = await addKit(club.id, 1998);
+  const goes = await addKit(club.id, 1999);
+  const older = await addKit(club.id, 2005);
+  await sql("update kits set status = 'merged', merged_into = $2 where id = $1", [older, goes]);
+  await sql("update kits set maker = 'Kelme' where id = $1", [goes]);
+  const shirt = await addShirt(admin.id, goes, "private");
+
+  await page.goto(`/admin/catalogue/${stays}`);
+  await page.getByRole("button", { name: "Bring it here" }).click();
+  await expect(page.getByRole("alertdialog")).toContainText("1 shirt moves to it");
+  await confirm(page, "Merge");
+  await expect(page.getByRole("heading", { name: "1 shirt uses it" })).toBeVisible();
+
+  expect(await sql("select kit_id from shirts where id = $1", [shirt])).toEqual([{ kit_id: stays }]);
+  expect(await kitRow(goes)).toEqual({ status: "merged", merged_into: stays });
+  expect(await kitRow(older)).toEqual({ status: "merged", merged_into: stays });
+  expect(await sql("select maker from kits where id = $1", [stays])).toEqual([{ maker: "Kelme" }]);
+  await page.goto(`/admin/catalogue/${goes}`);
+  await expect(page.getByRole("link", { name: "another one" })).toHaveAttribute("href", `/admin/catalogue/${stays}`);
+
+  // The merged entry no longer holds its season, so another one can take it, but not the season of a living one.
+  const other = await addKit(club.id, 2001);
+  await page.goto(`/admin/catalogue/${other}`);
+  await page.locator('input[name="season"]').fill("1998");
+  await page.getByRole("button", { name: "Save" }).click();
+  await expect(page.getByText("It already exists.")).toBeVisible();
+  await page.locator('input[name="season"]').fill("1999");
+  await page.getByRole("button", { name: "Save" }).click();
+  await expect(page.getByText("Saved", { exact: true })).toBeVisible();
+  expect(await sql("select season_start, season_end from kits where id = $1", [other])).toEqual([
+    { season_start: 1999, season_end: 2000 },
+  ]);
+});
+
+test("a club can be added, corrected and given makers and sponsors", async ({ page }) => {
+  const admin = await signInAsAdmin(page);
+  const name = `E2E Racing ${unique()}`;
+  await page.goto("/admin/clubs");
+  await page.getByRole("button", { name: "Add team" }).click();
+  await page.getByRole("dialog").locator('input[name="name"]').fill(name);
+  await page.getByRole("dialog").locator('input[name="country"]').fill("fr");
+  await page.getByRole("dialog").getByRole("button", { name: "Add", exact: true }).click();
+  await page.waitForURL(/\/admin\/clubs\/\d+$/);
+  const id = Number(page.url().split("/").at(-1));
+
+  await page.locator('textarea[name="aliases"]').fill("Les Merlús\n\n FC Ébène ");
+  await page.getByRole("button", { name: "Save" }).click();
+  await expect(page.getByText("Saved", { exact: true })).toBeVisible();
+  const [club] = await sql<{ country: string; aliases: Array<string>; search: string }>(
+    "select country, aliases, search from clubs where id = $1",
+    [id],
+  );
+  expect(club?.country).toBe("FR");
+  expect(club?.aliases).toEqual(["Les Merlús", "FC Ébène"]);
+  expect(club?.search).toContain("les merlus");
+
+  const dialog = page.getByRole("dialog");
+  await page.getByRole("button", { name: "Add period" }).click();
+  await dialog.locator('input[name="value"]').fill("ADIDAS");
+  await dialog.locator('input[name="startYear"]').fill("1990");
+  await dialog.locator('input[name="endYear"]').fill("1994");
+  await dialog.locator('input[name="sourceUrl"]').fill("https://example.com/kits");
+  await dialog.getByRole("button", { name: "Save" }).click();
+  await expect(page.getByRole("cell", { name: /^Adidas/ })).toBeVisible();
+  await page.getByRole("button", { name: "Edit period: Adidas" }).click();
+  await dialog.locator('input[name="endYear"]').fill("1996");
+  await dialog.getByRole("button", { name: "Save" }).click();
+  await expect(page.getByRole("link", { name: "1990–1996" })).toBeVisible();
+  expect(await sql("select value_key, end_year from club_kit_periods where club_id = $1", [id])).toEqual([
+    { value_key: "adidas", end_year: 1996 },
+  ]);
+  await page.getByRole("button", { name: "Delete: Adidas" }).click();
+  await confirm(page, "Delete");
+  await expect(page.getByText("Nothing yet.", { exact: false })).toBeVisible();
+
+  await page.goto("/admin/log");
+  await expect(page.getByRole("row").filter({ hasText: name })).toHaveCount(5);
+  expect(await sql("select 1 from admin_log where admin_id = $1", [admin.id])).toHaveLength(5);
+});
+
+test("suspending locks the person out, and an admin cannot be left without one", async ({ page, browser }) => {
+  const admin = await signInAsAdmin(page);
+  const otherPage = await browser.newPage({ locale: "en-GB", extraHTTPHeaders: network() });
+  const other = await signInAsMember(otherPage, "Pau Soler");
+
+  await page.goto(`/admin/people?q=${other.username}`);
+  await page.getByRole("link", { name: "Pau Soler" }).click();
+  await expect(page.getByText("@example.com")).toBeVisible();
+
+  const role = await actionOf(page, async () => {
+    await page.getByRole("button", { name: "Make admin" }).click();
+    await confirm(page, "Make admin");
+  });
+  await expect(page.getByRole("button", { name: "Remove admin" })).toBeVisible();
+  expect((await otherPage.goto("/admin"))?.status()).toBe(200);
+
+  const suspend = await actionOf(page, async () => {
+    await page.getByRole("button", { name: "Suspend", exact: true }).click();
+    await confirm(page, "Suspend");
+  });
+  await expect(page.getByRole("button", { name: "Restore account" })).toBeVisible();
+  await otherPage.goto("/add");
+  await expect(otherPage).toHaveURL(/\/suspended$/);
+  expect((await otherPage.goto("/admin"))?.status()).toBe(404);
+
+  // On one's own page there is nothing to press, and the actions refuse all the same.
+  await page.goto(`/admin/people/${admin.id}`);
+  await expect(page.getByText("This is you.", { exact: false })).toBeVisible();
+  await expect(page.getByRole("button", { name: /Suspend|admin/ })).toHaveCount(0);
+  expect(await replay(page, suspend, (suspend.postData() ?? "").replace(other.id, admin.id))).toContain(
+    '"error":"forbidden"',
+  );
+  expect(
+    await replay(page, role, (role.postData() ?? "").replace(other.id, admin.id).replace('"admin"', '"member"')),
+  ).toContain('"error":"forbidden"');
+  expect(await sql("select role, suspended_at from profiles where user_id = $1", [admin.id])).toEqual([
+    { role: "admin", suspended_at: null },
+  ]);
+
+  await page.goto(`/admin/people/${other.id}`);
+  await page.getByRole("button", { name: "Restore account" }).click();
+  await expect(page.getByRole("button", { name: "Suspend", exact: true })).toBeVisible();
+  expect((await otherPage.goto("/add"))?.status()).toBe(200);
+  await expect(otherPage).toHaveURL(/\/add$/);
+  await otherPage.close();
+});
+
+/** Signs in on the login page that is open, so that it keeps where it was going. */
+async function signInHere(page: Page, email: string): Promise<void> {
+  await page.locator('input[name="email"]').fill(email);
+  await page.locator('button[type="submit"]').click();
+  await page.locator('input[name="code"]').waitFor();
+  const hash = createHash("sha256").update("123456").digest("base64url");
+  await sql("update neon_auth.verification set value = $2 where identifier = 'sign-in-otp-' || $1", [
+    email,
+    `${hash}:0`,
+  ]);
+  await page.locator('input[name="code"]').fill("123456");
+}
+
+async function join(page: Page, code: string): Promise<string> {
+  const email = newEmail();
+  const username = email.slice(0, 12).replace("-", "_");
+  await page.goto(`/welcome?invite=${code}`);
+  await expect(page).toHaveURL(/\/login\?next=/);
+  await signInHere(page, email);
+  await page.waitForURL("**/welcome**");
+  await expect(page.locator('input[name="invite"]')).toHaveValue(code);
+  await page.locator('input[name="displayName"]').fill("Nou Vingut");
+  await page.locator('input[name="username"]').fill(username);
+  await page.locator('button[type="submit"]').click();
+  return username;
+}
+
+test("an invite link brings a signed-out newcomer in, until it is revoked", async ({ page, browser }) => {
+  await signInAsAdmin(page);
+  await page.goto("/admin/invites");
+  await page.getByRole("button", { name: "New invite" }).click();
+  await page.getByRole("dialog").locator('input[name="note"]').fill("e2e");
+  await page.getByRole("dialog").locator('input[name="maxUses"]').fill("2");
+  await page.getByRole("button", { name: "Create invite" }).click();
+  const code = (await page.getByTestId("invite-code").textContent()) ?? "";
+  expect(code).toMatch(/^[A-HJKMNP-Z2-9]{4}-[A-HJKMNP-Z2-9]{4}$/);
+  await expect(page.getByRole("textbox", { name: "Invite link" })).toHaveValue(
+    new RegExp(`/welcome\\?invite=${code}$`),
+  );
+  await page.getByRole("dialog").getByRole("button", { name: "Close" }).first().click();
+
+  const newcomer = await browser.newPage({ locale: "en-GB", extraHTTPHeaders: network() });
+  const username = await join(newcomer, code);
+  await newcomer.waitForURL((url) => url.pathname === "/");
+  expect(await sql("select role from profiles where username = $1 and invite_code = $2", [username, code])).toEqual([
+    { role: "member" },
+  ]);
+
+  await page.reload();
+  const invite = page.getByRole("listitem").filter({ hasText: code });
+  await expect(invite.getByRole("link", { name: `@${username}` })).toBeVisible();
+  await expect(invite).toContainText("Used 1 of 2");
+  await invite.getByRole("button", { name: "Revoke" }).click();
+  await confirm(page, "Revoke");
+  await expect(invite).toContainText("Revoked");
+
+  const late = await browser.newPage({ locale: "en-GB", extraHTTPHeaders: network() });
+  await join(late, code);
+  await expect(late.getByText("This invite doesn't work", { exact: false })).toBeVisible();
+  await newcomer.close();
+  await late.close();
+});
+
+test("the command line makes the first admin", async ({ page }) => {
+  const output = execFileSync("bun", ["scripts/create-invite.ts", "e2e"], { env: process.env }).toString();
+  const code = /[A-Z2-9]{4}-[A-Z2-9]{4}/.exec(output)?.[0] ?? "";
+  await join(page, code);
+  await page.waitForURL((url) => url.pathname === "/");
+  expect((await page.goto("/admin"))?.status()).toBe(200);
+  await expect(page.getByRole("heading", { level: 1, name: "Overview" })).toBeVisible();
+});
+
+const photoStatus = async (from: Page, photo: string) => (await from.request.get(`/api/photos/${photo}/card`)).status();
+
+test("private photos stay hidden from admins, and a report can hide a shirt", async ({ page, browser }) => {
+  const admin = await signInAsAdmin(page);
+  const ownerPage = await browser.newPage({ locale: "en-GB", extraHTTPHeaders: network() });
+  const owner = await signInAsMember(ownerPage, "Nil Ferrer");
+  const club = await addClub(`Sporting ${unique()}`);
+  const kit = await addKit(club.id, 1993);
+  const bytes = await sharp({ create: { width: 200, height: 260, channels: 3, background: "#cf2030" } })
+    .png()
+    .toBuffer();
+  const [hidden, shown] = await Promise.all(
+    ["private", "public"].map(async (visibility) => {
+      const shirt = await addShirt(owner.id, kit, visibility);
+      // A label is kept as it comes, without cutting anything out.
+      const response = await ownerPage.request.post("/api/photos?kind=label", {
+        headers: { "content-type": "image/png" },
+        data: bytes,
+      });
+      const { data }: { data: { id: string } } = await response.json();
+      await sql("update photos set shirt_id = $2 where id = $1", [data.id, shirt]);
+      await sql(
+        `insert into scans (user_id, photo_id, shirt_id, status, club_kept, season_kept, result)
+         values ($1, $2, $3, 'done', true, false, $4)`,
+        [
+          owner.id,
+          data.id,
+          shirt,
+          JSON.stringify({
+            isShirt: true,
+            teamName: `${club.name} ${visibility}`,
+            season: 1993,
+            check: { maker: "confirmed", sponsor: "conflict", season: "unknown" },
+          }),
+        ],
+      );
+      await sql(
+        `insert into reports (reporter_id, target_type, target_id, reason, note)
+         values ($1, 'shirt', $2, 'offensive', $3)`,
+        [admin.id, shirt, `e2e ${visibility}`],
+      );
+      return { shirt, photo: data.id };
+    }),
+  );
+  if (hidden === undefined || shown === undefined) {
+    throw new Error("The shirts were not created");
+  }
+
+  expect(await photoStatus(ownerPage, hidden.photo)).toBe(200);
+  expect(await photoStatus(page, shown.photo)).toBe(200);
+  expect(await photoStatus(page, hidden.photo)).toBe(404);
+
+  for (const path of [`/admin/catalogue/${kit}`, "/admin/scans", "/admin/reports"]) {
+    await page.goto(path);
+    await expect(page.locator(`img[src*="${shown.photo}"]`), path).toBeVisible();
+    await expect(page.getByRole("img", { name: "Private photo" }).first(), path).toBeVisible();
+    expect(await page.content(), path).not.toContain(hidden.photo);
+  }
+
+  const report = page.getByRole("listitem").filter({ hasText: "e2e public" });
+  await report.getByRole("button", { name: "Make private" }).click();
+  await confirm(page, "Make private");
+  await expect(report).toHaveCount(0);
+  expect(await sql("select visibility from shirts where id = $1", [shown.shirt])).toEqual([{ visibility: "private" }]);
+  expect(await photoStatus(page, shown.photo)).toBe(404);
+  const dismissed = page.getByRole("listitem").filter({ hasText: "e2e private" });
+  await dismissed.getByRole("button", { name: "Dismiss" }).click();
+  await expect(dismissed).toHaveCount(0);
+  expect(await sql("select 1 from reports where reporter_id = $1 and resolved_at is null", [admin.id])).toHaveLength(0);
+  await ownerPage.close();
+});
