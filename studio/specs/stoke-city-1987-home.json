@@ -50,12 +50,17 @@
       "y": 258,
       "width": 54.4,
       "color": "#c71e2c"
+    },
+    {
+      "piece": "crests/stoke-city-1977",
+      "x": 622,
+      "y": 262,
+      "width": 77.1
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1987%E2%80%9388_Stoke_City_F.C._season&oldid=1388256008"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The crest is missing.",
     "The logo of the sponsor, Cristal Tiles, is missing."
   ]
 }

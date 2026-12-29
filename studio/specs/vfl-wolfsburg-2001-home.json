@@ -47,6 +47,12 @@
       "color": "#171717"
     },
     {
+      "piece": "crests/wolfsburg-1998",
+      "x": 622,
+      "y": 262,
+      "width": 84
+    },
+    {
       "piece": "sponsors/volkswagen",
       "x": 493,
       "y": 420,
@@ -55,9 +61,5 @@
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2001%E2%80%9302_VfL_Wolfsburg_season&oldid=1388263918"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The crest is missing.",
-    "The sponsor is from other years."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt.", "The sponsor is from other years."]
 }

@@ -28,14 +28,20 @@
   },
   "inside": "#fe9023",
   "cuffs": "#171717",
-  "pieces": [],
+  "pieces": [
+    {
+      "piece": "crests/wolverhampton-wanderers-1988",
+      "x": 622,
+      "y": 262,
+      "width": 71.6
+    }
+  ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_Wolverhampton_Wanderers_F.C._season&oldid=1388294559"
   ],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
     "The logo of Bukta is missing.",
-    "The crest is missing.",
     "Wikipedia names no sponsor for that season: check whether it had one."
   ]
 }

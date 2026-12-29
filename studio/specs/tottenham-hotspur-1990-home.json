@@ -38,6 +38,12 @@
       "y": 258,
       "width": 59.8,
       "color": "#10274c"
+    },
+    {
+      "piece": "crests/tottenham-hotspur-1983",
+      "x": 622,
+      "y": 262,
+      "width": 73.7
     }
   ],
   "sources": [
@@ -45,7 +51,6 @@
   ],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The crest is missing.",
     "The logo of the sponsor, Holsten, is missing.",
     "The navy line from the shoulder to the side is broken."
   ]

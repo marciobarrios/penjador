@@ -51,12 +51,17 @@
       "y": 258,
       "width": 84,
       "color": "#fbfbfb"
+    },
+    {
+      "piece": "crests/feyenoord-1997",
+      "x": 622,
+      "y": 262,
+      "width": 84
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Feyenoord_season&oldid=1388451166"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The crest is missing.",
     "The logo of the sponsor, Stad Rotterdam Verzekeringen, is missing."
   ]
 }

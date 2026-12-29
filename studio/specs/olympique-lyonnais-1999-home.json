@@ -79,6 +79,12 @@
       "y": 258,
       "width": 77.1,
       "color": "#001495"
+    },
+    {
+      "piece": "crests/olympique-lyonnais-1996",
+      "x": 622,
+      "y": 262,
+      "width": 79.3
     }
   ],
   "sources": [
@@ -86,7 +92,6 @@
   ],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The crest is missing.",
     "The logo of the sponsor, Pathé, is missing.",
     "Two stripes on the shoulders instead of three, and the blue line of the seam is missing."
   ]

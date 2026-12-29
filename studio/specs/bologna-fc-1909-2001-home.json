@@ -45,17 +45,16 @@
       "color": "#fbfbfb"
     },
     {
-      "piece": "crests/bologna",
+      "piece": "crests/bologna-1993",
       "x": 622,
       "y": 262,
-      "width": 60
+      "width": 59.8
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2001%E2%80%9302_Bologna_FC_1909_season&oldid=1388257920"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
     "The logo of the maker is from other years.",
-    "The crest is from other years.",
     "The logo of the sponsor, Area Banca, is missing."
   ]
 }

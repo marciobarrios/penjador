@@ -57,22 +57,82 @@ const SPONSORS: Record<string, Entry> = {
   NTL: { piece: "sponsors/ntl" },
 };
 
+/**
+ * The years are those in which each season starts, from dated crests in Wikipedia and in a history of crests. The ones
+ * that end in 9999 have hardly changed since, as far as we know.
+ */
 const CRESTS: Record<string, ReadonlyArray<Entry>> = {
-  "fc-barcelona": [{ piece: "crests/barcelona-1992", years: [1974, 2002] }],
-  "manchester-united": [{ piece: "crests/manchester-united-1992", years: [1973, 1998] }],
-  arsenal: [{ piece: "crests/arsenal-1991", years: [1990, 1994] }],
-  "afc-ajax": [{ piece: "crests/ajax-1990", years: [1990, 2025] }],
-  // Free drawings of today's crests. The years are those since which they have hardly changed, as far as we know.
-  "ac-milan": [{ piece: "crests/ac-milan", years: [1998, 9999] }],
-  "ss-lazio": [{ piece: "crests/ss-lazio", years: [1993, 9999] }],
-  "borussia-dortmund": [{ piece: "crests/borussia-dortmund", years: [1993, 9999] }],
-  "bologna-fc-1909": [{ piece: "crests/bologna", years: [2005, 9999] }],
-  "vfb-stuttgart": [{ piece: "crests/vfb-stuttgart", years: [2014, 9999] }],
-  "besiktas-j-k": [{ piece: "crests/besiktas", years: [2010, 9999] }],
-  "udinese-calcio": [{ piece: "crests/udinese", years: [2010, 9999] }],
-  "se-palmeiras": [{ piece: "crests/palmeiras", years: [2012, 9999] }],
+  "ac-milan": [
+    { piece: "crests/ac-milan-1979", years: [1979, 1985] },
+    { piece: "crests/ac-milan", years: [1998, 9999] },
+  ],
+  "acf-fiorentina": [{ piece: "crests/fiorentina-1992", years: [1992, 2001] }],
+  "afc-ajax": [
+    { piece: "crests/ajax-1928", years: [1928, 1989] },
+    { piece: "crests/ajax-1990", years: [1990, 2025] },
+  ],
+  "afc-bournemouth": [{ piece: "crests/bournemouth-1994", years: [1994, 2012] }],
+  arsenal: [
+    { piece: "crests/arsenal-1978", years: [1978, 1989] },
+    { piece: "crests/arsenal-1991", years: [1990, 1994] },
+  ],
+  "as-roma": [{ piece: "crests/roma-1979", years: [1979, 1996] }],
+  "aston-villa": [{ piece: "crests/aston-villa-1973", years: [1973, 1991] }],
   "atalanta-bc": [{ piece: "crests/atalanta", years: [1993, 9999] }],
-  "newcastle-united": [{ piece: "crests/newcastle-united-1995", years: [1988, 2100] }],
+  "athletic-club": [{ piece: "crests/athletic-club-1995", years: [1995, 9999] }],
+  "atletico-madrid": [{ piece: "crests/atletico-madrid-1947", years: [1947, 2016] }],
+  "besiktas-j-k": [{ piece: "crests/besiktas", years: [2000, 9999] }],
+  "bologna-fc-1909": [
+    { piece: "crests/bologna-1993", years: [1993, 2017] },
+    { piece: "crests/bologna", years: [2018, 9999] },
+  ],
+  "borussia-dortmund": [{ piece: "crests/borussia-dortmund", years: [1993, 9999] }],
+  "brighton-and-hove-albion": [{ piece: "crests/brighton-and-hove-albion-1980", years: [1980, 1997] }],
+  "cagliari-calcio": [{ piece: "crests/cagliari-1993", years: [1993, 1995] }],
+  celtic: [{ piece: "crests/celtic-1995", years: [1995, 9999] }],
+  "cr-flamengo": [{ piece: "crests/flamengo-monogram", years: [1980, 9999] }],
+  "eintracht-frankfurt": [{ piece: "crests/eintracht-frankfurt-1998", years: [1998, 9999] }],
+  "fc-barcelona": [{ piece: "crests/barcelona-1992", years: [1974, 2002] }],
+  "fc-bayern-munich": [{ piece: "crests/bayern-munich-1954", years: [1954, 1995] }],
+  "fc-porto": [{ piece: "crests/porto-1922", years: [1922, 9999] }],
+  feyenoord: [{ piece: "crests/feyenoord-1997", years: [1997, 2008] }],
+  fulham: [{ piece: "crests/fulham-1982", years: [1982, 1983] }],
+  "inter-milan": [{ piece: "crests/inter-1979", years: [1979, 1987] }],
+  "juventus-fc": [{ piece: "crests/juventus-1989", years: [1989, 2003] }],
+  "leicester-city": [{ piece: "crests/leicester-city-2002", years: [2002, 2008] }],
+  "lille-osc": [{ piece: "crests/lille-1997", years: [1997, 2001] }],
+  "manchester-city": [{ piece: "crests/manchester-city-1981", years: [1981, 1996] }],
+  "manchester-united": [{ piece: "crests/manchester-united-1992", years: [1973, 1998] }],
+  "newcastle-united": [
+    { piece: "crests/newcastle-united-1983", years: [1983, 1987] },
+    { piece: "crests/newcastle-united-1995", years: [1988, 2100] },
+  ],
+  "nottingham-forest": [{ piece: "crests/nottingham-forest-1974", years: [1974, 9999] }],
+  "olympique-de-marseille": [{ piece: "crests/olympique-de-marseille-1993", years: [1993, 2003] }],
+  "olympique-lyonnais": [{ piece: "crests/olympique-lyonnais-1996", years: [1996, 2005] }],
+  rangers: [{ piece: "crests/rangers-1990", years: [1990, 1994] }],
+  "real-madrid": [{ piece: "crests/real-madrid-1941", years: [1941, 2000] }],
+  "s-l-benfica": [{ piece: "crests/benfica-1930", years: [1930, 1998] }],
+  "se-palmeiras": [{ piece: "crests/palmeiras", years: [1993, 9999] }],
+  southampton: [{ piece: "crests/southampton-1974", years: [1974, 1994] }],
+  "ss-lazio": [{ piece: "crests/ss-lazio", years: [1993, 9999] }],
+  "ssc-napoli": [{ piece: "crests/napoli-1980", years: [1980, 2001] }],
+  "stoke-city": [{ piece: "crests/stoke-city-1977", years: [1977, 1991] }],
+  sunderland: [{ piece: "crests/sunderland-1972", years: [1972, 1996] }],
+  "swansea-city": [{ piece: "crests/swansea-city-1992", years: [1992, 1997] }],
+  "tottenham-hotspur": [{ piece: "crests/tottenham-hotspur-1983", years: [1983, 2005] }],
+  "udinese-calcio": [
+    { piece: "crests/udinese-1995", years: [1995, 2009] },
+    { piece: "crests/udinese", years: [2010, 9999] },
+  ],
+  valencia: [{ piece: "crests/valencia-2001", years: [2001, 2008] }],
+  "vfb-stuttgart": [
+    { piece: "crests/vfb-stuttgart-1994", years: [1994, 2013] },
+    { piece: "crests/vfb-stuttgart", years: [2014, 9999] },
+  ],
+  "vfl-wolfsburg": [{ piece: "crests/wolfsburg-1998", years: [1998, 2001] }],
+  watford: [{ piece: "crests/watford-1982", years: [1982, 1999] }],
+  "wolverhampton-wanderers": [{ piece: "crests/wolverhampton-wanderers-1988", years: [1988, 1992] }],
 };
 
 async function logo(

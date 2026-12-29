@@ -72,7 +72,7 @@
       }
     },
     {
-      "piece": "crests/udinese",
+      "piece": "crests/udinese-1995",
       "x": 622,
       "y": 262,
       "width": 84
@@ -81,7 +81,6 @@
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Udinese_Calcio_season&oldid=1388258951"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The crest is from other years.",
     "The logo of the sponsor, Millionaire Market, is missing."
   ]
 }

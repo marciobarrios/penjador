@@ -63,10 +63,10 @@
       "color": "#fbfbfb"
     },
     {
-      "piece": "crests/arsenal-1991",
+      "piece": "crests/arsenal-1978",
       "x": 622,
       "y": 262,
-      "width": 79.8
+      "width": 84
     },
     {
       "piece": "sponsors/jvc",
@@ -77,5 +77,5 @@
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1989%E2%80%9390_Arsenal_F.C._season&oldid=1388293062"],
-  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt.", "The crest is from other years."]
+  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt."]
 }

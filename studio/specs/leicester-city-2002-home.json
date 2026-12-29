@@ -40,6 +40,12 @@
       "color": "#fbfbfb"
     },
     {
+      "piece": "crests/leicester-city-2002",
+      "x": 622,
+      "y": 262,
+      "width": 84
+    },
+    {
       "piece": "sponsors/lg",
       "x": 493,
       "y": 420,
@@ -49,7 +55,6 @@
   "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Leicester_City_F.C._season&oldid=1388261790"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the maker is from other years.",
-    "The crest is missing."
+    "The logo of the maker is from other years."
   ]
 }

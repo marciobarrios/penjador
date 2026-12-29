@@ -37,6 +37,12 @@
       "color": "#fbfbfb"
     },
     {
+      "piece": "crests/napoli-1980",
+      "x": 622,
+      "y": 262,
+      "width": 84
+    },
+    {
       "piece": "sponsors/voiello",
       "x": 493,
       "y": 420,
@@ -45,5 +51,5 @@
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_SSC_Napoli_season&oldid=1388258307"],
-  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt.", "The crest is missing."]
+  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt."]
 }

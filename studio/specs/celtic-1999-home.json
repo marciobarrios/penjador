@@ -65,6 +65,12 @@
       "color": "#171717"
     },
     {
+      "piece": "crests/celtic-1995",
+      "x": 622,
+      "y": 262,
+      "width": 84
+    },
+    {
       "piece": "sponsors/ntl",
       "x": 493,
       "y": 420,
@@ -76,7 +82,6 @@
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
     "The sleeves have a design that could not be read.",
-    "The crest is missing.",
     "The hoops of the sleeves are missing or too thin.",
     "The collar is black instead of green and white."
   ]

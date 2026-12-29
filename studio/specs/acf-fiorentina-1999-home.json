@@ -40,6 +40,12 @@
       "color": "#fbfbfb"
     },
     {
+      "piece": "crests/fiorentina-1992",
+      "x": 622,
+      "y": 262,
+      "width": 65.3
+    },
+    {
       "piece": "sponsors/toyota",
       "x": 493,
       "y": 420,
@@ -50,7 +56,6 @@
   "sources": ["https://en.wikipedia.org/w/index.php?title=1999%E2%80%932000_AC_Fiorentina_season&oldid=1389261053"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The crest is missing.",
     "The tape of the sleeves and the inner line of the sides are missing."
   ]
 }

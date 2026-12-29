@@ -63,10 +63,10 @@
   "inside": "#c71e2c",
   "pieces": [
     {
-      "piece": "crests/ac-milan",
+      "piece": "crests/ac-milan-1979",
       "x": 622,
       "y": 262,
-      "width": 58.7
+      "width": 84
     },
     {
       "piece": "sponsors/hitachi",
@@ -80,7 +80,6 @@
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
     "The sleeves have a design that could not be read.",
-    "The logo of Ennerre is missing.",
-    "The crest is from other years."
+    "The logo of Ennerre is missing."
   ]
 }

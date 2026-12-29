@@ -40,6 +40,12 @@
       "y": 258,
       "width": 84,
       "color": "#171717"
+    },
+    {
+      "piece": "crests/nottingham-forest-1974",
+      "x": 622,
+      "y": 262,
+      "width": 54.4
     }
   ],
   "sources": [
@@ -47,7 +53,6 @@
   ],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The crest is missing.",
     "The logo of the sponsor, Shipstones, is missing."
   ]
 }

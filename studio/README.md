@@ -67,15 +67,19 @@ Measured in December 2026 with 50 clubs and one season of each between 1980 and 
 | Neck: shape and colours          | 45    | 5                        | –       |
 | Logo of the maker                | 39    | 5                        | 6       |
 | Sponsor                          | 16    | 1                        | 26      |
-| Crest                            | 5     | 9                        | 36      |
+| Crest                            | 50    | 0                        | 0       |
 
-- Two came out with nothing to add, and 32 have both cloth and neck right.
+- Eight came out with nothing to add, and 32 have both cloth and neck right.
+- The crests are right for their years, going by dated crests in Wikipedia and one history of crests. Whether each shirt
+  had that crest, and in those colours, was **not** checked against photos. Least sure: AC Milan 1982, Arsenal 1989,
+  Flamengo 1981, Fulham 1982, Nottingham Forest 1992 and Rangers 1994.
 - In 7 more, Wikipedia names no sponsor for that season, which may be right or not.
 - Cloth and neck were compared by eye with Wikipedia's drawing, **not with the real shirts**: if the drawing is wrong,
   so is the draft. `wikipedia/looked-at.json` says what is wrong in each one, and it goes to the notes of the spec.
 - The reader was improved while looking at these same 50, so expect somewhat worse from others.
 - What fails is thin: lines of one point, tapes with logos, prints, and sleeves with several designs.
-- Which years each logo is right for (`wikipedia/logos.ts`) was written from memory. Check it when approving.
+- Which years each logo of a maker or a sponsor is right for (`wikipedia/logos.ts`) was written from memory. Check it
+  when approving.
 - Commons allows some 17 to 45 files every ten minutes. When it says no, wait and run it again.
 
 ## Adding a shirt
