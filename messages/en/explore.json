@@ -1,1 +1,53 @@
-{}
+{
+  "title": "Explore",
+  "search": "Search",
+  "searchPlaceholder": "Club, season, sponsor, player or collector",
+  "filters": {
+    "label": "Filters",
+    "decade": "Decade",
+    "maker": "Maker",
+    "country": "Country",
+    "color": "Colour",
+    "clear": "Clear"
+  },
+  "decade": "{decade}s",
+  "clubs": "Clubs",
+  "collectors": "Collectors",
+  "kits": "Kits",
+  "shirts": "Shirts",
+  "recent": "Recently hung",
+  "more": "Older shirts",
+  "newest": "Back to the newest",
+  "emptyTitle": "Nothing here",
+  "emptyBody": "Try fewer filters or other words.",
+  "emptyAll": "No public shirts yet. Yours could be the first.",
+  "club": {
+    "national": "National team",
+    "founded": "Founded in {year}",
+    "wikipedia": "Wikipedia",
+    "timeline": "Who wore what",
+    "timelineBody": "Makers and shirt sponsors, season by season.",
+    "makers": "Makers",
+    "sponsors": "Sponsors",
+    "source": "Source",
+    "kits": "Kits by season",
+    "noKits": "Nobody has added a kit of this team yet.",
+    "shirts": "People's shirts",
+    "noShirts": "No public shirts of this team yet."
+  },
+  "kit": {
+    "pending": "Entry waiting for review",
+    "maker": "Maker",
+    "sponsor": "Sponsor",
+    "colors": "Colours",
+    "pattern": "Design",
+    "add": "Add to my rail",
+    "want": "I want it",
+    "youHave": "You have it",
+    "youWant": "You want it",
+    "search": "Search it on Football Kit Archive",
+    "owners": "{count, plural, =0 {Nobody has it yet} one {# collector has it} other {# collectors have it}}",
+    "wanted": "{count, plural, =0 {Nobody is looking for it} one {# collector wants it} other {# collectors want it}}",
+    "drawing": "Drawing of the {club} {season} {kind} shirt"
+  }
+}

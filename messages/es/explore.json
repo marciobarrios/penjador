@@ -1,1 +1,53 @@
-{}
+{
+  "title": "Explorar",
+  "search": "Buscar",
+  "searchPlaceholder": "Club, temporada, patrocinador, jugador o coleccionista",
+  "filters": {
+    "label": "Filtros",
+    "decade": "Década",
+    "maker": "Marca",
+    "country": "País",
+    "color": "Color",
+    "clear": "Quitar filtros"
+  },
+  "decade": "Años {decade}",
+  "clubs": "Equipos",
+  "collectors": "Coleccionistas",
+  "kits": "Equipaciones",
+  "shirts": "Camisetas",
+  "recent": "Recién colgadas",
+  "more": "Ver camisetas anteriores",
+  "newest": "Volver a las más recientes",
+  "emptyTitle": "No hay nada por aquí",
+  "emptyBody": "Prueba con menos filtros u otras palabras.",
+  "emptyAll": "Todavía no hay camisetas públicas. La tuya puede ser la primera.",
+  "club": {
+    "national": "Selección",
+    "founded": "Fundado en {year}",
+    "wikipedia": "Wikipedia",
+    "timeline": "Quién vistió qué",
+    "timelineBody": "Marcas y patrocinadores de la camiseta, temporada a temporada.",
+    "makers": "Marcas",
+    "sponsors": "Patrocinadores",
+    "source": "Fuente",
+    "kits": "Equipaciones por temporada",
+    "noKits": "Todavía nadie ha añadido ninguna equipación de este equipo.",
+    "shirts": "Camisetas de la gente",
+    "noShirts": "Todavía no hay camisetas públicas de este equipo."
+  },
+  "kit": {
+    "pending": "Ficha pendiente de revisar",
+    "maker": "Marca",
+    "sponsor": "Patrocinador",
+    "colors": "Colores",
+    "pattern": "Diseño",
+    "add": "Añadir a mi perchero",
+    "want": "La quiero",
+    "youHave": "La tienes",
+    "youWant": "La quieres",
+    "search": "Buscarla en Football Kit Archive",
+    "owners": "{count, plural, =0 {Nadie la tiene todavía} one {La tiene # coleccionista} other {La tienen # coleccionistas}}",
+    "wanted": "{count, plural, =0 {Nadie la busca} one {La quiere # coleccionista} other {La quieren # coleccionistas}}",
+    "drawing": "Dibujo de la camiseta de {club}, {season}, {kind}"
+  }
+}

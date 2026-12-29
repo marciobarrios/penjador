@@ -19,15 +19,7 @@ import {
   MenuTrigger,
 } from "@/components/ui/menu";
 import { locales } from "@/i18n/config";
-
-export function initials(name: string): string {
-  return name
-    .split(/\s+/)
-    .slice(0, 2)
-    .map((word) => Array.from(word)[0] ?? "")
-    .join("")
-    .toUpperCase();
-}
+import { initials } from "@/lib/initials";
 
 export function AccountMenu({
   account,

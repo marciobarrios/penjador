@@ -4,6 +4,7 @@ import { getTranslations } from "next-intl/server";
 import type { ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import type { Viewer } from "@/server/session";
+import { cn } from "@/lib/utils";
 import { AccountMenu } from "./account-menu";
 import { ActivityLink } from "./activity-link";
 import { LocaleSwitch } from "./locale-switch";
@@ -58,7 +59,13 @@ export async function AppShell({ viewer, children }: { viewer: Viewer | null; ch
       <main className="flex flex-1 flex-col pb-24 sm:pb-12" id="content">
         {children}
       </main>
-      <footer className="mx-auto hidden w-full max-w-7xl items-center justify-between gap-4 px-4 py-6 text-muted-foreground text-sm sm:flex sm:px-6">
+      <footer
+        className={cn(
+          "mx-auto w-full max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-6 text-muted-foreground text-sm sm:flex sm:px-6",
+          // Members have the bar below on phones, and find these pages in their settings.
+          viewer === null ? "flex" : "hidden",
+        )}
+      >
         <nav className="flex gap-4">
           <NavLink href="/about">{t("about")}</NavLink>
           <NavLink href="/privacy">{t("privacy")}</NavLink>

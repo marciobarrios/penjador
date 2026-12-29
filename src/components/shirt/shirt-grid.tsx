@@ -1,14 +1,25 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
+import { LikeButton } from "@/components/social/like-button";
 import type { ShirtCard } from "@/lib/shirt";
 import { NeckLabel } from "./neck-label";
 import { ShirtImage } from "./shirt-image";
 
 /** The same shirts as the rail, for finding one among many. */
-export function ShirtGrid({ shirts, showOwner = false }: { shirts: ReadonlyArray<ShirtCard>; showOwner?: boolean }) {
+export function ShirtGrid({
+  shirts,
+  showOwner = false,
+  action,
+}: {
+  shirts: ReadonlyArray<ShirtCard>;
+  showOwner?: boolean;
+  /** Something else to do with each shirt, next to its heart. */
+  action?: (shirt: ShirtCard) => ReactNode;
+}) {
   return (
     <ul className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
       {shirts.map((shirt) => (
-        <li className="min-w-0" key={shirt.id}>
+        <li className="flex min-w-0 flex-col" key={shirt.id}>
           <Link
             className="group flex flex-col items-center rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-ring"
             href={`/shirt/${shirt.id}`}
@@ -18,14 +29,18 @@ export function ShirtGrid({ shirts, showOwner = false }: { shirts: ReadonlyArray
             </span>
             <NeckLabel className="relative -mt-3" shirt={shirt} />
           </Link>
-          {showOwner && (
-            <Link
-              className="mt-1.5 block truncate text-center text-muted-foreground text-sm underline-offset-4 hover:underline"
-              href={`/@${shirt.owner.username}`}
-            >
-              @{shirt.owner.username}
-            </Link>
-          )}
+          <div className="mt-1.5 flex min-w-0 items-center justify-center gap-1">
+            {showOwner && (
+              <Link
+                className="min-w-0 truncate text-muted-foreground text-sm underline-offset-4 hover:underline"
+                href={`/@${shirt.owner.username}`}
+              >
+                @{shirt.owner.username}
+              </Link>
+            )}
+            <LikeButton isLiked={shirt.likedByViewer} likes={shirt.likes} shirtId={shirt.id} />
+            {action?.(shirt)}
+          </div>
         </li>
       ))}
     </ul>

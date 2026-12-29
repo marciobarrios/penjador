@@ -65,19 +65,20 @@ function shapes(pattern: Pattern, second: string): ReactNode {
   }
 }
 
-/** A drawing of a shirt from its colours, for shirts without a photo. No crests or brands on purpose. */
-export function KitArt({
-  colors,
-  pattern,
-  title,
-  className,
-}: {
+type KitArtProps = {
   colors: ReadonlyArray<Color>;
   pattern: Pattern;
   title?: string;
   className?: string;
-}) {
-  const clip = useId();
+};
+
+/** A drawing of a shirt from its colours, for shirts without a photo. No crests or brands on purpose. */
+export function KitArt(props: KitArtProps) {
+  return <KitDrawing {...props} clip={useId()} />;
+}
+
+/** The same drawing without hooks, to render it into share pictures. `clip` must be unique on the page. */
+export function KitDrawing({ colors, pattern, title, className, clip }: KitArtProps & { clip: string }) {
   const main = COLORS[colors[0] ?? "grey"];
   const second = COLORS[colors[1] ?? (colors[0] === "white" ? "grey" : "white")];
   const trim = COLORS[colors[2] ?? colors[1] ?? (colors[0] === "white" ? "grey" : "white")];

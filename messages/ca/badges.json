@@ -1,1 +1,55 @@
-{}
+{
+  "earned": "Aconseguida",
+  "progress": "{progress} de {goal}",
+  "count": "{earned} de {total}",
+  "none": "Encara no té cap insígnia.",
+  "hidden": "Per aconseguir",
+  "first": {
+    "name": "Primera samarreta",
+    "how": "Penja la primera samarreta."
+  },
+  "ten": {
+    "name": "Deu al penjador",
+    "how": "Tingues 10 samarretes."
+  },
+  "fifty": {
+    "name": "Mig centenar",
+    "how": "Tingues 50 samarretes."
+  },
+  "hundred": {
+    "name": "Utilleria",
+    "how": "Tingues 100 samarretes."
+  },
+  "decades": {
+    "name": "Cinc dècades",
+    "how": "Samarretes de cinc dècades diferents."
+  },
+  "countries": {
+    "name": "Volta al món",
+    "how": "Equips de deu països."
+  },
+  "national": {
+    "name": "Internacional",
+    "how": "Samarretes de cinc seleccions."
+  },
+  "loyal": {
+    "name": "Fidelitat",
+    "how": "Un equip en cinc temporades seguides."
+  },
+  "fullSet": {
+    "name": "Les tres",
+    "how": "Primera, segona i tercera d'una mateixa temporada."
+  },
+  "keeper": {
+    "name": "Bones mans",
+    "how": "Tres samarretes de porter."
+  },
+  "matchWorn": {
+    "name": "Suada de veritat",
+    "how": "Una samarreta portada en un partit."
+  },
+  "makers": {
+    "name": "Cinc marques",
+    "how": "Samarretes de cinc marques."
+  }
+}

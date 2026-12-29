@@ -1,1 +1,50 @@
-{}
+{
+  "about": {
+    "title": "About Penjador",
+    "intro": "Penjador is a place to keep a collection of vintage football shirts. You take a photo, the shirt is cut out, its crest, maker and sponsor are read and checked, and it hangs on your rail. “Penjador” is Catalan for “hanger”.",
+    "betaTitle": "Invite-only beta",
+    "beta": "Penjador is being tried out by a small group. To hang shirts you need an invite. Things will change, and some will break.",
+    "sourcesTitle": "Where the data comes from",
+    "wikidata": "Teams and their details come from <link>Wikidata</link>, published under CC0.",
+    "wikipedia": "Makers and sponsors by season come from <link>Wikipedia</link>, under CC BY-SA. Each team's page links to its source.",
+    "models": "The background is removed on our own server with two open models, <u2net>U-2-Net</u2net> and <isnet>IS-Net</isnet> (Apache 2.0).",
+    "independentTitle": "Independent",
+    "independent": "Penjador is not affiliated with any club, national team, brand or with Football Kit Archive. Names and brands belong to their owners. We link to Football Kit Archive so you can look a shirt up there; we take nothing from it."
+  },
+  "privacy": {
+    "title": "Privacy",
+    "intro": "What Penjador keeps about you, what it is for and who handles it. No ads and no analytics or tracking tools.",
+    "controllerTitle": "Who is responsible",
+    "controllerTodo": "TODO: name and contact of the person responsible for this data. To be completed before the beta opens.",
+    "keepTitle": "What we keep",
+    "keep": {
+      "account": "Your email address, to send you sign-in codes. While you are signed in, the session also records your network address and browser.",
+      "profile": "Your profile: username, name, bio, language, visibility and the invite you used.",
+      "shirts": "Your shirts and their photos, with what you write about them. The photo's metadata, including where it was taken, is removed on arrival. Photos you upload but never save are deleted after a day, when you next upload one.",
+      "social": "Who you follow, what you like, your lists and the reports you send.",
+      "readings": "For each automatic reading: what the AI answered, how long it took and what it cost, to limit its use and see how often it is right.",
+      "limits": "To stop abuse of the sign-in form, a coded fingerprint of the email and network address that ask for a code. It is deleted after about a day."
+    },
+    "seeTitle": "Who can see it",
+    "see": {
+      "public": "Public profiles, shirts and lists can be seen by anyone, signed in or not. Private ones only by you.",
+      "price": "What you paid and when you bought a shirt are only shown to you.",
+      "team": "The people who run Penjador can access the data, private photos included, to keep the service working and to look into reports."
+    },
+    "whoTitle": "Who handles it for us",
+    "who": {
+      "vercel": "Vercel hosts the app, on servers in Frankfurt, keeps technical logs of requests and caches public photos.",
+      "neon": "Neon stores the database and the photos, in Frankfurt, and runs the sign-in, including the email with your code.",
+      "ai": "When you add a shirt from a photo, that photo is sent through Vercel AI Gateway to the AI model that reads it: Google's Gemini or, if it fails, an OpenAI model. They may process it outside the European Union, under their own terms. If you prefer not to, add the shirt without a photo and attach it afterwards."
+    },
+    "cookiesTitle": "Cookies",
+    "cookies": "Only the ones needed: one to keep you signed in and one to remember your language.",
+    "rightsTitle": "Your choices",
+    "rights": {
+      "change": "Change or delete any shirt, list or profile detail whenever you like.",
+      "export": "Download your collection as a CSV file from <link>your settings</link>.",
+      "delete": "Delete your account from the same place. It removes your photos, shirts, lists, profile and sign-in. What remains carries no name: reports you sent and the cost of past readings. Entries you added to the shared catalogue stay if other people use them. The database provider keeps a short restore history that expires on its own.",
+      "ask": "Ask the person responsible for anything else about your data, or complain to your data protection authority."
+    }
+  }
+}

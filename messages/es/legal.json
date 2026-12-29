@@ -1,1 +1,50 @@
-{}
+{
+  "about": {
+    "title": "Sobre Penjador",
+    "intro": "Penjador es un sitio para guardar tu colección de camisetas de fútbol antiguas. Haces una foto, la camiseta se recorta, se leen el escudo, la marca y el patrocinador, se comprueban y queda colgada en tu perchero. «Penjador» significa «percha» en catalán.",
+    "betaTitle": "Beta con invitación",
+    "beta": "Penjador lo está probando un grupo pequeño. Para colgar camisetas hace falta una invitación. Habrá cambios y alguna cosa fallará.",
+    "sourcesTitle": "De dónde salen los datos",
+    "wikidata": "Los equipos y sus datos salen de <link>Wikidata</link>, publicados con licencia CC0.",
+    "wikipedia": "Las marcas y los patrocinadores de cada temporada salen de <link>Wikipedia</link>, con licencia CC BY-SA. La página de cada equipo enlaza a su fuente.",
+    "models": "El fondo se quita en nuestro propio servidor con dos modelos abiertos, <u2net>U-2-Net</u2net> e <isnet>IS-Net</isnet> (Apache 2.0).",
+    "independentTitle": "Independiente",
+    "independent": "Penjador no tiene relación con ningún club, selección ni marca, ni con Football Kit Archive. Los nombres y las marcas son de sus titulares. Enlazamos a Football Kit Archive para que puedas consultar allí una camiseta; no copiamos nada."
+  },
+  "privacy": {
+    "title": "Privacidad",
+    "intro": "Qué guarda Penjador sobre ti, para qué y quién lo trata. No hay publicidad ni herramientas de analítica o seguimiento.",
+    "controllerTitle": "Quién es responsable",
+    "controllerTodo": "PENDIENTE: nombre y contacto de quien es responsable de estos datos. Se completará antes de abrir la beta.",
+    "keepTitle": "Qué guardamos",
+    "keep": {
+      "account": "Tu correo electrónico, para enviarte los códigos de acceso. Mientras tienes la sesión abierta, se anotan también tu dirección de red y tu navegador.",
+      "profile": "Tu perfil: nombre de usuario, nombre, descripción, idioma, visibilidad y la invitación que usaste.",
+      "shirts": "Tus camisetas y sus fotos, con lo que escribas de ellas. Los metadatos de la foto, incluido el lugar donde se hizo, se borran al recibirla. Las fotos que subes y no llegas a guardar se eliminan pasado un día, la próxima vez que subas otra.",
+      "social": "A quién sigues, tus me gusta, tus listas y las denuncias que envías.",
+      "readings": "De cada lectura automática: qué respondió la IA, cuánto tardó y cuánto costó, para limitar el uso y saber cuántas veces acierta.",
+      "limits": "Para evitar abusos al entrar, una huella cifrada del correo y de la dirección de red que piden un código. Se elimina al cabo de un día aproximadamente."
+    },
+    "seeTitle": "Quién puede verlo",
+    "see": {
+      "public": "Los perfiles, camisetas y listas públicos los puede ver cualquiera, con o sin cuenta. Los privados, solo tú.",
+      "price": "Lo que pagaste y cuándo compraste una camiseta solo se te muestra a ti.",
+      "team": "Quienes administran Penjador pueden acceder a los datos, incluidas las fotos privadas, para mantener el servicio y revisar denuncias."
+    },
+    "whoTitle": "Quién lo trata por nosotros",
+    "who": {
+      "vercel": "Vercel aloja la aplicación, en servidores de Fráncfort, guarda registros técnicos de las peticiones y mantiene en caché las fotos públicas.",
+      "neon": "Neon guarda la base de datos y las fotos, en Fráncfort, y gestiona el acceso, incluido el correo con tu código.",
+      "ai": "Cuando añades una camiseta a partir de una foto, esa foto se envía a través de Vercel AI Gateway al modelo de IA que la lee: Gemini, de Google, o, si falla, un modelo de OpenAI. Pueden tratarla fuera de la Unión Europea, según sus propias condiciones. Si prefieres que no, añade la camiseta sin foto y súbela después."
+    },
+    "cookiesTitle": "Cookies",
+    "cookies": "Solo las necesarias: una para mantener la sesión y otra para recordar tu idioma.",
+    "rightsTitle": "Lo que puedes hacer",
+    "rights": {
+      "change": "Cambiar o eliminar cualquier camiseta, lista o dato del perfil cuando quieras.",
+      "export": "Descargar tu colección en un archivo CSV desde <link>tus ajustes</link>.",
+      "delete": "Eliminar tu cuenta desde el mismo sitio. Se borran tus fotos, camisetas, listas, perfil y acceso. Lo que queda no lleva tu nombre: las denuncias que enviaste y el coste de las lecturas. Las fichas que añadiste al catálogo común se mantienen si las usa otra gente. El proveedor de la base de datos conserva un breve historial de restauración que caduca solo.",
+      "ask": "Pedir a la persona responsable cualquier otra cosa sobre tus datos, o reclamar ante la autoridad de protección de datos."
+    }
+  }
+}

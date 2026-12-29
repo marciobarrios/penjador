@@ -1,1 +1,53 @@
-{}
+{
+  "title": "Explora",
+  "search": "Cerca",
+  "searchPlaceholder": "Club, temporada, patrocinador, jugador o col·leccionista",
+  "filters": {
+    "label": "Filtres",
+    "decade": "Dècada",
+    "maker": "Marca",
+    "country": "País",
+    "color": "Color",
+    "clear": "Treu els filtres"
+  },
+  "decade": "Anys {decade}",
+  "clubs": "Equips",
+  "collectors": "Col·leccionistes",
+  "kits": "Equipacions",
+  "shirts": "Samarretes",
+  "recent": "Acabades de penjar",
+  "more": "Mostra samarretes anteriors",
+  "newest": "Torna a les més recents",
+  "emptyTitle": "Aquí no hi ha res",
+  "emptyBody": "Prova amb menys filtres o altres paraules.",
+  "emptyAll": "Encara no hi ha cap samarreta pública. La teva pot ser la primera.",
+  "club": {
+    "national": "Selecció",
+    "founded": "Fundat el {year}",
+    "wikipedia": "Wikipedia",
+    "timeline": "Qui va vestir què",
+    "timelineBody": "Marques i patrocinadors de la samarreta, temporada a temporada.",
+    "makers": "Marques",
+    "sponsors": "Patrocinadors",
+    "source": "Font",
+    "kits": "Equipacions per temporada",
+    "noKits": "Encara ningú no ha afegit cap equipació d'aquest equip.",
+    "shirts": "Samarretes de la gent",
+    "noShirts": "Encara no hi ha cap samarreta pública d'aquest equip."
+  },
+  "kit": {
+    "pending": "Fitxa pendent de revisar",
+    "maker": "Marca",
+    "sponsor": "Patrocinador",
+    "colors": "Colors",
+    "pattern": "Disseny",
+    "add": "Afegeix al meu penjador",
+    "want": "La vull",
+    "youHave": "La tens",
+    "youWant": "La vols",
+    "search": "Cerca-la a Football Kit Archive",
+    "owners": "{count, plural, =0 {Encara no la té ningú} one {La té # col·leccionista} other {La tenen # col·leccionistes}}",
+    "wanted": "{count, plural, =0 {Ningú la busca} one {La vol # col·leccionista} other {La volen # col·leccionistes}}",
+    "drawing": "Dibuix de la samarreta del {club}, {season}, {kind}"
+  }
+}

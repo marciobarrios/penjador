@@ -1,1 +1,55 @@
-{}
+{
+  "earned": "Conseguida",
+  "progress": "{progress} de {goal}",
+  "count": "{earned} de {total}",
+  "none": "Todavía no tiene insignias.",
+  "hidden": "Por conseguir",
+  "first": {
+    "name": "Primera camiseta",
+    "how": "Cuelga tu primera camiseta."
+  },
+  "ten": {
+    "name": "Diez en el perchero",
+    "how": "Ten 10 camisetas."
+  },
+  "fifty": {
+    "name": "Medio centenar",
+    "how": "Ten 50 camisetas."
+  },
+  "hundred": {
+    "name": "Utillería",
+    "how": "Ten 100 camisetas."
+  },
+  "decades": {
+    "name": "Cinco décadas",
+    "how": "Camisetas de cinco décadas distintas."
+  },
+  "countries": {
+    "name": "Vuelta al mundo",
+    "how": "Equipos de diez países."
+  },
+  "national": {
+    "name": "Internacional",
+    "how": "Camisetas de cinco selecciones."
+  },
+  "loyal": {
+    "name": "Fidelidad",
+    "how": "Un equipo en cinco temporadas seguidas."
+  },
+  "fullSet": {
+    "name": "Las tres",
+    "how": "Primera, segunda y tercera de una misma temporada."
+  },
+  "keeper": {
+    "name": "Buenas manos",
+    "how": "Tres camisetas de portero."
+  },
+  "matchWorn": {
+    "name": "Sudada de verdad",
+    "how": "Una camiseta usada en partido."
+  },
+  "makers": {
+    "name": "Cinco marcas",
+    "how": "Camisetas de cinco marcas."
+  }
+}

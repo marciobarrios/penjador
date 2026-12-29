@@ -1,1 +1,50 @@
-{}
+{
+  "about": {
+    "title": "Sobre Penjador",
+    "intro": "Penjador és un lloc per guardar la teva col·lecció de samarretes de futbol antigues. Fas una foto, la samarreta es retalla, se'n llegeixen l'escut, la marca i el patrocinador, es comproven i queda penjada al teu penjador.",
+    "betaTitle": "Beta amb invitació",
+    "beta": "Penjador l'està provant un grup petit. Per penjar samarretes cal una invitació. Hi haurà canvis i alguna cosa fallarà.",
+    "sourcesTitle": "D'on surten les dades",
+    "wikidata": "Els equips i les seves dades surten de <link>Wikidata</link>, publicades amb llicència CC0.",
+    "wikipedia": "Les marques i els patrocinadors de cada temporada surten de <link>Wikipedia</link>, amb llicència CC BY-SA. La pàgina de cada equip enllaça a la font.",
+    "models": "El fons es treu al nostre servidor amb dos models oberts, <u2net>U-2-Net</u2net> i <isnet>IS-Net</isnet> (Apache 2.0).",
+    "independentTitle": "Independent",
+    "independent": "Penjador no té cap relació amb cap club, selecció ni marca, ni amb Football Kit Archive. Els noms i les marques són dels seus titulars. Enllacem a Football Kit Archive perquè hi puguis consultar una samarreta; no en copiem res."
+  },
+  "privacy": {
+    "title": "Privacitat",
+    "intro": "Què guarda Penjador sobre tu, per a què i qui ho tracta. No hi ha publicitat ni eines d'analítica o seguiment.",
+    "controllerTitle": "Qui n'és responsable",
+    "controllerTodo": "PENDENT: nom i contacte de qui és responsable d'aquestes dades. Es completarà abans d'obrir la beta.",
+    "keepTitle": "Què guardem",
+    "keep": {
+      "account": "El teu correu electrònic, per enviar-te els codis d'accés. Mentre tens la sessió oberta, també s'anoten la teva adreça de xarxa i el navegador.",
+      "profile": "El teu perfil: nom d'usuari, nom, descripció, idioma, visibilitat i la invitació que vas fer servir.",
+      "shirts": "Les teves samarretes i les fotos, amb el que n'escriguis. Les metadades de la foto, inclòs el lloc on es va fer, s'esborren en rebre-la. Les fotos que puges i no arribes a desar s'eliminen passat un dia, la pròxima vegada que en pugis una.",
+      "social": "A qui segueixes, els teus m'agrada, les llistes i les denúncies que envies.",
+      "readings": "De cada lectura automàtica: què va respondre la IA, quant va trigar i quant va costar, per limitar-ne l'ús i saber quantes vegades l'encerta.",
+      "limits": "Per evitar abusos en entrar, una empremta xifrada del correu i de l'adreça de xarxa que demanen un codi. S'elimina al cap d'un dia aproximadament."
+    },
+    "seeTitle": "Qui ho pot veure",
+    "see": {
+      "public": "Els perfils, samarretes i llistes públics els pot veure qualsevol, amb compte o sense. Els privats, només tu.",
+      "price": "El que vas pagar i quan vas comprar una samarreta només se't mostra a tu.",
+      "team": "Qui administra Penjador pot accedir a les dades, incloses les fotos privades, per mantenir el servei i revisar denúncies."
+    },
+    "whoTitle": "Qui ho tracta per nosaltres",
+    "who": {
+      "vercel": "Vercel allotja l'aplicació, en servidors de Frankfurt, guarda registres tècnics de les peticions i manté a la memòria cau les fotos públiques.",
+      "neon": "Neon desa la base de dades i les fotos, a Frankfurt, i gestiona l'accés, inclòs el correu amb el teu codi.",
+      "ai": "Quan afegeixes una samarreta a partir d'una foto, la foto s'envia a través de Vercel AI Gateway al model d'IA que la llegeix: Gemini, de Google, o, si falla, un model d'OpenAI. La poden tractar fora de la Unió Europea, segons les seves condicions. Si prefereixes que no, afegeix la samarreta sense foto i puja-la després."
+    },
+    "cookiesTitle": "Galetes",
+    "cookies": "Només les necessàries: una per mantenir la sessió i una altra per recordar el teu idioma.",
+    "rightsTitle": "Què pots fer",
+    "rights": {
+      "change": "Canviar o eliminar qualsevol samarreta, llista o dada del perfil quan vulguis.",
+      "export": "Baixar la teva col·lecció en un fitxer CSV des de <link>la configuració</link>.",
+      "delete": "Eliminar el compte des del mateix lloc. S'esborren les fotos, samarretes, llistes, perfil i accés. El que en queda no porta el teu nom: les denúncies que vas enviar i el cost de les lectures. Les fitxes que vas afegir al catàleg comú es mantenen si les fa servir altra gent. El proveïdor de la base de dades conserva un historial de restauració breu que caduca tot sol.",
+      "ask": "Demanar a la persona responsable qualsevol altra cosa sobre les teves dades, o reclamar davant l'autoritat de protecció de dades."
+    }
+  }
+}

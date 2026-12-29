@@ -1,1 +1,55 @@
-{}
+{
+  "earned": "Earned",
+  "progress": "{progress} of {goal}",
+  "count": "{earned} of {total}",
+  "none": "No badges yet.",
+  "hidden": "Still to earn",
+  "first": {
+    "name": "First shirt",
+    "how": "Hang your first shirt."
+  },
+  "ten": {
+    "name": "Ten on the rail",
+    "how": "Have 10 shirts."
+  },
+  "fifty": {
+    "name": "Half a hundred",
+    "how": "Have 50 shirts."
+  },
+  "hundred": {
+    "name": "Kit room",
+    "how": "Have 100 shirts."
+  },
+  "decades": {
+    "name": "Five decades",
+    "how": "Shirts from five different decades."
+  },
+  "countries": {
+    "name": "World tour",
+    "how": "Teams from ten countries."
+  },
+  "national": {
+    "name": "International",
+    "how": "Shirts of five national teams."
+  },
+  "loyal": {
+    "name": "Loyal",
+    "how": "One team in five seasons in a row."
+  },
+  "fullSet": {
+    "name": "Full set",
+    "how": "Home, away and third of one season."
+  },
+  "keeper": {
+    "name": "Safe hands",
+    "how": "Three goalkeeper shirts."
+  },
+  "matchWorn": {
+    "name": "Off the pitch",
+    "how": "A match-worn shirt."
+  },
+  "makers": {
+    "name": "Five brands",
+    "how": "Shirts from five makers."
+  }
+}
