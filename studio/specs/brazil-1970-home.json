@@ -1,0 +1,38 @@
+{
+  "id": "brazil-1970-home",
+  "team": "Brazil",
+  "season": "1970",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7cb15"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7cb15"
+    }
+  ],
+  "collar": {
+    "color": "#17723c"
+  },
+  "inside": "#e3b912",
+  "cuffs": "#17723c",
+  "pieces": [
+    {
+      "piece": "crests/brazil-cbd",
+      "x": 626.0,
+      "y": 261.8,
+      "width": 74.2
+    }
+  ],
+  "sources": [
+    "https://artsandculture.google.com/asset/rivelino-shirt/LwFhgbXwnIbcOQ",
+    "https://shirtsociety.eu/articles/story-behind-the-shirt-brazil-1970-world-cup"
+  ],
+  "notes": ["The crest is a simplified drawing."]
+}

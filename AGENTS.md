@@ -12,6 +12,7 @@ Everything in this repository is in English. The interface is in Catalan, Spanis
 | `bun run dev`        | Development server                                                                 |
 | `bun run verify`     | Types, lint, format and unit tests. Run it before every commit                     |
 | `bun run test:e2e`   | Playwright against a production build (`bun run build` first) and the dev database |
+| `bun run studio`     | Makes the pictures of the catalogue's shirts: see `studio/README.md`               |
 | `bun run db:migrate` | Applies `db/migrations/*.sql`, in order, once each                                 |
 
 `NEXT_DIST_DIR=.next-x PORT=3211` lets a second build and server run next to the first one.
@@ -24,6 +25,7 @@ Next.js 16 differs from what you may remember: read the page you need in `node_m
 - `src/actions`: server actions. Each one checks the viewer and parses its input with zod, and returns a `Result` (`src/lib/result.ts`). Call them with `useAction`.
 - `src/components/ui`: coss ui components on Base UI, as published. Do not edit them, except `spinner.tsx`, whose label is translated. `components/app` and `components/shirt` are ours.
 - `src/lib`: pure code shared by server and client.
+- `studio`: makes the pictures of the catalogue's shirts, on a computer and not on the server. The app does not import it.
 - `messages/<locale>/<area>.json`: every visible text, in the three languages. A unit test checks that they have the same keys.
 - `db/migrations`: plain SQL, forward only. `db/seed`: the catalogue, built by `scripts/` from Wikidata and Wikipedia.
 

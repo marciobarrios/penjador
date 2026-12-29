@@ -1,0 +1,87 @@
+{
+  "id": "sampdoria-1990-home",
+  "team": "Sampdoria",
+  "season": "1990-91",
+  "kind": "home",
+  "status": "draft",
+  "cut": "long",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#1b49c9"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#fbfbfb",
+      "bars": [
+        [361, 38],
+        [476, 38]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#cf1322",
+      "bars": [[399, 39]]
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#161616",
+      "bars": [[438, 38]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1b49c9"
+    }
+  ],
+  "collar": {
+    "color": "#1b49c9"
+  },
+  "inside": "#1740b0",
+  "cuffs": "#1b49c9",
+  "pieces": [
+    {
+      "piece": "crests/sampdoria-shield",
+      "x": 490.0,
+      "y": 439.2,
+      "width": 87.2
+    },
+    {
+      "piece": "sponsors/erg",
+      "x": 495.1,
+      "y": 290.5,
+      "width": 277.6,
+      "color": "#fdfdfd"
+    },
+    {
+      "piece": "makers/asics-1977",
+      "x": 345,
+      "y": 216,
+      "width": 71,
+      "color": "#fdfdfd",
+      "outline": {
+        "color": "#161616",
+        "width": 1.4
+      }
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/sampdoria-baciccia",
+      "x": 866.2,
+      "y": 208,
+      "width": 99.9,
+      "height": 75.9,
+      "rotate": 90
+    }
+  ],
+  "sources": ["https://museumofjerseys.com/2021/05/19/season-in-kits-sampdoria-1990-91/"],
+  "notes": [
+    "The lettering of ERG is a common typeface, not the real one.",
+    "The badge on the sleeve is a simplified drawing."
+  ]
+}

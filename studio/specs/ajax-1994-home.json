@@ -1,0 +1,99 @@
+{
+  "id": "ajax-1994-home",
+  "team": "Ajax",
+  "season": "1994-95",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfa"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1994-diamonds",
+      "color": "#5f6b78",
+      "opacity": 0.13
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#d9101f",
+      "bars": [[324, 332]]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 324,
+        "width": 332
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1994-diamonds",
+          "color": "#6d0310",
+          "opacity": 0.2
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfa"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1994-diamonds",
+      "color": "#5f6b78",
+      "opacity": 0.13
+    }
+  ],
+  "collar": {
+    "color": "#d9101f",
+    "trims": [
+      {
+        "from": 0.86,
+        "to": 1.01,
+        "color": "#fbfbf9"
+      },
+      {
+        "from": 0.7,
+        "to": 0.78,
+        "color": "#fbfbf9"
+      }
+    ],
+    "placket": "#fbfbf9"
+  },
+  "inside": "#c40e1b",
+  "cuffs": "#d9101f",
+  "pieces": [
+    {
+      "piece": "makers/umbro",
+      "x": 386,
+      "y": 248,
+      "width": 70,
+      "color": "#fbfbfa"
+    },
+    {
+      "piece": "crests/ajax-1990",
+      "x": 493.2,
+      "y": 310.2,
+      "width": 92.4
+    },
+    {
+      "piece": "sponsors/abn-amro",
+      "x": 606,
+      "y": 418,
+      "width": 404,
+      "color": "#fbfbfa",
+      "rotate": 90
+    }
+  ],
+  "sources": [
+    "https://museumofjerseys.com/2017/12/13/seasons-meetings-no-2-ajax-v-ac-milan-1994-95/",
+    "https://www.soccerbible.com/design/miscellaneous/2026/11/the-unconventional-genius-of-ajax-s-abn-amro-kits/"
+  ],
+  "notes": ["The crest is a simplified drawing."]
+}

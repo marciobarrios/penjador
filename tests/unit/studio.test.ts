@@ -1,0 +1,157 @@
+import { describe, expect, test } from "bun:test";
+import { drawArtwork } from "../../studio/artwork.ts";
+import { changedShare } from "../../studio/baseline.ts";
+import { compose } from "../../studio/compose.ts";
+import type { Pixels } from "../../studio/compose.ts";
+import { pieceFile, readLibrary, readSpec, specIds, templateFolder } from "../../studio/files.ts";
+import { PLANTED } from "../../studio/planted.ts";
+import type { Review } from "../../studio/review.ts";
+import { ASPECTS } from "../../studio/review.ts";
+import { TECHNIQUES } from "../../studio/settings.ts";
+import { piecesOf, specSchema } from "../../studio/spec.ts";
+import { PART } from "../../studio/template.ts";
+import type { Template } from "../../studio/template.ts";
+import { score } from "../../studio/trial.ts";
+
+const specs = await Promise.all((await specIds()).map(readSpec));
+const [first] = specs;
+if (first === undefined) {
+  throw new Error("There are no specs");
+}
+
+describe("specs", () => {
+  test("every piece and template they need exists", async () => {
+    for (const spec of specs) {
+      await Promise.all(piecesOf(spec).map(pieceFile));
+      for (const technique of TECHNIQUES) {
+        expect(await Bun.file(`${templateFolder(technique, spec.cut)}/u.png`).exists()).toBe(true);
+      }
+    }
+  });
+
+  test("every spec can be drawn", async () => {
+    const library = await readLibrary(specs);
+    for (const spec of specs) {
+      const { body, sleeves } = drawArtwork(spec, library);
+      for (const svg of [body, sleeves]) {
+        // Without the pieces themselves, where any letters can turn up.
+        const drawn = svg.replaceAll(/href="data:[^"]*"/g, "");
+        expect(drawn).toStartWith("<svg");
+        expect(drawn).not.toMatch(/NaN|undefined/);
+      }
+    }
+  });
+
+  test("nothing but a path gets into a drawing as a path", () => {
+    const layer = { type: "shape", color: "#ffffff", path: 'M0 0"/><script>' };
+    expect(specSchema.safeParse({ ...first, body: [layer] }).success).toBe(false);
+  });
+
+  test("a misspelt detail is an error, not ignored", () => {
+    expect(specSchema.safeParse({ ...first, cuff: "#ffffff" }).success).toBe(false);
+  });
+});
+
+const plain = (red: number, green: number, blue: number): Pixels => ({
+  data: new Uint8Array(Array.from({ length: 4 }, () => [red, green, blue]).flat()),
+  width: 2,
+  height: 2,
+});
+/** One pixel of each kind given, fully lit, with the collar pixels at the given share of its height. */
+const template = (parts: Array<number>, share = 0): Template => ({
+  width: parts.length,
+  height: 1,
+  u: new Uint16Array(parts.length),
+  v: new Uint16Array(parts.length).fill(share * 20_000),
+  part: Uint8Array.from(parts),
+  shade: new Uint8Array(parts.length).fill(220),
+  alpha: new Uint8Array(parts.length).fill(255),
+});
+
+describe("compose", () => {
+  const artwork = { body: plain(255, 0, 0), sleeves: plain(0, 0, 255) };
+  const spec = {
+    ...first,
+    collar: { color: "#ffffff", trims: [{ from: 0.5, to: 0.8, color: "#ffff00" }] },
+    cuffs: undefined,
+  };
+
+  test("body and sleeves come from their own artwork, and the sleeve goes on where there are no cuffs", () => {
+    const out = compose(spec, artwork, template([PART.body, PART.sleeve, PART.cuff]), "3d");
+    expect([...out]).toEqual([255, 0, 0, 255, 0, 0, 255, 255, 0, 0, 255, 255]);
+  });
+
+  test("cuffs and trims have their own colours", () => {
+    const cuffs = compose({ ...spec, cuffs: "#ff00ff" }, artwork, template([PART.cuff]), "photo");
+    expect([...cuffs]).toEqual([255, 0, 255, 255]);
+    expect([...compose(spec, artwork, template([PART.collar], 0.6), "photo")]).toEqual([255, 255, 0, 255]);
+    expect([...compose(spec, artwork, template([PART.collar], 0.9), "photo")]).toEqual([255, 255, 255, 255]);
+  });
+});
+
+test("changedShare ignores what the eye does not see", () => {
+  const before = new Uint8Array([100, 100, 100, 200, 200, 200]);
+  expect(changedShare(before, new Uint8Array([104, 98, 100, 200, 200, 200]))).toBe(0);
+  expect(changedShare(before, new Uint8Array([100, 100, 200, 200, 200, 200]))).toBe(0.5);
+  expect(changedShare(before, new Uint8Array(3))).toBe(1);
+});
+
+describe("trial of the reviewer", () => {
+  test("every planted error changes its shirt and leaves a valid spec", () => {
+    for (const { shirt, error, change } of PLANTED) {
+      const spec = specs.find(({ id }) => id === shirt);
+      if (spec === undefined) {
+        throw new Error(`There is no ${shirt}`);
+      }
+      const changed = change(spec);
+      expect(specSchema.safeParse(changed).success, `${shirt}: ${error}`).toBe(true);
+      expect(JSON.stringify(changed), `${shirt}: ${error}`).not.toBe(JSON.stringify(spec));
+    }
+  });
+
+  test("finding what is also said of the untouched shirt is doubtful", () => {
+    const same = { real: "", drawing: "", verdict: "same" } as const;
+    const review = (...different: Array<keyof Review>): Review => {
+      const all: Review = {
+        clothColors: same,
+        pattern: same,
+        collarShape: same,
+        collarColors: same,
+        sleeves: same,
+        shoulders: same,
+        maker: same,
+        crest: same,
+        sponsor: same,
+      };
+      for (const aspect of different) {
+        all[aspect] = { ...same, verdict: "different" };
+      }
+      return all;
+    };
+    expect(ASPECTS).toHaveLength(9);
+    const planted = [
+      { shirt: "a", error: "no crest", aspects: ["crest"] },
+      { shirt: "a", error: "no sponsor", aspects: ["sponsor"] },
+      { shirt: "a", error: "V neck", aspects: ["collarShape"] },
+    ] as const;
+    const result = score(
+      [
+        { shirt: "a", error: null, review: review("crest"), costUsd: 1 },
+        { shirt: "a", error: "no crest", review: review("crest"), costUsd: 1 },
+        { shirt: "a", error: "no sponsor", review: review("sponsor"), costUsd: 1 },
+        { shirt: "a", error: "V neck", review: review("crest"), costUsd: 1 },
+      ],
+      planted,
+    );
+    expect(result).toEqual({
+      planted: 3,
+      found: 2,
+      missed: ["a: V neck"],
+      doubtful: ["a: no crest"],
+      untouched: 1,
+      clean: 0,
+      complaints: ["a: crest"],
+      costUsd: 4,
+    });
+  });
+});

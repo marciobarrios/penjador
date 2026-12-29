@@ -1,0 +1,116 @@
+{
+  "id": "barcelona-1992-home",
+  "team": "FC Barcelona",
+  "season": "1992-95",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c2142f"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#1d3a9b",
+      "bars": [
+        [324, 166],
+        [654, 400]
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fdfdfd",
+      "at": [40],
+      "width": 86
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c2142f",
+      "at": [39],
+      "width": 82
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1d3a9b",
+      "at": [11],
+      "width": 25
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fdfdfd",
+      "at": [9.5],
+      "width": 21
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "makers/kappa-omini",
+      "color": "#1d3a9b",
+      "at": 10,
+      "width": 24.4,
+      "every": 33,
+      "starts": [20, 16]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1d3a9b"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fdfdfd",
+      "at": [40],
+      "width": 86
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c2142f",
+      "at": [39],
+      "width": 82
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1d3a9b",
+      "at": [11],
+      "width": 25
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fdfdfd",
+      "at": [9.5],
+      "width": 21
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "makers/kappa-omini",
+      "color": "#1d3a9b",
+      "at": 10,
+      "width": 24.4,
+      "every": 33,
+      "starts": [20, 16]
+    }
+  ],
+  "collar": {
+    "color": "#1d3a9b"
+  },
+  "inside": "#a3132a",
+  "pieces": [
+    {
+      "piece": "makers/kappa-omini",
+      "x": 398,
+      "y": 250,
+      "width": 60.6,
+      "color": "#fdfdfd"
+    },
+    {
+      "piece": "crests/barcelona-1992",
+      "x": 618.0,
+      "y": 251.1,
+      "width": 67.2
+    }
+  ],
+  "sources": ["https://museumofjerseys.com/2016/04/30/barcelona-the-kappa-years/"],
+  "notes": ["The crest is a simplified drawing."]
+}

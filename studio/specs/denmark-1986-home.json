@@ -1,0 +1,228 @@
+{
+  "id": "denmark-1986-home",
+  "team": "Denmark",
+  "season": "1986",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#d9101f"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#bb0b19",
+      "start": -450,
+      "every": 11.6,
+      "width": 5.2
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#fbfbfa"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "vertical",
+          "color": "#d9101f",
+          "start": -450,
+          "every": 11.6,
+          "width": 6.4
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#d9101f"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "vertical",
+          "color": "#bb0b19",
+          "start": -450,
+          "every": 11.6,
+          "width": 5.2
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fbfbfa",
+          "at": [8],
+          "width": 62
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/hummel-chevron",
+          "color": "#d9101f",
+          "at": 16.5,
+          "width": 33,
+          "every": 36,
+          "starts": [20.5, 24.5]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#fbfbfa"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#d9101f",
+          "start": 38,
+          "every": 11.6,
+          "width": 6.4
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fbfbfa",
+          "at": [8],
+          "width": 62
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/hummel-chevron",
+          "color": "#d9101f",
+          "at": 16.5,
+          "width": 33,
+          "every": 36,
+          "starts": [20.5, 24.5]
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#1d2452",
+      "width": 5.5
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#d9101f"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "vertical",
+          "color": "#bb0b19",
+          "start": -450,
+          "every": 11.6,
+          "width": 5.2
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fbfbfa",
+          "at": [8],
+          "width": 62
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/hummel-chevron",
+          "color": "#d9101f",
+          "at": 16.5,
+          "width": 33,
+          "every": 36,
+          "starts": [20.5, 24.5]
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#7a0a14",
+          "at": [18],
+          "width": 1.6,
+          "opacity": 0.35,
+          "dash": [6, 4]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#fbfbfa"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#d9101f",
+          "start": 38,
+          "every": 11.6,
+          "width": 6.4
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fbfbfa",
+          "at": [8],
+          "width": 62
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/hummel-chevron",
+          "color": "#d9101f",
+          "at": 16.5,
+          "width": 33,
+          "every": 36,
+          "starts": [20.5, 24.5]
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#7a0a14",
+          "at": [18],
+          "width": 1.6,
+          "opacity": 0.35,
+          "dash": [6, 4]
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#fbfbf9",
+    "trims": [
+      {
+        "from": 0.42,
+        "to": 0.6,
+        "color": "#1d2452"
+      }
+    ]
+  },
+  "inside": "#c20f1c",
+  "pieces": [
+    {
+      "piece": "makers/hummel-word",
+      "x": 350,
+      "y": 258,
+      "width": 78,
+      "color": "#1d2452"
+    },
+    {
+      "piece": "crests/denmark-dbu",
+      "x": 616.0,
+      "y": 262.0,
+      "width": 83.0
+    }
+  ],
+  "sources": [
+    "https://museumofjerseys.com/2022/12/06/midweek-mashup-denmark-at-the-1986-world-cup/",
+    "https://www.soccerbible.com/performance/football-apparel/2023/06/hummel-relaunch-denmark-1986-world-cup-kit/"
+  ],
+  "notes": ["The crest is a simplified drawing."]
+}

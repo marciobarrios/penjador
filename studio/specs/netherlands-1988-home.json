@@ -1,0 +1,61 @@
+{
+  "id": "netherlands-1988-home",
+  "team": "Netherlands",
+  "season": "1988",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1988-geometric"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbf7f0",
+      "at": [12, 29, 46],
+      "width": 9
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1988-geometric"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbf7f0",
+      "at": [12, 29, 46],
+      "width": 9
+    }
+  ],
+  "collar": {
+    "color": "#fbf7f0",
+    "trims": [
+      {
+        "from": 0.72,
+        "to": 0.93,
+        "color": "#ee6a14"
+      }
+    ]
+  },
+  "inside": "#e8671a",
+  "cuffs": "#fbf7f0",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word",
+      "x": 350,
+      "y": 278,
+      "width": 56,
+      "color": "#141414"
+    },
+    {
+      "piece": "crests/netherlands-knvb",
+      "x": 637.8,
+      "y": 273.3,
+      "width": 92.5
+    }
+  ],
+  "sources": ["https://museumofjerseys.com/"],
+  "notes": []
+}
