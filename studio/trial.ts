@@ -14,9 +14,12 @@ import { specSchema } from "./spec.ts";
 import { Studio } from "./studio.ts";
 
 const FOLDER = path.join(OUT, "trial");
-/** The free tier allows 5 requests a minute for each model. */
-const BETWEEN = 12_500;
+/** The free tier allows 5 requests a minute for each model: two at a time, each waiting 25 seconds before the next. */
+const AT_ONCE = 2;
+const BETWEEN = 25_000;
 const ATTEMPTS = 4;
+/** The provider will not look at the picture, so asking again changes nothing. */
+const REFUSED = /content policy/i;
 
 const answerSchema = z.object({
   shirt: z.string(),
@@ -148,6 +151,9 @@ async function ask(model: string, one: Case, log: (line: string) => void): Promi
       return answer;
     } catch (error) {
       log(`${model} ${name}: attempt ${attempt} failed: ${String(error).slice(0, 160)}`);
+      if (REFUSED.test(String(error))) {
+        return null;
+      }
       await pause;
     }
   }
@@ -164,12 +170,12 @@ export async function trial(
   return Promise.all(
     models.map(async (model) => {
       const answers: Array<Answer> = [];
-      for (const one of cases) {
+      await inBatches(cases, AT_ONCE, async (one) => {
         const answer = await ask(model, one, log);
         if (answer !== null) {
           answers.push(answer);
         }
-      }
+      });
       return { model, score: score(answers, PLANTED) };
     }),
   );

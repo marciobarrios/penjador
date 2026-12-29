@@ -35,6 +35,22 @@ No model is trained. What is learnt stays in files, and nothing changes without 
 - **Baseline.** `check` then shows what else changed, so that improving one shirt does not spoil another.
 - **Specs.** Each one says where its details come from (`sources`) and what is still approximate (`notes`).
 
+## How far to trust the reviewer
+
+It helps, but it does not replace looking. Measured in December 2026 with 33 planted errors in 11 shirts, one try each:
+
+| Model                     | Errors found                                  | Untouched shirts left alone | Cost for all |
+| ------------------------- | --------------------------------------------- | --------------------------- | ------------ |
+| `google/gemini-2.5-flash` | 26 of 33, one of them doubtful                | 7 of 11                     | $0.14        |
+| `openai/gpt-5-mini`       | 22 of 30, four doubtful; it refused one photo | 4 of 10                     | $0.17        |
+
+- It finds wrong or missing logos, crests, collars and colours.
+- Both models missed the same five: the order of stripes or bands, how many there are, and which way a sash goes. **A
+  person has to check those.** Asked about one picture at a time, Gemini did read the horizontal bands well (two shirts
+  tried), but not vertical stripes or sashes.
+- Of the eight things Gemini said about untouched shirts, three were true. The other five were about a reference
+  206 pixels wide: use one of at least 600.
+
 ## Adding a shirt
 
 1. Look at pictures of the real one. Do not draw from memory: it goes wrong in ways that are hard to see.
