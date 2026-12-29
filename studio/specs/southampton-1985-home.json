@@ -58,12 +58,17 @@
       "y": 258,
       "width": 84,
       "color": "#fbfbfb"
+    },
+    {
+      "piece": "crests/southampton-1974",
+      "x": 622,
+      "y": 262,
+      "width": 80.9
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1985%E2%80%9386_Southampton_F.C._season&oldid=1388510480"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The crest is missing.",
     "The logo of the sponsor, Draper Tools, is missing.",
     "It has a V with a checked trim, not a polo collar."
   ]

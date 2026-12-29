@@ -72,13 +72,18 @@
       "y": 258,
       "width": 84,
       "color": "#171717"
+    },
+    {
+      "piece": "crests/athletic-club-1995",
+      "x": 622,
+      "y": 262,
+      "width": 80.4
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Athletic_Bilbao_season&oldid=1388482177"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
     "The sleeves have a design that could not be read.",
-    "The crest is missing.",
     "Wikipedia names no sponsor for that season: check whether it had one.",
     "The tape with logos on the shoulders became pink lines."
   ]

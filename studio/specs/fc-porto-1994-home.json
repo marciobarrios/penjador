@@ -46,6 +46,12 @@
       "color": "#fbfbfb"
     },
     {
+      "piece": "crests/porto-1922",
+      "x": 622,
+      "y": 262,
+      "width": 69
+    },
+    {
       "piece": "sponsors/revigres",
       "x": 493,
       "y": 420,
@@ -60,7 +66,6 @@
   "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_FC_Porto_season&oldid=1388524804"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The crest is missing.",
     "It has a white polo collar, not a round blue one."
   ]
 }

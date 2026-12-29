@@ -35,13 +35,18 @@
       "y": 258,
       "width": 84,
       "color": "#171717"
+    },
+    {
+      "piece": "crests/swansea-city-1992",
+      "x": 622,
+      "y": 262,
+      "width": 84
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Swansea_City_A.F.C._season&oldid=1388291706"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
     "The logo of the maker is from other years.",
-    "The crest is missing.",
     "The logo of the sponsor, South Wales Evening Post, is missing."
   ]
 }

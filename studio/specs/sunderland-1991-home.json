@@ -71,12 +71,17 @@
       "y": 258,
       "width": 59.8,
       "color": "#171717"
+    },
+    {
+      "piece": "crests/sunderland-1972",
+      "x": 622,
+      "y": 262,
+      "width": 67.3
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_Sunderland_A.F.C._season&oldid=1388303821"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The crest is missing.",
     "The logo of the sponsor, Vaux Breweries, is missing.",
     "It has a red polo collar, not a round one."
   ]

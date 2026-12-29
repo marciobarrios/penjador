@@ -70,6 +70,12 @@
       "y": 258,
       "width": 77.1,
       "color": "#171717"
+    },
+    {
+      "piece": "crests/olympique-de-marseille-1993",
+      "x": 622,
+      "y": 262,
+      "width": 73
     }
   ],
   "sources": [
@@ -78,7 +84,6 @@
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
     "The sleeves have a design that could not be read.",
-    "The crest is missing.",
     "The logo of the sponsor, Khalifa Airways, is missing.",
     "The blue lines along the seam of the sleeves are missing."
   ]
