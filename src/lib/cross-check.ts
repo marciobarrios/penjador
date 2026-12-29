@@ -71,6 +71,12 @@ export function crossCheck(
   };
 }
 
+/** Whether the catalogue rules a club out: it knows what they wore that season, and it was something else. */
+export function rulesOut(periods: ReadonlyArray<Period>, read: Parameters<typeof crossCheck>[1]): boolean {
+  const { maker, sponsor } = crossCheck(periods, read);
+  return maker === "conflict" || sponsor === "conflict";
+}
+
 type Years = { start: number; end: number };
 
 function distance({ start, end }: Years, year: number | null): number {

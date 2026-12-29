@@ -1,5 +1,5 @@
 import { describe, expect, it } from "bun:test";
-import { checkAndSuggest, crossCheck, sameSponsor, suggestSeason } from "@/lib/cross-check";
+import { checkAndSuggest, crossCheck, rulesOut, sameSponsor, suggestSeason } from "@/lib/cross-check";
 import type { Period } from "@/lib/cross-check";
 
 const lorient: Array<Period> = [
@@ -66,4 +66,11 @@ it("judges the season it suggests, not the one the model read", () => {
   const { season, check } = checkAndSuggest(gladbach, { season: 1995, maker: "Asics", sponsor: "Diebels" });
   expect(season).toBe(1994);
   expect(check.season).toBe("confirmed");
+});
+
+it("rules a club out only when it knows what they wore that season", () => {
+  expect(rulesOut(lorient, { season: 2009, maker: "Nike", sponsor: null })).toBe(true);
+  expect(rulesOut(lorient, { season: 2009, maker: "Duarig", sponsor: "La Trinitaine" })).toBe(false);
+  expect(rulesOut(lorient, { season: 1985, maker: "Nike", sponsor: "Opel" })).toBe(false);
+  expect(rulesOut([], { season: 2019, maker: "Adidas", sponsor: "Qatar Airways" })).toBe(false);
 });

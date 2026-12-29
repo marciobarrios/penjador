@@ -1,7 +1,7 @@
 import "server-only";
 import { generateText, Output } from "ai";
 import { z } from "zod";
-import { checkAndSuggest } from "@/lib/cross-check";
+import { checkAndSuggest, rulesOut } from "@/lib/cross-check";
 import type { CrossCheck } from "@/lib/cross-check";
 import { COLOR_NAMES, KIT_KINDS, PATTERNS } from "@/lib/domain";
 import type { Color, KitKind, Pattern } from "@/lib/domain";
@@ -93,14 +93,15 @@ export async function toSuggestion(reading: Reading): Promise<Suggestion> {
     reading.team === null ? [] : searchClubs(reading.team, 4),
     maker === null || sponsor === null ? [] : clubsWearing(maker, sponsor),
   ]);
-  // The model names the wrong club with full confidence. The brands on the shirt are easier to read, and
-  // when only one club wore them together they win.
-  const named = found[0] ?? null;
-  const [only] = wearing;
-  const isNamedWearing = wearing.some(({ id }) => id === named?.id);
-  const club = !isNamedWearing && wearing.length === 1 && only !== undefined ? only : named;
+  // The model names the wrong club with full confidence. The brands on the shirt are easier to read, so when only
+  // one club wore them together it wins, but only over a club the catalogue rules out: it lacks most clubs' brands.
   const read = { season: reading.seasonStart, maker, sponsor };
-  const { check, season } = checkAndSuggest(club === null ? [] : await periodsOf(club.id), read);
+  const named = found[0] ?? null;
+  const namedPeriods = named === null ? [] : await periodsOf(named.id);
+  const [only] = wearing;
+  const isOnly = wearing.length === 1 && only !== undefined && (named === null || rulesOut(namedPeriods, read));
+  const club = isOnly ? only : named;
+  const { check, season } = checkAndSuggest(isOnly ? await periodsOf(only.id) : namedPeriods, read);
   const others = [...wearing, ...found].filter(({ id }) => id !== club?.id);
   return {
     isShirt: reading.isShirt,
