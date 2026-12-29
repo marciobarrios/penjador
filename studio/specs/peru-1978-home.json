@@ -1,0 +1,56 @@
+{
+  "id": "peru-1978-home",
+  "team": "Peru",
+  "season": "1978",
+  "kind": "home",
+  "status": "draft",
+  "cut": "long",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbf9"
+    },
+    {
+      "type": "shape",
+      "color": "#d3142c",
+      "path": "M612 0H764V92L205 684V455Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbf9"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#d3142c",
+      "at": [14, 31, 48],
+      "width": 8.5
+    }
+  ],
+  "collar": {
+    "color": "#fbfbf9"
+  },
+  "inside": "#f3f3f0",
+  "cuffs": "#fbfbf9",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil",
+      "x": 348,
+      "y": 232,
+      "width": 46,
+      "color": "#171717"
+    },
+    {
+      "piece": "crests/peru-fpf",
+      "x": 652.0,
+      "y": 267.7,
+      "width": 70.0
+    }
+  ],
+  "sources": [
+    "https://www.soccerbible.com/performance/football-apparel/2025/07/adidas-throw-it-right-back-with-peru-1978-re-issue-collection/",
+    "https://www.90min.com/peru-iconic-1978-world-cup-shirt-adidas-throwback-collection"
+  ],
+  "notes": ["Drawn from the adidas reissue; the shirts worn in 1978 may differ.", "The crest is a simplified drawing."]
+}

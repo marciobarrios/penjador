@@ -1,0 +1,4 @@
+# The shirt studio runs on a computer: the app only needs the pictures it makes.
+/studio/baseline
+/studio/library
+/studio/templates

@@ -1,0 +1,53 @@
+{
+  "id": "west-germany-1990-home",
+  "team": "West Germany",
+  "season": "1990",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbf9"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/germany-1990-ribbon"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbf9"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/germany-1990-ribbon"
+    }
+  ],
+  "collar": {
+    "color": "#fbfbf9"
+  },
+  "inside": "#f3f3f0",
+  "cuffs": "#fbfbf9",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word",
+      "x": 366,
+      "y": 249,
+      "width": 50,
+      "color": "#141414"
+    },
+    {
+      "piece": "crests/germany-dfb-1990",
+      "x": 609.0,
+      "y": 188.0,
+      "width": 91.0
+    }
+  ],
+  "sources": [
+    "https://www.football365.com/news/world-cup-design-classics-germanys-1990-shirt",
+    "https://footballshirtcollective.com/blogs/things-we-like/why-we-love-the-1988-91-west-germany-shirt"
+  ],
+  "notes": ["The ribbon is close to the original but not identical.", "The crest is a simplified drawing."]
+}

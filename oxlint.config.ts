@@ -43,6 +43,6 @@ export default defineConfig({
         "typescript/no-misused-promises": ["error", { checksVoidReturn: { attributes: false } }],
       },
     },
-    { files: ["scripts/**"], rules: { "no-console": "off" } },
+    { files: ["scripts/**", "studio/**"], rules: { "no-console": "off" } },
   ],
 });

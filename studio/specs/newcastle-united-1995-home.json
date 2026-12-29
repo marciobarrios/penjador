@@ -1,0 +1,78 @@
+{
+  "id": "newcastle-united-1995-home",
+  "team": "Newcastle United",
+  "season": "1995-97",
+  "kind": "home",
+  "status": "draft",
+  "cut": "grandad",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfa"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#17171a",
+      "bars": [
+        [119, 106],
+        [331, 106],
+        [543, 106],
+        [755, 106]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#17171a",
+      "path": "M258 228H348V258H258Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfa"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#17171a",
+      "at": [142],
+      "width": 104
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1c2660",
+      "at": [9, 24, 39],
+      "width": 8.5
+    }
+  ],
+  "collar": {
+    "color": "#fbfbf9"
+  },
+  "inside": "#f3f3f0",
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 303,
+      "y": 243,
+      "width": 76,
+      "color": "#fdfdfd"
+    },
+    {
+      "piece": "sponsors/newcastle-brown-ale",
+      "x": 490.0,
+      "y": 430.0,
+      "width": 177.0
+    },
+    {
+      "piece": "crests/newcastle-united-1995",
+      "x": 676.0,
+      "y": 247.9,
+      "width": 92.2
+    }
+  ],
+  "sources": [
+    "https://shop.newcastleunited.com/products/newcastle-united-adidas-retro-95-97-home-shirt",
+    "https://www.newcastleunited.com/en/news/newcastle-united-and-adidas-relaunch-iconic-1995-97-home-shirt"
+  ],
+  "notes": ["The crest is a simplified drawing.", "Drawn from the club's reissue."]
+}

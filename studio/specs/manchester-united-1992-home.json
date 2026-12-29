@@ -1,0 +1,85 @@
+{
+  "id": "manchester-united-1992-home",
+  "team": "Manchester United",
+  "season": "1992-94",
+  "kind": "home",
+  "status": "draft",
+  "cut": "laces",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c90f24"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1992-diamonds",
+      "color": "#7d0512",
+      "opacity": 0.34
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c90f24"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1992-diamonds",
+      "color": "#7d0512",
+      "opacity": 0.34
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#161616",
+      "at": [6.7, 22.6],
+      "width": 5
+    }
+  ],
+  "collar": {
+    "color": "#fbfbf9",
+    "trims": [
+      {
+        "from": 0.84,
+        "to": 0.94,
+        "color": "#161616"
+      },
+      {
+        "from": 0.76,
+        "to": 0.82,
+        "color": "#c90f24"
+      }
+    ],
+    "placket": "#c90f24",
+    "laces": "#fdfdfb"
+  },
+  "inside": "#b80f22",
+  "pieces": [
+    {
+      "piece": "makers/umbro",
+      "x": 352,
+      "y": 262,
+      "width": 84,
+      "color": "#fdfdfd"
+    },
+    {
+      "piece": "crests/manchester-united-1992",
+      "x": 622.0,
+      "y": 267.6,
+      "width": 107.0
+    },
+    {
+      "piece": "sponsors/sharp",
+      "x": 490,
+      "y": 425,
+      "width": 316,
+      "color": "#fdfdfd"
+    }
+  ],
+  "sources": [
+    "https://www.truecoloursfootballkits.com/2011/08/29/manchester-united-home-kit-1992-94-true-colours-hall-of-fame/"
+  ],
+  "notes": [
+    "The tonal pattern is approximate: the original has large printed crests.",
+    "The crest is a simplified drawing."
+  ]
+}
