@@ -13,7 +13,7 @@ import { eraseAccount } from "@/server/account";
 import { auth } from "@/server/auth";
 import { query } from "@/server/db";
 import { forgetCachedPhotos, ownerTag } from "@/server/photos";
-import { getViewer } from "@/server/session";
+import { getAccount, getViewer } from "@/server/session";
 
 const settingsSchema = z.object({
   displayName: z.string().trim().min(1).max(50),
@@ -47,17 +47,17 @@ export async function saveSettings(input: SettingsInput): Promise<Result> {
   return done;
 }
 
-/** The person types their username, so that nobody deletes an account by accident. */
+/** The person types their username, so that nobody deletes an account by accident. Suspended people can too. */
 export async function deleteAccount(confirmation: string): Promise<Result> {
-  const viewer = await getViewer();
-  if (viewer === null) {
+  const account = await getAccount();
+  if (account === null) {
     return fail("signed_out");
   }
-  if (z.string().safeParse(confirmation).data?.trim().toLowerCase().replace(/^@/, "") !== viewer.username) {
+  if (z.string().safeParse(confirmation).data?.trim().toLowerCase().replace(/^@/, "") !== account.username) {
     return fail("invalid");
   }
-  await eraseAccount(viewer.id);
-  await forgetCachedPhotos(ownerTag(viewer.id));
+  await eraseAccount(account.id);
+  await forgetCachedPhotos(ownerTag(account.id));
   try {
     await auth().signOut();
   } catch (error) {

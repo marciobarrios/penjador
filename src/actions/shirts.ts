@@ -6,6 +6,7 @@ import { COLOR_NAMES, CONDITIONS, KIT_KINDS, PATTERNS, SHIRT_STATES, VERSIONS, V
 
 import { done, fail, ok } from "@/lib/result";
 import type { Result } from "@/lib/result";
+import type { SavedKit } from "@/lib/shirt";
 import { searchClubs } from "@/server/clubs";
 import type { Club } from "@/server/clubs";
 import { transaction } from "@/server/db";
@@ -77,8 +78,10 @@ async function attachPhotos(db: Db, shirtId: string, ownerId: string, photos: Pa
   );
 }
 
+type SavedShirt = { id: string; kit: SavedKit };
+
 /** Saves a new shirt. `scanId` ties it to the AI reading it came from, to measure how often that was right. */
-export async function addShirt(input: ShirtInput, scanId: string | null): Promise<Result<{ id: string }>> {
+export async function addShirt(input: ShirtInput, scanId: string | null): Promise<Result<SavedShirt>> {
   const viewer = await getViewer();
   if (viewer === null) {
     return fail("signed_out");
@@ -88,16 +91,16 @@ export async function addShirt(input: ShirtInput, scanId: string | null): Promis
     return fail("invalid");
   }
   const shirt = parsed.data;
-  const id = await transaction(async (db) => {
-    const kitId = await findOrCreateKit(db, shirt, viewer.id);
-    if (kitId === null) {
+  const saved = await transaction(async (db) => {
+    const kit = await findOrCreateKit(db, shirt, viewer.id);
+    if (kit === null) {
       return null;
     }
     const { rows } = await db.query<{ id: string }>(
       `insert into shirts (kit_id, state, visibility, player, number, size, condition, version, long_sleeves,
          label_code, notes, price_cents, bought_on, owner_id)
        values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14) returning id`,
-      [...shirtValues(kitId, shirt), viewer.id],
+      [...shirtValues(kit.id, shirt), viewer.id],
     );
     const shirtId = rows[0].id;
     await attachPhotos(db, shirtId, viewer.id, shirt.photos);
@@ -108,16 +111,23 @@ export async function addShirt(input: ShirtInput, scanId: string | null): Promis
        where id = $2 and user_id = $3`,
       [shirtId, scanId, viewer.id, shirt.clubId, shirt.seasonStart],
     );
-    return shirtId;
+    // In a new shirt an empty field only means the person does not know, and the AI is vague about colours and patterns.
+    const kept = kit.kept.filter(
+      (field) =>
+        (field === "maker" && shirt.maker !== null) ||
+        (field === "sponsor" && shirt.sponsor !== null) ||
+        field === "singleYear",
+    );
+    return { id: shirtId, kit: { slug: kit.slug, kept } };
   });
-  if (id === null) {
+  if (saved === null) {
     return fail("not_found");
   }
   revalidatePath("/", "layout");
-  return ok({ id });
+  return ok(saved);
 }
 
-export async function updateShirt(id: string, input: ShirtInput): Promise<Result> {
+export async function updateShirt(id: string, input: ShirtInput): Promise<Result<SavedShirt>> {
   const viewer = await getViewer();
   if (viewer === null) {
     return fail("signed_out");
@@ -127,7 +137,7 @@ export async function updateShirt(id: string, input: ShirtInput): Promise<Result
     return fail("invalid");
   }
   const shirt = parsed.data;
-  const removed = await transaction(async (db) => {
+  const saved = await transaction(async (db) => {
     const current = await db.query<{ kit_id: number }>("select kit_id from shirts where id = $1 and owner_id = $2", [
       id,
       viewer.id,
@@ -136,18 +146,19 @@ export async function updateShirt(id: string, input: ShirtInput): Promise<Result
     if (before === undefined) {
       return null;
     }
-    const kitId = await findOrCreateKit(db, shirt, viewer.id);
-    if (kitId === null) {
+    const kit = await findOrCreateKit(db, shirt, viewer.id);
+    if (kit === null) {
       return null;
     }
     await db.query(
-      `update shirts set kit_id = $1, state = $2, visibility = $3, player = $4, number = $5, size = $6,
+      `update shirts set kit_id = $1, state = $2,
+         visibility = case when hidden_at is null then $3 else 'private' end, player = $4, number = $5, size = $6,
          condition = $7, version = $8, long_sleeves = $9, label_code = $10, notes = $11, price_cents = $12,
          bought_on = $13
        where id = $14 and owner_id = $15`,
-      [...shirtValues(kitId, shirt), id, viewer.id],
+      [...shirtValues(kit.id, shirt), id, viewer.id],
     );
-    if (before.kit_id !== kitId) {
+    if (before.kit_id !== kit.id) {
       await dropUnusedKit(db, before.kit_id, viewer.id);
     }
     await attachPhotos(db, id, viewer.id, shirt.photos);
@@ -155,17 +166,17 @@ export async function updateShirt(id: string, input: ShirtInput): Promise<Result
       "delete from photos where shirt_id = $1 and not (id = any($2::uuid[])) returning id",
       [id, shirt.photos.map((photo) => photo.id)],
     );
-    return rows;
+    return { removed: rows, kit: { slug: kit.slug, kept: kit.kept } };
   });
-  if (removed === null) {
+  if (saved === null) {
     return fail("not_found");
   }
   await Promise.all([
-    deletePhotos(removed.map((photo) => ({ ownerId: viewer.id, id: photo.id }))),
+    deletePhotos(saved.removed.map((photo) => ({ ownerId: viewer.id, id: photo.id }))),
     forgetCachedPhotos(shirtTag(id)),
   ]);
   revalidatePath("/", "layout");
-  return done;
+  return ok({ id, kit: saved.kit });
 }
 
 export async function deleteShirt(id: string): Promise<Result> {

@@ -13,11 +13,13 @@ export type Viewer = {
   visibility: Visibility;
   isAdmin: boolean;
 };
+/** What is left to someone suspended: taking their data with them, or deleting it. */
+export type Account = Pick<Viewer, "id" | "username">;
 type Session =
   | { status: "signed_out" }
   /** Signed in, but without a profile yet: an invite is needed to create one. */
   | { status: "no_profile"; userId: string; email: string }
-  | { status: "suspended" }
+  | { status: "suspended"; account: Account }
   | { status: "member"; viewer: Viewer };
 
 export const getSession = cache(async (): Promise<Session> => {
@@ -36,7 +38,7 @@ export const getSession = cache(async (): Promise<Session> => {
     return { status: "no_profile", userId: user.id, email: user.email };
   }
   if (profile.suspended_at !== null) {
-    return { status: "suspended" };
+    return { status: "suspended", account: { id: user.id, username: profile.username } };
   }
   return {
     status: "member",
@@ -55,6 +57,12 @@ export const getSession = cache(async (): Promise<Session> => {
 export async function getViewer(): Promise<Viewer | null> {
   const session = await getSession();
   return session.status === "member" ? session.viewer : null;
+}
+
+/** The person signed in, suspended or not. Only for exporting and deleting what is theirs. */
+export async function getAccount(): Promise<Account | null> {
+  const session = await getSession();
+  return session.status === "suspended" ? session.account : getViewer();
 }
 
 /** For pages only members can open. `next` is where to come back after signing in. */

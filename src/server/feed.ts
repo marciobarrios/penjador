@@ -9,12 +9,10 @@ import { query, queryOne } from "./db";
 import { CARD_COLUMNS, CARD_JOINS, toCard } from "./shirts";
 import type { CardRow } from "./shirts";
 import { PERSON_COLUMNS, toPerson } from "./social";
+import { plain } from "./text";
 import { PUBLIC_SHIRT, publicProfile } from "./visibility";
 
 export const PAGE_SIZE = 24;
-
-/** Accents off, in SQL, for the names people type without them. */
-const plain = (column: string) => `translate(lower(${column}), 'àáâäãèéêëìíîïòóôöõùúûüçñ', 'aaaaaeeeeiiiiooooouuuucn')`;
 
 /** A search such as "barça 1992 kappa": the words, and the season when one of them is a year. */
 export function searchWords(text: string): { words: Array<string>; year: number | null } {

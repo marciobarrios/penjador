@@ -19,7 +19,7 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
-import { Field, FieldLabel } from "@/components/ui/field";
+import { Field, FieldDescription, FieldLabel } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { VISIBILITIES } from "@/lib/domain";
@@ -27,7 +27,7 @@ import { VISIBILITIES } from "@/lib/domain";
 const EMPTY: ListInput = { title: "", description: "", visibility: "public" };
 
 /** Creates a list, or edits the one given. */
-export function ListFormDialog({ list }: { list?: ListInput & { id: string } }) {
+export function ListFormDialog({ list }: { list?: ListInput & { id: string; isHidden: boolean } }) {
   const t = useTranslations("social.lists");
   const common = useTranslations("common");
   const router = useRouter();
@@ -96,11 +96,13 @@ export function ListFormDialog({ list }: { list?: ListInput & { id: string } }) 
               <Field>
                 <FieldLabel>{t("visibility")}</FieldLabel>
                 <OptionSelect
+                  disabled={list?.isHidden === true}
                   label={t("visibility")}
                   onChange={(visibility) => setValues({ ...values, visibility })}
                   options={VISIBILITIES.map((value) => ({ value, label: common(`visibility.${value}`) }))}
                   value={values.visibility}
                 />
+                {list?.isHidden === true && <FieldDescription>{common("hidden")}</FieldDescription>}
               </Field>
             </div>
           </DialogPanel>

@@ -1,9 +1,8 @@
 import { execFileSync } from "node:child_process";
-import { createHash } from "node:crypto";
 import { expect, test } from "@playwright/test";
 import type { Page, Request } from "@playwright/test";
 import sharp from "sharp";
-import { addClub, newEmail, signInAsMember, sql } from "./helpers";
+import { addClub, askForCode, newEmail, setCode, signInAsMember, sql } from "./helpers";
 import type { Member } from "./helpers";
 
 // Nothing here approves, merges or edits a real catalogue entry: every test makes its own clubs.
@@ -233,63 +232,11 @@ test("a club can be added, corrected and given makers and sponsors", async ({ pa
   expect(await sql("select 1 from admin_log where admin_id = $1", [admin.id])).toHaveLength(5);
 });
 
-test("suspending locks the person out, and an admin cannot be left without one", async ({ page, browser }) => {
-  const admin = await signInAsAdmin(page);
-  const otherPage = await browser.newPage({ locale: "en-GB", extraHTTPHeaders: network() });
-  const other = await signInAsMember(otherPage, "Pau Soler");
-
-  await page.goto(`/admin/people?q=${other.username}`);
-  await page.getByRole("link", { name: "Pau Soler" }).click();
-  await expect(page.getByText("@example.com")).toBeVisible();
-
-  const role = await actionOf(page, async () => {
-    await page.getByRole("button", { name: "Make admin" }).click();
-    await confirm(page, "Make admin");
-  });
-  await expect(page.getByRole("button", { name: "Remove admin" })).toBeVisible();
-  expect((await otherPage.goto("/admin"))?.status()).toBe(200);
-
-  const suspend = await actionOf(page, async () => {
-    await page.getByRole("button", { name: "Suspend", exact: true }).click();
-    await confirm(page, "Suspend");
-  });
-  await expect(page.getByRole("button", { name: "Restore account" })).toBeVisible();
-  await otherPage.goto("/add");
-  await expect(otherPage).toHaveURL(/\/suspended$/);
-  expect((await otherPage.goto("/admin"))?.status()).toBe(404);
-
-  // On one's own page there is nothing to press, and the actions refuse all the same.
-  await page.goto(`/admin/people/${admin.id}`);
-  await expect(page.getByText("This is you.", { exact: false })).toBeVisible();
-  await expect(page.getByRole("button", { name: /Suspend|admin/ })).toHaveCount(0);
-  expect(await replay(page, suspend, (suspend.postData() ?? "").replace(other.id, admin.id))).toContain(
-    '"error":"forbidden"',
-  );
-  expect(
-    await replay(page, role, (role.postData() ?? "").replace(other.id, admin.id).replace('"admin"', '"member"')),
-  ).toContain('"error":"forbidden"');
-  expect(await sql("select role, suspended_at from profiles where user_id = $1", [admin.id])).toEqual([
-    { role: "admin", suspended_at: null },
-  ]);
-
-  await page.goto(`/admin/people/${other.id}`);
-  await page.getByRole("button", { name: "Restore account" }).click();
-  await expect(page.getByRole("button", { name: "Suspend", exact: true })).toBeVisible();
-  expect((await otherPage.goto("/add"))?.status()).toBe(200);
-  await expect(otherPage).toHaveURL(/\/add$/);
-  await otherPage.close();
-});
-
 /** Signs in on the login page that is open, so that it keeps where it was going. */
 async function signInHere(page: Page, email: string): Promise<void> {
   await page.locator('input[name="email"]').fill(email);
-  await page.locator('button[type="submit"]').click();
-  await page.locator('input[name="code"]').waitFor();
-  const hash = createHash("sha256").update("123456").digest("base64url");
-  await sql("update neon_auth.verification set value = $2 where identifier = 'sign-in-otp-' || $1", [
-    email,
-    `${hash}:0`,
-  ]);
+  await askForCode(page);
+  await setCode(email);
   await page.locator('input[name="code"]').fill("123456");
 }
 
@@ -341,15 +288,6 @@ test("an invite link brings a signed-out newcomer in, until it is revoked", asyn
   await expect(late.getByText("This invite doesn't work", { exact: false })).toBeVisible();
   await newcomer.close();
   await late.close();
-});
-
-test("the command line makes the first admin", async ({ page }) => {
-  const output = execFileSync("bun", ["scripts/create-invite.ts", "e2e"], { env: process.env }).toString();
-  const code = /[A-Z2-9]{4}-[A-Z2-9]{4}/.exec(output)?.[0] ?? "";
-  await join(page, code);
-  await page.waitForURL((url) => url.pathname === "/");
-  expect((await page.goto("/admin"))?.status()).toBe(200);
-  await expect(page.getByRole("heading", { level: 1, name: "Overview" })).toBeVisible();
 });
 
 const photoStatus = async (from: Page, photo: string) => (await from.request.get(`/api/photos/${photo}/card`)).status();
@@ -411,15 +349,131 @@ test("private photos stay hidden from admins, and a report can hide a shirt", as
     expect(await page.content(), path).not.toContain(hidden.photo);
   }
 
+  // How good a reading was can be seen, but not whose it was when the shirt is private.
+  await page.goto("/admin/scans");
+  const reading = (text: string) => page.getByRole("listitem").filter({ hasText: `${club.name} ${text}` });
+  await expect(reading("public")).toContainText(`@${owner.username}`);
+  await expect(reading("private")).toContainText("Person with private data");
+  await expect(reading("private")).not.toContainText(owner.username);
+  await page.goto("/admin/reports");
+
   const report = page.getByRole("listitem").filter({ hasText: "e2e public" });
   await report.getByRole("button", { name: "Make private" }).click();
   await confirm(page, "Make private");
   await expect(report).toHaveCount(0);
   expect(await sql("select visibility from shirts where id = $1", [shown.shirt])).toEqual([{ visibility: "private" }]);
   expect(await photoStatus(page, shown.photo)).toBe(404);
+
+  // The owner can still edit it, but not publish it again until an admin allows it.
+  const visibility = () => sql("select visibility from shirts where id = $1", [shown.shirt]);
+  const publish = "update shirts set visibility = 'public' where id = $1";
+  await ownerPage.goto(`/shirt/${shown.shirt}/edit`);
+  await expect(ownerPage.getByRole("combobox", { name: "Who can see it" })).toBeDisabled();
+  await expect(ownerPage.getByText("The Penjador team made it private", { exact: false })).toBeVisible();
+  const save = await actionOf(ownerPage, () => ownerPage.locator('form button[type="submit"]').click());
+  const asPublic = (save.postData() ?? "").replace('"visibility":"private"', '"visibility":"public"');
+  expect(asPublic).toContain('"visibility":"public"');
+  expect(await replay(ownerPage, save, asPublic)).toContain('"ok":true');
+  expect(await visibility()).toEqual([{ visibility: "private" }]);
+  await expect(sql(publish, [shown.shirt])).rejects.toThrow(/check constraint/);
+  await page.goto("/admin/reports?status=resolved");
+  const resolved = page.getByRole("listitem").filter({ hasText: "e2e public" });
+  await resolved.getByRole("button", { name: "Let it be public again" }).click();
+  await expect(resolved.getByRole("button", { name: "Let it be public again" })).toHaveCount(0);
+  expect(await visibility()).toEqual([{ visibility: "private" }]);
+  expect(await replay(ownerPage, save, asPublic)).toContain('"ok":true');
+  expect(await visibility()).toEqual([{ visibility: "public" }]);
+  await page.goto("/admin/reports");
   const dismissed = page.getByRole("listitem").filter({ hasText: "e2e private" });
   await dismissed.getByRole("button", { name: "Dismiss" }).click();
   await expect(dismissed).toHaveCount(0);
   expect(await sql("select 1 from reports where reporter_id = $1 and resolved_at is null", [admin.id])).toHaveLength(0);
   await ownerPage.close();
+});
+
+// One after the other: suspending an admin revokes every unused admin invite, also the one the other test makes.
+test.describe("admin invites", () => {
+  test.describe.configure({ mode: "serial" });
+
+  test("the command line makes the first admin", async ({ page }) => {
+    const output = execFileSync("bun", ["scripts/create-invite.ts", "e2e"], { env: process.env }).toString();
+    const code = /[A-Z2-9]{4}-[A-Z2-9]{4}/.exec(output)?.[0] ?? "";
+    await join(page, code);
+    await page.waitForURL((url) => url.pathname === "/");
+    expect((await page.goto("/admin"))?.status()).toBe(200);
+    await expect(page.getByRole("heading", { level: 1, name: "Overview" })).toBeVisible();
+  });
+
+  test("suspending locks the person out, and an admin cannot be left without one", async ({ page, browser }) => {
+    const admin = await signInAsAdmin(page);
+    const otherPage = await browser.newPage({ locale: "en-GB", extraHTTPHeaders: network() });
+    const other = await signInAsMember(otherPage, "Pau Soler");
+
+    await page.goto(`/admin/people?q=${other.username}`);
+    await page.getByRole("link", { name: "Pau Soler" }).click();
+    await expect(page.getByText("@example.com")).toBeVisible();
+
+    const role = await actionOf(page, async () => {
+      await page.getByRole("button", { name: "Make admin" }).click();
+      await confirm(page, "Make admin");
+    });
+    await expect(page.getByRole("button", { name: "Remove admin" })).toBeVisible();
+    expect((await otherPage.goto("/admin"))?.status()).toBe(200);
+
+    const kept = `E2E-${unique()}`;
+    await sql("insert into invites (code, note, role, created_by) values ($1, 'e2e', 'member', $2)", [kept, other.id]);
+    const suspend = await actionOf(page, async () => {
+      await page.getByRole("button", { name: "Suspend", exact: true }).click();
+      await confirm(page, "Suspend");
+    });
+    await expect(page.getByRole("button", { name: "Restore account" })).toBeVisible();
+    // No way back in with an invite they kept.
+    expect(await sql("select 1 from invites where code = $1 and revoked_at is not null", [kept])).toHaveLength(1);
+    await otherPage.goto("/add");
+    await expect(otherPage).toHaveURL(/\/suspended$/);
+    await expect(otherPage.getByRole("link", { name: "Download CSV" })).toBeVisible();
+    expect((await otherPage.request.get("/api/export")).status()).toBe(200);
+    expect((await otherPage.request.post("/api/photos", { headers: { "content-type": "image/png" } })).status()).toBe(
+      401,
+    );
+    expect((await otherPage.goto("/admin"))?.status()).toBe(404);
+
+    // On one's own page there is nothing to press, and the actions refuse all the same.
+    await page.goto(`/admin/people/${admin.id}`);
+    await expect(page.getByText("This is you.", { exact: false })).toBeVisible();
+    await expect(page.getByRole("button", { name: /Suspend|admin/ })).toHaveCount(0);
+    expect(await replay(page, suspend, (suspend.postData() ?? "").replace(other.id, admin.id))).toContain(
+      '"error":"forbidden"',
+    );
+    expect(
+      await replay(page, role, (role.postData() ?? "").replace(other.id, admin.id).replace('"admin"', '"member"')),
+    ).toContain('"error":"forbidden"');
+    expect(await sql("select role, suspended_at from profiles where user_id = $1", [admin.id])).toEqual([
+      { role: "admin", suspended_at: null },
+    ]);
+
+    await page.goto(`/admin/people/${other.id}`);
+    await page.getByRole("button", { name: "Restore account" }).click();
+    await expect(page.getByRole("button", { name: "Suspend", exact: true })).toBeVisible();
+    expect((await otherPage.goto("/add"))?.status()).toBe(200);
+    await expect(otherPage).toHaveURL(/\/add$/);
+
+    // Suspended again, they can still delete everything, and the log forgets their name.
+    await sql("update profiles set suspended_at = now() where user_id = $1", [other.id]);
+    await otherPage.goto("/suspended");
+    await otherPage.getByRole("button", { name: "Delete account" }).click();
+    await otherPage.locator('input[name="confirm"]').fill(other.username);
+    await otherPage.getByRole("button", { name: "Delete for good" }).click();
+    await otherPage.waitForURL((url) => url.pathname === "/");
+    expect(await sql("select 1 from profiles where user_id = $1", [other.id])).toHaveLength(0);
+    const entries = await sql<{ details: string }>(
+      "select details::text from admin_log where target = $1 and admin_id = $2",
+      [`user:${other.id}`, admin.id],
+    );
+    expect(entries.length).toBeGreaterThan(2);
+    expect(entries.map(({ details }) => details).join()).not.toContain(other.username);
+    await page.goto("/admin/log");
+    await expect(page.getByText(`user:${other.id}`).first()).toBeVisible();
+    await otherPage.close();
+  });
 });

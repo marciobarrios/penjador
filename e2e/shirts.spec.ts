@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import sharp from "sharp";
-import { addClub, newEmail, signIn, signInAsMember, sql } from "./helpers";
+import { addClub, askForCode, newEmail, setCode, signIn, signInAsMember, sql } from "./helpers";
 
 test.use({ locale: "en-GB" });
 
@@ -132,4 +132,100 @@ test("a session due for renewal is renewed without an error", async ({ page, con
     [member.id],
   );
   expect(session?.days).toBeGreaterThanOrEqual(6);
+});
+
+test("what the shared catalogue entry keeps is said, not swallowed", async ({ page }) => {
+  const member = await signInAsMember(page);
+  const club = await addClub(`Racing ${member.username}`);
+  const fill = async (sponsor: string) => {
+    await page.goto("/add");
+    await page.getByRole("button", { name: /without/i }).click();
+    await page.getByRole("combobox", { name: "Team" }).fill(club.name);
+    await page.getByRole("option", { name: club.name }).click();
+    await page.locator('input[name="season"]').fill("1992");
+    await page.locator('input[name="sponsor"]').fill(sponsor);
+    await page.locator('form button[type="submit"]').click();
+    await page.waitForURL("**/shirt/*");
+  };
+  await fill("Opel");
+  await expect(page.getByText("It's on the rail")).toBeVisible();
+
+  // While nobody else uses the entry, whoever made it can correct all of it.
+  await page.goto(`${page.url()}/edit`);
+  await page.getByRole("switch", { name: "Single year" }).click();
+  await page.locator('form button[type="submit"]').click();
+  await expect(page.getByText("Changes saved")).toBeVisible();
+  const kit = () => sql("select sponsor, season_end from kits where club_id = $1", [club.id]);
+  expect(await kit()).toEqual([{ sponsor: "Opel", season_end: 1992 }]);
+
+  // Once reviewed, it keeps its data and says so.
+  await sql("update kits set status = 'approved' where club_id = $1", [club.id]);
+  await page.goto(`${page.url()}/edit`);
+  await page.locator('input[name="sponsor"]').fill("Fly Emirates");
+  await page.locator('form button[type="submit"]').click();
+  await expect(page.getByText("Saved with the catalogue entry")).toBeVisible();
+  await expect(page.getByText("keeps its own: sponsor.", { exact: false })).toBeVisible();
+  await page.getByRole("button", { name: "See the entry" }).click();
+  await page.waitForURL("**/kits/*");
+  await expect(page.getByRole("button", { name: "Suggest a correction" })).toBeVisible();
+  expect(await kit()).toEqual([{ sponsor: "Opel", season_end: 1992 }]);
+});
+
+test("uploads at the same time cannot go over the limit, and a photo is cut out once", async ({ page }) => {
+  const member = await signInAsMember(page);
+  await sql(
+    "insert into photos (owner_id, kind, width, height) select $1, 'label', 10, 10 from generate_series(1, 38)",
+    [member.id],
+  );
+  const bytes = await photoOfAShirt();
+  const uploads = await Promise.all(
+    Array.from({ length: 6 }, () =>
+      page.request.post("/api/photos?kind=front", { headers: { "content-type": "image/png" }, data: bytes }),
+    ),
+  );
+  const stored = uploads.filter((upload) => upload.ok());
+  expect(stored).toHaveLength(2);
+  expect(uploads.filter((upload) => upload.status() === 429)).toHaveLength(4);
+  const { data }: { data: { id: string } } = await stored[0].json();
+  const cuts = await Promise.all(
+    Array.from({ length: 3 }, () => page.request.post("/api/cutout", { data: { photoId: data.id } })),
+  );
+  expect(cuts.filter((cut) => cut.ok())).toHaveLength(1);
+  expect(cuts.filter((cut) => cut.status() === 404)).toHaveLength(2);
+});
+
+test("search finds names with any accent, typed with or without it", async ({ page }) => {
+  const member = await signInAsMember(page);
+  const club = await addClub(`Dinamo ${member.username}`);
+  const names = ["Šuker", "Ibrahimović", "Ødegaard", "Łukasz Đorđević", "Ñíguez", "Yıldız", "Großkreutz"];
+  for (const [index, name] of names.entries()) {
+    const [kit] = await sql<{ id: number }>(
+      `insert into kits (slug, club_id, season_start, season_end, kind) values ($1, $2, $3, $3 + 1, 'home') returning id`,
+      [`${club.slug}-${index}`, club.id, 1990 + index],
+    );
+    await sql("insert into shirts (owner_id, kit_id, player) values ($1, $2, $3)", [member.id, kit?.id, name]);
+  }
+  const typed = ["suker", "ibrahimovic", "odegaard", "dordevic", "niguez", "yildiz", "grosskreutz"];
+  for (const text of [...names, ...typed]) {
+    const index = names.includes(text) ? names.indexOf(text) : typed.indexOf(text);
+    await page.goto(`/explore?q=${encodeURIComponent(`${text} ${club.name}`)}`);
+    await expect(page.getByText(`${1990 + index}-${91 + index}`).first(), text).toBeVisible();
+  }
+});
+
+test("a sign-in code stops working after a few wrong tries", async ({ page }) => {
+  await page.goto("/login");
+  const email = newEmail();
+  await page.locator('input[name="email"]').fill(email);
+  await askForCode(page);
+  const code = page.locator('input[name="code"]');
+  await setCode(email);
+  for (const wrong of ["000001", "000002", "000003", "000004"]) {
+    await code.fill(wrong);
+    await expect(code).toHaveValue("");
+  }
+  await code.fill("123456");
+  await expect(page.getByText(/code/i).last()).toBeVisible();
+  await expect(code).toHaveValue("");
+  await expect(page).toHaveURL(/\/login/);
 });

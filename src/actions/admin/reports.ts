@@ -14,7 +14,15 @@ const schema = z.object({
 });
 export type Resolution = z.input<typeof schema>["resolution"];
 
-const HIDEABLE = { shirt: "update shirts set visibility = 'private'", list: "update lists set visibility = 'private'" };
+/** The owner cannot undo it: `hidden_at` keeps it private until an admin says otherwise. */
+const HIDE = {
+  shirt: "update shirts set visibility = 'private', hidden_at = now() where id::text = $1",
+  list: "update lists set visibility = 'private', hidden_at = now() where id::text = $1",
+};
+const ALLOW = {
+  shirt: "update shirts set hidden_at = null where id::text = $1 and hidden_at is not null",
+  list: "update lists set hidden_at = null where id::text = $1 and hidden_at is not null",
+};
 const OWNERS = {
   shirt: "select owner_id as id from shirts where id::text = $1",
   list: "select owner_id as id from lists where id::text = $1",
@@ -38,7 +46,7 @@ export async function resolveReport(reportId: number, resolution: Resolution): P
       if (type !== "shirt" && type !== "list") {
         return refuse("invalid");
       }
-      const { rowCount } = await db.query(`${HIDEABLE[type]} where id::text = $1`, [target]);
+      const { rowCount } = await db.query(HIDE[type], [target]);
       if (rowCount !== 1) {
         return refuse("not_found");
       }
@@ -74,6 +82,34 @@ export async function resolveReport(reportId: number, resolution: Resolution): P
     if (stale !== null) {
       await forgetCachedPhotos(stale);
     }
+    revalidatePath("/", "layout");
+  }
+  return result;
+}
+
+/** Lets the owner make public again what an admin hid when they resolved this report. It stays private until then. */
+export async function allowPublic(reportId: number): Promise<Result<null>> {
+  const result = await adminAction(z.number().int().positive(), reportId, async (id, { db, log }) => {
+    const { rows } = await db.query<{ target_type: string; target_id: string }>(
+      "select target_type, target_id from reports where id = $1 and resolved_at is not null",
+      [id],
+    );
+    const [report] = rows;
+    if (report === undefined || (report.target_type !== "shirt" && report.target_type !== "list")) {
+      return refuse("not_found");
+    }
+    const { rowCount } = await db.query(ALLOW[report.target_type], [report.target_id]);
+    if (rowCount !== 1) {
+      return refuse("not_found");
+    }
+    await log("report_resolve", `report:${id}`, {
+      label: `#${id}`,
+      resolution: "allow",
+      about: `${report.target_type}:${report.target_id}`,
+    });
+    return null;
+  });
+  if (result.ok) {
     revalidatePath("/", "layout");
   }
   return result;

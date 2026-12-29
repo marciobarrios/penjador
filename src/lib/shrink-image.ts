@@ -12,7 +12,13 @@ export async function shrinkImage(file: File): Promise<File> {
     return file;
   }
   const canvas = new OffscreenCanvas(Math.round(bitmap.width * scale), Math.round(bitmap.height * scale));
-  canvas.getContext("2d")?.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+  const context = canvas.getContext("2d");
+  if (context !== null) {
+    // JPEG has no transparency: what was see-through would turn black.
+    context.fillStyle = "#ffffff";
+    context.fillRect(0, 0, canvas.width, canvas.height);
+    context.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+  }
   bitmap.close();
   const blob = await canvas.convertToBlob({ type: "image/jpeg", quality: 0.85 });
   return new File([blob], "shirt.jpg", { type: "image/jpeg" });

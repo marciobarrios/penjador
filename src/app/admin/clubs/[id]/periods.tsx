@@ -59,7 +59,7 @@ function PeriodDialog({ clubId, period }: { clubId: number; period?: KitPeriod }
           <PencilIcon />
         </DialogTrigger>
       )}
-      <DialogPopup>
+      <DialogPopup closeProps={{ "aria-label": actions("close") }}>
         <Form
           className="contents"
           onSubmit={(event) => {

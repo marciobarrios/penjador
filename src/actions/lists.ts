@@ -68,7 +68,8 @@ export async function updateList(id: string, input: ListInput): Promise<Result<{
   }
   const { title, description, visibility } = parsed.data;
   const updated = await queryOne(
-    "update lists set title = $3, description = $4, visibility = $5 where id = $1 and owner_id = $2 returning id",
+    `update lists set title = $3, description = $4, visibility = case when hidden_at is null then $5 else 'private' end
+     where id = $1 and owner_id = $2 returning id`,
     [id, viewer.id, title, description, visibility],
   );
   if (updated === null) {

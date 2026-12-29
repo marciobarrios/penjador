@@ -1,4 +1,5 @@
 import { createHash } from "node:crypto";
+import { expect } from "@playwright/test";
 import type { Page } from "@playwright/test";
 import pg from "pg";
 
@@ -14,20 +15,29 @@ export const newEmail = () => `e2e-${crypto.randomUUID().slice(0, 8)}@example.co
 
 const CODE = "123456";
 
-/**
- * Signs in through the form. Neon Auth only keeps a hash of the code it mails,
- * so the one of this test account is replaced by a known one.
- */
-export async function signIn(page: Page, email: string): Promise<void> {
-  await page.goto("/login");
-  await page.locator('input[name="email"]').fill(email);
-  await page.locator('button[type="submit"]').click();
-  await page.locator('input[name="code"]').waitFor();
+/** Neon Auth only keeps a hash of the code it mails, so the one of this test account is replaced by a known one. */
+export async function setCode(email: string): Promise<void> {
   const hash = createHash("sha256").update(CODE).digest("base64url");
   await sql("update neon_auth.verification set value = $2 where identifier = 'sign-in-otp-' || $1", [
     email,
     `${hash}:0`,
   ]);
+}
+
+/** Neon Auth only sends so many codes a minute, for all the tests together: when it refuses, asks again later. */
+export async function askForCode(page: Page): Promise<void> {
+  await expect(async () => {
+    await page.locator('button[type="submit"]').click({ timeout: 1000 });
+    await page.locator('input[name="code"]').waitFor({ timeout: 4000 });
+  }).toPass({ intervals: [5000], timeout: 60_000 });
+}
+
+/** Signs in through the form. */
+export async function signIn(page: Page, email: string): Promise<void> {
+  await page.goto("/login");
+  await page.locator('input[name="email"]').fill(email);
+  await askForCode(page);
+  await setCode(email);
   await page.locator('input[name="code"]').fill(CODE);
 }
 

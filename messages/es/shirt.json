@@ -61,6 +61,18 @@
     "deleteBody": "También se eliminarán las fotos. No se puede deshacer.",
     "deleted": "Camiseta eliminada"
   },
+  "kept": {
+    "title": "Guardada con la ficha del catálogo",
+    "body": "Se mantiene lo que dice la ficha en: {fields}. La usa más gente o ya está revisada. Si está mal, propón una corrección.",
+    "open": "Ver la ficha",
+    "fields": {
+      "maker": "marca",
+      "sponsor": "patrocinador",
+      "colors": "colores",
+      "pattern": "diseño",
+      "singleYear": "un solo año"
+    }
+  },
   "form": {
     "club": "Equipo",
     "clubPlaceholder": "Busca un club o una selección",

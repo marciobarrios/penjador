@@ -48,6 +48,7 @@
     "username_taken": "Aquest nom d'usuari no està disponible.",
     "photo_type": "No podem llegir aquest fitxer. Prova amb una foto en JPG, PNG o WebP.",
     "photo_too_large": "La foto pesa massa.",
+    "too_many_photos": "Has arribat al màxim de fotos. Desa les samarretes pendents o elimina alguna foto.",
     "scan_day_limit": "Has arribat al límit de lectures d'avui. Pots omplir les dades a mà o tornar demà.",
     "scan_month_limit": "La beta ha gastat totes les lectures d'aquest mes. Pots omplir les dades a mà.",
     "scan_busy": "Hi ha molta gent alhora. Torna-ho a provar d'aquí a un minut.",
@@ -121,5 +122,7 @@
     "purple": "Lila",
     "pink": "Rosa",
     "brown": "Marró"
-  }
+  },
+  "loading": "S'està carregant",
+  "hidden": "L'equip de Penjador l'ha fet privada. Si creus que és un error, escriu a qui et va convidar."
 }

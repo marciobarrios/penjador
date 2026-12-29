@@ -9,6 +9,7 @@ import { FileDrop } from "@/components/app/file-drop";
 import { useAction } from "@/components/app/use-action";
 import { ShirtForm } from "@/components/shirt/shirt-form";
 import { usePhotos } from "@/components/shirt/use-photos";
+import { useSaved } from "@/components/shirt/use-saved";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { toastManager } from "@/components/ui/toast";
@@ -33,6 +34,7 @@ export function AddShirt({ prefill }: { prefill?: ShirtValues }) {
   // Starting from a catalogue entry there is nothing to read: the form opens filled in.
   const [step, setStep] = useState<Step>(prefill === undefined ? { name: "start" } : { name: "form", scan: null });
   const { run, pending } = useAction();
+  const showSaved = useSaved();
   const photos = usePhotos([]);
   const showError = (error: ErrorCode) => toastManager.add({ type: "error", title: errors(error) });
 
@@ -112,8 +114,10 @@ export function AddShirt({ prefill }: { prefill?: ShirtValues }) {
               initial={scan === null ? (prefill ?? emptyShirt) : fromSuggestion(scan.suggestion)}
               onSubmit={(input) =>
                 run(() => addShirt(input, scan?.id ?? null), {
-                  success: t("added"),
-                  onSuccess: ({ id }) => router.push(`/shirt/${id}`),
+                  onSuccess: ({ id, kit }) => {
+                    showSaved(t("added"), kit);
+                    router.push(`/shirt/${id}`);
+                  },
                 })
               }
               pending={pending}

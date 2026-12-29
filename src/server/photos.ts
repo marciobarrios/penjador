@@ -2,7 +2,7 @@ import "server-only";
 import { dangerouslyDeleteByTag } from "@vercel/functions";
 import sharp from "sharp";
 import type { PhotoKind } from "@/lib/domain";
-import { query, queryOne } from "./db";
+import { query, queryOne, transaction } from "./db";
 import { deletePhotos, putPhoto } from "./storage";
 
 export type Size = { width: number; height: number };
@@ -10,12 +10,33 @@ export type StoredPhoto = Size & { id: string };
 
 const FULL = 1600;
 const CARD = 640;
+/** Photos that wait for a shirt. Enough for a few shirts with every angle, not for using this as a hard disk. */
+const MAX_WAITING = 40;
+/** All the photos of one person: some 500 shirts with four each. */
+const MAX_PHOTOS = 2000;
 
 export const toCard = (image: Buffer) =>
   sharp(image).resize(CARD, CARD, { fit: "inside" }).webp({ quality: 80 }).toBuffer();
 
-/** Saves a photo, not yet attached to a shirt, in every size. Throws when the bytes are not an image. */
-export async function storePhoto(ownerId: string, bytes: Uint8Array, kind: PhotoKind): Promise<StoredPhoto> {
+/** Counts the photo before its files are stored, so that uploads at the same time cannot go over a limit. */
+async function reserve(photo: StoredPhoto, ownerId: string, kind: PhotoKind): Promise<boolean> {
+  return transaction(async (db) => {
+    await db.query("select pg_advisory_xact_lock(hashtext('photo:' || $1))", [ownerId]);
+    const { rowCount } = await db.query(
+      `insert into photos (id, owner_id, kind, width, height) select $1, $2, $3, $4, $5
+       where (select count(*) from photos where owner_id = $2 and shirt_id is null) < $6
+         and (select count(*) from photos where owner_id = $2) < $7`,
+      [photo.id, ownerId, kind, photo.width, photo.height, MAX_WAITING, MAX_PHOTOS],
+    );
+    return rowCount === 1;
+  });
+}
+
+/**
+ * Saves a photo, not yet attached to a shirt, in every size. Null when the person has too many. Throws when the
+ * bytes are not an image.
+ */
+export async function storePhoto(ownerId: string, bytes: Uint8Array, kind: PhotoKind): Promise<StoredPhoto | null> {
   // Rewriting the image also drops its metadata, which can hold the place where it was taken.
   const full = await sharp(bytes, { limitInputPixels: 50_000_000 })
     .rotate()
@@ -24,16 +45,18 @@ export async function storePhoto(ownerId: string, bytes: Uint8Array, kind: Photo
     .webp({ quality: 82 })
     .toBuffer({ resolveWithObject: true });
 
-  const id = crypto.randomUUID();
-  await Promise.all([putPhoto(ownerId, id, "full", full.data), putPhoto(ownerId, id, "card", await toCard(full.data))]);
-  await query("insert into photos (id, owner_id, kind, width, height) values ($1, $2, $3, $4, $5)", [
-    id,
-    ownerId,
-    kind,
-    full.info.width,
-    full.info.height,
-  ]);
-  return { id, width: full.info.width, height: full.info.height };
+  const card = await toCard(full.data);
+  const photo = { id: crypto.randomUUID(), width: full.info.width, height: full.info.height };
+  if (!(await reserve(photo, ownerId, kind))) {
+    return null;
+  }
+  try {
+    await Promise.all([putPhoto(ownerId, photo.id, "full", full.data), putPhoto(ownerId, photo.id, "card", card)]);
+  } catch (error) {
+    await query("delete from photos where id = $1", [photo.id]);
+    throw error;
+  }
+  return photo;
 }
 
 /** Deletes photos that were uploaded but never saved with a shirt. */

@@ -63,7 +63,13 @@ export default async function ListPage({ params }: PageProps<"/lists/[id]">) {
         <div className="flex shrink-0 flex-wrap items-center gap-2">
           {isOwn && (
             <ListFormDialog
-              list={{ id: list.id, title: list.title, description: list.description, visibility: list.visibility }}
+              list={{
+                id: list.id,
+                title: list.title,
+                description: list.description,
+                visibility: list.visibility,
+                isHidden: list.isHidden,
+              }}
             />
           )}
           {list.visibility === "public" && <ShareButton path={path} title={list.title} />}

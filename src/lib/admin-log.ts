@@ -21,13 +21,14 @@ export type LogAction = (typeof LOG_ACTIONS)[number];
 
 /** What a line in the log says about its change. `label` names the target as it was then. */
 export type LogDetails = {
-  label: string;
+  /** Gone once the person it named deletes their account. */
+  label?: string;
   kind?: KitKind;
   /** The entry a merged one points to now. */
   into?: string;
   intoLabel?: string;
   role?: "member" | "admin";
-  resolution?: "dismiss" | "done" | "hide" | "suspend";
+  resolution?: "dismiss" | "done" | "hide" | "suspend" | "allow";
   /** What a resolved report was about. */
   about?: string;
   period?: number;

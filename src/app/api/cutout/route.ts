@@ -17,10 +17,10 @@ export const POST = (request: Request) =>
       return failure("invalid", 400);
     }
     const { photoId } = body.data;
-    // Only right after the upload, so nobody can keep the server busy with one photo.
+    // Once for each photo, right after the upload, so nobody can keep the server busy with one.
     const photo = await queryOne(
-      `select 1 from photos where id = $1 and owner_id = $2 and cutout_width is null
-         and created_at > now() - interval '10 minutes'`,
+      `update photos set cutout_tried_at = now() where id = $1 and owner_id = $2 and cutout_tried_at is null
+         and created_at > now() - interval '10 minutes' returning id`,
       [photoId, viewer.id],
     );
     return photo === null ? failure("not_found", 404) : Response.json(ok(await addCutout(viewer.id, photoId)));

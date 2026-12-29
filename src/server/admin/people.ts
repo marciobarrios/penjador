@@ -1,6 +1,7 @@
 import "server-only";
 import { normalize } from "@/lib/normalize";
 import { queryOne } from "../db";
+import { plain } from "../text";
 import { refuse } from "./guard";
 import type { Change } from "./guard";
 import { paged } from "./paging";
@@ -28,7 +29,7 @@ export async function listPeople(filters: { q: string; filter: PeopleFilter; pag
   return paged<PersonSummary>(
     `select ${SUMMARY} from profiles p
      where ($1 = '' or strpos(p.username, $1) > 0 or strpos(lower(p.display_name), $1) > 0
-         or strpos(lower(p.display_name), $2) > 0
+         or strpos(${plain("p.display_name")}, $2) > 0
          or exists (select 1 from neon_auth."user" u where u.id = p.user_id and lower(u.email) = $1))
        and ($3 = 'all' or ($3 = 'admins' and p.role = 'admin') or ($3 = 'suspended' and p.suspended_at is not null))
      order by p.created_at desc, p.user_id`,
@@ -97,6 +98,18 @@ async function lockOther({ db, admin }: Change, userId: string) {
   return person ?? refuse("not_found");
 }
 
+/**
+ * Someone who stops being an admin, or is locked out, could come back with another email and an invite they kept:
+ * one they made, or any that makes an admin, since admins see them all.
+ */
+async function revokeKnownInvites({ db }: Change, userId: string): Promise<void> {
+  await db.query(
+    `update invites set revoked_at = now()
+     where revoked_at is null and uses < max_uses and (created_by = $1 or role = 'admin')`,
+    [userId],
+  );
+}
+
 export async function changeSuspension(change: Change, userId: string, isSuspended: boolean): Promise<void> {
   const person = await lockOther(change, userId);
   if (person.is_suspended === isSuspended) {
@@ -106,6 +119,9 @@ export async function changeSuspension(change: Change, userId: string, isSuspend
     userId,
     isSuspended,
   ]);
+  if (isSuspended && person.role === "admin") {
+    await revokeKnownInvites(change, userId);
+  }
   await change.log(isSuspended ? "user_suspend" : "user_restore", `user:${userId}`, { label: `@${person.username}` });
 }
 
@@ -115,5 +131,8 @@ export async function changeRole(change: Change, userId: string, role: "member" 
     return;
   }
   await change.db.query("update profiles set role = $2 where user_id = $1", [userId, role]);
+  if (role === "member") {
+    await revokeKnownInvites(change, userId);
+  }
   await change.log("user_role", `user:${userId}`, { label: `@${person.username}`, role });
 }

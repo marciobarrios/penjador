@@ -9,14 +9,17 @@ export function OptionSelect<Value extends string>({
   options,
   onChange,
   label,
+  disabled = false,
 }: {
   value: Value;
   options: ReadonlyArray<Option<Value>>;
   onChange: (value: Value) => void;
   label: string;
+  disabled?: boolean;
 }) {
   return (
     <Select
+      disabled={disabled}
       items={options}
       onValueChange={(next) => {
         if (next !== null) {

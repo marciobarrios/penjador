@@ -37,6 +37,7 @@ export function ShirtForm({
   initial,
   photos,
   suggestion,
+  isHidden = false,
   submitLabel,
   pending,
   onSubmit,
@@ -46,6 +47,8 @@ export function ShirtForm({
   photos: Photos;
   /** What the AI read, to show next to each field how far to trust it. */
   suggestion?: Suggestion;
+  /** An admin made it private: who can see it is not up to the owner. */
+  isHidden?: boolean;
   submitLabel: string;
   pending: boolean;
   onSubmit: (input: ShirtInput) => void;
@@ -116,29 +119,32 @@ export function ShirtForm({
       </Field>
 
       <div className="grid gap-5 sm:grid-cols-2">
-        <Field>
-          <FieldLabel>
-            {t("form.season")}
-            {verdict("season", values.season === String(suggestion?.season ?? "") && hasYear)}
-          </FieldLabel>
-          <Input
-            inputMode="numeric"
-            maxLength={4}
-            name="season"
-            onChange={(event) => set({ season: event.target.value.replaceAll(/\D/g, "") })}
-            pattern="(18|19|20)\d\d"
-            placeholder="1998"
-            required
-            value={values.season}
-          />
-          <FieldDescription>
-            {hasYear ? seasonLabel(year, values.isSingleYear ? year : year + 1) : t("form.seasonHint")}
-          </FieldDescription>
+        <div className="flex flex-col gap-2">
+          <Field>
+            <FieldLabel>
+              {t("form.season")}
+              {verdict("season", values.season === String(suggestion?.season ?? "") && hasYear)}
+            </FieldLabel>
+            <Input
+              inputMode="numeric"
+              maxLength={4}
+              name="season"
+              onChange={(event) => set({ season: event.target.value.replaceAll(/\D/g, "") })}
+              pattern="(18|19|20)\d\d"
+              placeholder="1998"
+              required
+              value={values.season}
+            />
+            <FieldDescription>
+              {hasYear ? seasonLabel(year, values.isSingleYear ? year : year + 1) : t("form.seasonHint")}
+            </FieldDescription>
+          </Field>
+          {/* Out of the field: inside, the switch would be read out as the season. */}
           <Label className="font-normal">
             <Switch checked={values.isSingleYear} onCheckedChange={(isSingleYear) => set({ isSingleYear })} />
             {t("form.singleYear")}
           </Label>
-        </Field>
+        </div>
         <Field>
           <FieldLabel>{t("form.kind")}</FieldLabel>
           <OptionSelect
@@ -207,11 +213,13 @@ export function ShirtForm({
         <Field>
           <FieldLabel>{t("form.visibility")}</FieldLabel>
           <OptionSelect
+            disabled={isHidden}
             label={t("form.visibility")}
             onChange={(visibility) => set({ visibility })}
             options={VISIBILITIES.map((value) => ({ value, label: common(`visibility.${value}`) }))}
             value={values.visibility}
           />
+          {isHidden && <FieldDescription>{common("hidden")}</FieldDescription>}
         </Field>
       </div>
 

@@ -102,6 +102,7 @@ type DetailRow = CardRow & {
   price_cents: number | null;
   price_currency: string;
   bought_on: string | null;
+  is_hidden: boolean;
   created_at: Date;
 };
 
@@ -110,7 +111,7 @@ export async function getShirt(id: string, viewerId: string | null): Promise<Shi
     queryOne<DetailRow>(
       `select ${CARD_COLUMNS}, s.owner_id, s.kit_id, k.club_id, k.status as kit_status, k.reference_url, s.size,
          s.condition, s.version, s.long_sleeves, s.label_code, s.notes, s.price_cents, s.price_currency,
-         s.bought_on::text, s.created_at
+         s.bought_on::text, s.hidden_at is not null as is_hidden, s.created_at
        from shirts s ${CARD_JOINS} where s.id = $2 and ${VISIBLE_SHIRT}`,
       [viewerId, id],
     ),
@@ -144,6 +145,7 @@ export async function getShirt(id: string, viewerId: string | null): Promise<Shi
     longSleeves: row.long_sleeves,
     labelCode: row.label_code,
     notes: row.notes,
+    isHidden: row.is_hidden,
     createdAt: row.created_at,
     photos: photos.map((photo) => ({
       id: photo.id,

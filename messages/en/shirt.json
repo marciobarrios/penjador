@@ -61,6 +61,18 @@
     "deleteBody": "Its photos will be deleted too. You can't undo this.",
     "deleted": "Shirt deleted"
   },
+  "kept": {
+    "title": "Saved with the catalogue entry",
+    "body": "The entry keeps its own: {fields}. Other people use it, or it has been reviewed. If it's wrong, suggest a correction.",
+    "open": "See the entry",
+    "fields": {
+      "maker": "maker",
+      "sponsor": "sponsor",
+      "colors": "colours",
+      "pattern": "pattern",
+      "singleYear": "single year"
+    }
+  },
   "form": {
     "club": "Team",
     "clubPlaceholder": "Search for a club or national team",

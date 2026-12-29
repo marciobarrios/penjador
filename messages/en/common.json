@@ -48,6 +48,7 @@
     "username_taken": "That username isn't available.",
     "photo_type": "We can't read this file. Try a JPG, PNG or WebP photo.",
     "photo_too_large": "The photo is too large.",
+    "too_many_photos": "You've reached the limit for photos. Save the shirts you've started or delete some photos.",
     "scan_day_limit": "You've reached today's reading limit. Fill in the details yourself or come back tomorrow.",
     "scan_month_limit": "The beta has used all its readings this month. You can fill in the details yourself.",
     "scan_busy": "It's busy right now. Try again in a minute.",
@@ -121,5 +122,7 @@
     "purple": "Purple",
     "pink": "Pink",
     "brown": "Brown"
-  }
+  },
+  "loading": "Loading",
+  "hidden": "The Penjador team made it private. If you think this is a mistake, contact the person who invited you."
 }

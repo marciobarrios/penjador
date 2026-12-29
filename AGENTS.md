@@ -22,16 +22,16 @@ Next.js 16 differs from what you may remember: read the page you need in `node_m
 - `src/app/(app)`: pages with the app's header. Public unless they call `requireViewer`. `(auth)`: sign-in and invites. `admin`: `requireAdmin`.
 - `src/server`: database, storage, AI and sessions. Every file starts with `import "server-only"`.
 - `src/actions`: server actions. Each one checks the viewer and parses its input with zod, and returns a `Result` (`src/lib/result.ts`). Call them with `useAction`.
-- `src/components/ui`: coss ui components on Base UI, as published. Do not edit them. `components/app` and `components/shirt` are ours.
+- `src/components/ui`: coss ui components on Base UI, as published. Do not edit them, except `spinner.tsx`, whose label is translated. `components/app` and `components/shirt` are ours.
 - `src/lib`: pure code shared by server and client.
 - `messages/<locale>/<area>.json`: every visible text, in the three languages. A unit test checks that they have the same keys.
 - `db/migrations`: plain SQL, forward only. `db/seed`: the catalogue, built by `scripts/` from Wikidata and Wikipedia.
 
 ## Rules
 
-- **Privacy.** A private shirt, photo, list or profile looks to everyone else as if it did not exist: 404, never "forbidden", and it counts nowhere. Queries for shirts use `VISIBLE_SHIRT` from `src/server/shirts.ts`. What someone paid is only for them.
+- **Privacy.** A private shirt, photo, list or profile looks to everyone else as if it did not exist: 404, never "forbidden", and it counts nowhere. Queries for shirts use `VISIBLE_SHIRT` from `src/server/shirts.ts`. What someone paid is only for them. What an admin hides (`hidden_at`) stays private until an admin allows it.
 - **SQL.** Parameters always, never text put together with values. Several writes that belong together go in `transaction`.
-- **The catalogue.** A kit is `pending` until an admin approves it. People's shirts point to a kit; correcting one that others use is for admins.
+- **The catalogue.** A kit is `pending` until an admin approves it. People's shirts point to a kit; correcting one that others use is for admins. The person is told what the entry kept (`SavedKit`).
 - **AI is a suggestion.** Its answer is never saved without the person seeing it. Trust comes from the cross-check with the catalogue, not from the model.
 - **Football Kit Archive** is linked to, never fetched.
 - Do not log or commit secrets, emails or sign-in codes.

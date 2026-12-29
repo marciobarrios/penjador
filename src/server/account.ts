@@ -66,6 +66,16 @@ export async function eraseAccount(userId: string): Promise<void> {
     }
     // What the AI read from their photos can hold a player's name they wrote on their own shirt.
     await db.query("update scans set result = null where user_id = $1", [userId]);
+    // The log and the invite they used can name them. The change itself stays, without saying who it was about.
+    await db.query("update admin_log set details = details - 'label' where target = $1", [`user:${userId}`]);
+    const invite = await db.query<{ code: string }>(
+      `update invites set note = '' where max_uses = 1 and code = (select invite_code from profiles where user_id = $1)
+       returning code`,
+      [userId],
+    );
+    await db.query("update admin_log set details = details - 'label' where target = any($1)", [
+      invite.rows.map(({ code }) => `invite:${code}`),
+    ]);
     // The profile, follows, likes, lists and sessions go with the user.
     await db.query('delete from neon_auth."user" where id = $1', [userId]);
     await deletePhotos(photos.rows.map(({ id }) => ({ ownerId: userId, id })));

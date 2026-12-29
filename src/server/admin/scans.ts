@@ -11,8 +11,11 @@ export type ScanFilter = (typeof SCAN_FILTERS)[number];
 export type Scan = {
   id: string;
   status: "running" | "done" | "failed" | "refunded";
-  username: string | null;
-  userId: string | null;
+  /**
+   * Null when the account is gone, or "private" when this did not end in a public shirt: the reading is needed to
+   * know how good the AI is, but whose it is would tell what somebody keeps to themselves.
+   */
+  person: { id: string; username: string } | "private" | null;
   model: string | null;
   costUsd: number;
   durationMs: number | null;
@@ -37,8 +40,12 @@ export type Scan = {
 
 export async function listScans(filters: { filter: ScanFilter; page: number }, viewerId: string) {
   return paged<Scan>(
-    `select sc.id, sc.status, p.username, sc.user_id as "userId", sc.model, sc.cost_usd::float8 as "costUsd",
+    `select sc.id, sc.status, sc.model, sc.cost_usd::float8 as "costUsd",
        sc.duration_ms as "durationMs", sc.created_at as "createdAt",
+       case when p.user_id is null then null
+         when p.user_id = $1 or (s.visibility = 'public' and op.visibility = 'public' and op.suspended_at is null)
+           then jsonb_build_object('id', p.user_id, 'username', p.username)
+         else to_jsonb('private'::text) end as person,
        case when sc.result is null then null else jsonb_build_object(
          'isShirt', sc.result -> 'isShirt',
          'team', coalesce(sc.result -> 'club' ->> 'name', sc.result ->> 'teamName'),

@@ -206,13 +206,13 @@
         "button": "Remove admin",
         "confirm": "Remove admin",
         "title": "Remove @{name} as admin?",
-        "description": "They keep their account and their shirts."
+        "description": "They keep their account and shirts. Their invites and every unused admin invite are revoked."
       }
     },
     "roleChanged": "Role changed",
     "suspend": "Suspend",
     "suspendTitle": "Suspend @{name}?",
-    "suspendDescription": "They cannot use Penjador and nothing of theirs is shown until you restore them.",
+    "suspendDescription": "They won't be able to use Penjador, and nothing of theirs will be visible until you restore them. If they're an admin, their invites and every unused admin invite are revoked.",
     "suspended": "Account suspended",
     "restore": "Restore account",
     "restored": "Account restored"
@@ -285,6 +285,7 @@
     },
     "unknownTeam": "Unknown team",
     "deletedPerson": "Deleted account",
+    "privatePerson": "Person with private data",
     "read": "AI read:",
     "notAShirt": "not a football shirt",
     "check": "Cross-check:",
@@ -350,10 +351,12 @@
       "suspend": "Suspend this account?"
     },
     "consequences": {
-      "hide": "Only its owner will see it. They can make it public again.",
+      "hide": "Only the person who published it will see it. They can't make it public again until an admin allows it.",
       "suspend": "The owner cannot use Penjador and nothing of theirs is shown until you restore them."
     },
-    "resolved": "Report resolved"
+    "resolved": "Report resolved",
+    "allow": "Let it be public again",
+    "allowed": "The person who published it can make it public now"
   },
   "log": {
     "title": "Change log",
@@ -388,7 +391,8 @@
       "hide": "made private",
       "suspend": "account suspended",
       "done": "fixed",
-      "dismiss": "dismissed"
+      "dismiss": "dismissed",
+      "allow": "allowed again"
     }
   }
 }

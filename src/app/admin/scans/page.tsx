@@ -54,14 +54,16 @@ export default async function ScansPage({ searchParams }: PageProps<"/admin/scan
                 <div className="flex min-w-0 flex-1 flex-col gap-1.5">
                   <p className="flex flex-wrap items-center gap-2">
                     <Badge variant={statusBadge[scan.status]}>{t(`status.${scan.status}`)}</Badge>
-                    {scan.userId === null ? (
-                      <span className="text-muted-foreground">{t("deletedPerson")}</span>
+                    {scan.person === null || scan.person === "private" ? (
+                      <span className="text-muted-foreground">
+                        {t(scan.person === null ? "deletedPerson" : "privatePerson")}
+                      </span>
                     ) : (
                       <Link
                         className="font-medium underline-offset-4 hover:underline"
-                        href={`/admin/people/${scan.userId}`}
+                        href={`/admin/people/${scan.person.id}`}
                       >
-                        @{scan.username}
+                        @{scan.person.username}
                       </Link>
                     )}
                     <span className="text-muted-foreground text-sm">

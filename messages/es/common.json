@@ -48,6 +48,7 @@
     "username_taken": "Este nombre de usuario no está disponible.",
     "photo_type": "No podemos leer este archivo. Prueba con una foto en JPG, PNG o WebP.",
     "photo_too_large": "La foto pesa demasiado.",
+    "too_many_photos": "Has llegado al máximo de fotos. Guarda las camisetas pendientes o elimina alguna foto.",
     "scan_day_limit": "Has llegado al límite de lecturas de hoy. Puedes rellenar los datos a mano o volver mañana.",
     "scan_month_limit": "La beta ha gastado todas las lecturas de este mes. Puedes rellenar los datos a mano.",
     "scan_busy": "Hay mucha gente a la vez. Vuelve a probar en un minuto.",
@@ -121,5 +122,7 @@
     "purple": "Morado",
     "pink": "Rosa",
     "brown": "Marrón"
-  }
+  },
+  "loading": "Cargando",
+  "hidden": "El equipo de Penjador la ha hecho privada. Si crees que es un error, escribe a quien te invitó."
 }

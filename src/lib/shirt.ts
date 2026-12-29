@@ -48,10 +48,18 @@ export type ShirtDetail = ShirtCard & {
   labelCode: string | null;
   notes: string;
   photos: Array<ShirtPhoto>;
+  /** An admin made it private, and the owner cannot undo it. */
+  isHidden: boolean;
   createdAt: Date;
   /** Only filled for the owner. */
   purchase: { priceCents: number | null; currency: string; boughtOn: string | null } | null;
 };
+
+/** What a shirt takes from its catalogue entry, which other people may share. */
+export const KIT_FIELDS = ["maker", "sponsor", "colors", "pattern", "singleYear"] as const;
+export type KitField = (typeof KIT_FIELDS)[number];
+/** The entry a shirt was saved with, and where it keeps something else than what the person wrote. */
+export type SavedKit = { slug: string; kept: Array<KitField> };
 
 export const photoUrl = (id: string, variant: "full" | "card" | "cutout" | "cutout-card") =>
   `/api/photos/${id}/${variant}`;

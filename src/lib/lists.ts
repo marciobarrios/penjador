@@ -6,6 +6,8 @@ export type ListDetail = {
   title: string;
   description: string;
   visibility: Visibility;
+  /** An admin made it private, and the owner cannot undo it. */
+  isHidden: boolean;
   ownerId: string;
   owner: { username: string; displayName: string };
   count: number;

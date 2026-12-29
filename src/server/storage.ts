@@ -5,6 +5,8 @@ import { AwsClient } from "aws4fetch";
 export const VARIANTS = ["full", "card", "cutout", "cutout-card"] as const;
 export type Variant = (typeof VARIANTS)[number];
 
+const DELETES_AT_ONCE = 24;
+
 /** The private "photos" bucket in Neon Object Storage. */
 async function send(key: string, init: { method?: string; body?: ArrayBuffer; headers?: HeadersInit } = {}) {
   const { STORAGE_ENDPOINT: endpoint, STORAGE_KEY_ID: accessKeyId, STORAGE_SECRET: secretAccessKey } = process.env;
@@ -44,12 +46,15 @@ export async function getPhoto(ownerId: string, photoId: string, variant: Varian
 
 export async function deletePhotos(photos: ReadonlyArray<{ ownerId: string; id: string }>): Promise<void> {
   const keys = photos.flatMap(({ ownerId, id }) => VARIANTS.map((variant) => keyOf(ownerId, id, variant)));
-  await Promise.all(
-    keys.map(async (key) => {
-      const response = await send(key, { method: "DELETE" });
-      if (!response.ok && response.status !== 404) {
-        throw new Error(`Storage DELETE ${response.status}: ${await response.text()}`);
-      }
-    }),
-  );
+  for (let start = 0; start < keys.length; start += DELETES_AT_ONCE) {
+    // oxlint-disable-next-line no-await-in-loop -- a whole collection at once would be thousands of requests
+    await Promise.all(
+      keys.slice(start, start + DELETES_AT_ONCE).map(async (key) => {
+        const response = await send(key, { method: "DELETE" });
+        if (!response.ok && response.status !== 404) {
+          throw new Error(`Storage DELETE ${response.status}: ${await response.text()}`);
+        }
+      }),
+    );
+  }
 }

@@ -95,7 +95,7 @@ export function NewInvite() {
         <PlusIcon />
         {t("new")}
       </DialogTrigger>
-      <DialogPopup>
+      <DialogPopup closeProps={{ "aria-label": actions("close") }}>
         <Form
           className="contents"
           onSubmit={(event) => {

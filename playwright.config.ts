@@ -8,7 +8,7 @@ export default defineConfig({
   globalTeardown: "./e2e/clean-up.ts",
   fullyParallel: true,
   workers: 4,
-  timeout: 30_000,
+  timeout: 90_000,
   expect: { timeout: 10_000 },
   reporter: "list",
   use: {

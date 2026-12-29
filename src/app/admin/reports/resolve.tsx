@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { resolveReport } from "@/actions/admin/reports";
+import { allowPublic, resolveReport } from "@/actions/admin/reports";
 import type { Resolution } from "@/actions/admin/reports";
 import { ConfirmButton } from "@/components/app/confirm-button";
 import { useAction } from "@/components/app/use-action";
@@ -39,5 +39,22 @@ export function Resolve({ id, options }: { id: number; options: ReadonlyArray<Re
         ),
       )}
     </div>
+  );
+}
+
+/** Undoes "Make private", for when it was a mistake or has been put right. */
+export function AllowPublic({ id }: { id: number }) {
+  const t = useTranslations("admin.reports");
+  const { run, pending } = useAction();
+  return (
+    <Button
+      className="self-start"
+      loading={pending}
+      onClick={() => run(() => allowPublic(id), { success: t("allowed") })}
+      size="sm"
+      variant="outline"
+    >
+      {t("allow")}
+    </Button>
   );
 }

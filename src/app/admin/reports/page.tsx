@@ -14,7 +14,7 @@ import { adminMetadata } from "@/server/admin/guard";
 import { listReports } from "@/server/admin/reports";
 import type { Report } from "@/server/admin/reports";
 import { requireAdmin } from "@/server/session";
-import { Resolve } from "./resolve";
+import { AllowPublic, Resolve } from "./resolve";
 
 export const generateMetadata = (): Promise<Metadata> => adminMetadata("reports");
 
@@ -89,12 +89,15 @@ export default async function ReportsPage({ searchParams }: PageProps<"/admin/re
                   {report.resolvedAt === null ? (
                     <Resolve id={report.id} options={options(report, viewer.id)} />
                   ) : (
-                    <p className="text-sm">
-                      {t("resolvedBy", {
-                        date: date(report.resolvedAt),
-                        person: report.resolvedBy === null ? t("deletedPerson") : `@${report.resolvedBy}`,
-                      })}
-                    </p>
+                    <>
+                      <p className="text-sm">
+                        {t("resolvedBy", {
+                          date: date(report.resolvedAt),
+                          person: report.resolvedBy === null ? t("deletedPerson") : `@${report.resolvedBy}`,
+                        })}
+                      </p>
+                      {target?.isHidden === true && <AllowPublic id={report.id} />}
+                    </>
                   )}
                 </div>
               </li>

@@ -206,13 +206,13 @@
         "button": "Quitar admin",
         "confirm": "Quitar admin",
         "title": "¿Quitar el admin a @{name}?",
-        "description": "Conserva la cuenta y las camisetas."
+        "description": "Conserva la cuenta y las camisetas. Se anulan sus invitaciones y todas las de admin sin usar."
       }
     },
     "roleChanged": "Rol cambiado",
     "suspend": "Suspender",
     "suspendTitle": "¿Suspender a @{name}?",
-    "suspendDescription": "No podrá usar Penjador y no se verá nada suyo hasta que le restaures.",
+    "suspendDescription": "No podrá usar Penjador y no se verá nada suyo hasta que le restaures. Si es admin, se anulan sus invitaciones y todas las de admin sin usar.",
     "suspended": "Cuenta suspendida",
     "restore": "Restaurar la cuenta",
     "restored": "Cuenta restaurada"
@@ -285,6 +285,7 @@
     },
     "unknownTeam": "Equipo desconocido",
     "deletedPerson": "Cuenta eliminada",
+    "privatePerson": "Persona con datos privados",
     "read": "La IA leyó:",
     "notAShirt": "no es una camiseta de fútbol",
     "check": "Comprobación:",
@@ -350,10 +351,12 @@
       "suspend": "¿Suspender esta cuenta?"
     },
     "consequences": {
-      "hide": "Solo lo verá quien lo publicó, que puede volver a hacerlo público.",
+      "hide": "Solo lo verá quien lo publicó. No podrá volver a hacerlo público hasta que un admin lo permita.",
       "suspend": "Quien lo publicó no podrá usar Penjador y no se verá nada suyo hasta que le restaures."
     },
-    "resolved": "Denuncia resuelta"
+    "resolved": "Denuncia resuelta",
+    "allow": "Dejar que vuelva a ser público",
+    "allowed": "Quien lo publicó ya puede hacerlo público"
   },
   "log": {
     "title": "Registro de cambios",
@@ -388,7 +391,8 @@
       "hide": "se ha hecho privado",
       "suspend": "cuenta suspendida",
       "done": "arreglado",
-      "dismiss": "descartada"
+      "dismiss": "descartada",
+      "allow": "permitido de nuevo"
     }
   }
 }

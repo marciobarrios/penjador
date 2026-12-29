@@ -1,13 +1,12 @@
-import { DownloadIcon } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getLocale, getTranslations } from "next-intl/server";
 import type { ReactNode } from "react";
-import { Button } from "@/components/ui/button";
+import { DeleteAccount } from "@/components/app/delete-account";
+import { ExportButton } from "@/components/app/export-button";
 import { getProfile } from "@/server/profiles";
 import { requireViewer } from "@/server/session";
-import { DeleteAccount } from "./delete-account";
 import { SettingsForm } from "./settings-form";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -40,15 +39,7 @@ export default async function SettingsPage() {
       </Card>
       <Card title={t("export")}>
         <p className="text-muted-foreground">{t("exportBody")}</p>
-        <Button
-          render={
-            <a download href="/api/export">
-              <DownloadIcon />
-              {t("exportButton")}
-            </a>
-          }
-          variant="outline"
-        />
+        <ExportButton />
       </Card>
       <Card title={t("delete")}>
         <p className="text-muted-foreground">{t("deleteBody")}</p>

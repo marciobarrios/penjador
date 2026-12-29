@@ -206,13 +206,13 @@
         "button": "Treu-li l'admin",
         "confirm": "Treu-li l'admin",
         "title": "Vols treure l'admin a @{name}?",
-        "description": "Conserva el compte i les samarretes."
+        "description": "Conserva el compte i les samarretes. S'anul·len les seves invitacions i totes les d'admin sense usar."
       }
     },
     "roleChanged": "Rol canviat",
     "suspend": "Suspèn",
     "suspendTitle": "Vols suspendre @{name}?",
-    "suspendDescription": "No podrà fer servir Penjador i no es veurà res seu fins que el restauris.",
+    "suspendDescription": "No podrà fer servir Penjador i no es veurà res seu fins que el restauris. Si és admin, s'anul·len les seves invitacions i totes les d'admin sense usar.",
     "suspended": "Compte suspès",
     "restore": "Restaura el compte",
     "restored": "Compte restaurat"
@@ -285,6 +285,7 @@
     },
     "unknownTeam": "Equip desconegut",
     "deletedPerson": "Compte eliminat",
+    "privatePerson": "Persona amb dades privades",
     "read": "La IA ha llegit:",
     "notAShirt": "no és una samarreta de futbol",
     "check": "Comprovació:",
@@ -350,10 +351,12 @@
       "suspend": "Vols suspendre aquest compte?"
     },
     "consequences": {
-      "hide": "Només el veurà qui l'ha publicat, que pot tornar-lo a fer públic.",
+      "hide": "Només ho veurà qui ho ha publicat. No ho podrà tornar a fer públic fins que un admin ho permeti.",
       "suspend": "Qui l'ha publicat no podrà fer servir Penjador i no es veurà res seu fins que el restauris."
     },
-    "resolved": "Denúncia resolta"
+    "resolved": "Denúncia resolta",
+    "allow": "Permet que torni a ser públic",
+    "allowed": "Qui ho ha publicat ja ho pot fer públic"
   },
   "log": {
     "title": "Registre de canvis",
@@ -388,7 +391,8 @@
       "hide": "s'ha fet privat",
       "suspend": "compte suspès",
       "done": "arreglat",
-      "dismiss": "descartada"
+      "dismiss": "descartada",
+      "allow": "permès de nou"
     }
   }
 }

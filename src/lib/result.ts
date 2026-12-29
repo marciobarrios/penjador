@@ -11,6 +11,7 @@ export const errorCodes = [
   "username_taken",
   "photo_type",
   "photo_too_large",
+  "too_many_photos",
   "scan_day_limit",
   "scan_month_limit",
   "scan_busy",

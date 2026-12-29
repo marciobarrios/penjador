@@ -14,7 +14,7 @@ export const VISIBLE_LIST = `(l.owner_id = $1 or (l.visibility = 'public' and ${
 const LIST_SHIRTS = `from list_shirts ls join shirts s on s.id = ls.shirt_id join profiles p on p.user_id = s.owner_id
   where ls.list_id = l.id and ${VISIBLE_SHIRT}`;
 
-const COLUMNS = `l.id, l.title, l.description, l.visibility, l.owner_id, o.username, o.display_name,
+const COLUMNS = `l.id, l.title, l.description, l.visibility, l.hidden_at is not null as is_hidden, l.owner_id, o.username, o.display_name,
   (select count(*)::int ${LIST_SHIRTS}) as count`;
 const JOINS = `from lists l join profiles o on o.user_id = l.owner_id`;
 
@@ -23,6 +23,7 @@ type Row = {
   title: string;
   description: string;
   visibility: Visibility;
+  is_hidden: boolean;
   owner_id: string;
   username: string;
   display_name: string;
@@ -34,6 +35,7 @@ const toList = (row: Row): ListDetail => ({
   title: row.title,
   description: row.description,
   visibility: row.visibility,
+  isHidden: row.is_hidden,
   ownerId: row.owner_id,
   owner: { username: row.username, displayName: row.display_name },
   count: row.count,

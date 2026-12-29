@@ -61,6 +61,18 @@
     "deleteBody": "S'eliminaran també les fotos. No es pot desfer.",
     "deleted": "Samarreta eliminada"
   },
+  "kept": {
+    "title": "Desada amb la fitxa del catàleg",
+    "body": "Es manté el que diu la fitxa a: {fields}. La fa servir més gent o ja està revisada. Si està malament, proposa una correcció.",
+    "open": "Veure la fitxa",
+    "fields": {
+      "maker": "marca",
+      "sponsor": "patrocinador",
+      "colors": "colors",
+      "pattern": "disseny",
+      "singleYear": "un sol any"
+    }
+  },
   "form": {
     "club": "Equip",
     "clubPlaceholder": "Busca un club o una selecció",

@@ -19,6 +19,8 @@ export type Report = {
     /** Null for something private: its name is not for admins either. */
     label: string | null;
     isPublic: boolean;
+    /** An admin made it private: the owner cannot make it public again. */
+    isHidden: boolean;
     owner: { id: string; username: string; isSuspended: boolean } | null;
     href: string | null;
   } | null;
@@ -42,17 +44,18 @@ export async function listReports(filters: { status: "open" | "resolved"; page: 
          when 'shirt' then case when s.id is not null then jsonb_build_object(
            'label', case when s.visibility = 'public' and op.visibility = 'public' and op.suspended_at is null
              then c.name || ' ' || ${season("k")} end,
-           'isPublic', s.visibility = 'public', 'owner', ${owner},
+           'isPublic', s.visibility = 'public', 'isHidden', s.hidden_at is not null, 'owner', ${owner},
            'href', case when s.visibility = 'public' and op.visibility = 'public' and op.suspended_at is null
              then '/shirt/' || s.id end) end
          when 'list' then case when l.id is not null then jsonb_build_object(
-           'label', case when l.visibility = 'public' then l.title end,
-           'isPublic', l.visibility = 'public', 'owner', ${owner}, 'href', null) end
+           'label', case when l.visibility = 'public' and op.visibility = 'public' and op.suspended_at is null
+             then l.title end,
+           'isPublic', l.visibility = 'public', 'isHidden', l.hidden_at is not null, 'owner', ${owner}, 'href', null) end
          when 'profile' then case when op.user_id is not null then jsonb_build_object(
-           'label', '@' || op.username, 'isPublic', op.visibility = 'public', 'owner', ${owner},
+           'label', '@' || op.username, 'isPublic', op.visibility = 'public', 'isHidden', false, 'owner', ${owner},
            'href', '/admin/people/' || op.user_id) end
          when 'kit' then case when rk.id is not null then jsonb_build_object(
-           'label', rc.name || ' ' || ${season("rk")}, 'isPublic', true, 'owner', null,
+           'label', rc.name || ' ' || ${season("rk")}, 'isPublic', true, 'isHidden', false, 'owner', null,
            'href', '/admin/catalogue/' || rk.id) end
        end as target,
        ${photoColumn("$2")}

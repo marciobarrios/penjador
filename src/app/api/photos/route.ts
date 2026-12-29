@@ -1,13 +1,10 @@
 import { PHOTO_KINDS } from "@/lib/domain";
 import { ok } from "@/lib/result";
-import { queryOne } from "@/server/db";
 import { failure, withViewer } from "@/server/http";
 import { deleteForgottenPhotos, storePhoto } from "@/server/photos";
 
 /** Vercel stops bodies over 4.5 MB. The browser shrinks photos long before that. */
 const MAX_BYTES = 4 * 1024 * 1024;
-/** Photos that wait for a shirt. Enough for one shirt with every angle, not for using this as a hard disk. */
-const MAX_WAITING = 40;
 
 /** Receives the bytes of one photo. */
 export const POST = (request: Request) =>
@@ -24,15 +21,9 @@ export const POST = (request: Request) =>
       return failure("photo_too_large", 413);
     }
     await deleteForgottenPhotos(viewer.id);
-    const waiting = await queryOne<{ count: number }>(
-      "select count(*)::int as count from photos where owner_id = $1 and shirt_id is null",
-      [viewer.id],
-    );
-    if ((waiting?.count ?? 0) >= MAX_WAITING) {
-      return failure("too_many_attempts", 429);
-    }
     try {
-      return Response.json(ok(await storePhoto(viewer.id, bytes, kind)));
+      const photo = await storePhoto(viewer.id, bytes, kind);
+      return photo === null ? failure("too_many_photos", 429) : Response.json(ok(photo));
     } catch (error) {
       if (error instanceof Error && /unsupported image|corrupt|Input buffer|pixel limit/i.test(error.message)) {
         return failure("photo_type", 415);

@@ -2,16 +2,16 @@ import { getTranslations } from "next-intl/server";
 import { toCsv } from "@/lib/csv";
 import { seasonLabel } from "@/lib/domain";
 import { exportRows } from "@/server/account";
-import { withViewer } from "@/server/http";
+import { withAccount } from "@/server/http";
 import { siteUrl } from "@/server/site";
 
 /** The person's own collection as a spreadsheet, in their language. */
 export async function GET() {
-  return withViewer(async (viewer) => {
+  return withAccount(async (account) => {
     const [t, common, rows] = await Promise.all([
       getTranslations("settings.csv"),
       getTranslations("common"),
-      exportRows(viewer.id),
+      exportRows(account.id),
     ]);
     const header = [
       t("state"),
@@ -62,7 +62,7 @@ export async function GET() {
     return new Response(toCsv([header, ...body]), {
       headers: {
         "content-type": "text/csv; charset=utf-8",
-        "content-disposition": `attachment; filename="penjador-${viewer.username}.csv"`,
+        "content-disposition": `attachment; filename="penjador-${account.username}.csv"`,
         "cache-control": "private, no-store",
       },
     });
