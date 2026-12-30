@@ -17,13 +17,16 @@ export type Overview = {
 };
 export type Ratio = { kept: number; of: number };
 
+type NavCounts = { pendingKits: number; openReports: number; pendingDrawings: number };
+
 /** What the sidebar counts, on every admin page. */
-export async function navCounts(): Promise<{ pendingKits: number; openReports: number }> {
-  const row = await queryOne<{ pendingKits: number; openReports: number }>(
+export async function navCounts(): Promise<NavCounts> {
+  const row = await queryOne<NavCounts>(
     `select (select count(*)::int from kits where status = 'pending') as "pendingKits",
-       (select count(*)::int from reports where resolved_at is null) as "openReports"`,
+       (select count(*)::int from reports where resolved_at is null) as "openReports",
+       (select count(*)::int from drawings where status = 'pending') as "pendingDrawings"`,
   );
-  return row ?? { pendingKits: 0, openReports: 0 };
+  return row ?? { pendingKits: 0, openReports: 0, pendingDrawings: 0 };
 }
 
 export async function overview(): Promise<Overview> {

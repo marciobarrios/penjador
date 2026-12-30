@@ -13,7 +13,8 @@
     "typecheck": "next typegen && bun check",
     "test": "bun test tests/unit",
     "test:e2e": "bun --env-file=.env.local playwright test",
-    "studio": "bun --env-file=.env.local studio/cli.ts",
+    "studio": "bun --conditions=react-server --env-file=.env.local studio/cli.ts",
+    "studio:production": "bun --conditions=react-server --env-file=.env.prod studio/cli.ts",
     "db:migrate": "bun --env-file=.env.local scripts/migrate.ts",
     "verify": "bun run typecheck && bun run lint && bun run format:check && bun run test"
   },

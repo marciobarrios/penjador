@@ -7,6 +7,7 @@ import {
   MailPlusIcon,
   ScanLineIcon,
   ScrollTextIcon,
+  ScaleIcon,
   ShieldIcon,
   ShirtIcon,
   UsersIcon,
@@ -35,6 +36,7 @@ const items = [
   { key: "overview", path: "/admin", icon: LayoutGridIcon, group: "today" },
   { key: "reports", path: "/admin/reports", icon: FlagIcon, group: "today" },
   { key: "catalogue", path: "/admin/catalogue", icon: ShirtIcon, group: "catalogue" },
+  { key: "drawings", path: "/admin/drawings", icon: ScaleIcon, group: "catalogue" },
   { key: "clubs", path: "/admin/clubs", icon: ShieldIcon, group: "catalogue" },
   { key: "people", path: "/admin/people", icon: UsersIcon, group: "community" },
   { key: "invites", path: "/admin/invites", icon: MailPlusIcon, group: "community" },
@@ -48,10 +50,12 @@ export function AdminNav({
   account,
   pendingKits,
   openReports,
+  pendingDrawings,
 }: {
-  account: { username: string; displayName: string; email: string; isAdmin: boolean };
+  account: { username: string; displayName: string; email: string; isAdmin: boolean; isSuperadmin: boolean };
   pendingKits: number;
   openReports: number;
+  pendingDrawings: number;
 }) {
   const t = useTranslations("admin.nav");
   const pathname = usePathname();
@@ -59,6 +63,7 @@ export function AdminNav({
   const counts: Partial<Record<(typeof items)[number]["key"], number>> = {
     catalogue: pendingKits,
     reports: openReports,
+    drawings: pendingDrawings,
   };
   return (
     <Sidebar>
@@ -72,7 +77,7 @@ export function AdminNav({
             <SidebarGroupLabel>{t(`groups.${group}`)}</SidebarGroupLabel>
             <SidebarMenu>
               {items
-                .filter((item) => item.group === group)
+                .filter((item) => item.group === group && (item.key !== "drawings" || account.isSuperadmin))
                 .map(({ key, path, icon: Icon }) => {
                   const isActive =
                     path === "/admin" ? pathname === path : pathname === path || pathname.startsWith(`${path}/`);

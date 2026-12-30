@@ -64,7 +64,7 @@ export default async function PeoplePage({ searchParams }: PageProps<"/admin/peo
                     </Link>
                     <span className="flex flex-wrap items-center gap-2 text-muted-foreground">
                       @{person.username}
-                      {person.role === "admin" && <Badge variant="info">{t("admin")}</Badge>}
+                      {person.role !== "member" && <Badge variant="info">{t(person.role)}</Badge>}
                       {person.isSuspended && <Badge variant="error">{t("suspended")}</Badge>}
                     </span>
                   </div>

@@ -42,6 +42,7 @@
     "not_found": "No lo hemos encontrado. Puede que se haya eliminado.",
     "duplicate": "Ya existe.",
     "in_use": "No se puede eliminar porque se está usando.",
+    "outdated": "Hay una versión más nueva. Recarga la página para verla.",
     "bad_code": "El código no es correcto o ha caducado.",
     "too_many_attempts": "Demasiados intentos. Espera un rato y vuelve a probar.",
     "invite_invalid": "Esta invitación no vale: puede que ya se haya usado o haya caducado.",

@@ -30,20 +30,19 @@ export function refuse(code: ErrorCode): never {
 
 const isUniqueViolation = (error: unknown) => error instanceof Error && "code" in error && error.code === "23505";
 
-/**
- * What every admin action goes through: it checks again that the viewer is an admin, parses the input, and runs
- * the change and its line in the log in one transaction.
- */
-export async function adminAction<Schema extends z.ZodType, T>(
+type Work<Schema extends z.ZodType, T> = (data: z.output<Schema>, change: Change) => Promise<T>;
+
+async function guarded<Schema extends z.ZodType, T>(
+  isAllowed: (viewer: Viewer) => boolean,
   schema: Schema,
   input: unknown,
-  work: (data: z.output<Schema>, change: Change) => Promise<T>,
+  work: Work<Schema, T>,
 ): Promise<Result<T>> {
   const admin = await getViewer();
   if (admin === null) {
     return fail("signed_out");
   }
-  if (!admin.isAdmin) {
+  if (!isAllowed(admin)) {
     return fail("forbidden");
   }
   const parsed = schema.safeParse(input);
@@ -77,10 +76,31 @@ export async function adminAction<Schema extends z.ZodType, T>(
   }
 }
 
+/**
+ * What every admin action goes through: it checks again that the viewer is an admin, parses the input, and runs
+ * the change and its line in the log in one transaction.
+ */
+export async function adminAction<Schema extends z.ZodType, T>(
+  schema: Schema,
+  input: unknown,
+  work: Work<Schema, T>,
+): Promise<Result<T>> {
+  return guarded((viewer) => viewer.isAdmin, schema, input, work);
+}
+
+/** The same for what only a superadmin decides. */
+export async function superadminAction<Schema extends z.ZodType, T>(
+  schema: Schema,
+  input: unknown,
+  work: Work<Schema, T>,
+): Promise<Result<T>> {
+  return guarded((viewer) => viewer.isSuperadmin, schema, input, work);
+}
+
 /** The page's title. Nobody else gets it: a title would tell them the page exists. */
 export async function adminMetadata(page: Exclude<keyof typeof en.nav, "groups">): Promise<Metadata> {
   const viewer = await getViewer();
-  if (viewer?.isAdmin !== true) {
+  if (viewer?.isAdmin !== true || (page === "drawings" && !viewer.isSuperadmin)) {
     return {};
   }
   return { title: (await getTranslations("admin.nav"))(page) };
