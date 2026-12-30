@@ -4,6 +4,7 @@ import sharp from "sharp";
 import { photoFile, pictureFile } from "../src/lib/drawing.ts";
 import type { DrawingPhoto, DrawingStatus } from "../src/lib/drawing.ts";
 import { deleteFile, getFile, putFile } from "../src/server/bucket.ts";
+import { lookTheSame } from "./baseline.ts";
 import { inBatches, picture } from "./build.ts";
 import { readSpec, specFile } from "./files.ts";
 import { readReferences, referencePath } from "./references.ts";
@@ -52,6 +53,17 @@ export async function versionOf(id: string): Promise<string> {
   return hashOf(...(await Promise.all(TECHNIQUES.map((technique) => Bun.file(picture(id, technique)).bytes()))));
 }
 
+/** Whether what is on the web looks like what is here, although its bytes may be others. */
+async function sameAsWeb(id: string, version: string): Promise<boolean> {
+  const same = await Promise.all(
+    TECHNIQUES.map(async (technique) => {
+      const file = await getFile(at(pictureFile(id, version, technique)));
+      return file !== null && (await lookTheSame(await file.bytes(), picture(id, technique)));
+    }),
+  );
+  return same.every(Boolean);
+}
+
 const asPhoto = (file: string, name: string, page?: string | null, label?: string | null): DrawingPhoto => ({
   name,
   // oxlint-disable-next-line typescript/no-unsafe-type-assertion -- the schema of the list allows no other
@@ -61,8 +73,9 @@ const asPhoto = (file: string, name: string, page?: string | null, label?: strin
 });
 
 /**
- * Uploads what is new. A shirt whose pictures changed waits for a decision again; notes and photos can change without
- * that. A shirt that was approved before there was an admin for this arrives approved.
+ * Uploads what is new. A shirt that looks different waits for a decision again; notes and photos can change without
+ * that, and so can what nobody would see. A shirt that was approved before there was an admin for this arrives approved. New pictures with something
+ * known to be wrong stay here: nobody should spend their time finding what we already know.
  */
 export async function push(ids: ReadonlyArray<string>, log: (line: string) => void): Promise<void> {
   const references = await readReferences();
@@ -73,6 +86,11 @@ export async function push(ids: ReadonlyArray<string>, log: (line: string) => vo
       const spec = await readSpec(id);
       const old = before.get(id);
       const version = await versionOf(id);
+      const decided = old !== undefined && (old.version === version || (await sameAsWeb(id, old.version)));
+      if (!decided && spec.differences.length > 0) {
+        log(`${id}: not taken, there is still something to correct: ${spec.differences.join(" ")}`);
+        return;
+      }
       if (old?.version !== version) {
         for (const technique of TECHNIQUES) {
           const bytes = await Bun.file(picture(id, technique)).bytes();
@@ -91,15 +109,17 @@ export async function push(ids: ReadonlyArray<string>, log: (line: string) => vo
         }
       }
       // The first note says how the spec was written, which is no difference with the real shirt.
-      const notes = spec.notes.filter((note) => !note.startsWith("Written from Wikipedia's kit drawing"));
+      const notes = [...spec.differences, ...spec.notes].filter(
+        (note) => !note.startsWith("Written from Wikipedia's kit drawing"),
+      );
       await client.query(
         `insert into drawings (id, team, season, kind, version, photos, notes, sources, status, decided_at)
          values ($1, $2, $3, $4, $5, $6, $7, $8, $9, case when $9 = 'approved' then now() end)
          on conflict (id) do update set team = $2, season = $3, kind = $4, version = $5, photos = $6, notes = $7,
            sources = $8, updated_at = now(),
-           status = case when drawings.version = $5 then drawings.status else 'pending' end,
-           decided_by = case when drawings.version = $5 then drawings.decided_by end,
-           decided_at = case when drawings.version = $5 then drawings.decided_at end`,
+           status = case when $10 then drawings.status else 'pending' end,
+           decided_by = case when $10 then drawings.decided_by end,
+           decided_at = case when $10 then drawings.decided_at end`,
         [
           id,
           spec.team,
@@ -110,6 +130,7 @@ export async function push(ids: ReadonlyArray<string>, log: (line: string) => vo
           notes,
           spec.sources,
           spec.status === "approved" ? "approved" : "pending",
+          decided,
         ],
       );
       // Only now that nothing points to them.
@@ -133,7 +154,7 @@ export async function pull(ids: ReadonlyArray<string>, log: (line: string) => vo
   );
   const approved: Array<string> = [];
   for (const { id, version, status, comment } of rows) {
-    if (version !== (await versionOf(id))) {
+    if (version !== (await versionOf(id)) && !(await sameAsWeb(id, version))) {
       log(`${id}: the web has another version, so its decision is left there. Push first`);
       continue;
     }

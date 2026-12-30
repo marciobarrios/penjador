@@ -5,7 +5,7 @@ import sharp from "sharp";
 import type { Library, Piece } from "./artwork.ts";
 import { CANVAS } from "./artwork.ts";
 import type { Technique } from "./settings.ts";
-import type { Cut, Spec } from "./spec.ts";
+import type { Spec } from "./spec.ts";
 import { piecesOf, specSchema } from "./spec.ts";
 
 const at = (...parts: Array<string>): string => path.join(import.meta.dir, ...parts);
@@ -18,8 +18,10 @@ export const OUT = at(".out");
 /** Pictures of the real shirts, from other people. Not in git, and never published. */
 export const REFERENCES = at(".references");
 
-export const templateFolder = (technique: Technique, cut: Cut): string =>
-  at("templates", "data", `${technique}-${cut}`);
+/** The name of the template a shirt uses. */
+export const templateName = (technique: Technique, spec: Pick<Spec, "cut" | "sleeveEnds">): string =>
+  `${technique}-${spec.cut}${technique === "photo" && spec.sleeveEnds === "open" ? "-open" : ""}`;
+export const templateFolder = (name: string): string => at("templates", "data", name);
 export const pictureName = (id: string, technique: Technique): string => `${id}.${technique}.webp`;
 
 export async function specIds(): Promise<Array<string>> {

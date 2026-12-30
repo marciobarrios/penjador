@@ -3,114 +3,499 @@
   "team": "FC Barcelona",
   "season": "1992-95",
   "kind": "home",
-  "status": "approved",
+  "status": "draft",
   "cut": "polo",
   "body": [
     {
       "type": "fill",
-      "color": "#c2142f"
+      "color": "#c4162f"
     },
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#1d3a9b",
+      "color": "#1f3c9c",
       "bars": [
-        [324, 166],
-        [654, 400]
+        [-20, 251.5],
+        [359.5, 128],
+        [615.5, 128]
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 0,
+        "width": 231.5
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1992-barca",
+          "color": "#8c9cf2",
+          "opacity": 0.4
+        },
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#8a2350",
+          "bars": [[748.6, 1]]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 359.5,
+        "width": 128
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1992-barca",
+          "color": "#8c9cf2",
+          "opacity": 0.4
+        },
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#8a2350",
+          "bars": [[748.6, 1]]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 615.5,
+        "width": 128
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1992-barca",
+          "color": "#8c9cf2",
+          "opacity": 0.4
+        },
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#8a2350",
+          "bars": [[748.6, 1]]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 231.5,
+        "width": 128
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1992-barca",
+          "color": "#ff8d98",
+          "opacity": 0.4
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 487.5,
+        "width": 128
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1992-barca",
+          "color": "#ff8d98",
+          "opacity": 0.4
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 743.5,
+        "width": 240
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1992-barca",
+          "color": "#ff8d98",
+          "opacity": 0.4
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#3d1440",
+      "bars": [
+        [230.9, 1.2],
+        [358.9, 1.2],
+        [486.9, 1.2],
+        [614.9, 1.2],
+        [742.9, 1.2]
       ]
     },
     {
       "type": "shoulder-lines",
-      "color": "#fdfdfd",
-      "at": [40],
-      "width": 86
+      "color": "#fbfbf9",
+      "at": [37],
+      "width": 78
     },
     {
       "type": "shoulder-lines",
-      "color": "#c2142f",
-      "at": [39],
-      "width": 82
+      "color": "#c4162f",
+      "at": [34],
+      "width": 76
     },
     {
       "type": "shoulder-lines",
-      "color": "#1d3a9b",
-      "at": [11],
-      "width": 25
+      "color": "#1c2f86",
+      "at": [13],
+      "width": 32
     },
     {
       "type": "shoulder-lines",
-      "color": "#fdfdfd",
-      "at": [9.5],
-      "width": 21
+      "color": "#fbfbf9",
+      "at": [-7],
+      "width": 66
     },
     {
       "type": "shoulder-repeat",
-      "piece": "makers/kappa-omini",
-      "color": "#1d3a9b",
-      "at": 10,
-      "width": 24.4,
-      "every": 33,
-      "starts": [20, 16]
+      "piece": "makers/kappa-omini-side",
+      "color": "#1c2f86",
+      "at": 12.5,
+      "width": 13.4,
+      "every": 31,
+      "starts": [12, 8]
     }
   ],
   "sleeves": [
     {
-      "type": "fill",
-      "color": "#1d3a9b"
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#1f3c9c"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1992-barca-column",
+          "color": "#8c9cf2",
+          "opacity": 0.4,
+          "moved": {
+            "from": [487.5, 366.35],
+            "to": [90, 226],
+            "rotate": 79
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 487.5,
+        "width": 940
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#1f3c9c"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1992-barca-column",
+          "color": "#8c9cf2",
+          "opacity": 0.4,
+          "moved": {
+            "from": [487.5, 366.35],
+            "to": [885, 226],
+            "rotate": -79
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#b3304f",
+      "at": [25.5, 29.5],
+      "width": 1,
+      "opacity": 0.8,
+      "dash": [5, 2]
     },
     {
       "type": "shoulder-lines",
-      "color": "#fdfdfd",
-      "at": [40],
-      "width": 86
+      "color": "#fbfbf9",
+      "at": [37],
+      "width": 78
     },
     {
       "type": "shoulder-lines",
-      "color": "#c2142f",
-      "at": [39],
-      "width": 82
+      "color": "#c4162f",
+      "at": [34],
+      "width": 76
     },
     {
       "type": "shoulder-lines",
-      "color": "#1d3a9b",
-      "at": [11],
-      "width": 25
+      "color": "#1c2f86",
+      "at": [13],
+      "width": 32
     },
     {
       "type": "shoulder-lines",
-      "color": "#fdfdfd",
-      "at": [9.5],
-      "width": 21
+      "color": "#fbfbf9",
+      "at": [-7],
+      "width": 66
     },
     {
       "type": "shoulder-repeat",
-      "piece": "makers/kappa-omini",
-      "color": "#1d3a9b",
-      "at": 10,
-      "width": 24.4,
-      "every": 33,
-      "starts": [20, 16]
+      "piece": "makers/kappa-omini-side",
+      "color": "#1c2f86",
+      "at": 12.5,
+      "width": 13.4,
+      "every": 31,
+      "starts": [12, 8]
     }
   ],
   "collar": {
-    "color": "#1d3a9b"
+    "color": "#2a4a9f",
+    "trims": [
+      {
+        "from": 0.93,
+        "to": 1.01,
+        "color": "#c4263a"
+      }
+    ],
+    "stand": {
+      "color": "#2a4a9f"
+    }
   },
-  "inside": "#a3132a",
+  "inside": "#e58ea4",
   "pieces": [
     {
       "piece": "makers/kappa-omini",
-      "x": 398,
-      "y": 250,
-      "width": 60.6,
-      "color": "#fdfdfd"
+      "x": 409,
+      "y": 254,
+      "width": 51,
+      "color": "#fbfbf9"
     },
     {
       "piece": "crests/barcelona-1992",
-      "x": 618.0,
-      "y": 251.1,
-      "width": 67.2
+      "x": 577,
+      "y": 254,
+      "width": 57
     }
   ],
-  "sources": ["https://museumofjerseys.com/2016/04/30/barcelona-the-kappa-years/"],
-  "notes": ["The crest is a simplified drawing.", "The opening of the neck has a thin red trim that is not drawn yet."]
+  "sources": [
+    "https://museumofjerseys.com/2016/04/30/barcelona-the-kappa-years/",
+    "https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s6316.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The first picture is small; the photos of old shirts were followed. One of them is of the later version, with the word Kappa under the figures and a yellow edge on the crest: this one is the first version, without them."
+  ],
+  "sleeveEnds": "open",
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f3c9c",
+            "path": "M462 296H494.200V332H462Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4162f",
+            "path": "M494.200 296H540V332H494.200Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3d1440",
+            "path": "M493.600 296H494.800V332H493.600Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/kappa-1992-figures",
+            "x": 494.2,
+            "y": 318,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c4536d",
+            "width": 0.8,
+            "path": "M500 163V211"
+          },
+          {
+            "type": "line",
+            "color": "#c4304c",
+            "width": 1.4,
+            "path": "M503 163V211"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1992-barcelona-label",
+            "x": 502,
+            "y": 163,
+            "width": 50
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#22398f",
+            "path": "M422 207Q496 209.5 496 209.5V307H422Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cb1c33",
+            "path": "M587 207Q496 209.5 496 209.5V307H587Z"
+          },
+          {
+            "type": "line",
+            "color": "#141a45",
+            "width": 0.7,
+            "path": "M496 209V307"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/barca-1992-neck",
+            "x": 499,
+            "y": 231,
+            "width": 50,
+            "rotate": 7
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#24307f",
+            "path": "M574 207L556 203Q523.5 248.0 496 285L496 307Q534.0 260.0 574 207Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2136",
+            "path": "M435 207L453 203Q477.0 248.0 496 285L496 307Q466.5 260.0 435 207Z"
+          },
+          {
+            "type": "line",
+            "color": "#7d1426",
+            "width": 0.6,
+            "path": "M453 203Q477.0 248.0 496 285"
+          },
+          {
+            "type": "line",
+            "color": "#11163f",
+            "width": 0.6,
+            "path": "M556 203Q523.5 248.0 496 285L496 307"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c4536d",
+            "width": 0.8,
+            "path": "M498 124V159"
+          },
+          {
+            "type": "line",
+            "color": "#c4304c",
+            "width": 1.4,
+            "path": "M501 124V159"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1992-barcelona-label",
+            "x": 500,
+            "y": 124,
+            "width": 44
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#22398f",
+            "path": "M422 155Q501 157.5 501 157.5V238H422Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cb1c33",
+            "path": "M578 155Q501 157.5 501 157.5V238H578Z"
+          },
+          {
+            "type": "line",
+            "color": "#141a45",
+            "width": 0.7,
+            "path": "M501 157V238"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/barca-1992-neck",
+            "x": 502,
+            "y": 176,
+            "width": 44,
+            "rotate": 7
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#24307f",
+            "path": "M561 155L547 151Q521.5 187.5 501 216L501 238Q530.0 199.5 561 155Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2136",
+            "path": "M439 155L453 151Q479.5 187.5 501 216L501 238Q471.0 199.5 439 155Z"
+          },
+          {
+            "type": "line",
+            "color": "#7d1426",
+            "width": 0.6,
+            "path": "M453 151Q479.5 187.5 501 216"
+          },
+          {
+            "type": "line",
+            "color": "#11163f",
+            "width": 0.6,
+            "path": "M547 151Q521.5 187.5 501 216L501 238"
+          }
+        ]
+      }
+    ]
+  }
 }

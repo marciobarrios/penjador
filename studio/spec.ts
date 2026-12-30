@@ -3,6 +3,8 @@ import { z } from "zod";
 
 export const CUTS = ["crew", "v", "polo", "laces", "grandad", "long"] as const;
 export type Cut = (typeof CUTS)[number];
+/** Cuts that have a photograph with open sleeves too. In 3D the sleeves have no gathers, so one is enough. */
+export const OPEN_CUTS: ReadonlyArray<Cut> = ["crew", "v", "polo"];
 
 const color = z.string().regex(/^#[0-9a-f]{6}$/, "a colour such as #1d3a9b");
 /** A file of studio/library without its extension: crests/ajax-1990. */
@@ -15,6 +17,11 @@ const path = z.string().regex(/^[\d\sACHLMQSVZachlmqsvz.,-]+$/);
  * Distances are in units of the artwork: the body goes from x = 210 to 776, its middle is 490, the shoulders are at
  * y = 80 and the hem is at 780. The left sleeve goes on to the left of the body and the right sleeve to its right.
  */
+/** Any other shape, such as a sash. */
+const shape = z.strictObject({ type: z.literal("shape"), color, path });
+/** Any other line, such as a piping along a seam. */
+const line = z.strictObject({ type: z.literal("line"), color, width: z.number().positive(), path });
+
 const drawn = z.discriminatedUnion("type", [
   z.strictObject({ type: z.literal("fill"), color }),
   /** Stripes (vertical) or hoops (horizontal), each as where it starts and how wide it is. */
@@ -59,6 +66,8 @@ const drawn = z.discriminatedUnion("type", [
     width: z.number().positive(),
     opacity,
     dash: z.tuple([z.number(), z.number()]).optional(),
+    /** Where in the dashes the lines start. */
+    dashOffset: z.number().optional(),
   }),
   /** The slanted seam of raglan sleeves. */
   z.strictObject({ type: z.literal("raglan-seam"), color, width: z.number().positive() }),
@@ -77,10 +86,8 @@ const drawn = z.discriminatedUnion("type", [
       })
       .optional(),
   }),
-  /** Any other shape, such as a sash. */
-  z.strictObject({ type: z.literal("shape"), color, path }),
-  /** Any other line, such as a piping along a seam. */
-  z.strictObject({ type: z.literal("line"), color, width: z.number().positive(), path }),
+  shape,
+  line,
 ]);
 
 export type Layer =
@@ -115,6 +122,21 @@ const placed = z.strictObject({
 });
 export type Placed = z.infer<typeof placed>;
 
+/** The parts around the neck. The stand is the back of the collar, seen through the neck. */
+export const NECK_PARTS = ["inside", "stand", "collar", "placket", "body"] as const;
+export type NeckPart = (typeof NECK_PARTS)[number];
+/**
+ * What the neck has on it, such as a tape, a button or an edge of another colour. These parts are not on the artwork,
+ * so distances are in thousandths of the width of the finished picture, and each of the two pictures needs its own.
+ */
+const onNeck = z.strictObject({
+  /** It only shows on these parts. */
+  on: z.array(z.enum(NECK_PARTS)).min(1),
+  layers: z.array(z.discriminatedUnion("type", [shape, line])).optional(),
+  pieces: z.array(placed).optional(),
+});
+export type OnNeck = z.infer<typeof onNeck>;
+
 export const specSchema = z.strictObject({
   id: z.string().regex(/^[\da-z]+(?:-[\da-z]+)*$/),
   team: z.string().min(1),
@@ -123,15 +145,43 @@ export const specSchema = z.strictObject({
   /** Only a person who has looked at both pictures moves it to approved. */
   status: z.enum(["draft", "approved"]),
   cut: z.enum(CUTS),
+  /** How the sleeves end: gathered in a ribbed band unless it says that they are open, with a flat hem. */
+  sleeveEnds: z.literal("open").optional(),
   body: z.array(layer).min(1),
   sleeves: z.array(layer).min(1),
   collar: z.strictObject({
     color,
     /** Trims, as shares of its height: 0 is the seam (or the fold of a polo collar) and 1 the free edge. */
-    trims: z.array(z.strictObject({ from: z.number(), to: z.number(), color })).optional(),
+    trims: z
+      .array(
+        z.strictObject({
+          from: z.number(),
+          to: z.number(),
+          color,
+          /** A second colour, in small checks with the first. */
+          checks: color.optional(),
+        }),
+      )
+      .optional(),
+    /** The colour of the half at the right of the picture, when the two halves differ. */
+    otherHalf: color.optional(),
+    /**
+     * The back of the collar, seen through the neck, when it is not like the front. Its trims go from 0, where the
+     * inside of the shirt starts, to 1 at the top.
+     */
+    stand: z
+      .strictObject({
+        color,
+        trims: z.array(z.strictObject({ from: z.number(), to: z.number(), color })).optional(),
+      })
+      .optional(),
     placket: color.optional(),
+    /** The neck is buttoned up. Only for polos: takes the folds of the open neck away, and `neck` draws the rest. */
+    buttoned: z.literal(true).optional(),
     laces: color.optional(),
   }),
+  /** Drawn over the neck of each picture, in this order. */
+  neck: z.strictObject({ photo: z.array(onNeck), "3d": z.array(onNeck) }).optional(),
   /** The inside of the back, seen through the neck. */
   inside: color,
   /** Without it, the artwork of the sleeve goes on to the end. */
@@ -141,7 +191,9 @@ export const specSchema = z.strictObject({
   sleevePieces: z.array(placed).optional(),
   /** Pages where the details were looked up. Their pictures are never stored in the repository. */
   sources: z.array(z.url()),
-  /** What is known to be approximate, or still to be found out. */
+  /** What is known to be wrong. A shirt is not taken to anyone to approve while there is something here. */
+  differences: z.array(z.string()),
+  /** What is worth knowing and is no mistake: which photos there are, or what they do not let see. */
   notes: z.array(z.string()),
 });
 export type Spec = z.infer<typeof specSchema>;
@@ -156,7 +208,8 @@ export function walk(layers: ReadonlyArray<Layer>, visit: (one: Layer) => void):
 }
 
 export function piecesOf(spec: Spec): Array<string> {
-  const names = [...spec.pieces, ...(spec.sleevePieces ?? [])].map((one) => one.piece);
+  const onNeck = [...(spec.neck?.photo ?? []), ...(spec.neck?.["3d"] ?? [])].flatMap(({ pieces }) => pieces ?? []);
+  const names = [...spec.pieces, ...(spec.sleevePieces ?? []), ...onNeck].map((one) => one.piece);
   walk([...spec.body, ...spec.sleeves], (one) => {
     if (one.type === "pattern" || one.type === "shoulder-repeat") {
       names.push(one.piece);

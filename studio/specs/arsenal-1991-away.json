@@ -3,26 +3,23 @@
   "team": "Arsenal",
   "season": "1991-93",
   "kind": "away",
-  "status": "approved",
+  "status": "draft",
   "cut": "v",
   "body": [
     {
       "type": "fill",
-      "color": "#f8c714"
+      "color": "#f7c716"
     },
     {
       "type": "pattern",
       "piece": "patterns/adidas-bruised-banana",
-      "color": "#1d2144"
+      "color": "#172547"
     },
     {
-      "type": "pinstripes",
-      "direction": "vertical",
-      "color": "#f8c714",
-      "start": -450,
-      "every": 6.5,
-      "width": 1.1,
-      "opacity": 0.22
+      "type": "pattern",
+      "piece": "patterns/adidas-1991-afc-weave",
+      "color": "#fff0a0",
+      "opacity": 0.13
     },
     {
       "type": "group",
@@ -30,12 +27,23 @@
       "layers": [
         {
           "type": "fill",
-          "color": "#f8c714"
+          "color": "#f7c716"
         },
         {
           "type": "pattern",
           "piece": "patterns/adidas-bruised-banana",
-          "color": "#1d2144",
+          "color": "#172547",
+          "moved": {
+            "from": [490, 232],
+            "to": [148, 206],
+            "rotate": 79
+          }
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1991-afc-weave",
+          "color": "#fff0a0",
+          "opacity": 0.13,
           "moved": {
             "from": [490, 232],
             "to": [148, 206],
@@ -44,21 +52,21 @@
         },
         {
           "type": "shoulder-lines",
-          "color": "#f8c714",
-          "at": [30],
-          "width": 62
-        },
-        {
-          "type": "shoulder-lines",
-          "color": "#1d2144",
-          "at": [12, 29, 46],
-          "width": 8.5
+          "color": "#f7c716",
+          "at": [-3],
+          "width": 114
         },
         {
           "type": "shoulder-lines",
           "color": "#cf2030",
-          "at": [56],
-          "width": 3.5
+          "at": [2, 24, 46],
+          "width": 15
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#172547",
+          "at": [2, 24, 46],
+          "width": 12
         }
       ]
     },
@@ -69,12 +77,12 @@
       "layers": [
         {
           "type": "fill",
-          "color": "#f8c714"
+          "color": "#f7c716"
         },
         {
           "type": "pattern",
           "piece": "patterns/adidas-bruised-banana",
-          "color": "#1d2144",
+          "color": "#172547",
           "moved": {
             "from": [490, 232],
             "to": [148, 206],
@@ -83,28 +91,28 @@
         },
         {
           "type": "shoulder-lines",
-          "color": "#f8c714",
-          "at": [30],
-          "width": 62
-        },
-        {
-          "type": "shoulder-lines",
-          "color": "#1d2144",
-          "at": [12, 29, 46],
-          "width": 8.5
+          "color": "#f7c716",
+          "at": [-3],
+          "width": 114
         },
         {
           "type": "shoulder-lines",
           "color": "#cf2030",
-          "at": [56],
-          "width": 3.5
+          "at": [2, 24, 46],
+          "width": 15
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#172547",
+          "at": [2, 24, 46],
+          "width": 12
         }
       ]
     },
     {
       "type": "raglan-seam",
       "color": "#cf2030",
-      "width": 4.5
+      "width": 4
     }
   ],
   "sleeves": [
@@ -114,12 +122,23 @@
       "layers": [
         {
           "type": "fill",
-          "color": "#f8c714"
+          "color": "#f7c716"
         },
         {
           "type": "pattern",
           "piece": "patterns/adidas-bruised-banana",
-          "color": "#1d2144",
+          "color": "#172547",
+          "moved": {
+            "from": [490, 232],
+            "to": [148, 206],
+            "rotate": 79
+          }
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1991-afc-weave",
+          "color": "#fff0a0",
+          "opacity": 0.13,
           "moved": {
             "from": [490, 232],
             "to": [148, 206],
@@ -128,39 +147,21 @@
         },
         {
           "type": "shoulder-lines",
-          "color": "#f8c714",
-          "at": [30],
-          "width": 62
-        },
-        {
-          "type": "shoulder-lines",
-          "color": "#1d2144",
-          "at": [12, 29, 46],
-          "width": 8.5
+          "color": "#f7c716",
+          "at": [-3],
+          "width": 114
         },
         {
           "type": "shoulder-lines",
           "color": "#cf2030",
-          "at": [56],
-          "width": 3.5
+          "at": [2, 24, 46],
+          "width": 15
         },
         {
-          "type": "cuff-lines",
-          "color": "#f8c714",
-          "at": [2.5],
-          "width": 68
-        },
-        {
-          "type": "cuff-lines",
-          "color": "#1d2144",
-          "at": [10.5, 22.5],
-          "width": 6
-        },
-        {
-          "type": "cuff-lines",
-          "color": "#cf2030",
-          "at": [16.5],
-          "width": 6
+          "type": "shoulder-lines",
+          "color": "#172547",
+          "at": [2, 24, 46],
+          "width": 12
         }
       ]
     },
@@ -171,99 +172,321 @@
       "layers": [
         {
           "type": "fill",
-          "color": "#f8c714"
+          "color": "#f7c716"
         },
         {
           "type": "pattern",
           "piece": "patterns/adidas-bruised-banana",
-          "color": "#1d2144",
+          "color": "#172547",
           "moved": {
             "from": [490, 232],
             "to": [148, 206],
             "rotate": 79
           }
-        },
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 485,
+        "width": 940
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1991-afc-weave",
+          "color": "#fff0a0",
+          "opacity": 0.13,
+          "moved": {
+            "from": [490, 232],
+            "to": [827, 206],
+            "rotate": -79
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
         {
           "type": "shoulder-lines",
-          "color": "#f8c714",
-          "at": [30],
-          "width": 62
-        },
-        {
-          "type": "shoulder-lines",
-          "color": "#1d2144",
-          "at": [12, 29, 46],
-          "width": 8.5
+          "color": "#f7c716",
+          "at": [-3],
+          "width": 114
         },
         {
           "type": "shoulder-lines",
           "color": "#cf2030",
-          "at": [56],
-          "width": 3.5
+          "at": [2, 24, 46],
+          "width": 15
         },
         {
-          "type": "cuff-lines",
-          "color": "#f8c714",
-          "at": [2.5],
-          "width": 68
-        },
-        {
-          "type": "cuff-lines",
-          "color": "#1d2144",
-          "at": [10.5, 22.5],
-          "width": 6
-        },
-        {
-          "type": "cuff-lines",
-          "color": "#cf2030",
-          "at": [16.5],
-          "width": 6
+          "type": "shoulder-lines",
+          "color": "#172547",
+          "at": [2, 24, 46],
+          "width": 12
         }
       ]
     }
   ],
   "collar": {
-    "color": "#f8c714",
+    "color": "#f3c211",
     "trims": [
       {
         "from": 0.62,
         "to": 1.01,
-        "color": "#1d2144"
+        "color": "#172547"
       },
       {
-        "from": 0.75,
-        "to": 0.88,
+        "from": 0.71,
+        "to": 0.83,
         "color": "#cf2030"
       }
-    ]
+    ],
+    "stand": {
+      "color": "#f3c211",
+      "trims": [
+        {
+          "from": 0.6,
+          "to": 1,
+          "color": "#172547"
+        }
+      ]
+    }
   },
-  "inside": "#e2b410",
+  "inside": "#e0dcc2",
   "pieces": [
     {
       "piece": "makers/adidas-trefoil-word",
-      "x": 352,
-      "y": 268,
+      "x": 378,
+      "y": 270,
       "width": 60,
-      "color": "#cf2030"
+      "color": "#d3242c"
     },
     {
       "piece": "crests/arsenal-1991",
-      "x": 624.0,
-      "y": 269.3,
-      "width": 81.0
+      "x": 604,
+      "y": 270,
+      "width": 61.5
     },
     {
       "piece": "sponsors/jvc",
       "x": 490,
-      "y": 418,
-      "width": 281,
+      "y": 380,
+      "width": 204,
       "color": "#cf2030",
       "outline": {
         "color": "#f3eee2",
-        "width": 3.6
+        "width": 3.2
       }
     }
   ],
-  "sources": ["https://www.vintagefootballshirts.com/blogs/news/arsenal-1991-93-bruised-banana-away-shirt"],
-  "notes": ["The crest is a simplified drawing."]
+  "sources": [
+    "https://www.vintagefootballshirts.com/blogs/news/arsenal-1991-93-bruised-banana-away-shirt",
+    "https://www.oldfootballshirts.com/en/teams/a/arsenal/old-arsenal-football-shirt-s1475.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The first picture is of a remake for sale today; the photos of old shirts were followed where they differ. The Premier League patches of one of them are left out.",
+    "The cloth has a shiny weave with AFC, blocks of stripes and plain wedges; the photos show the motifs but not the whole repeat, so their exact places are approximate.",
+    "The small print of the label inside the neck cannot be read in the photos; it is drawn as lines."
+  ],
+  "sleeveEnds": "open",
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3c211",
+            "path": "M419 96.5L430 99.5L430 126L421 126Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3c211",
+            "path": "M582.0 96.5L571.0 99.5L571.0 126L580.0 126Z"
+          },
+          {
+            "type": "shape",
+            "color": "#172547",
+            "path": "M418 74L429 74L429 100L425 99.5C423.5 99 422 98 420.500 96.500Z"
+          },
+          {
+            "type": "shape",
+            "color": "#172547",
+            "path": "M583.0 74L572.0 74L572.0 100L576.0 99.5C577.5 99 579.0 98 580.5 96.500Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3c211",
+            "path": "M421 95.5L431 99.2V103H421Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3c211",
+            "path": "M570 97L580.5 93.5L581 102H570Z"
+          },
+          {
+            "type": "shape",
+            "color": "#172547",
+            "path": "M408.500 74L421 74L421 100C422 110 425.500 122 433 140L420 140L414.500 128C413 116 408.500 102 408.500 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#172547",
+            "path": "M592.5 74L580.0 74L580.0 100C579.0 110 575.5 122 568.0 140L581.0 140L586.5 128C588.0 116 592.5 102 592.5 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2030",
+            "path": "M411.500 74L416.500 74L416.500 95C416.500 105 420.500 122 428 141L422.500 141C418.500 128 415.500 116 411.500 104L411.500 95Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2030",
+            "path": "M589.5 74L584.5 74L584.5 95C584.5 105 580.5 122 573.0 141L578.5 141C582.5 128 585.5 116 589.5 104L589.5 95Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3c211",
+            "path": "M506.500 228.500L514 224L534 236L501 266L480 248Z"
+          },
+          {
+            "type": "shape",
+            "color": "#172547",
+            "path": "M500.500 218.500L506 218.500L508.500 228L480.600 248.500L472 238.500Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2030",
+            "path": "M504.500 220.200Q507 221.300 507.300 225L478.500 245.500L474.500 240.500Z"
+          },
+          {
+            "type": "line",
+            "color": "#8d6d0c",
+            "width": 0.5,
+            "path": "M508 228.500L480.600 248.500"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#aebbb8",
+            "path": "M520 134H572L569 140H523ZM527 147H568L564 153H530ZM534 160H562L558 166H537ZM425 128H476L452 178ZM484 196H517L513 202H488Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1989-label",
+            "x": 501,
+            "y": 147,
+            "width": 37
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3c211",
+            "path": "M436 95L448 100L448 113L452 116L446 116Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3c211",
+            "path": "M564.0 95L552.0 100L552.0 113L548.0 116L554.0 116Z"
+          },
+          {
+            "type": "shape",
+            "color": "#172547",
+            "path": "M432 78L446 78L446 100.200C442.500 99.700 439.500 98.500 437 96.500Z"
+          },
+          {
+            "type": "shape",
+            "color": "#172547",
+            "path": "M568.0 78L554.0 78L554.0 100.200C557.5 99.700 560.5 98.500 563.0 96.500Z"
+          },
+          {
+            "type": "shape",
+            "color": "#172547",
+            "path": "M420.500 80L436 80L439 95.500L443.500 104L450.500 117.500L446 118L441 113L432 105L426 93Z"
+          },
+          {
+            "type": "shape",
+            "color": "#172547",
+            "path": "M579.5 80L564.0 80L561.0 95.500L556.5 104L549.5 117.500L554.0 118L559.0 113L568.0 105L574.0 93Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2030",
+            "path": "M424 80L429 80L433.800 94L438.200 104L441.300 111L437.500 112L434.800 105L429.200 95Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2030",
+            "path": "M576.0 80L571.0 80L566.2 94L561.8 104L558.7 111L562.5 112L565.2 105L570.8 95Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3c211",
+            "path": "M506 196L512 194L521 204L500 234L490 217Z"
+          },
+          {
+            "type": "shape",
+            "color": "#172547",
+            "path": "M500.500 190.500L505.500 190.500L507.300 195.500L491 218L484 210Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2030",
+            "path": "M503.800 191.500L506 193.300L488.700 215.300L486.200 212.400Z"
+          },
+          {
+            "type": "line",
+            "color": "#8d6d0c",
+            "width": 0.5,
+            "path": "M506.800 196L491 218"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#aebbb8",
+            "path": "M518 122H556L552 127H520ZM524 133H548L545 138H527ZM446 118H478L461 152ZM488 176H513L510 181H491Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1989-label",
+            "x": 500,
+            "y": 133,
+            "width": 31
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -2,8 +2,6 @@
 import path from "node:path";
 import sharp from "sharp";
 import { templateFolder } from "./files.ts";
-import type { Technique } from "./settings.ts";
-import type { Cut } from "./spec.ts";
 
 /** What each pixel is, as templates/build/pack.py writes it. */
 export const PART = {
@@ -25,6 +23,8 @@ export interface Template {
   v: Uint16Array;
   part: Uint8Array;
   shade: Uint8Array;
+  /** How lit it is with the neck buttoned up, for the cuts that can be. */
+  closed?: Uint8Array;
   alpha: Uint8Array;
 }
 
@@ -50,8 +50,9 @@ async function plane(folder: string, name: string): Promise<{ data: Buffer; widt
 const words = (bytes: Buffer): Uint16Array =>
   new Uint16Array(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength));
 
-export async function readTemplate(technique: Technique, cut: Cut): Promise<Template> {
-  const folder = templateFolder(technique, cut);
+export async function readTemplate(name: string): Promise<Template> {
+  const folder = templateFolder(name);
+  const canClose = await Bun.file(path.join(folder, "closed.png")).exists();
   const [u, v, part, shade, alpha] = await Promise.all([
     plane(folder, "u"),
     plane(folder, "v"),
@@ -67,5 +68,6 @@ export async function readTemplate(technique: Technique, cut: Cut): Promise<Temp
     part: part.data,
     shade: shade.data,
     alpha: alpha.data,
+    ...(canClose ? { closed: (await plane(folder, "closed")).data } : null),
   };
 }

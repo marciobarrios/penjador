@@ -11,18 +11,25 @@
       "color": "#1b4a39"
     },
     {
+      "type": "pattern",
+      "piece": "patterns/palmeiras-1996",
+      "opacity": 0.5
+    },
+    {
       "type": "bars",
       "direction": "vertical",
       "color": "#fbfbfb",
       "bars": [
-        [165, 8],
-        [273, 8],
-        [381, 8],
-        [489, 8],
-        [597, 8],
-        [705, 8],
-        [813, 8]
+        [286.0, 9],
+        [448.0, 9],
+        [529.0, 9],
+        [691.0, 9]
       ]
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M367 -40H376V236H367ZM367 285H376V820H367ZM610 -40H619V210H610ZM610 306H619V820H610Z"
     }
   ],
   "sleeves": [
@@ -31,50 +38,231 @@
       "color": "#1b4a39"
     },
     {
+      "type": "pattern",
+      "piece": "patterns/palmeiras-1996-sleeves",
+      "opacity": 0.5
+    },
+    {
       "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [60, 146],
-      "width": 8
+      "at": [121],
+      "width": 9
+    },
+    {
+      "type": "line",
+      "color": "#fbfbfb",
+      "width": 9,
+      "path": "M260 111.7L136 134.86M56 149.8L20 156.53M715 111.7L839 134.86M919 149.8L955 156.53"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1b4a39",
+      "at": [5],
+      "width": 10.4
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbfbfb",
+      "at": [15.5],
+      "width": 11
     }
   ],
   "collar": {
-    "color": "#5fae5a",
+    "color": "#1f6b3c",
     "trims": [
       {
-        "from": 0.84,
-        "to": 0.95,
+        "from": 0.6,
+        "to": 0.74,
+        "color": "#6cbf4e"
+      },
+      {
+        "from": 0.74,
+        "to": 1,
         "color": "#fbfbfb"
       }
     ],
-    "placket": "#fbfbfb"
+    "stand": {
+      "color": "#1f6b3c"
+    },
+    "placket": "#1b4a39"
   },
-  "inside": "#fbfbfb",
-  "cuffs": "#1b4a39",
+  "inside": "#8c9a8f",
   "pieces": [
     {
-      "piece": "makers/reebok",
-      "x": 352,
-      "y": 238,
-      "width": 66,
-      "color": "#fbfbfb"
+      "piece": "makers/reebok-1996",
+      "x": 373,
+      "y": 263,
+      "width": 88
     },
     {
-      "piece": "crests/palmeiras",
-      "x": 668,
-      "y": 238,
-      "width": 62
+      "piece": "crests/palmeiras-1996",
+      "x": 610,
+      "y": 256,
+      "width": 78
     },
     {
-      "piece": "sponsors/parmalat-1993",
+      "piece": "crests/fpf-champion-1996",
       "x": 493,
-      "y": 372,
-      "width": 440
+      "y": 262,
+      "width": 39
+    },
+    {
+      "piece": "sponsors/parmalat-1996",
+      "x": 493,
+      "y": 380,
+      "width": 320
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996_SE_Palmeiras_season&oldid=1389815607"],
+  "differences": [],
   "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The only photo is very small, and no logo of the maker can be seen in it.",
-    "In the photo there is another crest in the middle that was not recognised."
-  ]
+    "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
+    "The photos of the short-sleeved shirt are small. The details of the logos, of the two crests and of the print come from photos of the long-sleeved shirt, which has another collar, another V and a woven label near the hem.",
+    "The label inside the neck cannot be read in the photos, so it is drawn without words. The pale band behind the V is the sponsor of the back, which shows through the cloth.",
+    "The badge in the middle is the one of the champion of the state of Sao Paulo, printed on the shirts after the title of 1996. The drawing under its letters is too small in the photos to see what it is."
+  ],
+  "sleeveEnds": "open",
+  "sleevePieces": [
+    {
+      "piece": "sponsors/parmalat-flower-1996",
+      "x": 96,
+      "y": 114,
+      "width": 62
+    },
+    {
+      "piece": "sponsors/parmalat-flower-1996",
+      "x": 879,
+      "y": 114,
+      "width": 62
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#dfe3df",
+            "width": 8,
+            "path": "M459 60V207M540 60V207"
+          },
+          {
+            "type": "shape",
+            "color": "#ecebee",
+            "path": "M400 207H620V330H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#9193c6",
+            "path": "M400 207H620V212.5H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a3b5aa",
+            "path": "M400 218H620V223.5H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f3f0",
+            "path": "M482 146H520V163H482Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9cbc8",
+            "width": 0.8,
+            "path": "M482 163H520"
+          },
+          {
+            "type": "line",
+            "color": "#8a8f8c",
+            "width": 1.6,
+            "path": "M489 154C497 159 507 157 514 151"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1f6b3c",
+            "width": 4,
+            "path": "M451 222L464 218.500"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#dfe3df",
+            "width": 8,
+            "path": "M466 60V168M543 60V168"
+          },
+          {
+            "type": "shape",
+            "color": "#ecebee",
+            "path": "M400 168H620V330H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#9193c6",
+            "path": "M400 168H620V173.5H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a3b5aa",
+            "path": "M400 179H620V184.5H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f3f0",
+            "path": "M481 104H519V121H481Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9cbc8",
+            "width": 0.8,
+            "path": "M481 121H519"
+          },
+          {
+            "type": "line",
+            "color": "#8a8f8c",
+            "width": 1.6,
+            "path": "M488 112C496 117 506 115 513 109"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1b4a39",
+            "width": 7,
+            "path": "M443 160L459 182L476 205L492 225"
+          },
+          {
+            "type": "shape",
+            "color": "#1b4a39",
+            "path": "M516 210H526V218H516Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand", "collar", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f6b3c",
+            "path": "M441.500 98H445V104L441.500 102.500Z"
+          }
+        ]
+      }
+    ]
+  }
 }

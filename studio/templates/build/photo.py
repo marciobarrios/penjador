@@ -5,7 +5,7 @@ import numpy as np
 import cv2
 import sys
 from scipy import ndimage as nd
-from scipy.interpolate import RBFInterpolator
+from scipy.interpolate import CubicSpline, RBFInterpolator
 import onnxruntime as ort
 
 # S shoulder, A armpit, C1/C2 cuff corners, sm: middle of the armhole; cuff: seam of the cuff; body: sides and hem.
@@ -153,6 +153,52 @@ T = {
         hole=[(434, 175), (452, 215), (470, 245), (497, 284), (530, 250), (550, 215), (566, 175)],
     ),
 }
+# The same shirts with open sleeves. Only what differs from the gathered ones.
+T["polo-open"] = T["polo"] | dict(
+    S=[(244, 178), (761, 186)],
+    A=[(230, 431), (771, 431)],
+    sm=[(271, 300), (734, 300)],
+    C1=[(41, 303), (961, 307)],
+    C2=[(117, 444), (887, 446)],
+    cuff=[[(62, 287), (144, 438)], [(941, 291), (861, 444)]],
+    # Here the shadow beside the shirt confuses the cut-out: this is where its right side is.
+    right=[
+        *[(767.5, 448), (772, 470), (776, 500), (777, 530), (776, 560), (773.5, 595), (774.5, 620), (777, 650)],
+        *[(777.5, 690), (776.5, 720), (773.5, 745), (776.5, 765), (779, 795), (778, 825), (776, 850), (777, 892)],
+    ],
+    # The seams at the ends of the sleeves are so dark that they look like a printed line, and cut the sleeve in two.
+    seams=[
+        [(62, 289), (79, 311), (97.5, 340), (116, 372.5), (129, 400), (139, 422), (145, 438)],
+        [(940.7, 293), (925, 315), (906, 347.5), (891, 380), (880, 405), (867.5, 430), (861, 442.5)],
+    ],
+    # Where the sleeves end, from the shoulder to the armpit.
+    ends=[
+        [(84, 272), (41, 304), (65, 332.5), (85, 365), (100, 395), (110, 420), (116, 439), (119, 442), (145, 439.5)],
+        [(905, 273), (959, 307.5), (942.5, 330), (923, 357.5), (909.5, 385), (897, 415), (890.5, 435)]
+        + [(885.5, 446), (860, 442)],
+    ],
+)
+T["v-open"] = T["v"] | dict(
+    S=[(232, 150), (765, 149)],
+    A=[(230, 432), (767, 432)],
+    sm=[(268, 300), (730, 300)],
+    C1=[(28, 334), (970, 336)],
+    C2=[(127, 457), (865, 458)],
+    cuff=[[(48, 312), (146, 448)], [(952, 316), (842, 452)]],
+    below=916,
+    ends=[None, [(938, 311), (971, 336.5), (941, 367), (913, 397), (889, 427), (876.5, 443.5), (866.5, 457), (852, 454)]],
+)
+T["crew-open"] = T["crew"] | dict(
+    S=[(246, 177), (748, 180)],
+    A=[(231, 450), (767, 448)],
+    sm=[(275, 300), (722, 300)],
+    C1=[(37, 305), (959, 307)],
+    C2=[(126, 467), (867, 469)],
+    cuff=[[(60, 296), (148, 460)], [(938, 297), (845, 462)]],
+    body=(229, 768, 893),
+    collar=[(395, 140), (405, 277), (590, 277), (604, 140), (604, 90), (395, 90)],
+    hole=[(427, 150), (437, 180), (465, 206), (500, 214), (535, 207), (562, 180), (573, 150), (500, 158)],
+)
 HERE = Path(__file__).parent
 WORK = HERE / ".work"
 WORK.mkdir(exist_ok=True)
@@ -172,11 +218,26 @@ def smooth(p, n=12):  # rounded corners
     return p
 
 
+def soften(im, seam, q):
+    """Leaves only a third of the darkness of a seam."""
+    near = np.zeros(im.shape[:2], np.uint8)
+    cv2.polylines(near, [(np.array(seam) * q).astype(np.int32)], False, 1, int(9 * q), cv2.LINE_AA)
+    kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(9 * q) | 1,) * 2)
+    grey = (im.mean(2) * 255).astype(np.uint8)
+    dark = (cv2.morphologyEx(grey, cv2.MORPH_BLACKHAT, kernel) > 7) & (near > 0)
+    dark = cv2.dilate(dark.astype(np.uint8), np.ones((3, 3), np.uint8), iterations=2)
+    clean = cv2.inpaint((im * 255).astype(np.uint8), dark, 5, cv2.INPAINT_TELEA).astype(np.float32) / 255
+    weight = cv2.GaussianBlur(dark.astype(np.float32), (0, 0), 1)[..., None] * 0.7
+    return im * (1 - weight) + clean * weight
+
+
 for k in sys.argv[1:] or T:
     t = T[k]
     im = cv2.imread(str(HERE / "sources" / f"{k}.jpg")).astype(np.float32) / 255
     H, W = im.shape[:2]
     q = W / 1000
+    for seam in t.get("seams", []):
+        im = soften(im, seam, q)
     lum = im.mean(2)
     x = cv2.resize(im[..., ::-1], (1024, 1024), interpolation=cv2.INTER_AREA) - 0.5
     o = sess.run(None, {sess.get_inputs()[0].name: x.transpose(2, 0, 1)[None].astype(np.float32)})[0].squeeze()
@@ -204,6 +265,30 @@ for k in sys.argv[1:] or T:
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     X = xx / q
     Y = yy / q
+    if "right" in t:
+        side = np.array(t["right"])
+        edge = np.interp(Y, side[:, 1], side[:, 0])
+        al = np.where(
+            (Y > side[0, 1]) & (Y < side[-1, 1] - 4) & (X > 600), np.clip((edge - X) * q - 1, 0, 1), al
+        ).astype(np.float32)
+    al = np.where(Y > t.get("below", 1000), 0, al).astype(np.float32)
+    for i, end in enumerate(t.get("ends", [])):
+        if end is None:
+            continue
+        first, last = np.array(end[0]), np.array(end[-1])
+        inwards = np.array([14.0, 0]) if i == 0 else np.array([-14.0, 0])
+        shape = np.zeros((H, W), np.uint8)
+        edge = np.array(end[1:-1], float)
+        along = np.r_[0, np.cumsum(np.hypot(*np.diff(edge, axis=0).T))]
+        curve = CubicSpline(along, edge)(np.linspace(0, along[-1], 60))
+        outline = np.array([first, *curve, last, last + inwards, first + inwards])
+        cv2.fillPoly(shape, [(outline * q * 16).astype(np.int32)], 255, cv2.LINE_AA, 4)
+        # Only from a line between both corners outwards, so that the join with the rest of the cut-out is inside.
+        d = last - first
+        beyond = ((X - first[0]) * d[1] - (Y - first[1]) * d[0]) * (1 if i else -1) > 0
+        al = np.where(beyond & (Y > first[1]) & (Y < 480), cv2.GaussianBlur(shape, (0, 0), 1.2) / 255.0, al).astype(
+            np.float32
+        )
     fx = lambda x: 210 + (x - xl) / s
 
     def fy(y):
@@ -275,7 +360,7 @@ for k in sys.argv[1:] or T:
         sg = np.sign(nrm @ (np.array(C1, float) - c[0]))
         L = np.hypot(*d)
         tt = ((X - c[0][0]) * d[0] + (Y - c[0][1]) * d[1]) / L**2
-        bul = {"crew": 11, "v": 5, "polo": 9, "laces": 13, "grandad": 14, "long": 2}[k] * 4 * tt * (1 - tt)
+        bul = {"crew": 11, "v": 5, "polo": 9, "laces": 13, "grandad": 14, "long": 2}.get(k, 7) * 4 * tt * (1 - tt)
         part[
             sl & ((((X - c[0][0]) * nrm[0] + (Y - c[0][1]) * nrm[1]) * sg / L) > -bul) & (Y > min(C1[1], c[0][1]) - 40)
         ] = 4

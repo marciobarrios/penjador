@@ -1,5 +1,5 @@
 /** Draws a spec flat, as two SVG pictures: the body and the sleeves. Pure: the pieces come in already read. */
-import type { Cut, Layer, Placed, Spec } from "./spec.ts";
+import type { Cut, Layer, OnNeck, Placed, Spec } from "./spec.ts";
 
 export interface Piece {
   /** The file as a data URI. */
@@ -9,6 +9,12 @@ export interface Piece {
 }
 export type Library = ReadonlyMap<string, Piece>;
 
+interface Box {
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+}
 export const CANVAS = { x: -450, y: 0, width: 1875, height: 800 } as const;
 /** Pixels of the artwork for each unit. */
 export const SCALE = 2;
@@ -149,7 +155,10 @@ class Drawing {
       const [x, y] = [x1 + uy * at, y1 - ux * at];
       return `<path d="M${n(x - ux * 20)} ${n(y - uy * 20)}L${n(x + ux * (length + 20))} ${n(y + uy * (length + 20))}"/>`;
     });
-    const dash = layer.dash === undefined ? "" : ` stroke-dasharray="${layer.dash.join(" ")}"`;
+    const dash =
+      layer.dash === undefined
+        ? ""
+        : ` stroke-dasharray="${layer.dash.join(" ")}" stroke-dashoffset="${n(layer.dashOffset ?? 0)}"`;
     return bothSides(
       `<g stroke="${layer.color}" stroke-width="${n(layer.width)}" stroke-opacity="${layer.opacity ?? 1}"${dash}>${lines.join("")}</g>`,
     );
@@ -236,8 +245,8 @@ class Drawing {
     return layers.map((one) => this.layer(one)).join("");
   }
 
-  finish(content: string): string {
-    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${CANVAS.x} ${CANVAS.y} ${CANVAS.width} ${CANVAS.height}" width="${CANVAS.width * SCALE}" height="${CANVAS.height * SCALE}"><defs>${this.definitions.join("")}</defs>${content}</svg>`;
+  finish(content: string, box: Box = CANVAS, scale: number = SCALE): string {
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${box.x} ${box.y} ${box.width} ${box.height}" width="${box.width * scale}" height="${box.height * scale}"><defs>${this.definitions.join("")}</defs>${content}</svg>`;
   }
 }
 
@@ -253,4 +262,21 @@ export function drawArtwork(spec: Spec, library: Library): Artwork {
     return drawing.finish(content);
   };
   return { body: side(spec.body, spec.pieces), sleeves: side(spec.sleeves, spec.sleevePieces ?? []) };
+}
+
+/** What a neck has on it, as an SVG over the finished picture, `width` pixels wide. */
+export function drawOnNeck(
+  one: OnNeck,
+  cut: Cut,
+  library: Library,
+  { width, height }: { width: number; height: number },
+): string {
+  const drawing = new Drawing(library, cut);
+  const pieces = (one.pieces ?? []).map((piece) => drawing.place(piece)).join("");
+  const scale = width / 1000;
+  return drawing.finish(
+    drawing.layers(one.layers ?? []) + pieces,
+    { x: 0, y: 0, width: 1000, height: height / scale },
+    scale,
+  );
 }

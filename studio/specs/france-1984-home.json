@@ -3,7 +3,7 @@
   "team": "France",
   "season": "1984-86",
   "kind": "home",
-  "status": "approved",
+  "status": "draft",
   "cut": "polo",
   "body": [
     {
@@ -13,23 +13,35 @@
     {
       "type": "bars",
       "direction": "horizontal",
-      "color": "#e01f2d",
-      "bars": [[232, 66]]
+      "color": "#dc1f2e",
+      "bars": [[232, 54]]
     },
     {
       "type": "bars",
       "direction": "horizontal",
-      "color": "#fbfbfb",
+      "color": "#f6f6f3",
       "bars": [
-        [344, 12],
-        [402, 12],
-        [460, 12]
+        [337, 6],
+        [394, 6],
+        [451, 6]
       ]
     },
     {
       "type": "shoulder-lines",
-      "color": "#fbfbfb",
-      "at": [12, 29, 46],
+      "color": "#f6f6f3",
+      "at": [-5],
+      "width": 86
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#dc1f2e",
+      "at": [6.5],
+      "width": 9
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1a3f97",
+      "at": [24.5],
       "width": 9
     }
   ],
@@ -40,30 +52,166 @@
     },
     {
       "type": "shoulder-lines",
-      "color": "#fbfbfb",
-      "at": [12, 29, 46],
+      "color": "#f6f6f3",
+      "at": [-5],
+      "width": 86
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#dc1f2e",
+      "at": [6.5],
+      "width": 9
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1a3f97",
+      "at": [24.5],
       "width": 9
     }
   ],
   "collar": {
     "color": "#1746a3"
   },
-  "inside": "#143d90",
+  "inside": "#1c459c",
   "pieces": [
     {
-      "piece": "makers/adidas-trefoil",
-      "x": 356,
-      "y": 264,
-      "width": 52,
-      "color": "#fbfbfb"
+      "piece": "makers/adidas-trefoil-1984",
+      "x": 352,
+      "y": 259,
+      "width": 47,
+      "color": "#f6f6f3"
     },
     {
       "piece": "crests/france-fff-1984",
-      "x": 627.1,
-      "y": 221.1,
-      "width": 79.8
+      "x": 629,
+      "y": 221,
+      "width": 88
     }
   ],
-  "sources": ["https://thefootballattic.blogspot.com/2015/08/50gfse-7-france-1984-86-home-shirt-by.html"],
-  "notes": ["The crest is a simplified drawing."]
+  "sources": [
+    "https://thefootballattic.blogspot.com/2015/08/50gfse-7-france-1984-86-home-shirt-by.html",
+    "https://www.oldfootballshirts.com/en/teams/f/france/old-france-football-shirt-s2703.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The first picture is a drawing and another one is of a remake; the photos of old shirts were followed: a tape of white, red, white, blue and white on the shoulders, and thin white lines.",
+    "The print of the label inside the neck cannot be read in the photos; it is drawn as lines."
+  ],
+  "sleeveEnds": "open",
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1746a3",
+            "path": "M434 212H574L530 321H466Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a4cab",
+            "path": "M440 218Q470.0 267.5 500 311Q534.0 267.5 568 218L556 204L452 204Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1c459c",
+            "path": "M444 201L448 206Q478.0 247.0 497 266Q500 269 503 266Q526.0 247.0 560 206L564 201Z"
+          },
+          {
+            "type": "line",
+            "color": "#12336f",
+            "width": 0.9,
+            "path": "M440 218Q470.0 267.5 500 311Q534.0 267.5 568 218"
+          },
+          {
+            "type": "line",
+            "color": "#12336f",
+            "width": 0.8,
+            "path": "M500 268V311"
+          },
+          {
+            "type": "line",
+            "color": "#143777",
+            "width": 1,
+            "path": "M448 206Q478.0 247.0 497 266Q500 269 503 266Q526.0 247.0 560 206"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1984-label",
+            "x": 503,
+            "y": 164,
+            "width": 30,
+            "height": 30
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1746a3",
+            "path": "M437 152H562L530 247H466Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a4cab",
+            "path": "M443 158Q471.5 200.5 500 237Q528.0 200.5 556 158L551 144L448 144Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1c459c",
+            "path": "M440 141L444 146Q476.0 189.5 497 211Q500 214 503 211Q523.5 189.5 555 146L559 141Z"
+          },
+          {
+            "type": "line",
+            "color": "#12336f",
+            "width": 0.9,
+            "path": "M443 158Q471.5 200.5 500 237Q528.0 200.5 556 158"
+          },
+          {
+            "type": "line",
+            "color": "#12336f",
+            "width": 0.8,
+            "path": "M500 213V237"
+          },
+          {
+            "type": "line",
+            "color": "#143777",
+            "width": 1,
+            "path": "M444 146Q476.0 189.5 497 211Q500 214 503 211Q523.5 189.5 555 146"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1984-label",
+            "x": 500,
+            "y": 120,
+            "width": 27,
+            "height": 27
+          }
+        ]
+      }
+    ]
+  }
 }

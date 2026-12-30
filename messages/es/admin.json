@@ -441,8 +441,8 @@
     "asked": "Lo que has pedido",
     "askedBefore": "Lo que pediste en la versión anterior",
     "decidedOn": "Decidido el {date}",
-    "notes": "Diferencias conocidas",
-    "noNotes": "No hay diferencias conocidas.",
+    "notes": "Notas",
+    "noNotes": "No hay notas.",
     "sources": "Fuentes"
   }
 }

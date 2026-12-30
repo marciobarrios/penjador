@@ -14,17 +14,22 @@
       "type": "bars",
       "direction": "horizontal",
       "color": "#d3202e",
-      "bars": [[278, 112]]
+      "bars": [[284, 124]]
     },
     {
       "type": "group",
       "clip": "half",
       "layers": [
         {
-          "type": "shoulder-lines",
+          "type": "shape",
           "color": "#d3202e",
-          "at": [4],
-          "width": 16
+          "path": "M334 68C300 70 266 71 234 73L200 68V99C250 83 296 71 334 68Z"
+        },
+        {
+          "type": "line",
+          "color": "#d5d6d8",
+          "width": 1.5,
+          "path": "M289 76C262 96 246 114 236 140C228 168 222 194 198 224"
         }
       ]
     },
@@ -34,10 +39,15 @@
       "mirrored": true,
       "layers": [
         {
-          "type": "shoulder-lines",
+          "type": "shape",
           "color": "#d3202e",
-          "at": [4],
-          "width": 16
+          "path": "M334 68C300 70 266 71 234 73L200 68V99C250 83 296 71 334 68Z"
+        },
+        {
+          "type": "line",
+          "color": "#d5d6d8",
+          "width": 1.5,
+          "path": "M289 76C262 96 246 114 236 140C228 168 222 194 198 224"
         }
       ]
     }
@@ -49,47 +59,96 @@
     },
     {
       "type": "group",
-      "clip": {
-        "x": 130,
-        "width": 715
-      },
+      "clip": "half",
       "layers": [
         {
-          "type": "shoulder-lines",
+          "type": "shape",
           "color": "#d3202e",
-          "at": [4],
-          "width": 16
+          "path": "M240 87C160 108 90 130 36 150L-450 330V0H240Z"
         }
       ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#d3202e",
+          "path": "M240 87C160 108 90 130 36 150L-450 330V0H240Z"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d5d6d8",
+      "at": [24],
+      "width": 1.2
     }
   ],
   "collar": {
-    "color": "#fbfbfb"
+    "color": "#fbfbfb",
+    "stand": {
+      "color": "#d3202e"
+    }
   },
-  "inside": "#d3202e",
-  "cuffs": "#fbfbfb",
+  "inside": "#f1f1f2",
   "pieces": [
     {
       "piece": "makers/puma-1998",
-      "x": 478,
-      "y": 240,
-      "width": 76,
+      "x": 481,
+      "y": 244,
+      "width": 98,
       "color": "#d3202e"
     },
     {
       "piece": "crests/vfb-stuttgart-1994",
-      "x": 636,
-      "y": 222,
-      "width": 62
+      "x": 630,
+      "y": 216,
+      "width": 84
     },
     {
-      "piece": "sponsors/debitel",
-      "x": 493,
-      "y": 334,
-      "width": 300,
+      "piece": "sponsors/debitel-2002",
+      "x": 491,
+      "y": 346,
+      "width": 324,
       "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_VfB_Stuttgart_season&oldid=1389795803"],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "differences": [],
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with three photos: two of this shirt and one of its sleeveless version.",
+    "The collar is drawn with the ribs of the templates. In the photos its front is a flat band of the same cloth as the shirt.",
+    "All the photos are of someone wearing it or of a mannequin, so nobody sees the inside of the back: it is drawn white, with an empty label.",
+    "The league badge of the right sleeve is left out on purpose."
+  ],
+  "sleeveEnds": "open",
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d3202e",
+            "path": "M380 95H434V157L398 171H380ZM570 95H620V171H602L570 157Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d3202e",
+            "path": "M400 70H460V118L452 119L428 133H400ZM545 70H600V128H578L550 114H545Z"
+          }
+        ]
+      }
+    ]
+  }
 }

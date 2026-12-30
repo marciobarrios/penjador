@@ -3,7 +3,7 @@
   "team": "Denmark",
   "season": "1986",
   "kind": "home",
-  "status": "approved",
+  "status": "draft",
   "cut": "v",
   "body": [
     {
@@ -13,9 +13,9 @@
     {
       "type": "pinstripes",
       "direction": "vertical",
-      "color": "#bb0b19",
-      "start": -450,
-      "every": 11.6,
+      "color": "#c00c1a",
+      "start": -445.0,
+      "every": 11.0,
       "width": 5.2
     },
     {
@@ -30,9 +30,15 @@
           "type": "pinstripes",
           "direction": "vertical",
           "color": "#d9101f",
-          "start": -450,
-          "every": 11.6,
-          "width": 6.4
+          "start": -445.0,
+          "every": 11.0,
+          "width": 5.6
+        },
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#d9101f",
+          "bars": [[190, 16.5]]
         }
       ]
     },
@@ -46,26 +52,26 @@
         },
         {
           "type": "pinstripes",
-          "direction": "vertical",
-          "color": "#bb0b19",
-          "start": -450,
-          "every": 11.6,
+          "direction": "sleeve",
+          "color": "#c00c1a",
+          "start": 41.6,
+          "every": 11.0,
           "width": 5.2
         },
         {
           "type": "shoulder-lines",
           "color": "#fbfbfa",
-          "at": [8],
-          "width": 62
+          "at": [0.5],
+          "width": 77
         },
         {
           "type": "shoulder-repeat",
-          "piece": "patterns/hummel-chevron",
+          "piece": "patterns/hummel-chevron-1986",
           "color": "#d9101f",
-          "at": 16.5,
-          "width": 33,
-          "every": 36,
-          "starts": [20.5, 24.5]
+          "at": 0.5,
+          "width": 49,
+          "every": 45,
+          "starts": [22, 22]
         }
       ]
     },
@@ -82,31 +88,31 @@
           "type": "pinstripes",
           "direction": "sleeve",
           "color": "#d9101f",
-          "start": 38,
-          "every": 11.6,
-          "width": 6.4
+          "start": 41.8,
+          "every": 11.0,
+          "width": 5.6
         },
         {
           "type": "shoulder-lines",
           "color": "#fbfbfa",
-          "at": [8],
-          "width": 62
+          "at": [0.5],
+          "width": 77
         },
         {
           "type": "shoulder-repeat",
-          "piece": "patterns/hummel-chevron",
+          "piece": "patterns/hummel-chevron-1986",
           "color": "#d9101f",
-          "at": 16.5,
-          "width": 33,
-          "every": 36,
-          "starts": [20.5, 24.5]
+          "at": 0.5,
+          "width": 49,
+          "every": 45,
+          "starts": [22, 22]
         }
       ]
     },
     {
       "type": "raglan-seam",
-      "color": "#1d2452",
-      "width": 5.5
+      "color": "#1a1f4b",
+      "width": 3.6
     }
   ],
   "sleeves": [
@@ -120,34 +126,26 @@
         },
         {
           "type": "pinstripes",
-          "direction": "vertical",
-          "color": "#bb0b19",
-          "start": -450,
-          "every": 11.6,
+          "direction": "sleeve",
+          "color": "#c00c1a",
+          "start": 41.6,
+          "every": 11.0,
           "width": 5.2
         },
         {
           "type": "shoulder-lines",
           "color": "#fbfbfa",
-          "at": [8],
-          "width": 62
+          "at": [0.5],
+          "width": 77
         },
         {
           "type": "shoulder-repeat",
-          "piece": "patterns/hummel-chevron",
+          "piece": "patterns/hummel-chevron-1986",
           "color": "#d9101f",
-          "at": 16.5,
-          "width": 33,
-          "every": 36,
-          "starts": [20.5, 24.5]
-        },
-        {
-          "type": "cuff-lines",
-          "color": "#7a0a14",
-          "at": [18],
-          "width": 1.6,
-          "opacity": 0.35,
-          "dash": [6, 4]
+          "at": 0.5,
+          "width": 49,
+          "every": 45,
+          "starts": [22, 22]
         }
       ]
     },
@@ -164,65 +162,297 @@
           "type": "pinstripes",
           "direction": "sleeve",
           "color": "#d9101f",
-          "start": 38,
-          "every": 11.6,
-          "width": 6.4
+          "start": 41.8,
+          "every": 11.0,
+          "width": 5.6
         },
         {
           "type": "shoulder-lines",
           "color": "#fbfbfa",
-          "at": [8],
-          "width": 62
+          "at": [0.5],
+          "width": 77
         },
         {
           "type": "shoulder-repeat",
-          "piece": "patterns/hummel-chevron",
+          "piece": "patterns/hummel-chevron-1986",
           "color": "#d9101f",
-          "at": 16.5,
-          "width": 33,
-          "every": 36,
-          "starts": [20.5, 24.5]
-        },
-        {
-          "type": "cuff-lines",
-          "color": "#7a0a14",
-          "at": [18],
-          "width": 1.6,
-          "opacity": 0.35,
-          "dash": [6, 4]
+          "at": 0.5,
+          "width": 49,
+          "every": 45,
+          "starts": [22, 22]
         }
       ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 197,
+        "width": 293
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#fbfbfa"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "vertical",
+          "color": "#d9101f",
+          "start": -445.0,
+          "every": 11.0,
+          "width": 5.6
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 288
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#d9101f"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "vertical",
+          "color": "#c00c1a",
+          "start": -445.0,
+          "every": 11.0,
+          "width": 5.2
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#d9101f"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#c00c1a",
+          "start": 41.6,
+          "every": 11.0,
+          "width": 5.2
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fbfbfa",
+          "at": [0.5],
+          "width": 77
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/hummel-chevron-1986",
+          "color": "#d9101f",
+          "at": 0.5,
+          "width": 49,
+          "every": 45,
+          "starts": [22, 22]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#fbfbfa"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#d9101f",
+          "start": 41.8,
+          "every": 11.0,
+          "width": 5.6
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fbfbfa",
+          "at": [0.5],
+          "width": 77
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/hummel-chevron-1986",
+          "color": "#d9101f",
+          "at": 0.5,
+          "width": 49,
+          "every": 45,
+          "starts": [22, 22]
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#1a1f4b",
+      "width": 3.6
+    },
+    {
+      "type": "line",
+      "color": "#1a1f4b",
+      "width": 3.6,
+      "path": "M197 335L195 372M778 335L780 372"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#7a0a14",
+      "at": [16, 19.5],
+      "width": 0.9,
+      "opacity": 0.3,
+      "dash": [3, 2]
     }
   ],
   "collar": {
     "color": "#fbfbf9",
-    "trims": [
-      {
-        "from": 0.42,
-        "to": 0.6,
-        "color": "#1d2452"
-      }
-    ]
+    "stand": {
+      "color": "#fbfbf9"
+    }
   },
-  "inside": "#c20f1c",
+  "inside": "#d98e97",
   "pieces": [
     {
-      "piece": "makers/hummel-word",
-      "x": 350,
-      "y": 258,
-      "width": 78,
-      "color": "#1d2452"
+      "piece": "makers/hummel-1990",
+      "x": 366,
+      "y": 263,
+      "width": 114,
+      "color": "#1a1f4b"
     },
     {
       "piece": "crests/denmark-dbu",
-      "x": 616.0,
-      "y": 262.0,
-      "width": 83.0
+      "x": 590,
+      "y": 256,
+      "width": 98,
+      "height": 94
     }
   ],
   "sources": [
     "https://museumofjerseys.com/2022/12/06/midweek-mashup-denmark-at-the-1986-world-cup/",
-    "https://www.soccerbible.com/performance/football-apparel/2023/06/hummel-relaunch-denmark-1986-world-cup-kit/"
+    "https://www.soccerbible.com/performance/football-apparel/2023/06/hummel-relaunch-denmark-1986-world-cup-kit/",
+    "https://www.oldfootballshirts.com/en/teams/d/denmark/old-denmark-football-shirt-s28069.html"
   ],
-  "notes": ["The crest is a simplified drawing."]
+  "differences": [],
+  "notes": [
+    "Drawn with the word and the bee of Hummel, as in most of the photos. One shirt has only the word.",
+    "The label inside is drawn as in the two photos where it can be made out; its small print cannot be read."
+  ],
+  "sleeveEnds": "open",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f2dcdc",
+            "path": "M504.0 110H509.0V230H504.0ZM514.0 110H519.0V230H514.0ZM524.0 110H529.0V230H524.0ZM534.0 110H539.0V230H534.0ZM544.0 110H549.0V230H544.0ZM554.0 110H559.0V230H554.0ZM564.0 110H569.0V230H564.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbf9",
+            "path": "M420 105H580V117Q500 134 420 118Z"
+          },
+          {
+            "type": "line",
+            "color": "#b0304a",
+            "width": 0.8,
+            "path": "M432 119.5Q500 133 572 118.5"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/hummel-1986-label",
+            "x": 489,
+            "y": 138,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1a1f4b",
+            "width": 13.5,
+            "path": "M583 78C591 96 592 116 587 134C580 160 560 188 538 209C524 222 512 231 500 239"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbf9",
+            "path": "M497 221L526 243.500L500 268L474 243Z"
+          },
+          {
+            "type": "line",
+            "color": "#1a1f4b",
+            "width": 13.5,
+            "path": "M416 78C408 96 407 116 412 134C419 160 440 188 463 209C478 222 494 233 518 252"
+          },
+          {
+            "type": "line",
+            "color": "#a9a9aa",
+            "width": 1.1,
+            "path": "M497.500 221.500L523 242"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f2dcdc",
+            "path": "M504.0 100H509.0V200H504.0ZM514.0 100H519.0V200H514.0ZM524.0 100H529.0V200H524.0ZM534.0 100H539.0V200H534.0ZM544.0 100H549.0V200H544.0ZM554.0 100H559.0V200H554.0Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/hummel-1986-label",
+            "x": 489,
+            "y": 129,
+            "width": 38
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1a1f4b",
+            "width": 10,
+            "path": "M588 80L574 103C565 124 557 137 549.500 149C540 164 520 188 500 211"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbf9",
+            "path": "M499 192.500L522 217L500 234L477 204Z"
+          },
+          {
+            "type": "line",
+            "color": "#1a1f4b",
+            "width": 10,
+            "path": "M412 80L426 103C435 124 443 137 450.500 149C460 164 480 188 511 224"
+          },
+          {
+            "type": "line",
+            "color": "#a3a3a5",
+            "width": 1.1,
+            "path": "M500 193.500L517.500 211.500"
+          }
+        ]
+      }
+    ]
+  }
 }

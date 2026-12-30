@@ -3,7 +3,7 @@
   "team": "Netherlands",
   "season": "1988",
   "kind": "home",
-  "status": "approved",
+  "status": "draft",
   "cut": "v",
   "body": [
     {
@@ -57,5 +57,6 @@
     }
   ],
   "sources": ["https://museumofjerseys.com/"],
+  "differences": [],
   "notes": []
 }

@@ -5,6 +5,7 @@
   "kind": "home",
   "status": "draft",
   "cut": "v",
+  "sleeveEnds": "open",
   "body": [
     {
       "type": "fill",
@@ -15,37 +16,37 @@
       "direction": "vertical",
       "color": "#d02238",
       "bars": [
-        [210, 58],
-        [329, 74],
-        [456, 76],
-        [583, 74],
-        [706, 72],
-        [201, 3],
-        [274, 3],
-        [320, 3],
-        [409, 3],
-        [447, 3],
-        [538, 3],
-        [574, 3],
-        [663, 3],
-        [697, 3],
-        [784, 3]
+        [231, 64],
+        [346, 64],
+        [461, 64],
+        [576, 64],
+        [691, 64],
+        [224, 2.4],
+        [299.6, 2.4],
+        [339, 2.4],
+        [414.6, 2.4],
+        [454, 2.4],
+        [529.6, 2.4],
+        [569, 2.4],
+        [644.6, 2.4],
+        [684, 2.4],
+        [759.6, 2.4]
       ]
     },
     {
       "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [16],
+      "at": [2, 16],
       "width": 38
     },
     {
       "type": "shoulder-repeat",
-      "piece": "patterns/star",
+      "piece": "patterns/star-1987",
       "color": "#d02238",
       "at": 17,
-      "width": 29,
-      "every": 46,
-      "starts": [18, 18]
+      "width": 23,
+      "every": 42,
+      "starts": [22, 20]
     }
   ],
   "sleeves": [
@@ -56,69 +57,226 @@
     {
       "type": "shoulder-lines",
       "color": "#d02238",
-      "at": [86],
-      "width": 46
+      "at": [76, 166],
+      "width": 54
     },
     {
       "type": "shoulder-lines",
       "color": "#d02238",
-      "at": [176],
-      "width": 46
+      "at": [43, 109, 133, 199],
+      "width": 2.4
     },
     {
       "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [16],
+      "at": [2, 16],
       "width": 38
     },
     {
-      "type": "shoulder-repeat",
-      "piece": "patterns/star",
+      "type": "group",
+      "clip": {
+        "x": 134,
+        "width": 120
+      },
+      "layers": [
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/star-1987",
+          "color": "#d02238",
+          "at": 17,
+          "width": 23,
+          "every": 42,
+          "starts": [22, 20]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 721,
+        "width": 120
+      },
+      "layers": [
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/star-1987",
+          "color": "#d02238",
+          "at": 17,
+          "width": 23,
+          "every": 42,
+          "starts": [22, 20]
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbfbfb",
+      "at": [13],
+      "width": 28
+    },
+    {
+      "type": "cuff-lines",
       "color": "#d02238",
-      "at": 17,
-      "width": 29,
-      "every": 46,
-      "starts": [18, 18]
+      "at": [9, 16.5],
+      "width": 2.6
     }
   ],
   "collar": {
     "color": "#fbfbfb",
     "trims": [
       {
-        "from": 0.3,
-        "to": 0.38,
+        "from": 0.52,
+        "to": 0.6,
         "color": "#d02238"
       },
       {
-        "from": 0.62,
-        "to": 0.7,
+        "from": 0.72,
+        "to": 0.8,
         "color": "#d02238"
+      }
+    ],
+    "stand": {
+      "color": "#fbfbfb"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ecbcc6",
+            "path": "M469 125.5H531V260H469Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M413.500 113L413 82H430V122L424.500 117L421.500 121L417 121Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M586.500 113L587 82H570V122L575.500 117L578.500 121L583 121Z"
+          },
+          {
+            "type": "line",
+            "color": "#d02238",
+            "width": 2.3,
+            "path": "M410.200 122Q408.500 104 413 84M419.500 124Q416.500 106 419.500 86"
+          },
+          {
+            "type": "line",
+            "color": "#d02238",
+            "width": 2.3,
+            "path": "M590 122Q591.500 104 587 84M581.500 124Q584 106 580.500 86"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M499 224L476 244L477 248L500 268L534 240L521 206Z"
+          },
+          {
+            "type": "line",
+            "color": "#d02238",
+            "width": 2.3,
+            "path": "M524.5 212.5L485 254"
+          },
+          {
+            "type": "line",
+            "color": "#d02238",
+            "width": 2.3,
+            "path": "M525.8 218.8L489.5 259"
+          },
+          {
+            "type": "line",
+            "color": "#b9bdc2",
+            "width": 1.1,
+            "path": "M499 225L476.5 243.5"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ecbcc6",
+            "path": "M470 80H530V260H470Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M433.500 90H449V113L443.500 110L435 95.500Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M567 90H551V113L558 110L565 97Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M500 191L486 213.5L500 232L528 199L519 166Z"
+          },
+          {
+            "type": "line",
+            "color": "#d02238",
+            "width": 1.7,
+            "path": "M521.4 175L493.6 219"
+          },
+          {
+            "type": "line",
+            "color": "#d02238",
+            "width": 1.7,
+            "path": "M526 176.5L496 224"
+          },
+          {
+            "type": "line",
+            "color": "#b9bdc2",
+            "width": 1.1,
+            "path": "M500 192L486.5 213.5"
+          }
+        ]
       }
     ]
   },
   "inside": "#fbfbfb",
-  "cuffs": "#fbfbfb",
   "pieces": [
     {
-      "piece": "makers/admiral",
-      "x": 366,
-      "y": 250,
-      "width": 52,
-      "color": "#fbfbfb"
+      "piece": "makers/admiral-1987",
+      "x": 378,
+      "y": 226,
+      "width": 70
     },
     {
       "piece": "crests/stoke-city-1977",
-      "x": 620,
-      "y": 242,
-      "width": 60
+      "x": 607,
+      "y": 238,
+      "width": 73
     },
     {
       "piece": "sponsors/cristal-tiles",
-      "x": 493,
-      "y": 368,
-      "width": 220
+      "x": 491,
+      "y": 372,
+      "width": 262
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1987%E2%80%9388_Stoke_City_F.C._season&oldid=1388256008"],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "differences": [],
+  "notes": [
+    "The only photo there is of this shirt is 249 pixels wide, so its small shapes are read roughly: the marks along the shoulders are drawn as blunt stars, and the label inside the neck is left out."
+  ]
 }

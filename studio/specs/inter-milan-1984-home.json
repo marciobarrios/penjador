@@ -8,17 +8,18 @@
   "body": [
     {
       "type": "fill",
-      "color": "#1d72c4"
+      "color": "#1b7cc6"
     },
     {
       "type": "bars",
       "direction": "vertical",
       "color": "#171717",
       "bars": [
-        [223, 90],
-        [403, 90],
-        [583, 90],
-        [763, 90]
+        [182, 64],
+        [320, 64],
+        [458, 64],
+        [596, 64],
+        [734, 64]
       ]
     }
   ],
@@ -29,53 +30,207 @@
     },
     {
       "type": "shoulder-lines",
-      "color": "#1d72c4",
-      "at": [58],
-      "width": 42
+      "color": "#1b7cc6",
+      "at": [17],
+      "width": 90
     },
     {
       "type": "shoulder-lines",
-      "color": "#1d72c4",
-      "at": [150],
-      "width": 46
+      "color": "#1b7cc6",
+      "at": [163],
+      "width": 74
     }
   ],
   "collar": {
-    "color": "#1d72c4",
+    "color": "#1b7cc6",
+    "buttoned": true,
     "trims": [
       {
-        "from": 0.62,
-        "to": 1.01,
+        "from": 0.45,
+        "to": 0.95,
         "color": "#171717"
       }
     ],
+    "stand": {
+      "color": "#1b7cc6"
+    },
     "placket": "#171717"
   },
-  "inside": "#171717",
+  "inside": "#0c0c0d",
   "cuffs": "#171717",
   "pieces": [
     {
       "piece": "makers/mec-sport",
-      "x": 372,
-      "y": 238,
-      "width": 44
+      "x": 352,
+      "y": 228,
+      "width": 48
     },
     {
-      "piece": "crests/gold-star",
-      "x": 630,
-      "y": 236,
-      "width": 42
+      "piece": "crests/gold-star-1984",
+      "x": 628,
+      "y": 226,
+      "width": 56
     },
     {
       "piece": "sponsors/misura",
-      "x": 493,
-      "y": 328,
-      "width": 350
+      "x": 492,
+      "y": 318,
+      "width": 390
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1984%E2%80%9385_Inter_Milan_season&oldid=1388452850"],
+  "differences": [],
   "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The photo has long sleeves."
-  ]
+    "Written from Wikipedia's kit drawing and corrected with two photos of one shirt.",
+    "The shirt of the photos has long sleeves with black ribbed cuffs. It is drawn with short sleeves, as the rest, with the same cuffs.",
+    "The badge of the right sleeve is only seen from its edge in the photos. What shows (blue, black, and a white part with the tail of the snake) is the club's crest of those years, so that crest is drawn. It is a little higher than on the long sleeve, to fit on a short one.",
+    "The dots of the sponsor are pale salmon, as in both photos. They may have been redder when new.",
+    "No photo shows the inside of the back, so it is drawn plain black."
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/inter-1979",
+      "x": 118,
+      "y": 150,
+      "width": 66,
+      "rotate": 79
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b7cc6",
+            "path": "M409 96H430V125L412 140L405.500 152L407 140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b7cc6",
+            "path": "M575 95H592L598.500 118L599.500 150L590 140L578 110Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M467 243L444 217H467ZM525 243L553 217H525Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M466 219Q484 240 497 247Q512 240 546 219L575 212V330H440V212Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b7cc6",
+            "path": "M464.600 330V241L444 219H430V330ZM527.500 330V241L553 219H575V330Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#34343a",
+            "width": 1.3,
+            "path": "M464 219Q484 239 497 247Q512 240 548 219"
+          },
+          {
+            "type": "line",
+            "color": "#173f8c",
+            "width": 1,
+            "path": "M439.0 232.0L439.3 234.4M439.4 235.8L439.7 238.2M439.9 239.6L440.1 241.9M440.3 243.3L440.5 245.7M440.7 247.1L441.0 249.5M441.1 250.9L441.4 253.3M441.6 254.7L441.8 257.0M442.0 258.4L442.3 260.8M442.4 262.2L442.7 264.6M442.8 266.0L443.1 268.4M443.3 269.8L443.5 272.1M443.7 273.5L444.0 275.9M444.1 277.3L444.4 279.7M444.5 281.1L444.8 283.5M445.0 284.9L445.2 287.2M445.4 288.6L445.7 291.0M445.8 292.4L446.8 294.2M448.1 294.5L450.5 295.1M451.8 295.5L454.2 296.0M455.5 296.4L457.8 297.0M459.2 297.3L461.5 297.9M527.5 293.0L529.6 291.9M530.9 291.3L533.0 290.1M534.2 289.5L536.4 288.4M537.6 287.8L539.8 286.6M541.0 286.0L541.2 283.6M541.3 282.2L541.6 279.8M541.7 278.4L541.9 276.0M542.1 274.7L542.3 272.3M542.4 270.9L542.6 268.5M542.8 267.1L543.0 264.7M543.1 263.3L543.3 260.9M543.5 259.5L543.7 257.1M543.8 255.7L544.0 253.3M544.2 252.0L544.4 249.6M544.5 248.2L544.7 245.8M544.9 244.4L545.1 242.0M545.2 240.6L545.4 238.2M545.6 236.8L545.8 234.4"
+          },
+          {
+            "type": "line",
+            "color": "#2c4aa0",
+            "width": 1,
+            "path": "M466.0 299.0L468.3 299.6M469.7 299.9L472.0 300.5M473.4 300.8L475.7 301.4M477.1 301.8L479.4 302.3M480.7 302.7L483.1 303.3M484.4 303.6L486.8 304.2M488.1 304.5L490.4 305.1M491.8 305.5L494.1 306.0M495.5 306.4L497.8 307.0M499.1 306.5L501.3 305.4M502.5 304.8L504.7 303.8M505.9 303.2L508.1 302.1M509.4 301.5L511.5 300.5M512.8 299.9L514.9 298.8M516.2 298.2L518.4 297.2M519.6 296.6L521.8 295.5M523.1 294.9L525.2 293.9"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b7cc6",
+            "path": "M419 64H427V86H419ZM561 60H569V80H561Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b7cc6",
+            "path": "M428 92H450V104.500Q438 102 429 97Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M443 160L470 194L473 207H478V158ZM556 160L535.500 190L533.500 205H528V158Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M451 156Q480 178 503 184Q522 176 545 154L570 150V262H430V150Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b7cc6",
+            "path": "M474 262Q472 215 470 194L443 160H425V262ZM534 262Q533 215 535.500 190L556 160H575V262Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#34343a",
+            "width": 1.2,
+            "path": "M451 157Q480 178 503 184Q522 176 545 155"
+          },
+          {
+            "type": "line",
+            "color": "#173f8c",
+            "width": 1,
+            "path": "M446.0 176.0L446.3 178.3M446.4 179.7L446.7 182.0M446.8 183.4L447.1 185.6M447.2 187.0L447.5 189.3M447.7 190.7L447.9 193.0M448.1 194.4L448.3 196.7M448.5 198.1L448.8 200.3M448.9 201.7L449.2 204.0M449.3 205.4L449.6 207.7M449.7 209.1L450.0 211.4M450.2 212.8L450.4 215.1M450.6 216.4L450.8 218.7M451.0 220.1L451.3 222.4M451.4 223.8L451.7 226.1M451.8 227.5L452.7 229.2M454.1 229.5L456.3 230.1M457.7 230.4L459.9 230.9M461.3 231.3L463.5 231.8M464.9 232.1L467.1 232.7M468.5 233.0L470.7 233.6M533.5 230.0L535.5 228.9M536.8 228.3L538.8 227.2M540.1 226.6L542.1 225.5M543.4 224.9L545.4 223.8M546.6 223.2L547.2 221.1M547.3 219.7L547.6 217.4M547.7 216.0L548.0 213.8M548.1 212.4L548.4 210.1M548.5 208.7L548.8 206.4M548.9 205.0L549.2 202.7M549.3 201.3L549.5 199.0M549.7 197.6L549.9 195.4M550.1 194.0L550.3 191.7M550.5 190.3L550.7 188.0M550.9 186.6L551.1 184.3M551.3 182.9L551.5 180.6M551.7 179.3L551.9 177.0"
+          },
+          {
+            "type": "line",
+            "color": "#2c4aa0",
+            "width": 1,
+            "path": "M474.5 234.5L476.7 235.1M478.1 235.5L480.3 236.2M481.6 236.5L483.8 237.2M485.2 237.6L487.4 238.2M488.7 238.6L490.9 239.2M492.3 239.6L494.5 240.3M495.8 240.6L498.0 241.3M499.4 241.7L501.6 242.3M502.9 242.7L505.1 242.5M506.4 242.0L508.5 241.1M509.8 240.5L511.9 239.6M513.2 239.1L515.3 238.2M516.6 237.6L518.7 236.7M520.0 236.1L522.1 235.2M523.4 234.7L525.5 233.8M526.8 233.2L528.9 232.3M530.2 231.8L532.0 231.0"
+          }
+        ]
+      }
+    ]
+  }
 }

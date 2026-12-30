@@ -5,54 +5,227 @@
   "kind": "home",
   "status": "draft",
   "cut": "crew",
+  "sleeveEnds": "open",
   "body": [
     {
       "type": "fill",
-      "color": "#20328c"
+      "color": "#1f3799"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1994-rangers",
+      "color": "#0d1450",
+      "opacity": 0.59
+    },
+    {
+      "type": "shape",
+      "color": "#1f3799",
+      "path": "M384 60L380 104C392 118 405 135 424 151C445 168 467 180 490 180C513 180 537 168 556 153C574 139 588 122 600 104L594 60Z"
+    },
+    {
+      "type": "line",
+      "color": "#172775",
+      "width": 2,
+      "path": "M380 104C392 118 405 135 424 151C445 168 467 180 490 180C513 180 537 168 556 153C574 139 588 122 600 104"
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#20328c"
+      "color": "#1f3799"
     },
     {
-      "type": "cuff-lines",
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 940
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-rangers-small",
+          "color": "#0d1450",
+          "opacity": 0.59,
+          "moved": {
+            "from": [490, 400],
+            "to": [120, 220],
+            "rotate": -90
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-rangers-small",
+          "color": "#0d1450",
+          "opacity": 0.59,
+          "moved": {
+            "from": [490, 400],
+            "to": [855, 220],
+            "rotate": 90
+          }
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#10183f",
+      "width": 13,
+      "path": "M72.8 80.8L129.1 390.7M902.2 80.8L845.9 390.7M94.4 76.9L150.7 386.8M880.6 76.9L824.3 386.8M116.0 72.9L172.4 382.9M859.0 72.9L802.6 382.9"
+    },
+    {
+      "type": "line",
       "color": "#fbfbfb",
-      "at": [34, 54, 74],
-      "width": 9
+      "width": 10,
+      "path": "M72.8 80.8L129.1 390.7M902.2 80.8L845.9 390.7M94.4 76.9L150.7 386.8M880.6 76.9L824.3 386.8M116.0 72.9L172.4 382.9M859.0 72.9L802.6 382.9"
     }
   ],
   "collar": {
-    "color": "#20328c"
+    "color": "#1f3799"
   },
-  "inside": "#20328c",
-  "cuffs": "#20328c",
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f3799",
+            "path": "M434 112L425 122L424 142L429 165L440 184L400 215L389 201L394 170L392 128L410 116Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f3799",
+            "path": "M566 112L575 122L576 142L571 165L560 184L600 215L611 201L606 170L608 128L590 116Z"
+          },
+          {
+            "type": "line",
+            "color": "#172775",
+            "width": 1.2,
+            "path": "M440 184L400 214"
+          },
+          {
+            "type": "line",
+            "color": "#172775",
+            "width": 1.2,
+            "path": "M560 184L600 214"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-1994-rangers-neck-photo",
+            "x": 500,
+            "y": 200,
+            "width": 1000,
+            "color": "#172777"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1994-label",
+            "x": 497,
+            "y": 167.3,
+            "width": 42,
+            "rotate": 1.5
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f3799",
+            "path": "M431 97L417 97L412 108L402 108L399 146L416 166L453 122L444 112Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f3799",
+            "path": "M584 80L572 86L560 102L545 123L582 168L602 146L600 100L588 86Z"
+          },
+          {
+            "type": "line",
+            "color": "#172775",
+            "width": 1.2,
+            "path": "M453 122L416 165"
+          },
+          {
+            "type": "line",
+            "color": "#172775",
+            "width": 1.2,
+            "path": "M545 123L583 167"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-1994-rangers-neck-3d",
+            "x": 500,
+            "y": 200,
+            "width": 1000,
+            "color": "#172777"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1994-label",
+            "x": 501,
+            "y": 128,
+            "width": 36,
+            "rotate": -2
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#1f3799",
   "pieces": [
     {
-      "piece": "makers/adidas-word",
-      "x": 493,
-      "y": 182,
-      "width": 62,
+      "piece": "makers/adidas-word-1994",
+      "x": 492,
+      "y": 161,
+      "width": 74,
       "color": "#fbfbfb"
     },
     {
       "piece": "crests/rangers-monogram",
       "x": 493,
-      "y": 250,
-      "width": 62
+      "y": 263,
+      "width": 78
     },
     {
       "piece": "sponsors/mcewans-lager",
       "x": 493,
-      "y": 348,
-      "width": 265,
-      "color": "#fbfbfb"
+      "y": 384,
+      "width": 274,
+      "height": 88,
+      "color": "#fbfbfb",
+      "outline": {
+        "color": "#fbfbfb",
+        "width": 0.7
+      }
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_Rangers_F.C._season&oldid=1388242724"],
+  "differences": [],
   "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The cloth has a dark print that is not drawn."
+    "The print is placed as on the shirt of photos 13 and 14. Each shirt was cut from another part of the cloth, so it falls elsewhere on others.",
+    "Photo 9 is another shirt of those years, with vertical bands.",
+    "League and sleeve badges are left out.",
+    "On the shirt the wide band of the neck is flat. The template has a narrower ribbed ring, whose edge still shows in the light as a line above the word adidas."
   ]
 }

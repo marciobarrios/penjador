@@ -3,7 +3,7 @@
   "team": "Brazil",
   "season": "1970",
   "kind": "home",
-  "status": "approved",
+  "status": "draft",
   "cut": "crew",
   "body": [
     {
@@ -15,24 +15,75 @@
     {
       "type": "fill",
       "color": "#f7cb15"
+    },
+    {
+      "type": "shape",
+      "color": "#146b3c",
+      "path": "M930 75L922 100L894 188L878 254L866 302L855 340L970 360L990 90Z"
+    },
+    {
+      "type": "shape",
+      "color": "#146b3c",
+      "path": "M45 75L53 100L81 188L97 254L109 302L120 340L5 360L-15 90Z"
     }
   ],
   "collar": {
-    "color": "#17723c"
+    "color": "#146b3c"
   },
   "inside": "#e3b912",
-  "cuffs": "#17723c",
+  "cuffs": "#146b3c",
   "pieces": [
     {
       "piece": "crests/brazil-cbd",
-      "x": 626.0,
-      "y": 261.8,
-      "width": 74.2
+      "x": 626,
+      "y": 262,
+      "width": 88
     }
   ],
   "sources": [
     "https://artsandculture.google.com/asset/rivelino-shirt/LwFhgbXwnIbcOQ",
-    "https://shirtsociety.eu/articles/story-behind-the-shirt-brazil-1970-world-cup"
+    "https://shirtsociety.eu/articles/story-behind-the-shirt-brazil-1970-world-cup",
+    "https://www.oldfootballshirts.com/en/teams/b/brazil/old-brazil-football-shirt-s6877.html"
   ],
-  "notes": ["The crest is a simplified drawing."]
+  "differences": [],
+  "notes": [
+    "Drawn as the shirt of the 1970 World Cup, with the crest without stars. The photos with three stars over the crest are of later shirts.",
+    "The label inside is only seen in the photos of the later shirts, where it also has three small stars over the word. They are left out here.",
+    "The colour is that of the shirt in the museum. The other old shirts have faded to gold."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#146b3c",
+            "path": "M420 120H580V150Q500 166 420 150Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/athleta-1970-label",
+            "x": 497,
+            "y": 171,
+            "width": 57
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/athleta-1970-label",
+            "x": 500,
+            "y": 129,
+            "width": 46
+          }
+        ]
+      }
+    ]
+  }
 }

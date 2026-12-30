@@ -3,7 +3,7 @@ import path from "node:path";
 import { compare, keep } from "./baseline.ts";
 import { build, picture, sheet } from "./build.ts";
 import { OUT, readSpec, specFile, specIds } from "./files.ts";
-import { REVIEW_MODEL, referenceFile, review } from "./review.ts";
+import { REVIEW_MODEL, referenceFiles, review } from "./review.ts";
 import { DEFAULT_TECHNIQUE } from "./settings.ts";
 import { piecesOf } from "./spec.ts";
 import { trial } from "./trial.ts";
@@ -20,7 +20,8 @@ const HELP = `bun run studio <command> [shirts, all if none is named]
   pull             writes in the specs what was decided there, and says what has to change
   uses <piece>     which shirts have a piece of the library, such as crests/ajax-1990
   sheet            one picture with all of them, in studio/.out/sheet.webp
-  review           asks a model to compare each shirt with its picture in studio/.references
+  differences      what is known to be wrong in each shirt; push does not take a shirt while it has any
+  review           asks a model to compare each shirt with its photos in studio/.references
   draft <number>   writes drafts of shirts of the best known clubs from Wikipedia, one season of each
                    (--force: also writes again the ones nobody has corrected or approved)
   trial [models]   measures how many planted errors the reviewer finds`;
@@ -78,15 +79,23 @@ async function uses(piece: string | undefined): Promise<void> {
   }
 }
 
+async function differences(ids: ReadonlyArray<string>): Promise<void> {
+  const open = (await Promise.all(ids.map(readSpec))).filter((spec) => spec.differences.length > 0);
+  for (const spec of open) {
+    console.log(`${spec.id} (${spec.status})\n${spec.differences.map((line) => `  - ${line}`).join("\n")}`);
+  }
+  console.log(`${open.length} of ${ids.length} shirts have something to correct`);
+}
+
 async function reviewAll(ids: ReadonlyArray<string>): Promise<void> {
   await make(ids);
   for (const id of ids) {
-    const reference = await referenceFile(id);
-    if (reference === null) {
+    const references = await referenceFiles(id);
+    if (references.length === 0) {
       console.log(`${id}: needs a picture of the real shirt in studio/.references`);
       continue;
     }
-    const answer = await review(reference, picture(id, DEFAULT_TECHNIQUE));
+    const answer = await review(references, picture(id, DEFAULT_TECHNIQUE));
     await Bun.write(path.join(OUT, `${id}.review.json`), JSON.stringify(answer.review, null, 2));
     const different = Object.entries(answer.review).filter(([, { verdict }]) => verdict === "different");
     console.log(`${id}: ${different.length === 0 ? "no differences" : ""}`);
@@ -157,6 +166,10 @@ switch (command) {
     const ids = await which(names);
     await make(ids);
     await sheet(ids, path.join(OUT, "sheet.webp"));
+    break;
+  }
+  case "differences": {
+    await differences(await which(names));
     break;
   }
   case "review": {

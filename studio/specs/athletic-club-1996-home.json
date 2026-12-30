@@ -15,15 +15,21 @@
       "direction": "vertical",
       "color": "#d3202e",
       "bars": [
-        [232.0, 37],
-        [300.5, 37],
-        [369.0, 37],
-        [437.5, 37],
-        [506.0, 37],
-        [574.5, 37],
-        [643.0, 37],
-        [711.5, 37]
+        [233.1, 34.2],
+        [301.6, 34.2],
+        [370.1, 34.2],
+        [438.6, 34.2],
+        [507.1, 34.2],
+        [575.6, 34.2],
+        [644.1, 34.2],
+        [712.6, 34.2]
       ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kappa-1995-athletic",
+      "color": "#f4606a",
+      "opacity": 0.42
     },
     {
       "type": "group",
@@ -36,26 +42,20 @@
         {
           "type": "shoulder-lines",
           "color": "#fbfbfb",
-          "at": [30, 40],
-          "width": 4.5
+          "at": [11.25, 72.75],
+          "width": 8
         },
         {
           "type": "shoulder-lines",
           "color": "#fbfbfb",
-          "at": [98, 108],
-          "width": 4.5
+          "at": [28.5, 55.5],
+          "width": 10
         },
         {
           "type": "shoulder-lines",
           "color": "#fbfbfb",
-          "at": [138],
-          "width": 24
-        },
-        {
-          "type": "shoulder-lines",
-          "color": "#fbfbfb",
-          "at": [186],
-          "width": 24
+          "at": [128, 194],
+          "width": 33
         }
       ]
     },
@@ -71,33 +71,41 @@
         {
           "type": "shoulder-lines",
           "color": "#fbfbfb",
-          "at": [30, 40],
-          "width": 4.5
+          "at": [11.25, 72.75],
+          "width": 8
+        },
+        {
+          "type": "shape",
+          "color": "#d3202e",
+          "path": "M224 70V84.300L217 87L211 89.600L200 92V70Z"
         },
         {
           "type": "shoulder-lines",
           "color": "#fbfbfb",
-          "at": [98, 108],
-          "width": 4.5
+          "at": [28.5, 55.5],
+          "width": 10
         },
         {
           "type": "shoulder-lines",
           "color": "#fbfbfb",
-          "at": [138],
-          "width": 24
-        },
-        {
-          "type": "shoulder-lines",
-          "color": "#fbfbfb",
-          "at": [186],
-          "width": 24
+          "at": [128, 194],
+          "width": 33
         }
       ]
     },
     {
+      "type": "pattern",
+      "piece": "patterns/kappa-1995-shoulder-band"
+    },
+    {
       "type": "raglan-seam",
-      "color": "#fbfbfb",
-      "width": 4
+      "color": "#8f8a86",
+      "width": 4.6
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#f1efec",
+      "width": 3.2
     }
   ],
   "sleeves": [
@@ -108,113 +116,314 @@
     {
       "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [30, 40],
-      "width": 4.5
+      "at": [11.25, 72.75],
+      "width": 8
     },
     {
       "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [98, 108],
-      "width": 4.5
+      "at": [28.5, 55.5],
+      "width": 10
     },
     {
       "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [138],
-      "width": 24
+      "at": [128, 194],
+      "width": 33
     },
     {
-      "type": "shoulder-lines",
+      "type": "pattern",
+      "piece": "patterns/kappa-1995-sleeve-band"
+    },
+    {
+      "type": "cuff-lines",
       "color": "#fbfbfb",
-      "at": [186],
-      "width": 24
+      "at": [14],
+      "width": 36
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d3202e",
+      "at": [3],
+      "width": 15
     }
   ],
   "collar": {
     "color": "#fbfbfb",
     "trims": [
       {
-        "from": 0.84,
-        "to": 0.95,
+        "from": 0.48,
+        "to": 1.01,
         "color": "#d3202e"
       }
     ],
-    "placket": "#fbfbfb"
+    "placket": "#fbfbfb",
+    "stand": {
+      "color": "#fbfbfb"
+    }
   },
   "inside": "#fbfbfb",
-  "cuffs": "#fbfbfb",
   "pieces": [
     {
       "piece": "makers/kappa-1994",
-      "x": 362,
-      "y": 262,
-      "width": 54,
+      "x": 387,
+      "y": 249,
+      "width": 46,
       "color": "#171717",
       "outline": {
         "color": "#fbfbfb",
-        "width": 3
+        "width": 2
       }
     },
     {
-      "piece": "crests/athletic-club-1995",
-      "x": 628,
-      "y": 256,
-      "width": 60
-    }
-  ],
-  "sleevePieces": [
-    {
-      "piece": "makers/kappa-1994",
-      "x": 196.7,
-      "y": 153.1,
-      "width": 40,
-      "rotate": 79.4,
-      "color": "#fbfbfb"
-    },
-    {
-      "piece": "makers/kappa-1994",
-      "x": 778.3,
-      "y": 153.1,
-      "width": 40,
-      "rotate": -79.4,
-      "color": "#fbfbfb"
-    },
-    {
-      "piece": "makers/kappa-1994",
-      "x": 140.3,
-      "y": 163.6,
-      "width": 40,
-      "rotate": 79.4,
-      "color": "#fbfbfb"
-    },
-    {
-      "piece": "makers/kappa-1994",
-      "x": 834.7,
-      "y": 163.6,
-      "width": 40,
-      "rotate": -79.4,
-      "color": "#fbfbfb"
-    },
-    {
-      "piece": "makers/kappa-1994",
-      "x": 83.8,
-      "y": 174.1,
-      "width": 40,
-      "rotate": 79.4,
-      "color": "#fbfbfb"
-    },
-    {
-      "piece": "makers/kappa-1994",
-      "x": 891.2,
-      "y": 174.1,
-      "width": 40,
-      "rotate": -79.4,
-      "color": "#fbfbfb"
+      "piece": "crests/athletic-club-1996",
+      "x": 592,
+      "y": 250,
+      "width": 54
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Athletic_Bilbao_season&oldid=1388482177"],
+  "differences": [],
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The cloth has a pale print that is not drawn."
-  ]
+    "The photo picture has a button and a flap at the neck that the shirt does not have: they are part of the template, and its opening is plain."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f2b4be",
+            "path": "M446 155.5L480 157.5L480 212L446 212Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f2b4be",
+            "path": "M513 157.5L546 155L546 212L513 212Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M480 158L530 158L530 183L480 183Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2430",
+            "path": "M480 158L523 158L523 161L502 168L480 179.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#5fa79b",
+            "path": "M480 179.5L530 179.5L530 183L480 183Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1994",
+            "x": 492.5,
+            "y": 168.5,
+            "width": 17.0,
+            "color": "#fbfbfb",
+            "outline": {
+              "color": "#8d1a24",
+              "width": 0.5
+            }
+          },
+          {
+            "piece": "crests/athletic-club-1996",
+            "x": 518.0,
+            "y": 170.5,
+            "width": 9.5
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M430 211.500Q505 214 580 210V280H430Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfd0d4",
+            "width": 0.8,
+            "path": "M430 211.500Q505 214 580 210"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "sponsors/athletic-club-script-1995",
+            "x": 506,
+            "y": 227.5,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket", "collar", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M560 190L566 205L574 228L566 240L549 264L536 284L500 284L500 270Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M470 283L514 283L514 323L470 323Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d3202e",
+            "path": "M513.6 283L553.6 283L553.6 323L513.6 323Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d3202e",
+            "path": "M452 223.5L457.5 219.3L467.5 217L476.3 227.3L484.3 238.3L491.3 250.3L498.2 262L504.7 275.5L504.7 283L488 283L486 280L477 263L469 247L461 233Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d3202e",
+            "path": "M548 217L537 232L526 247L515 261L504.7 275.5L504.7 283L517 283L531 264L542 249L553 234L563 221L556 217Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c5c4",
+            "width": 0.9,
+            "path": "M476 283.6L536 283.6"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f2b4be",
+            "path": "M451 107L485 111L486 153L451 153Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f2b4be",
+            "path": "M520 110L551 104L551 153L520 153Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M474 113L520 113L520 136L474 136Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2430",
+            "path": "M474 113L513.56 113L513.56 115.76L494.24 122.2L474 132.78Z"
+          },
+          {
+            "type": "shape",
+            "color": "#5fa79b",
+            "path": "M474 132.78L520 132.78L520 136L474 136Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1994",
+            "x": 485.5,
+            "y": 122.7,
+            "width": 15.6,
+            "color": "#fbfbfb",
+            "outline": {
+              "color": "#8d1a24",
+              "width": 0.5
+            }
+          },
+          {
+            "piece": "crests/athletic-club-1996",
+            "x": 509.0,
+            "y": 124.5,
+            "width": 8.7
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M446 151.500Q500 154.500 556 151.500V215L501 222L440 150Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfd0d4",
+            "width": 0.8,
+            "path": "M456 152Q500 154.500 542 152"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "sponsors/athletic-club-script-1995",
+            "x": 500,
+            "y": 168.5,
+            "width": 33
+          }
+        ]
+      },
+      {
+        "on": ["stand", "collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M417.5 46L424 47L470 49L540 46L573 41L574 58L566 78L560 95L562 60L430 60Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M421 69L428 69L428 82L421 82Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M563 64L569 64L569 78L563 78Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M438 95L446 95L446 104L438 104Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d3202e",
+            "path": "M438 119L450 140L464 162L480 184L492 202L501.3 214.6L499.3 219L502 226.5L497 226L483 206L471 190L458 169L446 149Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d3202e",
+            "path": "M552 128L543 148L533 166L524 186L518 196L508 207L501.3 214.6L499.3 219L502 226.5L506 223.5L521.5 205L533.5 184L541.5 166L546 154L556 130Z"
+          }
+        ]
+      }
+    ]
+  }
 }

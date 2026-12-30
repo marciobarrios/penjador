@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="617.00 224.00 70.00 87.38">
-<g transform="translate(652 268)"><path d="M-33 -42H33V34C20 34 8 36 0 41C-8 36 -20 34 -33 34Z" fill="#fbfbf9" stroke="#d3142c" stroke-width="3"/><path d="M-27 -16H-9V29C-15 29 -21 29.500 -27 29.500ZM9 -16H27V29.500C21 29.500 15 29 9 29Z" fill="#d3142c"/><path d="M-27 -16H27" stroke="#d3142c" stroke-width="2"/>
-<g fill="none" stroke="#d3142c" stroke-width="5"><path d="M-23.500 -20V-36H-11M-23.500 -28H-13M-5 -20V-36H4.500V-28H-5M14 -20V-36H26.500M14 -28H24"/></g></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 836">
+<path fill="#d2202c" d="M22 0H668Q690 0 690 22V798Q690 820 668 820H375Q360 820 352 829Q345 838 338 829Q330 820 315 820H22Q0 820 0 798V22Q0 0 22 0Z"/>
+<path fill="#f8f7f2" d="M24 24H666V200H24ZM24 226H666V796H24Z"/>
+<path fill="#d2202c" d="M42 246H240V778H42ZM450 246H648V778H450Z"/>
+<path fill="#d2202c" fill-rule="evenodd" d="M64 46H222V86H130V98H186V138H130V180H64ZM263 46H429V148H328V180H263ZM332 88V108H386V88ZM470 46H628V86H536V98H592V138H536V180H470Z"/></svg>

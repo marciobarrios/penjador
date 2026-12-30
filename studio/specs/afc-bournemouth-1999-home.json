@@ -5,6 +5,7 @@
   "kind": "home",
   "status": "draft",
   "cut": "polo",
+  "sleeveEnds": "open",
   "body": [
     {
       "type": "fill",
@@ -13,19 +14,44 @@
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#3a1216",
+      "color": "#171717",
       "bars": [
-        [246, 144],
-        [596, 144]
+        [317, 111],
+        [547, 111]
       ]
     },
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#171717",
+      "color": "#cd2029",
       "bars": [
-        [250, 136],
-        [600, 136]
+        [322, 1.5],
+        [421.5, 1.5],
+        [552, 1.5],
+        [651.5, 1.5]
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#171717",
+          "path": "M150 40H226V262C226 288 214 312 200 336H150Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#171717",
+          "path": "M150 40H226V262C226 288 214 312 200 336H150Z"
+        }
       ]
     }
   ],
@@ -41,7 +67,7 @@
         {
           "type": "shape",
           "color": "#171717",
-          "path": "M240 60L176 84L196 196L240 190Z"
+          "path": "M280 40L186 78L194 120C204 146 234 160 239 188L238 236L226 292L206 345H280Z"
         }
       ]
     },
@@ -53,9 +79,15 @@
         {
           "type": "shape",
           "color": "#171717",
-          "path": "M240 60L176 84L196 196L240 190Z"
+          "path": "M280 40L186 78L191 116C196 138 212 158 217 184L217 236L208 292L190 345H280Z"
         }
       ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#7d141b",
+      "at": [27],
+      "width": 1.2
     }
   ],
   "collar": {
@@ -71,31 +103,186 @@
         "to": 0.8,
         "color": "#cd2029"
       }
-    ]
+    ],
+    "placket": "#cd2029",
+    "stand": {
+      "color": "#171717"
+    }
   },
   "inside": "#171717",
-  "cuffs": "#cd2029",
   "pieces": [
     {
-      "piece": "makers/patrick-1985",
-      "x": 336,
-      "y": 250,
-      "width": 52,
+      "piece": "makers/patrick-1999",
+      "x": 372,
+      "y": 247,
+      "width": 54,
       "color": "#fbfbfb"
     },
     {
-      "piece": "crests/bournemouth-1994",
-      "x": 650,
-      "y": 250,
-      "width": 78
+      "piece": "crests/bournemouth-1999",
+      "x": 603,
+      "y": 252,
+      "width": 82
     },
     {
-      "piece": "sponsors/seward",
-      "x": 493,
-      "y": 386,
-      "width": 370
+      "piece": "sponsors/seward-1999",
+      "x": 487.5,
+      "y": 391,
+      "width": 316
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1999%E2%80%932000_AFC_Bournemouth_season&oldid=1388277673"],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "differences": [],
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The photo is of a shirt on a mannequin, so how wide the red sides are is worked out from the black stripes and the length of the shirt. The inside of the back cannot be seen in it.",
+    "In SEWARD the E touches the W, the A touches the R, and the leg of the R goes below the other letters, down to the edge of the black band: the photo shows it like that when it is enlarged.",
+    "The ball of the crest has a white part with five points and black patches between them, as in the photo. Its round outline is black, so it is lost on the black stripe."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M453.3 216.5L470.6 239.1L487.7 263.6L494.4 271.8L499.5 266.6L505 261.1L499.7 254.6L482.8 230.3L464.9 206.9L447.1 187.2L436 197.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M449.5 219.7L466.6 242.1L483.7 266.6L490.8 275.3L494.4 271.8L487.7 263.6L470.6 239.1L453.3 216.5L436 197.3L432.2 200.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cd2029",
+            "path": "M447.8 221.1L464.8 243.4L482 268L489.3 276.9L490.8 275.3L483.7 266.6L466.6 242.1L449.5 219.7L432.2 200.6L430.6 202.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M437.2 230L453.7 251.5L470.9 276.3L479.5 286.7L489.3 276.9L482 268L464.8 243.4L447.8 221.1L430.6 202.1L420.4 211.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M557.5 186.9L551 200.1L540.2 216.7L511.3 254.7L499.5 266.6L479.5 286.8L482.1 289.9L489.1 298.4L510.2 277.1L522.7 264.6L552.4 225.3L564.1 207.6L571.5 192.4L580.9 161L566.5 156.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M571.5 192.4L564.1 207.6L552.4 225.3L522.7 264.6L510.2 277.1L489.1 298.4L492.2 302.3L513.7 280.7L526.4 267.8L556.5 228.2L568.4 210L576.1 194.2L585.7 162.4L580.9 161Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cd2029",
+            "path": "M576.1 194.2L568.4 210L556.5 228.2L526.4 267.8L513.7 280.7L492.2 302.3L493.7 304L515.3 282.2L528.1 269.3L558.3 229.5L570.3 211.1L578.2 195.1L587.8 163.1L585.7 162.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M578.2 195.1L570.3 211.1L558.3 229.5L528.1 269.3L515.3 282.2L493.7 304L502.4 314.8L525.1 291.9L538.5 278.4L569.6 237.4L582.4 218L591.1 200.1L601 167L587.8 163.1Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cd2029",
+            "path": "M1000 330L1000 1000L0 1000L0 330Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M437 330L437 1000L326 1000L326 330Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M667 330L667 1000L556 1000L556 330Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["stand", "collar", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M446 97.5L446 103L440 103L440 97.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M430.3 120.9L442.7 142.4L466.2 178L494.6 217.2L498.9 212.3L501.4 209.5L474.5 172.3L451.3 137.1L439.4 116.7L431.5 94.3L422.1 97.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M426.2 122.8L438.9 144.8L462.5 180.5L491.6 220.7L494.6 217.2L466.2 178L442.7 142.4L430.3 120.9L422.1 97.6L417.9 99.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cd2029",
+            "path": "M424.5 123.6L437.3 145.8L461 181.6L490.3 222.1L491.6 220.7L462.5 180.5L438.9 144.8L426.2 122.8L417.9 99.1L416.1 99.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M413.9 128.5L427.4 151.9L451.4 188.2L481 229L482.5 231L490.3 222.1L461 181.6L437.3 145.8L424.5 123.6L416.1 99.8L405.1 103.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M553.8 110.9L548.5 128.9L525.3 174.1L522 182.7L514.9 194.2L498.9 212.3L482.5 231.1L488.5 239.4L506.5 218.9L522.9 200.2L531 187.1L534.4 178.2L557.8 132.6L563.5 113.5L567.8 95.7L558.1 93.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M563.5 113.5L557.8 132.6L534.4 178.2L531 187.1L522.9 200.2L506.5 218.9L488.5 239.4L491.2 243.1L509.8 221.9L526.6 202.9L535.1 189.1L538.5 180L562 134.3L567.8 114.7L572.2 96.7L567.8 95.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cd2029",
+            "path": "M567.8 114.7L562 134.3L538.5 180L535.1 189.1L526.6 202.9L509.8 221.9L491.2 243.1L492.3 244.7L511.3 223.2L528.1 204L536.8 189.9L540.3 180.8L563.8 135L569.6 115.2L574 97.2L572.2 96.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M569.6 115.2L563.8 135L540.3 180.8L536.8 189.9L528.1 204L511.3 223.2L492.3 244.7L499.3 254.3L520 230.8L537.5 210.9L547.2 195.1L550.9 185.5L574.6 139.3L580.8 118.2L585.3 99.9L574 97.2Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cd2029",
+            "path": "M1000 270L1000 1000L0 1000L0 270Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M440 270L440 1000L329 1000L329 270Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M670 270L670 1000L559 1000L559 270Z"
+          }
+        ]
+      }
+    ]
+  }
 }

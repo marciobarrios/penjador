@@ -5,16 +5,62 @@
   "kind": "home",
   "status": "draft",
   "cut": "polo",
+  "sleeveEnds": "open",
   "body": [
     {
       "type": "fill",
       "color": "#cc2230"
     },
     {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1994-rib",
+          "color": "#8e1022",
+          "opacity": 0.32
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1994-cagliari",
+          "color": "#7d0d1c",
+          "opacity": 0.1
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1994-crests",
+          "color": "#8a0f20",
+          "opacity": 0.36
+        }
+      ]
+    },
+    {
       "type": "bars",
       "direction": "vertical",
       "color": "#17213f",
-      "bars": [[493, 400]]
+      "bars": [[490, 400]]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 400
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1994-rib",
+          "color": "#4a5c92",
+          "opacity": 0.17
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1994-cagliari",
+          "color": "#05091a",
+          "opacity": 0.36
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -27,10 +73,61 @@
           "color": "#17213f"
         },
         {
-          "type": "cuff-lines",
-          "color": "#cc2230",
-          "at": [8],
-          "width": 16
+          "type": "pattern",
+          "piece": "patterns/errea-1994-rib",
+          "color": "#4a5c92",
+          "opacity": 0.17,
+          "moved": {
+            "from": [490, 400],
+            "to": [125, 190],
+            "rotate": 79.4
+          }
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1994-cagliari",
+          "color": "#05091a",
+          "opacity": 0.36,
+          "moved": {
+            "from": [490, 400],
+            "to": [125, 190],
+            "rotate": 79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#cc2230"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1994-rib",
+          "color": "#8e1022",
+          "opacity": 0.2,
+          "moved": {
+            "from": [490, 400],
+            "to": [850, 190],
+            "rotate": -79.4
+          }
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1994-cagliari",
+          "color": "#7d0d1c",
+          "opacity": 0.13,
+          "moved": {
+            "from": [490, 400],
+            "to": [850, 190],
+            "rotate": -79.4
+          }
         }
       ]
     },
@@ -40,14 +137,22 @@
       "mirrored": true,
       "layers": [
         {
-          "type": "fill",
-          "color": "#cc2230"
-        },
-        {
           "type": "cuff-lines",
           "color": "#17213f",
-          "at": [8],
-          "width": 16
+          "at": [14],
+          "width": 30
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#cc2230",
+          "at": [14],
+          "width": 30
         }
       ]
     }
@@ -56,12 +161,238 @@
     "color": "#17213f",
     "trims": [
       {
-        "from": 0.84,
+        "from": 0.72,
         "to": 1.01,
         "color": "#cc2230"
       }
     ],
+    "stand": {
+      "color": "#17213f"
+    },
     "placket": "#cc2230"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c3c9d6",
+            "path": "M420 140H508V230H420Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e6a5a3",
+            "path": "M508 140H580V230H508Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/errea-1994-label",
+            "x": 501,
+            "y": 168,
+            "width": 90
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17213f",
+            "path": "M540 190H570V226H540Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cc2230",
+            "path": "M440 206L458 214Q478 225 496 225.500V330H440Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17213f",
+            "path": "M496 225.500Q530 225 552 212L572 200V330H496Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17213f",
+            "path": "M496 260H514V276H496Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17213f",
+            "path": "M496 300H540V322H496Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#84101f",
+            "width": 1.3,
+            "path": "M474 224L472 318H496"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#0b1024",
+            "width": 1.2,
+            "path": "M496 225.500Q530 225 552 212"
+          },
+          {
+            "type": "line",
+            "color": "#84101f",
+            "width": 1.2,
+            "path": "M458 214Q478 225 496 225.500"
+          },
+          {
+            "type": "shape",
+            "color": "#b9b4b0",
+            "path": "M480.1 235.5A5.4 5.4 0 1 0 490.9 235.5A5.4 5.4 0 1 0 480.1 235.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f1ec",
+            "path": "M480.70000000000005 235.1A4.4 4.4 0 1 0 489.5 235.1A4.4 4.4 0 1 0 480.70000000000005 235.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a8a29c",
+            "path": "M484.0 235.1A1.1 1.1 0 1 0 486.20000000000005 235.1A1.1 1.1 0 1 0 484.0 235.1Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c3c9d6",
+            "path": "M420 80H507V170H420Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e6a5a3",
+            "path": "M507 80H580V170H507Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/errea-1994-label",
+            "x": 498,
+            "y": 127,
+            "width": 76
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17213f",
+            "path": "M438 97H447V107H438Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17213f",
+            "path": "M424 90H447V102L438 100L428 97L424 95.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17213f",
+            "path": "M430 110H570V166H430Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cc2230",
+            "path": "M430 150L446 152Q474 163.500 502 163.500V245H430Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17213f",
+            "path": "M502 163.500Q528 163.500 550 150L570 146V245H502Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#84101f",
+            "width": 1.2,
+            "path": "M481 162L480 250H502"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#0b1024",
+            "width": 1.1,
+            "path": "M502 163.500Q528 163.500 550 150"
+          },
+          {
+            "type": "line",
+            "color": "#84101f",
+            "width": 1.1,
+            "path": "M446 152Q474 163.500 502 163.500"
+          },
+          {
+            "type": "shape",
+            "color": "#b9b4b0",
+            "path": "M486.5 173A5 5 0 1 0 496.5 173A5 5 0 1 0 486.5 173Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f1ec",
+            "path": "M487.0 172.6A4.1 4.1 0 1 0 495.20000000000005 172.6A4.1 4.1 0 1 0 487.0 172.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a8a29c",
+            "path": "M490.0 172.6A1.1 1.1 0 1 0 492.20000000000005 172.6A1.1 1.1 0 1 0 490.0 172.6Z"
+          }
+        ]
+      }
+    ]
   },
   "inside": "#fbfbfb",
   "pieces": [
@@ -74,9 +405,9 @@
     },
     {
       "piece": "crests/cagliari-1994",
-      "x": 620,
-      "y": 240,
-      "width": 62
+      "x": 618,
+      "y": 239,
+      "width": 72
     },
     {
       "piece": "sponsors/pecorino-sardo",
@@ -87,8 +418,10 @@
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_Cagliari_Calcio_season&oldid=1388474582"],
+  "differences": [],
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The cloth has a print of crests that is not drawn."
+    "The collar is buttoned here, but the shirt of the template has it open. The shadows of the open neck still show as soft creases under the button in both pictures.",
+    "The cuffs are of one colour, as in the photos of the shirt with short sleeves and the sponsor. Other versions of this shirt have cuffs with two bands."
   ]
 }

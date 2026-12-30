@@ -17,11 +17,20 @@ import sys
 import cv2
 import numpy as np
 
-FOLDED = {"polo", "laces"}  # collars whose free edge lies on the chest, so the share grows towards the body
+FOLDED = {"polo", "polo-open", "laces"}  # collars whose free edge lies on the chest, so the share grows towards the body
 # The placket of the photographs, on a canvas of 1000: the photographs do not tell it from the collar.
 PLACKET = {
     "laces": [(452, 212), (452, 235), (464, 420), (532, 420), (548, 235), (552, 212)],
     "polo": [(446, 222), (484, 316), (531, 318), (549, 222)],
+}
+# With open sleeves the front edge at the right shows its inside up to the fold of the collar.
+PLACKET["polo-open"] = [(446, 222), (484, 316), (531, 318), (549, 224), (562, 224), (561, 196), (540, 222), (505, 270)]
+PLACKET["polo-open"] += [(465, 219)]
+# The long outer edges of the two leaves of a folded collar, down to their points, and where the short front edges end.
+# A collar is knitted with its stripes along the outer edge, and the front edge cuts them.
+LEAVES = {
+    "polo": ([(376, 165), (393, 239)], [(632, 140), (625, 238)], [(562, 227), (442, 226)]),
+    "polo-open": ([(380, 175), (391, 241)], [(631, 175), (625, 238)], [(562, 224), (459, 219)]),
 }
 
 
@@ -53,8 +62,24 @@ def back_of_neck(part):
     return below & ~above
 
 
+def under_the_leaves(cut, shape, higher=0):
+    """What is below the front edges of a folded collar, and its outer edges as if they went on down there."""
+    left, right, front = [np.array(line, float) for line in LEAVES[cut]]
+    ends = [line[1] + (line[1] - line[0]) / np.hypot(*(line[1] - line[0])) * 200 for line in (left, right)]
+    below, lines = np.zeros(shape, np.uint8), np.zeros(shape, np.uint8)
+    q = shape[1] / 1000
+    front_edge = np.array([left[1], ends[0], ends[1], right[1], *front]) - (0, higher)
+    cv2.fillPoly(below, [(front_edge * q).astype(np.int32)], 1)
+    for line, end in zip((left, right), ends):
+        cv2.line(lines, *[tuple((point * q).astype(int).tolist()) for point in (line[1], end)], 1, 1)
+    return below > 0, lines > 0
+
+
 def collar_share(part, visible, cut):
     seam = visible & np.isin(part, (1, 2))
+    if cut in LEAVES:
+        below, lines = under_the_leaves(cut, part.shape, higher=5)
+        seam = (seam & ~below) | lines
     if cut not in FOLDED:  # over the shoulders the collar has the background beside it, not the body
         collar = part == 3
         between = np.maximum.accumulate(collar, axis=1) & np.maximum.accumulate(collar[:, ::-1], axis=1)[:, ::-1]
@@ -74,6 +99,8 @@ def main(technique, cut, source, out):
             zone = np.zeros(part.shape, np.uint8)
             cv2.fillPoly(zone, [(np.array(PLACKET[cut]) * part.shape[1] / 1000).astype(np.int32)], 1)
             part[(zone > 0) & (part == 3)] = 7
+        if cut in LEAVES:  # scraps of the drawn outline of the collar that are really the cloth below it
+            part[under_the_leaves(cut, part.shape)[0] & (part == 3)] = 1
         v = np.where(part == 3, collar_share(part, visible, cut), v)
     else:
         # The cuffs of the mesh follow its faces and would zigzag: cut them by distance to the edge instead.

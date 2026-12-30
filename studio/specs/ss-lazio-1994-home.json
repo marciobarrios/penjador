@@ -5,56 +5,389 @@
   "kind": "home",
   "status": "draft",
   "cut": "polo",
+  "sleeveEnds": "open",
   "body": [
     {
       "type": "fill",
-      "color": "#7ab4de"
+      "color": "#82b8e1"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1994-lazio"
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#7ab4de"
+      "color": "#82b8e1"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1994-lazio-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f4f1ea",
+      "at": [30],
+      "width": 26
     }
   ],
   "collar": {
-    "color": "#f4f1ea",
+    "color": "#f1ece0",
     "trims": [
       {
-        "from": 0.8,
-        "to": 0.88,
-        "color": "#16264f"
+        "from": 0.86,
+        "to": 0.91,
+        "color": "#3a69b4"
+      },
+      {
+        "from": 0.91,
+        "to": 1,
+        "color": "#151f3e"
       }
     ],
-    "placket": "#7ab4de"
+    "placket": "#80b8e2",
+    "stand": {
+      "color": "#f1ece0"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#80b8e2",
+            "width": 3.2,
+            "path": "M503.1 271.1L517.2 258.1L548.2 217.1L561.2 196.1"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#b7d3ea",
+            "width": 1.8,
+            "path": "M429 152L436 148L445 146.5L552 146.5L564 149L573 153"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8a8f96",
+            "path": "M476 140L526 140L526 183.4L476 183.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b2c66",
+            "path": "M475 140L525 140L525 182L475 182Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994",
+            "x": 500,
+            "y": 165.0,
+            "width": 38.0,
+            "color": "#e9eef6"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#80b8e2",
+            "path": "M484 300L532 300L532 348L484 348Z"
+          },
+          {
+            "type": "line",
+            "color": "#4d86b8",
+            "width": 1.5,
+            "path": "M484 300V348M532 300V348"
+          },
+          {
+            "type": "shape",
+            "color": "#8bc0e8",
+            "path": "M482.5 348L533.5 348L533.5 402L482.5 402Z"
+          },
+          {
+            "type": "line",
+            "color": "#4d86b8",
+            "width": 1.2,
+            "path": "M482.5 348L533.5 348L533.5 402L482.5 402Z"
+          },
+          {
+            "type": "line",
+            "color": "#3f77ab",
+            "width": 1,
+            "path": "M486.4 351L489.1 351M490.9 351L493.6 351M495.4 351L498.1 351M499.9 351L502.6 351M504.4 351L507.1 351M508.9 351L511.6 351M513.5 351L516 351M518 351L520.5 351M522.5 351L525 351M527 351L529.5 351M530.5 351.9L530.5 354.5M530.5 356.2L530.5 358.8M530.5 360.6L530.5 363.2M530.5 365L530.5 367.6M530.5 369.3L530.5 371.9M530.5 373.7L530.5 376.3M530.5 378.1L530.5 380.7M530.5 382.4L530.5 385M530.5 386.8L530.5 389.4M530.5 391.2L530.5 393.8M530.5 395.5L530.5 398.1M529.5 399L527 399M525 399L522.5 399M520.5 399L518 399M516 399L513.5 399M511.6 399L508.9 399M507.1 399L504.4 399M502.6 399L499.9 399M498.1 399L495.4 399M493.6 399L490.9 399M489.1 399L486.4 399M485.5 398.1L485.5 395.5M485.5 393.8L485.5 391.2M485.5 389.4L485.5 386.8M485.5 385L485.5 382.4M485.5 380.7L485.5 378.1M485.5 376.3L485.5 373.7M485.5 371.9L485.5 369.3M485.5 367.6L485.5 365M485.5 363.2L485.5 360.6M485.5 358.8L485.5 356.2M485.5 354.5L485.5 351.9"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/ss-lazio-1994-label",
+            "x": 508.0,
+            "y": 375.0,
+            "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b2038",
+            "path": "M506.6 303A5.6 5.6 0 1 1 495.4 303A5.6 5.6 0 1 1 506.6 303Z"
+          },
+          {
+            "type": "shape",
+            "color": "#343c62",
+            "path": "M505.2 303A4.2 4.2 0 1 1 496.8 303A4.2 4.2 0 1 1 505.2 303Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b2038",
+            "path": "M504.4 303A3.4 3.4 0 1 1 497.6 303A3.4 3.4 0 1 1 504.4 303Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d95b4",
+            "path": "M500.6 302A0.55 0.55 0 1 1 499.4 302A0.55 0.55 0 1 1 500.6 302Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d95b4",
+            "path": "M500.6 304A0.55 0.55 0 1 1 499.4 304A0.55 0.55 0 1 1 500.6 304Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d95b4",
+            "path": "M502.6 302A0.55 0.55 0 1 1 501.4 302A0.55 0.55 0 1 1 502.6 302Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d95b4",
+            "path": "M502.6 304A0.55 0.55 0 1 1 501.4 304A0.55 0.55 0 1 1 502.6 304Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-side-tag",
+            "x": 237.5,
+            "y": 488,
+            "width": 20
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#80b8e2",
+            "width": 3,
+            "path": "M446 160L469 196L490 224"
+          },
+          {
+            "type": "line",
+            "color": "#80b8e2",
+            "width": 3,
+            "path": "M553 160L541 184"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1ece0",
+            "path": "M429 93L446 98V104.5L438 99.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1ece0",
+            "path": "M446.6 101.5A3.6 3.6 0 1 1 439.4 101.5A3.6 3.6 0 1 1 446.6 101.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#b7d3ea",
+            "width": 1.8,
+            "path": "M429 94.5L446 103.5L460 107L479 109.5L503 109.5L537 104L561 94"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8a8f96",
+            "path": "M476.2 102L523.8 102L523.8 143.6L476.2 143.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b2c66",
+            "path": "M475.2 102L522.8 102L522.8 142.2L475.2 142.2Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994",
+            "x": 499,
+            "y": 126.1,
+            "width": 36.1,
+            "color": "#e9eef6"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#80b8e2",
+            "path": "M479 225L525 225L525 279L479 279Z"
+          },
+          {
+            "type": "line",
+            "color": "#4d86b8",
+            "width": 1.5,
+            "path": "M479 225V279M525 225V279"
+          },
+          {
+            "type": "shape",
+            "color": "#8bc0e8",
+            "path": "M477.5 279L526.5 279L526.5 331L477.5 331Z"
+          },
+          {
+            "type": "line",
+            "color": "#4d86b8",
+            "width": 1.2,
+            "path": "M477.5 279L526.5 279L526.5 331L477.5 331Z"
+          },
+          {
+            "type": "line",
+            "color": "#3f77ab",
+            "width": 1,
+            "path": "M481.4 282L483.9 282M485.6 282L488.2 282M489.9 282L492.6 282M494.2 282L496.9 282M498.6 282L501.1 282M502.9 282L505.4 282M507.1 282L509.8 282M511.4 282L514 282M515.8 282L518.4 282M520 282L522.6 282M523.5 283L523.5 285.6M523.5 287.6L523.5 290.2M523.5 292.2L523.5 294.8M523.5 296.8L523.5 299.4M523.5 301.4L523.5 304M523.5 306L523.5 308.6M523.5 310.6L523.5 313.2M523.5 315.2L523.5 317.8M523.5 319.8L523.5 322.4M523.5 324.4L523.5 327M522.6 328L520 328M518.4 328L515.8 328M514 328L511.4 328M509.8 328L507.1 328M505.4 328L502.9 328M501.1 328L498.6 328M496.9 328L494.2 328M492.6 328L489.9 328M488.2 328L485.6 328M483.9 328L481.4 328M480.5 327L480.5 324.4M480.5 322.4L480.5 319.8M480.5 317.8L480.5 315.2M480.5 313.2L480.5 310.6M480.5 308.6L480.5 306M480.5 304L480.5 301.4M480.5 299.4L480.5 296.8M480.5 294.8L480.5 292.2M480.5 290.2L480.5 287.6M480.5 285.6L480.5 283"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/ss-lazio-1994-label",
+            "x": 502.0,
+            "y": 305.0,
+            "width": 29.5
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b2038",
+            "path": "M506.3 245A5.32 5.32 0 1 1 495.7 245A5.32 5.32 0 1 1 506.3 245Z"
+          },
+          {
+            "type": "shape",
+            "color": "#343c62",
+            "path": "M505 245A3.99 3.99 0 1 1 497 245A3.99 3.99 0 1 1 505 245Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b2038",
+            "path": "M504.2 245A3.23 3.23 0 1 1 497.8 245A3.23 3.23 0 1 1 504.2 245Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d95b4",
+            "path": "M500.6 244A0.55 0.55 0 1 1 499.4 244A0.55 0.55 0 1 1 500.6 244Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d95b4",
+            "path": "M500.6 246A0.55 0.55 0 1 1 499.4 246A0.55 0.55 0 1 1 500.6 246Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d95b4",
+            "path": "M502.6 244A0.55 0.55 0 1 1 501.4 244A0.55 0.55 0 1 1 502.6 244Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d95b4",
+            "path": "M502.6 246A0.55 0.55 0 1 1 501.4 246A0.55 0.55 0 1 1 502.6 246Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-side-tag",
+            "x": 250.5,
+            "y": 417,
+            "width": 19,
+            "rotate": -1.5
+          }
+        ]
+      }
+    ]
   },
   "inside": "#7ab4de",
   "cuffs": "#f4f1ea",
   "pieces": [
     {
-      "piece": "makers/umbro",
-      "x": 356,
-      "y": 248,
-      "width": 76,
-      "color": "#16264f"
+      "piece": "makers/umbro-1994-embroidered",
+      "x": 374,
+      "y": 255,
+      "width": 64,
+      "color": "#121a33"
     },
     {
       "piece": "crests/ss-lazio-1993",
-      "x": 640,
-      "y": 246,
-      "width": 96
+      "x": 617,
+      "y": 253,
+      "width": 116
     },
     {
       "piece": "sponsors/banca-di-roma",
       "x": 493,
-      "y": 362,
-      "width": 245,
-      "color": "#16264f"
+      "y": 369,
+      "width": 225,
+      "color": "#121a33"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_SS_Lazio_season&oldid=1388255790"],
+  "differences": [],
   "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The cloth has a pale crest printed that is not drawn."
+    "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
+    "The white tag of the maker hangs out of the side seam in photos 1, 6 and 8. Nothing can be drawn outside the outline of the shirt, so it lies on the cloth next to the seam."
   ]
 }

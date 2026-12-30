@@ -22,7 +22,24 @@
     {
       "type": "shape",
       "color": "#fbfbfb",
-      "path": "M240 286H746V398H240Z"
+      "path": "M240 300H746V410H240Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1994-porto",
+      "color": "#8f9dd6",
+      "opacity": 0.14
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M343 0L345 30L350 44L361 76L380 115L412 166L440 239H546L574 166L606 115L625 76L636 44L641 30L643 0Z"
+    },
+    {
+      "type": "line",
+      "color": "#d3d5dc",
+      "width": 1.4,
+      "path": "M343 0L345 30L350 44L361 76L380 115L412 166L440 239H546L574 166L606 115L625 76L636 44L641 30L643 0"
     }
   ],
   "sleeves": [
@@ -33,51 +50,412 @@
     {
       "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [46],
-      "width": 116
+      "at": [36],
+      "width": 232
     },
     {
       "type": "shoulder-lines",
       "color": "#1f2f9c",
-      "at": [22, 46, 70],
-      "width": 11
+      "at": [18, 47, 76],
+      "width": 16.5
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 937
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-porto",
+          "color": "#8f9dd6",
+          "opacity": 0.14,
+          "moved": {
+            "from": [487, 300],
+            "to": [120, 200],
+            "rotate": 80
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 487,
+        "width": 938
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-porto",
+          "color": "#8f9dd6",
+          "opacity": 0.14,
+          "moved": {
+            "from": [487, 300],
+            "to": [855, 200],
+            "rotate": -80
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c7cdec",
+      "at": [13, 18],
+      "width": 0.9,
+      "opacity": 0.6,
+      "dash": [5, 2]
     }
   ],
   "collar": {
     "color": "#fbfbfb",
     "trims": [
       {
-        "from": 0.78,
+        "from": 0.7,
         "to": 1.01,
         "color": "#1f2f9c"
       }
-    ]
+    ],
+    "stand": {
+      "color": "#fbfbfb",
+      "trims": [
+        {
+          "from": 0.7,
+          "to": 1,
+          "color": "#1f2f9c"
+        }
+      ]
+    }
   },
-  "inside": "#1f2f9c",
+  "inside": "#f4f5f8",
   "pieces": [
     {
       "piece": "makers/adidas-word",
-      "x": 340,
+      "x": 334,
       "y": 238,
-      "width": 84,
+      "width": 106,
       "color": "#fbfbfb"
     },
     {
-      "piece": "crests/porto-1922",
-      "x": 642,
-      "y": 232,
-      "width": 60
+      "piece": "makers/registered-mark",
+      "x": 393.5,
+      "y": 221,
+      "width": 7,
+      "color": "#8f9fe0"
+    },
+    {
+      "piece": "crests/porto-1994",
+      "x": 652,
+      "y": 238,
+      "width": 83
     },
     {
       "piece": "sponsors/revigres-1994",
       "x": 493,
-      "y": 336,
-      "width": 410
+      "y": 351,
+      "width": 426
     }
   ],
-  "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_FC_Porto_season&oldid=1388524804"],
+  "sources": [
+    "https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_FC_Porto_season&oldid=1388524804",
+    "https://footballthrift.shop/en/fc-porto-football-shirt-1994-95-home-xl/"
+  ],
+  "differences": [],
   "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The cloth has a pale print, and the neck a small logo, that are not drawn."
-  ]
+    "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
+    "The stripes of the sleeves and the inside of the neck are seen better in the second source.",
+    "The label inside the neck comes from the second source: the small print and the size are only hinted at.",
+    "The collars of both templates end in a point below the straight seam of the panel at the neck. Their colour stops at the seam, as in the photo, but a faint V of light and shadow of the template still shows on the white panel."
+  ],
+  "sleeveEnds": "open",
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M412.5 79L430 82L430 100L434 123L435 136L440 150L425 134L418 117L413 104L411.2 90Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M570 80L584 78L584.5 92L581.5 108L577.5 122L572 136L563 150L567 132L566 120Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f2f9c",
+            "path": "M412.5 78L411.2 90L413 104L418 117L425 133L436 152L443 164L432 162L422 146L412 129L404.5 111L401 96L401.5 80Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f2f9c",
+            "path": "M584 77L585 92L582 108L577.5 123L571 139L565 152L573 154L583 138L590 121L594.5 105L595.5 92L594 78Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f2f9c",
+            "path": "M412.5 78L432 81L432 95L420 92.5L411.3 90Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f2f9c",
+            "path": "M568 80L584 77L585 89L568 92.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f2f9c",
+            "path": "M455 192L463 203.5L481 227.500H519L537 203.5L545 192L521 213L499.500 219.500L478 213Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M440 227H560V262H440Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfd1d9",
+            "width": 1.1,
+            "path": "M420.500 227H576.500"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ffffff",
+            "path": "M485 128L515 128L515 188L485 188Z"
+          },
+          {
+            "type": "line",
+            "color": "#d4d7dc",
+            "width": 0.7,
+            "path": "M485 128L515 128L515 188L485 188Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a5a9ae",
+            "path": "M492 155L499 155L499 157.6L492 157.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3f86c4",
+            "path": "M501 155L503.6 155L503.6 160L501 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e08f8c",
+            "path": "M506 155L508.6 155L508.6 160L506 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a5a9ae",
+            "path": "M492 161L499 161L499 163.6L492 163.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e08f8c",
+            "path": "M497 167L508 167L508 169.4L497 169.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e08f8c",
+            "path": "M492 172L506 172L506 174.4L492 174.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3f86c4",
+            "path": "M488.5 180L494.9 180L494.9 185L488.5 185Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3f86c4",
+            "path": "M496.8 180L503.2 180L503.2 185L496.8 185Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3f86c4",
+            "path": "M505.1 180L511.5 180L511.5 185L505.1 185Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-trefoil-word",
+            "x": 500,
+            "y": 142.0,
+            "width": 20.0,
+            "color": "#a5a9ae"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [],
+        "pieces": [
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 500,
+            "y": 282,
+            "width": 31,
+            "color": "#4a6f9c"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M443 100L447.5 100L447.5 114L443 114Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M553.5 100L558 100L558 114L553.5 114Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f2f9c",
+            "path": "M415 82L425 79L449.5 79L449.5 98.8L446 98.6L438 97.2L438.5 99.5L442 106L447.5 115.5L453 125L446.5 125L440 114L428.5 94L421 91L413.5 90.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f2f9c",
+            "path": "M438 97L441 103L446.3 112.5L449.5 120L440 110Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f2f9c",
+            "path": "M585.6 82L575.6 79L551.1 79L551.1 98.8L554.6 98.6L562.6 97.2L562.1 99.5L558.6 106L553.1 115.5L547.6 125L554.1 125L560.6 114L572.1 94L579.6 91L587.1 90.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f2f9c",
+            "path": "M551.8 115L555.6 107L557.6 103L560 97.5L563 106L556 120Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M460 198.500H541V236H460Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f2f9c",
+            "path": "M422 91L431 102L442.500 122L452 141L462.500 160L474 181L484.500 198.500H516.500L527 181L538.500 160L549 141L558.500 122L570 102L579 91L560 97L500.500 190L441 97Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cfd1d9",
+            "width": 1.1,
+            "path": "M430 198.500H581"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ffffff",
+            "path": "M488 119L512 119L512 167L488 167Z"
+          },
+          {
+            "type": "line",
+            "color": "#d4d7dc",
+            "width": 0.7,
+            "path": "M488 119L512 119L512 167L488 167Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a5a9ae",
+            "path": "M493.6 140.6L499.2 140.6L499.2 142.68L493.6 142.68Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3f86c4",
+            "path": "M500.8 140.6L502.88 140.6L502.88 144.6L500.8 144.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e08f8c",
+            "path": "M504.8 140.6L506.88 140.6L506.88 144.6L504.8 144.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a5a9ae",
+            "path": "M493.6 145.4L499.2 145.4L499.2 147.48L493.6 147.48Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e08f8c",
+            "path": "M497.6 150.2L506.4 150.2L506.4 152.12L497.6 152.12Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e08f8c",
+            "path": "M493.6 154.2L504.8 154.2L504.8 156.12L493.6 156.12Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3f86c4",
+            "path": "M490.8 160.6L495.92 160.6L495.92 164.6L490.8 164.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3f86c4",
+            "path": "M497.44 160.6L502.56 160.6L502.56 164.6L497.44 164.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3f86c4",
+            "path": "M504.08 160.6L509.2 160.6L509.2 164.6L504.08 164.6Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-trefoil-word",
+            "x": 500,
+            "y": 130.2,
+            "width": 16.0,
+            "color": "#a5a9ae"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [],
+        "pieces": [
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 501,
+            "y": 246,
+            "width": 30,
+            "color": "#4a6f9c"
+          }
+        ]
+      }
+    ]
+  }
 }
