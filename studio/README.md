@@ -79,6 +79,7 @@ that nobody has put next to one. 33 of the 50 were:
 All 50 were then corrected by hand with a photo of each. Their notes say so, and `draft --force` leaves them alone.
 
 - What is still different is in the notes of each spec: mostly prints that are simplified or not drawn.
+- Badges of leagues and cups on the sleeves are left out.
 - Three photos are weaker than the rest: Palmeiras 1996 is 250 pixels wide, and those of Watford 1992 and Manchester
   United 1995 are from the season before.
 - Shirts photographed with long sleeves are drawn with short ones.
