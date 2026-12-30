@@ -16,6 +16,9 @@ export const LOG_ACTIONS = [
   "invite_create",
   "invite_revoke",
   "report_resolve",
+  "drawing_approved",
+  "drawing_changes",
+  "drawing_pending",
 ] as const;
 export type LogAction = (typeof LOG_ACTIONS)[number];
 
@@ -27,7 +30,7 @@ export type LogDetails = {
   /** The entry a merged one points to now. */
   into?: string;
   intoLabel?: string;
-  role?: "member" | "admin";
+  role?: "member" | "admin" | "superadmin";
   resolution?: "dismiss" | "done" | "hide" | "suspend" | "allow";
   /** What a resolved report was about. */
   about?: string;

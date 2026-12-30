@@ -20,6 +20,8 @@ The app shows one of the two. `DEFAULT_TECHNIQUE` in `settings.ts` says which, a
 | `bun run studio check [shirts]`   | Builds, and says which shirts no longer look as they did when they were kept                     |
 | `bun run studio keep [shirts]`    | Keeps how they look now in `baseline/`                                                           |
 | `bun run studio approve <shirts>` | Keeps them and marks them approved. Only after a person has looked at both pictures              |
+| `bun run studio push [shirts]`    | Takes the pictures and the photos of the real shirts to the admin of the web, to decide there    |
+| `bun run studio pull [shirts]`    | Writes in the specs what was decided there, and says what has to change                          |
 | `bun run studio uses <piece>`     | Which shirts have a piece                                                                        |
 | `bun run studio sheet [shirts]`   | One picture with all of them, `.out/sheet.webp`                                                  |
 | `bun run studio review [shirts]`  | A model compares each shirt with its picture in `.references/<id>.jpg` and lists the differences |
@@ -27,6 +29,21 @@ The app shows one of the two. `DEFAULT_TECHNIQUE` in `settings.ts` says which, a
 | `bun run studio trial [models]`   | Measures how many planted errors (`planted.ts`) the reviewer finds                               |
 
 The first time, `bunx playwright install chromium`: a browser draws the SVG.
+
+## Photos of the real shirts, and who approves
+
+Each shirt was made looking at photos of the real one. They belong to other people, so they are never in git nor public:
+they are in `.references/`, which git ignores, and in the private bucket. `references.json` says which ones each shirt
+has and the page they come from. `pull` brings back those missing on this computer.
+
+A superadmin compares and decides in `/admin/drawings`:
+
+1. `push` uploads what is new. A shirt whose pictures changed waits for a decision again.
+2. There, each shirt is approved or gets a comment with what has to change.
+3. `pull` marks the approved ones in their specs, keeps their baseline and prints the comments. Commit that.
+
+`bun run studio` talks to the dev database, and `bun run studio:production` to the real one, which is where people
+decide. A decision is about the exact pictures that were seen: if they changed since, `pull` leaves it out.
 
 ## How it gets better
 

@@ -42,6 +42,7 @@
     "not_found": "No ho hem trobat. Potser s'ha eliminat.",
     "duplicate": "Ja existeix.",
     "in_use": "No es pot eliminar perquè s'està fent servir.",
+    "outdated": "Hi ha una versió més nova. Torna a carregar la pàgina per veure-la.",
     "bad_code": "El codi no és correcte o ha caducat.",
     "too_many_attempts": "Massa intents. Espera una estona i torna-ho a provar.",
     "invite_invalid": "Aquesta invitació no val: potser ja s'ha fet servir o ha caducat.",

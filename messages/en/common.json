@@ -42,6 +42,7 @@
     "not_found": "We couldn't find it. It may have been deleted.",
     "duplicate": "It already exists.",
     "in_use": "It can't be deleted because it's in use.",
+    "outdated": "There is a newer version of this. Reload the page to see it.",
     "bad_code": "That code is wrong or has expired.",
     "too_many_attempts": "Too many attempts. Wait a while and try again.",
     "invite_invalid": "This invite doesn't work: it may be used up or expired.",

@@ -12,6 +12,8 @@ export type Viewer = {
   displayName: string;
   visibility: Visibility;
   isAdmin: boolean;
+  /** Also decides on the pictures of the catalogue. Always an admin too. */
+  isSuperadmin: boolean;
 };
 /** What is left to someone suspended: taking their data with them, or deleting it. */
 export type Account = Pick<Viewer, "id" | "username">;
@@ -48,7 +50,8 @@ export const getSession = cache(async (): Promise<Session> => {
       username: profile.username,
       displayName: profile.display_name,
       visibility: profile.visibility,
-      isAdmin: profile.role === "admin",
+      isAdmin: profile.role === "admin" || profile.role === "superadmin",
+      isSuperadmin: profile.role === "superadmin",
     },
   };
 });
@@ -84,4 +87,10 @@ export async function requireViewer(next = "/"): Promise<Viewer> {
 export async function requireAdmin(): Promise<Viewer> {
   const viewer = await getViewer();
   return viewer?.isAdmin === true ? viewer : notFound();
+}
+
+/** Other admins get a 404 as well. */
+export async function requireSuperadmin(): Promise<Viewer> {
+  const viewer = await getViewer();
+  return viewer?.isSuperadmin === true ? viewer : notFound();
 }

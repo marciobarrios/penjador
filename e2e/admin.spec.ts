@@ -392,6 +392,95 @@ test("private photos stay hidden from admins, and a report can hide a shirt", as
 });
 
 // One after the other: suspending an admin revokes every unused admin invite, also the one the other test makes.
+/** A generated shirt with no files behind it: what matters here is who sees it and what they decide. */
+async function addDrawing(): Promise<{ id: string; team: string }> {
+  const [id, team] = [`e2e-${unique()}`, `Drawn ${unique()}`];
+  await sql(
+    `insert into drawings (id, team, season, kind, version, notes, sources)
+     values ($1, $2, '1990', 'home', '0123456789abcdef', '{The collar is approximate}', '{https://example.com/shirt}')`,
+    [id, team],
+  );
+  return { id, team };
+}
+
+const drawingRow = async (id: string) => {
+  const [drawing] = await sql("select status, comment from drawings where id = $1", [id]);
+  return drawing;
+};
+
+test("only a superadmin sees and decides on the generated shirts", async ({ page, browser }) => {
+  const boss = await signInAsAdmin(page, "Superadmin Test");
+  await sql("update profiles set role = 'superadmin' where user_id = $1", [boss.id]);
+  const { id, team } = await addDrawing();
+
+  await page.goto("/admin");
+  await page
+    .getByRole("link", { name: /Generated shirts/ })
+    .first()
+    .click();
+  await page.getByRole("link", { name: new RegExp(team) }).click();
+  await expect(page.getByRole("heading", { level: 1, name: team })).toBeVisible();
+  await expect(page.getByText("The collar is approximate")).toBeVisible();
+
+  // Changes need words.
+  await page.getByRole("button", { name: "Ask for changes" }).click();
+  await expect(page.getByRole("button", { name: "Send" })).toBeDisabled();
+  await page.getByLabel("What has to change?").fill("The crest is too small");
+  await page.getByRole("button", { name: "Send" }).click();
+  await expect(page).not.toHaveURL(new RegExp(id));
+  expect(await drawingRow(id)).toEqual({ status: "changes", comment: "The crest is too small" });
+
+  await page.goto(`/admin/drawings/${id}`);
+  await expect(page.getByText("The crest is too small")).toBeVisible();
+  await page.getByRole("button", { name: "Undo the decision" }).click();
+  await expect(page.getByText("To review")).toBeVisible();
+  expect(await drawingRow(id)).toEqual({ status: "pending", comment: "" });
+  const approve = await actionOf(page, () => page.getByRole("button", { name: "Approve both" }).click());
+  await expect(page).not.toHaveURL(new RegExp(id));
+  expect(await drawingRow(id)).toEqual({ status: "approved", comment: "" });
+
+  // If the pictures changed since the page was opened, nothing is decided.
+  await sql("update drawings set status = 'pending', version = 'fedcba9876543210' where id = $1", [id]);
+  expect(await replay(page, approve)).toContain('"error":"outdated"');
+  expect((await drawingRow(id))?.status).toBe("pending");
+  await sql("update drawings set version = '0123456789abcdef' where id = $1", [id]);
+
+  // `bun run studio push` leaves real ones in the dev database, with their files.
+  const [real] = await sql<{ id: string; version: string; photo: string }>(
+    `select id, version, (photos->0->>'name') || '-card.webp' as photo from drawings
+     where id not like 'e2e-%' and jsonb_array_length(photos) > 0 limit 1`,
+  );
+  const files = real === undefined ? [] : [`${real.id}/${real.version}/photo.webp`, `${real.id}/real/${real.photo}`];
+  for (const file of files) {
+    expect((await page.request.get(`/api/drawings/${file}`)).status(), file).toBe(200);
+  }
+
+  const adminPage = await browser.newPage({ locale: "en-GB", extraHTTPHeaders: network() });
+  await signInAsAdmin(adminPage);
+  const memberPage = await browser.newPage({ locale: "en-GB", extraHTTPHeaders: network() });
+  await signInAsMember(memberPage);
+  const visitor = await browser.newPage({ locale: "en-GB", extraHTTPHeaders: network() });
+  for (const other of [adminPage, memberPage, visitor]) {
+    for (const path of ["/admin/drawings", `/admin/drawings/${id}`]) {
+      expect((await other.goto(path))?.status(), path).toBe(404);
+      await expect(other).not.toHaveTitle(/Generated/);
+    }
+    for (const file of files) {
+      expect((await other.request.get(`/api/drawings/${file}`)).status(), file).toBe(404);
+    }
+    expect(await replay(other, approve)).toContain(`"error":"${other === visitor ? "signed_out" : "forbidden"}"`);
+  }
+  expect((await drawingRow(id))?.status).toBe("pending");
+
+  // An admin does not hear of the page, and cannot touch who is above them.
+  await adminPage.goto("/admin");
+  await expect(adminPage.getByRole("link", { name: /Generated shirts/ })).toHaveCount(0);
+  await adminPage.goto(`/admin/people/${boss.id}`);
+  await expect(adminPage.getByRole("heading", { level: 1, name: "Superadmin Test" })).toBeVisible();
+  await expect(adminPage.getByRole("button", { name: /Suspend|admin/ })).toHaveCount(0);
+  await Promise.all([adminPage, memberPage, visitor].map((other) => other.close()));
+});
+
 test.describe("admin invites", () => {
   test.describe.configure({ mode: "serial" });
 

@@ -13,7 +13,7 @@ export type PersonSummary = {
   id: string;
   username: string;
   displayName: string;
-  role: "member" | "admin";
+  role: "member" | "admin" | "superadmin";
   isSuspended: boolean;
   shirts: number;
   createdAt: Date;
@@ -31,7 +31,7 @@ export async function listPeople(filters: { q: string; filter: PeopleFilter; pag
      where ($1 = '' or strpos(p.username, $1) > 0 or strpos(lower(p.display_name), $1) > 0
          or strpos(${plain("p.display_name")}, $2) > 0
          or exists (select 1 from neon_auth."user" u where u.id = p.user_id and lower(u.email) = $1))
-       and ($3 = 'all' or ($3 = 'admins' and p.role = 'admin') or ($3 = 'suspended' and p.suspended_at is not null))
+       and ($3 = 'all' or ($3 = 'admins' and p.role <> 'member') or ($3 = 'suspended' and p.suspended_at is not null))
      order by p.created_at desc, p.user_id`,
     [text, normalize(text) === "" ? text : normalize(text), filters.filter],
     filters.page,
@@ -79,12 +79,13 @@ export async function getPerson(id: string): Promise<PersonDetail | null> {
 
 /**
  * The person an admin is about to suspend or change the role of. Changes of this sort run one at a time, and whoever
- * makes one must still be an active admin then. Since they cannot choose themselves, one admin always remains.
+ * makes one must still be an active admin then. Since they cannot choose themselves, one admin always remains. A
+ * superadmin is made and unmade from the command line only: scripts/set-superadmin.ts.
  */
 async function lockOther({ db, admin }: Change, userId: string) {
   await db.query("select pg_advisory_xact_lock(hashtext('admins'))");
   const acting = await db.query(
-    "select 1 from profiles where user_id = $1 and role = 'admin' and suspended_at is null",
+    "select 1 from profiles where user_id = $1 and role <> 'member' and suspended_at is null",
     [admin.id],
   );
   if (acting.rowCount !== 1 || userId === admin.id) {
@@ -95,6 +96,9 @@ async function lockOther({ db, admin }: Change, userId: string) {
     [userId],
   );
   const [person] = rows;
+  if (person?.role === "superadmin") {
+    refuse("forbidden");
+  }
   return person ?? refuse("not_found");
 }
 

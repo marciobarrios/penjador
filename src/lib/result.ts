@@ -5,6 +5,7 @@ export const errorCodes = [
   "not_found",
   "duplicate",
   "in_use",
+  "outdated",
   "bad_code",
   "too_many_attempts",
   "invite_invalid",

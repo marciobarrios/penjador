@@ -26,6 +26,8 @@ function hrefOf(target: string): string | null {
       return `/admin/people/${id}`;
     case "invite":
       return "/admin/invites";
+    case "drawing":
+      return `/admin/drawings/${id}`;
     case "report":
       return "/admin/reports?status=resolved";
     default:

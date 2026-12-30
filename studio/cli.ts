@@ -7,6 +7,7 @@ import { REVIEW_MODEL, referenceFile, review } from "./review.ts";
 import { DEFAULT_TECHNIQUE } from "./settings.ts";
 import { piecesOf } from "./spec.ts";
 import { trial } from "./trial.ts";
+import { pull, pullPhotos, push } from "./web.ts";
 import { makeDrafts } from "./wikipedia/make.ts";
 
 const HELP = `bun run studio <command> [shirts, all if none is named]
@@ -15,6 +16,8 @@ const HELP = `bun run studio <command> [shirts, all if none is named]
   check            builds, and says which shirts no longer look as they did when they were kept
   keep             keeps how they look now, to compare with later
   approve          keeps them and marks them approved: only after a person has looked at both pictures
+  push             takes the pictures and the photos of the real shirts to the admin of the web, to decide there
+  pull             writes in the specs what was decided there, and says what has to change
   uses <piece>     which shirts have a piece of the library, such as crests/ajax-1990
   sheet            one picture with all of them, in studio/.out/sheet.webp
   review           asks a model to compare each shirt with its picture in studio/.references
@@ -129,6 +132,21 @@ switch (command) {
   }
   case "approve": {
     await approve(names.length === 0 ? [] : await which(names));
+    break;
+  }
+  case "push": {
+    const ids = await which(names);
+    await make(ids);
+    await push(ids, console.log);
+    break;
+  }
+  case "pull": {
+    const ids = await which(names);
+    await make(ids);
+    await pullPhotos(ids, console.log);
+    const approved = await pull(ids, console.log);
+    await keep(approved);
+    console.log(`${approved.length} newly approved`);
     break;
   }
   case "uses": {

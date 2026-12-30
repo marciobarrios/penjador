@@ -4,6 +4,7 @@
     "overview": "Overview",
     "reports": "Reports",
     "catalogue": "Shirts",
+    "drawings": "Generated shirts",
     "clubs": "Clubs",
     "people": "People",
     "invites": "Invites",
@@ -173,10 +174,12 @@
     "shirts": "Shirts",
     "joined": "Joined",
     "admin": "Admin",
+    "superadmin": "Superadmin",
     "suspended": "Suspended"
   },
   "person": {
     "admin": "Admin",
+    "superadmin": "Superadmin",
     "suspendedSince": "Suspended on {date}",
     "openProfile": "See profile",
     "yourself": "This is you. Another admin has to change your role or suspend you.",
@@ -381,11 +384,15 @@
       "user_role": "Role changed",
       "invite_create": "Invite created",
       "invite_revoke": "Invite revoked",
-      "report_resolve": "Report resolved"
+      "report_resolve": "Report resolved",
+      "drawing_approved": "Generated shirt approved",
+      "drawing_changes": "Changes asked for a generated shirt",
+      "drawing_pending": "Decision on a generated shirt undone"
     },
     "roles": {
       "member": "member",
-      "admin": "admin"
+      "admin": "admin",
+      "superadmin": "superadmin"
     },
     "resolutions": {
       "hide": "made private",
@@ -394,5 +401,48 @@
       "dismiss": "dismissed",
       "allow": "allowed again"
     }
+  },
+  "drawings": {
+    "title": "Generated shirts",
+    "description": "Compare each real shirt with its two generated versions and decide whether they are good. The photos of the real ones belong to other people: only superadmins see them.",
+    "progress": "{approved} of {total} approved",
+    "filter": "Show",
+    "all": "All",
+    "status": {
+      "pending": "To review",
+      "changes": "Changes asked for",
+      "approved": "Approved"
+    },
+    "emptyTitle": "Nothing here",
+    "emptyDescription": "The studio puts them here with “bun run studio push”.",
+    "nothingPending": "There is nothing left to review.",
+    "start": "Start reviewing",
+    "real": "Real shirt",
+    "photo": "Generated: photo",
+    "3d": "Generated: 3D",
+    "noPhoto": "There is no photo of the real shirt.",
+    "photoNumber": "Photo {number} of the real shirt",
+    "source": "Where the photo is from",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "zoomHint": "Click a picture to zoom in, and drag to move around.",
+    "previous": "Previous",
+    "next": "Next",
+    "backToList": "All of them",
+    "approve": "Approve both",
+    "approved": "Approved",
+    "askChanges": "Ask for changes",
+    "changesLabel": "What has to change?",
+    "changesPlaceholder": "The collar should be darker, the crest is too small…",
+    "send": "Send",
+    "sent": "Changes asked for",
+    "undo": "Undo the decision",
+    "undone": "It is waiting for review again",
+    "asked": "What you asked for",
+    "askedBefore": "What you asked for in the version before",
+    "decidedOn": "Decided on {date}",
+    "notes": "What is known to differ",
+    "noNotes": "No known differences.",
+    "sources": "Sources"
   }
 }

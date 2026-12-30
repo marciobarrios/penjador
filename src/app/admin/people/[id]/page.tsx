@@ -51,7 +51,7 @@ export default async function PersonPage({ params }: PageProps<"/admin/people/[i
         description={
           <span className="flex flex-wrap items-center gap-2">
             @{person.username}
-            {person.role === "admin" && <Badge variant="info">{t("admin")}</Badge>}
+            {person.role !== "member" && <Badge variant="info">{t(person.role)}</Badge>}
             {person.suspendedAt !== null && (
               <Badge variant="error">{t("suspendedSince", { date: date(person.suspendedAt) })}</Badge>
             )}
@@ -64,7 +64,7 @@ export default async function PersonPage({ params }: PageProps<"/admin/people/[i
             {t("openProfile")}
           </Button>
         )}
-        {person.id !== viewer.id && (
+        {person.id !== viewer.id && person.role !== "superadmin" && (
           <PersonActions
             id={person.id}
             isSuspended={person.isSuspended}

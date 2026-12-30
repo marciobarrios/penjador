@@ -20,7 +20,7 @@ Next.js 16 differs from what you may remember: read the page you need in `node_m
 
 ## Layout
 
-- `src/app/(app)`: pages with the app's header. Public unless they call `requireViewer`. `(auth)`: sign-in and invites. `admin`: `requireAdmin`.
+- `src/app/(app)`: pages with the app's header. Public unless they call `requireViewer`. `(auth)`: sign-in and invites. `admin`: `requireAdmin`, except `admin/drawings`: `requireSuperadmin`.
 - `src/server`: database, storage, AI and sessions. Every file starts with `import "server-only"`.
 - `src/actions`: server actions. Each one checks the viewer and parses its input with zod, and returns a `Result` (`src/lib/result.ts`). Call them with `useAction`.
 - `src/components/ui`: coss ui components on Base UI, as published. Do not edit them, except `spinner.tsx`, whose label is translated. `components/app` and `components/shirt` are ours.
@@ -32,6 +32,8 @@ Next.js 16 differs from what you may remember: read the page you need in `node_m
 ## Rules
 
 - **Privacy.** A private shirt, photo, list or profile looks to everyone else as if it did not exist: 404, never "forbidden", and it counts nowhere. Queries for shirts use `VISIBLE_SHIRT` from `src/server/shirts.ts`. What someone paid is only for them. What an admin hides (`hidden_at`) stays private until an admin allows it.
+- **Superadmin.** Above the admins. They decide on the pictures of the studio, and nobody can change their account from the web: `scripts/set-superadmin.ts` does. For an admin who is not one, `/admin/drawings` does not exist.
+- **Photos of real shirts in the studio** belong to other people. They stay in the private bucket and in `studio/.references/`, which git ignores, and only superadmins see them. Never commit or publish them.
 - **SQL.** Parameters always, never text put together with values. Several writes that belong together go in `transaction`.
 - **The catalogue.** A kit is `pending` until an admin approves it. People's shirts point to a kit; correcting one that others use is for admins. The person is told what the entry kept (`SavedKit`).
 - **AI is a suggestion.** Its answer is never saved without the person seeing it. Trust comes from the cross-check with the catalogue, not from the model.

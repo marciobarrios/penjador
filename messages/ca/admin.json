@@ -4,6 +4,7 @@
     "overview": "Resum",
     "reports": "Denúncies",
     "catalogue": "Samarretes",
+    "drawings": "Samarretes generades",
     "clubs": "Clubs",
     "people": "Persones",
     "invites": "Invitacions",
@@ -173,10 +174,12 @@
     "shirts": "Samarretes",
     "joined": "Alta",
     "admin": "Admin",
+    "superadmin": "Superadmin",
     "suspended": "Compte suspès"
   },
   "person": {
     "admin": "Admin",
+    "superadmin": "Superadmin",
     "suspendedSince": "Compte suspès el {date}",
     "openProfile": "Veure el perfil",
     "yourself": "Ets tu. El teu rol o una suspensió els ha de canviar un altre admin.",
@@ -381,11 +384,15 @@
       "user_role": "Rol canviat",
       "invite_create": "Invitació creada",
       "invite_revoke": "Invitació anul·lada",
-      "report_resolve": "Denúncia resolta"
+      "report_resolve": "Denúncia resolta",
+      "drawing_approved": "Samarreta generada aprovada",
+      "drawing_changes": "Canvis demanats en una samarreta generada",
+      "drawing_pending": "Decisió sobre una samarreta generada desfeta"
     },
     "roles": {
       "member": "membre",
-      "admin": "admin"
+      "admin": "admin",
+      "superadmin": "superadmin"
     },
     "resolutions": {
       "hide": "s'ha fet privat",
@@ -394,5 +401,48 @@
       "dismiss": "descartada",
       "allow": "permès de nou"
     }
+  },
+  "drawings": {
+    "title": "Samarretes generades",
+    "description": "Compara cada samarreta real amb les dues versions generades i decideix si valen. Les fotos de les reals són d'altres persones: només les veuen els superadmins.",
+    "progress": "{approved} de {total} aprovades",
+    "filter": "Mostra",
+    "all": "Totes",
+    "status": {
+      "pending": "Per revisar",
+      "changes": "Amb canvis demanats",
+      "approved": "Aprovada"
+    },
+    "emptyTitle": "Aquí no hi ha res",
+    "emptyDescription": "L'estudi les porta amb «bun run studio push».",
+    "nothingPending": "No queda res per revisar.",
+    "start": "Comença a revisar",
+    "real": "Samarreta real",
+    "photo": "Generada: foto",
+    "3d": "Generada: 3D",
+    "noPhoto": "No hi ha cap foto de la samarreta real.",
+    "photoNumber": "Foto {number} de la samarreta real",
+    "source": "D'on és la foto",
+    "zoomIn": "Amplia",
+    "zoomOut": "Redueix",
+    "zoomHint": "Fes clic en una imatge per ampliar-la i arrossega per moure't.",
+    "previous": "Anterior",
+    "next": "Següent",
+    "backToList": "Mostra-les totes",
+    "approve": "Aprova les dues",
+    "approved": "Aprovada",
+    "askChanges": "Demana canvis",
+    "changesLabel": "Què s'ha de canviar?",
+    "changesPlaceholder": "El coll hauria de ser més fosc, l'escut és massa petit…",
+    "send": "Envia",
+    "sent": "Canvis demanats",
+    "undo": "Desfés la decisió",
+    "undone": "Torna a estar per revisar",
+    "asked": "El que has demanat",
+    "askedBefore": "El que vas demanar a la versió anterior",
+    "decidedOn": "Decidit el {date}",
+    "notes": "Diferències conegudes",
+    "noNotes": "No hi ha diferències conegudes.",
+    "sources": "Fonts"
   }
 }

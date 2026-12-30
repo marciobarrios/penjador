@@ -4,6 +4,7 @@
     "overview": "Resumen",
     "reports": "Denuncias",
     "catalogue": "Camisetas",
+    "drawings": "Camisetas generadas",
     "clubs": "Clubes",
     "people": "Personas",
     "invites": "Invitaciones",
@@ -173,10 +174,12 @@
     "shirts": "Camisetas",
     "joined": "Alta",
     "admin": "Admin",
+    "superadmin": "Superadmin",
     "suspended": "Cuenta suspendida"
   },
   "person": {
     "admin": "Admin",
+    "superadmin": "Superadmin",
     "suspendedSince": "Cuenta suspendida el {date}",
     "openProfile": "Ver el perfil",
     "yourself": "Eres tú. Tu rol o una suspensión los tiene que cambiar otro admin.",
@@ -381,11 +384,15 @@
       "user_role": "Rol cambiado",
       "invite_create": "Invitación creada",
       "invite_revoke": "Invitación anulada",
-      "report_resolve": "Denuncia resuelta"
+      "report_resolve": "Denuncia resuelta",
+      "drawing_approved": "Camiseta generada aprobada",
+      "drawing_changes": "Cambios pedidos en una camiseta generada",
+      "drawing_pending": "Decisión sobre una camiseta generada deshecha"
     },
     "roles": {
       "member": "miembro",
-      "admin": "admin"
+      "admin": "admin",
+      "superadmin": "superadmin"
     },
     "resolutions": {
       "hide": "se ha hecho privado",
@@ -394,5 +401,48 @@
       "dismiss": "descartada",
       "allow": "permitido de nuevo"
     }
+  },
+  "drawings": {
+    "title": "Camisetas generadas",
+    "description": "Compara cada camiseta real con sus dos versiones generadas y decide si valen. Las fotos de las reales son de otras personas: solo las ven los superadmins.",
+    "progress": "{approved} de {total} aprobadas",
+    "filter": "Mostrar",
+    "all": "Todas",
+    "status": {
+      "pending": "Por revisar",
+      "changes": "Con cambios pedidos",
+      "approved": "Aprobada"
+    },
+    "emptyTitle": "Aquí no hay nada",
+    "emptyDescription": "El estudio las trae con «bun run studio push».",
+    "nothingPending": "No queda nada por revisar.",
+    "start": "Empezar a revisar",
+    "real": "Camiseta real",
+    "photo": "Generada: foto",
+    "3d": "Generada: 3D",
+    "noPhoto": "No hay ninguna foto de la camiseta real.",
+    "photoNumber": "Foto {number} de la camiseta real",
+    "source": "De dónde es la foto",
+    "zoomIn": "Ampliar",
+    "zoomOut": "Reducir",
+    "zoomHint": "Haz clic en una imagen para ampliarla y arrastra para moverte.",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "backToList": "Ver todas",
+    "approve": "Aprobar las dos",
+    "approved": "Aprobada",
+    "askChanges": "Pedir cambios",
+    "changesLabel": "¿Qué hay que cambiar?",
+    "changesPlaceholder": "El cuello tendría que ser más oscuro, el escudo es demasiado pequeño…",
+    "send": "Enviar",
+    "sent": "Cambios pedidos",
+    "undo": "Deshacer la decisión",
+    "undone": "Vuelve a estar por revisar",
+    "asked": "Lo que has pedido",
+    "askedBefore": "Lo que pediste en la versión anterior",
+    "decidedOn": "Decidido el {date}",
+    "notes": "Diferencias conocidas",
+    "noNotes": "No hay diferencias conocidas.",
+    "sources": "Fuentes"
   }
 }

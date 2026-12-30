@@ -20,7 +20,8 @@ next-intl, and Neon for Postgres, sign-in and photo storage. It runs on Vercel.
 
 ## Run it
 
-You need Bun 1.5 and a Neon branch with Auth and a private `photos` bucket.
+You need Bun 1.5 and a Neon branch with Auth and a private `photos` bucket. In the settings of Auth, sign-up and sign-in
+with email have to be on: without them Neon answers 404 to the requests for a sign-in code.
 
 ```sh
 bun install
