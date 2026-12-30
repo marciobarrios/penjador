@@ -5,6 +5,7 @@
   "kind": "home",
   "status": "draft",
   "cut": "polo",
+  "sleeveEnds": "open",
   "body": [
     {
       "type": "fill",
@@ -15,12 +16,35 @@
       "direction": "vertical",
       "color": "#171717",
       "bars": [
-        [133, 80],
-        [293, 80],
-        [453, 80],
-        [613, 80],
-        [773, 80]
+        [127, 66],
+        [259, 66],
+        [391, 66],
+        [523, 66],
+        [655, 66]
       ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/asics-1996-spirals",
+      "color": "#123a9c",
+      "opacity": 0.5
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/asics-1996-atalanta",
+      "color": "#a3abb5",
+      "opacity": 0.24
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#3f73e6",
+      "at": [13],
+      "width": 2.5
+    },
+    {
+      "type": "shape",
+      "color": "#171717",
+      "path": "M455 90H525V205H455Z"
     }
   ],
   "sleeves": [
@@ -31,52 +55,328 @@
     {
       "type": "shoulder-lines",
       "color": "#2150cf",
-      "at": [66],
-      "width": 42
+      "at": [0, 132],
+      "width": 66
     },
     {
-      "type": "shoulder-lines",
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/asics-1996-spirals",
+          "color": "#a3abb5",
+          "opacity": 0.15,
+          "moved": {
+            "from": [489, 400],
+            "to": [128, 166],
+            "rotate": 79.4
+          }
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/asics-1996-atalanta",
+          "color": "#6d9bf7",
+          "opacity": 0.4,
+          "moved": {
+            "from": [428, 400],
+            "to": [122, 112],
+            "rotate": 79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/asics-1996-spirals",
+          "color": "#a3abb5",
+          "opacity": 0.15,
+          "moved": {
+            "from": [489, 400],
+            "to": [847, 166],
+            "rotate": -79.4
+          }
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/asics-1996-atalanta",
+          "color": "#6d9bf7",
+          "opacity": 0.4,
+          "moved": {
+            "from": [428, 400],
+            "to": [853, 112],
+            "rotate": -79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#171717",
+      "at": [18],
+      "width": 38
+    },
+    {
+      "type": "cuff-lines",
       "color": "#2150cf",
-      "at": [150],
-      "width": 44
+      "at": [4],
+      "width": 13
     }
   ],
   "collar": {
     "color": "#171717",
     "trims": [
       {
-        "from": 0.8,
-        "to": 0.92,
+        "from": 0.58,
+        "to": 0.84,
         "color": "#2150cf"
       }
     ],
-    "placket": "#2150cf"
+    "stand": {
+      "color": "#171717"
+    },
+    "placket": "#171717"
   },
-  "inside": "#171717",
-  "cuffs": "#171717",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "patterns/asics-1996-spirals",
+            "x": 499,
+            "y": 480,
+            "width": 1650,
+            "color": "#3b3f47"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cdced2",
+            "path": "M420 140H580V161H420Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/asics-1996-label",
+            "x": 491,
+            "y": 154,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M462 262H531V284H462Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2150cf",
+            "path": "M464 284H528.500V318H464Z"
+          },
+          {
+            "type": "line",
+            "color": "#5a8bf0",
+            "width": 2.2,
+            "path": "M464 284.500H528.500"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2f63dc",
+            "width": 13,
+            "path": "M452 206L465 219L480 239L500 266L505 285L510 267L530 244L548 221L564 196"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2f63dc",
+            "width": 5.5,
+            "path": "M243 172L252 202L261 230L266 258L269 286L269 300L266 328L260 356L250 384L238 412L231 440"
+          },
+          {
+            "type": "line",
+            "color": "#2f63dc",
+            "width": 5.5,
+            "path": "M763 172L754 202L745 230L738 258L735 286L735 300L738 328L744 356L752 384L763 412L772 440"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "patterns/asics-1996-spirals",
+            "x": 503,
+            "y": 440,
+            "width": 1500,
+            "color": "#3b3f47"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cdced2",
+            "width": 14,
+            "path": "M422 98Q450 113 490 114.5Q535 114 568 96"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/asics-1996-label",
+            "x": 489,
+            "y": 115.5,
+            "width": 33
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M424 90H447V102L438 100L428 97L424 95.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#171717",
+            "width": 5,
+            "path": "M444 160L492 226"
+          },
+          {
+            "type": "line",
+            "color": "#171717",
+            "width": 5,
+            "path": "M554 158L541 184"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M517 212L525 210V218H517Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2f63dc",
+            "width": 11,
+            "path": "M436 120L461 160L481 189L501.500 215V240L503 215L521 193L531 172L541 153L551 130"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#5a8bf0",
+            "width": 2,
+            "path": "M473 236.500L534 235.500"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M418 74H428V90H418Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M558 68H569V86H558Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2f63dc",
+            "width": 5.5,
+            "path": "M246 118L245 146V160L243.500 174L246 202L244 244L241 286L237 314L231 356"
+          },
+          {
+            "type": "line",
+            "color": "#2f63dc",
+            "width": 5.5,
+            "path": "M746 118L750 146L752 174L756 216V244L760 272L768 314L776 356"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#24262b",
   "pieces": [
     {
       "piece": "makers/asics",
-      "x": 360,
-      "y": 232,
-      "width": 84,
+      "x": 361,
+      "y": 248,
+      "width": 86,
       "color": "#fbfbfb"
     },
     {
       "piece": "crests/atalanta-1993",
-      "x": 632,
-      "y": 232,
-      "width": 50
+      "x": 652,
+      "y": 243,
+      "width": 60
     },
     {
       "piece": "sponsors/somet",
-      "x": 493,
-      "y": 322,
-      "width": 310,
+      "x": 490,
+      "y": 356,
+      "width": 352,
       "color": "#fbfbfb"
     }
   ],
+  "sleevePieces": [
+    {
+      "piece": "crests/lega-calcio-1996",
+      "x": 152,
+      "y": 172,
+      "width": 78,
+      "rotate": 79.4
+    }
+  ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Atalanta_BC_season&oldid=1388476841"],
-  "differences": ["The cloth has a print that is not drawn."],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "differences": [],
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The two photos of the front have the print the other way round on the stripes. This one follows the photo with ATALANTA on the black ones."
+  ]
 }

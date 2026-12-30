@@ -14,8 +14,9 @@ const VISIBLE = 24;
 /** Share of the picture that may differ before it counts as a change. */
 const ALLOWED = 0.0005;
 
-const small = (id: string, technique: Technique): Sharp =>
-  sharp(picture(id, technique)).resize({ width: WIDTH }).flatten({ background: "#e9eef0" });
+const reduced = (from: string | Uint8Array): Sharp =>
+  sharp(from).resize({ width: WIDTH }).flatten({ background: "#e9eef0" });
+const small = (id: string, technique: Technique): Sharp => reduced(picture(id, technique));
 
 const file = (id: string, technique: Technique): string => path.join(BASELINE, pictureName(id, technique));
 
@@ -44,6 +45,12 @@ export function changedShare(before: Uint8Array, after: Uint8Array, channels = 3
     }
   }
   return changed / (before.length / channels);
+}
+
+/** Whether nobody would notice that one picture took the place of the other. */
+export async function lookTheSame(one: string | Uint8Array, other: string | Uint8Array): Promise<boolean> {
+  const [before, after] = await Promise.all([one, other].map(async (from) => reduced(from).raw().toBuffer()));
+  return before !== undefined && after !== undefined && changedShare(before, after) <= ALLOWED;
 }
 
 export type Comparison = { id: string; technique: Technique; result: "same" | "changed" | "new"; share: number };

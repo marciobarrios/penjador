@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { drawArtwork } from "../../studio/artwork.ts";
+import { drawArtwork, drawOnNeck } from "../../studio/artwork.ts";
 import { changedShare } from "../../studio/baseline.ts";
 import { compose } from "../../studio/compose.ts";
 import type { Pixels } from "../../studio/compose.ts";
@@ -69,6 +69,13 @@ describe("specs", () => {
     }
   });
 
+  test("a drawing on the neck is in thousandths of the width of the picture", () => {
+    const layers = [{ type: "line" as const, color: "#123456", width: 2, path: "M400 100L600 100" }];
+    const svg = drawOnNeck({ on: ["inside"], layers }, "polo", new Map(), { width: 2000, height: 1800 });
+    expect(svg).toContain('viewBox="0 0 1000 900" width="2000" height="1800"');
+    expect(svg).toContain('d="M400 100L600 100"');
+  });
+
   test("a line is drawn along its path, with its width and nothing inside", async () => {
     const spec = specSchema.parse({ ...first, body: [{ type: "line", color: "#123456", width: 4, path: "M0 0L9 9" }] });
     const { body } = drawArtwork(spec, await readLibrary([spec]));
@@ -123,6 +130,25 @@ describe("compose", () => {
     const out = compose(halves, artwork, template([PART.collar, PART.inside, PART.collar]), "photo");
     expect(Array.from(out.slice(0, 4))).toEqual([255, 255, 255, 255]);
     expect(Array.from(out.slice(8))).toEqual([255, 0, 0, 255]);
+  });
+
+  test("the back of a collar can differ from the front", () => {
+    // From top to bottom: the back of the collar, the inside of the shirt and the front of the collar.
+    const column = { ...template([PART.collar, PART.collar, PART.inside, PART.collar], 0.6), width: 1, height: 4 };
+    const stand = { color: "#ff0000", trims: [{ from: 0.5, to: 1, color: "#0000ff" }] };
+    const out = compose({ ...spec, collar: { ...spec.collar, stand } }, artwork, column, "photo");
+    expect(Array.from(out.slice(0, 8))).toEqual([0, 0, 255, 255, 255, 0, 0, 255]);
+    expect(Array.from(out.slice(12))).toEqual([255, 255, 0, 255]);
+  });
+
+  test("what goes on the neck only shows on the parts it is for", () => {
+    const parts = template([PART.body, PART.inside, PART.placket]);
+    const half = { data: Uint8Array.from([0, 0, 0, 0, 0, 255, 0, 255, 0, 255, 0, 255]), width: 3, height: 1 };
+    const neck = [{ on: ["inside", "body"] as const, pixels: half }];
+    const plainNeck = { ...spec, inside: "#ffffff", collar: { color: "#ffffff" } };
+    const out = compose(plainNeck, { ...artwork, neck }, parts, "photo");
+    // Nothing is drawn over the first pixel, and the third is of a part it is not for.
+    expect([...out]).toEqual([255, 0, 0, 255, 0, 255, 0, 255, 255, 255, 255, 255]);
   });
 
   test("a trim can have checks", () => {

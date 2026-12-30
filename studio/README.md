@@ -14,19 +14,20 @@ The app shows one of the two. `DEFAULT_TECHNIQUE` in `settings.ts` says which, a
 
 ## Commands
 
-| Command                           | What it does                                                                                     |
-| --------------------------------- | ------------------------------------------------------------------------------------------------ |
-| `bun run studio build [shirts]`   | Makes both pictures of the shirts whose spec, pieces or templates changed, in `.out/`            |
-| `bun run studio check [shirts]`   | Builds, and says which shirts no longer look as they did when they were kept                     |
-| `bun run studio keep [shirts]`    | Keeps how they look now in `baseline/`                                                           |
-| `bun run studio approve <shirts>` | Keeps them and marks them approved. Only after a person has looked at both pictures              |
-| `bun run studio push [shirts]`    | Takes the pictures and the photos of the real shirts to the admin of the web, to decide there    |
-| `bun run studio pull [shirts]`    | Writes in the specs what was decided there, and says what has to change                          |
-| `bun run studio uses <piece>`     | Which shirts have a piece                                                                        |
-| `bun run studio sheet [shirts]`   | One picture with all of them, `.out/sheet.webp`                                                  |
-| `bun run studio review [shirts]`  | A model compares each shirt with its picture in `.references/<id>.jpg` and lists the differences |
-| `bun run studio draft <number>`   | Writes drafts from Wikipedia: one season of each of the best known clubs. See below              |
-| `bun run studio trial [models]`   | Measures how many planted errors (`planted.ts`) the reviewer finds                               |
+| Command                           | What it does                                                                                  |
+| --------------------------------- | --------------------------------------------------------------------------------------------- |
+| `bun run studio build [shirts]`   | Makes both pictures of the shirts whose spec, pieces or templates changed, in `.out/`         |
+| `bun run studio check [shirts]`   | Builds, and says which shirts no longer look as they did when they were kept                  |
+| `bun run studio keep [shirts]`    | Keeps how they look now in `baseline/`                                                        |
+| `bun run studio approve <shirts>` | Keeps them and marks them approved. Only after a person has looked at both pictures           |
+| `bun run studio push [shirts]`    | Takes the pictures and the photos of the real shirts to the admin of the web, to decide there |
+| `bun run studio pull [shirts]`    | Writes in the specs what was decided there, and says what has to change                       |
+| `bun run studio uses <piece>`     | Which shirts have a piece                                                                     |
+| `bun run studio sheet [shirts]`   | One picture with all of them, `.out/sheet.webp`                                               |
+| `bun run studio differences`      | Which shirts still have something known to be wrong, and what                                 |
+| `bun run studio review [shirts]`  | A model compares each shirt with its photos in `.references/` and lists the differences       |
+| `bun run studio draft <number>`   | Writes drafts from Wikipedia: one season of each of the best known clubs. See below           |
+| `bun run studio trial [models]`   | Measures how many planted errors (`planted.ts`) the reviewer finds                            |
 
 The first time, `bunx playwright install chromium`: a browser draws the SVG.
 
@@ -43,7 +44,32 @@ A superadmin compares and decides in `/admin/drawings`:
 3. `pull` marks the approved ones in their specs, keeps their baseline and prints the comments. Commit that.
 
 `bun run studio` talks to the dev database, and `bun run studio:production` to the real one, which is where people
-decide. A decision is about the exact pictures that were seen: if they changed since, `pull` leaves it out.
+decide. A decision is about the pictures that were seen: if they look different since, `pull` leaves it out and
+`push` asks for it again. A change that nobody would see keeps it.
+
+## The review loop
+
+No shirt goes to a person with something known to be wrong. For each one:
+
+1. **Compare with every photo**, not only the main one: `references.json` has all those of its page, and the small ones
+   often show the collar, the crest or the end of a sleeve better.
+2. **Write what is wrong** in `differences`, one line each, and what the person said when they rejected it.
+3. **Correct it**, `build`, and look at both pictures enlarged: neck, crest, sponsor, sleeves.
+4. **Someone who did not draw it reviews it**: another agent or person, who gets the photos and the two pictures but not
+   the list of what was corrected. What they find goes to `differences`, and back to 3.
+5. It ends when a review finds nothing that can be corrected and `differences` is empty. Then `push`.
+
+`push` does not take new pictures of a shirt with `differences`. What no photo shows, or what a template cannot do, is
+not a difference to correct: it goes to `notes`, with the reason, and the person who approves reads it.
+
+## Necks and ends of sleeves
+
+- `sleeveEnds: "open"` is for sleeves that end in a flat hem. Without it the photo picture has ribbed cuffs.
+- The trims of a folded collar follow its long outer edge, as they are knitted. `collar.stand` is the back of the
+  collar, seen through the neck, when it is not like the front.
+- `collar.buttoned` takes the folds of the open neck away from a polo, so that `neck` can draw it closed.
+- `neck` draws over the finished pictures what is on no cloth of the artwork: tapes and words inside, buttons, studs,
+  the edge of the opening. Its units are thousandths of the width of the picture, and each picture needs its own.
 
 ## How it gets better
 
@@ -51,7 +77,8 @@ No model is trained. What is learnt stays in files, and nothing changes without 
 
 - **Pieces.** Correct a crest once in `library/`, and `build` makes again every shirt that has it, and only those.
 - **Baseline.** `check` then shows what else changed, so that improving one shirt does not spoil another.
-- **Specs.** Each one says where its details come from (`sources`) and what is still approximate (`notes`).
+- **Specs.** Each one says where its details come from (`sources`) what is known to be wrong (`differences`)
+  and what is worth knowing (`notes`).
 
 ## How far to trust the reviewer
 
@@ -95,7 +122,7 @@ that nobody has put next to one. 33 of the 50 were:
 
 All 50 were then corrected by hand with a photo of each. Their notes say so, and `draft --force` leaves them alone.
 
-- What is still different is in the notes of each spec: mostly prints that are simplified or not drawn.
+- What is still different is in the `differences` of each spec: mostly prints that are simplified or not drawn.
 - Badges of leagues and cups on the sleeves are left out.
 - Three photos are weaker than the rest: Palmeiras 1996 is 250 pixels wide, and those of Watford 1992 and Manchester
   United 1995 are from the season before.

@@ -5,10 +5,11 @@
   "kind": "home",
   "status": "draft",
   "cut": "crew",
+  "sleeveEnds": "open",
   "body": [
     {
       "type": "fill",
-      "color": "#d21f2b"
+      "color": "#d4141f"
     },
     {
       "type": "bars",
@@ -33,7 +34,7 @@
       "layers": [
         {
           "type": "fill",
-          "color": "#d21f2b"
+          "color": "#d4141f"
         }
       ]
     }
@@ -56,63 +57,248 @@
       "layers": [
         {
           "type": "fill",
-          "color": "#d21f2b"
+          "color": "#d4141f"
         }
       ]
+    },
+    {
+      "type": "line",
+      "color": "#c8202f",
+      "width": 1.3,
+      "path": "M205.0 297.4L202.5 300.8L200.0 297.8L197.5 301.3L195.0 298.3L192.5 301.7L190.0 298.7L187.5 302.2L185.0 299.2L182.5 302.6L180.0 299.6L177.5 303.0L175.0 300.1L172.5 303.5L170.0 300.5L167.5 303.9L165.0 301.0L162.5 304.4L160.0 301.4"
+    },
+    {
+      "type": "line",
+      "color": "#fbfbfb",
+      "width": 1.3,
+      "path": "M770.0 297.4L772.5 300.8L775.0 297.8L777.5 301.3L780.0 298.3L782.5 301.7L785.0 298.7L787.5 302.2L790.0 299.2L792.5 302.6L795.0 299.6L797.5 303.0L800.0 300.1L802.5 303.5L805.0 300.5L807.5 303.9L810.0 301.0L812.5 304.4L815.0 301.4"
     }
   ],
   "collar": {
-    "color": "#fbfbfb"
+    "color": "#f4f4f4",
+    "otherHalf": "#cb1823"
   },
-  "inside": "#171717",
+  "inside": "#f3efef",
   "pieces": [
     {
       "piece": "crests/feyenoord-1908",
-      "x": 366,
-      "y": 232,
-      "width": 52
+      "x": 340,
+      "y": 245,
+      "width": 84,
+      "rotate": -2
     },
     {
       "piece": "crests/feyenoord-1997",
-      "x": 626,
-      "y": 232,
-      "width": 60
+      "x": 640,
+      "y": 247,
+      "width": 84
     },
     {
       "piece": "sponsors/stad-rotterdam",
-      "x": 493,
-      "y": 345,
-      "width": 400,
+      "x": 490,
+      "y": 424,
+      "width": 440,
       "color": "#171717",
       "outline": {
         "color": "#fbfbfb",
-        "width": 3
+        "width": 4.5
       }
     }
   ],
   "sleevePieces": [
     {
       "piece": "makers/kappa-1984",
-      "x": 138.6,
-      "y": 183.2,
-      "width": 50,
+      "x": 141,
+      "y": 140,
+      "width": 70,
       "rotate": 79.4,
-      "color": "#d21f2b"
+      "color": "#d4141f",
+      "outline": {
+        "color": "#171717",
+        "width": 2.6
+      }
     },
     {
       "piece": "makers/kappa-1984",
-      "x": 836.4,
-      "y": 183.2,
-      "width": 50,
+      "x": 834,
+      "y": 140,
+      "width": 70,
       "rotate": -79.4,
       "color": "#fbfbfb",
       "outline": {
         "color": "#171717",
-        "width": 2
+        "width": 2.6
       }
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Feyenoord_season&oldid=1388451166"],
-  "differences": ["Half of the collar is red in the photo, and here all of it is white."],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "differences": [],
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "In the photo picture the light strip inside the neck shows the edge of a label. It is a shadow of the shirt that was photographed for the template, and it cannot be taken away in the spec.",
+    "The Kappa figures have their heads towards the shoulder, as on the shirt. They look turned because the sleeves of the pictures are spread and those of the photo hang down."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#efc9cb",
+            "path": "M429 157L436.5 178L447 190L453 203L458 222L462 246L500 246L500 154L430 154Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3efef",
+            "path": "M539 246L543 222L548 203L554 189L563.5 176L571 157L570 154L500 154L500 246Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M453 203L458 222L462 246L539 246L543 222L548 203L550.2 198L550 198L500 201L450.7 198Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#171717",
+            "width": 17,
+            "path": "M415 156.5L440 159.5L470 161.5L500 162L530 161.5L560 159.5L585 156.5"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-tape-2002",
+            "x": 432,
+            "y": 161,
+            "width": 30
+          },
+          {
+            "piece": "makers/kappa-tape-2002",
+            "x": 474,
+            "y": 163.7,
+            "width": 30
+          },
+          {
+            "piece": "makers/kappa-tape-2002",
+            "x": 523,
+            "y": 163.7,
+            "width": 30
+          },
+          {
+            "piece": "makers/kappa-tape-2002",
+            "x": 565,
+            "y": 161,
+            "width": 30
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f1a9ab",
+            "width": 0.7,
+            "path": "M404 185.2L410 196.9L416 206.2L422 214L428 220.3L434 225.2L440 230.1L446 233.5L452 236.4L458 239.4L464 241.8L470 243.8L476 245.2L482 246.2L488 246.7L494 247.7L500 247.7"
+          },
+          {
+            "type": "line",
+            "color": "#e6b9bb",
+            "width": 0.7,
+            "path": "M500 247.7L506 247.2L512 246.2L518 245.7L524 244.3L530 242.3L536 240.4L542 237.9L548 235L554 231.6L560 227.7L566 222.3L572 216.9L578 210.6L584 201.8L590 192.5L596 179.3"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M400 85L419 85L419 109L413 115.5L400 117Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d4141f",
+            "path": "M581 78L593 78L593 101.5L586 103.5L581 103Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#efc9cb",
+            "path": "M462 129L468 140L472 168L500 168L500 116.4L453 120Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3efef",
+            "path": "M533 168L536.5 142L541 127L546.5 119L551 112.5L500 116.4L500 168Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M468 140L472 168L533 168L536.5 142L537.7 137.9L500 141L467.4 138.8Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#171717",
+            "width": 8.4,
+            "path": "M445 124L480 123.5L504 122.5L535 119L560 115"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-tape-2002",
+            "x": 462,
+            "y": 124.3,
+            "width": 21
+          },
+          {
+            "piece": "makers/kappa-tape-2002",
+            "x": 496,
+            "y": 123.2,
+            "width": 21
+          },
+          {
+            "piece": "makers/kappa-tape-2002",
+            "x": 530,
+            "y": 120,
+            "width": 21
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f1a9ab",
+            "width": 0.7,
+            "path": "M424 126L430 131.3L436 136.7L442 142L448 147.3L454 151.3L460 156.7L466 159.3L472 161.3L478 163.3L484 164.7L490 166L496 166.7"
+          },
+          {
+            "type": "line",
+            "color": "#e6b9bb",
+            "width": 0.7,
+            "path": "M502 166.7L508 166L514 164.7L520 163.3L526 161.3L532 158.7L538 156L544 152L550 147.3L556 142L562 135.3L568 128L574 119.3"
+          }
+        ]
+      }
+    ]
+  }
 }

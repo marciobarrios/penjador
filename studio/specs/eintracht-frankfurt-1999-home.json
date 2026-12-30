@@ -3,8 +3,9 @@
   "team": "Eintracht Frankfurt",
   "season": "1999-00",
   "kind": "home",
-  "status": "approved",
-  "cut": "laces",
+  "status": "draft",
+  "cut": "polo",
+  "sleeveEnds": "open",
   "body": [
     {
       "type": "fill",
@@ -15,8 +16,8 @@
       "direction": "vertical",
       "color": "#171717",
       "bars": [
-        [322, 112],
-        [552, 112]
+        [311, 117],
+        [547, 117]
       ]
     }
   ],
@@ -28,46 +29,262 @@
     {
       "type": "shoulder-lines",
       "color": "#171717",
-      "at": [22],
-      "width": 52
+      "at": [14],
+      "width": 104
     },
     {
       "type": "shoulder-lines",
       "color": "#171717",
-      "at": [160],
-      "width": 62
+      "at": [222],
+      "width": 146
     }
   ],
   "collar": {
     "color": "#171717",
-    "laces": "#171717"
+    "placket": "#d51f26",
+    "stand": {
+      "color": "#171717"
+    }
   },
-  "inside": "#fbfbfb",
-  "cuffs": "#171717",
+  "inside": "#f4eeee",
   "pieces": [
     {
       "piece": "makers/puma-1998",
-      "x": 350,
-      "y": 238,
-      "width": 72,
+      "x": 366,
+      "y": 240,
+      "width": 68,
       "color": "#fbfbfb"
     },
     {
-      "piece": "crests/eintracht-frankfurt-1998",
-      "x": 632,
-      "y": 232,
-      "width": 70
+      "piece": "crests/eintracht-frankfurt-1999",
+      "x": 603,
+      "y": 234,
+      "width": 76
     },
     {
-      "piece": "sponsors/viag-interkom",
-      "x": 500,
-      "y": 382,
-      "width": 300
+      "piece": "sponsors/viag-interkom-1999",
+      "x": 486,
+      "y": 362,
+      "width": 296
     }
   ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1999%E2%80%932000_Eintracht_Frankfurt_season&oldid=1388315882"
   ],
-  "differences": ["The laces are bigger than in the photo, so the sponsor is lower."],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "differences": [],
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "In the photo there is something faint under the sponsor's first letters that cannot be read. It may be a fold, so it is not drawn. The words of the white label in the neck cannot be read either.",
+    "The lace is drawn as the short black marks that the photo shows on both sides of the slit. The photo is too small to see whether it also crosses in front of the black cloth."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M600 140L600 300L551.5 300L551.5 140Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#efd9dc",
+            "path": "M425 146L580 146L580 215L425 215Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d51f26",
+            "path": "M428 148L470 148L452 160L436 172L430 165Z"
+          },
+          {
+            "type": "line",
+            "color": "#d51f26",
+            "width": 5,
+            "path": "M425 151L445 149L500 148.5L557 149L578 152"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d51f26",
+            "path": "M430 199L452 197L470 195L488 206L512 206L530 194L552 192L575 192L575 280L430 280Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M551.5 192L600 192L600 260L551.5 260Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M483 196L488.3 203.7L491.6 212.5L492.9 245.5L494.8 278.5L498 306L502.8 278.5L506.4 245.5L509.6 212.5L513.3 203.7L519 196Z"
+          },
+          {
+            "type": "line",
+            "color": "#171717",
+            "width": 5,
+            "path": "M487.5 215.2L478.7 212M513.6 215.2L522.4 212M487.6 242.7L478.8 239.5M511.9 242.7L520.7 239.5M487.7 270.2L478.9 267M510.3 270.2L519.1 267M487.9 296.6L479.1 293.4M508.8 296.6L517.5 293.4"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eef0ee",
+            "path": "M482 140L511 138L513 163L484 165Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d51f26",
+            "path": "M1000 330L1000 1000L0 1000L0 330Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M437 330L437 1000L320 1000L320 330Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M673 330L673 1000L556 1000L556 330Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M600 100L600 200L553.5 200L553.5 100Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#efd9dc",
+            "path": "M425 92L570 92L570 160L425 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d51f26",
+            "path": "M427 95L462 106L449 113L438 118L430 108Z"
+          },
+          {
+            "type": "line",
+            "color": "#d51f26",
+            "width": 4,
+            "path": "M425 97L442 101.5L460 107.5L490 110.5L520 108.5L545 103L563 96"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d51f26",
+            "path": "M424 97L425 150L440 240L514.8 241.5L497.2 217.2L467.9 176.8L444.4 141.3L432.1 120.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d51f26",
+            "path": "M565.9 95.2L561.5 113L556 131.9L532.6 177.3L529.2 186.2L521.3 199L505 217.6L485.1 240.1L560 240L575 150Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d51f26",
+            "path": "M425 148L452 146L470 144L487 154L513 154L528 143L545 141L570 141L570 225L425 225Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M485.2 144L489.9 151.8L492.9 160.8L494.6 194.4L496.7 228L500 256L503.8 228L506.5 194.4L508.8 160.8L511.9 151.8L516.8 144Z"
+          },
+          {
+            "type": "line",
+            "color": "#171717",
+            "width": 5,
+            "path": "M489.8 163.5L481 160.3M511.9 163.5L520.7 160.3M490.4 191.5L481.6 188.3M510.8 191.5L519.6 188.3M491 219.5L482.2 216.3M509.6 219.5L518.4 216.3M491.7 246.4L482.9 243.2M508.6 246.4L517.4 243.2"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eef0ee",
+            "path": "M478 97L505 96L506 120L480 121Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M434 99.2L436 100.1L438 100.9L440 101.8L442 102.5L444 103.2L446 103.8L448 104.4L450 105L452 105.4L452 89.8L450 89.4L448 89L446 88.5L444 88L442 87.5L440 86.9L438 86.3L436 85.6L434 85L432 84.3L430 83.7L428 83L426 82.4L424.7 82L425.5 84.6L426.5 87.8L427.5 90.9L428.5 94L429.5 97L429.6 97.3L430 97.5L432 98.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d51f26",
+            "path": "M1000 270L1000 1000L0 1000L0 270Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M440 270L440 1000L323 1000L323 270Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M676 270L676 1000L559 1000L559 270Z"
+          }
+        ]
+      }
+    ]
+  }
 }

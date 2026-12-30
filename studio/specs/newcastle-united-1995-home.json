@@ -3,7 +3,7 @@
   "team": "Newcastle United",
   "season": "1995-97",
   "kind": "home",
-  "status": "approved",
+  "status": "draft",
   "cut": "grandad",
   "body": [
     {
@@ -11,20 +11,17 @@
       "color": "#fbfbfa"
     },
     {
-      "type": "bars",
-      "direction": "vertical",
-      "color": "#17171a",
-      "bars": [
-        [119, 106],
-        [331, 106],
-        [543, 106],
-        [755, 106]
-      ]
+      "type": "pattern",
+      "piece": "patterns/newcastle-united-1995-stripes"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/newcastle-united-1995-hem"
     },
     {
       "type": "shape",
       "color": "#17171a",
-      "path": "M258 228H348V258H258Z"
+      "path": "M286 212H374V236H286Z"
     }
   ],
   "sleeves": [
@@ -33,47 +30,252 @@
       "color": "#fbfbfa"
     },
     {
-      "type": "shoulder-lines",
-      "color": "#17171a",
-      "at": [142],
-      "width": 104
+      "type": "pattern",
+      "piece": "patterns/newcastle-united-1995-sleeves"
     },
     {
       "type": "shoulder-lines",
-      "color": "#1c2660",
-      "at": [9, 24, 39],
-      "width": 8.5
+      "color": "#3350c0",
+      "at": [8, 24, 40],
+      "width": 9.6
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#15162a",
+      "at": [8, 24, 40],
+      "width": 7.6
     }
   ],
   "collar": {
-    "color": "#fbfbf9"
+    "color": "#fbfbf9",
+    "placket": "#fbfbf9",
+    "stand": {
+      "color": "#fbfbf9"
+    }
   },
   "inside": "#f3f3f0",
   "pieces": [
     {
       "piece": "makers/adidas-word",
-      "x": 303,
-      "y": 243,
-      "width": 76,
-      "color": "#fdfdfd"
+      "x": 329,
+      "y": 223.5,
+      "width": 77,
+      "color": "#fdfdfd",
+      "outline": {
+        "color": "#fdfdfd",
+        "width": 0.7
+      }
+    },
+    {
+      "piece": "makers/registered-mark",
+      "x": 370.5,
+      "y": 215.5,
+      "width": 4,
+      "color": "#c9c9cc"
     },
     {
       "piece": "sponsors/newcastle-brown-ale",
-      "x": 490.0,
-      "y": 430.0,
-      "width": 177.0
+      "x": 490,
+      "y": 402,
+      "width": 155
     },
     {
       "piece": "crests/newcastle-united-1995",
-      "x": 676.0,
-      "y": 247.9,
-      "width": 92.2
+      "x": 651,
+      "y": 212,
+      "width": 80
+    },
+    {
+      "piece": "crests/newcastle-united-1995-label",
+      "x": 288,
+      "y": 668,
+      "width": 76
+    },
+    {
+      "piece": "makers/adidas-side-bars-1995",
+      "x": 762,
+      "y": 676,
+      "width": 10
     }
   ],
   "sources": [
+    "https://www.oldfootballshirts.com/en/teams/n/newcastle/old-newcastle-football-shirt-s14760.html",
     "https://shop.newcastleunited.com/products/newcastle-united-adidas-retro-95-97-home-shirt",
     "https://www.newcastleunited.com/en/news/newcastle-united-and-adidas-relaunch-iconic-1995-97-home-shirt"
   ],
-  "differences": ["The crest is a simplified drawing."],
-  "notes": ["Drawn from the club's reissue."]
+  "differences": [],
+  "notes": [
+    "Drawn from photos of the shirt of 1995. The first picture is of the club's reissue, whose stripes and star have other proportions and blues.",
+    "The stripes have the same width in all sizes, so larger shirts show a white stripe more at the sides. A medium one is drawn, with seven stripes at the front.",
+    "The template of this neck has gathered sleeves in the photo picture; on the shirt they end in a plain hem.",
+    "The small flags of the washing label inside the neck cannot be read one by one in any photo.",
+    "League badges, name and number are left out."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17171a",
+            "path": "M400 134L430 135.5L459 141.5V260H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17171a",
+            "path": "M538 141.5L568 133H620V260H538Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1995-label",
+            "x": 509,
+            "y": 163.5,
+            "width": 28,
+            "height": 42
+          },
+          {
+            "piece": "makers/adidas-word",
+            "x": 509,
+            "y": 151,
+            "width": 20,
+            "color": "#17171a"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "collar", "body", "inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d3d1cc",
+            "path": "M493.3 198.2A6.8 6.8 0 1 0 506.9 198.2A6.8 6.8 0 1 0 493.3 198.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a9a7a2",
+            "path": "M491.7 196A6.8 6.8 0 1 0 505.3 196A6.8 6.8 0 1 0 491.7 196Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfaf6",
+            "path": "M492.5 196A6.0 6.0 0 1 0 504.5 196A6.0 6.0 0 1 0 492.5 196Z"
+          },
+          {
+            "type": "line",
+            "color": "#dddad3",
+            "width": 0.9,
+            "path": "M494.7 196A3.8 3.8 0 1 0 502.3 196A3.8 3.8 0 1 0 494.7 196Z"
+          },
+          {
+            "type": "shape",
+            "color": "#77746e",
+            "path": "M495.8 193.3h1.6v1.6h-1.6zM495.8 197.1h1.6v1.6h-1.6zM499.6 193.3h1.6v1.6h-1.6zM499.6 197.1h1.6v1.6h-1.6z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d3d1cc",
+            "path": "M493.7 253.2A7.4 7.4 0 1 0 508.5 253.2A7.4 7.4 0 1 0 493.7 253.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a9a7a2",
+            "path": "M492.1 251A7.4 7.4 0 1 0 506.9 251A7.4 7.4 0 1 0 492.1 251Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfaf6",
+            "path": "M492.9 251A6.6000000000000005 6.6000000000000005 0 1 0 506.1 251A6.6000000000000005 6.6000000000000005 0 1 0 492.9 251Z"
+          },
+          {
+            "type": "line",
+            "color": "#dddad3",
+            "width": 0.9,
+            "path": "M495.1 251A4.4 4.4 0 1 0 503.9 251A4.4 4.4 0 1 0 495.1 251Z"
+          },
+          {
+            "type": "shape",
+            "color": "#77746e",
+            "path": "M496.8 248.3h1.6v1.6h-1.6zM496.8 252.1h1.6v1.6h-1.6zM500.6 248.3h1.6v1.6h-1.6zM500.6 252.1h1.6v1.6h-1.6z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17171a",
+            "path": "M400 100H462V260H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17171a",
+            "path": "M538 100H620V260H538Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1995-label",
+            "x": 508,
+            "y": 141,
+            "width": 28,
+            "height": 42
+          },
+          {
+            "piece": "makers/adidas-word",
+            "x": 508,
+            "y": 128.5,
+            "width": 20,
+            "color": "#17171a"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d3d1cc",
+            "path": "M496.4 152.2A6.2 6.2 0 1 0 508.8 152.2A6.2 6.2 0 1 0 496.4 152.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a9a7a2",
+            "path": "M494.8 150A6.2 6.2 0 1 0 507.2 150A6.2 6.2 0 1 0 494.8 150Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfaf6",
+            "path": "M495.6 150A5.4 5.4 0 1 0 506.4 150A5.4 5.4 0 1 0 495.6 150Z"
+          },
+          {
+            "type": "line",
+            "color": "#dddad3",
+            "width": 0.9,
+            "path": "M497.8 150A3.2 3.2 0 1 0 504.2 150A3.2 3.2 0 1 0 497.8 150Z"
+          },
+          {
+            "type": "shape",
+            "color": "#77746e",
+            "path": "M498.3 147.3h1.6v1.6h-1.6zM498.3 151.1h1.6v1.6h-1.6zM502.1 147.3h1.6v1.6h-1.6zM502.1 151.1h1.6v1.6h-1.6z"
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -3,12 +3,18 @@
   "team": "West Germany",
   "season": "1990",
   "kind": "home",
-  "status": "approved",
+  "status": "draft",
   "cut": "crew",
   "body": [
     {
       "type": "fill",
       "color": "#fbfbf9"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1a1a1c",
+      "at": [11, 26.5, 42],
+      "width": 8.5
     },
     {
       "type": "pattern",
@@ -23,14 +29,14 @@
     {
       "type": "group",
       "clip": {
-        "x": 170,
-        "width": 635
+        "x": 190,
+        "width": 595
       },
       "layers": [
         {
           "type": "shoulder-lines",
-          "color": "#141414",
-          "at": [32, 48.5, 65],
+          "color": "#1a1a1c",
+          "at": [11, 26.5, 42],
           "width": 8.5
         }
       ]
@@ -41,18 +47,18 @@
       "layers": [
         {
           "type": "shape",
-          "color": "#141414",
-          "path": "M190 50L212 96L300 206L300 286L212 176L162 52Z"
+          "color": "#1a1a1c",
+          "path": "M190 31L212 88L300 200.6L300 255.6L212 143L148 36Z"
         },
         {
           "type": "shape",
-          "color": "#d8202a",
-          "path": "M162 52L212 176L300 286L300 349L212 239L129 63Z"
+          "color": "#cf1f2b",
+          "path": "M148 36L212 143L300 255.6L300 315.6L212 203L121 42Z"
         },
         {
           "type": "shape",
-          "color": "#f6b51e",
-          "path": "M129 63L212 239L300 349L300 416L212 306L98 70Z"
+          "color": "#f2ad1f",
+          "path": "M121 42L212 203L300 315.6L300 371.6L212 259L90 47Z"
         }
       ]
     },
@@ -63,18 +69,18 @@
       "layers": [
         {
           "type": "shape",
-          "color": "#141414",
-          "path": "M190 50L212 96L300 206L300 286L212 176L162 52Z"
+          "color": "#1a1a1c",
+          "path": "M190 31L212 93L300 163.4L300 206.9L212 136.5L144 36Z"
         },
         {
           "type": "shape",
-          "color": "#d8202a",
-          "path": "M162 52L212 176L300 286L300 349L212 239L129 63Z"
+          "color": "#cf1f2b",
+          "path": "M144 36L212 136.5L300 206.9L300 253.4L212 183L114 42Z"
         },
         {
           "type": "shape",
-          "color": "#f6b51e",
-          "path": "M129 63L212 239L300 349L300 416L212 306L98 70Z"
+          "color": "#f2ad1f",
+          "path": "M114 42L212 183L300 253.4L300 298.9L212 228.5L84 47Z"
         }
       ]
     }
@@ -83,26 +89,125 @@
     "color": "#fbfbf9"
   },
   "inside": "#f3f3f0",
-  "cuffs": "#fbfbf9",
   "pieces": [
     {
-      "piece": "makers/adidas-trefoil-word",
-      "x": 366,
-      "y": 249,
-      "width": 50,
-      "color": "#141414"
+      "piece": "makers/adidas-trefoil-word-1987",
+      "x": 383,
+      "y": 246,
+      "width": 40,
+      "color": "#17171a"
     },
     {
       "piece": "crests/germany-dfb-1990",
-      "x": 609.0,
-      "y": 188.0,
-      "width": 91.0
+      "x": 563,
+      "y": 197,
+      "width": 75,
+      "height": 71
     }
   ],
   "sources": [
     "https://www.football365.com/news/world-cup-design-classics-germanys-1990-shirt",
-    "https://footballshirtcollective.com/blogs/things-we-like/why-we-love-the-1988-91-west-germany-shirt"
+    "https://footballshirtcollective.com/blogs/things-we-like/why-we-love-the-1988-91-west-germany-shirt",
+    "https://www.oldfootballshirts.com/en/teams/g/germany/old-germany-football-shirt-s2603.html"
   ],
-  "differences": ["The crest is a simplified drawing."],
-  "notes": []
+  "differences": [],
+  "notes": [
+    "Drawn as the shirts in most of the photos: no Mercedes badge and no ITALIA '90 printed in the white break of the band, which one of the shirts has.",
+    "The photos show two collars, one that crosses over in front and one that is round. The one that crosses over is drawn.",
+    "The flags and small words of the label cannot be read in the photos, so they are only suggested."
+  ],
+  "sleeveEnds": "open",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1990-label",
+            "x": 497,
+            "y": 169,
+            "width": 37
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ffffff",
+            "path": "M420 170L437 174C450 194 476 205 500 219V250H420ZM584 170L563 174C550 194 524 205 500 219V250H584Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cfcfcd",
+            "path": "M470 203C481 208.500 491 213.500 500 219C509 213.500 519 208.500 530 203L500 195Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cfcfcc",
+            "width": 1,
+            "path": "M437 174C450 194 476 205 500 219"
+          },
+          {
+            "type": "line",
+            "color": "#e9e9e6",
+            "width": 4,
+            "path": "M563 177C550 197 524 207 500 221L468 240"
+          },
+          {
+            "type": "line",
+            "color": "#a9a9a7",
+            "width": 1.3,
+            "path": "M564 172C550 194 524 205 500 219L467 238.500"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1990-label",
+            "x": 501,
+            "y": 124,
+            "width": 23
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dcdcda",
+            "path": "M462 126L500 149L540 124L500 118Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcfcc",
+            "width": 1,
+            "path": "M462 126L500 149"
+          },
+          {
+            "type": "line",
+            "color": "#a3a3a1",
+            "width": 1.2,
+            "path": "M540 124L500 149L472 159"
+          }
+        ]
+      }
+    ]
+  }
 }

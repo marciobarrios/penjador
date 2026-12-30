@@ -3,7 +3,7 @@
   "team": "Ajax",
   "season": "1994-95",
   "kind": "home",
-  "status": "approved",
+  "status": "draft",
   "cut": "polo",
   "body": [
     {
@@ -13,13 +13,19 @@
     {
       "type": "pattern",
       "piece": "patterns/umbro-1994-diamonds",
-      "color": "#5f6b78",
-      "opacity": 0.13
+      "color": "#8a93a0",
+      "opacity": 0.15
+    },
+    {
+      "type": "line",
+      "color": "#dd9a98",
+      "width": 1.1,
+      "path": "M200 749H790"
     },
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#d9101f",
+      "color": "#d5101f",
       "bars": [[324, 332]]
     },
     {
@@ -32,8 +38,14 @@
         {
           "type": "pattern",
           "piece": "patterns/umbro-1994-diamonds",
-          "color": "#6d0310",
-          "opacity": 0.2
+          "color": "#ff6a6a",
+          "opacity": 0.09
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/ajax-1994-crests",
+          "color": "#7a0512",
+          "opacity": 0.3
         }
       ]
     }
@@ -44,60 +56,268 @@
       "color": "#fbfbfa"
     },
     {
-      "type": "pattern",
-      "piece": "patterns/umbro-1994-diamonds",
-      "color": "#5f6b78",
-      "opacity": 0.13
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 940
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1994-diamonds",
+          "color": "#8a93a0",
+          "opacity": 0.15,
+          "moved": {
+            "from": [490, 232],
+            "to": [148, 206],
+            "rotate": 79
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1994-diamonds",
+          "color": "#8a93a0",
+          "opacity": 0.15,
+          "moved": {
+            "from": [490, 232],
+            "to": [827, 206],
+            "rotate": -79
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d5101f",
+      "at": [20],
+      "width": 70
     }
   ],
   "collar": {
-    "color": "#d9101f",
+    "color": "#d1101f",
     "trims": [
       {
-        "from": 0.86,
+        "from": 0.79,
         "to": 1.01,
         "color": "#fbfbf9"
       },
       {
-        "from": 0.7,
-        "to": 0.78,
+        "from": 0.4,
+        "to": 0.62,
         "color": "#fbfbf9"
       }
     ],
+    "stand": {
+      "color": "#d1101f"
+    },
     "placket": "#fbfbf9"
   },
-  "inside": "#c40e1b",
-  "cuffs": "#d9101f",
+  "inside": "#e8918a",
   "pieces": [
     {
-      "piece": "makers/umbro",
-      "x": 386,
-      "y": 248,
-      "width": 70,
-      "color": "#fbfbfa"
+      "piece": "makers/umbro-1994-ajax",
+      "x": 384,
+      "y": 266,
+      "width": 72
     },
     {
       "piece": "crests/ajax-1990",
-      "x": 493.2,
-      "y": 310.2,
-      "width": 92.4
+      "x": 490,
+      "y": 343,
+      "width": 110
     },
     {
       "piece": "sponsors/abn-amro",
       "x": 606,
-      "y": 418,
-      "width": 404,
+      "y": 446,
+      "width": 400,
       "color": "#fbfbfa",
       "rotate": 90
+    },
+    {
+      "piece": "makers/umbro-1994-official",
+      "x": 268,
+      "y": 700,
+      "width": 56,
+      "rotate": -18
     }
   ],
   "sources": [
     "https://museumofjerseys.com/2017/12/13/seasons-meetings-no-2-ajax-v-ac-milan-1994-95/",
-    "https://www.soccerbible.com/design/miscellaneous/2026/11/the-unconventional-genius-of-ajax-s-abn-amro-kits/"
+    "https://www.soccerbible.com/design/miscellaneous/2026/11/the-unconventional-genius-of-ajax-s-abn-amro-kits/",
+    "https://www.oldfootballshirts.com/en/teams/a/ajax/old-ajax-football-shirt-s19787.html"
   ],
-  "differences": [
-    "The crest is a simplified drawing.",
-    "Without the sleeve patch of the Champions League, which the reference picture has."
+  "differences": [],
+  "notes": [
+    "The first picture was a drawing with the sleeve patch of the Champions League; the photos of the ordinary shirt do not have it, so it is left out."
   ],
-  "notes": []
+  "sleeveEnds": "open",
+  "sleevePieces": [
+    {
+      "piece": "patterns/umbro-1994-tape",
+      "x": 76,
+      "y": 209,
+      "width": 276,
+      "height": 22,
+      "rotate": 79.7
+    },
+    {
+      "piece": "patterns/umbro-1994-tape",
+      "x": 899,
+      "y": 209,
+      "width": 276,
+      "height": 22,
+      "rotate": -79.7
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d1101f",
+            "path": "M429 95L411 95L407 106L406 122L408 150L421 150L430 125Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d1101f",
+            "path": "M573 95L590 95L595 112L597 135L595 152L582 128L574 112Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d5101f",
+            "path": "M420 194Q504 197 590 194V320H420Z"
+          },
+          {
+            "type": "line",
+            "color": "#a30b17",
+            "width": 1,
+            "path": "M420 194Q504 197 590 194"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-ajax-label",
+            "x": 502,
+            "y": 169,
+            "width": 45
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d5101f",
+            "path": "M430 190H580V330H430Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbf9",
+            "path": "M436 196L455 200C456 203 460 209 463 214C478 236 499 268 504.500 300C484 284 459 252 444 214Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbf9",
+            "path": "M574 196L557 196C554 202 550 208 546 214C531 236 510 268 504.500 300C525 284 550 252 565 214Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9b4b0",
+            "width": 0.7,
+            "path": "M463 214C478 236 499 268 504.500 300C510 268 531 236 546 214L557 196"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d1101f",
+            "path": "M419 64H428V84H419ZM561 60H569V80H561Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d5101f",
+            "path": "M430 149Q500 152 570 149V250H430Z"
+          },
+          {
+            "type": "line",
+            "color": "#a30b17",
+            "width": 1,
+            "path": "M430 149Q500 152 570 149"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-ajax-label",
+            "x": 499,
+            "y": 126.5,
+            "width": 38
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d5101f",
+            "path": "M440 150H562V262H440Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbf9",
+            "path": "M446 161L456 150L468 152C482 172 497 203 500.500 231C486 221 466 192 446 161Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbf9",
+            "path": "M555 161L545 150L533 152C519 172 504 203 500.500 231C515 221 535 192 555 161Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9b4b0",
+            "width": 0.6,
+            "path": "M468 152C482 172 497 203 500.500 231C504 203 519 172 533 152"
+          }
+        ]
+      }
+    ]
+  }
 }

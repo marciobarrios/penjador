@@ -3,7 +3,7 @@
   "team": "Beşiktaş J.K.",
   "season": "2002-03",
   "kind": "home",
-  "status": "approved",
+  "status": "draft",
   "cut": "v",
   "body": [
     {
@@ -15,8 +15,8 @@
       "direction": "vertical",
       "color": "#171717",
       "bars": [
-        [264, 5],
-        [717, 5]
+        [300, 5],
+        [674, 5]
       ]
     }
   ],
@@ -28,8 +28,8 @@
     {
       "type": "cuff-lines",
       "color": "#171717",
-      "at": [6, 14],
-      "width": 3.5
+      "at": [11],
+      "width": 5
     }
   ],
   "collar": {
@@ -39,28 +39,158 @@
   "pieces": [
     {
       "piece": "makers/puma-cat",
-      "x": 362,
-      "y": 240,
-      "width": 54,
+      "x": 396,
+      "y": 247,
+      "width": 57,
       "color": "#171717"
     },
     {
       "piece": "crests/besiktas-2002",
-      "x": 626,
-      "y": 238,
+      "x": 598,
+      "y": 242,
       "width": 134
     },
     {
       "piece": "sponsors/beko",
-      "x": 493,
-      "y": 338,
-      "width": 310,
+      "x": 490,
+      "y": 352,
+      "width": 330,
       "color": "#171717"
+    },
+    {
+      "piece": "crests/besiktas-2002-label",
+      "x": 719,
+      "y": 650,
+      "width": 64
     }
   ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Be%C5%9Fikta%C5%9F_J.K._season&oldid=1388255885"
   ],
-  "differences": ["The sleeves of the photo have the sponsor Aria, which is not drawn."],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "differences": [],
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "In the photo the ovals of Aria go over the fold of the sleeves, which hides half of each: the letters behind are the rest of the word.",
+    "The side panels are matte in the shirt and the middle is shiny: the pictures have one finish for all of it.",
+    "The label inside the neck is drawn without its size and small print."
+  ],
+  "sleeveEnds": "open",
+  "sleevePieces": [
+    {
+      "piece": "sponsors/aria-2002",
+      "x": 122.5,
+      "y": 107,
+      "width": 94,
+      "rotate": 79.4
+    },
+    {
+      "piece": "sponsors/aria-2002",
+      "x": 852.5,
+      "y": 107,
+      "width": 94,
+      "rotate": -79.4
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfe0e0",
+            "path": "M476 141L522 141L522 169.52L476 169.52Z"
+          },
+          {
+            "type": "line",
+            "color": "#33363a",
+            "width": 1,
+            "path": "M476.5 141.5L521.5 141.5L521.5 169.02L476.5 169.02Z"
+          },
+          {
+            "type": "shape",
+            "color": "#33363a",
+            "path": "M507.28 141L522 141L522 163.82L507.28 163.82Z"
+          },
+          {
+            "type": "shape",
+            "color": "#33363a",
+            "path": "M476 163.82L522 163.82L522 169.52L476 169.52Z"
+          },
+          {
+            "type": "line",
+            "color": "#dfe0e0",
+            "width": 0.8,
+            "path": "M485.2 166.67L519.24 166.67"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/puma-cat",
+            "x": 496.2,
+            "y": 147.6,
+            "width": 11.5,
+            "color": "#33363a"
+          },
+          {
+            "piece": "makers/puma",
+            "x": 491.2,
+            "y": 158.1,
+            "width": 23.0,
+            "color": "#33363a"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfe0e0",
+            "path": "M480 124L520 124L520 148.8L480 148.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#33363a",
+            "width": 1,
+            "path": "M480.5 124.5L519.5 124.5L519.5 148.3L480.5 148.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#33363a",
+            "path": "M507.2 124L520 124L520 143.84L507.2 143.84Z"
+          },
+          {
+            "type": "shape",
+            "color": "#33363a",
+            "path": "M480 143.84L520 143.84L520 148.8L480 148.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#dfe0e0",
+            "width": 0.8,
+            "path": "M488 146.32L517.6 146.32"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/puma-cat",
+            "x": 497.6,
+            "y": 129.7,
+            "width": 10.0,
+            "color": "#33363a"
+          },
+          {
+            "piece": "makers/puma",
+            "x": 493.2,
+            "y": 138.9,
+            "width": 20.0,
+            "color": "#33363a"
+          }
+        ]
+      }
+    ]
+  }
 }

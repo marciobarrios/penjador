@@ -8,67 +8,245 @@
   "body": [
     {
       "type": "fill",
-      "color": "#8f1a30"
+      "color": "#94162a"
+    },
+    {
+      "type": "shape",
+      "color": "#9d1f33",
+      "path": "M352 62C300 85 250 105 225 135C212 150 207 160 205 172C215 230 245 330 270 417C286 490 296 580 299 618L301 800H190V30H352Z"
+    },
+    {
+      "type": "shape",
+      "color": "#9d1f33",
+      "path": "M628 62C680 85 730 105 755 135C768 150 773 160 775 172C765 230 735 330 710 417C694 490 684 580 681 618L679 800L790 800L790 30L628 30Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-2000-mesh",
+      "color": "#680c1b",
+      "opacity": 0.35
     },
     {
       "type": "line",
-      "color": "#fbfbfb",
-      "width": 5,
-      "path": "M462 120V262"
+      "color": "#680c1b",
+      "width": 1.8,
+      "path": "M352 62C300 85 250 105 225 135C212 150 207 160 205 172C215 230 245 330 270 417C286 490 296 580 299 618L301 800"
     },
     {
       "type": "line",
-      "color": "#fbfbfb",
-      "width": 5,
-      "path": "M526 120V262"
+      "color": "#680c1b",
+      "width": 1.8,
+      "path": "M628 62C680 85 730 105 755 135C768 150 773 160 775 172C765 230 735 330 710 417C694 490 684 580 681 618L679 800"
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#8f1a30"
+      "color": "#94162a"
     },
     {
-      "type": "cuff-lines",
-      "color": "#fbfbfb",
-      "at": [4],
-      "width": 8
+      "type": "shoulder-lines",
+      "color": "#680c1b",
+      "at": [118],
+      "width": 1.5
     }
   ],
   "collar": {
-    "color": "#8f1a30"
+    "color": "#94162a",
+    "buttoned": true,
+    "stand": {
+      "color": "#94162a"
+    },
+    "placket": "#94162a"
   },
-  "inside": "#8f1a30",
+  "inside": "#740f1f",
   "pieces": [
     {
       "piece": "makers/nike",
-      "x": 366,
-      "y": 240,
-      "width": 58,
-      "color": "#fbfbfb"
+      "x": 358,
+      "y": 228,
+      "width": 64,
+      "color": "#f6f5f3"
     },
     {
       "piece": "crests/lille-1997",
-      "x": 630,
-      "y": 248,
-      "width": 52
+      "x": 595,
+      "y": 212,
+      "width": 78
     },
     {
       "piece": "sponsors/ville-de-lille",
-      "x": 630,
-      "y": 200,
-      "width": 80,
-      "color": "#fbfbfb"
+      "x": 608,
+      "y": 160,
+      "width": 107,
+      "color": "#f6f5f3"
     },
     {
       "piece": "sponsors/ing-direct",
-      "x": 493,
-      "y": 345,
-      "width": 280,
-      "color": "#fbfbfb"
+      "x": 487,
+      "y": 352,
+      "width": 338,
+      "color": "#f6f5f3"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2000%E2%80%9301_Lille_OSC_season&oldid=1388488702"],
   "differences": [],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with the only photo of the shirt.",
+    "The creases of the cloth bend the letters of the sponsor in the photo. They are drawn straight, as they were printed, with capitals of the same style.",
+    "In the photo the crest has worn off in places, so the third, fifth and seventh letters of METROPOLE and the tip of the leaf are drawn as they were when new.",
+    "The hanger hides the inside of the back of the neck, so nothing is drawn there. The photo ends above the hem, so the side seams go straight down from there.",
+    "The left edge of the sleeve patch is folded away in the photo. It is drawn as the other three."
+  ],
+  "sleeveEnds": "open",
+  "cuffs": "#f6f5f3",
+  "sleevePieces": [
+    {
+      "piece": "sponsors/lille-metropole-2000",
+      "x": 848,
+      "y": 152,
+      "width": 104,
+      "rotate": -79
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#94162a",
+            "path": "M436.0 200.0L450.0 219.0L466.0 219.0Q474.0 239.0 484.0 250.0Q494.0 260.0 498.0 268.0Q502.0 256.0 514.0 244.0Q528.0 232.0 548.0 219.0L576.0 200.0L576.0 332.0L436.0 332.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f5f3",
+            "path": "M474.5 319.0L474.5 284.0Q473.0 262.0 462.0 246.0Q452.0 233.0 432.0 216.0L440.0 208.0L449.0 219.0Q461.0 229.0 470.0 241.0Q485.0 260.0 486.5 284.0L486.5 319.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f5f3",
+            "path": "M521.5 319.0L521.5 284.0Q523.0 264.0 530.0 252.0Q538.0 240.0 556.0 228.0L574.0 219.0L574.0 209.0L546.0 223.0Q529.0 234.0 520.0 247.0Q510.0 262.0 509.5 284.0L509.5 319.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#680c1b",
+            "width": 1.3,
+            "path": "M467.0 326.0L467.0 286.0Q466.0 264.0 454.0 246.0L436.0 228.0"
+          },
+          {
+            "type": "line",
+            "color": "#680c1b",
+            "width": 1.3,
+            "path": "M529.0 326.0L529.0 286.0Q530.0 268.0 536.0 257.0L552.0 238.0L574.0 227.0"
+          },
+          {
+            "type": "line",
+            "color": "#680c1b",
+            "width": 1.4,
+            "path": "M466.5 326.5L529.5 326.5"
+          },
+          {
+            "type": "line",
+            "color": "#680c1b",
+            "width": 0.8,
+            "path": "M467.0 321.0L529.0 321.0"
+          },
+          {
+            "type": "line",
+            "color": "#680c1b",
+            "width": 1.3,
+            "path": "M498.0 267.0L498.0 326.0"
+          },
+          {
+            "type": "line",
+            "color": "#b8354a",
+            "width": 1.1,
+            "path": "M466.0 220.0Q474.0 239.0 484.0 250.0Q494.0 260.0 497.5 267.0"
+          },
+          {
+            "type": "line",
+            "color": "#b8354a",
+            "width": 1.1,
+            "path": "M498.5 267.0Q502.0 256.0 514.0 244.0Q528.0 232.0 546.0 220.0"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#94162a",
+            "path": "M440.6 136.8L454.4 155.1L469.7 155.1Q477.8 174.3 487.6 184.8Q497.4 194.4 501.4 202.1Q505.0 190.6 516.3 179.1Q529.5 167.6 548.5 155.1L575.0 136.8L577.6 263.6L443.2 263.6Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f5f3",
+            "path": "M479.9 251.1L479.2 217.5Q477.3 196.4 466.4 181.0Q456.6 168.5 437.0 152.2L444.6 144.5L453.4 155.1Q465.1 164.7 474.0 176.2Q488.8 194.4 490.7 217.5L491.4 251.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f5f3",
+            "path": "M525.0 251.1L524.3 217.5Q525.4 198.3 531.8 186.8Q539.3 175.2 556.3 163.7L573.4 155.1L573.2 145.5L546.6 158.9Q530.5 169.5 522.1 182.0Q512.8 196.4 512.8 217.5L513.5 251.1Z"
+          },
+          {
+            "type": "line",
+            "color": "#680c1b",
+            "width": 1.3,
+            "path": "M472.8 257.8L472.0 219.4Q470.6 198.3 458.8 181.0L441.1 163.7"
+          },
+          {
+            "type": "line",
+            "color": "#680c1b",
+            "width": 1.3,
+            "path": "M532.4 257.8L531.6 219.4Q532.2 202.1 537.7 191.6L552.7 173.3L573.6 162.8"
+          },
+          {
+            "type": "line",
+            "color": "#680c1b",
+            "width": 1.4,
+            "path": "M472.4 258.3L532.9 258.3"
+          },
+          {
+            "type": "line",
+            "color": "#680c1b",
+            "width": 0.8,
+            "path": "M472.7 253.0L532.3 253.0"
+          },
+          {
+            "type": "line",
+            "color": "#680c1b",
+            "width": 1.3,
+            "path": "M501.4 201.2L502.6 257.8"
+          },
+          {
+            "type": "line",
+            "color": "#b8354a",
+            "width": 1.1,
+            "path": "M469.8 156.0Q477.8 174.3 487.6 184.8Q497.4 194.4 500.9 201.2"
+          },
+          {
+            "type": "line",
+            "color": "#b8354a",
+            "width": 1.1,
+            "path": "M501.9 201.2Q505.0 190.6 516.3 179.1Q529.5 167.6 546.6 156.0"
+          }
+        ]
+      }
+    ]
+  }
 }

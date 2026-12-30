@@ -8,7 +8,7 @@
   "body": [
     {
       "type": "fill",
-      "color": "#55d650"
+      "color": "#57d850"
     },
     {
       "type": "group",
@@ -17,17 +17,17 @@
         {
           "type": "shape",
           "color": "#fbfbfb",
-          "path": "M420 60C330 92 262 158 216 282L150 330V190C206 128 280 82 372 44Z"
+          "path": "M425 88C360 118 298 138 243 167C190 197 148 246 143 345L146 430H206V345C206 298 214 258 242 230C282 194 340 172 446 124Z"
         },
         {
           "type": "shape",
           "color": "#fbfbfb",
-          "path": "M150 330L244 330C262 440 246 520 226 580L150 600Z"
+          "path": "M60 330H200C246 332 276 362 280 402C281 420 280 436 277 446C262 500 236 548 200 592L150 650H60Z"
         },
         {
           "type": "shape",
           "color": "#171717",
-          "path": "M150 500L228 430C256 540 246 650 226 730L150 740Z"
+          "path": "M279 440C280 452 279 462 277 474C266 546 240 628 200 692L150 760H60V640H150L200 590C236 546 262 496 279 440Z"
         }
       ]
     },
@@ -39,17 +39,17 @@
         {
           "type": "shape",
           "color": "#fbfbfb",
-          "path": "M420 60C330 92 262 158 216 282L150 330V190C206 128 280 82 372 44Z"
+          "path": "M425 88C360 118 298 138 243 167C190 197 148 246 143 345L146 430H206V345C206 298 214 258 242 230C282 194 340 172 446 124Z"
         },
         {
           "type": "shape",
           "color": "#fbfbfb",
-          "path": "M150 330L244 330C262 440 246 520 226 580L150 600Z"
+          "path": "M60 330H200C246 332 276 362 280 402C281 420 280 436 277 446C262 500 236 548 200 592L150 650H60Z"
         },
         {
           "type": "shape",
           "color": "#171717",
-          "path": "M150 500L228 430C256 540 246 650 226 730L150 740Z"
+          "path": "M279 440C280 452 279 462 277 474C266 546 240 628 200 692L150 760H60V640H150L200 590C236 546 262 496 279 440Z"
         }
       ]
     }
@@ -57,54 +57,289 @@
   "sleeves": [
     {
       "type": "fill",
-      "color": "#55d650"
+      "color": "#57d850"
     },
     {
-      "type": "shoulder-lines",
-      "color": "#fbfbfb",
-      "at": [196],
-      "width": 80
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M425 88C360 118 298 138 243 167C190 197 148 246 143 345L146 430H206V345C206 298 214 258 242 230C282 194 340 172 446 124Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M425 88C360 118 298 138 243 167C190 197 148 246 143 345L146 430H206V345C206 298 214 258 242 230C282 194 340 172 446 124Z"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#171717",
+      "at": [1],
+      "width": 12
     }
   ],
   "collar": {
-    "color": "#55d650",
-    "trims": [
-      {
-        "from": 0.08,
-        "to": 0.4,
-        "color": "#fbfbfb"
-      },
-      {
-        "from": 0.72,
-        "to": 1.01,
-        "color": "#171717"
-      }
-    ]
+    "color": "#2db53b",
+    "stand": {
+      "color": "#2db53b"
+    }
   },
-  "inside": "#55d650",
-  "cuffs": "#171717",
+  "inside": "#4cc948",
   "pieces": [
     {
       "piece": "makers/puma-cat",
-      "x": 392,
-      "y": 240,
-      "width": 50,
+      "x": 400,
+      "y": 233,
+      "width": 45,
       "color": "#171717"
     },
     {
       "piece": "crests/wolfsburg-1998",
-      "x": 620,
-      "y": 236,
-      "width": 76
+      "x": 607,
+      "y": 224,
+      "width": 80
     },
     {
       "piece": "sponsors/volkswagen-1995",
-      "x": 493,
-      "y": 345,
-      "width": 155
+      "x": 490,
+      "y": 352,
+      "width": 152
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2001%E2%80%9302_VfL_Wolfsburg_season&oldid=1388263918"],
   "differences": [],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "notes": [
+    "Corrected with five photos: two of the front laid flat, one of the back, one of the neck and one of the long-sleeved version worn by somebody.",
+    "The neck of the templates is a V with a flat band. The real collar stands up and has its own cut, so it is drawn over that band and a faint seam of the template is still seen under the notch.",
+    "The print inside the neck cannot be read in the photos, so it is an empty grey mark.",
+    "In the photos the Puma cat of each sleeve sits on the upper fold, so only a part of it is seen from the front. It is drawn a little lower, to show it whole.",
+    "In the photos the back hem hangs lower than the front one and shows the ends of the side panels. The templates only have a front.",
+    "The league badge of the right sleeve is left out on purpose."
+  ],
+  "sleeveEnds": "open",
+  "sleevePieces": [
+    {
+      "piece": "makers/puma-cat",
+      "x": 108,
+      "y": 130,
+      "width": 39,
+      "rotate": 79,
+      "color": "#171717"
+    },
+    {
+      "piece": "makers/puma-cat",
+      "x": 867,
+      "y": 130,
+      "width": 39,
+      "rotate": -79,
+      "color": "#171717"
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M405 60H595V82L577 90C545 98 455 99 428 94L405 88Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M420 108C450 118 550 119 582 106V130L572 126L572 121C550 129 450 129 430 123L424 130Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e9ecee",
+            "path": "M424 115C450 121 550 122 580 112V116C550 126 450 126 424 119Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a9bdb4",
+            "path": "M506 146L538 144L539 168L507 170Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2db53b",
+            "path": "M395 60L418 80L426 110L460 160L482 192L488 212L452 207L430 212L400 150Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2db53b",
+            "path": "M605 60L582 80L574 110L540 160L518 192L512 212L548 207L570 212L600 150Z"
+          },
+          {
+            "type": "shape",
+            "color": "#57d850",
+            "path": "M360 60L370 270L500 275L500 225L476 200L470 190L430 215Z"
+          },
+          {
+            "type": "shape",
+            "color": "#57d850",
+            "path": "M640 60L630 270L500 275L500 225L524 200L530 190L570 215Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2db53b",
+            "path": "M395 60L418 80L426 110L460 160L482 192L488 212L452 207L430 212L400 150Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2db53b",
+            "path": "M605 60L582 80L574 110L540 160L518 192L512 212L548 207L570 212L600 150Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M360 60H404C404 100 412 128 424 150C432 166 440 178 442 190C443 200 440 204 432 208L420 214L380 170Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M640 60H596C596 100 588 128 576 150C568 166 560 178 558 190C557 200 560 204 568 208L580 214L620 170Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M404 70L409 88C420 122 452 157 479 196C487 209 487 232 488 251H498.500L499.200 238C498 222 497 208 490 195C466 157 438 122 426.500 90L427 70Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M596 70L591 88C580 122 548 157 521 196C513 209 513 232 512 251H501.5L500.8 238C502 222 503 208 510 195C534 157 562 122 573.5 90L573 70Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M404 70L409 88C420 122 452 157 479 196C487 209 487 232 488 251H498.500L499.200 238C498 222 497 208 490 195C466 157 438 122 426.500 90L427 70Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M596 70L591 88C580 122 548 157 521 196C513 209 513 232 512 251H501.5L500.8 238C502 222 503 208 510 195C534 157 562 122 573.5 90L573 70Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M405 70H595V97C550 104 450 104 405 97Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M430 107C460 110 540 110 570 107V117C540 120 460 120 430 117Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e9ecee",
+            "path": "M447 111C470 112.500 530 112.500 553 111V115C530 116.500 470 116.500 447 115Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a9bdb4",
+            "path": "M505 134L530 133L530 152L505 153Z"
+          },
+          {
+            "type": "shape",
+            "color": "#57d850",
+            "path": "M400 80L405 240L500 240L500 190L484 172L450 175Z"
+          },
+          {
+            "type": "shape",
+            "color": "#57d850",
+            "path": "M600 80L595 240L500 240L500 190L516 172L550 175Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2db53b",
+            "path": "M412 80L437 98L448 120L461 140L475 160L486 172L488 186L462 176L446 178L420 130Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2db53b",
+            "path": "M588 80L563 98L552 120L539 140L525 160L514 172L512 186L538 176L554 178L580 130Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M396 80H424C424 100 432 116 440 128C448 140 455 150 456 158C457 166 454 170 448 173L430 178L400 130Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M604 80H576C576 100 568 116 560 128C552 140 545 150 544 158C543 166 546 170 552 173L570 178L600 130Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M425 80L437 98C442 112 453 128 463 143C471 155 481 166 485 179C488 190 489 204 490 217H498.800L499.300 202C498 190 496 179 491 169C485 158 477 148 470 137C461 123 451 108 447 94L445 80Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M575 80L563 98C558 112 547 128 537 143C529 155 519 166 515 179C512 190 511 204 510 217H501.2L500.7 202C502 190 504 179 509 169C515 158 523 148 530 137C539 123 549 108 553 94L555 80Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M425 80L437 98C442 112 453 128 463 143C471 155 481 166 485 179C488 190 489 204 490 217H498.800L499.300 202C498 190 496 179 491 169C485 158 477 148 470 137C461 123 451 108 447 94L445 80Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M575 80L563 98C558 112 547 128 537 143C529 155 519 166 515 179C512 190 511 204 510 217H501.2L500.7 202C502 190 504 179 509 169C515 158 523 148 530 137C539 123 549 108 553 94L555 80Z"
+          }
+        ]
+      }
+    ]
+  }
 }

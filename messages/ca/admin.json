@@ -441,8 +441,8 @@
     "asked": "El que has demanat",
     "askedBefore": "El que vas demanar a la versió anterior",
     "decidedOn": "Decidit el {date}",
-    "notes": "Diferències conegudes",
-    "noNotes": "No hi ha diferències conegudes.",
+    "notes": "Notes",
+    "noNotes": "No hi ha notes.",
     "sources": "Fonts"
   }
 }

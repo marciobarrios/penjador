@@ -15,16 +15,29 @@
       "direction": "vertical",
       "color": "#171717",
       "bars": [
-        [284, 88],
-        [451, 84],
-        [614, 88],
-        [274, 4],
-        [378, 4],
-        [441, 4],
-        [541, 4],
-        [604, 4],
-        [708, 4]
+        [287, 81],
+        [456, 83],
+        [632, 79],
+        [277, 4],
+        [446, 4],
+        [622, 4]
       ]
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M440 276H545V386H440Z"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M443 212H452V239H443Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/hummel-1996-udinese",
+      "color": "#aeb5cf",
+      "opacity": 0.14
     }
   ],
   "sleeves": [
@@ -33,25 +46,185 @@
       "color": "#fbfbfb"
     },
     {
-      "type": "shoulder-lines",
-      "color": "#171717",
-      "at": [104],
-      "width": 62
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#171717",
+          "at": [62],
+          "width": 80
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#171717",
+          "at": [107, 190],
+          "width": 4
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#171717",
+          "at": [236],
+          "width": 80
+        }
+      ]
     },
     {
-      "type": "shoulder-lines",
-      "color": "#171717",
-      "at": [64, 144],
-      "width": 4
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#171717",
+          "at": [78, 240],
+          "width": 80
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#171717",
+          "at": [30, 194],
+          "width": 4
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#171717",
+          "path": "M143.2 92.9L120.6 97.1L145.2 113.8L167.8 109.6Z"
+        },
+        {
+          "type": "shape",
+          "color": "#171717",
+          "path": "M97.0 101.5L74.4 105.7L99.0 122.4L121.6 118.2Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/hummel-1996-udinese",
+          "color": "#aeb5cf",
+          "opacity": 0.14,
+          "moved": {
+            "from": [476, 400],
+            "to": [125, 160],
+            "rotate": 79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/hummel-1996-udinese",
+          "color": "#aeb5cf",
+          "opacity": 0.14,
+          "moved": {
+            "from": [476, 400],
+            "to": [850, 160],
+            "rotate": -79.4
+          }
+        }
+      ]
     }
   ],
   "collar": {
     "color": "#171717",
     "trims": [
       {
-        "from": 0.84,
-        "to": 0.92,
+        "from": 0.85,
+        "to": 0.91,
         "color": "#fbfbfb"
+      }
+    ],
+    "stand": {
+      "color": "#171717"
+    },
+    "placket": "#171717"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b4bfcc",
+            "path": "M420 140H580V190H420Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/hummel-1996-label",
+            "x": 492,
+            "y": 171,
+            "width": 41
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b4bfcc",
+            "path": "M420 80H580V147H420Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/hummel-1996-label",
+            "x": 492,
+            "y": 130,
+            "width": 37
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M424 90H447V102L438 100L428 97L424 95.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#171717",
+            "width": 5,
+            "path": "M444 160L492 226"
+          },
+          {
+            "type": "line",
+            "color": "#171717",
+            "width": 5,
+            "path": "M554 158L541 184"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M517 212L525 210V218H517Z"
+          }
+        ]
       }
     ]
   },
@@ -61,27 +234,37 @@
     {
       "piece": "makers/hummel-word",
       "x": 411,
-      "y": 240,
-      "width": 64,
+      "y": 226,
+      "width": 78,
       "color": "#171717"
     },
     {
       "piece": "crests/udinese-1996",
-      "x": 576,
+      "x": 574,
       "y": 238,
-      "width": 60
+      "width": 66
     },
     {
       "piece": "sponsors/millionaire-market",
-      "x": 493,
-      "y": 330,
-      "width": 215
+      "x": 488,
+      "y": 328,
+      "width": 235
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/lega-calcio-1996",
+      "x": 112,
+      "y": 79,
+      "width": 80,
+      "rotate": 79.4
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Udinese_Calcio_season&oldid=1388258951"],
-  "differences": ["The cloth has a pale print that is not drawn."],
+  "differences": [],
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The photo has long sleeves."
+    "The photo has long sleeves.",
+    "The patch on the sleeve at the left goes over the top of the sleeve, and the only photo shows just its lower edge: the red end of the ribbon and the end of the word CALCIO. The rest comes from the patch of the Lega Calcio of the 1996-97 season."
   ]
 }

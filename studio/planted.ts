@@ -74,7 +74,7 @@ export const PLANTED: ReadonlyArray<Planted> = [
     shirt: "arsenal-1991-away",
     error: "orange instead of yellow",
     aspects: ["clothColors"],
-    change: (spec) => onBoth(spec, recolored("#f8c714", "#f08a14")),
+    change: (spec) => onBoth(spec, recolored("#f7c716", "#f08a14")),
   },
   {
     shirt: "barcelona-1992-home",
@@ -166,7 +166,8 @@ export const PLANTED: ReadonlyArray<Planted> = [
     shirt: "manchester-united-1992-home",
     error: "polo collar without laces",
     aspects: ["collarShape"],
-    change: (spec) => ({ ...spec, cut: "polo" }),
+    // The laces are drawn on the neck.
+    change: ({ neck: _, ...spec }) => spec,
   },
   {
     shirt: "manchester-united-1992-home",
@@ -205,8 +206,13 @@ export const PLANTED: ReadonlyArray<Planted> = [
     change: (spec) => ({
       ...spec,
       body: spec.body.map((layer) =>
-        layer.type === "bars"
-          ? { ...layer, bars: Array.from({ length: 8 }, (_, index) => [119 + index * 106, 53] as [number, number]) }
+        layer.type === "pattern"
+          ? {
+              type: "bars",
+              direction: "vertical",
+              color: "#17171a",
+              bars: Array.from({ length: 8 }, (_, index): [number, number] => [119 + index * 106, 53]),
+            }
           : layer,
       ),
     }),
@@ -221,7 +227,7 @@ export const PLANTED: ReadonlyArray<Planted> = [
     shirt: "newcastle-united-1995-home",
     error: "red stripes on the sleeves instead of navy",
     aspects: ["shoulders"],
-    change: (spec) => onBoth(spec, recolored("#1c2660", "#d9101f")),
+    change: (spec) => onBoth(spec, recolored("#15162a", "#d9101f")),
   },
   {
     shirt: "peru-1978-home",
@@ -250,7 +256,7 @@ export const PLANTED: ReadonlyArray<Planted> = [
     shirt: "sampdoria-1990-home",
     error: "black band above the red one",
     aspects: ["pattern"],
-    change: (spec) => ({ ...spec, body: swapped("#cf1322", "#161616")(spec.body) }),
+    change: (spec) => ({ ...spec, body: swapped("#cf2032", "#17171a")(spec.body) }),
   },
   {
     shirt: "sampdoria-1990-home",
@@ -264,7 +270,7 @@ export const PLANTED: ReadonlyArray<Planted> = [
     aspects: ["clothColors"],
     change: (spec) => {
       const sky = "#6fb7e9";
-      const cloth = onBoth(spec, recolored("#1b49c9", sky));
+      const cloth = onBoth(spec, recolored("#2058cc", sky));
       return { ...cloth, collar: { color: sky }, cuffs: sky };
     },
   },

@@ -5,10 +5,70 @@
   "kind": "home",
   "status": "draft",
   "cut": "polo",
+  "sleeveEnds": "open",
   "body": [
     {
       "type": "fill",
       "color": "#fbfbfb"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f3f5f5",
+          "path": "M196 540C205 542.67 229.5 547.17 250 556C270.5 564.83 307.5 586.83 319 593L332 680L350 800H150V540Z"
+        },
+        {
+          "type": "line",
+          "color": "#cdd2d5",
+          "width": 1.7,
+          "path": "M410 96C408.17 105 405.67 131.33 399 150C392.33 168.67 382.5 190 370 208C357.5 226 339 243.33 324 258C309 272.67 290 283 280 296C270 309 265 318 264 336C263 354 268.67 378.33 274 404C279.33 429.67 288.5 458.5 296 490C303.5 521.5 313 561.33 319 593C325 624.67 326.83 645.5 332 680C337.17 714.5 347 780 350 800"
+        },
+        {
+          "type": "line",
+          "color": "#cdd2d5",
+          "width": 1.5,
+          "path": "M206 336C211 350 225.33 391 236 420C246.67 449 256.17 481.17 270 510C283.83 538.83 310.83 579.17 319 593"
+        },
+        {
+          "type": "line",
+          "color": "#cdd2d5",
+          "width": 2,
+          "path": "M196 540C205 542.67 229.5 547.17 250 556C270.5 564.83 307.5 586.83 319 593"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f3f5f5",
+          "path": "M196 540C205 542.67 229.5 547.17 250 556C270.5 564.83 307.5 586.83 319 593L332 680L350 800H150V540Z"
+        },
+        {
+          "type": "line",
+          "color": "#cdd2d5",
+          "width": 1.7,
+          "path": "M410 96C408.17 105 405.67 131.33 399 150C392.33 168.67 382.5 190 370 208C357.5 226 339 243.33 324 258C309 272.67 290 283 280 296C270 309 265 318 264 336C263 354 268.67 378.33 274 404C279.33 429.67 288.5 458.5 296 490C303.5 521.5 313 561.33 319 593C325 624.67 326.83 645.5 332 680C337.17 714.5 347 780 350 800"
+        },
+        {
+          "type": "line",
+          "color": "#cdd2d5",
+          "width": 1.5,
+          "path": "M206 336C211 350 225.33 391 236 420C246.67 449 256.17 481.17 270 510C283.83 538.83 310.83 579.17 319 593"
+        },
+        {
+          "type": "line",
+          "color": "#cdd2d5",
+          "width": 2,
+          "path": "M196 540C205 542.67 229.5 547.17 250 556C270.5 564.83 307.5 586.83 319 593"
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -17,46 +77,200 @@
       "color": "#fbfbfb"
     },
     {
-      "type": "cuff-lines",
+      "type": "shape",
       "color": "#171717",
-      "at": [4],
-      "width": 7
+      "path": "M16.6 96.1L35.3 92.7L40.7 117.1C55.5 170.3 68.9 244.1 73.3 299.2L79.1 333.8L60.4 337.2Z"
+    },
+    {
+      "type": "shape",
+      "color": "#171717",
+      "path": "M958.4 96.1L939.7 92.7L934.3 117.1C919.5 170.3 906.1 244.1 901.7 299.2L895.9 333.8L914.6 337.2Z"
     }
   ],
   "collar": {
+    "buttoned": true,
     "color": "#fbfbfb",
     "trims": [
       {
-        "from": 0.88,
-        "to": 0.96,
+        "from": 0.925,
+        "to": 1.01,
         "color": "#171717"
       }
     ],
+    "stand": {
+      "color": "#fbfbfb"
+    },
     "placket": "#fbfbfb"
   },
-  "inside": "#171717",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8b9094",
+            "width": 0.8,
+            "path": "M491 192H519V204H491ZM491 196H519M491 200H519M505 192V204"
+          },
+          {
+            "type": "line",
+            "color": "#8b9094",
+            "width": 1.1,
+            "path": "M492 207H518M489 210.5H521"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/nike",
+            "x": 505,
+            "y": 184,
+            "width": 15,
+            "color": "#6d7276"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eceff0",
+            "path": "M440 227L505 281L582 228L572 240L505 288L450 239Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M440 227L460 217L566 219L582 228L505 281Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3c9cd",
+            "width": 1.5,
+            "path": "M473 267V311L505 325L537 311V267M505 281V325"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M440 227L460 217L566 219L582 228L505 281Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3c9cd",
+            "width": 1.6,
+            "path": "M440 227L505 283L582 228"
+          },
+          {
+            "type": "shape",
+            "color": "#15161a",
+            "path": "M460 217Q505 236 566 219L505 278Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M434 95L450 95V107H441L434 99Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8b9094",
+            "width": 0.8,
+            "path": "M486 133H514V145H486ZM486 137H514M486 141H514M500 133V145"
+          },
+          {
+            "type": "line",
+            "color": "#8b9094",
+            "width": 1.1,
+            "path": "M487 148H513M484 151.5H516"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/nike",
+            "x": 500,
+            "y": 126,
+            "width": 15,
+            "color": "#6d7276"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eceff0",
+            "path": "M438 163L501 212L560 160L550 172L501 219L448 175Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M438 163L452 152L547 150L560 160L501 212Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3c9cd",
+            "width": 1.5,
+            "path": "M472 194V238L501 250L531 238V194M501 212V250"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M438 163L452 152L547 150L560 160L501 212Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3c9cd",
+            "width": 1.6,
+            "path": "M438 163L501 214L560 160"
+          },
+          {
+            "type": "shape",
+            "color": "#15161a",
+            "path": "M452 152Q501 170 547 150L501 209Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#fbfbfb",
   "pieces": [
     {
       "piece": "makers/nike",
-      "x": 362,
-      "y": 268,
-      "width": 60,
+      "x": 366,
+      "y": 256,
+      "width": 63,
       "color": "#171717"
     },
     {
-      "piece": "crests/valencia-2001",
-      "x": 634,
-      "y": 264,
-      "width": 60
+      "piece": "crests/valencia-2002",
+      "x": 613,
+      "y": 250,
+      "width": 66
     },
     {
       "piece": "sponsors/terra-mitica",
-      "x": 500,
-      "y": 378,
-      "width": 280
+      "x": 487,
+      "y": 372,
+      "width": 264
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Valencia_CF_season&oldid=1388265178"],
   "differences": [],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "notes": [
+    "The mesh of the side panels is drawn as a slightly greyer cloth with its seams.",
+    "The badges of the league and the Champions League on the sleeve are left out.",
+    "Of the print inside the neck only the logo, the box and the lines of text are drawn: its words are too small to read in the pictures."
+  ]
 }

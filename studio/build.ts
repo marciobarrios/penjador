@@ -24,7 +24,9 @@ async function fingerprint(spec: Spec): Promise<string> {
     ...CODE.map((file) => path.join(import.meta.dir, file)),
     ...(await Promise.all(piecesOf(spec).map(pieceFile))),
     ...TECHNIQUES.flatMap((technique) =>
-      PLANES.map((plane) => path.join(templateFolder(templateName(technique, spec)), `${plane}.png`)),
+      [...PLANES, ...(spec.collar.buttoned === true ? ["closed"] : [])].map((plane) =>
+        path.join(templateFolder(templateName(technique, spec)), `${plane}.png`),
+      ),
     ),
   ];
   const hash = new Bun.CryptoHasher("sha256").update(JSON.stringify(look));

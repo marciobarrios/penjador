@@ -3,7 +3,7 @@
   "team": "Atlético Madrid",
   "season": "2000-01",
   "kind": "home",
-  "status": "approved",
+  "status": "draft",
   "cut": "polo",
   "body": [
     {
@@ -15,11 +15,21 @@
       "direction": "vertical",
       "color": "#fbfbfb",
       "bars": [
-        [224.9, 59.6],
-        [373.8, 74.5],
-        [537.7, 74.5],
-        [701.5, 59.6]
+        [274, 61.5],
+        [397.5, 61.5],
+        [521, 61.5],
+        [644.5, 61.5]
       ]
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M150 330H208L218 420V790H150ZM772 330H830V790H762V420Z"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M255.500 90H266V142H255.500ZM257 196H267.500L264.500 247H254ZM721 90H731.500V142H721ZM721 196H732L736.500 247H726Z"
     }
   ],
   "sleeves": [
@@ -30,56 +40,372 @@
     {
       "type": "shoulder-lines",
       "color": "#c71e2c",
-      "at": [7],
-      "width": 57
+      "at": [61.5],
+      "width": 61.5
     },
     {
       "type": "shoulder-lines",
       "color": "#c71e2c",
-      "at": [134],
-      "width": 54
+      "at": [227],
+      "width": 146
     }
   ],
   "collar": {
     "color": "#fbfbfb",
     "trims": [
       {
-        "from": 0.84,
-        "to": 0.94,
+        "from": 0.7,
+        "to": 0.87,
         "color": "#c8202e"
       }
     ],
-    "placket": "#fbfbfb"
+    "placket": "#fbfbfb",
+    "stand": {
+      "color": "#fbfbfb"
+    }
   },
-  "inside": "#fbfbfb",
+  "inside": "#f1dcd7",
   "cuffs": "#fbfbfb",
   "pieces": [
     {
       "piece": "makers/reebok-word",
-      "x": 352,
+      "x": 366,
       "y": 232,
-      "width": 82,
+      "width": 90,
+      "height": 16.4,
       "color": "#1f3a7a"
     },
     {
-      "piece": "crests/atletico-madrid-1947",
-      "x": 634,
-      "y": 226,
-      "width": 60
+      "piece": "crests/atletico-madrid-2000",
+      "x": 614,
+      "y": 228,
+      "width": 58,
+      "height": 66
     },
     {
       "piece": "sponsors/idea",
       "x": 493,
-      "y": 318,
-      "width": 290
+      "y": 326,
+      "width": 274
+    },
+    {
+      "piece": "makers/reebok-2000-label",
+      "x": 279,
+      "y": 638,
+      "width": 57
+    },
+    {
+      "piece": "makers/reebok-2000-label-light",
+      "x": 702,
+      "y": 638,
+      "width": 57
     }
   ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=2000%E2%80%9301_Atl%C3%A9tico_Madrid_season&oldid=1388483143"
   ],
-  "differences": ["The white dashes of the shoulders in the photo are not drawn."],
+  "differences": [],
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The photo has long sleeves."
-  ]
+    "The photo has long sleeves.",
+    "The white dashes are a little nearer to the front than in the photo, so that the seams of the sleeves do not hide them.",
+    "The photo picture has a button at the neck that the shirt does not seem to have: it is part of the template.",
+    "Left out: the badge of the league on the sleeve. The labels of the maker near the hem are drawn without their words, which cannot be read in the photo.",
+    "The photo of the front is small: the tape and the label inside the neck have the right colours and places, but what they say cannot be read, so the letters of the tape are only hinted at and the label is plain."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M425 140H580V150Q503 164 425 150Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e39a94",
+            "path": "M429 150L441.33 152.13L453.67 153.86L466 155.19L478.33 156.11L490.67 156.63L503 156.75L515.33 156.47L527.67 155.78L540 154.69L552.33 153.19L564.67 151.3L577 149L577 162L564.67 164.3L552.33 166.19L540 167.69L527.67 168.78L515.33 169.47L503 169.75L490.67 169.63L478.33 169.11L466 168.19L453.67 166.86L441.33 165.13L429 163Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M432.2 153.75L437.7 153.75L436.5 159.99L431 159.99Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M439.7 155.06L442.9 155.06L441.7 161.3L438.5 161.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M444.9 155.87L451.9 155.87L450.7 162.11L443.7 162.11Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M456.4 157.43L460.4 157.43L459.2 163.67L455.2 163.67Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M462.4 158.1L467.9 158.1L466.7 164.34L461.2 164.34Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M469.9 158.8L473.1 158.8L471.9 165.04L468.7 165.04Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M475.1 159.21L482.1 159.21L480.9 165.45L473.9 165.45Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M486.6 159.84L490.6 159.84L489.4 166.08L485.4 166.08Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M492.6 160.03L498.1 160.03L496.9 166.27L491.4 166.27Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M500.1 160.14L503.3 160.14L502.1 166.38L498.9 166.38Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M505.3 160.12L512.3 160.12L511.1 166.36L504.1 166.36Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M516.8 159.83L520.8 159.83L519.6 166.07L515.6 166.07Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M522.8 159.55L528.3 159.55L527.1 165.79L521.6 165.79Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M530.3 159.05L533.5 159.05L532.3 165.29L529.1 165.29Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M535.5 158.62L542.5 158.62L541.3 164.86L534.3 164.86Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M547 157.42L551 157.42L549.8 163.66L545.8 163.66Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M553 156.65L558.5 156.65L557.3 162.89L551.8 162.89Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M560.5 155.55L563.7 155.55L562.5 161.79L559.3 161.79Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M565.7 154.71L572.7 154.71L571.5 160.95L564.5 160.95Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b3303a",
+            "path": "M478 169L502 169L502 198L478 198Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2a4ea0",
+            "path": "M502 169L528 169L528 198L502 198Z"
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M462 235H532V311H462Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#b51f2c",
+            "width": 3.3,
+            "path": "M465.5 218.5L475 229.3L483.2 240.5L490.2 252.2L497.2 263.8L504.500 277.500V311"
+          },
+          {
+            "type": "line",
+            "color": "#b51f2c",
+            "width": 3.3,
+            "path": "M560 203L549 218.5L538 233.5L527 248.5L516.5 263L504.500 279"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e39a94",
+            "path": "M426 90L436 96L445.5 100.2L455.21 102.9L464.92 105.03L474.62 106.59L484.33 107.58L494.04 108L503.75 107.86L513.46 107.14L523.17 105.85L532.88 103.99L542.58 101.57L552.29 98.57L562 95L562 106L552.29 109.57L542.58 112.57L532.88 114.99L523.17 116.85L513.46 118.14L503.75 118.86L494.04 119L484.33 118.58L474.62 117.59L464.92 116.03L455.21 113.9L445.5 111.2L436 107L426 102Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M431 97L436 100L434.800 104.500L429.800 101.700Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M438.500 101L444 103.200L442.800 107.700L437.300 105.500Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M448.7 103.66L454.2 103.66L453 108.94L447.5 108.94Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M456.2 105.71L459.4 105.71L458.2 110.99L455 110.99Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M461.4 106.92L468.4 106.92L467.2 112.2L460.2 112.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M472.9 109.04L476.9 109.04L475.7 114.32L471.7 114.32Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M478.9 109.83L484.4 109.83L483.2 115.11L477.7 115.11Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M486.4 110.5L489.6 110.5L488.4 115.78L485.2 115.78Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M491.6 110.77L498.6 110.77L497.4 116.05L490.4 116.05Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M503.1 110.79L507.1 110.79L505.9 116.07L501.9 116.07Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M509.1 110.48L514.6 110.48L513.4 115.76L507.9 115.76Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M516.6 109.79L519.8 109.79L518.6 115.07L515.4 115.07Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M521.8 109.11L528.8 109.11L527.6 114.39L520.6 114.39Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M533.3 107.02L537.3 107.02L536.1 112.3L532.1 112.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M539.3 105.62L544.8 105.62L543.6 110.9L538.1 110.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M546.8 103.55L550 103.55L548.8 108.83L545.6 108.83Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c4474a",
+            "path": "M552 101.93L559 101.93L557.8 107.21L550.8 107.21Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b3303a",
+            "path": "M475 120L497.08 120L497.08 146.68L475 146.68Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2a4ea0",
+            "path": "M497.08 120L521 120L521 146.68L497.08 146.68Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M466 180H540V238.500H466Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M438 95L446 95L446 104L438 104Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#b51f2c",
+            "width": 3.2,
+            "path": "M437 121L449 142L463 164L478.5 185.5L490.5 203.5L500 216.500"
+          },
+          {
+            "type": "line",
+            "color": "#b51f2c",
+            "width": 3.2,
+            "path": "M553 129L544.5 149L534.5 167L525.5 187L519 197.5L509.5 208.5L501.3 217.5L501 239"
+          }
+        ]
+      }
+    ]
+  }
 }

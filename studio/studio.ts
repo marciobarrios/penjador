@@ -2,7 +2,7 @@
 import { chromium } from "@playwright/test";
 import type { Browser } from "@playwright/test";
 import sharp from "sharp";
-import { CANVAS, SCALE, drawArtwork } from "./artwork.ts";
+import { CANVAS, SCALE, drawArtwork, drawOnNeck } from "./artwork.ts";
 import type { Library } from "./artwork.ts";
 import { templateName } from "./files.ts";
 import { compose } from "./compose.ts";
@@ -35,13 +35,18 @@ export class Studio {
     return known;
   }
 
-  private async draw(svg: string): Promise<Pixels> {
-    const [width, height] = [CANVAS.width * SCALE, CANVAS.height * SCALE];
+  /** The drawing as pixels: three numbers each or, with `see`, four, to see through where there is nothing. */
+  private async draw(
+    svg: string,
+    { width, height, see = false }: { width: number; height: number; see?: boolean },
+  ): Promise<Pixels> {
     const page = await this.browser.newPage({ viewport: { width, height } });
     try {
       await page.setContent(`<style>body{margin:0}svg{display:block}</style>${svg}`);
-      const png = await page.screenshot();
-      const { data, info } = await sharp(png).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+      const png = sharp(await page.screenshot({ omitBackground: see }));
+      const { data, info } = await (see ? png.ensureAlpha() : png.removeAlpha())
+        .raw()
+        .toBuffer({ resolveWithObject: true });
       return { data, width: info.width, height: info.height };
     } finally {
       await page.close();
@@ -51,11 +56,19 @@ export class Studio {
   /** Both pictures, as RGBA PNG files with the background cut out. */
   async make(spec: Spec, library: Library): Promise<Record<Technique, Buffer>> {
     const drawing = drawArtwork(spec, library);
-    const [body, sleeves] = await Promise.all([this.draw(drawing.body), this.draw(drawing.sleeves)]);
+    const size = { width: CANVAS.width * SCALE, height: CANVAS.height * SCALE };
+    const [body, sleeves] = await Promise.all([this.draw(drawing.body, size), this.draw(drawing.sleeves, size)]);
     const picture = async (technique: Technique): Promise<Buffer> => {
       const template = await this.template(templateName(technique, spec));
-      const pixels = compose(spec, { body, sleeves }, template, technique);
-      return sharp(pixels, { raw: { width: template.width, height: template.height, channels: 4 } })
+      const { width, height } = template;
+      const neck = await Promise.all(
+        (spec.neck?.[technique] ?? []).map(async (one) => ({
+          on: one.on,
+          pixels: await this.draw(drawOnNeck(one, spec.cut, library, { width, height }), { width, height, see: true }),
+        })),
+      );
+      const pixels = compose(spec, { body, sleeves, neck }, template, technique);
+      return sharp(pixels, { raw: { width, height, channels: 4 } })
         .resize({ width: PICTURE_WIDTH, kernel: "mitchell" })
         .png({ compressionLevel: 3 })
         .toBuffer();

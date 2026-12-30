@@ -11,44 +11,24 @@
       "color": "#fbfbfb"
     },
     {
+      "type": "pattern",
+      "piece": "patterns/hummel-1989-words",
+      "opacity": 0.38
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [9],
+      "width": 50
+    },
+    {
       "type": "shoulder-repeat",
-      "piece": "patterns/hummel-chevron",
-      "color": "#6a5fb8",
-      "at": 16.5,
-      "width": 33,
+      "piece": "patterns/hummel-chevron-1989",
+      "color": "#6353b3",
+      "at": 9,
+      "width": 60,
       "every": 36,
-      "starts": [20, 24]
-    },
-    {
-      "type": "group",
-      "clip": "half",
-      "layers": [
-        {
-          "type": "line",
-          "color": "#6a5fb8",
-          "width": 5,
-          "path": "M268 84C250 150 236 220 228 310"
-        }
-      ]
-    },
-    {
-      "type": "group",
-      "clip": "half",
-      "mirrored": true,
-      "layers": [
-        {
-          "type": "line",
-          "color": "#6a5fb8",
-          "width": 5,
-          "path": "M268 84C250 150 236 220 228 310"
-        }
-      ]
-    },
-    {
-      "type": "line",
-      "color": "#6a5fb8",
-      "width": 8,
-      "path": "M428 130L491 242L554 130"
+      "starts": [20, 5]
     }
   ],
   "sleeves": [
@@ -57,13 +37,31 @@
       "color": "#fbfbfb"
     },
     {
+      "type": "pattern",
+      "piece": "patterns/hummel-1989-words-sleeves",
+      "opacity": 0.38
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [9],
+      "width": 50
+    },
+    {
       "type": "shoulder-repeat",
-      "piece": "patterns/hummel-chevron",
-      "color": "#6a5fb8",
-      "at": 16.5,
-      "width": 33,
+      "piece": "patterns/hummel-chevron-1989",
+      "color": "#6353b3",
+      "at": 9,
+      "width": 60,
       "every": 36,
-      "starts": [20, 24]
+      "starts": [20, 11]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9c9d0",
+      "at": [24],
+      "width": 1,
+      "opacity": 0.6
     }
   ],
   "collar": {
@@ -71,29 +69,185 @@
     "placket": "#fbfbfb"
   },
   "inside": "#fbfbfb",
-  "cuffs": "#fbfbfb",
   "pieces": [
     {
-      "piece": "makers/hummel-1985",
-      "x": 352,
-      "y": 262,
-      "width": 112,
-      "color": "#6a5fb8"
+      "piece": "makers/hummel-1990",
+      "x": 350,
+      "y": 276,
+      "width": 122,
+      "color": "#6353b3"
     },
     {
-      "piece": "crests/real-madrid-1987",
-      "x": 640,
-      "y": 250,
-      "width": 64
+      "piece": "crests/real-madrid-1989",
+      "x": 630,
+      "y": 268,
+      "width": 68
     },
     {
-      "piece": "sponsors/reny-picot",
+      "piece": "sponsors/reny-picot-1989",
       "x": 493,
-      "y": 382,
-      "width": 345
+      "y": 404,
+      "width": 365
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1989%E2%80%9390_Real_Madrid_CF_season&oldid=1388474111"],
   "differences": [],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
+    "The small print of the label inside the neck cannot be read in the photos, so it is drawn as lines.",
+    "The real shirt has no button. The photo template leaves a faint shadow of one under the V."
+  ],
+  "sleeveEnds": "open",
+  "neck": {
+    "photo": [
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#6353b3",
+            "width": 7,
+            "path": "M246 177L252.600 201L259.700 221L263 237L267 260L269.600 280L269 300L267 318L264 339L260 358L252 377L249 390"
+          },
+          {
+            "type": "line",
+            "color": "#6353b3",
+            "width": 7,
+            "path": "M759 183L755 200L748 220L741.500 242L738 262L735.500 280L735 300L737 320L741 340L745 360L750 378L757 395"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/hummel-1989-label",
+            "x": 503,
+            "y": 172,
+            "width": 56
+          }
+        ],
+        "layers": []
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M462 212L436 226L435 240L453 261L467 279L481 300L500 322L521 311L540 284L556 258L566 236L564 214L560 200L504 276Z"
+          },
+          {
+            "type": "line",
+            "color": "#d4d4da",
+            "width": 1.1,
+            "path": "M435 240L453 261L467 279L481 300L500 322L521 311"
+          },
+          {
+            "type": "line",
+            "color": "#6353b3",
+            "width": 9,
+            "path": "M446 219L451.400 226L469 247L482.400 265.700L492.400 282.700L499 296"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M504 275L487 308L500 322L521 311L540 284L556 258L566 236L564 214L560 200L522 243Z"
+          },
+          {
+            "type": "line",
+            "color": "#d4d4da",
+            "width": 1,
+            "path": "M504 276L487 308"
+          },
+          {
+            "type": "line",
+            "color": "#6353b3",
+            "width": 9,
+            "path": "M571 210L561 226L549 243L533 262L518 281L505 299L493 315"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#6353b3",
+            "width": 7,
+            "path": "M246 137L246 149L245 167L244.600 187L246 202.600L245.400 223L245 241L243.400 258.700L241.300 276.600L240.300 295.700L238.300 313.500L235.700 332.700"
+          },
+          {
+            "type": "line",
+            "color": "#6353b3",
+            "width": 7,
+            "path": "M751 137L752 152L753 172L754 191L756 209L757 228L757 246L759 265L762 283L766 300L769 321L773 338"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/hummel-1989-label",
+            "x": 497,
+            "y": 124,
+            "width": 46
+          }
+        ],
+        "layers": []
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M440 150L430 172L455 205L480 238L502 262L535 232L560 200L572 168L560 140L502 214Z"
+          },
+          {
+            "type": "line",
+            "color": "#d4d4da",
+            "width": 1.1,
+            "path": "M430 172L455 205L480 238L502 262L535 232L560 200L572 168"
+          },
+          {
+            "type": "line",
+            "color": "#6353b3",
+            "width": 8,
+            "path": "M441 153L448 162L463 183.500L479 202.500L496 223"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M502 214L488 246L502 262L535 232L560 200L572 168L560 140L545 157L530 190Z"
+          },
+          {
+            "type": "line",
+            "color": "#d4d4da",
+            "width": 1,
+            "path": "M502 215L489 245"
+          },
+          {
+            "type": "line",
+            "color": "#6353b3",
+            "width": 8,
+            "path": "M561 148L557 160L549 180L537 201L517 224L495 253"
+          }
+        ]
+      }
+    ]
+  }
 }

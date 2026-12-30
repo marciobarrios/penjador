@@ -5,6 +5,7 @@
   "kind": "home",
   "status": "draft",
   "cut": "polo",
+  "sleeveEnds": "open",
   "body": [
     {
       "type": "fill",
@@ -17,33 +18,33 @@
         {
           "type": "shape",
           "color": "#fbfbfb",
-          "path": "M150 300L214 246C262 262 278 330 280 430L276 800H150Z"
+          "path": "M150 266L201.5 280L222 285.5C254 294 272 320 278 374C280 440 277 640 275 800V800H-440V221Z"
         },
         {
           "type": "line",
           "color": "#171717",
           "width": 6,
-          "path": "M200 238C262 262 278 330 280 430L276 800"
+          "path": "M150 266L201.5 280L222 285.5C254 294 272 320 278 374C280 440 277 640 275 800"
         }
       ]
     },
     {
       "type": "group",
       "clip": "half",
-      "mirrored": true,
       "layers": [
         {
           "type": "shape",
           "color": "#fbfbfb",
-          "path": "M150 300L214 246C262 262 278 330 280 430L276 800H150Z"
+          "path": "M150 266L201.5 280L222 285.5C254 294 272 320 278 374C280 440 277 640 275 800V800H-440V221Z"
         },
         {
           "type": "line",
           "color": "#171717",
           "width": 6,
-          "path": "M200 238C262 262 278 330 280 430L276 800"
+          "path": "M150 266L201.5 280L222 285.5C254 294 272 320 278 374C280 440 277 640 275 800"
         }
-      ]
+      ],
+      "mirrored": true
     }
   ],
   "sleeves": [
@@ -52,16 +53,72 @@
       "color": "#f8bd22"
     },
     {
-      "type": "shoulder-lines",
-      "color": "#fbfbfb",
-      "at": [200],
-      "width": 130
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M-20 221L150 268.5C172 274.6 192 280.8 206 282.7C220 284.4 230 286.8 240 291.2L290 318V800H-440V221Z"
+        },
+        {
+          "type": "line",
+          "color": "#171717",
+          "width": 6,
+          "path": "M-20 221L150 268.5C172 274.6 192 280.8 206 282.7C220 284.4 230 286.8 240 291.2L290 318"
+        }
+      ]
     },
     {
-      "type": "shoulder-lines",
-      "color": "#171717",
-      "at": [134],
-      "width": 6
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M-20 221L150 268.5C172 274.6 192 280.8 206 282.7C220 284.4 230 286.8 240 291.2L290 318V800H-440V221Z"
+        },
+        {
+          "type": "line",
+          "color": "#171717",
+          "width": 6,
+          "path": "M-20 221L150 268.5C172 274.6 192 280.8 206 282.7C220 284.4 230 286.8 240 291.2L290 318"
+        }
+      ],
+      "mirrored": true
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#171717",
+          "path": "M-32.6 105.1L51.0 89.9Q81.3 206.3 95.8 330.7L11.2 346.1Z"
+        },
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M-32.6 105.1L30.8 93.5Q60.9 199.9 78.1 333.9L11.2 346.1Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#171717",
+          "path": "M-32.6 105.1L51.0 89.9Q81.3 206.3 95.8 330.7L11.2 346.1Z"
+        },
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M-32.6 105.1L30.8 93.5Q60.9 199.9 78.1 333.9L11.2 346.1Z"
+        }
+      ],
+      "mirrored": true
     }
   ],
   "collar": {
@@ -69,34 +126,178 @@
     "placket": "#f8bd22"
   },
   "inside": "#f8bd22",
-  "cuffs": "#171717",
   "pieces": [
     {
       "piece": "makers/nike",
-      "x": 362,
-      "y": 240,
-      "width": 58,
-      "color": "#171717"
-    },
-    {
-      "piece": "crests/borussia-dortmund",
-      "x": 612,
-      "y": 234,
-      "width": 56
-    },
-    {
-      "piece": "sponsors/s-oliver",
-      "x": 493,
-      "y": 332,
-      "width": 300,
+      "x": 378,
+      "y": 285,
+      "width": 54,
       "color": "#171717",
       "outline": {
-        "color": "#171717",
-        "width": 3
+        "color": "#fbfbfb",
+        "width": 1.3
       }
+    },
+    {
+      "piece": "crests/borussia-dortmund-1998",
+      "x": 594,
+      "y": 262,
+      "width": 58
+    },
+    {
+      "piece": "sponsors/s-oliver-1998",
+      "x": 487,
+      "y": 358,
+      "width": 262,
+      "outline": {
+        "color": "#f2a818",
+        "width": 2.6
+      },
+      "rotate": 1.8
+    },
+    {
+      "piece": "makers/nike-fit-1998",
+      "x": 315,
+      "y": 684,
+      "width": 54
+    },
+    {
+      "piece": "makers/nike-team-tag-1998",
+      "x": 643,
+      "y": 701,
+      "width": 80
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1998%E2%80%9399_Borussia_Dortmund_season&oldid=1388477000"],
   "differences": [],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
+    "The size on the Nike label near the hem changes from shirt to shirt: it is the M of the clearest photo."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-label-1998",
+            "x": 491,
+            "y": 180,
+            "width": 27
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cf961a",
+            "width": 0.8,
+            "path": "M447 226L462 262L488 309.5L527 311L541 262L547 236"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M441 192L464 216L477.1 234.4L494.1 258.8L504.5 271L503 273L490 263L470 241L449 225L440 222Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M566 190L557 203.6L545.9 220.7L516.6 259.3L504.5 271L505 274.5L518 265L534 250L549 237L562.5 229L563 190Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M275 330L275 1000L0 1000L0 330Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M1000 330L1000 1000L700 1000L700 330Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-label-1998",
+            "x": 493,
+            "y": 136,
+            "width": 23
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M434 112L448.7 138.7L472 174L501.2 214.3L499 216L482 199L464 181L445 163Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M556 112L551.3 130L528 175.3L524.7 184L517.3 196L501.2 214.3L502.5 217L520 203L535 186L555 160Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cf961a",
+            "width": 0.8,
+            "path": "M447 164L465 205L486 249L514 248L530 205L549 168"
+          },
+          {
+            "type": "line",
+            "color": "#cf961a",
+            "width": 0.9,
+            "path": "M501.2 215L486 249"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M434 99.2L436 100.1L438 100.9L440 101.8L442 102.5L444 103.2L446 103.8L448 104.4L450 105L452 105.4L452 89.8L450 89.4L448 89L446 88.5L444 88L442 87.5L440 86.9L438 86.3L436 85.6L434 85L432 84.3L430 83.7L428 83L426 82.4L424.7 82L425.5 84.6L426.5 87.8L427.5 90.9L428.5 94L429.5 97L429.6 97.3L430 97.5L432 98.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M275 270L275 1000L0 1000L0 270Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M1000 270L1000 1000L700 1000L700 270Z"
+          }
+        ]
+      }
+    ]
+  }
 }
