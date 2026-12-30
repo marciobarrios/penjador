@@ -8,52 +8,97 @@
   "body": [
     {
       "type": "fill",
-      "color": "#122aa8"
+      "color": "#1f3fb4"
     },
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#ae0720",
+      "color": "#b5202f",
       "bars": [
-        [284.5, 134],
-        [567.5, 134]
+        [333, 120],
+        [583, 120]
       ]
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#0c1540",
+      "start": -450,
+      "every": 17,
+      "width": 5,
+      "opacity": 0.15
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1f3fb4",
+      "at": [16],
+      "width": 32
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "patterns/slanted-block",
+      "color": "#b5202f",
+      "at": 16,
+      "width": 24,
+      "every": 37,
+      "starts": [12, 12]
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#1a32b4"
+      "color": "#1f3fb4"
     },
     {
       "type": "shoulder-lines",
-      "color": "#ae0720",
-      "at": [219],
-      "width": 79
+      "color": "#b5202f",
+      "at": [205],
+      "width": 80
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#0c1540",
+      "start": -450,
+      "every": 17,
+      "width": 5,
+      "opacity": 0.15
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1f3fb4",
+      "at": [16],
+      "width": 32
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "patterns/slanted-block",
+      "color": "#b5202f",
+      "at": 16,
+      "width": 24,
+      "every": 37,
+      "starts": [12, 12]
     }
   ],
   "collar": {
-    "color": "#1a32b4"
+    "color": "#1f3fb4"
   },
-  "inside": "#122aa8",
+  "inside": "#1f3fb4",
+  "cuffs": "#1f3fb4",
   "pieces": [
     {
       "piece": "makers/meyba",
       "x": 366,
-      "y": 258,
-      "width": 37.7
+      "y": 250,
+      "width": 40
     },
     {
-      "piece": "crests/barcelona-1992",
-      "x": 622,
-      "y": 262,
-      "width": 76.6
+      "piece": "crests/barcelona-1974",
+      "x": 634,
+      "y": 270,
+      "width": 68
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_FC_Barcelona_season&oldid=1388444365"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The stripes are narrower and the shoulders have the tape of Meyba.",
-    "The crest has F.C.B. on a gold band, and a smaller ball."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

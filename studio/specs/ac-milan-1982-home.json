@@ -8,7 +8,7 @@
   "body": [
     {
       "type": "fill",
-      "color": "#c71e2c"
+      "color": "#e02a20"
     },
     {
       "type": "bars",
@@ -34,25 +34,25 @@
     },
     {
       "type": "shoulder-lines",
-      "color": "#c71e2c",
+      "color": "#e02a20",
       "at": [-6],
       "width": 30
     },
     {
       "type": "shoulder-lines",
-      "color": "#c71e2c",
+      "color": "#e02a20",
       "at": [49],
       "width": 27
     },
     {
       "type": "shoulder-lines",
-      "color": "#c71e2c",
+      "color": "#e02a20",
       "at": [112],
       "width": 27
     },
     {
       "type": "shoulder-lines",
-      "color": "#c71e2c",
+      "color": "#e02a20",
       "at": [166],
       "width": 27
     }
@@ -60,33 +60,31 @@
   "collar": {
     "color": "#171717"
   },
-  "inside": "#c71e2c",
+  "inside": "#e02a20",
   "pieces": [
     {
       "piece": "makers/ennerre",
-      "x": 366,
-      "y": 258,
-      "width": 75
+      "x": 372,
+      "y": 240,
+      "width": 50
     },
     {
-      "piece": "crests/ac-milan-1979",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "piece": "crests/gold-star",
+      "x": 616,
+      "y": 238,
+      "width": 42
     },
     {
       "piece": "sponsors/hitachi",
       "x": 493,
-      "y": 420,
+      "y": 330,
       "width": 330,
       "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1982%E2%80%9383_AC_Milan_season&oldid=1388499461"],
   "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The sleeves have a design that could not be read.",
-    "The red is brighter in photos.",
-    "It had only the star, without the devil."
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The photo has long sleeves."
   ]
 }

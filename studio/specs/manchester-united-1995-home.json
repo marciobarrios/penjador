@@ -8,50 +8,54 @@
   "body": [
     {
       "type": "fill",
-      "color": "#b71425"
+      "color": "#c91822"
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#b71425"
+      "color": "#c91822"
     }
   ],
   "collar": {
     "color": "#171717",
     "trims": [
       {
-        "from": 0.8,
-        "to": 1.01,
-        "color": "#b71425"
+        "from": 0.84,
+        "to": 0.94,
+        "color": "#fbfbfb"
       }
     ]
   },
-  "inside": "#b71425",
+  "inside": "#fbfbfb",
+  "cuffs": "#c91822",
   "pieces": [
     {
       "piece": "makers/umbro",
-      "x": 366,
-      "y": 258,
-      "width": 84,
+      "x": 354,
+      "y": 238,
+      "width": 62,
       "color": "#fbfbfb"
     },
     {
-      "piece": "crests/manchester-united-1992",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "piece": "crests/manchester-united-1994",
+      "x": 632,
+      "y": 240,
+      "width": 82
     },
     {
       "piece": "sponsors/sharp",
       "x": 493,
-      "y": 420,
-      "width": 330,
+      "y": 330,
+      "width": 290,
       "color": "#fbfbfb"
     }
   ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1995%E2%80%9396_Manchester_United_F.C._season&oldid=1388241579"
   ],
-  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt."]
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The cloth has a print of the stadium that is not drawn."
+  ]
 }

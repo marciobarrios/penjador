@@ -6,6 +6,9 @@ import type { Neck } from "./neck.ts";
 import type { Color } from "./pixels.ts";
 import { cloth, contrast, luminance, toHex } from "./pixels.ts";
 
+/** The first note of a draft. Whoever corrects one by hand takes it away, and then it is never written again. */
+export const UNTOUCHED = "Written from Wikipedia's kit drawing, without a photo of the shirt.";
+
 export interface Facts {
   id: string;
   team: string;
@@ -129,6 +132,6 @@ export function draft(facts: Facts, reading: Reading, neck: Neck, logos: Logos):
     ...(reading.cuffs === null ? null : { cuffs: reading.cuffs }),
     pieces,
     sources: facts.sources,
-    notes: ["Written from Wikipedia's kit drawing, without a photo of the shirt.", ...notes],
+    notes: [UNTOUCHED, ...notes],
   };
 }

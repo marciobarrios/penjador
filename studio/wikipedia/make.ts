@@ -8,7 +8,7 @@ import type { KitPeriodRecord } from "../../scripts/fetch-kit-periods.ts";
 import { readSpec, specFile, specIds } from "../files.ts";
 import { specSchema } from "../spec.ts";
 import { commonsFile } from "./commons.ts";
-import { draft } from "./draft.ts";
+import { draft, UNTOUCHED } from "./draft.ts";
 import { ARM, BODY, readDrawing } from "./drawing.ts";
 import type { Reading } from "./drawing.ts";
 import { logosOf } from "./logos.ts";
@@ -87,7 +87,13 @@ const seenSchema = z.record(
   }),
 );
 
-/** Keeps the drafts there are, which someone may have corrected. `again` writes them anew, but never approved ones. */
+/** A draft nobody has corrected or approved, so that writing it again loses nothing. */
+async function untouched(id: string): Promise<boolean> {
+  const { status, notes } = await readSpec(id);
+  return status === "draft" && notes.includes(UNTOUCHED);
+}
+
+/** Keeps the drafts there are. `again` writes anew those that nobody has touched. */
 export async function makeDrafts(count: number, again: boolean, log: (line: string) => void): Promise<Array<Drafted>> {
   const seed = path.join(ROOT, "db", "seed");
   // oxlint-disable-next-line typescript/no-unsafe-type-assertion -- our own file
@@ -113,7 +119,7 @@ export async function makeDrafts(count: number, again: boolean, log: (line: stri
   for (const season of chosen) {
     const { drawing, club, year } = season;
     const id = `${club.slug}-${year}-home`;
-    if (existing.has(id) && (!again || (await readSpec(id)).status === "approved")) {
+    if (existing.has(id) && !(again && (await untouched(id)))) {
       log(`${id}: kept as it is`);
       continue;
     }

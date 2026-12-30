@@ -4,45 +4,54 @@
   "season": "1980-81",
   "kind": "home",
   "status": "draft",
-  "cut": "crew",
+  "cut": "v",
   "body": [
     {
       "type": "fill",
-      "color": "#a2001a"
+      "color": "#651233"
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#3cace3"
-    },
-    {
-      "type": "cuff-lines",
-      "color": "#970333",
-      "at": [17],
-      "width": 33
+      "color": "#4a90d9"
     }
   ],
   "collar": {
-    "color": "#66ccff"
+    "color": "#651233",
+    "trims": [
+      {
+        "from": 0.2,
+        "to": 0.38,
+        "color": "#4a90d9"
+      },
+      {
+        "from": 0.62,
+        "to": 0.8,
+        "color": "#4a90d9"
+      }
+    ]
   },
-  "inside": "#a2001a",
-  "cuffs": "#970333",
+  "inside": "#651233",
+  "cuffs": "#4a90d9",
   "pieces": [
     {
       "piece": "makers/umbro-1980",
-      "x": 366,
-      "y": 258,
-      "width": 71.5,
-      "color": "#66ccff"
+      "x": 352,
+      "y": 228,
+      "width": 56,
+      "color": "#fbfbfb"
     },
     {
       "piece": "crests/aston-villa-1973",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "x": 632,
+      "y": 240,
+      "width": 96
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1980%E2%80%9381_Aston_Villa_F.C._season&oldid=1388241927"],
-  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt."]
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The photo has long sleeves."
+  ]
 }

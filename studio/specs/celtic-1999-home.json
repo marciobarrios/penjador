@@ -4,7 +4,7 @@
   "season": "1999-00",
   "kind": "home",
   "status": "draft",
-  "cut": "crew",
+  "cut": "v",
   "body": [
     {
       "type": "fill",
@@ -13,25 +13,17 @@
     {
       "type": "bars",
       "direction": "horizontal",
-      "color": "#0f9735",
+      "color": "#1c8138",
       "bars": [
-        [40, 65],
-        [172.5, 27],
-        [307.5, 67.5],
-        [442.5, 67.5],
-        [577.5, 67.5],
-        [712.5, 107.5]
+        [44, 60],
+        [147, 60],
+        [250, 60],
+        [353, 60],
+        [456, 60],
+        [559, 60],
+        [662, 60],
+        [765, 60]
       ]
-    },
-    {
-      "type": "shape",
-      "color": "#fbfbfb",
-      "path": "M150 307.5L254.7 307.5L239.8 361.5L150 375Z"
-    },
-    {
-      "type": "shape",
-      "color": "#fbfbfb",
-      "path": "M731.3 307.5L840 307.5L840 375L746.2 375Z"
     }
   ],
   "sleeves": [
@@ -41,48 +33,66 @@
     },
     {
       "type": "cuff-lines",
-      "color": "#0f9735",
-      "at": [103],
-      "width": 7
+      "color": "#1c8138",
+      "at": [14],
+      "width": 28
     },
     {
       "type": "cuff-lines",
-      "color": "#0f9735",
-      "at": [30],
-      "width": 33
+      "color": "#fbfbfb",
+      "at": [10],
+      "width": 5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1c8138",
+      "at": [92],
+      "width": 46
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1c8138",
+      "at": [180],
+      "width": 40
     }
   ],
   "collar": {
-    "color": "#171717"
+    "color": "#fbfbfb",
+    "trims": [
+      {
+        "from": 0.3,
+        "to": 0.42,
+        "color": "#1c8138"
+      },
+      {
+        "from": 0.62,
+        "to": 0.74,
+        "color": "#1c8138"
+      }
+    ]
   },
-  "inside": "#fbfbfb",
+  "inside": "#1c8138",
   "pieces": [
     {
       "piece": "makers/umbro",
-      "x": 366,
-      "y": 258,
-      "width": 84,
+      "x": 362,
+      "y": 229,
+      "width": 62,
       "color": "#171717"
     },
     {
-      "piece": "crests/celtic-1995",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "piece": "crests/celtic-1999",
+      "x": 636,
+      "y": 236,
+      "width": 78
     },
     {
-      "piece": "sponsors/ntl",
+      "piece": "sponsors/ntl-1999",
       "x": 493,
-      "y": 420,
-      "width": 301.2,
-      "color": "#171717"
+      "y": 383,
+      "width": 265
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1999%E2%80%932000_Celtic_F.C._season&oldid=1388277584"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The sleeves have a design that could not be read.",
-    "The hoops of the sleeves are missing or too thin.",
-    "The collar is black instead of green and white."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

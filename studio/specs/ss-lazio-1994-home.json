@@ -8,52 +8,53 @@
   "body": [
     {
       "type": "fill",
-      "color": "#7dbeff"
+      "color": "#7ab4de"
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#79b8f7"
-    },
-    {
-      "type": "cuff-lines",
-      "color": "#fbfbfb",
-      "at": [17],
-      "width": 33
+      "color": "#7ab4de"
     }
   ],
   "collar": {
-    "color": "#fbfbfb"
+    "color": "#f4f1ea",
+    "trims": [
+      {
+        "from": 0.8,
+        "to": 0.88,
+        "color": "#16264f"
+      }
+    ],
+    "placket": "#7ab4de"
   },
-  "inside": "#7dbeff",
-  "cuffs": "#fbfbfb",
+  "inside": "#7ab4de",
+  "cuffs": "#f4f1ea",
   "pieces": [
     {
       "piece": "makers/umbro",
-      "x": 366,
-      "y": 258,
-      "width": 84,
-      "color": "#171717"
+      "x": 356,
+      "y": 248,
+      "width": 76,
+      "color": "#16264f"
     },
     {
-      "piece": "crests/ss-lazio",
-      "x": 622,
-      "y": 262,
-      "width": 73.6
+      "piece": "crests/ss-lazio-1993",
+      "x": 640,
+      "y": 246,
+      "width": 96
     },
     {
       "piece": "sponsors/banca-di-roma",
       "x": 493,
-      "y": 420,
-      "width": 250.9,
-      "color": "#141b30"
+      "y": 362,
+      "width": 245,
+      "color": "#16264f"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_SS_Lazio_season&oldid=1388255790"],
   "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "It has white cuffs with a navy line.",
-    "The crest has the eagle above."
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The cloth has a pale crest printed that is not drawn."
   ]
 }

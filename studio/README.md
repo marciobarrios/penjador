@@ -57,7 +57,8 @@ It helps, but it does not replace looking. Measured in December 2026 with 33 pla
 `draft` reads the infobox of season articles ("1994–95 FC Barcelona season"), whose shirts are drawings of 38 × 59
 points in Commons. Code in `wikipedia/` turns them into layers, and `db/seed/kit-periods.json` says who made and who
 sponsored the shirt. No model is asked: Gemini 2.5 Flash took the contour of the neck for a black collar, and code does
-not. It keeps the drafts there are, which someone may have corrected; `--force` writes them again, unless approved.
+not. It keeps the drafts there are, which someone may have corrected; `--force` writes
+again those nobody has corrected or approved.
 
 Measured in December 2026 with 50 clubs and one season of each between 1980 and 2002, picked by a hash:
 
@@ -66,8 +67,8 @@ Measured in December 2026 with 50 clubs and one season of each between 1980 and 
 | Cloth: colours, stripes, sleeves | 35    | 15                       | –       |
 | Neck: shape and colours          | 45    | 5                        | –       |
 
-That is by eye against Wikipedia's drawing. **Photos of the real shirts are harder on them.** 33 of the 50 were then put
-next to one, most of them from the same season:
+That is by eye against Wikipedia's drawing. **Photos of the real shirts are harder on them**, so do not publish a draft
+that nobody has put next to one. 33 of the 50 were:
 
 | Part                             | Differ from the photo, of 33 |
 | -------------------------------- | ---------------------------- |
@@ -75,17 +76,19 @@ next to one, most of them from the same season:
 | Neck: shape and colours          | 15                           |
 | Crest: version, colours          | 19                           |
 
-- Only Bologna 2001 and Valencia 2002 had nothing to correct. Three were corrected by hand with the photo, in part:
-  Fulham 1982, Leicester 2002 and Nottingham Forest 1992. `draft --force` would undo that.
-- The other 17 were not compared with photos, so expect the same from them.
+All 50 were then corrected by hand with a photo of each. Their notes say so, and `draft --force` leaves them alone.
+
+- What is still different is in the notes of each spec: mostly prints that are simplified or not drawn.
+- Three photos are weaker than the rest: Palmeiras 1996 is 250 pixels wide, and those of Watford 1992 and Manchester
+  United 1995 are from the season before.
+- Shirts photographed with long sleeves are drawn with short ones.
 - All 50 have a maker's logo and a crest. 45 have a sponsor and the other five had none.
 - Most of the wrong crests are the club's crest of those years, but not the version sewn on that shirt.
-- The sponsor of Watford 1992 is in a colour nobody checked: the photo is of the season before.
-- `wikipedia/looked-at.json` says what is wrong in each one, and it goes to the notes of the spec.
+- `wikipedia/looked-at.json` says what was wrong in each draft. It goes to the notes of a draft that is written again.
 - The reader was improved while looking at these same 50, so expect somewhat worse from others.
 - What fails is thin: lines of one point, tapes with logos, prints, and sleeves with several designs.
-- Which years each logo of a maker or a sponsor is right for (`wikipedia/logos.ts`) was mostly written from memory.
-  Check it when approving.
+- Which years each logo of a maker or a sponsor is right for (`wikipedia/logos.ts`) was mostly written from memory,
+  except for the versions seen in the photos. Check it when approving.
 - Commons allows some 17 to 45 files every ten minutes. When it says no, wait and run it again.
 
 ## Adding a shirt

@@ -4,21 +4,22 @@
   "season": "1996-97",
   "kind": "home",
   "status": "draft",
-  "cut": "crew",
+  "cut": "polo",
   "body": [
     {
       "type": "fill",
-      "color": "#0093e0"
+      "color": "#2150cf"
     },
     {
       "type": "bars",
       "direction": "vertical",
       "color": "#171717",
       "bars": [
-        [254.7, 59.6],
-        [388.7, 59.6],
-        [537.7, 59.6],
-        [671.7, 59.6]
+        [133, 80],
+        [293, 80],
+        [453, 80],
+        [613, 80],
+        [773, 80]
       ]
     }
   ],
@@ -29,47 +30,55 @@
     },
     {
       "type": "shoulder-lines",
-      "color": "#0093e0",
-      "at": [67],
-      "width": 63
+      "color": "#2150cf",
+      "at": [66],
+      "width": 42
     },
     {
       "type": "shoulder-lines",
-      "color": "#0093e0",
-      "at": [223],
-      "width": 70
+      "color": "#2150cf",
+      "at": [150],
+      "width": 44
     }
   ],
   "collar": {
-    "color": "#0093e0"
+    "color": "#171717",
+    "trims": [
+      {
+        "from": 0.8,
+        "to": 0.92,
+        "color": "#2150cf"
+      }
+    ],
+    "placket": "#2150cf"
   },
-  "inside": "#0093e0",
+  "inside": "#171717",
+  "cuffs": "#171717",
   "pieces": [
     {
       "piece": "makers/asics",
-      "x": 366,
-      "y": 258,
+      "x": 360,
+      "y": 232,
       "width": 84,
       "color": "#fbfbfb"
     },
     {
-      "piece": "crests/atalanta",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "piece": "crests/atalanta-1993",
+      "x": 632,
+      "y": 232,
+      "width": 50
     },
     {
       "piece": "sponsors/somet",
       "x": 493,
-      "y": 420,
-      "width": 330,
+      "y": 322,
+      "width": 310,
       "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Atalanta_BC_season&oldid=1388476841"],
   "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The blue is darker in photos.",
-    "The crest is an oval with a gold edge."
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The cloth has a print that is not drawn."
   ]
 }

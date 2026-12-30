@@ -8,51 +8,60 @@
   "body": [
     {
       "type": "fill",
-      "color": "#fbfbfb"
+      "color": "#f7f7f5"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/checks",
+      "color": "#c3c7cc",
+      "opacity": 0.4
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#fbfbfb"
+      "color": "#f7f7f5"
     },
     {
-      "type": "cuff-lines",
-      "color": "#171717",
-      "at": [10],
-      "width": 20
+      "type": "pattern",
+      "piece": "patterns/checks",
+      "color": "#c3c7cc",
+      "opacity": 0.4
     }
   ],
   "collar": {
-    "color": "#171717"
+    "color": "#171717",
+    "trims": [
+      {
+        "from": 0.8,
+        "to": 0.94,
+        "color": "#9a9a9a"
+      }
+    ]
   },
-  "inside": "#fbfbfb",
+  "inside": "#f7f7f5",
   "cuffs": "#171717",
   "pieces": [
     {
       "piece": "makers/le-coq-sportif-triangle",
-      "x": 366,
-      "y": 258,
-      "width": 55.5,
-      "color": "#171717"
+      "x": 395,
+      "y": 240,
+      "width": 46,
+      "color": "#cf2230"
     },
     {
       "piece": "crests/swansea-city-1992",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "x": 592,
+      "y": 236,
+      "width": 48
     },
     {
       "piece": "sponsors/evening-post",
       "x": 493,
-      "y": 420,
-      "width": 330
+      "y": 328,
+      "width": 290
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Swansea_City_A.F.C._season&oldid=1388291706"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "It has checked trims.",
-    "The logo of the maker is red and the crest is small and pale."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

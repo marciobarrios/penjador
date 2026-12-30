@@ -4,79 +4,124 @@
   "season": "1985-86",
   "kind": "home",
   "status": "draft",
-  "cut": "polo",
+  "cut": "v",
   "body": [
     {
       "type": "fill",
-      "color": "#c71e2c"
+      "color": "#c8202f"
     },
     {
-      "type": "shape",
-      "color": "#fbfbfb",
-      "path": "M150 40L314.3 40L314.3 226.5L254.7 334.5L150 388.5Z"
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#7a0d18",
+      "start": -442,
+      "every": 62,
+      "width": 31,
+      "opacity": 0.16
     },
     {
-      "type": "shape",
-      "color": "#fbfbfb",
-      "path": "M671.7 40L840 40L840 388.5L671.7 226.5Z"
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#fbfbfb"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#fbfbfb"
+        }
+      ]
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#c71e2c"
-    },
-    {
-      "type": "cuff-lines",
-      "color": "#171717",
-      "at": [161],
-      "width": 95
+      "color": "#c8202f"
     },
     {
       "type": "cuff-lines",
       "color": "#fbfbfb",
-      "at": [7],
-      "width": 13
+      "at": [182],
+      "width": 100
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#171717",
+      "at": [112],
+      "width": 40
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbfbfb",
+      "at": [7, 29],
+      "width": 6
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#171717",
+      "at": [18],
+      "width": 8
     }
   ],
   "collar": {
-    "color": "#fbfbfb",
+    "color": "#c8202f",
     "trims": [
       {
-        "from": 0.8,
-        "to": 1.01,
-        "color": "#c71e2c"
+        "from": 0.08,
+        "to": 0.2,
+        "color": "#fbfbfb"
+      },
+      {
+        "from": 0.52,
+        "to": 0.64,
+        "color": "#fbfbfb"
+      },
+      {
+        "from": 0.28,
+        "to": 0.44,
+        "color": "#171717"
+      },
+      {
+        "from": 0.76,
+        "to": 0.92,
+        "color": "#171717"
       }
     ]
   },
-  "inside": "#c71e2c",
-  "cuffs": "#fbfbfb",
+  "inside": "#c8202f",
   "pieces": [
     {
-      "piece": "makers/patrick",
-      "x": 366,
-      "y": 258,
-      "width": 84,
-      "color": "#fbfbfb"
-    },
-    {
-      "piece": "crests/southampton-1974",
-      "x": 622,
-      "y": 262,
-      "width": 80.9
+      "piece": "crests/southampton-1985",
+      "x": 493,
+      "y": 268,
+      "width": 84
     },
     {
       "piece": "sponsors/draper-tools",
       "x": 493,
-      "y": 420,
-      "width": 269,
+      "y": 370,
+      "width": 250,
+      "color": "#fbfbfb"
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "makers/patrick-1985",
+      "x": 101.0,
+      "y": 202.5,
+      "width": 24,
+      "rotate": 79.4,
       "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1985%E2%80%9386_Southampton_F.C._season&oldid=1388510480"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "It has a V with a checked trim, not a polo collar.",
-    "It has the crest of the centenary, round and in the middle."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

@@ -8,50 +8,55 @@
   "body": [
     {
       "type": "fill",
-      "color": "#b20b21"
+      "color": "#d51c2b"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1985-diagonals"
     },
     {
       "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [17, 34, 51],
+      "at": [12, 29, 46],
       "width": 9
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#b20b21"
+      "color": "#d51c2b"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [12, 29, 46],
+      "width": 9
     }
   ],
   "collar": {
-    "color": "#b20b21"
+    "color": "#fbfbfb"
   },
-  "inside": "#b20b21",
+  "inside": "#fbfbfb",
   "pieces": [
     {
       "piece": "makers/adidas-trefoil-word",
-      "x": 366,
-      "y": 258,
-      "width": 53.5,
+      "x": 382,
+      "y": 228,
+      "width": 46,
       "color": "#fbfbfb"
     },
     {
-      "piece": "crests/bayern-munich-1954",
-      "x": 622,
-      "y": 262,
-      "width": 84
-    },
-    {
-      "piece": "sponsors/commodore",
+      "piece": "sponsors/commodore-1984",
       "x": 493,
-      "y": 420,
-      "width": 330,
+      "y": 340,
+      "width": 190,
       "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1985%E2%80%9386_FC_Bayern_Munich_season&oldid=1388287466"],
   "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The three stripes stop at the shoulder: the sleeves have them too."
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The photos of this season show no crest.",
+    "The photos have long sleeves with white cuffs."
   ]
 }

@@ -8,45 +8,51 @@
   "body": [
     {
       "type": "fill",
-      "color": "#0930ab"
+      "color": "#20328c"
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#0930ab"
+      "color": "#20328c"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbfbfb",
+      "at": [34, 54, 74],
+      "width": 9
     }
   ],
   "collar": {
-    "color": "#0930ab"
+    "color": "#20328c"
   },
-  "inside": "#0930ab",
+  "inside": "#20328c",
+  "cuffs": "#20328c",
   "pieces": [
     {
       "piece": "makers/adidas-word",
-      "x": 366,
-      "y": 258,
-      "width": 84,
+      "x": 493,
+      "y": 182,
+      "width": 62,
       "color": "#fbfbfb"
     },
     {
-      "piece": "crests/rangers-1990",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "piece": "crests/rangers-monogram",
+      "x": 493,
+      "y": 250,
+      "width": 62
     },
     {
       "piece": "sponsors/mcewans-lager",
       "x": 493,
-      "y": 420,
-      "width": 278.9,
+      "y": 348,
+      "width": 265,
       "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_Rangers_F.C._season&oldid=1388242724"],
   "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The thin white lines at the end of the sleeves are missing. The blue is darker in photos.",
-    "It has only the monogram, and adidas in the middle."
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The cloth has a dark print that is not drawn."
   ]
 }
