@@ -34,6 +34,13 @@
       "x": 622,
       "y": 262,
       "width": 55.5
+    },
+    {
+      "piece": "sponsors/beko",
+      "x": 493,
+      "y": 420,
+      "width": 330,
+      "color": "#171717"
     }
   ],
   "sources": [
@@ -42,7 +49,7 @@
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
     "The print of the cloth is too fine to copy from Wikipedia's drawing.",
-    "Wikipedia names no sponsor for that season: check whether it had one.",
-    "The thin lines at the sides are missing."
+    "The thin lines at the sides are missing.",
+    "One of the home shirts, with black and white stripes, has the crest in the middle, between 1903 and 2003."
   ]
 }

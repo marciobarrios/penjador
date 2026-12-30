@@ -34,11 +34,14 @@
       "x": 622,
       "y": 262,
       "width": 63.5
+    },
+    {
+      "piece": "sponsors/terra-mitica",
+      "x": 493,
+      "y": 420,
+      "width": 266
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Valencia_CF_season&oldid=1388265178"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the sponsor, Terra Mítica, is missing."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt."]
 }

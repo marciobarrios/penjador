@@ -4,7 +4,7 @@
   "season": "1982-83",
   "kind": "home",
   "status": "draft",
-  "cut": "crew",
+  "cut": "v",
   "body": [
     {
       "type": "fill",
@@ -13,7 +13,7 @@
     {
       "type": "shape",
       "color": "#171717",
-      "path": "M150 40L840 40L840 267L150 267Z"
+      "path": "M150 40L840 40L840 172L150 172Z"
     }
   ],
   "sleeves": [
@@ -35,6 +35,13 @@
   "cuffs": "#171717",
   "pieces": [
     {
+      "piece": "makers/osca",
+      "x": 366,
+      "y": 258,
+      "width": 73.7,
+      "color": "#171717"
+    },
+    {
       "piece": "crests/fulham-1982",
       "x": 622,
       "y": 262,
@@ -43,8 +50,7 @@
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1982%E2%80%9383_Fulham_F.C._season&oldid=1388497440"],
   "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of Osca is missing.",
-    "Wikipedia names no sponsor for that season: check whether it had one."
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The crest says 3rd Division Runners Up below, and Osca has its emblem over the word."
   ]
 }

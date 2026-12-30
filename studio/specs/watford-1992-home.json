@@ -30,16 +30,29 @@
   "cuffs": "#c71e2c",
   "pieces": [
     {
+      "piece": "makers/bukta",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#171717"
+    },
+    {
       "piece": "crests/watford-1982",
       "x": 622,
       "y": 262,
       "width": 81.1
+    },
+    {
+      "piece": "sponsors/rci",
+      "x": 493,
+      "y": 420,
+      "width": 109.8,
+      "color": "#171717"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1992%E2%80%9393_Watford_F.C._season&oldid=1388299016"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of Bukta is missing.",
-    "The logo of the sponsor, RCI, is missing."
+    "The colour of the sponsor is not known: in 1991-92 it was white, on a red and black band."
   ]
 }

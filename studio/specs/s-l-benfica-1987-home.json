@@ -58,12 +58,18 @@
       "x": 622,
       "y": 262,
       "width": 81.7
+    },
+    {
+      "piece": "sponsors/fnac-portugal",
+      "x": 493,
+      "y": 420,
+      "width": 196.2,
+      "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1987%E2%80%9388_S.L._Benfica_season&oldid=1388443883"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the sponsor, FNAC, is missing.",
     "The sleeves have pink lines next to the three stripes."
   ]
 }

@@ -57,11 +57,19 @@
       "x": 622,
       "y": 262,
       "width": 84
+    },
+    {
+      "piece": "sponsors/stad-rotterdam",
+      "x": 493,
+      "y": 420,
+      "width": 330,
+      "color": "#171717"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Feyenoord_season&oldid=1388451166"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the sponsor, Stad Rotterdam Verzekeringen, is missing."
+    "The collar is not black.",
+    "Kappa is on the sleeves, and there is a patch of Rotterdam 1908 in its place."
   ]
 }

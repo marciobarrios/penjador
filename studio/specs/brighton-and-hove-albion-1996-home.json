@@ -56,6 +56,12 @@
       "x": 622,
       "y": 262,
       "width": 84
+    },
+    {
+      "piece": "sponsors/sandtex",
+      "x": 493,
+      "y": 420,
+      "width": 287.5
     }
   ],
   "sources": [
@@ -63,6 +69,8 @@
   ],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the sponsor, Sandtex, is missing."
+    "The stripes are narrower in photos.",
+    "It has a white polo collar with a blue placket.",
+    "The centre of the crest is red."
   ]
 }

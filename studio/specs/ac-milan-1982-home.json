@@ -63,6 +63,12 @@
   "inside": "#c71e2c",
   "pieces": [
     {
+      "piece": "makers/ennerre",
+      "x": 366,
+      "y": 258,
+      "width": 75
+    },
+    {
       "piece": "crests/ac-milan-1979",
       "x": 622,
       "y": 262,
@@ -80,6 +86,7 @@
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
     "The sleeves have a design that could not be read.",
-    "The logo of Ennerre is missing."
+    "The red is brighter in photos.",
+    "It had only the star, without the devil."
   ]
 }

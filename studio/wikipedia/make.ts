@@ -75,8 +75,17 @@ export function sample(
 
 const until = (one: KitPeriodRecord): number => one.end_year ?? one.start_year;
 
-/** What a person saw wrong in a draft, next to Wikipedia's drawing. */
-const seenSchema = z.record(z.string(), z.object({ cloth: z.string().optional(), neck: z.string().optional() }));
+/** What was seen wrong in a draft, next to Wikipedia's drawing or to a photo, and sponsors Wikipedia does not name. */
+const seenSchema = z.record(
+  z.string(),
+  z.strictObject({
+    cloth: z.string().optional(),
+    neck: z.string().optional(),
+    logos: z.string().optional(),
+    /** Null: it had none. */
+    sponsor: z.string().nullable().optional(),
+  }),
+);
 
 /** Keeps the drafts there are, which someone may have corrected. `again` writes them anew, but never approved ones. */
 export async function makeDrafts(count: number, again: boolean, log: (line: string) => void): Promise<Array<Drafted>> {
@@ -113,11 +122,21 @@ export async function makeDrafts(count: number, again: boolean, log: (line: stri
     const maker = named(season, "maker") ?? "";
     const reading = readDrawing(body, sleeve, maker);
     const neck = readNeck(await contoured(body), reading.colors[0] ?? [255, 255, 255]);
-    const sponsor = named(season, "sponsor");
-    const facts = { id, team: club.name, season: season.season, year, maker, sponsor, sources: [season.url] };
+    const { sponsor: corrected, ...remarks } = seen[id] ?? {};
+    const sponsor = corrected === undefined ? named(season, "sponsor") : corrected;
+    const facts = {
+      id,
+      team: club.name,
+      season: season.season,
+      year,
+      maker,
+      sponsor,
+      sponsorChecked: corrected !== undefined,
+      sources: [season.url],
+    };
     const logos = await logosOf(club.slug, year, maker, sponsor);
     const spec = specSchema.parse(draft(facts, reading, neck, logos));
-    spec.notes.push(...Object.values(seen[id] ?? {}).filter((note) => note !== undefined));
+    spec.notes.push(...Object.values(remarks).filter((note) => note !== undefined));
     await Bun.write(specFile(id), `${JSON.stringify(spec, null, 2)}\n`);
     drafted.push({ id, season, reading });
     log(`${id}: ${neck.shape}, ${reading.layout}${reading.traced > 0 ? `, ${reading.traced} copied shapes` : ""}`);

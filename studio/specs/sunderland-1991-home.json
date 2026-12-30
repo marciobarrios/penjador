@@ -77,12 +77,18 @@
       "x": 622,
       "y": 262,
       "width": 67.3
+    },
+    {
+      "piece": "sponsors/vaux",
+      "x": 493,
+      "y": 420,
+      "width": 330
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_Sunderland_A.F.C._season&oldid=1388303821"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the sponsor, Vaux Breweries, is missing.",
-    "It has a red polo collar, not a round one."
+    "It has a red polo collar, not a round one.",
+    "The crest is black, white and red, without gold."
   ]
 }

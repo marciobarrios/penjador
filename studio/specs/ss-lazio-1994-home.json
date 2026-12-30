@@ -41,11 +41,19 @@
       "x": 622,
       "y": 262,
       "width": 73.6
+    },
+    {
+      "piece": "sponsors/banca-di-roma",
+      "x": 493,
+      "y": 420,
+      "width": 250.9,
+      "color": "#141b30"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_SS_Lazio_season&oldid=1388255790"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the sponsor, Banca di Roma, is missing."
+    "It has white cuffs with a navy line.",
+    "The crest has the eagle above."
   ]
 }

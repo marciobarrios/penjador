@@ -50,18 +50,30 @@
   "inside": "#0e31aa",
   "pieces": [
     {
+      "piece": "makers/mec-sport",
+      "x": 366,
+      "y": 258,
+      "width": 52
+    },
+    {
       "piece": "crests/inter-1979",
       "x": 622,
       "y": 262,
       "width": 73.8
+    },
+    {
+      "piece": "sponsors/misura",
+      "x": 493,
+      "y": 420,
+      "width": 330
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1984%E2%80%9385_Inter_Milan_season&oldid=1388452850"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
     "The sleeves have a design that could not be read.",
-    "The logo of Mecsport is missing.",
-    "The logo of the sponsor, Misura, is missing.",
-    "A piece of the black panel of the sponsor is left at one side."
+    "A piece of the black panel of the sponsor is left at one side. The blue is lighter and the stripes narrower in a photo of the next season.",
+    "It has a polo collar in that photo.",
+    "It has only the gold star in that photo."
   ]
 }

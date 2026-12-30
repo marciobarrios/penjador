@@ -62,10 +62,10 @@
   "inside": "#e9e9e9",
   "pieces": [
     {
-      "piece": "makers/umbro",
+      "piece": "makers/umbro-1980",
       "x": 366,
       "y": 258,
-      "width": 84,
+      "width": 71.5,
       "color": "#fbfbfb",
       "outline": {
         "color": "#171717",
@@ -77,6 +77,12 @@
       "x": 622,
       "y": 262,
       "width": 84
+    },
+    {
+      "piece": "sponsors/greenalls",
+      "x": 493,
+      "y": 420,
+      "width": 330
     }
   ],
   "sources": [
@@ -85,6 +91,7 @@
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
     "The print of the cloth is too fine to copy from Wikipedia's drawing.",
-    "The logo of the sponsor, Greenall's Beers, is missing."
+    "It has an overlapping V with trims.",
+    "Umbro and the crest are silver."
   ]
 }

@@ -44,6 +44,13 @@
       "x": 622,
       "y": 262,
       "width": 73.7
+    },
+    {
+      "piece": "sponsors/holsten",
+      "x": 493,
+      "y": 420,
+      "width": 330,
+      "color": "#1a2140"
     }
   ],
   "sources": [
@@ -51,7 +58,8 @@
   ],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the sponsor, Holsten, is missing.",
-    "The navy line from the shoulder to the side is broken."
+    "The navy line from the shoulder to the side is broken.",
+    "It has a V with a navy trim.",
+    "The crest is a cockerel on a ball with two lions and a scroll, without a shield."
   ]
 }

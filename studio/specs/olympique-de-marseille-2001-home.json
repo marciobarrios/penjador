@@ -76,6 +76,13 @@
       "x": 622,
       "y": 262,
       "width": 73
+    },
+    {
+      "piece": "sponsors/khalifa-airways",
+      "x": 493,
+      "y": 420,
+      "width": 227,
+      "color": "#4fa6c4"
     }
   ],
   "sources": [
@@ -84,7 +91,7 @@
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
     "The sleeves have a design that could not be read.",
-    "The logo of the sponsor, Khalifa Airways, is missing.",
-    "The blue lines along the seam of the sleeves are missing."
+    "The blue lines along the seam of the sleeves are missing.",
+    "The sponsor is larger in photos."
   ]
 }
