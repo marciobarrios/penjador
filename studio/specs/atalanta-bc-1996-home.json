@@ -46,7 +46,7 @@
   "inside": "#0093e0",
   "pieces": [
     {
-      "piece": "makers/asics-1977",
+      "piece": "makers/asics",
       "x": 366,
       "y": 258,
       "width": 84,
@@ -57,12 +57,19 @@
       "x": 622,
       "y": 262,
       "width": 84
+    },
+    {
+      "piece": "sponsors/somet",
+      "x": 493,
+      "y": 420,
+      "width": 330,
+      "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Atalanta_BC_season&oldid=1388476841"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the maker is from other years.",
-    "The logo of the sponsor, Somet, is missing."
+    "The blue is darker in photos.",
+    "The crest is an oval with a gold edge."
   ]
 }

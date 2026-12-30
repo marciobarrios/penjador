@@ -38,6 +38,12 @@
   "inside": "#122aa8",
   "pieces": [
     {
+      "piece": "makers/meyba",
+      "x": 366,
+      "y": 258,
+      "width": 37.7
+    },
+    {
       "piece": "crests/barcelona-1992",
       "x": 622,
       "y": 262,
@@ -47,7 +53,7 @@
   "sources": ["https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_FC_Barcelona_season&oldid=1388444365"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of Meyba is missing.",
-    "Wikipedia names no sponsor for that season: check whether it had one."
+    "The stripes are narrower and the shoulders have the tape of Meyba.",
+    "The crest has F.C.B. on a gold band, and a smaller ball."
   ]
 }

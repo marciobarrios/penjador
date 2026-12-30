@@ -4,23 +4,19 @@
   "season": "1992-93",
   "kind": "home",
   "status": "draft",
-  "cut": "crew",
+  "cut": "polo",
   "body": [
     {
       "type": "fill",
       "color": "#c71e2c"
     },
     {
-      "type": "bars",
+      "type": "pinstripes",
       "direction": "vertical",
       "color": "#fbfbfb",
-      "bars": [
-        [224.9, 29.8],
-        [344.1, 29.7],
-        [478.1, 29.8],
-        [612.2, 29.7],
-        [731.3, 29.8]
-      ]
+      "start": 233,
+      "every": 51.5,
+      "width": 2.6
     }
   ],
   "sleeves": [
@@ -39,20 +35,27 @@
       "x": 366,
       "y": 258,
       "width": 84,
-      "color": "#171717"
+      "color": "#fbfbfb"
     },
     {
       "piece": "crests/nottingham-forest-1974",
       "x": 622,
       "y": 262,
       "width": 54.4
+    },
+    {
+      "piece": "sponsors/shipstones",
+      "x": 493,
+      "y": 420,
+      "width": 261.2,
+      "color": "#fbfbfb"
     }
   ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1992%E2%80%9393_Nottingham_Forest_F.C._season&oldid=1388260339"
   ],
   "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the sponsor, Shipstones, is missing."
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The crest is inside a shield with a white edge."
   ]
 }

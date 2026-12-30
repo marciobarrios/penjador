@@ -85,6 +85,12 @@
       "x": 622,
       "y": 262,
       "width": 79.3
+    },
+    {
+      "piece": "sponsors/pathe",
+      "x": 493,
+      "y": 420,
+      "width": 236.8
     }
   ],
   "sources": [
@@ -92,7 +98,8 @@
   ],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the sponsor, Pathé, is missing.",
-    "Two stripes on the shoulders instead of three, and the blue line of the seam is missing."
+    "Two stripes on the shoulders instead of three, and the blue line of the seam is missing.",
+    "It has a polo collar.",
+    "The adidas logo is in the middle."
   ]
 }

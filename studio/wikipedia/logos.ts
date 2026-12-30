@@ -8,6 +8,10 @@ interface Entry {
   years?: readonly [number, number];
   /** It keeps its own colours. */
   colored?: boolean;
+  /** The one colour it had on the shirt. Without it, one that can be read is chosen. */
+  color?: string;
+  /** How tall it can be, for those that are not wide. */
+  height?: number;
 }
 
 const ALWAYS = [0, 9999] as const;
@@ -22,39 +26,85 @@ const MAKERS: Record<string, ReadonlyArray<Entry>> = {
     { piece: "makers/nike-word", years: [1978, 1995] },
     { piece: "makers/nike", years: [1996, 9999] },
   ],
-  Umbro: [{ piece: "makers/umbro", years: [1980, 2002] }],
+  Umbro: [
+    { piece: "makers/umbro-1980", years: [1976, 1989] },
+    { piece: "makers/umbro", years: [1990, 2002] },
+  ],
   Puma: [{ piece: "makers/puma", years: [1980, 9999] }],
   Kappa: [{ piece: "makers/kappa-omini" }],
   Hummel: [{ piece: "makers/hummel", years: [1980, 9999] }],
   Reebok: [{ piece: "makers/reebok", years: [1993, 9999] }],
-  Asics: [{ piece: "makers/asics-1977", years: [1977, 1991] }],
+  Asics: [{ piece: "makers/asics", years: [1977, 2002] }],
   Fila: [{ piece: "makers/fila" }],
-  Macron: [{ piece: "makers/macron", years: [2010, 9999] }],
-  Errea: [{ piece: "makers/errea", years: [1995, 9999] }],
+  Macron: [
+    { piece: "makers/macron-2001", years: [2000, 2004] },
+    { piece: "makers/macron", years: [2010, 9999] },
+  ],
+  Errea: [{ piece: "makers/errea", years: [1994, 9999] }],
   Admiral: [{ piece: "makers/admiral" }],
   Patrick: [{ piece: "makers/patrick" }],
-  "Le Coq Sportif": [{ piece: "makers/le-coq-sportif", years: [2010, 9999] }],
+  "Le Coq Sportif": [
+    { piece: "makers/le-coq-sportif-triangle", years: [1975, 2009] },
+    { piece: "makers/le-coq-sportif", years: [2010, 9999] },
+  ],
   Lotto: [{ piece: "makers/lotto" }],
+  Bukta: [{ piece: "makers/bukta", years: [1990, 1993] }],
+  Ennerre: [{ piece: "makers/ennerre", colored: true }],
+  Meyba: [{ piece: "makers/meyba", years: [1982, 1992], colored: true }],
+  Mecsport: [{ piece: "makers/mec-sport", colored: true }],
+  Osca: [{ piece: "makers/osca", years: [1981, 1984] }],
 };
 
-const SPONSORS: Record<string, Entry> = {
-  "Sharp Electronics": { piece: "sponsors/sharp" },
-  JVC: { piece: "sponsors/jvc" },
-  Hitachi: { piece: "sponsors/hitachi" },
-  Commodore: { piece: "sponsors/commodore" },
-  Brother: { piece: "sponsors/brother" },
-  Voiello: { piece: "sponsors/voiello" },
-  TDK: { piece: "sponsors/tdk" },
-  Barilla: { piece: "sponsors/barilla" },
-  "VIAG Interkom": { piece: "sponsors/viag-interkom", colored: true },
-  "s.Oliver": { piece: "sponsors/s-oliver" },
-  Toyota: { piece: "sponsors/toyota" },
-  LG: { piece: "sponsors/lg", colored: true },
-  Revigrés: { piece: "sponsors/revigres" },
-  Debitel: { piece: "sponsors/debitel" },
-  Parmalat: { piece: "sponsors/parmalat" },
-  Volkswagen: { piece: "sponsors/volkswagen", years: [2019, 9999] },
-  NTL: { piece: "sponsors/ntl" },
+/** The colours are those of the home shirts of the drafts. FNAC is the Portuguese maker of air conditioning. */
+const SPONSORS: Record<string, ReadonlyArray<Entry>> = {
+  "Sharp Electronics": [{ piece: "sponsors/sharp" }],
+  JVC: [{ piece: "sponsors/jvc" }],
+  Hitachi: [{ piece: "sponsors/hitachi" }],
+  Commodore: [{ piece: "sponsors/commodore" }],
+  Brother: [{ piece: "sponsors/brother" }],
+  Voiello: [{ piece: "sponsors/voiello" }],
+  TDK: [{ piece: "sponsors/tdk" }],
+  Barilla: [{ piece: "sponsors/barilla" }],
+  "VIAG Interkom": [{ piece: "sponsors/viag-interkom", colored: true }],
+  "s.Oliver": [{ piece: "sponsors/s-oliver" }],
+  Toyota: [{ piece: "sponsors/toyota" }],
+  LG: [{ piece: "sponsors/lg-white", colored: true }],
+  Revigrés: [{ piece: "sponsors/revigres" }],
+  Debitel: [{ piece: "sponsors/debitel" }],
+  Parmalat: [{ piece: "sponsors/parmalat" }],
+  Volkswagen: [
+    { piece: "sponsors/volkswagen-1995", years: [1995, 2011], colored: true, height: 110 },
+    { piece: "sponsors/volkswagen", years: [2019, 9999] },
+  ],
+  NTL: [{ piece: "sponsors/ntl" }],
+  "Seward Cars": [{ piece: "sponsors/seward", colored: true, height: 120 }],
+  Somet: [{ piece: "sponsors/somet", color: "#fbfbfb", height: 115 }],
+  Idea: [{ piece: "sponsors/idea", colored: true }],
+  "Area Banca": [{ piece: "sponsors/area-banca", color: "#fbfbfb" }],
+  Sandtex: [{ piece: "sponsors/sandtex", colored: true }],
+  "Pecorino Sardo": [{ piece: "sponsors/pecorino-sardo", color: "#fbfbfb", height: 125 }],
+  "Stad Rotterdam Verzekeringen": [{ piece: "sponsors/stad-rotterdam", color: "#171717", height: 115 }],
+  Misura: [{ piece: "sponsors/misura", colored: true }],
+  UPIM: [{ piece: "sponsors/upim", colored: true, height: 110 }],
+  "ING Direct": [{ piece: "sponsors/ing-direct", color: "#fbfbfb", height: 150 }],
+  "Greenall's Beers": [{ piece: "sponsors/greenalls", colored: true }],
+  Shipstones: [{ piece: "sponsors/shipstones", color: "#fbfbfb", height: 115 }],
+  "Khalifa Airways": [{ piece: "sponsors/khalifa-airways", color: "#4fa6c4", height: 185 }],
+  Pathé: [{ piece: "sponsors/pathe", colored: true, height: 165 }],
+  "McEwan's Lager": [{ piece: "sponsors/mcewans-lager", color: "#fbfbfb", height: 110 }],
+  "Reny Picot": [{ piece: "sponsors/reny-picot", colored: true }],
+  FNAC: [{ piece: "sponsors/fnac-portugal", color: "#fbfbfb", height: 115 }],
+  "Draper Tools": [{ piece: "sponsors/draper-tools", color: "#fbfbfb", height: 95 }],
+  "Banca di Roma": [{ piece: "sponsors/banca-di-roma", color: "#141b30", height: 115 }],
+  "Cristal Tiles": [{ piece: "sponsors/cristal-tiles", colored: true, height: 125 }],
+  "Vaux Breweries": [{ piece: "sponsors/vaux", colored: true }],
+  "South Wales Evening Post": [{ piece: "sponsors/evening-post", colored: true }],
+  Holsten: [{ piece: "sponsors/holsten", color: "#1a2140" }],
+  "Millionaire Market": [{ piece: "sponsors/millionaire-market", colored: true, height: 125 }],
+  "Terra Mítica": [{ piece: "sponsors/terra-mitica", colored: true }],
+  RCI: [{ piece: "sponsors/rci", height: 130 }],
+  Goodyear: [{ piece: "sponsors/goodyear", color: "#171717" }],
+  Beko: [{ piece: "sponsors/beko", color: "#171717" }],
 };
 
 /**
@@ -117,7 +167,7 @@ const CRESTS: Record<string, ReadonlyArray<Entry>> = {
   southampton: [{ piece: "crests/southampton-1974", years: [1974, 1994] }],
   "ss-lazio": [{ piece: "crests/ss-lazio", years: [1993, 9999] }],
   "ssc-napoli": [{ piece: "crests/napoli-1980", years: [1980, 2001] }],
-  "stoke-city": [{ piece: "crests/stoke-city-1977", years: [1977, 1991] }],
+  "stoke-city": [{ piece: "crests/stoke-city-1977", years: [1977, 2002] }],
   sunderland: [{ piece: "crests/sunderland-1972", years: [1972, 1996] }],
   "swansea-city": [{ piece: "crests/swansea-city-1992", years: [1992, 1997] }],
   "tottenham-hotspur": [{ piece: "crests/tottenham-hotspur-1983", years: [1983, 2005] }],
@@ -155,15 +205,16 @@ async function logo(
     piece: entry.piece,
     ratio: width / height,
     plain: kind !== "crest" && entry.colored !== true,
+    ...(entry.color === undefined ? null : { color: entry.color }),
+    ...(entry.height === undefined ? null : { height: entry.height }),
     ...(right(entry) ? null : { note: `The ${kind === "maker" ? "logo of the maker" : kind} is from other years.` }),
   };
 }
 
 export async function logosOf(club: string, year: number, maker: string, sponsor: string | null): Promise<Logos> {
-  const found = sponsor === null ? undefined : SPONSORS[sponsor];
   return {
     maker: await logo("maker", MAKERS[maker] ?? [], year),
-    sponsor: await logo("sponsor", found === undefined ? [] : [found], year),
+    sponsor: await logo("sponsor", sponsor === null ? [] : (SPONSORS[sponsor] ?? []), year),
     crest: await logo("crest", CRESTS[club] ?? [], year),
   };
 }

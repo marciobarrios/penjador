@@ -4,7 +4,7 @@
   "season": "2002-03",
   "kind": "home",
   "status": "draft",
-  "cut": "crew",
+  "cut": "v",
   "body": [
     {
       "type": "fill",
@@ -28,15 +28,22 @@
     }
   ],
   "collar": {
-    "color": "#0023b2"
+    "color": "#10163c",
+    "trims": [
+      {
+        "from": 0.2,
+        "to": 0.42,
+        "color": "#fbfbfb"
+      }
+    ]
   },
   "inside": "#0023b2",
   "pieces": [
     {
-      "piece": "makers/le-coq-sportif",
+      "piece": "makers/le-coq-sportif-triangle",
       "x": 366,
       "y": 258,
-      "width": 84,
+      "width": 55.5,
       "color": "#fbfbfb"
     },
     {
@@ -46,7 +53,7 @@
       "width": 84
     },
     {
-      "piece": "sponsors/lg",
+      "piece": "sponsors/lg-white",
       "x": 493,
       "y": 420,
       "width": 238.4
@@ -54,7 +61,7 @@
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Leicester_City_F.C._season&oldid=1388261790"],
   "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the maker is from other years."
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The sides are navy, curved and with a white line."
   ]
 }

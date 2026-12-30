@@ -65,21 +65,27 @@ Measured in December 2026 with 50 clubs and one season of each between 1980 and 
 | -------------------------------- | ----- | ------------------------ | ------- |
 | Cloth: colours, stripes, sleeves | 35    | 15                       | –       |
 | Neck: shape and colours          | 45    | 5                        | –       |
-| Logo of the maker                | 39    | 5                        | 6       |
-| Sponsor                          | 16    | 1                        | 26      |
-| Crest                            | 50    | 0                        | 0       |
 
-- Eight came out with nothing to add, and 32 have both cloth and neck right.
-- The crests are right for their years, going by dated crests in Wikipedia and one history of crests. Whether each shirt
-  had that crest, and in those colours, was **not** checked against photos. Least sure: AC Milan 1982, Arsenal 1989,
-  Flamengo 1981, Fulham 1982, Nottingham Forest 1992 and Rangers 1994.
-- In 7 more, Wikipedia names no sponsor for that season, which may be right or not.
-- Cloth and neck were compared by eye with Wikipedia's drawing, **not with the real shirts**: if the drawing is wrong,
-  so is the draft. `wikipedia/looked-at.json` says what is wrong in each one, and it goes to the notes of the spec.
+That is by eye against Wikipedia's drawing. **Photos of the real shirts are harder on them.** 33 of the 50 were then put
+next to one, most of them from the same season:
+
+| Part                             | Differ from the photo, of 33 |
+| -------------------------------- | ---------------------------- |
+| Cloth: colours, stripes, sleeves | 23                           |
+| Neck: shape and colours          | 15                           |
+| Crest: version, colours          | 19                           |
+
+- Only Bologna 2001 and Valencia 2002 had nothing to correct. Three were corrected by hand with the photo, in part:
+  Fulham 1982, Leicester 2002 and Nottingham Forest 1992. `draft --force` would undo that.
+- The other 17 were not compared with photos, so expect the same from them.
+- All 50 have a maker's logo and a crest. 45 have a sponsor and the other five had none.
+- Most of the wrong crests are the club's crest of those years, but not the version sewn on that shirt.
+- The sponsor of Watford 1992 is in a colour nobody checked: the photo is of the season before.
+- `wikipedia/looked-at.json` says what is wrong in each one, and it goes to the notes of the spec.
 - The reader was improved while looking at these same 50, so expect somewhat worse from others.
 - What fails is thin: lines of one point, tapes with logos, prints, and sleeves with several designs.
-- Which years each logo of a maker or a sponsor is right for (`wikipedia/logos.ts`) was written from memory. Check it
-  when approving.
+- Which years each logo of a maker or a sponsor is right for (`wikipedia/logos.ts`) was mostly written from memory.
+  Check it when approving.
 - Commons allows some 17 to 45 files every ten minutes. When it says no, wait and run it again.
 
 ## Adding a shirt
@@ -95,6 +101,8 @@ Measured in December 2026 with 50 clubs and one season of each between 1980 and 
 ## Where details may come from
 
 - Wikipedia, Wikidata and Commons can be read by scripts.
+- oldfootballshirts.com lets scripts in (`robots.txt`, December 2026) and has photos of the shirts themselves. One page
+  at a time, for the shirts being drawn, and never the whole site.
 - Football Kit Archive, Classic Football Shirts, Vintage Football Shirts and Cult Kits are looked at by a person, one
   shirt at a time, and never by a script.
 - Pictures of real shirts belong to whoever took them. They go in `.references/`, which is not in git, and are never

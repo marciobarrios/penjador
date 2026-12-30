@@ -38,7 +38,7 @@
   "inside": "#000551",
   "pieces": [
     {
-      "piece": "makers/macron",
+      "piece": "makers/macron-2001",
       "x": 366,
       "y": 258,
       "width": 84,
@@ -49,12 +49,15 @@
       "x": 622,
       "y": 262,
       "width": 59.8
+    },
+    {
+      "piece": "sponsors/area-banca",
+      "x": 493,
+      "y": 420,
+      "width": 330,
+      "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2001%E2%80%9302_Bologna_FC_1909_season&oldid=1388257920"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the maker is from other years.",
-    "The logo of the sponsor, Area Banca, is missing."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt."]
 }

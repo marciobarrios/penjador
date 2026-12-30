@@ -30,10 +30,10 @@
   "cuffs": "#970333",
   "pieces": [
     {
-      "piece": "makers/umbro",
+      "piece": "makers/umbro-1980",
       "x": 366,
       "y": 258,
-      "width": 84,
+      "width": 71.5,
       "color": "#66ccff"
     },
     {
@@ -44,8 +44,5 @@
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1980%E2%80%9381_Aston_Villa_F.C._season&oldid=1388241927"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "Wikipedia names no sponsor for that season: check whether it had one."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt."]
 }

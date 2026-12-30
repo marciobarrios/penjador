@@ -30,10 +30,10 @@
   "cuffs": "#171717",
   "pieces": [
     {
-      "piece": "makers/le-coq-sportif",
+      "piece": "makers/le-coq-sportif-triangle",
       "x": 366,
       "y": 258,
-      "width": 84,
+      "width": 55.5,
       "color": "#171717"
     },
     {
@@ -41,12 +41,18 @@
       "x": 622,
       "y": 262,
       "width": 84
+    },
+    {
+      "piece": "sponsors/evening-post",
+      "x": 493,
+      "y": 420,
+      "width": 330
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Swansea_City_A.F.C._season&oldid=1388291706"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the maker is from other years.",
-    "The logo of the sponsor, South Wales Evening Post, is missing."
+    "It has checked trims.",
+    "The logo of the maker is red and the crest is small and pale."
   ]
 }

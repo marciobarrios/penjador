@@ -1,28 +1,160 @@
 {
-  "real-madrid-1989-home": { "cloth": "The chevrons of the shoulders and the purple edges are missing." },
-  "fc-bayern-munich-1985-home": { "cloth": "The three stripes stop at the shoulder: the sleeves have them too." },
-  "inter-milan-1984-home": { "cloth": "A piece of the black panel of the sponsor is left at one side." },
-  "manchester-city-1991-home": { "cloth": "The print is only a few loose pieces of the real one." },
-  "tottenham-hotspur-1990-home": { "cloth": "The navy line from the shoulder to the side is broken." },
-  "acf-fiorentina-1999-home": { "cloth": "The tape of the sleeves and the inner line of the sides are missing." },
-  "s-l-benfica-1987-home": { "cloth": "The sleeves have pink lines next to the three stripes." },
+  "real-madrid-1989-home": {
+    "cloth": "The chevrons of the shoulders and the purple edges are missing.",
+    "logos": "The word of Hummel is purple, and the crest is only gold and purple."
+  },
+  "fc-bayern-munich-1985-home": {
+    "cloth": "The three stripes stop at the shoulder: the sleeves have them too."
+  },
+  "inter-milan-1984-home": {
+    "cloth": "A piece of the black panel of the sponsor is left at one side. The blue is lighter and the stripes narrower in a photo of the next season.",
+    "neck": "It has a polo collar in that photo.",
+    "logos": "It has only the gold star in that photo."
+  },
+  "manchester-city-1991-home": {
+    "cloth": "The print is only a few loose pieces of the real one."
+  },
+  "tottenham-hotspur-1990-home": {
+    "cloth": "The navy line from the shoulder to the side is broken.",
+    "neck": "It has a V with a navy trim.",
+    "logos": "The crest is a cockerel on a ball with two lions and a scroll, without a shield."
+  },
+  "acf-fiorentina-1999-home": {
+    "cloth": "The tape of the sleeves and the inner line of the sides are missing."
+  },
+  "s-l-benfica-1987-home": {
+    "cloth": "The sleeves have pink lines next to the three stripes."
+  },
   "cr-flamengo-1981-home": {
     "cloth": "The hoops of the sleeves are not where they should be.",
-    "neck": "The red trim of the collar is missing."
+    "neck": "The red trim of the collar is missing.",
+    "sponsor": null
   },
-  "athletic-club-1996-home": { "cloth": "The tape with logos on the shoulders became pink lines." },
-  "besiktas-j-k-2002-home": { "cloth": "The thin lines at the sides are missing." },
-  "olympique-de-marseille-2001-home": { "cloth": "The blue lines along the seam of the sleeves are missing." },
+  "athletic-club-1996-home": {
+    "cloth": "The tape with logos on the shoulders became pink lines.",
+    "sponsor": null
+  },
+  "besiktas-j-k-2002-home": {
+    "cloth": "The thin lines at the sides are missing.",
+    "sponsor": "Beko",
+    "logos": "One of the home shirts, with black and white stripes, has the crest in the middle, between 1903 and 2003."
+  },
+  "olympique-de-marseille-2001-home": {
+    "cloth": "The blue lines along the seam of the sleeves are missing.",
+    "logos": "The sponsor is larger in photos."
+  },
   "celtic-1999-home": {
     "cloth": "The hoops of the sleeves are missing or too thin.",
     "neck": "The collar is black instead of green and white."
   },
   "olympique-lyonnais-1999-home": {
-    "cloth": "Two stripes on the shoulders instead of three, and the blue line of the seam is missing."
+    "cloth": "Two stripes on the shoulders instead of three, and the blue line of the seam is missing.",
+    "neck": "It has a polo collar.",
+    "logos": "The adidas logo is in the middle."
   },
-  "rangers-1994-home": { "cloth": "The thin white lines at the end of the sleeves are missing." },
-  "se-palmeiras-1996-home": { "cloth": "The thin lines of the sleeves are missing." },
-  "fc-porto-1994-home": { "neck": "It has a white polo collar, not a round blue one." },
-  "southampton-1985-home": { "neck": "It has a V with a checked trim, not a polo collar." },
-  "sunderland-1991-home": { "neck": "It has a red polo collar, not a round one." }
+  "rangers-1994-home": {
+    "cloth": "The thin white lines at the end of the sleeves are missing. The blue is darker in photos.",
+    "logos": "It has only the monogram, and adidas in the middle."
+  },
+  "se-palmeiras-1996-home": {
+    "cloth": "The thin lines of the sleeves are missing."
+  },
+  "fc-porto-1994-home": {
+    "neck": "It has a white polo collar, not a round blue one."
+  },
+  "southampton-1985-home": {
+    "neck": "It has a V with a checked trim, not a polo collar.",
+    "logos": "It has the crest of the centenary, round and in the middle."
+  },
+  "sunderland-1991-home": {
+    "neck": "It has a red polo collar, not a round one.",
+    "logos": "The crest is black, white and red, without gold."
+  },
+  "wolverhampton-wanderers-1991-home": {
+    "sponsor": "Goodyear",
+    "cloth": "The cloth has a print, and the cuffs are not black.",
+    "logos": "The crest is only black lines, without a white shield."
+  },
+  "aston-villa-1980-home": {
+    "sponsor": null
+  },
+  "fulham-1982-home": {
+    "sponsor": null,
+    "logos": "The crest says 3rd Division Runners Up below, and Osca has its emblem over the word."
+  },
+  "fc-barcelona-1991-home": {
+    "sponsor": null,
+    "cloth": "The stripes are narrower and the shoulders have the tape of Meyba.",
+    "logos": "The crest has F.C.B. on a gold band, and a smaller ball."
+  },
+  "ac-milan-1982-home": {
+    "cloth": "The red is brighter in photos.",
+    "logos": "It had only the star, without the devil."
+  },
+  "afc-bournemouth-1999-home": {
+    "cloth": "The black stripes are at other places in photos.",
+    "neck": "It has a black polo collar with a white and red trim.",
+    "logos": "The Patrick logo is a P over the word."
+  },
+  "atalanta-bc-1996-home": {
+    "cloth": "The blue is darker in photos.",
+    "logos": "The crest is an oval with a gold edge."
+  },
+  "atletico-madrid-2000-home": {
+    "logos": "The maker's logo includes the word Reebok."
+  },
+  "brighton-and-hove-albion-1996-home": {
+    "cloth": "The stripes are narrower in photos.",
+    "neck": "It has a white polo collar with a blue placket.",
+    "logos": "The centre of the crest is red."
+  },
+  "cagliari-calcio-1994-home": {
+    "cloth": "The navy is much darker in photos.",
+    "logos": "The crest is red and navy with a gold edge."
+  },
+  "feyenoord-2002-home": {
+    "neck": "The collar is not black.",
+    "logos": "Kappa is on the sleeves, and there is a patch of Rotterdam 1908 in its place."
+  },
+  "juventus-fc-1991-home": {
+    "logos": "It had only the two gold stars, and Kappa in green."
+  },
+  "leicester-city-2002-home": {
+    "cloth": "The sides are navy, curved and with a white line."
+  },
+  "lille-osc-2000-home": {
+    "cloth": "The red is darker in photos.",
+    "neck": "It has a polo collar with a white placket.",
+    "logos": "Over the crest it says Ville de Lille."
+  },
+  "newcastle-united-1987-home": {
+    "neck": "It has an overlapping V with trims.",
+    "logos": "Umbro and the crest are silver."
+  },
+  "nottingham-forest-1992-home": {
+    "logos": "The crest is inside a shield with a white edge."
+  },
+  "ss-lazio-1994-home": {
+    "cloth": "It has white cuffs with a navy line.",
+    "logos": "The crest has the eagle above."
+  },
+  "stoke-city-1987-home": {
+    "cloth": "The stripes are narrower and the shoulders have a tape with stars.",
+    "neck": "It has a V."
+  },
+  "swansea-city-1996-home": {
+    "cloth": "It has checked trims.",
+    "logos": "The logo of the maker is red and the crest is small and pale."
+  },
+  "udinese-calcio-1996-home": {
+    "logos": "The crest is grey and white, on white cloth."
+  },
+  "vfl-wolfsburg-2001-home": {
+    "cloth": "It has white bands on the shoulders.",
+    "neck": "It has a V.",
+    "logos": "It has the cat of Puma instead of the word."
+  },
+  "watford-1992-home": {
+    "logos": "The colour of the sponsor is not known: in 1991-92 it was white, on a red and black band."
+  }
 }

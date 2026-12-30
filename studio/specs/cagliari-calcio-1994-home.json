@@ -54,12 +54,19 @@
       "x": 622,
       "y": 262,
       "width": 67.1
+    },
+    {
+      "piece": "sponsors/pecorino-sardo",
+      "x": 493,
+      "y": 420,
+      "width": 240.5,
+      "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_Cagliari_Calcio_season&oldid=1388474582"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the maker is from other years.",
-    "The logo of the sponsor, Pecorino Sardo, is missing."
+    "The navy is much darker in photos.",
+    "The crest is red and navy with a gold edge."
   ]
 }

@@ -76,11 +76,17 @@
       "x": 622,
       "y": 262,
       "width": 84
+    },
+    {
+      "piece": "sponsors/millionaire-market",
+      "x": 493,
+      "y": 420,
+      "width": 287.7
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Udinese_Calcio_season&oldid=1388258951"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the sponsor, Millionaire Market, is missing."
+    "The crest is grey and white, on white cloth."
   ]
 }

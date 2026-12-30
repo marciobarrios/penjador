@@ -44,11 +44,19 @@
       "x": 622,
       "y": 262,
       "width": 75
+    },
+    {
+      "piece": "sponsors/seward",
+      "x": 493,
+      "y": 420,
+      "width": 289.8
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1999%E2%80%932000_AFC_Bournemouth_season&oldid=1388277673"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the sponsor, Seward Cars, is missing."
+    "The black stripes are at other places in photos.",
+    "It has a black polo collar with a white and red trim.",
+    "The Patrick logo is a P over the word."
   ]
 }

@@ -30,10 +30,24 @@
   "cuffs": "#171717",
   "pieces": [
     {
+      "piece": "makers/bukta",
+      "x": 366,
+      "y": 258,
+      "width": 84,
+      "color": "#171717"
+    },
+    {
       "piece": "crests/wolverhampton-wanderers-1988",
       "x": 622,
       "y": 262,
       "width": 71.6
+    },
+    {
+      "piece": "sponsors/goodyear",
+      "x": 493,
+      "y": 420,
+      "width": 330,
+      "color": "#171717"
     }
   ],
   "sources": [
@@ -41,7 +55,7 @@
   ],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of Bukta is missing.",
-    "Wikipedia names no sponsor for that season: check whether it had one."
+    "The cloth has a print, and the cuffs are not black.",
+    "The crest is only black lines, without a white shield."
   ]
 }

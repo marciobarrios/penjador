@@ -14,6 +14,8 @@ export interface Facts {
   year: number;
   maker: string;
   sponsor: string | null;
+  /** Someone made sure of the sponsor, or that there was none. */
+  sponsorChecked: boolean;
   sources: Array<string>;
 }
 
@@ -22,6 +24,10 @@ export interface Logo {
   piece: string;
   ratio: number;
   plain: boolean;
+  /** The colour it had, when it is known. */
+  color?: string;
+  /** How tall it can be, when the usual is too little. */
+  height?: number;
   /** Why it may not be the one of that year. */
   note?: string;
 }
@@ -69,9 +75,10 @@ export function draft(facts: Facts, reading: Reading, neck: Neck, logos: Logos):
   const notes = [...reading.problems];
   const pieces: Array<Placed> = [];
   const place = (logo: Logo, x: number, y: number, most: number, tallest: number): void => {
-    const width = fit(logo.ratio, most, tallest);
+    const width = fit(logo.ratio, most, logo.height ?? tallest);
     const under = colorsUnder(reading, { x, y, width, height: width / logo.ratio });
-    const ink = readable(under, [...reading.colors, neck.main]);
+    const ink =
+      logo.color === undefined ? readable(under, [...reading.colors, neck.main]) : { color: logo.color, outline: null };
     pieces.push({
       piece: logo.piece,
       x,
@@ -99,7 +106,7 @@ export function draft(facts: Facts, reading: Reading, neck: Neck, logos: Logos):
   } else if (facts.sponsor !== null) {
     notes.push(`The logo of the sponsor, ${facts.sponsor}, is missing.`);
   }
-  if (facts.sponsor === null) {
+  if (facts.sponsor === null && !facts.sponsorChecked) {
     notes.push("Wikipedia names no sponsor for that season: check whether it had one.");
   }
   const cut = CUT_OF[neck.shape];

@@ -34,11 +34,20 @@
       "x": 622,
       "y": 262,
       "width": 73
+    },
+    {
+      "piece": "sponsors/ing-direct",
+      "x": 493,
+      "y": 420,
+      "width": 275.8,
+      "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2000%E2%80%9301_Lille_OSC_season&oldid=1388488702"],
   "notes": [
     "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The logo of the sponsor, ING Direct, is missing."
+    "The red is darker in photos.",
+    "It has a polo collar with a white placket.",
+    "Over the crest it says Ville de Lille."
   ]
 }

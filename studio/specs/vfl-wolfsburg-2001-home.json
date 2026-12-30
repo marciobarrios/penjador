@@ -53,13 +53,17 @@
       "width": 84
     },
     {
-      "piece": "sponsors/volkswagen",
+      "piece": "sponsors/volkswagen-1995",
       "x": 493,
       "y": 420,
-      "width": 105.1,
-      "color": "#171717"
+      "width": 110
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2001%E2%80%9302_VfL_Wolfsburg_season&oldid=1388263918"],
-  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt.", "The sponsor is from other years."]
+  "notes": [
+    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
+    "It has white bands on the shoulders.",
+    "It has a V.",
+    "It has the cat of Puma instead of the word."
+  ]
 }
