@@ -54,8 +54,6 @@
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1995%E2%80%9396_Manchester_United_F.C._season&oldid=1388241579"
   ],
-  "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The cloth has a print of the stadium that is not drawn."
-  ]
+  "differences": ["The cloth has a print of the stadium that is not drawn."],
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

@@ -52,5 +52,6 @@
     "https://www.soccerbible.com/performance/football-apparel/2025/07/adidas-throw-it-right-back-with-peru-1978-re-issue-collection/",
     "https://www.90min.com/peru-iconic-1978-world-cup-shirt-adidas-throwback-collection"
   ],
-  "notes": ["Drawn from the adidas reissue; the shirts worn in 1978 may differ.", "The crest is a simplified drawing."]
+  "differences": ["The crest is a simplified drawing."],
+  "notes": ["Drawn from the adidas reissue; the shirts worn in 1978 may differ."]
 }

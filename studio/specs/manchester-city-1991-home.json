@@ -91,5 +91,6 @@
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_Manchester_City_F.C._season&oldid=1388279833"
   ],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt.", "The print is simplified."]
+  "differences": ["The print is simplified."],
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

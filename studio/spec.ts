@@ -3,6 +3,8 @@ import { z } from "zod";
 
 export const CUTS = ["crew", "v", "polo", "laces", "grandad", "long"] as const;
 export type Cut = (typeof CUTS)[number];
+/** Cuts that have a photograph with open sleeves too. In 3D the sleeves have no gathers, so one is enough. */
+export const OPEN_CUTS: ReadonlyArray<Cut> = ["crew", "v", "polo"];
 
 const color = z.string().regex(/^#[0-9a-f]{6}$/, "a colour such as #1d3a9b");
 /** A file of studio/library without its extension: crests/ajax-1990. */
@@ -59,6 +61,8 @@ const drawn = z.discriminatedUnion("type", [
     width: z.number().positive(),
     opacity,
     dash: z.tuple([z.number(), z.number()]).optional(),
+    /** Where in the dashes the lines start. */
+    dashOffset: z.number().optional(),
   }),
   /** The slanted seam of raglan sleeves. */
   z.strictObject({ type: z.literal("raglan-seam"), color, width: z.number().positive() }),
@@ -123,12 +127,26 @@ export const specSchema = z.strictObject({
   /** Only a person who has looked at both pictures moves it to approved. */
   status: z.enum(["draft", "approved"]),
   cut: z.enum(CUTS),
+  /** How the sleeves end: gathered in a ribbed band unless it says that they are open, with a flat hem. */
+  sleeveEnds: z.literal("open").optional(),
   body: z.array(layer).min(1),
   sleeves: z.array(layer).min(1),
   collar: z.strictObject({
     color,
     /** Trims, as shares of its height: 0 is the seam (or the fold of a polo collar) and 1 the free edge. */
-    trims: z.array(z.strictObject({ from: z.number(), to: z.number(), color })).optional(),
+    trims: z
+      .array(
+        z.strictObject({
+          from: z.number(),
+          to: z.number(),
+          color,
+          /** A second colour, in small checks with the first. */
+          checks: color.optional(),
+        }),
+      )
+      .optional(),
+    /** The colour of the half at the right of the picture, when the two halves differ. */
+    otherHalf: color.optional(),
     placket: color.optional(),
     laces: color.optional(),
   }),
@@ -141,7 +159,9 @@ export const specSchema = z.strictObject({
   sleevePieces: z.array(placed).optional(),
   /** Pages where the details were looked up. Their pictures are never stored in the repository. */
   sources: z.array(z.url()),
-  /** What is known to be approximate, or still to be found out. */
+  /** What is known to be wrong. A shirt is not taken to anyone to approve while there is something here. */
+  differences: z.array(z.string()),
+  /** What is worth knowing and is no mistake: which photos there are, or what they do not let see. */
   notes: z.array(z.string()),
 });
 export type Spec = z.infer<typeof specSchema>;

@@ -64,5 +64,6 @@
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_SSC_Napoli_season&oldid=1388258307"],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt.", "The print is simplified."]
+  "differences": ["The print is simplified."],
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

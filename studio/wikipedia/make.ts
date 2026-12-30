@@ -142,7 +142,7 @@ export async function makeDrafts(count: number, again: boolean, log: (line: stri
     };
     const logos = await logosOf(club.slug, year, maker, sponsor);
     const spec = specSchema.parse(draft(facts, reading, neck, logos));
-    spec.notes.push(...Object.values(remarks).filter((note) => note !== undefined));
+    spec.differences.push(...Object.values(remarks).filter((note) => note !== undefined));
     await Bun.write(specFile(id), `${JSON.stringify(spec, null, 2)}\n`);
     drafted.push({ id, season, reading });
     log(`${id}: ${neck.shape}, ${reading.layout}${reading.traced > 0 ? `, ${reading.traced} copied shapes` : ""}`);

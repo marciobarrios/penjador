@@ -76,8 +76,6 @@
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_FC_Porto_season&oldid=1388524804"],
-  "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The cloth has a pale print, and the neck a small logo, that are not drawn."
-  ]
+  "differences": ["The cloth has a pale print, and the neck a small logo, that are not drawn."],
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

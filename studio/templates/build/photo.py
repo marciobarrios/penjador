@@ -153,6 +153,40 @@ T = {
         hole=[(434, 175), (452, 215), (470, 245), (497, 284), (530, 250), (550, 215), (566, 175)],
     ),
 }
+# The same shirts with open sleeves. Only what differs from the gathered ones.
+T["polo-open"] = T["polo"] | dict(
+    S=[(244, 178), (761, 186)],
+    A=[(230, 431), (771, 431)],
+    sm=[(271, 300), (734, 300)],
+    C1=[(41, 303), (961, 307)],
+    C2=[(117, 444), (887, 446)],
+    cuff=[[(62, 287), (144, 438)], [(941, 291), (861, 444)]],
+    # Here the shadow beside the shirt confuses the cut-out: this is where its right side is.
+    right=[
+        *[(767.5, 448), (772, 470), (776, 500), (777, 530), (776, 560), (773.5, 595), (774.5, 620), (777, 650)],
+        *[(777.5, 690), (776.5, 720), (773.5, 745), (776.5, 765), (779, 795), (778, 825), (776, 850), (777, 892)],
+    ],
+)
+T["v-open"] = T["v"] | dict(
+    S=[(232, 150), (765, 149)],
+    A=[(230, 432), (767, 432)],
+    sm=[(268, 300), (730, 300)],
+    C1=[(28, 334), (970, 336)],
+    C2=[(127, 457), (865, 458)],
+    cuff=[[(48, 312), (146, 448)], [(952, 316), (842, 452)]],
+    below=916,
+)
+T["crew-open"] = T["crew"] | dict(
+    S=[(246, 177), (748, 180)],
+    A=[(231, 450), (767, 448)],
+    sm=[(275, 300), (722, 300)],
+    C1=[(37, 305), (959, 307)],
+    C2=[(126, 467), (867, 469)],
+    cuff=[[(60, 296), (148, 460)], [(938, 297), (845, 462)]],
+    body=(229, 768, 893),
+    collar=[(395, 140), (405, 277), (590, 277), (604, 140), (604, 90), (395, 90)],
+    hole=[(427, 150), (437, 180), (465, 206), (500, 214), (535, 207), (562, 180), (573, 150), (500, 158)],
+)
 HERE = Path(__file__).parent
 WORK = HERE / ".work"
 WORK.mkdir(exist_ok=True)
@@ -204,6 +238,13 @@ for k in sys.argv[1:] or T:
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     X = xx / q
     Y = yy / q
+    if "right" in t:
+        side = np.array(t["right"])
+        edge = np.interp(Y, side[:, 1], side[:, 0])
+        al = np.where(
+            (Y > side[0, 1]) & (Y < side[-1, 1] - 4) & (X > 600), np.clip((edge - X) * q - 1, 0, 1), al
+        ).astype(np.float32)
+    al = np.where(Y > t.get("below", 1000), 0, al).astype(np.float32)
     fx = lambda x: 210 + (x - xl) / s
 
     def fy(y):
@@ -275,7 +316,7 @@ for k in sys.argv[1:] or T:
         sg = np.sign(nrm @ (np.array(C1, float) - c[0]))
         L = np.hypot(*d)
         tt = ((X - c[0][0]) * d[0] + (Y - c[0][1]) * d[1]) / L**2
-        bul = {"crew": 11, "v": 5, "polo": 9, "laces": 13, "grandad": 14, "long": 2}[k] * 4 * tt * (1 - tt)
+        bul = {"crew": 11, "v": 5, "polo": 9, "laces": 13, "grandad": 14, "long": 2}.get(k, 7) * 4 * tt * (1 - tt)
         part[
             sl & ((((X - c[0][0]) * nrm[0] + (Y - c[0][1]) * nrm[1]) * sg / L) > -bul) & (Y > min(C1[1], c[0][1]) - 40)
         ] = 4

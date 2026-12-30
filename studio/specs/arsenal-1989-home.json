@@ -5,6 +5,7 @@
   "kind": "home",
   "status": "approved",
   "cut": "v",
+  "sleeveEnds": "open",
   "body": [
     {
       "type": "fill",
@@ -114,8 +115,6 @@
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1989%E2%80%9390_Arsenal_F.C._season&oldid=1388293062"],
-  "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The bands in a darker red are simplified."
-  ]
+  "differences": ["The bands in a darker red are simplified."],
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

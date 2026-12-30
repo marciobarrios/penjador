@@ -17,12 +17,13 @@ import sys
 import cv2
 import numpy as np
 
-FOLDED = {"polo", "laces"}  # collars whose free edge lies on the chest, so the share grows towards the body
+FOLDED = {"polo", "polo-open", "laces"}  # collars whose free edge lies on the chest, so the share grows towards the body
 # The placket of the photographs, on a canvas of 1000: the photographs do not tell it from the collar.
 PLACKET = {
     "laces": [(452, 212), (452, 235), (464, 420), (532, 420), (548, 235), (552, 212)],
     "polo": [(446, 222), (484, 316), (531, 318), (549, 222)],
 }
+PLACKET["polo-open"] = PLACKET["polo"]
 
 
 def read_photo(path):

@@ -3,7 +3,15 @@ import { drawArtwork } from "../../studio/artwork.ts";
 import { changedShare } from "../../studio/baseline.ts";
 import { compose } from "../../studio/compose.ts";
 import type { Pixels } from "../../studio/compose.ts";
-import { pieceFile, pieceNames, readLibrary, readSpec, specIds, templateFolder } from "../../studio/files.ts";
+import {
+  pieceFile,
+  pieceNames,
+  readLibrary,
+  readSpec,
+  specIds,
+  templateFolder,
+  templateName,
+} from "../../studio/files.ts";
 import { PLANTED } from "../../studio/planted.ts";
 import type { Review } from "../../studio/review.ts";
 import { ASPECTS } from "../../studio/review.ts";
@@ -24,7 +32,7 @@ describe("specs", () => {
     for (const spec of specs) {
       await Promise.all(piecesOf(spec).map(pieceFile));
       for (const technique of TECHNIQUES) {
-        expect(await Bun.file(`${templateFolder(technique, spec.cut)}/u.png`).exists()).toBe(true);
+        expect(await Bun.file(`${templateFolder(templateName(technique, spec))}/u.png`).exists()).toBe(true);
       }
     }
   });
@@ -108,6 +116,26 @@ describe("compose", () => {
     expect([...cuffs]).toEqual([255, 0, 255, 255]);
     expect([...compose(spec, artwork, template([PART.collar], 0.6), "photo")]).toEqual([255, 255, 0, 255]);
     expect([...compose(spec, artwork, template([PART.collar], 0.9), "photo")]).toEqual([255, 255, 255, 255]);
+  });
+
+  test("the halves of a collar can differ, and they meet in the middle of the neck", () => {
+    const halves = { ...spec, collar: { color: "#ffffff", otherHalf: "#ff0000" } };
+    const out = compose(halves, artwork, template([PART.collar, PART.inside, PART.collar]), "photo");
+    expect(Array.from(out.slice(0, 4))).toEqual([255, 255, 255, 255]);
+    expect(Array.from(out.slice(8))).toEqual([255, 0, 0, 255]);
+  });
+
+  test("a trim can have checks", () => {
+    const trims = [{ from: 0.5, to: 1, color: "#ffffff", checks: "#ff0000" }];
+    const wide = {
+      ...template(
+        Array.from({ length: 400 }, () => PART.collar),
+        0.9,
+      ),
+    };
+    const out = compose({ ...spec, collar: { color: "#ffffff", trims } }, artwork, wide, "photo");
+    const greens = new Set(Array.from({ length: 400 }, (_, index) => out[index * 4 + 1]));
+    expect(greens).toEqual(new Set([0, 255]));
   });
 });
 

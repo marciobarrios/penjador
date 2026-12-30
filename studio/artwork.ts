@@ -149,7 +149,10 @@ class Drawing {
       const [x, y] = [x1 + uy * at, y1 - ux * at];
       return `<path d="M${n(x - ux * 20)} ${n(y - uy * 20)}L${n(x + ux * (length + 20))} ${n(y + uy * (length + 20))}"/>`;
     });
-    const dash = layer.dash === undefined ? "" : ` stroke-dasharray="${layer.dash.join(" ")}"`;
+    const dash =
+      layer.dash === undefined
+        ? ""
+        : ` stroke-dasharray="${layer.dash.join(" ")}" stroke-dashoffset="${n(layer.dashOffset ?? 0)}"`;
     return bothSides(
       `<g stroke="${layer.color}" stroke-width="${n(layer.width)}" stroke-opacity="${layer.opacity ?? 1}"${dash}>${lines.join("")}</g>`,
     );

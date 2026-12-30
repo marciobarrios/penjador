@@ -87,10 +87,12 @@
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1990%E2%80%9391_Tottenham_Hotspur_F.C._season&oldid=1388276059"
   ],
-  "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The photo is the shirt of the 1991 cup final, with long sleeves and words around the crest.",
+  "differences": [
     "The cloth has a pale print that is not drawn.",
     "The badge at the point of the collar is not drawn."
+  ],
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The photo is the shirt of the 1991 cup final, with long sleeves and words around the crest."
   ]
 }

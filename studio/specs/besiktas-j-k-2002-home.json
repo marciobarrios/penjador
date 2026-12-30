@@ -61,8 +61,6 @@
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Be%C5%9Fikta%C5%9F_J.K._season&oldid=1388255885"
   ],
-  "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The sleeves of the photo have the sponsor Aria, which is not drawn."
-  ]
+  "differences": ["The sleeves of the photo have the sponsor Aria, which is not drawn."],
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

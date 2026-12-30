@@ -68,8 +68,6 @@
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1999%E2%80%932000_Eintracht_Frankfurt_season&oldid=1388315882"
   ],
-  "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The laces are bigger than in the photo, so the sponsor is lower."
-  ]
+  "differences": ["The laces are bigger than in the photo, so the sponsor is lower."],
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

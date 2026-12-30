@@ -1,4 +1,4 @@
-/** Writes a first spec of a shirt from what Wikipedia says about it. What it does not say goes to the notes. */
+/** Writes a first spec of a shirt from what Wikipedia says about it. What it does not say goes to the differences. */
 import type { Cut, Placed, Spec } from "../spec.ts";
 import { colorsUnder } from "./drawing.ts";
 import type { Reading } from "./drawing.ts";
@@ -75,7 +75,7 @@ export function draft(facts: Facts, reading: Reading, neck: Neck, logos: Logos):
   const [main = WHITE] = reading.colors;
   const collar = cloth(neck.main);
   const trim = neck.trim === null ? null : cloth(neck.trim);
-  const notes = [...reading.problems];
+  const differences = [...reading.problems];
   const pieces: Array<Placed> = [];
   const place = (logo: Logo, x: number, y: number, most: number, tallest: number): void => {
     const width = fit(logo.ratio, most, logo.height ?? tallest);
@@ -91,26 +91,26 @@ export function draft(facts: Facts, reading: Reading, neck: Neck, logos: Logos):
       ...(logo.plain && ink.outline !== null ? { outline: { color: ink.outline, width: 5 } } : null),
     });
     if (logo.note !== undefined) {
-      notes.push(logo.note);
+      differences.push(logo.note);
     }
   };
   if (logos.maker) {
     place(logos.maker, 366, 258, 84, 52);
   } else {
-    notes.push(`The logo of ${facts.maker} is missing.`);
+    differences.push(`The logo of ${facts.maker} is missing.`);
   }
   if (logos.crest) {
     place(logos.crest, 622, 262, 84, 92);
   } else {
-    notes.push("The crest is missing.");
+    differences.push("The crest is missing.");
   }
   if (logos.sponsor) {
     place(logos.sponsor, 493, 420, 330, 105);
   } else if (facts.sponsor !== null) {
-    notes.push(`The logo of the sponsor, ${facts.sponsor}, is missing.`);
+    differences.push(`The logo of the sponsor, ${facts.sponsor}, is missing.`);
   }
   if (facts.sponsor === null && !facts.sponsorChecked) {
-    notes.push("Wikipedia names no sponsor for that season: check whether it had one.");
+    differences.push("Wikipedia names no sponsor for that season: check whether it had one.");
   }
   const cut = CUT_OF[neck.shape];
   return {
@@ -132,6 +132,7 @@ export function draft(facts: Facts, reading: Reading, neck: Neck, logos: Logos):
     ...(reading.cuffs === null ? null : { cuffs: reading.cuffs }),
     pieces,
     sources: facts.sources,
-    notes: [UNTOUCHED, ...notes],
+    differences,
+    notes: [UNTOUCHED],
   };
 }

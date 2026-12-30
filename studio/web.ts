@@ -62,7 +62,8 @@ const asPhoto = (file: string, name: string, page?: string | null, label?: strin
 
 /**
  * Uploads what is new. A shirt whose pictures changed waits for a decision again; notes and photos can change without
- * that. A shirt that was approved before there was an admin for this arrives approved.
+ * that. A shirt that was approved before there was an admin for this arrives approved. New pictures with something
+ * known to be wrong stay here: nobody should spend their time finding what we already know.
  */
 export async function push(ids: ReadonlyArray<string>, log: (line: string) => void): Promise<void> {
   const references = await readReferences();
@@ -73,6 +74,10 @@ export async function push(ids: ReadonlyArray<string>, log: (line: string) => vo
       const spec = await readSpec(id);
       const old = before.get(id);
       const version = await versionOf(id);
+      if (old?.version !== version && spec.differences.length > 0) {
+        log(`${id}: not taken, there is still something to correct: ${spec.differences.join(" ")}`);
+        return;
+      }
       if (old?.version !== version) {
         for (const technique of TECHNIQUES) {
           const bytes = await Bun.file(picture(id, technique)).bytes();
@@ -91,7 +96,9 @@ export async function push(ids: ReadonlyArray<string>, log: (line: string) => vo
         }
       }
       // The first note says how the spec was written, which is no difference with the real shirt.
-      const notes = spec.notes.filter((note) => !note.startsWith("Written from Wikipedia's kit drawing"));
+      const notes = [...spec.differences, ...spec.notes].filter(
+        (note) => !note.startsWith("Written from Wikipedia's kit drawing"),
+      );
       await client.query(
         `insert into drawings (id, team, season, kind, version, photos, notes, sources, status, decided_at)
          values ($1, $2, $3, $4, $5, $6, $7, $8, $9, case when $9 = 'approved' then now() end)

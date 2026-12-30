@@ -25,6 +25,21 @@ const CONTRAST: Record<Technique, number> = { photo: 1.45, "3d": 1.1 };
 /** Black cloth still shows some light. */
 const SHEEN = 0.04;
 
+/** The width of a check of the collar, for a picture 1000 wide. */
+const CHECK = 5.5;
+
+/** The column in the middle of the neck, where the two halves of the shirt meet. */
+function middle({ width, part }: Template): number {
+  let [sum, count] = [0, 0];
+  for (const [index, kind] of part.entries()) {
+    if (kind === PART.inside) {
+      sum += index % width;
+      count++;
+    }
+  }
+  return count === 0 ? width / 2 : sum / count;
+}
+
 /** Reads the artwork between pixels. */
 function sample(from: Pixels, x: number, y: number, into: Float32Array): void {
   const cx = Math.min(Math.max(x, 0), from.width - 1);
@@ -52,7 +67,14 @@ export function compose(
 ): Uint8ClampedArray {
   const { width, height, u, v, part, shade, alpha } = template;
   const collar = rgb(spec.collar.color);
-  const trims = (spec.collar.trims ?? []).map((trim) => ({ from: trim.from, to: trim.to, color: rgb(trim.color) }));
+  const otherHalf = rgb(spec.collar.otherHalf ?? spec.collar.color);
+  const half = spec.collar.otherHalf === undefined ? width : middle(template);
+  const check = (CHECK * width) / 1000;
+  const trims = (spec.collar.trims ?? []).map((trim) => ({
+    from: trim.from,
+    to: trim.to,
+    colors: [rgb(trim.color), rgb(trim.checks ?? trim.color)] as const,
+  }));
   const flat = new Map<number, Rgb>([
     [PART.inside, rgb(spec.inside)],
     [PART.laces, rgb(spec.collar.laces ?? spec.collar.color)],
@@ -76,7 +98,12 @@ export function compose(
       color.set(same);
     } else if (kind === PART.collar) {
       const share = collarShare(v[index] ?? 0);
-      color.set(trims.findLast((trim) => share > trim.from && share < trim.to)?.color ?? collar);
+      const [x, y] = [index % width, Math.floor(index / width)];
+      const trim = trims.findLast(({ from, to }) => share > from && share < to);
+      color.set(
+        trim?.colors[(Math.floor(x / check) + Math.floor(y / check)) % 2 === 0 ? 0 : 1] ??
+          (x > half ? otherHalf : collar),
+      );
     } else {
       const from = kind === PART.body ? artwork.body : artwork.sleeves;
       const x = (artworkX(u[index] ?? 0) - CANVAS.x) * SCALE;

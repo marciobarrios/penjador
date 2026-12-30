@@ -213,8 +213,6 @@
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Athletic_Bilbao_season&oldid=1388482177"],
-  "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The cloth has a pale print that is not drawn."
-  ]
+  "differences": ["The cloth has a pale print that is not drawn."],
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

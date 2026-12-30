@@ -5,6 +5,7 @@
   "kind": "home",
   "status": "draft",
   "cut": "crew",
+  "sleeveEnds": "open",
   "body": [
     {
       "type": "fill",
@@ -51,8 +52,6 @@
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_Rangers_F.C._season&oldid=1388242724"],
-  "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The cloth has a dark print that is not drawn."
-  ]
+  "differences": ["The cloth has a dark print that is not drawn."],
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

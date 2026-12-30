@@ -4,10 +4,13 @@ import path from "node:path";
 import sharp from "sharp";
 import { z } from "zod";
 import { REFERENCES } from "./files.ts";
+import { readReferences, referencePath } from "./references.ts";
 
 export const REVIEW_MODEL = "google/gemini-2.5-flash";
 /** Long side of the pictures sent. */
 const SIZE = 1000;
+/** How many photos of a shirt are sent. */
+const PHOTOS = 8;
 
 const finding = z.object({
   real: z.string().describe("What picture 1, the real shirt, shows. A few words"),
@@ -55,7 +58,7 @@ const jpeg = async (source: string | Uint8Array): Promise<Buffer> =>
     .jpeg({ quality: 90 })
     .toBuffer();
 
-/** The picture of the real shirt, if someone has put one in studio/.references. */
+/** The main picture of the real shirt, if someone has put one in studio/.references. */
 export async function referenceFile(id: string): Promise<string | null> {
   for (const extension of ["jpg", "png", "webp"]) {
     const file = path.join(REFERENCES, `${id}.${extension}`);
@@ -66,14 +69,25 @@ export async function referenceFile(id: string): Promise<string | null> {
   return null;
 }
 
+/** All the photos there are of the real shirt. The main one often hides what another shows. */
+export async function referenceFiles(id: string): Promise<Array<string>> {
+  const files = ((await readReferences())[id] ?? []).map(({ file }) => referencePath(file));
+  const found = await Promise.all(files.map((file) => Bun.file(file).exists()));
+  return files.filter((_, index) => found[index]).slice(0, PHOTOS);
+}
+
 export type ReviewResult = { review: Review; costUsd: number };
 
 export async function review(
-  reference: string,
+  reference: string | ReadonlyArray<string>,
   picture: string | Uint8Array,
   model = REVIEW_MODEL,
 ): Promise<ReviewResult> {
-  const [real, drawing] = await Promise.all([jpeg(reference), jpeg(picture)]);
+  const [real, ...more] = await Promise.all((typeof reference === "string" ? [reference] : reference).map(jpeg));
+  if (real === undefined) {
+    throw new Error("There is no photo of the real shirt");
+  }
+  const drawing = await jpeg(picture);
   const { output, providerMetadata } = await generateText({
     model,
     output: Output.object({ schema: reviewSchema }),
@@ -84,6 +98,10 @@ export async function review(
         content: [
           { type: "text", text: "Picture 1, the real shirt:" },
           { type: "file", mediaType: "image/jpeg", data: real },
+          ...more.flatMap((data) => [
+            { type: "text" as const, text: "Still picture 1, another photo of the same model, maybe of its back:" },
+            { type: "file" as const, mediaType: "image/jpeg", data },
+          ]),
           { type: "text", text: "Picture 2, our drawing:" },
           { type: "file", mediaType: "image/jpeg", data: drawing },
         ],

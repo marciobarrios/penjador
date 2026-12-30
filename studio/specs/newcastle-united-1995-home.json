@@ -74,5 +74,6 @@
     "https://shop.newcastleunited.com/products/newcastle-united-adidas-retro-95-97-home-shirt",
     "https://www.newcastleunited.com/en/news/newcastle-united-and-adidas-relaunch-iconic-1995-97-home-shirt"
   ],
-  "notes": ["The crest is a simplified drawing.", "Drawn from the club's reissue."]
+  "differences": ["The crest is a simplified drawing."],
+  "notes": ["Drawn from the club's reissue."]
 }

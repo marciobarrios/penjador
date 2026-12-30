@@ -4,11 +4,12 @@ import type { Browser } from "@playwright/test";
 import sharp from "sharp";
 import { CANVAS, SCALE, drawArtwork } from "./artwork.ts";
 import type { Library } from "./artwork.ts";
+import { templateName } from "./files.ts";
 import { compose } from "./compose.ts";
 import type { Pixels } from "./compose.ts";
 import { TECHNIQUES } from "./settings.ts";
 import type { Technique } from "./settings.ts";
-import type { Cut, Spec } from "./spec.ts";
+import type { Spec } from "./spec.ts";
 import { readTemplate } from "./template.ts";
 import type { Template } from "./template.ts";
 
@@ -28,10 +29,9 @@ export class Studio {
     await this.browser.close();
   }
 
-  private async template(technique: Technique, cut: Cut): Promise<Template> {
-    const key = `${technique}-${cut}`;
-    const known = this.templates.get(key) ?? readTemplate(technique, cut);
-    this.templates.set(key, known);
+  private async template(name: string): Promise<Template> {
+    const known = this.templates.get(name) ?? readTemplate(name);
+    this.templates.set(name, known);
     return known;
   }
 
@@ -53,7 +53,7 @@ export class Studio {
     const drawing = drawArtwork(spec, library);
     const [body, sleeves] = await Promise.all([this.draw(drawing.body), this.draw(drawing.sleeves)]);
     const picture = async (technique: Technique): Promise<Buffer> => {
-      const template = await this.template(technique, spec.cut);
+      const template = await this.template(templateName(technique, spec));
       const pixels = compose(spec, { body, sleeves }, template, technique);
       return sharp(pixels, { raw: { width: template.width, height: template.height, channels: 4 } })
         .resize({ width: PICTURE_WIDTH, kernel: "mitchell" })

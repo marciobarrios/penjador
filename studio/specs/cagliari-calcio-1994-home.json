@@ -87,8 +87,6 @@
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_Cagliari_Calcio_season&oldid=1388474582"],
-  "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The cloth has a print of crests that is not drawn."
-  ]
+  "differences": ["The cloth has a print of crests that is not drawn."],
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }
