@@ -4,68 +4,77 @@
   "season": "1994-95",
   "kind": "home",
   "status": "draft",
-  "cut": "crew",
+  "cut": "v",
   "body": [
     {
       "type": "fill",
-      "color": "#0221a4"
+      "color": "#fbfbfb"
     },
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#fbfbfb",
+      "color": "#1f2f9c",
       "bars": [
-        [150, 74.9],
-        [403.6, 178.8],
-        [761.1, 78.9]
+        [262, 150],
+        [574, 150]
       ]
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M240 286H746V398H240Z"
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#fbfbfb"
+      "color": "#1f2f9c"
     },
     {
       "type": "shoulder-lines",
-      "color": "#0221a4",
-      "at": [17, 34, 51],
-      "width": 9
+      "color": "#fbfbfb",
+      "at": [46],
+      "width": 116
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1f2f9c",
+      "at": [22, 46, 70],
+      "width": 11
     }
   ],
   "collar": {
-    "color": "#0221a4"
+    "color": "#fbfbfb",
+    "trims": [
+      {
+        "from": 0.78,
+        "to": 1.01,
+        "color": "#1f2f9c"
+      }
+    ]
   },
-  "inside": "#0221a4",
+  "inside": "#1f2f9c",
   "pieces": [
     {
       "piece": "makers/adidas-word",
-      "x": 366,
-      "y": 258,
+      "x": 340,
+      "y": 238,
       "width": 84,
       "color": "#fbfbfb"
     },
     {
       "piece": "crests/porto-1922",
-      "x": 622,
-      "y": 262,
-      "width": 69
+      "x": 642,
+      "y": 232,
+      "width": 60
     },
     {
-      "piece": "sponsors/revigres",
+      "piece": "sponsors/revigres-1994",
       "x": 493,
-      "y": 420,
-      "width": 330,
-      "color": "#fbfbfb",
-      "outline": {
-        "color": "#171717",
-        "width": 5
-      }
+      "y": 336,
+      "width": 410
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_FC_Porto_season&oldid=1388524804"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "It has a white polo collar, not a round blue one."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

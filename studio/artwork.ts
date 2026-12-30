@@ -223,6 +223,9 @@ class Drawing {
       case "shape": {
         return `<path d="${layer.path}" fill="${layer.color}"/>`;
       }
+      case "line": {
+        return `<path d="${layer.path}" fill="none" stroke="${layer.color}" stroke-width="${n(layer.width)}" stroke-linejoin="round"/>`;
+      }
       case "group": {
         return this.group(layer);
       }

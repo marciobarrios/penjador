@@ -4,66 +4,106 @@
   "season": "2001-02",
   "kind": "home",
   "status": "draft",
-  "cut": "crew",
+  "cut": "v",
   "body": [
     {
       "type": "fill",
-      "color": "#7dd646"
+      "color": "#55d650"
     },
     {
-      "type": "shape",
-      "color": "#fbfbfb",
-      "path": "M150 415.5L269.6 442.5L269.6 820L150 820Z"
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M420 60C330 92 262 158 216 282L150 330V190C206 128 280 82 372 44Z"
+        },
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M150 330L244 330C262 440 246 520 226 580L150 600Z"
+        },
+        {
+          "type": "shape",
+          "color": "#171717",
+          "path": "M150 500L228 430C256 540 246 650 226 730L150 740Z"
+        }
+      ]
     },
     {
-      "type": "shape",
-      "color": "#fbfbfb",
-      "path": "M746.2 415.5L840 415.5L840 820L746.2 820L716.4 820L716.4 442.5Z"
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M420 60C330 92 262 158 216 282L150 330V190C206 128 280 82 372 44Z"
+        },
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M150 330L244 330C262 440 246 520 226 580L150 600Z"
+        },
+        {
+          "type": "shape",
+          "color": "#171717",
+          "path": "M150 500L228 430C256 540 246 650 226 730L150 740Z"
+        }
+      ]
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#7dd646"
+      "color": "#55d650"
     },
     {
-      "type": "cuff-lines",
-      "color": "#171717",
-      "at": [7],
-      "width": 13
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [196],
+      "width": 80
     }
   ],
   "collar": {
-    "color": "#7dd646"
+    "color": "#55d650",
+    "trims": [
+      {
+        "from": 0.08,
+        "to": 0.4,
+        "color": "#fbfbfb"
+      },
+      {
+        "from": 0.72,
+        "to": 1.01,
+        "color": "#171717"
+      }
+    ]
   },
-  "inside": "#7dd646",
+  "inside": "#55d650",
   "cuffs": "#171717",
   "pieces": [
     {
-      "piece": "makers/puma",
-      "x": 366,
-      "y": 258,
-      "width": 84,
+      "piece": "makers/puma-cat",
+      "x": 392,
+      "y": 240,
+      "width": 50,
       "color": "#171717"
     },
     {
       "piece": "crests/wolfsburg-1998",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "x": 620,
+      "y": 236,
+      "width": 76
     },
     {
       "piece": "sponsors/volkswagen-1995",
       "x": 493,
-      "y": 420,
-      "width": 110
+      "y": 345,
+      "width": 155
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2001%E2%80%9302_VfL_Wolfsburg_season&oldid=1388263918"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "It has white bands on the shoulders.",
-    "It has a V.",
-    "It has the cat of Puma instead of the word."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

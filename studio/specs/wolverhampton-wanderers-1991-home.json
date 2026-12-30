@@ -8,54 +8,68 @@
   "body": [
     {
       "type": "fill",
-      "color": "#fe9023"
+      "color": "#eb9c1e"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/bukta-1991-wolves",
+      "color": "#f9c04a",
+      "opacity": 0.6
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#fe9023"
+      "color": "#eb9c1e"
     },
     {
-      "type": "cuff-lines",
-      "color": "#171717",
-      "at": [10],
-      "width": 20
+      "type": "pattern",
+      "piece": "patterns/bukta-1991-wolves",
+      "color": "#f9c04a",
+      "opacity": 0.6
     }
   ],
   "collar": {
-    "color": "#171717"
+    "color": "#171717",
+    "trims": [
+      {
+        "from": 0.78,
+        "to": 0.83,
+        "color": "#eb9c1e"
+      },
+      {
+        "from": 0.9,
+        "to": 0.95,
+        "color": "#eb9c1e"
+      }
+    ],
+    "placket": "#eb9c1e"
   },
-  "inside": "#fe9023",
-  "cuffs": "#171717",
+  "inside": "#eb9c1e",
   "pieces": [
     {
       "piece": "makers/bukta",
-      "x": 366,
-      "y": 258,
-      "width": 84,
+      "x": 352,
+      "y": 250,
+      "width": 64,
       "color": "#171717"
     },
     {
-      "piece": "crests/wolverhampton-wanderers-1988",
-      "x": 622,
-      "y": 262,
-      "width": 71.6
+      "piece": "crests/wolverhampton-wanderers-1991",
+      "x": 642,
+      "y": 250,
+      "width": 66
     },
     {
       "piece": "sponsors/goodyear",
       "x": 493,
-      "y": 420,
-      "width": 330,
+      "y": 360,
+      "width": 345,
       "color": "#171717"
     }
   ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_Wolverhampton_Wanderers_F.C._season&oldid=1388294559"
   ],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The cloth has a print, and the cuffs are not black.",
-    "The crest is only black lines, without a white shield."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt.", "The print is simplified."]
 }

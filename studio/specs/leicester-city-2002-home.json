@@ -8,60 +8,87 @@
   "body": [
     {
       "type": "fill",
-      "color": "#0023b2"
+      "color": "#1f3f9e"
     },
     {
-      "type": "shape",
-      "color": "#000477",
-      "path": "M150 415.5L269.6 442.5L269.6 820L150 820Z"
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#10163c",
+          "path": "M150 330L214 330C252 400 262 520 254 800H150Z"
+        },
+        {
+          "type": "line",
+          "color": "#fbfbfb",
+          "width": 4,
+          "path": "M208 322C252 400 262 520 254 800"
+        }
+      ]
     },
     {
-      "type": "shape",
-      "color": "#000477",
-      "path": "M746.2 415.5L840 415.5L840 820L746.2 820L716.4 820L716.4 442.5Z"
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#10163c",
+          "path": "M150 330L214 330C252 400 262 520 254 800H150Z"
+        },
+        {
+          "type": "line",
+          "color": "#fbfbfb",
+          "width": 4,
+          "path": "M208 322C252 400 262 520 254 800"
+        }
+      ]
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#0023b2"
+      "color": "#1f3f9e"
     }
   ],
   "collar": {
     "color": "#10163c",
     "trims": [
       {
-        "from": 0.2,
-        "to": 0.42,
+        "from": 0.22,
+        "to": 0.34,
+        "color": "#fbfbfb"
+      },
+      {
+        "from": 0.62,
+        "to": 0.7,
         "color": "#fbfbfb"
       }
     ]
   },
-  "inside": "#0023b2",
+  "inside": "#1f3f9e",
   "pieces": [
     {
       "piece": "makers/le-coq-sportif-triangle",
       "x": 366,
       "y": 258,
-      "width": 55.5,
+      "width": 54,
       "color": "#fbfbfb"
     },
     {
       "piece": "crests/leicester-city-2002",
       "x": 622,
-      "y": 262,
-      "width": 84
+      "y": 258,
+      "width": 80
     },
     {
       "piece": "sponsors/lg-white",
       "x": 493,
-      "y": 420,
-      "width": 238.4
+      "y": 390,
+      "width": 245
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Leicester_City_F.C._season&oldid=1388261790"],
-  "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The sides are navy, curved and with a white line."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

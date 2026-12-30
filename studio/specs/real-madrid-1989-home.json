@@ -9,43 +9,90 @@
     {
       "type": "fill",
       "color": "#fbfbfb"
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "patterns/hummel-chevron",
+      "color": "#6a5fb8",
+      "at": 16.5,
+      "width": 33,
+      "every": 36,
+      "starts": [20, 24]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#6a5fb8",
+          "width": 5,
+          "path": "M268 84C250 150 236 220 228 310"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#6a5fb8",
+          "width": 5,
+          "path": "M268 84C250 150 236 220 228 310"
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#6a5fb8",
+      "width": 8,
+      "path": "M428 130L491 242L554 130"
     }
   ],
   "sleeves": [
     {
       "type": "fill",
       "color": "#fbfbfb"
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "patterns/hummel-chevron",
+      "color": "#6a5fb8",
+      "at": 16.5,
+      "width": 33,
+      "every": 36,
+      "starts": [20, 24]
     }
   ],
   "collar": {
-    "color": "#fbfbfb"
+    "color": "#fbfbfb",
+    "placket": "#fbfbfb"
   },
   "inside": "#fbfbfb",
+  "cuffs": "#fbfbfb",
   "pieces": [
     {
-      "piece": "makers/hummel",
-      "x": 366,
-      "y": 258,
-      "width": 59.8,
-      "color": "#171717"
+      "piece": "makers/hummel-1985",
+      "x": 352,
+      "y": 262,
+      "width": 112,
+      "color": "#6a5fb8"
     },
     {
-      "piece": "crests/real-madrid-1941",
-      "x": 622,
-      "y": 262,
-      "width": 65.1
+      "piece": "crests/real-madrid-1987",
+      "x": 640,
+      "y": 250,
+      "width": 64
     },
     {
       "piece": "sponsors/reny-picot",
       "x": 493,
-      "y": 420,
-      "width": 330
+      "y": 382,
+      "width": 345
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1989%E2%80%9390_Real_Madrid_CF_season&oldid=1388474111"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The chevrons of the shoulders and the purple edges are missing.",
-    "The word of Hummel is purple, and the crest is only gold and purple."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

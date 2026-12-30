@@ -8,51 +8,244 @@
   "body": [
     {
       "type": "fill",
-      "color": "#f6f749"
+      "color": "#f6d318"
+    },
+    {
+      "type": "shape",
+      "color": "#e0261f",
+      "path": "M210 326H776V436H210Z"
+    },
+    {
+      "type": "shape",
+      "color": "#23203f",
+      "path": "M98 306H148L170 416H120Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M148 300H196V326H152Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M120 416H170L174 440H124Z"
+    },
+    {
+      "type": "shape",
+      "color": "#23203f",
+      "path": "M196 306H246L268 416H218Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M246 300H294V326H250Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M218 416H268L272 440H222Z"
+    },
+    {
+      "type": "shape",
+      "color": "#23203f",
+      "path": "M294 306H344L366 416H316Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M344 300H392V326H348Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M316 416H366L370 440H320Z"
+    },
+    {
+      "type": "shape",
+      "color": "#23203f",
+      "path": "M392 306H442L464 416H414Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M442 300H490V326H446Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M414 416H464L468 440H418Z"
+    },
+    {
+      "type": "shape",
+      "color": "#23203f",
+      "path": "M490 306H540L562 416H512Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M540 300H588V326H544Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M512 416H562L566 440H516Z"
+    },
+    {
+      "type": "shape",
+      "color": "#23203f",
+      "path": "M588 306H638L660 416H610Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M638 300H686V326H642Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M610 416H660L664 440H614Z"
+    },
+    {
+      "type": "shape",
+      "color": "#23203f",
+      "path": "M686 306H736L758 416H708Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M736 300H784V326H740Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M708 416H758L762 440H712Z"
+    },
+    {
+      "type": "shape",
+      "color": "#23203f",
+      "path": "M784 306H834L856 416H806Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M834 300H882V326H838Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6d318",
+      "path": "M806 416H856L860 440H810Z"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#e0261f",
+          "width": 5,
+          "path": "M268 84C250 150 236 220 228 300"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#e0261f",
+          "width": 5,
+          "path": "M268 84C250 150 236 220 228 300"
+        }
+      ]
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#f6f749"
+      "color": "#f6d318"
     },
     {
-      "type": "cuff-lines",
-      "color": "#c71e2c",
-      "at": [10],
-      "width": 20
+      "type": "group",
+      "clip": {
+        "x": 10,
+        "width": 118
+      },
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#e0261f",
+          "at": [100],
+          "width": 210
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#23203f",
+          "at": [14, 62, 110, 158],
+          "width": 24
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 10,
+        "width": 118
+      },
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#e0261f",
+          "at": [100],
+          "width": 210
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#23203f",
+          "at": [14, 62, 110, 158],
+          "width": 24
+        }
+      ],
+      "mirrored": true
     }
   ],
   "collar": {
-    "color": "#171717"
+    "color": "#171717",
+    "trims": [
+      {
+        "from": 0.86,
+        "to": 0.92,
+        "color": "#f6d318"
+      }
+    ]
   },
-  "inside": "#f6f749",
-  "cuffs": "#c71e2c",
+  "inside": "#f6d318",
   "pieces": [
     {
       "piece": "makers/bukta",
-      "x": 366,
-      "y": 258,
-      "width": 84,
+      "x": 352,
+      "y": 244,
+      "width": 78,
       "color": "#171717"
     },
     {
       "piece": "crests/watford-1982",
-      "x": 622,
-      "y": 262,
-      "width": 81.1
+      "x": 632,
+      "y": 236,
+      "width": 64
     },
     {
       "piece": "sponsors/rci",
       "x": 493,
-      "y": 420,
-      "width": 109.8,
-      "color": "#171717"
+      "y": 366,
+      "width": 110,
+      "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1992%E2%80%9393_Watford_F.C._season&oldid=1388299016"],
   "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The colour of the sponsor is not known: in 1991-92 it was white, on a red and black band."
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The photos are of 1991-92, when the crest was the one of the centenary. It is said to be the same shirt until 1993."
   ]
 }

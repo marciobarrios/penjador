@@ -79,6 +79,8 @@ const drawn = z.discriminatedUnion("type", [
   }),
   /** Any other shape, such as a sash. */
   z.strictObject({ type: z.literal("shape"), color, path }),
+  /** Any other line, such as a piping along a seam. */
+  z.strictObject({ type: z.literal("line"), color, width: z.number().positive(), path }),
 ]);
 
 export type Layer =

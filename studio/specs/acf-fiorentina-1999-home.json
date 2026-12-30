@@ -8,54 +8,110 @@
   "body": [
     {
       "type": "fill",
-      "color": "#432686"
+      "color": "#4a2a96"
     },
     {
-      "type": "shape",
-      "color": "#fbfbfb",
-      "path": "M150 375L254.7 402L254.7 820L150 820Z"
+      "type": "pattern",
+      "piece": "patterns/fila-1999-lilies",
+      "color": "#8266cc",
+      "opacity": 0.75
     },
     {
-      "type": "shape",
-      "color": "#fbfbfb",
-      "path": "M761.1 375L840 820L746.2 820L731.3 402Z"
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M150 90L232 90L262 800H150Z"
+        },
+        {
+          "type": "line",
+          "color": "#4a2a96",
+          "width": 6,
+          "path": "M222 90L250 800"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M150 90L232 90L262 800H150Z"
+        },
+        {
+          "type": "line",
+          "color": "#4a2a96",
+          "width": 6,
+          "path": "M222 90L250 800"
+        }
+      ]
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#432686"
+      "color": "#4a2a96"
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "patterns/bar",
+      "color": "#fbfbfb",
+      "at": 98,
+      "width": 15,
+      "every": 27,
+      "starts": [8, 8]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [210],
+      "width": 50
     }
   ],
   "collar": {
-    "color": "#432686"
+    "color": "#3a1f80",
+    "trims": [
+      {
+        "from": 0.84,
+        "to": 0.94,
+        "color": "#fbfbfb"
+      }
+    ],
+    "placket": "#fbfbfb"
   },
-  "inside": "#432686",
+  "inside": "#fbfbfb",
+  "cuffs": "#4a2a96",
   "pieces": [
     {
       "piece": "makers/fila",
-      "x": 366,
-      "y": 258,
-      "width": 84,
+      "x": 352,
+      "y": 238,
+      "width": 68,
       "color": "#fbfbfb"
     },
     {
       "piece": "crests/fiorentina-1992",
-      "x": 622,
-      "y": 262,
-      "width": 65.3
+      "x": 632,
+      "y": 228,
+      "width": 56
     },
     {
-      "piece": "sponsors/toyota",
+      "piece": "sponsors/toyota-word",
       "x": 493,
-      "y": 420,
-      "width": 330,
-      "color": "#fbfbfb"
+      "y": 340,
+      "width": 310,
+      "color": "#fbfbfb",
+      "outline": {
+        "color": "#fbfbfb",
+        "width": 2.5
+      }
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1999%E2%80%932000_AC_Fiorentina_season&oldid=1389261053"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The tape of the sleeves and the inner line of the sides are missing."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

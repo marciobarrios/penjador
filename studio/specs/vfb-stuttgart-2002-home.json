@@ -13,8 +13,33 @@
     {
       "type": "bars",
       "direction": "horizontal",
-      "color": "#c71e2c",
-      "bars": [[334.5, 189]]
+      "color": "#d3202e",
+      "bars": [[278, 112]]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#d3202e",
+          "at": [4],
+          "width": 16
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#d3202e",
+          "at": [4],
+          "width": 16
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -23,38 +48,48 @@
       "color": "#fbfbfb"
     },
     {
-      "type": "shoulder-lines",
-      "color": "#c71e2c",
-      "at": [7],
-      "width": 57
+      "type": "group",
+      "clip": {
+        "x": 130,
+        "width": 715
+      },
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#d3202e",
+          "at": [4],
+          "width": 16
+        }
+      ]
     }
   ],
   "collar": {
     "color": "#fbfbfb"
   },
-  "inside": "#fbfbfb",
+  "inside": "#d3202e",
+  "cuffs": "#fbfbfb",
   "pieces": [
     {
-      "piece": "makers/puma",
-      "x": 366,
-      "y": 258,
-      "width": 84,
-      "color": "#c71e2c"
+      "piece": "makers/puma-1998",
+      "x": 478,
+      "y": 240,
+      "width": 76,
+      "color": "#d3202e"
     },
     {
       "piece": "crests/vfb-stuttgart-1994",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "x": 636,
+      "y": 222,
+      "width": 62
     },
     {
       "piece": "sponsors/debitel",
       "x": 493,
-      "y": 420,
-      "width": 330,
+      "y": 334,
+      "width": 300,
       "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_VfB_Stuttgart_season&oldid=1389795803"],
-  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt."]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

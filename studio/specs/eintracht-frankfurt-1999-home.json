@@ -4,68 +4,69 @@
   "season": "1999-00",
   "kind": "home",
   "status": "draft",
-  "cut": "crew",
+  "cut": "laces",
   "body": [
     {
       "type": "fill",
-      "color": "#171717"
+      "color": "#d51f26"
     },
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#c71e2c",
+      "color": "#171717",
       "bars": [
-        [150, 104.7],
-        [418.5, 149],
-        [731.3, 108.7]
+        [322, 112],
+        [552, 112]
       ]
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#171717"
+      "color": "#d51f26"
     },
     {
       "type": "shoulder-lines",
-      "color": "#c71e2c",
-      "at": [67],
-      "width": 63
+      "color": "#171717",
+      "at": [22],
+      "width": 52
     },
     {
       "type": "shoulder-lines",
-      "color": "#c71e2c",
-      "at": [223],
-      "width": 70
+      "color": "#171717",
+      "at": [160],
+      "width": 62
     }
   ],
   "collar": {
-    "color": "#171717"
+    "color": "#171717",
+    "laces": "#171717"
   },
-  "inside": "#171717",
+  "inside": "#fbfbfb",
+  "cuffs": "#171717",
   "pieces": [
     {
-      "piece": "makers/puma",
-      "x": 366,
-      "y": 258,
-      "width": 84,
+      "piece": "makers/puma-1998",
+      "x": 350,
+      "y": 238,
+      "width": 72,
       "color": "#fbfbfb"
     },
     {
       "piece": "crests/eintracht-frankfurt-1998",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "x": 632,
+      "y": 232,
+      "width": 70
     },
     {
       "piece": "sponsors/viag-interkom",
-      "x": 493,
-      "y": 420,
-      "width": 306.3
+      "x": 500,
+      "y": 382,
+      "width": 300
     }
   ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1999%E2%80%932000_Eintracht_Frankfurt_season&oldid=1388315882"
   ],
-  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt."]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

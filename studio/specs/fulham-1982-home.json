@@ -31,26 +31,23 @@
   "collar": {
     "color": "#171717"
   },
-  "inside": "#fbfbfb",
+  "inside": "#171717",
   "cuffs": "#171717",
   "pieces": [
     {
       "piece": "makers/osca",
       "x": 366,
-      "y": 258,
-      "width": 73.7,
+      "y": 250,
+      "width": 62,
       "color": "#171717"
     },
     {
       "piece": "crests/fulham-1982",
       "x": 622,
-      "y": 262,
+      "y": 250,
       "width": 84
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1982%E2%80%9383_Fulham_F.C._season&oldid=1388497440"],
-  "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The crest says 3rd Division Runners Up below, and Osca has its emblem over the word."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

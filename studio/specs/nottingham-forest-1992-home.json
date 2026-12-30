@@ -28,34 +28,32 @@
   "collar": {
     "color": "#c71e2c"
   },
-  "inside": "#c71e2c",
+  "inside": "#fbfbfb",
+  "cuffs": "#c71e2c",
   "pieces": [
     {
       "piece": "makers/umbro",
-      "x": 366,
-      "y": 258,
+      "x": 362,
+      "y": 250,
       "width": 84,
       "color": "#fbfbfb"
     },
     {
-      "piece": "crests/nottingham-forest-1974",
-      "x": 622,
-      "y": 262,
-      "width": 54.4
+      "piece": "crests/nottingham-forest-1992",
+      "x": 634,
+      "y": 250,
+      "width": 78
     },
     {
       "piece": "sponsors/shipstones",
       "x": 493,
-      "y": 420,
-      "width": 261.2,
+      "y": 372,
+      "width": 275,
       "color": "#fbfbfb"
     }
   ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1992%E2%80%9393_Nottingham_Forest_F.C._season&oldid=1388260339"
   ],
-  "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The crest is inside a shield with a white edge."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

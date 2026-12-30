@@ -8,69 +8,73 @@
   "body": [
     {
       "type": "fill",
-      "color": "#006030"
+      "color": "#1b4a39"
     },
     {
       "type": "bars",
       "direction": "vertical",
       "color": "#fbfbfb",
       "bars": [
-        [224.9, 14.9],
-        [329.2, 14.9],
-        [433.4, 14.9],
-        [537.7, 14.9],
-        [641.9, 14.9],
-        [746.2, 14.9]
+        [165, 8],
+        [273, 8],
+        [381, 8],
+        [489, 8],
+        [597, 8],
+        [705, 8],
+        [813, 8]
       ]
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#006030"
+      "color": "#1b4a39"
     },
     {
-      "type": "cuff-lines",
+      "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [10],
-      "width": 20
+      "at": [60, 146],
+      "width": 8
     }
   ],
   "collar": {
-    "color": "#009f50"
+    "color": "#5fae5a",
+    "trims": [
+      {
+        "from": 0.84,
+        "to": 0.95,
+        "color": "#fbfbfb"
+      }
+    ],
+    "placket": "#fbfbfb"
   },
-  "inside": "#006030",
-  "cuffs": "#fbfbfb",
+  "inside": "#fbfbfb",
+  "cuffs": "#1b4a39",
   "pieces": [
     {
       "piece": "makers/reebok",
-      "x": 366,
-      "y": 258,
-      "width": 84,
-      "color": "#fbfbfb",
-      "outline": {
-        "color": "#171717",
-        "width": 5
-      }
+      "x": 352,
+      "y": 238,
+      "width": 66,
+      "color": "#fbfbfb"
     },
     {
       "piece": "crests/palmeiras",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "x": 668,
+      "y": 238,
+      "width": 62
     },
     {
-      "piece": "sponsors/parmalat",
+      "piece": "sponsors/parmalat-1993",
       "x": 493,
-      "y": 420,
-      "width": 186.2,
-      "color": "#fbfbfb"
+      "y": 372,
+      "width": 440
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996_SE_Palmeiras_season&oldid=1389815607"],
   "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The sleeves have a design that could not be read.",
-    "The thin lines of the sleeves are missing."
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The only photo is very small, and no logo of the maker can be seen in it.",
+    "In the photo there is another crest in the middle that was not recognised."
   ]
 }

@@ -54,8 +54,19 @@ describe("specs", () => {
   });
 
   test("nothing but a path gets into a drawing as a path", () => {
-    const layer = { type: "shape", color: "#ffffff", path: 'M0 0"/><script>' };
-    expect(specSchema.safeParse({ ...first, body: [layer] }).success).toBe(false);
+    for (const type of ["shape", "line"]) {
+      const layer = { type, color: "#ffffff", ...(type === "line" ? { width: 4 } : null) };
+      expect(specSchema.safeParse({ ...first, body: [{ ...layer, path: "M0 0L9 9" }] }).success).toBe(true);
+      expect(specSchema.safeParse({ ...first, body: [{ ...layer, path: 'M0 0"/><script>' }] }).success).toBe(false);
+    }
+  });
+
+  test("a line is drawn along its path, with its width and nothing inside", async () => {
+    const spec = specSchema.parse({ ...first, body: [{ type: "line", color: "#123456", width: 4, path: "M0 0L9 9" }] });
+    const { body } = drawArtwork(spec, await readLibrary([spec]));
+    expect(body).toMatch(
+      /<path(?=[^>]*d="M0 0L9 9")(?=[^>]*stroke="#123456")(?=[^>]*stroke-width="4")(?=[^>]*fill="none")/,
+    );
   });
 
   test("a misspelt detail is an error, not ignored", () => {

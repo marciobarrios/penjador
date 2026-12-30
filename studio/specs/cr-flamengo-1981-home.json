@@ -8,54 +8,51 @@
   "body": [
     {
       "type": "fill",
-      "color": "#171717"
+      "color": "#dd2027"
     },
     {
       "type": "bars",
       "direction": "horizontal",
-      "color": "#c71e2c",
+      "color": "#171717",
       "bars": [
-        [226.5, 148.5],
-        [523.5, 148.5]
+        [0, 140],
+        [272, 160],
+        [592, 130]
       ]
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#c71e2c"
+      "color": "#dd2027"
     },
     {
       "type": "cuff-lines",
       "color": "#171717",
-      "at": [47],
-      "width": 67
+      "at": [66],
+      "width": 92
     }
   ],
   "collar": {
-    "color": "#171717"
+    "color": "#dd2027"
   },
-  "inside": "#171717",
+  "inside": "#dd2027",
+  "cuffs": "#dd2027",
   "pieces": [
     {
       "piece": "makers/adidas-trefoil-word",
-      "x": 366,
-      "y": 258,
-      "width": 53.5,
+      "x": 352,
+      "y": 204,
+      "width": 50,
       "color": "#fbfbfb"
     },
     {
-      "piece": "crests/flamengo-monogram",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "piece": "crests/flamengo-1981",
+      "x": 642,
+      "y": 206,
+      "width": 112
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1981_CR_Flamengo_season&oldid=1388467000"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The sleeves have a design that could not be read.",
-    "The hoops of the sleeves are not where they should be.",
-    "The red trim of the collar is missing."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

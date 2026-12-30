@@ -19,7 +19,7 @@ const HELP = `bun run studio <command> [shirts, all if none is named]
   sheet            one picture with all of them, in studio/.out/sheet.webp
   review           asks a model to compare each shirt with its picture in studio/.references
   draft <number>   writes drafts of shirts of the best known clubs from Wikipedia, one season of each
-                   (--force: also writes again the ones there are, unless approved)
+                   (--force: also writes again the ones nobody has corrected or approved)
   trial [models]   measures how many planted errors the reviewer finds`;
 
 async function which(names: ReadonlyArray<string>): Promise<Array<string>> {

@@ -4,59 +4,98 @@
   "season": "1999-00",
   "kind": "home",
   "status": "draft",
-  "cut": "crew",
+  "cut": "polo",
   "body": [
     {
       "type": "fill",
-      "color": "#171717"
+      "color": "#cd2029"
     },
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#c71e2c",
+      "color": "#3a1216",
       "bars": [
-        [150, 104.7],
-        [418.5, 149],
-        [731.3, 108.7]
+        [246, 144],
+        [596, 144]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#171717",
+      "bars": [
+        [250, 136],
+        [600, 136]
       ]
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#c71e2c"
+      "color": "#cd2029"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#171717",
+          "path": "M240 60L176 84L196 196L240 190Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#171717",
+          "path": "M240 60L176 84L196 196L240 190Z"
+        }
+      ]
     }
   ],
   "collar": {
-    "color": "#171717"
+    "color": "#171717",
+    "trims": [
+      {
+        "from": 0.86,
+        "to": 0.97,
+        "color": "#fbfbfb"
+      },
+      {
+        "from": 0.74,
+        "to": 0.8,
+        "color": "#cd2029"
+      }
+    ]
   },
   "inside": "#171717",
+  "cuffs": "#cd2029",
   "pieces": [
     {
-      "piece": "makers/patrick",
-      "x": 366,
-      "y": 258,
-      "width": 84,
+      "piece": "makers/patrick-1985",
+      "x": 336,
+      "y": 250,
+      "width": 52,
       "color": "#fbfbfb"
     },
     {
       "piece": "crests/bournemouth-1994",
-      "x": 622,
-      "y": 262,
-      "width": 75
+      "x": 650,
+      "y": 250,
+      "width": 78
     },
     {
       "piece": "sponsors/seward",
       "x": 493,
-      "y": 420,
-      "width": 289.8
+      "y": 386,
+      "width": 370
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1999%E2%80%932000_AFC_Bournemouth_season&oldid=1388277673"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The black stripes are at other places in photos.",
-    "It has a black polo collar with a white and red trim.",
-    "The Patrick logo is a P over the word."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

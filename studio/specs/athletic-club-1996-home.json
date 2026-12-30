@@ -8,82 +8,210 @@
   "body": [
     {
       "type": "fill",
-      "color": "#c71e2c"
+      "color": "#fbfbfb"
     },
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#fbfbfb",
+      "color": "#d3202e",
       "bars": [
-        [254.7, 29.8],
-        [329.2, 29.7],
-        [403.6, 29.8],
-        [478.1, 29.8],
-        [552.6, 29.8],
-        [627.1, 29.7],
-        [701.5, 29.8]
+        [232.0, 37],
+        [300.5, 37],
+        [369.0, 37],
+        [437.5, 37],
+        [506.0, 37],
+        [574.5, 37],
+        [643.0, 37],
+        [711.5, 37]
       ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#d3202e"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fbfbfb",
+          "at": [30, 40],
+          "width": 4.5
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fbfbfb",
+          "at": [98, 108],
+          "width": 4.5
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fbfbfb",
+          "at": [138],
+          "width": 24
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fbfbfb",
+          "at": [186],
+          "width": 24
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#d3202e"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fbfbfb",
+          "at": [30, 40],
+          "width": 4.5
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fbfbfb",
+          "at": [98, 108],
+          "width": 4.5
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fbfbfb",
+          "at": [138],
+          "width": 24
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fbfbfb",
+          "at": [186],
+          "width": 24
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#fbfbfb",
+      "width": 4
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#fbfbfb"
+      "color": "#d3202e"
     },
     {
       "type": "shoulder-lines",
-      "color": "#f7c2c2",
-      "at": [-6],
-      "width": 30
+      "color": "#fbfbfb",
+      "at": [30, 40],
+      "width": 4.5
     },
     {
       "type": "shoulder-lines",
-      "color": "#c71e2c",
-      "at": [31],
-      "width": 9
+      "color": "#fbfbfb",
+      "at": [98, 108],
+      "width": 4.5
     },
     {
       "type": "shoulder-lines",
-      "color": "#c71e2c",
-      "at": [63],
-      "width": 36
+      "color": "#fbfbfb",
+      "at": [138],
+      "width": 24
     },
     {
       "type": "shoulder-lines",
-      "color": "#c71e2c",
-      "at": [143],
-      "width": 36
-    },
-    {
-      "type": "shoulder-lines",
-      "color": "#c71e2c",
-      "at": [232],
-      "width": 52
+      "color": "#fbfbfb",
+      "at": [186],
+      "width": 24
     }
   ],
   "collar": {
-    "color": "#fbfbfb"
+    "color": "#fbfbfb",
+    "trims": [
+      {
+        "from": 0.84,
+        "to": 0.95,
+        "color": "#d3202e"
+      }
+    ],
+    "placket": "#fbfbfb"
   },
-  "inside": "#c71e2c",
+  "inside": "#fbfbfb",
+  "cuffs": "#fbfbfb",
   "pieces": [
     {
-      "piece": "makers/kappa-omini",
-      "x": 366,
-      "y": 258,
-      "width": 84,
-      "color": "#171717"
+      "piece": "makers/kappa-1994",
+      "x": 362,
+      "y": 262,
+      "width": 54,
+      "color": "#171717",
+      "outline": {
+        "color": "#fbfbfb",
+        "width": 3
+      }
     },
     {
       "piece": "crests/athletic-club-1995",
-      "x": 622,
-      "y": 262,
-      "width": 80.4
+      "x": 628,
+      "y": 256,
+      "width": 60
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "makers/kappa-1994",
+      "x": 196.7,
+      "y": 153.1,
+      "width": 40,
+      "rotate": 79.4,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "makers/kappa-1994",
+      "x": 778.3,
+      "y": 153.1,
+      "width": 40,
+      "rotate": -79.4,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "makers/kappa-1994",
+      "x": 140.3,
+      "y": 163.6,
+      "width": 40,
+      "rotate": 79.4,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "makers/kappa-1994",
+      "x": 834.7,
+      "y": 163.6,
+      "width": 40,
+      "rotate": -79.4,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "makers/kappa-1994",
+      "x": 83.8,
+      "y": 174.1,
+      "width": 40,
+      "rotate": 79.4,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "makers/kappa-1994",
+      "x": 891.2,
+      "y": 174.1,
+      "width": 40,
+      "rotate": -79.4,
+      "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Athletic_Bilbao_season&oldid=1388482177"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The sleeves have a design that could not be read.",
-    "The tape with logos on the shoulders became pink lines."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

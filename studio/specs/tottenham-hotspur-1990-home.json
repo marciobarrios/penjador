@@ -4,62 +4,92 @@
   "season": "1990-91",
   "kind": "home",
   "status": "draft",
-  "cut": "crew",
+  "cut": "v",
   "body": [
     {
       "type": "fill",
       "color": "#fbfbfb"
     },
     {
-      "type": "shape",
-      "color": "#10274c",
-      "path": "M299.4 40L314.3 132L254.7 172.5L239.8 240L224.9 550.5L150 145.5Z"
-    },
-    {
-      "type": "shape",
-      "color": "#10274c",
-      "path": "M671.7 40L840 145.5L840 550.5L746.2 388.5L746.2 199.5L731.3 145.5L671.7 118.5Z"
+      "type": "raglan-seam",
+      "color": "#1d2450",
+      "width": 4
     }
   ],
   "sleeves": [
     {
       "type": "fill",
       "color": "#fbfbfb"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1d2450",
+      "at": [9],
+      "width": 7
     }
   ],
   "collar": {
-    "color": "#fbfbfb"
+    "color": "#fbfbfb",
+    "trims": [
+      {
+        "from": 0.12,
+        "to": 0.4,
+        "color": "#1d2450"
+      },
+      {
+        "from": 0.72,
+        "to": 0.86,
+        "color": "#1d2450"
+      }
+    ]
   },
   "inside": "#fbfbfb",
   "pieces": [
     {
-      "piece": "makers/hummel",
-      "x": 366,
-      "y": 258,
-      "width": 59.8,
-      "color": "#10274c"
+      "piece": "makers/hummel-1985",
+      "x": 356,
+      "y": 262,
+      "width": 98,
+      "color": "#1d2450"
     },
     {
-      "piece": "crests/tottenham-hotspur-1983",
-      "x": 622,
-      "y": 262,
-      "width": 73.7
+      "piece": "crests/tottenham-hotspur-1990",
+      "x": 634,
+      "y": 256,
+      "width": 64
     },
     {
       "piece": "sponsors/holsten",
       "x": 493,
-      "y": 420,
-      "width": 330,
-      "color": "#1a2140"
+      "y": 362,
+      "width": 350,
+      "color": "#1d2450"
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "patterns/hummel-arrows",
+      "x": 139.8,
+      "y": 189.1,
+      "width": 44,
+      "rotate": 79.4,
+      "color": "#1d2450"
+    },
+    {
+      "piece": "patterns/hummel-arrows",
+      "x": 835.2,
+      "y": 189.1,
+      "width": 44,
+      "rotate": -79.4,
+      "color": "#1d2450"
     }
   ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1990%E2%80%9391_Tottenham_Hotspur_F.C._season&oldid=1388276059"
   ],
   "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The navy line from the shoulder to the side is broken.",
-    "It has a V with a navy trim.",
-    "The crest is a cockerel on a ball with two lions and a scroll, without a shield."
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The photo is the shirt of the 1991 cup final, with long sleeves and words around the crest.",
+    "The cloth has a pale print that is not drawn."
   ]
 }

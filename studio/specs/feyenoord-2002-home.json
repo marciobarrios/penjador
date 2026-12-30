@@ -4,72 +4,117 @@
   "season": "2002-03",
   "kind": "home",
   "status": "draft",
-  "cut": "polo",
+  "cut": "crew",
   "body": [
     {
       "type": "fill",
-      "color": "#c71e2c"
+      "color": "#d21f2b"
     },
     {
       "type": "bars",
       "direction": "vertical",
       "color": "#fbfbfb",
-      "bars": [[493, 347]]
+      "bars": [[493, 400]]
     },
     {
-      "type": "shape",
-      "color": "#fbfbfb",
-      "path": "M150 40L314.3 40L314.3 105L150 105Z"
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#fbfbfb"
+        }
+      ]
     },
     {
-      "type": "shape",
-      "color": "#c71e2c",
-      "path": "M671.7 40L840 40L840 105L671.7 105Z"
+      "type": "group",
+      "clip": "yoke",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#d21f2b"
+        }
+      ]
     }
   ],
   "sleeves": [
     {
-      "type": "fill",
-      "color": "#fbfbfb"
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#fbfbfb"
+        }
+      ]
     },
     {
-      "type": "cuff-lines",
-      "color": "#c71e2c",
-      "at": [10],
-      "width": 20
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#d21f2b"
+        }
+      ]
     }
   ],
   "collar": {
-    "color": "#171717"
+    "color": "#fbfbfb"
   },
-  "inside": "#c71e2c",
-  "cuffs": "#c71e2c",
+  "inside": "#171717",
   "pieces": [
     {
-      "piece": "makers/kappa-omini",
+      "piece": "crests/feyenoord-1908",
       "x": 366,
-      "y": 258,
-      "width": 84,
-      "color": "#fbfbfb"
+      "y": 232,
+      "width": 52
     },
     {
       "piece": "crests/feyenoord-1997",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "x": 626,
+      "y": 232,
+      "width": 60
     },
     {
       "piece": "sponsors/stad-rotterdam",
       "x": 493,
-      "y": 420,
-      "width": 330,
-      "color": "#171717"
+      "y": 345,
+      "width": 400,
+      "color": "#171717",
+      "outline": {
+        "color": "#fbfbfb",
+        "width": 3
+      }
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "makers/kappa-1984",
+      "x": 138.6,
+      "y": 183.2,
+      "width": 50,
+      "rotate": 79.4,
+      "color": "#d21f2b"
+    },
+    {
+      "piece": "makers/kappa-1984",
+      "x": 836.4,
+      "y": 183.2,
+      "width": 50,
+      "rotate": -79.4,
+      "color": "#fbfbfb",
+      "outline": {
+        "color": "#171717",
+        "width": 2
+      }
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Feyenoord_season&oldid=1388451166"],
   "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The collar is not black.",
-    "Kappa is on the sleeves, and there is a patch of Rotterdam 1908 in its place."
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "Half of the collar is red in the photo, and here all of it is white."
   ]
 }

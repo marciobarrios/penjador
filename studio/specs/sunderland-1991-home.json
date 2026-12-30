@@ -4,91 +4,99 @@
   "season": "1991-92",
   "kind": "home",
   "status": "draft",
-  "cut": "crew",
+  "cut": "polo",
   "body": [
     {
       "type": "fill",
-      "color": "#c71e2c"
+      "color": "#fbfbfb"
     },
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#fbfbfb",
+      "color": "#cf2230",
       "bars": [
-        [150, 74.9],
-        [284.5, 59.6],
-        [403.6, 59.6],
-        [522.8, 59.6],
-        [641.9, 59.6],
-        [761.1, 78.9]
+        [196, 66],
+        [328, 66],
+        [460, 66],
+        [592, 66],
+        [724, 66]
       ]
     },
     {
-      "type": "shoulder-repeat",
-      "piece": "patterns/hummel-chevron",
-      "color": "#171717",
-      "at": 16.5,
-      "width": 33,
-      "every": 36,
-      "starts": [20.5, 24.5]
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M274 340H712V432H274Z"
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#c71e2c"
+      "color": "#fbfbfb"
     },
     {
       "type": "shoulder-lines",
-      "color": "#fbfbfb",
-      "at": [21],
-      "width": 84
+      "color": "#cf2230",
+      "at": [40],
+      "width": 40
     },
     {
       "type": "shoulder-lines",
-      "color": "#fbfbfb",
-      "at": [223],
-      "width": 70
-    },
-    {
-      "type": "shoulder-repeat",
-      "piece": "patterns/hummel-chevron",
-      "color": "#171717",
-      "at": 16.5,
-      "width": 33,
-      "every": 36,
-      "starts": [20.5, 24.5]
+      "color": "#cf2230",
+      "at": [162],
+      "width": 50
     }
   ],
   "collar": {
-    "color": "#c71e2c"
+    "color": "#cf2230",
+    "trims": [
+      {
+        "from": 0.84,
+        "to": 0.92,
+        "color": "#fbfbfb"
+      }
+    ]
   },
-  "inside": "#c71e2c",
+  "inside": "#fbfbfb",
+  "cuffs": "#fbfbfb",
   "pieces": [
     {
-      "piece": "makers/hummel",
-      "x": 366,
-      "y": 258,
-      "width": 59.8,
+      "piece": "makers/hummel-1985",
+      "x": 352,
+      "y": 266,
+      "width": 92,
       "color": "#171717"
     },
     {
-      "piece": "crests/sunderland-1972",
-      "x": 622,
-      "y": 262,
-      "width": 67.3
+      "piece": "crests/sunderland-1991",
+      "x": 642,
+      "y": 256,
+      "width": 62
     },
     {
       "piece": "sponsors/vaux",
       "x": 493,
-      "y": 420,
-      "width": 330
+      "y": 386,
+      "width": 320
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "patterns/hummel-arrows",
+      "x": 118.0,
+      "y": 193.2,
+      "width": 44,
+      "rotate": 79.4,
+      "color": "#171717"
+    },
+    {
+      "piece": "patterns/hummel-arrows",
+      "x": 857.0,
+      "y": 193.2,
+      "width": 44,
+      "rotate": -79.4,
+      "color": "#171717"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_Sunderland_A.F.C._season&oldid=1388303821"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "It has a red polo collar, not a round one.",
-    "The crest is black, white and red, without gold."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

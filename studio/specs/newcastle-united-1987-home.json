@@ -4,94 +4,88 @@
   "season": "1987-88",
   "kind": "home",
   "status": "draft",
-  "cut": "crew",
+  "cut": "v",
   "body": [
     {
       "type": "fill",
-      "color": "#e9e9e9"
+      "color": "#fbfbfb"
     },
     {
       "type": "bars",
       "direction": "vertical",
       "color": "#171717",
       "bars": [
-        [150, 74.9],
-        [358.9, 14.9],
-        [463.2, 14.9],
-        [493, 14.9],
-        [597.3, 14.9],
-        [731.3, 14.9]
+        [258, 56],
+        [362, 54],
+        [466, 54],
+        [570, 54],
+        [674, 56]
       ]
     },
     {
-      "type": "bars",
-      "direction": "vertical",
-      "color": "#1d1d1d",
-      "bars": [
-        [224.9, 29.8],
-        [329.2, 29.7],
-        [373.8, 14.9],
-        [478.1, 14.9],
-        [507.9, 14.9],
-        [612.2, 44.6],
-        [746.2, 93.8]
-      ]
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M240 338H746V428H240Z"
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#1a1a1a"
+      "color": "#fbfbfb"
     },
     {
       "type": "shoulder-lines",
-      "color": "#fbfbfb",
-      "at": [76],
-      "width": 63
+      "color": "#171717",
+      "at": [44],
+      "width": 46
     },
     {
       "type": "shoulder-lines",
-      "color": "#fbfbfb",
-      "at": [214],
-      "width": 88
+      "color": "#171717",
+      "at": [138],
+      "width": 50
     }
   ],
   "collar": {
-    "color": "#e9e9e9"
+    "color": "#fbfbfb",
+    "trims": [
+      {
+        "from": 0.5,
+        "to": 0.58,
+        "color": "#171717"
+      },
+      {
+        "from": 0.68,
+        "to": 0.76,
+        "color": "#171717"
+      }
+    ]
   },
-  "inside": "#e9e9e9",
+  "inside": "#fbfbfb",
+  "cuffs": "#fbfbfb",
   "pieces": [
     {
       "piece": "makers/umbro-1980",
-      "x": 366,
-      "y": 258,
-      "width": 71.5,
-      "color": "#fbfbfb",
-      "outline": {
-        "color": "#171717",
-        "width": 5
-      }
+      "x": 389,
+      "y": 262,
+      "width": 50,
+      "color": "#a9acb0"
     },
     {
-      "piece": "crests/newcastle-united-1983",
-      "x": 622,
-      "y": 262,
+      "piece": "crests/newcastle-united-1987",
+      "x": 606,
+      "y": 256,
       "width": 84
     },
     {
       "piece": "sponsors/greenalls",
       "x": 493,
-      "y": 420,
+      "y": 383,
       "width": 330
     }
   ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1987%E2%80%9388_Newcastle_United_F.C._season&oldid=1388259384"
   ],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The print of the cloth is too fine to copy from Wikipedia's drawing.",
-    "It has an overlapping V with trims.",
-    "Umbro and the crest are silver."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

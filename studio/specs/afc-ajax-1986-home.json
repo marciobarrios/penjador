@@ -8,16 +8,13 @@
   "body": [
     {
       "type": "fill",
-      "color": "#c71e2c"
+      "color": "#fbfbfb"
     },
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#fbfbfb",
-      "bars": [
-        [150, 164.3],
-        [671.7, 168.3]
-      ]
+      "color": "#d01f2c",
+      "bars": [[282, 422]]
     }
   ],
   "sleeves": [
@@ -27,31 +24,32 @@
     }
   ],
   "collar": {
-    "color": "#c71e2c"
+    "color": "#d01f2c"
   },
-  "inside": "#c71e2c",
+  "inside": "#d01f2c",
+  "cuffs": "#d01f2c",
   "pieces": [
     {
-      "piece": "makers/kappa-omini",
-      "x": 366,
-      "y": 258,
-      "width": 84,
+      "piece": "makers/kappa-1984",
+      "x": 368,
+      "y": 232,
+      "width": 80,
       "color": "#fbfbfb"
     },
     {
       "piece": "crests/ajax-1928",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "x": 672,
+      "y": 246,
+      "width": 98
     },
     {
-      "piece": "sponsors/tdk",
+      "piece": "sponsors/tdk-1982",
       "x": 493,
-      "y": 420,
-      "width": 330,
+      "y": 345,
+      "width": 320,
       "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1986%E2%80%9387_AFC_Ajax_season&oldid=1388520673"],
-  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt."]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

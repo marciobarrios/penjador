@@ -8,58 +8,94 @@
   "body": [
     {
       "type": "fill",
-      "color": "#fae235"
+      "color": "#f8bd22"
     },
     {
-      "type": "shape",
-      "color": "#fbfbfb",
-      "path": "M150 361.5L284.5 496.5L284.5 820L150 820Z"
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M150 300L214 246C262 262 278 330 280 430L276 800H150Z"
+        },
+        {
+          "type": "line",
+          "color": "#171717",
+          "width": 6,
+          "path": "M200 238C262 262 278 330 280 430L276 800"
+        }
+      ]
     },
     {
-      "type": "shape",
-      "color": "#fbfbfb",
-      "path": "M761.1 361.5L840 820L716.4 820L701.5 496.5Z"
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M150 300L214 246C262 262 278 330 280 430L276 800H150Z"
+        },
+        {
+          "type": "line",
+          "color": "#171717",
+          "width": 6,
+          "path": "M200 238C262 262 278 330 280 430L276 800"
+        }
+      ]
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#fae235"
+      "color": "#f8bd22"
     },
     {
-      "type": "cuff-lines",
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [200],
+      "width": 130
+    },
+    {
+      "type": "shoulder-lines",
       "color": "#171717",
-      "at": [10],
-      "width": 20
+      "at": [134],
+      "width": 6
     }
   ],
   "collar": {
-    "color": "#171717"
+    "color": "#171717",
+    "placket": "#f8bd22"
   },
-  "inside": "#fae235",
+  "inside": "#f8bd22",
   "cuffs": "#171717",
   "pieces": [
     {
       "piece": "makers/nike",
-      "x": 366,
-      "y": 258,
-      "width": 84,
+      "x": 362,
+      "y": 240,
+      "width": 58,
       "color": "#171717"
     },
     {
       "piece": "crests/borussia-dortmund",
-      "x": 622,
-      "y": 262,
-      "width": 84
+      "x": 612,
+      "y": 234,
+      "width": 56
     },
     {
       "piece": "sponsors/s-oliver",
       "x": 493,
-      "y": 420,
-      "width": 330,
-      "color": "#171717"
+      "y": 332,
+      "width": 300,
+      "color": "#171717",
+      "outline": {
+        "color": "#171717",
+        "width": 3
+      }
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1998%E2%80%9399_Borussia_Dortmund_season&oldid=1388477000"],
-  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt."]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

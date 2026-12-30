@@ -8,56 +8,87 @@
   "body": [
     {
       "type": "fill",
-      "color": "#000551"
+      "color": "#d42638"
     },
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#960012",
+      "color": "#23308f",
       "bars": [
-        [314.3, 178.7],
-        [671.7, 168.3]
+        [150, 203],
+        [493, 140]
       ]
     }
   ],
   "sleeves": [
     {
-      "type": "fill",
-      "color": "#000551"
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#d42638"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#23308f",
+          "at": [200],
+          "width": 120
+        }
+      ]
     },
     {
-      "type": "shoulder-lines",
-      "color": "#960012",
-      "at": [192],
-      "width": 133
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#23308f"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#d42638",
+          "at": [200],
+          "width": 120
+        }
+      ]
     }
   ],
   "collar": {
-    "color": "#010e45"
+    "color": "#23308f",
+    "trims": [
+      {
+        "from": 0.86,
+        "to": 0.92,
+        "color": "#fbfbfb"
+      }
+    ],
+    "placket": "#23308f"
   },
-  "inside": "#000551",
+  "inside": "#fbfbfb",
   "pieces": [
     {
       "piece": "makers/macron-2001",
-      "x": 366,
-      "y": 258,
-      "width": 84,
+      "x": 360,
+      "y": 232,
+      "width": 80,
       "color": "#fbfbfb"
     },
     {
       "piece": "crests/bologna-1993",
-      "x": 622,
-      "y": 262,
-      "width": 59.8
+      "x": 620,
+      "y": 232,
+      "width": 44
     },
     {
       "piece": "sponsors/area-banca",
       "x": 493,
-      "y": 420,
-      "width": 330,
+      "y": 325,
+      "width": 275,
       "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2001%E2%80%9302_Bologna_FC_1909_season&oldid=1388257920"],
-  "notes": ["Written from Wikipedia's kit drawing, without a photo of the shirt."]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

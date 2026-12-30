@@ -13,34 +13,45 @@
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#d53b3f",
-      "bars": [[418.5, 74.5]]
+      "color": "#d3202e",
+      "bars": [[415, 78]]
     },
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#001495",
-      "bars": [[493, 74.5]]
+      "color": "#1f2f9c",
+      "bars": [[493, 78]]
     },
     {
-      "type": "shape",
-      "color": "#d53b3f",
-      "path": "M150 105L314.3 105L299.4 118.5L150 132Z"
+      "type": "shoulder-lines",
+      "color": "#d3202e",
+      "at": [12, 31, 50],
+      "width": 11
     },
     {
-      "type": "shape",
-      "color": "#d53b3f",
-      "path": "M671.7 105L840 105L840 132Z"
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#1f2f9c",
+          "width": 4,
+          "path": "M424 134C330 142 256 196 228 278"
+        }
+      ]
     },
     {
-      "type": "shape",
-      "color": "#c71e2c",
-      "path": "M150 40L314.3 91.5Z"
-    },
-    {
-      "type": "shape",
-      "color": "#c71e2c",
-      "path": "M671.7 40L840 91.5Z"
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#1f2f9c",
+          "width": 4,
+          "path": "M424 134C330 142 256 196 228 278"
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -50,56 +61,52 @@
     },
     {
       "type": "shoulder-lines",
-      "color": "#c71e2c",
-      "at": [-2],
-      "width": 39
-    },
-    {
-      "type": "shoulder-lines",
-      "color": "#d53b3f",
-      "at": [36],
-      "width": 18
+      "color": "#d3202e",
+      "at": [12, 31, 50],
+      "width": 11
     }
   ],
   "collar": {
     "color": "#fbfbfb",
     "trims": [
       {
-        "from": 0.8,
-        "to": 1.01,
-        "color": "#001495"
+        "from": 0.66,
+        "to": 0.8,
+        "color": "#d3202e"
+      },
+      {
+        "from": 0.84,
+        "to": 0.98,
+        "color": "#1f2f9c"
       }
-    ]
+    ],
+    "placket": "#fbfbfb"
   },
   "inside": "#fbfbfb",
+  "cuffs": "#fbfbfb",
   "pieces": [
     {
       "piece": "makers/adidas-bars",
-      "x": 366,
-      "y": 258,
-      "width": 77.1,
-      "color": "#001495"
+      "x": 493,
+      "y": 252,
+      "width": 54,
+      "color": "#fbfbfb"
     },
     {
       "piece": "crests/olympique-lyonnais-1996",
-      "x": 622,
-      "y": 262,
-      "width": 79.3
+      "x": 632,
+      "y": 250,
+      "width": 48
     },
     {
       "piece": "sponsors/pathe",
       "x": 493,
-      "y": 420,
-      "width": 236.8
+      "y": 396,
+      "width": 295
     }
   ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1999%E2%80%932000_Olympique_Lyonnais_season&oldid=1388510218"
   ],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "Two stripes on the shoulders instead of three, and the blue line of the seam is missing.",
-    "It has a polo collar.",
-    "The adidas logo is in the middle."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

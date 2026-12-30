@@ -8,68 +8,53 @@
   "body": [
     {
       "type": "fill",
-      "color": "#b20b21"
+      "color": "#d8202a"
     },
     {
       "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [17, 34, 51],
-      "width": 9
+      "at": [8, 20, 32],
+      "width": 6
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#b20b21"
+      "color": "#d8202a"
     },
     {
       "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [17, 34, 51],
-      "width": 9
-    },
-    {
-      "type": "shoulder-lines",
-      "color": "#ee8080",
-      "at": [31],
-      "width": 9
-    },
-    {
-      "type": "shoulder-lines",
-      "color": "#ee8080",
-      "at": [49],
-      "width": 9
+      "at": [8, 20, 32],
+      "width": 6
     }
   ],
   "collar": {
     "color": "#fbfbfb"
   },
-  "inside": "#b20b21",
+  "inside": "#d8202a",
   "pieces": [
     {
       "piece": "makers/adidas-trefoil-word",
       "x": 366,
-      "y": 258,
-      "width": 53.5,
+      "y": 232,
+      "width": 48,
       "color": "#fbfbfb"
     },
     {
       "piece": "crests/benfica-1930",
       "x": 622,
-      "y": 262,
-      "width": 81.7
+      "y": 226,
+      "width": 62
     },
     {
       "piece": "sponsors/fnac-portugal",
       "x": 493,
-      "y": 420,
-      "width": 196.2,
+      "y": 325,
+      "width": 200,
       "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1987%E2%80%9388_S.L._Benfica_season&oldid=1388443883"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The sleeves have pink lines next to the three stripes."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

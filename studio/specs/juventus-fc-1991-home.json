@@ -15,65 +15,67 @@
       "direction": "vertical",
       "color": "#171717",
       "bars": [
-        [150, 74.9],
-        [284.5, 59.6],
-        [403.6, 59.6],
-        [522.8, 59.6],
-        [641.9, 59.6],
-        [761.1, 78.9]
+        [142, 78],
+        [298, 78],
+        [454, 78],
+        [610, 78],
+        [766, 78]
       ]
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#171717"
+      "color": "#fbfbfb"
     },
     {
       "type": "shoulder-lines",
-      "color": "#fbfbfb",
-      "at": [72],
-      "width": 54
+      "color": "#171717",
+      "at": [48],
+      "width": 38
     },
     {
       "type": "shoulder-lines",
-      "color": "#fbfbfb",
-      "at": [170],
-      "width": 54
+      "color": "#171717",
+      "at": [126],
+      "width": 38
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#171717",
+      "at": [204],
+      "width": 40
     }
   ],
   "collar": {
     "color": "#fbfbfb"
   },
   "inside": "#fbfbfb",
+  "cuffs": "#fbfbfb",
   "pieces": [
     {
-      "piece": "makers/kappa-omini",
-      "x": 366,
-      "y": 258,
-      "width": 84,
-      "color": "#fbfbfb",
-      "outline": {
-        "color": "#171717",
-        "width": 5
-      }
+      "piece": "makers/kappa-1984",
+      "x": 362,
+      "y": 238,
+      "width": 66,
+      "color": "#1f8a4c"
     },
     {
-      "piece": "crests/juventus-1989",
-      "x": 622,
-      "y": 262,
-      "width": 47.4
+      "piece": "crests/juventus-stars",
+      "x": 636,
+      "y": 236,
+      "width": 64
     },
     {
       "piece": "sponsors/upim",
       "x": 493,
-      "y": 420,
-      "width": 330
+      "y": 332,
+      "width": 350
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_Juventus_FC_season&oldid=1388258249"],
   "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "It had only the two gold stars, and Kappa in green."
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "The photo has long sleeves."
   ]
 }

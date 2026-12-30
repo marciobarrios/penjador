@@ -11,40 +11,43 @@
       "color": "#fbfbfb"
     },
     {
-      "type": "shape",
-      "color": "#38c3ed",
-      "path": "M239.8 199.5L269.6 199.5L269.6 240L239.8 280.5L224.9 388.5L150 402L150 267L239.8 240Z"
-    },
-    {
-      "type": "shape",
-      "color": "#38c3ed",
-      "path": "M716.4 199.5L746.2 199.5L746.2 240L840 267L840 402Z"
-    },
-    {
-      "type": "shape",
-      "color": "#cecece",
-      "path": "M269.6 199.5L284.5 253.5L239.8 348L224.9 483L150 402Z"
-    },
-    {
-      "type": "shape",
-      "color": "#cecece",
-      "path": "M701.5 199.5L761.1 334.5L840 483Z"
-    },
-    {
-      "type": "shape",
-      "color": "#cecece",
-      "path": "M224.9 199.5L224.9 267Z"
-    },
-    {
-      "type": "shape",
-      "color": "#cecece",
-      "path": "M746.2 199.5L840 226.5L840 267L746.2 240Z"
-    },
-    {
       "type": "shoulder-lines",
-      "color": "#38c3ed",
-      "at": [17, 34, 51],
-      "width": 9
+      "color": "#4fb0d8",
+      "at": [14, 34, 54],
+      "width": 11
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#4fb0d8",
+          "path": "M150 320L226 320C250 430 252 600 238 800H150Z"
+        },
+        {
+          "type": "shape",
+          "color": "#4fb0d8",
+          "path": "M306 128C262 160 236 210 224 270L212 250C222 196 252 150 300 120Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#4fb0d8",
+          "path": "M150 320L226 320C250 430 252 600 238 800H150Z"
+        },
+        {
+          "type": "shape",
+          "color": "#4fb0d8",
+          "path": "M306 128C262 160 236 210 224 270L212 250C222 196 252 150 300 120Z"
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -54,44 +57,40 @@
     },
     {
       "type": "shoulder-lines",
-      "color": "#38c3ed",
-      "at": [17, 34, 51],
-      "width": 9
+      "color": "#4fb0d8",
+      "at": [14, 34, 54],
+      "width": 11
     }
   ],
   "collar": {
-    "color": "#38c3ed"
+    "color": "#4fb0d8"
   },
   "inside": "#fbfbfb",
+  "cuffs": "#4fb0d8",
   "pieces": [
     {
       "piece": "makers/adidas-bars",
-      "x": 366,
-      "y": 258,
-      "width": 77.1,
-      "color": "#171717"
+      "x": 362,
+      "y": 240,
+      "width": 60,
+      "color": "#4fb0d8"
     },
     {
       "piece": "crests/olympique-de-marseille-1993",
-      "x": 622,
-      "y": 262,
-      "width": 73
+      "x": 632,
+      "y": 234,
+      "width": 72
     },
     {
       "piece": "sponsors/khalifa-airways",
       "x": 493,
-      "y": 420,
-      "width": 227,
-      "color": "#4fa6c4"
+      "y": 448,
+      "width": 370,
+      "color": "#4fb0d8"
     }
   ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=2001%E2%80%9302_Olympique_de_Marseille_season&oldid=1388260013"
   ],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The sleeves have a design that could not be read.",
-    "The blue lines along the seam of the sleeves are missing.",
-    "The sponsor is larger in photos."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }

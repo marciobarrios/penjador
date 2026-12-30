@@ -4,50 +4,70 @@
   "season": "2000-01",
   "kind": "home",
   "status": "draft",
-  "cut": "crew",
+  "cut": "polo",
   "body": [
     {
       "type": "fill",
-      "color": "#b00a21"
+      "color": "#8f1a30"
+    },
+    {
+      "type": "line",
+      "color": "#fbfbfb",
+      "width": 5,
+      "path": "M462 120V262"
+    },
+    {
+      "type": "line",
+      "color": "#fbfbfb",
+      "width": 5,
+      "path": "M526 120V262"
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#b00a21"
+      "color": "#8f1a30"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbfbfb",
+      "at": [4],
+      "width": 8
     }
   ],
   "collar": {
-    "color": "#b00a21"
+    "color": "#8f1a30"
   },
-  "inside": "#b00a21",
+  "inside": "#8f1a30",
   "pieces": [
     {
       "piece": "makers/nike",
       "x": 366,
-      "y": 258,
-      "width": 84,
+      "y": 240,
+      "width": 58,
       "color": "#fbfbfb"
     },
     {
       "piece": "crests/lille-1997",
-      "x": 622,
-      "y": 262,
-      "width": 73
+      "x": 630,
+      "y": 248,
+      "width": 52
+    },
+    {
+      "piece": "sponsors/ville-de-lille",
+      "x": 630,
+      "y": 200,
+      "width": 80,
+      "color": "#fbfbfb"
     },
     {
       "piece": "sponsors/ing-direct",
       "x": 493,
-      "y": 420,
-      "width": 275.8,
+      "y": 345,
+      "width": 280,
       "color": "#fbfbfb"
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2000%E2%80%9301_Lille_OSC_season&oldid=1388488702"],
-  "notes": [
-    "Written from Wikipedia's kit drawing, without a photo of the shirt.",
-    "The red is darker in photos.",
-    "It has a polo collar with a white placket.",
-    "Over the crest it says Ville de Lille."
-  ]
+  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
 }
