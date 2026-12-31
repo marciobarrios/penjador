@@ -1,0 +1,68 @@
+[
+  {
+    "reviewer": "next256-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f8e45f0b3ca4309c",
+    "photo": "0081284e5b9a4c06",
+    "shirt": "Sheffield United 1992-93 home",
+    "found": [
+      "Outer red stripes at both sides of the body (photo and 3d): on the real shirt the hem shows a broad red stripe at each side, nearly as wide as the other stripes (about 0.7-1.0 of a white stripe, although the sides fold back on the hanger), in both pictures only a sliver about 0.1-0.2 of a stripe is left beside the outer black line, so the lower body reads as ending in white."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next259-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "32f7962d9fda1afa",
+    "photo": "0081284e5b9a4c06",
+    "shirt": "Sheffield United 1992-93 home",
+    "found": [
+      "Crest (photo and 3d): the emblem inside the shield is smaller than the real one. On the flat close-up the crossed swords are about 0.28 of the shield wide and 0.23 of it high (ours 0.22 and 0.18), the rose is about 0.17 of the width (ours 0.14) and the SHEFFIELD UNITED F.C. arc spans 0.69 of it (ours 0.63). Enlarge lettering, rose and swords by about 15-20% inside the same shield."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next264-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "29574fe81eddaa7e",
+    "photo": "0081284e5b9a4c06",
+    "shirt": "Sheffield United 1992-93 home",
+    "found": [
+      "Side red stripes (both): under each armpit the dark inner edge of the outermost red stripe bends outward in a rounded arch and the stripe ends there, white above it. On the real shirt that stripe's edge does not close in an arch; it keeps running up towards the sleeve seam (main photo, both sides, partly folded)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next266-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "35d8fe027280c565",
+    "photo": "0081284e5b9a4c06",
+    "shirt": "Sheffield United 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next268-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "35d8fe027280c565",
+    "photo": "0081284e5b9a4c06",
+    "shirt": "Sheffield United 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
