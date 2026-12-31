@@ -1,0 +1,68 @@
+[
+  {
+    "reviewer": "g9-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d4eaf7010cf5402e",
+    "photo": "da0bd9f24bc4ede8",
+    "shirt": "FC Barcelona 1995-97 home",
+    "found": [
+      "Crest: the real badge has a thick black stitched border around its whole yellow edge; the generated one has only the pale cream edge with no black outline, so it looks washed out against the red (photo and 3d). The yellow is also paler than the real bright yellow."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix44-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "80ae458165c96dcf",
+    "photo": "da0bd9f24bc4ede8",
+    "shirt": "FC Barcelona 1995-97 home",
+    "found": [
+      "Collar V bottom (photo and 3d): the real neckband (photos .2, .9, .22) closes as a plain V, the two red inner lines meeting in one point, with the blue band ending in a flat, squared-off stitched base. The generated one crosses the two bands over each other, the right one overlapping the left and running past the point into a pointed tail. Draw a plain closed V with a flat blue base."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix57-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e8ee72578f5897d3",
+    "photo": "da0bd9f24bc4ede8",
+    "shirt": "FC Barcelona 1995-97 home",
+    "found": [
+      "Neck 'Barça' under the V: on the real shirt it is written level (horizontal baseline, photos 1, .2, .14, .22); ours is tilted, rising to the right, in both photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix63-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ffa292f46c5dcabc",
+    "photo": "da0bd9f24bc4ede8",
+    "shirt": "FC Barcelona 1995-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second67-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ffa292f46c5dcabc",
+    "photo": "da0bd9f24bc4ede8",
+    "shirt": "FC Barcelona 1995-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
