@@ -207,14 +207,14 @@
       "piece": "makers/adidas-trefoil-word-1987",
       "x": 372,
       "y": 262,
-      "width": 70,
+      "width": 76.5,
       "color": "#62aae4"
     },
     {
       "piece": "crests/west-ham-united-1980",
       "x": 604,
       "y": 262,
-      "width": 61
+      "width": 73
     }
   ],
   "neck": {
@@ -250,7 +250,7 @@
   ],
   "differences": [],
   "notes": [
-    "The main photo is a youth shirt; the adult ones of the other photos have the same design, with the maker's logo and the crest somewhat smaller, as drawn.",
+    "The size of the maker's logo and the crest against the body changes from one photo to another (13 to 15 % and 11 to 15 % of the width). The middle values are drawn: 14 and 13 %. The main photo is a youth shirt.",
     "One shirt of the page has the crest and the logo swapped, and on another the crest has faded to white and green. The gold and blue one of the others is drawn.",
     "The cuffs are elastic and gather the sleeve in some photos. They are drawn open and flat, with their rib and width.",
     "The small print of the neck label cannot be read in full."
