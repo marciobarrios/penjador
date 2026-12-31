@@ -1,0 +1,257 @@
+{
+  "id": "stockport-county-1996-home",
+  "team": "Stockport County",
+  "season": "1996-97",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "Robinson's Best Bitter",
+    "colors": ["blue", "white"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "mock",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#2443b0"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#1c3594",
+      "start": -444.4,
+      "every": 21.4,
+      "width": 2.9,
+      "opacity": 0.35
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#1c3594",
+      "start": -438.8,
+      "every": 21.4,
+      "width": 2.9,
+      "opacity": 0.35
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#1c3594",
+      "start": -433.2,
+      "every": 21.4,
+      "width": 2.9,
+      "opacity": 0.35
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1996-stockport"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#1c3594",
+      "bars": [[765, 1.1]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#2443b0"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#1c3594",
+      "start": 5.6,
+      "every": 21.4,
+      "width": 2.9,
+      "opacity": 0.35
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#1c3594",
+      "start": 11.2,
+      "every": 21.4,
+      "width": 2.9,
+      "opacity": 0.35
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#1c3594",
+      "start": 16.8,
+      "every": 21.4,
+      "width": 2.9,
+      "opacity": 0.35
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f7f6f2",
+      "at": [17, 42, 67],
+      "width": 14.5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1c3594",
+      "at": [20],
+      "width": 1.1,
+      "opacity": 0.45
+    }
+  ],
+  "collar": {
+    "color": "#f6f4ee",
+    "stand": {
+      "color": "#f6f4ee"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a48b4",
+            "path": "M458 159Q484 183 500 221Q516 183 542 159Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e4e2de",
+            "path": "M469 119H531V178L500 221L469 178Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-stockport-label",
+            "x": 500,
+            "y": 183,
+            "width": 40
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f4ee",
+            "path": "M458 159Q484 183 500 221V253H434V159Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f4ee",
+            "path": "M542 159Q516 183 500 221V253H566V159Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c4b8",
+            "width": 1.2,
+            "path": "M458 159Q484 183 500 221"
+          },
+          {
+            "type": "line",
+            "color": "#c9c4b8",
+            "width": 1.2,
+            "path": "M542 159Q516 183 500 221L474 244"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a48b4",
+            "path": "M458 100Q484 124 500 152Q516 124 542 100Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e4e2de",
+            "path": "M469 60H531V119L500 152L469 119Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-stockport-label",
+            "x": 500,
+            "y": 126,
+            "width": 40
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f4ee",
+            "path": "M458 100Q484 124 500 152V179H434V100Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f4ee",
+            "path": "M542 100Q516 124 500 152V179H566V100Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c4b8",
+            "width": 1.2,
+            "path": "M458 100Q484 124 500 152"
+          },
+          {
+            "type": "line",
+            "color": "#c9c4b8",
+            "width": 1.2,
+            "path": "M542 100Q516 124 500 152L474 170"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#2a48b4",
+  "pieces": [
+    {
+      "piece": "makers/adidas-1996-stockport",
+      "x": 491,
+      "y": 203,
+      "width": 63,
+      "color": "#23409e"
+    },
+    {
+      "piece": "crests/stockport-county-1996",
+      "x": 490.5,
+      "y": 302,
+      "width": 101,
+      "height": 118
+    },
+    {
+      "piece": "sponsors/robinsons-best-bitter",
+      "x": 492,
+      "y": 424,
+      "width": 269
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/s/stockport-county/old-stockport-county-football-shirt-s405.html",
+    "https://www.oldfootballshirts.com/en/teams/s/stockport-county/old-stockport-county-football-shirt-s17825.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The letters of the sponsor are traced from the shirt of 1998-99 (page 17825), which has the same ones printed in blue on a white panel. Their sizes and place are those of this shirt."
+  ]
+}

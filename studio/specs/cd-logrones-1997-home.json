@@ -1,0 +1,391 @@
+{
+  "id": "cd-logrones-1997-home",
+  "team": "CD Logroñés",
+  "season": "1997-98",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Rasán",
+    "sponsor": "La Rioja Calidad",
+    "colors": ["white", "red", "black"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f3f4f7"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/rasan-1997-logrones"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#8a93a8",
+      "start": -450,
+      "every": 3.6,
+      "width": 1.1,
+      "opacity": 0.13
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#c9ccd6",
+      "bars": [[762, 1]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f3f4f7"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/rasan-1997-logrones-sleeves"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#8a93a8",
+      "start": 0,
+      "every": 3.6,
+      "width": 1.1,
+      "opacity": 0.13
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f3f4f7",
+          "at": [15.52],
+          "width": 31.05
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#14151d",
+          "at": [10.35],
+          "width": 20.7
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#c0141f",
+          "at": [15.75],
+          "width": 3.91
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#f3f4f7",
+          "at": [21.39],
+          "width": 3.68
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#262a42",
+          "at": [25.53],
+          "width": 4.6
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f3f4f7",
+          "at": [14.18],
+          "width": 28.35
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#14151d",
+          "at": [9.45],
+          "width": 18.9
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#c0141f",
+          "at": [14.38],
+          "width": 3.57
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#f3f4f7",
+          "at": [19.53],
+          "width": 3.36
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#262a42",
+          "at": [23.31],
+          "width": 4.2
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#14151d",
+    "stand": {
+      "color": "#14151d"
+    },
+    "trims": [
+      {
+        "from": 0.765,
+        "to": 0.82,
+        "color": "#c0141f"
+      },
+      {
+        "from": 0.66,
+        "to": 0.71,
+        "color": "#f3f4f7"
+      }
+    ],
+    "placket": "#f3f4f7",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f4f7",
+            "path": "M378 112H628V332H378Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d9707c",
+            "path": "M431 153H469V156H431ZM543 153H579V156H543Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/rasan-1997-label",
+            "x": 501,
+            "y": 168,
+            "width": 56
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c0141f",
+            "path": "M452.8 226Q479 218 503 218Q527 218 553.2 226L507 294H499Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/rasan-1997-word",
+            "x": 498,
+            "y": 246,
+            "width": 51
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d0121c",
+            "path": "M482.2 295L478 315H498.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#14151d",
+            "path": "M588.3 174.0L501.0 288.6L501.0 315.0L509.1 315.0L616.4 174.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f4f7",
+            "path": "M599.5 174.0L501.0 303.4L501.0 307.9L602.9 174.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c0141f",
+            "path": "M605.7 174.0L501.0 311.6L501.0 315.0L501.6 315.0L609.0 174.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#14151d",
+            "path": "M417.7 174.0L525.1 315.0L496.9 315.0L389.6 174.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f4f7",
+            "path": "M406.5 174.0L513.8 315.0L510.4 315.0L403.1 174.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c0141f",
+            "path": "M400.3 174.0L507.6 315.0L504.4 315.0L397.0 174.0Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f4f7",
+            "path": "M377 66H627V262H377Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d9707c",
+            "path": "M430 107H468V110H430ZM542 107H578V110H542Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/rasan-1997-label",
+            "x": 500,
+            "y": 121,
+            "width": 56
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c0141f",
+            "path": "M450.9 163Q478 155 502 155Q526 155 553.1 163L506 231H498Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/rasan-1997-word",
+            "x": 497,
+            "y": 183,
+            "width": 51
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#14151d",
+            "path": "M584.8 116.0L500.0 225.6L500.0 251.0L509.0 251.0L604.5 127.6L603 116.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f4f7",
+            "path": "M596.3 116.0L500.0 240.4L500.0 244.8L599.7 116.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c0141f",
+            "path": "M602.6 116.0L500.0 248.5L500.0 251.0L501.4 251.0L605.9 116.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#14151d",
+            "path": "M419.2 116.0L523.7 251.0L495.0 251.0L390.5 116.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f4f7",
+            "path": "M407.7 116.0L512.2 251.0L508.8 251.0L404.3 116.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c0141f",
+            "path": "M401.4 116.0L505.9 251.0L502.6 251.0L398.1 116.0Z"
+          }
+        ]
+      }
+    ]
+  },
+  "smoothed": {
+    "photo": [[440, 222, 120, 112]],
+    "3d": [[440, 164, 124, 100]]
+  },
+  "inside": "#f3f4f7",
+  "pieces": [
+    {
+      "piece": "makers/rasan-1997",
+      "x": 373,
+      "y": 261,
+      "width": 61
+    },
+    {
+      "piece": "crests/cd-logrones-1997",
+      "x": 611,
+      "y": 245,
+      "width": 51,
+      "height": 76
+    },
+    {
+      "piece": "sponsors/la-rioja-calidad-1997",
+      "x": 490,
+      "y": 411,
+      "width": 233
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/lfp-1997-logrones-sleeve",
+      "x": 104,
+      "y": 128,
+      "width": 50,
+      "height": 56,
+      "rotate": 79.4
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/c/cd-logrones/old-cd-logrones-football-shirt-s47872.html",
+    "https://www.oldfootballshirts.com/en/teams/c/cd-logrones/old-cd-logrones-football-shirt-s36646.html",
+    "https://www.oldfootballshirts.com/en/teams/c/cd-logrones/old-cd-logrones-football-shirt-s32454.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The photos show the shirt hanging and draped, so the crest, the maker's mark and the sponsor lean a few degrees there. They are drawn level.",
+    "The ornament under the words of the sponsor is the one above them, traced and mirrored.",
+    "The real sleeve is longer than the template's, so the sections of its outer stripe (red, white gap, red with the birds, league badge, red) are closer together here.",
+    "The league badge is only on the sleeve where the photos show it, and it is drawn whole although the main photo shows a part of it. On the other sleeve the stripe with the birds lies near the edge.",
+    "The second stripe of the sleeves is read from photo 2, a long-sleeved shirt of the same design.",
+    "The letters and the shape of the crest are read also from the shirts of 1994-95 and 1996-97 (pages 32454 and 36646), which have the same one.",
+    "The name and number that show through inside the neck are not drawn: they belong to one player's shirt.",
+    "The real shirt is longer than the template, so the waves of the stripes end earlier here."
+  ]
+}

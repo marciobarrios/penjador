@@ -1,0 +1,471 @@
+{
+  "id": "lecce-2001-home",
+  "team": "US Lecce",
+  "season": "2001-02",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Asics",
+    "sponsor": "Banca 121",
+    "colors": ["red", "yellow"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#dc1424"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#f0c80e",
+      "bars": [
+        [292, 79],
+        [450.5, 79],
+        [609, 79]
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#f0a23a",
+      "width": 1.1,
+      "path": "M206 207C252 214 280 268 282 340C284 430 262 500 214 556M206 212C247 219 275 268 277 340C279 430 257 500 214 551M774 207C728 214 700 268 698 340C696 430 718 500 766 556M774 212C733 219 705 268 703 340C701 430 723 500 766 551"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#c98a1c",
+      "bars": [[762, 1]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#dc1424"
+    },
+    {
+      "type": "line",
+      "color": "#f0a23a",
+      "width": 1.1,
+      "path": "M262 208C200 204 130 236 104.0 330M262 213C200 209 130 241 107.0 330M713 208C775 204 845 236 871.0 330M713 213C775 209 845 241 868.0 330"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#cc1220",
+          "at": [18],
+          "width": 36
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#eeb021",
+          "at": [18],
+          "width": 10
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#a30c1a",
+          "at": [34.5],
+          "width": 1.4
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#cc1220",
+          "at": [15],
+          "width": 30
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#eeb021",
+          "at": [15],
+          "width": 8.5
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#a30c1a",
+          "at": [29.5],
+          "width": 1.3
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#cc1220",
+    "stand": {
+      "color": "#c10f1d"
+    },
+    "trims": [
+      {
+        "from": 0.77,
+        "to": 0.87,
+        "color": "#eeb021"
+      },
+      {
+        "from": 0.55,
+        "to": 0.605,
+        "color": "#eeb021"
+      }
+    ],
+    "placket": "#dc1424",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dc1424",
+            "path": "M408 194H588V351H408Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f0c80e",
+            "path": "M457 194H535V351H457Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dc1424",
+            "path": "M458 228H570V326H494L458 232Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f0c80e",
+            "path": "M457 218H535V328H457Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0e6a8",
+            "path": "M428 138L440 185C466 209 472 217 483 224Q498 229 513 223C528 216 562 209 565 185L568 138Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efb2c0",
+            "path": "M418 138H458V179H418ZM538 138H578V179H538Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/asics-2001-lecce-label",
+            "x": 498,
+            "y": 168,
+            "width": 35
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0c80e",
+            "path": "M489 225Q504 225 520 215L516 228L500 240Z"
+          },
+          {
+            "type": "line",
+            "color": "#c99a16",
+            "width": 0.8,
+            "path": "M484 286.5H512M484 279V286.5M512 279V286.5"
+          },
+          {
+            "type": "shape",
+            "color": "#dc1424",
+            "path": "M483 224L493.5 227L497.4 278L498.6 278L503 229L513 223L509.5 282H486.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#8f0a16",
+            "width": 0.9,
+            "path": "M483 230L486.5 282H509.5L513 228"
+          },
+          {
+            "type": "line",
+            "color": "#8f0a16",
+            "width": 0.8,
+            "path": "M493.5 227L497.4 278M503 229L498.6 278"
+          },
+          {
+            "type": "shape",
+            "color": "#cc1220",
+            "path": "M440 185C466 209 472 217 483 224L485 233C470 239 464 237 417 235.5L456 211Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cc1220",
+            "path": "M565 185C562 209 528 216 513 223L512 230C528 234 564 236 609 234.5L572 211Z"
+          },
+          {
+            "type": "line",
+            "color": "#cc1220",
+            "width": 3,
+            "path": "M564 185C561 209 527 215 513 222.5"
+          },
+          {
+            "type": "line",
+            "color": "#8f0a16",
+            "width": 1.3,
+            "path": "M485 233C470 239 464 237 417 235.5"
+          },
+          {
+            "type": "line",
+            "color": "#8f0a16",
+            "width": 1.3,
+            "path": "M512 230C528 234 564 236 609 234.5"
+          },
+          {
+            "type": "line",
+            "color": "#8f0a16",
+            "width": 0.9,
+            "path": "M440 185C466 209 472 217 483 224L485 233"
+          },
+          {
+            "type": "line",
+            "color": "#8f0a16",
+            "width": 0.9,
+            "path": "M565 185C562 209 528 216 513 223L512 230"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cc1220",
+            "path": "M434 180L441 186L452 205V216H440Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cc1220",
+            "path": "M420.500 66H427.500V86H420.500ZM562.500 62H569V82H562.500Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dc1424",
+            "path": "M413 146H593V287H413Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f0c80e",
+            "path": "M465 146H540V287H465Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dc1424",
+            "path": "M449 180H556V262H499L449 184Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f0c80e",
+            "path": "M465 170H540V264H465Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0e6a8",
+            "path": "M433 92L441 128C457 152 477 169 488 176Q503 181 518 175C533 168 548 150 553 126L573 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efb2c0",
+            "path": "M423 92H463V133H423ZM543 92H583V133H543Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/asics-2001-lecce-label",
+            "x": 503,
+            "y": 122,
+            "width": 35
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0c80e",
+            "path": "M494 177Q509 177 525 167L521 180L505 192Z"
+          },
+          {
+            "type": "line",
+            "color": "#c99a16",
+            "width": 0.8,
+            "path": "M489 238.5H517M489 231V238.5M517 231V238.5"
+          },
+          {
+            "type": "shape",
+            "color": "#dc1424",
+            "path": "M488 176L498.5 179L502.4 230L503.6 230L508 181L518 175L514.5 234H491.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#8f0a16",
+            "width": 0.9,
+            "path": "M488 182L491.5 234H514.5L518 180"
+          },
+          {
+            "type": "line",
+            "color": "#8f0a16",
+            "width": 0.8,
+            "path": "M498.5 179L502.4 230M508 181L503.6 230"
+          },
+          {
+            "type": "shape",
+            "color": "#cc1220",
+            "path": "M441 128C457 152 477 169 488 176L490 185C475 191 455 180 425 178.5L447 154Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cc1220",
+            "path": "M553 126C548 150 533 168 518 175L517 182C533 186 550 175 574 173.5L558 152Z"
+          },
+          {
+            "type": "line",
+            "color": "#cc1220",
+            "width": 3,
+            "path": "M552 126C547 150 532 167 518 174.5"
+          },
+          {
+            "type": "line",
+            "color": "#8f0a16",
+            "width": 1.3,
+            "path": "M490 185C475 191 455 180 425 178.5"
+          },
+          {
+            "type": "line",
+            "color": "#8f0a16",
+            "width": 1.3,
+            "path": "M517 182C533 186 550 175 574 173.5"
+          },
+          {
+            "type": "line",
+            "color": "#8f0a16",
+            "width": 0.9,
+            "path": "M441 128C457 152 477 169 488 176L490 185"
+          },
+          {
+            "type": "line",
+            "color": "#8f0a16",
+            "width": 0.9,
+            "path": "M553 126C548 150 533 168 518 175L517 182"
+          }
+        ]
+      }
+    ]
+  },
+  "smoothed": {
+    "photo": [[452, 222, 100, 110]],
+    "3d": [[448, 166, 112, 82]]
+  },
+  "inside": "#f0e6a8",
+  "pieces": [
+    {
+      "piece": "makers/asics",
+      "x": 379,
+      "y": 224,
+      "width": 74,
+      "color": "#1d1d1f"
+    },
+    {
+      "piece": "crests/us-lecce-2001",
+      "x": 607,
+      "y": 236,
+      "width": 61
+    },
+    {
+      "piece": "sponsors/banca-121",
+      "x": 491,
+      "y": 325,
+      "width": 253,
+      "color": "#232325"
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "makers/asics-2001-lecce-spiral",
+      "x": 158,
+      "y": 100,
+      "width": 58,
+      "height": 50,
+      "rotate": 97,
+      "color": "#18181a"
+    },
+    {
+      "piece": "makers/asics-2001-lecce-spiral",
+      "x": 816,
+      "y": 84,
+      "width": 58,
+      "height": 50,
+      "rotate": -97,
+      "color": "#18181a"
+    },
+    {
+      "piece": "crests/lega-calcio-2001",
+      "x": 107,
+      "y": 134,
+      "width": 60,
+      "height": 50,
+      "rotate": 79
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/l/lecce/old-lecce-football-shirt-s17444.html",
+    "https://www.oldfootballshirts.com/en/teams/l/lecce/old-lecce-football-shirt-s31839.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Photos 4 and 5 are another shirt of the same season (page 31839), with three wide panels and a large tonal wolf's head. It is only used for the crest, which is the same and is seen larger there.",
+    "The badge of the league is only on the sleeve where the main photo shows it."
+  ]
+}
