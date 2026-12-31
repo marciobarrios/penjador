@@ -166,6 +166,18 @@
             "path": "M446 163L486 214M553 160L538 184"
           }
         ]
+      },
+      {
+        "on": ["inside", "placket", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/penalty-1994-san-lorenzo-flaps-3d",
+            "x": 500,
+            "y": 205,
+            "width": 120,
+            "height": 120
+          }
+        ]
       }
     ]
   },
@@ -200,7 +212,6 @@
     "The main photo is very saturated; red and navy were taken from the close-up photos.",
     "The thin navy edge at the left of the main photo is the back of the shirt showing at the side, so it is left out.",
     "Inside the neck, the sponsor of the back shows through in reverse, as on the main photo.",
-    "The 3D template has no placket, so the finely striped flaps at the bottom of the neck are only in the photo picture.",
     "The faint ribs of the cloth can only be seen on the main photo."
   ]
 }
