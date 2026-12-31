@@ -1,0 +1,42 @@
+[
+  {
+    "reviewer": "first203-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7e0a88ea884bff53",
+    "photo": "57e703289793b477",
+    "shirt": "Borussia Dortmund 1992-93 home",
+    "found": [
+      "Sponsor (both): stretched sideways. Real: C logo about as wide as tall (66x68 px, chest 366); 'Continentale' .58 of chest wide; whole block, top of C to baseline, .27 of chest tall (width:height 2.2). Photo picture: C visibly oval and flat (151x130), 'Continentale' .64 wide, block .24 tall (2.7); 3d the same, about .65 wide. Make it narrower (about .58) and taller (about .27).",
+      "Nike logo (both): too wide for its height. Real .105 of chest wide x .064 tall; photo picture .123 x .062.",
+      "Collar (both): real is a narrow knit collar with small leaves ending in round corners, ending just above the V. Generated has much larger, longer leaves with sharp square-pointed tips that spread over the shoulders."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next210-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3c038178fbdfe988",
+    "photo": "57e703289793b477",
+    "shirt": "Borussia Dortmund 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next211-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3c038178fbdfe988",
+    "photo": "57e703289793b477",
+    "shirt": "Borussia Dortmund 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
