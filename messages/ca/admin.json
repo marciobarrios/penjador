@@ -414,7 +414,8 @@
     "status": {
       "pending": "Per revisar",
       "changes": "Amb canvis demanats",
-      "approved": "Aprovada"
+      "approved": "Aprovada",
+      "automatic": "Aprovada automàticament"
     },
     "emptyTitle": "Aquí no hi ha res",
     "emptyDescription": "L'estudi les porta amb «bun run studio push».",

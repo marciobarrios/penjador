@@ -12,7 +12,7 @@ import { refuse, superadminAction } from "@/server/admin/guard";
 const decisionSchema = z.discriminatedUnion("status", [
   z.object({ status: z.literal("approved") }),
   z.object({ status: z.literal("changes"), comment: z.string().trim().min(1).max(2000) }),
-  /** Takes a decision back. */
+  /** Takes a decision back. The studio does not approve these pictures by itself after that. */
   z.object({ status: z.literal("pending") }),
 ]);
 export type Decision = z.input<typeof decisionSchema>;
@@ -24,7 +24,8 @@ export async function decideDrawing(id: string, version: string, decision: Decis
     const { status } = chosen.decision;
     const comment = chosen.decision.status === "changes" ? chosen.decision.comment : "";
     const { rows } = await db.query<{ team: string; season: string; kind: KitKind }>(
-      `update drawings set status = $3, comment = $4,
+      `update drawings set status = $3, comment = $4, is_automatic = false,
+         automatic_version = case when $3 = 'pending' then version else automatic_version end,
          decided_by = case when $3 = 'pending' then null else $5::uuid end,
          decided_at = case when $3 = 'pending' then null else now() end
        where id = $1 and version = $2 returning team, season, kind`,

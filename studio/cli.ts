@@ -1,5 +1,6 @@
 /** bun run studio <command> [shirts]. See studio/README.md. */
 import path from "node:path";
+import { mainPhoto } from "./approval.ts";
 import { compare, keep } from "./baseline.ts";
 import { build, picture, sheet } from "./build.ts";
 import { OUT, readSpec, specFile, specIds } from "./files.ts";
@@ -8,7 +9,7 @@ import { queue } from "./queue.ts";
 import { DEFAULT_TECHNIQUE } from "./settings.ts";
 import { piecesOf } from "./spec.ts";
 import { trial } from "./trial.ts";
-import { pull, pullPhotos, push } from "./web.ts";
+import { approveReviewed, pull, pullPhotos, push, versionOf } from "./web.ts";
 import { makeDrafts } from "./wikipedia/make.ts";
 
 const HELP = `bun run studio <command> [shirts, all if none is named]
@@ -18,6 +19,8 @@ const HELP = `bun run studio <command> [shirts, all if none is named]
   keep             keeps how they look now, to compare with later
   approve          keeps them and marks them approved: only after a person has looked at both pictures
   push             takes the pictures and the photos of the real shirts to the admin of the web, to decide there
+  version          the version of the pictures and of the main photo of each shirt, to write in its reviews
+  approve-reviewed approves on the web the shirts that two independent reviews found nothing in
   pull             writes in the specs what was decided there, and says what has to change
   queue            what was chosen in the admin to draw next, with the photos that their owners lend
   uses <piece>     which shirts have a piece of the library, such as crests/ajax-1990
@@ -149,6 +152,24 @@ switch (command) {
     const ids = await which(names);
     await make(ids);
     await push(ids, console.log);
+    break;
+  }
+  case "version": {
+    const ids = await which(names);
+    await make(ids);
+    for (const id of ids) {
+      const [version, photo] = await Promise.all([versionOf(id), mainPhoto(id)]);
+      console.log(`${id} ${version} ${photo?.name ?? "no-photo"}`);
+    }
+    break;
+  }
+  case "approve-reviewed": {
+    const ids = await which(names);
+    if (await check(ids)) {
+      await approveReviewed(ids, console.log);
+    } else {
+      process.exitCode = 1;
+    }
     break;
   }
   case "pull": {

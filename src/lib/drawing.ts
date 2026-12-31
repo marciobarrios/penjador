@@ -2,6 +2,10 @@
 export const DRAWING_STATUSES = ["pending", "changes", "approved"] as const;
 export type DrawingStatus = (typeof DRAWING_STATUSES)[number];
 
+/** What the list can be reduced to: "automatic" are the approved ones that no person decided on. */
+export const DRAWING_FILTERS = ["all", ...DRAWING_STATUSES, "automatic"] as const;
+export type DrawingFilter = (typeof DRAWING_FILTERS)[number];
+
 export const DRAWING_TECHNIQUES = ["photo", "3d"] as const;
 export type DrawingTechnique = (typeof DRAWING_TECHNIQUES)[number];
 /** The one the app shows. This is the only place to change it. */

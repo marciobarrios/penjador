@@ -414,7 +414,8 @@
     "status": {
       "pending": "Por revisar",
       "changes": "Con cambios pedidos",
-      "approved": "Aprobada"
+      "approved": "Aprobada",
+      "automatic": "Aprobada automáticamente"
     },
     "emptyTitle": "Aquí no hay nada",
     "emptyDescription": "El estudio las trae con «bun run studio push».",

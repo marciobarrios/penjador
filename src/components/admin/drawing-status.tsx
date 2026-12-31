@@ -4,7 +4,7 @@ import type { DrawingStatus } from "@/lib/drawing";
 
 const variants = { pending: "warning", changes: "error", approved: "success" } as const;
 
-export function DrawingStatusBadge({ status }: { status: DrawingStatus }) {
+export function DrawingStatusBadge({ status, isAutomatic }: { status: DrawingStatus; isAutomatic: boolean }) {
   const t = useTranslations("admin.drawings.status");
-  return <Badge variant={variants[status]}>{t(status)}</Badge>;
+  return <Badge variant={isAutomatic ? "info" : variants[status]}>{t(isAutomatic ? "automatic" : status)}</Badge>;
 }
