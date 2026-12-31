@@ -22,44 +22,74 @@
     },
     {
       "type": "group",
-      "clip": "yoke",
+      "clip": "half",
       "layers": [
         {
-          "type": "fill",
-          "color": "#fbfbfa"
+          "type": "shape",
+          "color": "#fbfbfa",
+          "path": "M396 96C374 119 354 136 336 152C300 185 262 222 205 274L150 274L150 0L396 0Z"
+        },
+        {
+          "type": "line",
+          "color": "#c3c6d6",
+          "width": 1.2,
+          "path": "M396 96C374 119 354 136 336 152C300 185 262 222 205 274"
         }
       ]
     },
     {
       "type": "group",
-      "clip": "yoke",
+      "clip": "half",
       "mirrored": true,
       "layers": [
         {
-          "type": "fill",
-          "color": "#fbfbfa"
+          "type": "shape",
+          "color": "#fbfbfa",
+          "path": "M396 96C374 119 354 136 336 152C300 185 262 222 205 274L150 274L150 0L396 0Z"
+        },
+        {
+          "type": "line",
+          "color": "#c3c6d6",
+          "width": 1.2,
+          "path": "M396 96C374 119 354 136 336 152C300 185 262 222 205 274"
         }
       ]
     },
     {
       "type": "shoulder-lines",
       "color": "#24298f",
-      "at": [56],
-      "width": 32
+      "at": [57],
+      "width": 28
     },
     {
-      "type": "shoulder-repeat",
-      "piece": "makers/massana-1987-sleeve",
-      "color": "#24298f",
-      "at": 3,
-      "width": 62,
-      "every": 78,
-      "starts": [75, 40]
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/massana-1987-sleeve",
+          "color": "#24298f",
+          "at": 13,
+          "width": 44,
+          "every": 70,
+          "starts": [96, 500]
+        }
+      ]
     },
     {
-      "type": "raglan-seam",
-      "color": "#a9aeca",
-      "width": 1.1
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/massana-1987-sleeve",
+          "color": "#24298f",
+          "at": 13,
+          "width": 44,
+          "every": 57,
+          "starts": [83, 500]
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -70,17 +100,38 @@
     {
       "type": "shoulder-lines",
       "color": "#24298f",
-      "at": [56],
-      "width": 32
+      "at": [57],
+      "width": 28
     },
     {
-      "type": "shoulder-repeat",
-      "piece": "makers/massana-1987-sleeve",
-      "color": "#24298f",
-      "at": 3,
-      "width": 62,
-      "every": 78,
-      "starts": [75, 40]
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/massana-1987-sleeve",
+          "color": "#24298f",
+          "at": 13,
+          "width": 44,
+          "every": 54,
+          "starts": [500, 10]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/massana-1987-sleeve",
+          "color": "#24298f",
+          "at": 13,
+          "width": 44,
+          "every": 60,
+          "starts": [500, 28]
+        }
+      ]
     },
     {
       "type": "cuff-lines",
@@ -396,13 +447,13 @@
       "piece": "makers/massana-1987",
       "x": 386,
       "y": 250,
-      "width": 54
+      "width": 49
     },
     {
       "piece": "crests/espanyol-1987",
       "x": 592.5,
       "y": 222,
-      "width": 82
+      "width": 75
     }
   ],
   "sources": ["https://www.oldfootballshirts.com/en/teams/e/espanyol/old-espanyol-football-shirt-s2286.html"],
@@ -411,6 +462,7 @@
     "Drawn from the two photos of that page. The first is of a shirt with short sleeves; the other, with long ones and a flash, looks lighter.",
     "The blue looks purple in the first photo and lighter in the second. The colour is between them, nearer to the first.",
     "The real one hangs long and narrow. The template is wider, so its V is less deep.",
-    "The small print of the label inside cannot be read, and is drawn as bars."
+    "The small print of the label inside cannot be read, and is drawn as bars.",
+    "The tape has six logos on each side, as in the photos. The sleeves of the template are shorter, so there they are a little closer together."
   ]
 }
