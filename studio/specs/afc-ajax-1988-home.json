@@ -162,16 +162,16 @@
   },
   "pieces": [
     {
-      "piece": "makers/kappa-1986",
+      "piece": "makers/kappa-1988-ajax",
       "x": 393,
-      "y": 230,
+      "y": 221,
       "width": 74,
       "color": "#f7f5f0"
     },
     {
       "piece": "crests/ajax-1986",
       "x": 641,
-      "y": 219,
+      "y": 211,
       "width": 82
     },
     {
