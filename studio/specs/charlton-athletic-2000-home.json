@@ -1,0 +1,297 @@
+{
+  "id": "charlton-athletic-2000-home",
+  "team": "Charlton Athletic",
+  "season": "2000-01",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Le Coq Sportif",
+    "sponsor": "Redbus",
+    "colors": ["red", "white", "black"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#d0141f"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#8e0a14",
+      "start": -449,
+      "every": 4.4,
+      "width": 1.3,
+      "opacity": 0.32
+    },
+    {
+      "type": "shape",
+      "color": "#f3f2ee",
+      "path": "M441.5 67.6L221.2 125.1L40.8 172.8L-404.4 282.2L-412.0 238.1L32.7 128.7L210.8 74.1L420.0 -15.8ZM533.5 67.6L753.8 125.1L934.2 172.8L1379.4 282.2L1387.0 238.1L942.3 128.7L764.2 74.1L555.0 -15.8Z"
+    },
+    {
+      "type": "line",
+      "color": "#d5d3cc",
+      "width": 1,
+      "path": "M431.5 28.8L213.2 85.9L33.7 134.0L-411.1 243.4M543.5 28.8L761.8 85.9L941.3 134.0L1386.1 243.4M433.0 34.6L214.4 91.8L34.6 139.3L-410.2 248.6M542.0 34.6L760.6 91.8L940.4 139.3L1385.2 248.6M434.5 40.5L215.6 97.6L35.6 144.6L-409.3 253.9M540.5 40.5L759.4 97.6L939.4 144.6L1384.3 253.9M436.0 46.3L216.8 103.5L36.6 149.9L-408.3 259.2M539.0 46.3L758.2 103.5L938.4 149.9L1383.3 259.2M437.5 52.1L218.0 109.4L37.6 155.2L-407.4 264.5M537.5 52.1L757.0 109.4L937.4 155.2L1382.4 264.5M439.0 57.9L219.2 115.3L38.5 160.5L-406.5 269.8M536.0 57.9L755.8 115.3L936.5 160.5L1381.5 269.8M440.5 63.7L220.4 121.2L39.5 165.7L-405.6 275.1M534.5 63.7L754.6 121.2L935.5 165.7L1380.6 275.1"
+    },
+    {
+      "type": "line",
+      "color": "#151416",
+      "width": 3.6,
+      "path": "M441.5 67.6L221.2 125.1L40.8 172.8L-404.4 282.2M533.5 67.6L753.8 125.1L934.2 172.8L1379.4 282.2"
+    },
+    {
+      "type": "shape",
+      "color": "#1b191c",
+      "path": "M769 628H790V660H769Z"
+    },
+    {
+      "type": "line",
+      "color": "#d9d7d2",
+      "width": 1.6,
+      "path": "M771.5 634V638M771.5 641V646M771.5 649V653"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#d0141f"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#8e0a14",
+      "start": -449,
+      "every": 4.4,
+      "width": 1.3,
+      "opacity": 0.32
+    },
+    {
+      "type": "shape",
+      "color": "#f3f2ee",
+      "path": "M441.5 67.6L221.2 125.1L40.8 172.8L-404.4 282.2L-412.0 238.1L32.7 128.7L210.8 74.1L420.0 -15.8ZM533.5 67.6L753.8 125.1L934.2 172.8L1379.4 282.2L1387.0 238.1L942.3 128.7L764.2 74.1L555.0 -15.8Z"
+    },
+    {
+      "type": "line",
+      "color": "#d5d3cc",
+      "width": 1,
+      "path": "M431.5 28.8L213.2 85.9L33.7 134.0L-411.1 243.4M543.5 28.8L761.8 85.9L941.3 134.0L1386.1 243.4M433.0 34.6L214.4 91.8L34.6 139.3L-410.2 248.6M542.0 34.6L760.6 91.8L940.4 139.3L1385.2 248.6M434.5 40.5L215.6 97.6L35.6 144.6L-409.3 253.9M540.5 40.5L759.4 97.6L939.4 144.6L1384.3 253.9M436.0 46.3L216.8 103.5L36.6 149.9L-408.3 259.2M539.0 46.3L758.2 103.5L938.4 149.9L1383.3 259.2M437.5 52.1L218.0 109.4L37.6 155.2L-407.4 264.5M537.5 52.1L757.0 109.4L937.4 155.2L1382.4 264.5M439.0 57.9L219.2 115.3L38.5 160.5L-406.5 269.8M536.0 57.9L755.8 115.3L936.5 160.5L1381.5 269.8M440.5 63.7L220.4 121.2L39.5 165.7L-405.6 275.1M534.5 63.7L754.6 121.2L935.5 165.7L1380.6 275.1"
+    },
+    {
+      "type": "line",
+      "color": "#151416",
+      "width": 3.6,
+      "path": "M441.5 67.6L221.2 125.1L40.8 172.8L-404.4 282.2M533.5 67.6L753.8 125.1L934.2 172.8L1379.4 282.2"
+    },
+    {
+      "type": "line",
+      "color": "#151416",
+      "width": 3.2,
+      "path": "M210.8 74.1L32.7 128.7L-412.0 238.1M764.2 74.1L942.3 128.7L1387.0 238.1"
+    },
+    {
+      "type": "shape",
+      "color": "#c9121e",
+      "path": "M-20.1 62.1L49.7 445.9L121.5 432.8L51.7 49.1ZM995.1 62.1L925.3 445.9L853.5 432.8L923.3 49.1Z"
+    },
+    {
+      "type": "shape",
+      "color": "#8e0a14",
+      "path": "M51.1 49.2L121.0 432.9L122.1 432.7L52.3 48.9ZM923.9 49.2L854.0 432.9L852.9 432.7L922.7 48.9Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f3f2ee",
+      "path": "M40.4 51.1L110.2 434.9L115.1 434.0L45.3 50.2ZM934.6 51.1L864.8 434.9L859.9 434.0L929.7 50.2Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f3f2ee",
+      "path": "M31.1 52.8L100.9 436.6L105.8 435.7L36.0 51.9ZM943.9 52.8L874.1 436.6L869.2 435.7L939.0 51.9Z"
+    }
+  ],
+  "collar": {
+    "color": "#cd1420",
+    "trims": [
+      {
+        "from": 0.52,
+        "to": 0.67,
+        "color": "#f3f2ee"
+      },
+      {
+        "from": 0.775,
+        "to": 0.925,
+        "color": "#f3f2ee"
+      }
+    ],
+    "placket": "#d0141f",
+    "stand": {
+      "color": "#c9131f"
+    },
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b8111d",
+            "path": "M380.0 80.0L660.0 80.0L660.0 340.0L380.0 340.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/le-coq-sportif-1999-manchester-city-label",
+            "x": 507,
+            "y": 170,
+            "width": 38
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d0141f",
+            "path": "M430.0 214.0L460.0 212.0L516.0 260.0L576.0 200.0L602.0 214.0L560.0 312.0L472.0 312.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f2ee",
+            "path": "M462.0 214.0L516.0 260.0L580.0 196.0L596.0 210.0C572.0 236.0 548.0 262.0 543.0 309.0L489.0 309.0C484.0 262.0 460.0 236.0 436.0 210.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#97101a",
+            "width": 1.2,
+            "path": "M436.0 210.0C460.0 236.0 484.0 262.0 489.0 309.0L543.0 309.0C548.0 262.0 572.0 236.0 596.0 210.0"
+          },
+          {
+            "type": "line",
+            "color": "#c9c6bc",
+            "width": 1.3,
+            "path": "M462.0 214.0L516.0 260.0L580.0 196.0"
+          },
+          {
+            "type": "line",
+            "color": "#cfccc3",
+            "width": 1.1,
+            "path": "M516.0 260.0L516.0 309.0"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cd1420",
+            "path": "M419 66H429V88H419ZM560 62H571V84H560Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b8111d",
+            "path": "M379.2 45.3L631.2 45.3L631.2 263.7L379.2 263.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/le-coq-sportif-1999-manchester-city-label",
+            "x": 499,
+            "y": 127,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d0141f",
+            "path": "M424.2 157.9L451.2 156.2L501.6 196.5L555.6 146.1L579.0 157.9L541.2 240.2L462.0 240.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f2ee",
+            "path": "M453.0 157.9L501.6 196.5L559.2 142.7L573.6 154.5C552.0 176.3 530.4 198.2 525.9 237.7L477.3 237.7C472.8 198.2 451.2 176.3 429.6 154.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#97101a",
+            "width": 1.2,
+            "path": "M429.6 154.5C451.2 176.3 472.8 198.2 477.3 237.7L525.9 237.7C530.4 198.2 552.0 176.3 573.6 154.5"
+          },
+          {
+            "type": "line",
+            "color": "#c9c6bc",
+            "width": 1.3,
+            "path": "M453.0 157.9L501.6 196.5L559.2 142.7"
+          },
+          {
+            "type": "line",
+            "color": "#cfccc3",
+            "width": 1.1,
+            "path": "M501.6 196.5L501.6 237.7"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#b8111d",
+  "pieces": [
+    {
+      "piece": "crests/charlton-athletic-2000",
+      "x": 628,
+      "y": 276,
+      "width": 80
+    },
+    {
+      "piece": "makers/le-coq-sportif-2000-charlton",
+      "x": 379,
+      "y": 287,
+      "width": 61
+    },
+    {
+      "piece": "sponsors/redbus-2000-charlton",
+      "x": 493,
+      "y": 398,
+      "width": 332
+    },
+    {
+      "piece": "makers/le-coq-sportif-2000-charlton-tag",
+      "x": 329,
+      "y": 700,
+      "width": 80
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/c/charlton-athletic/old-charlton-athletic-football-shirt-s474.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Worn in 2000-01 and 2001-02.",
+    "The small lines above and below the name on the silver label at the hem cannot be read in any photo: they are drawn as bars. The label shines white in photos 3 and 7 because it reflects the flash.",
+    "The Premier League patches on the sleeves of photos 1, 5, 8 and 9 are left out: only some copies carry them.",
+    "The badge in the middle of the chest of the main photo is the watermark of the seller."
+  ]
+}
