@@ -77,7 +77,7 @@
     {
       "type": "shape",
       "color": "#d0202c",
-      "path": "M345.5 209.700H394.5V258.700H345.5Z"
+      "path": "M348 206H392V254H348Z"
     }
   ],
   "sleeves": [
@@ -174,20 +174,21 @@
           "color": "#1b369b"
         }
       ]
-    }
+    },
+    "buttoned": true
   },
   "inside": "#1f3fb4",
   "pieces": [
     {
       "piece": "makers/meyba",
       "x": 370,
-      "y": 242,
-      "width": 41
+      "y": 239,
+      "width": 45
     },
     {
       "piece": "crests/barcelona-1991",
       "x": 620,
-      "y": 268,
+      "y": 278,
       "width": 68
     }
   ],
@@ -196,7 +197,6 @@
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
     "The embroidery of the final at Wembley that some of the photos show is left out: this is the shirt of the league.",
-    "The photo picture has a button at the neck that the shirt does not have: it is part of the template.",
     "The label inside the neck is drawn without its small print."
   ],
   "cuffs": "#1f3fb4",
@@ -548,12 +548,95 @@
         ]
       },
       {
-        "on": ["body"],
+        "on": ["placket"],
         "layers": [
           {
             "type": "shape",
             "color": "#1f3fb4",
-            "path": "M548 223L563 223L565.6 231.2L556 237L544 245Z"
+            "path": "M436 200H552V330H436Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M436.0 200H439.0V330H436.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M447.6 200H455.4V330H447.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M463.9 200H471.7V330H463.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M480.3 200H488.1V330H480.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M496.6 200H504.4V330H496.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M513.0 200H520.8V330H513.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M529.4 200H537.2V330H529.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M545.7 200H552.0V330H545.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M431.0 220.0L455.0 206.0L505.0 267.0L505.0 308.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2446c4",
+            "path": "M447.8 210.2L505.0 279.3L505.0 294.9L438.7 215.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M560.0 206.0L505.0 267.0L487.2 286.8L505.0 308.0L585.0 220.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2446c4",
+            "path": "M567.5 210.2L492.5 293.1L499.3 301.2L577.0 215.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#122878",
+            "width": 1.2,
+            "path": "M431.0 220.0L505.0 308.0L585.0 220.0"
+          },
+          {
+            "type": "line",
+            "color": "#122878",
+            "width": 1.2,
+            "path": "M505.0 267.0L487.2 286.8"
+          },
+          {
+            "type": "line",
+            "color": "#122878",
+            "width": 0.8,
+            "path": "M455.0 206.0L505.0 267.0L560.0 206.0"
           }
         ]
       },
@@ -974,6 +1057,99 @@
             "type": "shape",
             "color": "#1c379f",
             "path": "M576.88 182.49L574.67 181.67L576.73 183.33Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f3fb4",
+            "path": "M440 140H560V260H440Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M440.0 140H447.5V260H440.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M455.6 140H463.1V260H455.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M471.2 140H478.7V260H471.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M486.8 140H494.3V260H486.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M502.4 140H509.9V260H502.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M518.0 140H525.5V260H518.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M533.6 140H541.1V260H533.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M549.2 140H556.7V260H549.2Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M428.0 160.0L446.0 146.0L502.0 212.0L502.0 247.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2446c4",
+            "path": "M440.6 150.2L502.0 222.5L502.0 235.8L433.8 155.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b369b",
+            "path": "M556.0 146.0L502.0 212.0L487.4 229.8L502.0 247.0L572.0 160.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2446c4",
+            "path": "M560.8 150.2L491.8 235.0L497.3 241.5L566.9 155.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#122878",
+            "width": 1.2,
+            "path": "M428.0 160.0L502.0 247.0L572.0 160.0"
+          },
+          {
+            "type": "line",
+            "color": "#122878",
+            "width": 1.2,
+            "path": "M502.0 212.0L487.4 229.8"
+          },
+          {
+            "type": "line",
+            "color": "#122878",
+            "width": 0.8,
+            "path": "M446.0 146.0L502.0 212.0L556.0 146.0"
           }
         ]
       },

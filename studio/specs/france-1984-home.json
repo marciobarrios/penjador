@@ -70,7 +70,8 @@
     }
   ],
   "collar": {
-    "color": "#1746a3"
+    "color": "#1746a3",
+    "buttoned": true
   },
   "inside": "#1c459c",
   "pieces": [
