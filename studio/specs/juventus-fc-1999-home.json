@@ -104,69 +104,156 @@
       "color": "#141316"
     },
     {
-      "type": "group",
-      "clip": "half",
+      "type": "only",
+      "picture": "photo",
       "layers": [
         {
-          "type": "shape",
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f6f5f3",
+              "path": "M209 122L37.7 156.1L-412.7 234.1L-403.9 284.9L47.0 206.9L216.1 173.5Z"
+            },
+            {
+              "type": "shape",
+              "color": "#f6f5f3",
+              "path": "M222.4 220.0L55.5 252.9L-395.9 330.9L-387.1 381.1L64.7 303.1L229.4 270.8Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f6f5f3",
+              "path": "M209 122L37.7 156.1L-412.7 234.1L-403.9 284.9L47.0 206.9L216.1 173.5Z"
+            },
+            {
+              "type": "shape",
+              "color": "#f6f5f3",
+              "path": "M222.4 220.0L55.5 252.9L-395.9 330.9L-387.1 381.1L64.7 303.1L229.4 270.8Z"
+            }
+          ]
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/kappa-1999-juventus-sleeve-photo",
           "color": "#f6f5f3",
-          "path": "M209 122L37.7 156.1L-412.7 234.1L-405.4 276.3L45.5 198.3L214 163Z"
+          "at": -7.5,
+          "width": 33,
+          "every": 56,
+          "starts": [900, 9]
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#141316",
+          "at": [6.0],
+          "width": 72
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#f6f5f3",
+          "at": [-4.5],
+          "width": 51
         },
         {
           "type": "shape",
           "color": "#f6f5f3",
-          "path": "M217 208L53.0 239.4L-398.2 317.4L-391.4 356.6L60.2 278.6L226 246Z"
+          "path": "M-41.6 55.9L38.1 41.4L48.0 95.5L-31.7 110.0ZM1016.6 55.9L936.9 41.4L927.0 95.5L1006.7 110.0Z"
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#b9b7b5",
+          "at": [21.0],
+          "width": 0.7
+        },
+        {
+          "type": "shape",
+          "color": "#c8202c",
+          "path": "M908.1 115.4L916.1 116.9L914.1 126.4L906.1 124.9Z"
         }
       ]
     },
     {
-      "type": "group",
-      "clip": "half",
-      "mirrored": true,
+      "type": "only",
+      "picture": "3d",
       "layers": [
         {
-          "type": "shape",
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f6f5f3",
+              "path": "M209 122L37.7 156.1L-412.7 234.1L-403.1 289.2L47.8 211.2L216.7 177.8Z"
+            },
+            {
+              "type": "shape",
+              "color": "#f6f5f3",
+              "path": "M223.1 224.9L56.4 257.8L-395.0 335.8L-385.6 389.7L66.3 311.7L230.6 279.5Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f6f5f3",
+              "path": "M209 122L37.7 156.1L-412.7 234.1L-403.1 289.2L47.8 211.2L216.7 177.8Z"
+            },
+            {
+              "type": "shape",
+              "color": "#f6f5f3",
+              "path": "M223.1 224.9L56.4 257.8L-395.0 335.8L-385.6 389.7L66.3 311.7L230.6 279.5Z"
+            }
+          ]
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/kappa-1999-juventus-sleeve-3d",
           "color": "#f6f5f3",
-          "path": "M209 122L37.7 156.1L-412.7 234.1L-405.4 276.3L45.5 198.3L214 163Z"
+          "at": -18,
+          "width": 31,
+          "every": 47,
+          "starts": [900, 35]
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#141316",
+          "at": [0.0],
+          "width": 60
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#f6f5f3",
+          "at": [-8.0],
+          "width": 44
         },
         {
           "type": "shape",
           "color": "#f6f5f3",
-          "path": "M217 208L53.0 239.4L-398.2 317.4L-391.4 356.6L60.2 278.6L226 246Z"
+          "path": "M-41.6 55.9L31.2 42.6L41.1 96.7L-31.7 110.0ZM1016.6 55.9L943.8 42.6L933.9 96.7L1006.7 110.0Z"
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#b9b7b5",
+          "at": [14.0],
+          "width": 0.7
+        },
+        {
+          "type": "shape",
+          "color": "#c8202c",
+          "path": "M913.6 116.4L921.6 117.9L919.6 127.4L911.6 125.9Z"
         }
       ]
-    },
-    {
-      "type": "shoulder-repeat",
-      "piece": "makers/kappa-omini-side",
-      "color": "#f6f5f3",
-      "at": 5,
-      "width": 31,
-      "every": 52,
-      "starts": [900, 32]
-    },
-    {
-      "type": "cuff-lines",
-      "color": "#141316",
-      "at": [12],
-      "width": 26
-    },
-    {
-      "type": "cuff-lines",
-      "color": "#f6f5f3",
-      "at": [3],
-      "width": 17
-    },
-    {
-      "type": "shape",
-      "color": "#c8202c",
-      "path": "M917 117L925 118.500L923 128L915 126.500Z"
-    },
-    {
-      "type": "cuff-lines",
-      "color": "#b9b7b5",
-      "at": [11.5],
-      "width": 0.7
     }
   ],
   "collar": {
@@ -458,11 +545,12 @@
   "notes": [
     "Drawn from photo 1 (a short-sleeved shirt laid flat), checked with the photos of the other shirts of the same page, some with long sleeves.",
     "The sponsor of the shirt is the digital television D+, with its line LIBERTÀ DIGITALE.",
-    "The Kappa figures of the band run along the very top of the sleeve, so half of each pair is behind when the shirt lies flat. Here a little more of the second figure is seen.",
+    "The Kappa motif of the band is two figures back to back. Its middle runs along the fold of the sleeve, so on the shirt laid flat (photo 1) only the front figure is seen, whole, with its back at the edge. It is drawn like that, and stretched for each picture, because the templates squash the sleeve.",
     "The badge of the Lega Calcio on the sleeve of some of the shirts was added for matches and is left out.",
     "The small red tag near the end of the left sleeve of the wearer is on photo 1 only.",
     "The real shirt has a longer back that ends in a black tape with the word Kappa. The template has front and back of the same length, so the end of the back is drawn on the last part of the front, straight and not curved.",
     "The shoulders of the template are wider than those of the real shirt, so the outer black stripe is wider above the armpit.",
-    "The folded collar of the template is wider than that of the real shirt."
+    "The folded collar of the template is wider than that of the real shirt.",
+    "The sleeve of the 3D picture is narrower than the real one, so its white stripes are a little narrower too, in the same proportion to the black between them."
   ]
 }

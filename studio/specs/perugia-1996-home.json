@@ -53,22 +53,50 @@
       "path": "M-168.9 138.5L-164.0 165.1L328.0 75.6L323.1 49.0ZM1143.9 138.5L1139.0 165.1L647.0 75.6L651.9 49.0ZM-153.1 225.1L-148.3 251.6L343.7 162.1L338.9 135.6ZM1128.1 225.1L1123.3 251.6L631.3 162.1L636.1 135.6ZM-137.4 311.7L-132.5 338.2L359.5 248.7L354.6 222.2ZM1112.4 311.7L1107.5 338.2L615.5 248.7L620.4 222.2Z"
     },
     {
-      "type": "cuff-lines",
-      "color": "#f7f4f1",
-      "at": [11],
-      "width": 32
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f7f4f1",
+          "path": "M-41.6 55.9L53.9 38.5L63.7 92.6L-31.7 110.0ZM1016.6 55.9L921.1 38.5L911.3 92.6L1006.7 110.0Z"
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#f7f4f1",
+          "at": [3.5],
+          "width": 67
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#f7f4f1",
+          "at": [56.0],
+          "width": 14
+        }
+      ]
     },
     {
-      "type": "cuff-lines",
-      "color": "#f7f4f1",
-      "at": [49],
-      "width": 18
-    },
-    {
-      "type": "cuff-lines",
-      "color": "#d9d2cf",
-      "at": [3],
-      "width": 1
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f7f4f1",
+          "path": "M-41.6 55.9L43.5 40.4L53.4 94.5L-31.7 110.0ZM1016.6 55.9L931.5 40.4L921.6 94.5L1006.7 110.0Z"
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#f7f4f1",
+          "at": [-1.75],
+          "width": 56.5
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#f7f4f1",
+          "at": [43.25],
+          "width": 11.5
+        }
+      ]
     }
   ],
   "collar": {
@@ -253,7 +281,6 @@
     ]
   },
   "inside": "#b5222f",
-  "cuffs": "#f7f4f1",
   "pieces": [
     {
       "piece": "makers/galex-1996",
@@ -266,7 +293,8 @@
       "piece": "crests/perugia-1996",
       "x": 590,
       "y": 240,
-      "width": 79
+      "width": 82,
+      "height": 82.8
     },
     {
       "piece": "sponsors/cepu-1996-perugia",

@@ -123,12 +123,73 @@
             "type": "shape",
             "color": "#f5f5f4",
             "path": "M577 140C577 140 573.2 155.3 571 162C568.8 168.7 567 174.7 564 180C561 185.3 558 189.8 553 194C548 198.2 541.8 202.1 534 205.5C526.2 208.9 498 217 498 217L499 220.5C501 221 536.5 223.500 546 225C552.5 226 557.3 226.5 563 227.500C568.7 228.5 580 231 580 231L577 140Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f6",
+            "path": "M481.5 230L497 219L508 221L511 247L483.0 249Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e3e5e6",
+            "path": "M481.5 230L496 220L492 230L485.5 235Z"
           },
           {
             "type": "line",
-            "color": "#c3c5c6",
-            "width": 0.9,
-            "path": "M500.5 219.5L509 213"
+            "color": "#9fa3a6",
+            "width": 1.3,
+            "path": "M496 220C490 227 486.5 230 485.5 249"
+          },
+          {
+            "type": "line",
+            "color": "#b4b8ba",
+            "width": 1.1,
+            "path": "M481.5 230L483.0 249L490.5 249.5"
+          },
+          {
+            "type": "line",
+            "color": "#c4c7c9",
+            "width": 1,
+            "path": "M508 221L511 247"
+          },
+          {
+            "type": "shape",
+            "color": "#f5f5f4",
+            "path": "M430 160C434 171 440 184 447 191C453 197 459 202 465 205L499 221Q465 230 430 231Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f5f5f4",
+            "path": "M579.5 158C573 176 563 187 553 194C546 200 538 204 530 207L498 222Q537 231 580 233Z"
+          },
+          {
+            "type": "line",
+            "color": "#b3b7b9",
+            "width": 1.4,
+            "path": "M430 160C434 171 440 184 447 191C453 197 459 202 465 205L499 221"
+          },
+          {
+            "type": "line",
+            "color": "#b3b7b9",
+            "width": 1.4,
+            "path": "M579.5 158C573 176 563 187 553 194C546 200 538 204 530 207L498 222"
+          },
+          {
+            "type": "line",
+            "color": "#a9adaf",
+            "width": 1.3,
+            "path": "M499 221Q465 230 430 231"
+          },
+          {
+            "type": "line",
+            "color": "#a9adaf",
+            "width": 1.3,
+            "path": "M498 222Q537 231 580 233"
           }
         ]
       }
@@ -206,12 +267,73 @@
             "type": "shape",
             "color": "#f5f5f4",
             "path": "M566 90C566 90 559.2 105.7 556 112C552.8 118.3 550.8 123 547 128C543.2 133 539.4 137.8 533 142C526.4 146.3 499 157 499 157L500 160C503 160 534.4 158 542.5 158.500C548 159 556 163 556 163L566 90Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f6",
+            "path": "M485.5 170L499 159L511 161L514 182L487.0 184Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e3e5e6",
+            "path": "M485.5 170L498 160L494 170L489.5 175Z"
           },
           {
             "type": "line",
-            "color": "#c3c5c6",
-            "width": 0.9,
-            "path": "M501 159L510 152"
+            "color": "#9fa3a6",
+            "width": 1.3,
+            "path": "M498 160C492 167 490.5 170 489.5 184"
+          },
+          {
+            "type": "line",
+            "color": "#b4b8ba",
+            "width": 1.1,
+            "path": "M485.5 170L487.0 184L494.5 184.5"
+          },
+          {
+            "type": "line",
+            "color": "#c4c7c9",
+            "width": 1,
+            "path": "M511 161L514 182"
+          },
+          {
+            "type": "shape",
+            "color": "#f5f5f4",
+            "path": "M436 117C440 126 445 133 451 138C456 142 463 146 470 148L501 161Q470 168.5 440 166.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f5f5f4",
+            "path": "M562 108C556 120 547 130 539 137C534 142 527 146 520 149L500 162Q530 168 556 165Z"
+          },
+          {
+            "type": "line",
+            "color": "#b3b7b9",
+            "width": 1.4,
+            "path": "M436 117C440 126 445 133 451 138C456 142 463 146 470 148L501 161"
+          },
+          {
+            "type": "line",
+            "color": "#b3b7b9",
+            "width": 1.4,
+            "path": "M562 108C556 120 547 130 539 137C534 142 527 146 520 149L500 162"
+          },
+          {
+            "type": "line",
+            "color": "#a9adaf",
+            "width": 1.3,
+            "path": "M501 161Q470 168.5 440 166.5"
+          },
+          {
+            "type": "line",
+            "color": "#a9adaf",
+            "width": 1.3,
+            "path": "M500 162Q530 168 556 165"
           }
         ]
       }
@@ -246,6 +368,6 @@
     "The second photo is of the back. It shows the pattern going on over the top of the sleeves in pointed red checks, which do not reach the front: laid flat, only a speck of red is seen at one shoulder.",
     "In the photos the sleeves are folded over the edge of the yoke. The outer checks that they hide follow the same rows as the ones that are seen.",
     "No button can be seen on the front in the photo, so none is drawn.",
-    "The real collar is smaller, with shorter leaves: the template of folded collars has one size, so it covers a little more of the first rows of checks."
+    "The real collar is smaller, with shorter leaves that meet over the placket. The template of folded collars has one size and its leaves end apart, so the rest of each leaf, down to where they meet, and the white top of the placket under them are drawn over it. The collar covers a little more of the first rows of checks."
   ]
 }
