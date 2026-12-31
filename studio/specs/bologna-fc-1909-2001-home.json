@@ -354,14 +354,15 @@
       "piece": "crests/lega-calcio-2001",
       "x": 134,
       "y": 241,
-      "width": 50,
+      "width": 56,
       "rotate": 79.4
     },
     {
       "piece": "makers/macron-figure-2001",
       "x": 842,
       "y": 218,
-      "width": 44,
+      "width": 80,
+      "height": 52,
       "color": "#fbfbfb",
       "rotate": -79.4
     }

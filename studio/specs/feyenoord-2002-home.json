@@ -109,8 +109,8 @@
       "piece": "makers/kappa-1984",
       "x": 141,
       "y": 140,
-      "width": 70,
-      "rotate": 79.4,
+      "width": 76,
+      "rotate": 38,
       "color": "#d4141f",
       "outline": {
         "color": "#171717",
@@ -121,8 +121,8 @@
       "piece": "makers/kappa-1984",
       "x": 834,
       "y": 140,
-      "width": 70,
-      "rotate": -79.4,
+      "width": 76,
+      "rotate": -38,
       "color": "#fbfbfb",
       "outline": {
         "color": "#171717",
@@ -135,7 +135,7 @@
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
     "In the photo picture the light strip inside the neck shows the edge of a label. It is a shadow of the shirt that was photographed for the template, and it cannot be taken away in the spec.",
-    "The Kappa figures have their heads towards the shoulder, as on the shirt. They look turned because the sleeves of the pictures are spread and those of the photo hang down."
+    "The sleeves of the pictures are spread and those of the photo hang down, so the Kappa figures are turned between the slant of the sleeve and the upright look of the photo."
   ],
   "neck": {
     "photo": [
