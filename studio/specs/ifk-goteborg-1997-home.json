@@ -596,6 +596,22 @@
   ],
   "sleevePieces": [
     {
+      "piece": "makers/registered-mark",
+      "width": 9,
+      "color": "#f2f3f5",
+      "x": 139.5,
+      "y": 136.8,
+      "rotate": 79
+    },
+    {
+      "piece": "makers/registered-mark",
+      "width": 9,
+      "color": "#f2f3f5",
+      "x": 836.7,
+      "y": 156.4,
+      "rotate": -79
+    },
+    {
       "piece": "makers/reebok",
       "width": 112,
       "color": "#f2f3f5",
