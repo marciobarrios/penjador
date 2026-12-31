@@ -1,0 +1,41 @@
+[
+  {
+    "reviewer": "next305-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b411f8317a4a9616",
+    "photo": "5483764a1320f764",
+    "shirt": "Motherwell 1994-95 home",
+    "found": [
+      "Maker logo (photo and 3d): the real PONY chevron is double, a thick V with a thin parallel line inside it (main photo, photos 2 and 3); ours is one solid V with that inner line missing.",
+      "Maker logo (photo and 3d): the real small ring-dot stands apart to the right of the Y; ours overlaps the Y, so the end of the Y looks clipped and the dot is not read as separate."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next307-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c97e8df24fc0e45c",
+    "photo": "5483764a1320f764",
+    "shirt": "Motherwell 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next310-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c97e8df24fc0e45c",
+    "photo": "5483764a1320f764",
+    "shirt": "Motherwell 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
