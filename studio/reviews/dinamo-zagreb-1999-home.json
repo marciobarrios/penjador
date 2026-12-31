@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next247-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5295db1d44dcb59d",
+    "photo": "04abe9ec27b0cc1d",
+    "shirt": "GNK Dinamo Zagreb 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next249-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5295db1d44dcb59d",
+    "photo": "04abe9ec27b0cc1d",
+    "shirt": "GNK Dinamo Zagreb 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
