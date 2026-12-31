@@ -1,0 +1,54 @@
+[
+  {
+    "reviewer": "first125-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "48f334fba579145e",
+    "photo": "3077193f5957b5c2",
+    "shirt": "Spain 1982-83 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second126-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "48f334fba579145e",
+    "photo": "3077193f5957b5c2",
+    "shirt": "Spain 1982-83 home",
+    "found": [
+      "Crest: the lion (top right quarter) is red on the real shirt (main photo and photo 2) and purple in the generated one (both).",
+      "Crest: the real pillar capitals are clear crowns (left imperial, right royal with a cross); generated are small yellow spiky tufts (both).",
+      "Maker: the real adidas logo has only trefoil and word; generated has two small stray pale dots to the right of the logo (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second134-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8dbf4eac71adaf0d",
+    "photo": "3077193f5957b5c2",
+    "shirt": "Spain 1982-83 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first135-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8dbf4eac71adaf0d",
+    "photo": "3077193f5957b5c2",
+    "shirt": "Spain 1982-83 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
