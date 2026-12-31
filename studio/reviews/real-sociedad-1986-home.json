@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g13-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d57a0b7f13552e41",
+    "photo": "3664cbbc5e413696",
+    "shirt": "Real Sociedad 1986-87 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second53-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d57a0b7f13552e41",
+    "photo": "3664cbbc5e413696",
+    "shirt": "Real Sociedad 1986-87 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
