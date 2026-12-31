@@ -83,28 +83,64 @@
       "path": "M1035 291L945 290L763 290L715 290"
     },
     {
-      "type": "cuff-lines",
-      "color": "#86b7e3",
-      "at": [16],
-      "width": 36
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#86b7e3",
+          "at": [12.0],
+          "width": 64
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#5688b8",
+          "at": [44],
+          "width": 1.2
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#f1eeec",
+          "at": [17.8, 30.8],
+          "width": 3.8
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#17171d",
+          "at": [24.3],
+          "width": 9.4
+        }
+      ]
     },
     {
-      "type": "cuff-lines",
-      "color": "#5688b8",
-      "at": [34],
-      "width": 1.2
-    },
-    {
-      "type": "cuff-lines",
-      "color": "#f1eeec",
-      "at": [7.5, 27],
-      "width": 5
-    },
-    {
-      "type": "cuff-lines",
-      "color": "#17171d",
-      "at": [17.2],
-      "width": 14.6
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#86b7e3",
+          "at": [10.0],
+          "width": 60
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#5688b8",
+          "at": [40],
+          "width": 1.2
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#f1eeec",
+          "at": [13.8, 26.8],
+          "width": 3.8
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#17171d",
+          "at": [20.3],
+          "width": 9.4
+        }
+      ]
     }
   ],
   "collar": {
