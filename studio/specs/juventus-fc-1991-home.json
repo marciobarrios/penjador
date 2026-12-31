@@ -15,12 +15,18 @@
       "direction": "vertical",
       "color": "#171717",
       "bars": [
-        [142, 78],
-        [298, 78],
-        [454, 78],
-        [610, 78],
-        [766, 78]
+        [100, 150],
+        [304, 54],
+        [412, 54],
+        [520, 54],
+        [628, 54],
+        [736, 150]
       ]
+    },
+    {
+      "type": "shape",
+      "color": "#171717",
+      "path": "M304 292H682V398H304Z"
     }
   ],
   "sleeves": [
@@ -31,52 +37,173 @@
     {
       "type": "shoulder-lines",
       "color": "#171717",
-      "at": [48],
-      "width": 38
+      "at": [0],
+      "width": 60
     },
     {
       "type": "shoulder-lines",
       "color": "#171717",
-      "at": [126],
-      "width": 38
+      "at": [111],
+      "width": 54
     },
     {
       "type": "shoulder-lines",
       "color": "#171717",
-      "at": [204],
-      "width": 40
+      "at": [262],
+      "width": 140
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kappa-1991-juventus"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbfbfb",
+      "at": [3],
+      "width": 13
     }
   ],
   "collar": {
-    "color": "#fbfbfb"
+    "color": "#fbfbfb",
+    "stand": {
+      "color": "#fbfbfb"
+    }
   },
   "inside": "#fbfbfb",
-  "cuffs": "#fbfbfb",
   "pieces": [
     {
-      "piece": "makers/kappa-1984",
-      "x": 362,
-      "y": 238,
-      "width": 66,
+      "piece": "sponsors/upim-1991",
+      "x": 492,
+      "y": 346,
+      "width": 346,
+      "height": 91
+    },
+    {
+      "piece": "patterns/kappa-1991-juventus",
+      "x": 487.5,
+      "y": 400,
+      "width": 1875
+    },
+    {
+      "piece": "makers/kappa-omini",
+      "x": 385,
+      "y": 248,
+      "width": 64,
       "color": "#1f8a4c"
     },
     {
       "piece": "crests/juventus-stars",
-      "x": 636,
-      "y": 236,
-      "width": 64
-    },
-    {
-      "piece": "sponsors/upim",
-      "x": 493,
-      "y": 332,
-      "width": 350
+      "x": 601,
+      "y": 248,
+      "width": 65
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392_Juventus_FC_season&oldid=1388258249"],
   "differences": [],
   "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The photo has long sleeves."
-  ]
+    "The body with short sleeves is that of photo 4, and the woven diamonds with the two figures of Kappa are those of photos 2 and 4. The shirt of photo 1 has plain cotton, and the one of photo 5 is of a shiny cloth.",
+    "The widths of the stripes and of the word come from photo 5, the only one laid flat, and from photo 4. On a mannequin the word looks wider because the sides of the shirt go round it.",
+    "The label inside the neck is only in photo 5, small and half covered by the shop tags: its lower half is not to be seen.",
+    "The V of the template is a little shallower than the real one, and in the photo picture its folds still show as soft creases.",
+    "The tips of the collar are further apart on the real shirt: about three pairs of stripes in photos 4 and 5, and some two here. The leaves belong to the template, and drawing them wider leaves the old edge and its shadow in the middle, like a second collar."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a9a7a5",
+            "path": "M421 140H474V280H421Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a9a7a5",
+            "path": "M526 140H579V280H526Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M420 140H584V148L577 149.500L560 153L530 156.500L500 157.500L480 157L450 154.500L428 150Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1991-label",
+            "x": 500,
+            "y": 173.5,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M421 196H472.7V320H421Z"
+          },
+          {
+            "type": "shape",
+            "color": "#171717",
+            "path": "M525.4 196H578V320H525.4Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ffffff",
+            "path": "M450 190H562L572 205L556.500 227L540 250L524 270.500L505 291L487 270L471 247.500L457 227L450 216Z"
+          },
+          {
+            "type": "line",
+            "color": "#d3d3d6",
+            "width": 0.8,
+            "path": "M457 227L471 247.500L487 270L505 291L524 270.500L540 250L556.500 227"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a9a7a5",
+            "path": "M440 90H475V170L486 196L475 196L455 160L436 122L424 90Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a9a7a5",
+            "path": "M527 90H566L552 135L538 165L527 188Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1991-label",
+            "x": 500,
+            "y": 126,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cbcbcf",
+            "width": 0.8,
+            "path": "M491 225L501 236L512 225.500L532 202"
+          }
+        ]
+      }
+    ]
+  }
 }

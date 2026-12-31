@@ -1,4 +1,5 @@
 /** Draws a spec flat, as two SVG pictures: the body and the sleeves. Pure: the pieces come in already read. */
+import type { Technique } from "./settings.ts";
 import type { Cut, Layer, OnNeck, Placed, Spec } from "./spec.ts";
 
 export interface Piece {
@@ -78,6 +79,7 @@ class Drawing {
   constructor(
     private readonly library: Library,
     private readonly cut: Cut,
+    private readonly picture: Technique,
   ) {}
 
   private define(make: (id: string) => string): string {
@@ -238,6 +240,9 @@ class Drawing {
       case "group": {
         return this.group(layer);
       }
+      case "only": {
+        return layer.picture === this.picture ? this.layers(layer.layers) : "";
+      }
     }
   }
 
@@ -255,9 +260,9 @@ export interface Artwork {
   sleeves: string;
 }
 
-export function drawArtwork(spec: Spec, library: Library): Artwork {
+export function drawArtwork(spec: Spec, library: Library, picture: Technique): Artwork {
   const side = (layers: ReadonlyArray<Layer>, pieces: ReadonlyArray<Placed>): string => {
-    const drawing = new Drawing(library, spec.cut);
+    const drawing = new Drawing(library, spec.cut, picture);
     const content = drawing.layers(layers) + pieces.map((one) => drawing.place(one)).join("");
     return drawing.finish(content);
   };
@@ -269,9 +274,9 @@ export function drawOnNeck(
   one: OnNeck,
   cut: Cut,
   library: Library,
-  { width, height }: { width: number; height: number },
+  { width, height, picture }: { width: number; height: number; picture: Technique },
 ): string {
-  const drawing = new Drawing(library, cut);
+  const drawing = new Drawing(library, cut, picture);
   const pieces = (one.pieces ?? []).map((piece) => drawing.place(piece)).join("");
   const scale = width / 1000;
   return drawing.finish(

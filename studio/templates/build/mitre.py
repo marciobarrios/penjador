@@ -249,6 +249,27 @@ def make_the_cuffs(p):
         p["shade"] = p["shade"] * (1 - 0.28 * seam)
 
 
+def clear_the_chest(p):
+    """The collar throws a dark band with an edge of its own on the chest: leave a soft and narrow shadow."""
+    shade, part = p["shade"], p["part"]
+    rows = np.mgrid[: part.shape[0], : part.shape[1]][0]
+    away = distance_transform_edt(part != 3)
+    chest = (part == 1) & (p["alpha"] > 250)
+    known = (chest & (away > 30)).astype(np.float32)
+    calm = cv2.GaussianBlur(shade * known, (0, 0), 14) / np.maximum(cv2.GaussianBlur(known, (0, 0), 14), 1e-4)
+    grain = np.roll(shade - cv2.GaussianBlur(shade, (0, 0), 3), -240, axis=0)  # of the plain cloth lower down
+    new = calm * (1 - 0.13 * np.exp(-away / 6)) + grain
+    top = np.nonzero(part == 3)[0].min()
+    share = np.clip((38 - away) / 10, 0, 1) * np.clip((rows - top - 25) / 30, 0, 1) * chest
+    p["shade"] = shade * (1 - share) + new * share
+    # Beside the point of the V a thin line of the chest lost its place on the artwork.
+    columns = np.mgrid[: part.shape[0], : part.shape[1]][1]
+    for beside in (columns < MIDDLE, columns >= MIDDLE):
+        lost = chest & beside & (away <= 9) & (rows > 296) & (abs(columns - MIDDLE) < 50)
+        for name in ("u", "v"):
+            flat(p[name], lost, chest & beside & (away > 9))
+
+
 def write(folder, planes, kinds):
     for name, plane in planes.items():
         plane = plane.round().clip(0, np.iinfo(kinds[name].dtype).max).astype(kinds[name].dtype)
@@ -332,6 +353,8 @@ def main(folder):
     smooth = cv2.GaussianBlur(out["shade"] * solid, (0, 0), 8) / np.maximum(cv2.GaussianBlur(solid, (0, 0), 8), 1e-3)
     share = np.clip(ends * 2, 0, 1) * solid
     out["shade"] = out["shade"] * (1 - share) + smooth * share
+    if is_v:
+        clear_the_chest(out)
     write(folder, out, kinds)
 
 

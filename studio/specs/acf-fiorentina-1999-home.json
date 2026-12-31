@@ -3,9 +3,8 @@
   "team": "ACF Fiorentina",
   "season": "1999-00",
   "kind": "home",
-  "status": "draft",
+  "status": "approved",
   "cut": "polo",
-  "sleeveEnds": "open",
   "body": [
     {
       "type": "fill",

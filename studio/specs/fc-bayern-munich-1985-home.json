@@ -11,14 +11,42 @@
       "color": "#d51c2b"
     },
     {
-      "type": "pattern",
-      "piece": "patterns/adidas-1985-diagonals"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1985-diagonals-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1985-diagonals"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#d51c2b",
+      "at": [16],
+      "width": 55
     },
     {
       "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [12, 29, 46],
-      "width": 9
+      "at": [-6, 16, 38],
+      "width": 11.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [-16],
+      "width": 16
     }
   ],
   "sleeves": [
@@ -28,36 +56,141 @@
     },
     {
       "type": "shoulder-lines",
+      "color": "#d51c2b",
+      "at": [16],
+      "width": 55
+    },
+    {
+      "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [12, 29, 46],
-      "width": 9
+      "at": [-6, 16, 38],
+      "width": 11.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [-16],
+      "width": 16
     }
   ],
   "collar": {
     "color": "#fbfbfb"
   },
-  "inside": "#fbfbfb",
+  "inside": "#de7c86",
   "pieces": [
     {
-      "piece": "makers/adidas-trefoil-word",
+      "piece": "makers/adidas-trefoil-word-1985",
       "x": 382,
-      "y": 228,
-      "width": 46,
+      "y": 234,
+      "width": 45,
       "color": "#fbfbfb"
     },
     {
       "piece": "sponsors/commodore-1984",
-      "x": 493,
-      "y": 340,
-      "width": 190,
+      "x": 492,
+      "y": 346,
+      "width": 256,
       "color": "#fbfbfb"
     }
   ],
-  "sources": ["https://en.wikipedia.org/w/index.php?title=1985%E2%80%9386_FC_Bayern_Munich_season&oldid=1388287466"],
+  "sources": [
+    "https://en.wikipedia.org/w/index.php?title=1985%E2%80%9386_FC_Bayern_Munich_season&oldid=1388287466",
+    "https://www.oldfootballshirts.com/en/teams/b/bayern-munich/old-bayern-munich-football-shirt-s8120.html"
+  ],
   "differences": [],
   "notes": [
-    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "Written from Wikipedia's kit drawing and corrected with the photos of two shirts: one with long sleeves and white cuffs, and one with short sleeves and plain hems, which is the one drawn.",
     "The photos of this season show no crest.",
-    "The photos have long sleeves with white cuffs."
-  ]
+    "The signature on the short-sleeved shirt is left out.",
+    "The small letters of the label inside the neck cannot be read in the photos; they are drawn as lines.",
+    "In the 3D picture the collar has a fold at its left end and the opening is shallower than in the photos: both come from the template of the round neck."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c93a45",
+            "width": 1.6,
+            "path": "M426 151C450 158 478 160 500 160C522 160 548 157 572 150"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M415 150L428 162C440 180 470 197 500 211L500 225L415 225Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M585 150L570 162C558 180 530 197 500 211L500 225L585 225Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1985-label",
+            "x": 496.5,
+            "y": 181,
+            "width": 40,
+            "height": 46
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d3d5da",
+            "width": 1.1,
+            "path": "M500 211C510 219 520 227 531 238"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c93a45",
+            "width": 1.4,
+            "path": "M440 121C470 122 520 122 552 117"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M425 108L446 119C462 128 482 136 500 142L500 150L425 150Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M570 105L551 116C540 126 520 135 500 142L500 150L570 150Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1985-label",
+            "x": 500,
+            "y": 131,
+            "width": 18,
+            "height": 20
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cfd1d6",
+            "width": 1,
+            "path": "M500 142C506 147 512 151 519 158"
+          }
+        ]
+      }
+    ]
+  }
 }

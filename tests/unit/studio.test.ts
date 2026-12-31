@@ -51,8 +51,8 @@ describe("specs", () => {
   test("every spec can be drawn", async () => {
     const library = await readLibrary(specs);
     for (const spec of specs) {
-      const { body, sleeves } = drawArtwork(spec, library);
-      for (const svg of [body, sleeves]) {
+      const both = TECHNIQUES.map((technique) => drawArtwork(spec, library, technique));
+      for (const svg of both.flatMap(({ body, sleeves }) => [body, sleeves])) {
         // Without the pieces themselves, where any letters can turn up.
         const drawn = svg.replaceAll(/href="data:[^"]*"/g, "");
         expect(drawn).toStartWith("<svg");
@@ -71,17 +71,29 @@ describe("specs", () => {
 
   test("a drawing on the neck is in thousandths of the width of the picture", () => {
     const layers = [{ type: "line" as const, color: "#123456", width: 2, path: "M400 100L600 100" }];
-    const svg = drawOnNeck({ on: ["inside"], layers }, "polo", new Map(), { width: 2000, height: 1800 });
+    const svg = drawOnNeck({ on: ["inside"], layers }, "polo", new Map(), {
+      width: 2000,
+      height: 1800,
+      picture: "photo",
+    });
     expect(svg).toContain('viewBox="0 0 1000 900" width="2000" height="1800"');
     expect(svg).toContain('d="M400 100L600 100"');
   });
 
   test("a line is drawn along its path, with its width and nothing inside", async () => {
     const spec = specSchema.parse({ ...first, body: [{ type: "line", color: "#123456", width: 4, path: "M0 0L9 9" }] });
-    const { body } = drawArtwork(spec, await readLibrary([spec]));
+    const { body } = drawArtwork(spec, await readLibrary([spec]), "photo");
     expect(body).toMatch(
       /<path(?=[^>]*d="M0 0L9 9")(?=[^>]*stroke="#123456")(?=[^>]*stroke-width="4")(?=[^>]*fill="none")/,
     );
+  });
+
+  test("a layer of one picture stays out of the other", async () => {
+    const layers = [{ type: "fill", color: "#123456" }];
+    const spec = specSchema.parse({ ...first, body: [{ type: "only", picture: "3d", layers }] });
+    const library = await readLibrary([spec]);
+    expect(drawArtwork(spec, library, "3d").body).toContain("#123456");
+    expect(drawArtwork(spec, library, "photo").body).not.toContain("#123456");
   });
 
   test("a misspelt detail is an error, not ignored", () => {

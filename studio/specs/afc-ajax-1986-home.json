@@ -8,49 +8,86 @@
   "body": [
     {
       "type": "fill",
-      "color": "#fbfbfb"
+      "color": "#f7f5f0"
     },
     {
-      "type": "bars",
-      "direction": "vertical",
-      "color": "#d01f2c",
-      "bars": [[282, 422]]
+      "type": "pattern",
+      "piece": "patterns/kappa-1986-mesh"
+    },
+    {
+      "type": "shape",
+      "color": "#d12126",
+      "path": "M282 0L282 80L289 140L299 200L308 270L315 340L319.5 420L319.5 800L664.5 800L664.5 420L669 340L676 270L685 200L695 140L702 80L702 0Z"
     }
   ],
   "sleeves": [
     {
       "type": "fill",
-      "color": "#fbfbfb"
+      "color": "#f7f5f0"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kappa-1986-mesh-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d12126",
+      "at": [26],
+      "width": 28
     }
   ],
   "collar": {
-    "color": "#d01f2c"
+    "color": "#d12126"
   },
-  "inside": "#d01f2c",
-  "cuffs": "#d01f2c",
+  "inside": "#d12126",
+  "cuffs": "#d12126",
   "pieces": [
     {
-      "piece": "makers/kappa-1984",
-      "x": 368,
-      "y": 232,
-      "width": 80,
-      "color": "#fbfbfb"
+      "piece": "makers/kappa-1986",
+      "x": 378,
+      "y": 220,
+      "width": 94,
+      "color": "#f7f5f0"
     },
     {
-      "piece": "crests/ajax-1928",
-      "x": 672,
-      "y": 246,
-      "width": 98
+      "piece": "crests/ajax-1986",
+      "x": 674,
+      "y": 226,
+      "width": 107
     },
     {
-      "piece": "sponsors/tdk-1982",
-      "x": 493,
-      "y": 345,
-      "width": 320,
-      "color": "#fbfbfb"
+      "piece": "sponsors/tdk-1986",
+      "x": 492,
+      "y": 360,
+      "width": 300,
+      "color": "#f7f5f0"
     }
   ],
-  "sources": ["https://en.wikipedia.org/w/index.php?title=1986%E2%80%9387_AFC_Ajax_season&oldid=1388520673"],
+  "sources": [
+    "https://en.wikipedia.org/w/index.php?title=1986%E2%80%9387_AFC_Ajax_season&oldid=1388520673",
+    "https://www.oldfootballshirts.com/en/teams/a/ajax/old-ajax-football-shirt-s22371.html"
+  ],
   "differences": [],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with two photos of the shirt, front and back.",
+    "The shirt is photographed on a mannequin that covers the inside of the neck, so no label is drawn.",
+    "On the real shirt the left half of the V, as seen, lies over the right one. The folds of the photo template cross the other way, and they are part of its light, so they cannot be changed in the drawing.",
+    "The cloth glitters under the flash. The templates have no shiny cloth."
+  ],
+  "neck": {
+    "photo": [],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8f1015",
+            "width": 1.1,
+            "path": "M501 191.500L513.600 209.500"
+          }
+        ]
+      }
+    ]
+  }
 }

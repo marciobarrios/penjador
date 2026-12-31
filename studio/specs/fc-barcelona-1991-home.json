@@ -199,7 +199,6 @@
     "The photo picture has a button at the neck that the shirt does not have: it is part of the template.",
     "The label inside the neck is drawn without its small print."
   ],
-  "sleeveEnds": "open",
   "cuffs": "#1f3fb4",
   "neck": {
     "photo": [

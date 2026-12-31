@@ -55,16 +55,27 @@ export class Studio {
 
   /** Both pictures, as RGBA PNG files with the background cut out. */
   async make(spec: Spec, library: Library): Promise<Record<Technique, Buffer>> {
-    const drawing = drawArtwork(spec, library);
     const size = { width: CANVAS.width * SCALE, height: CANVAS.height * SCALE };
-    const [body, sleeves] = await Promise.all([this.draw(drawing.body, size), this.draw(drawing.sleeves, size)]);
+    // Most drawings are the same in both pictures, and drawing one is slow.
+    const drawn = new Map<string, Promise<Pixels>>();
+    const drawOnce = async (svg: string): Promise<Pixels> => {
+      const pixels = drawn.get(svg) ?? this.draw(svg, size);
+      drawn.set(svg, pixels);
+      return pixels;
+    };
     const picture = async (technique: Technique): Promise<Buffer> => {
       const template = await this.template(templateName(technique, spec));
       const { width, height } = template;
+      const drawing = drawArtwork(spec, library, technique);
+      const [body, sleeves] = await Promise.all([drawOnce(drawing.body), drawOnce(drawing.sleeves)]);
       const neck = await Promise.all(
         (spec.neck?.[technique] ?? []).map(async (one) => ({
           on: one.on,
-          pixels: await this.draw(drawOnNeck(one, spec.cut, library, { width, height }), { width, height, see: true }),
+          pixels: await this.draw(drawOnNeck(one, spec.cut, library, { width, height, picture: technique }), {
+            width,
+            height,
+            see: true,
+          }),
         })),
       );
       const pixels = compose(spec, { body, sleeves, neck }, template, technique);
