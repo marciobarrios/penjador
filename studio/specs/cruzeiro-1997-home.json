@@ -36,8 +36,24 @@
   ],
   "sleeves": [
     {
-      "type": "pattern",
-      "piece": "patterns/rhumell-1997-cruzeiro-sleeves"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/rhumell-1997-cruzeiro-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/rhumell-1997-cruzeiro-sleeves-3d"
+        }
+      ]
     },
     {
       "type": "cuff-lines",
@@ -552,16 +568,18 @@
     {
       "piece": "makers/rhumell-1997-cruzeiro-badge",
       "x": 676,
-      "y": 653,
-      "width": 41,
-      "height": 64
+      "y": 649,
+      "width": 47,
+      "height": 74
     }
   ],
   "sources": ["https://www.oldfootballshirts.com/en/teams/c/cruzeiro/old-cruzeiro-football-shirt-s4134.html"],
   "differences": [],
   "notes": [
     "The flat photo and the hanging example on the same page are the same shirt. The hanging one looks more purple; the blue is the one of the flat photo.",
-    "On the real shirt the band of Rhumell logos runs over the top of the shoulder. The template shows less of it, so on the sleeve the band is moved down until both white stripes are seen whole, at the widths of the photo; near the collar only its lower part shows, as in the photo.",
+    "On the real shirt the band of Rhumell logos runs over the top of the shoulder. The template shows less of it, so on the sleeve the band is moved down until both white stripes are seen whole, almost at the widths of the photo; near the collar only its lower part shows, as in the photo.",
+    "Sizes of the sleeve print, measured across it on the main photo, as shares of the chest under the arms (905 pixels): blue band 0.17, each white stripe 0.037, word 0.085, box 0.09, a word every 0.12. The end of the sleeve is 0.33 of the chest on the real shirt but 0.28 (photo) and 0.27 (3D) in the templates, so the whole print is drawn about 6% smaller to leave blue cloth outside both white stripes: band 0.16, stripes 0.034.",
+    "The badge at the hem measures 75 by 130 pixels on the main photo: 0.083 by 0.144 of the chest under the arms.",
     "The collar of the template opens wider than the real one, so the V under it is a little deeper and steeper. Its seven lines (four white, three blue) and how the halves cross are those of the photo.",
     "The far points of the star under the right sleeve are hidden in the photos: they are drawn like those of the other four stars.",
     "The small words of the badge at the hem are read from a photo where it is 77 pixels wide."
