@@ -207,6 +207,11 @@ export const specSchema = z.strictObject({
    * straight: `[x, y, width, height]`, measured like `neck`. The light there goes evenly from one side to the other.
    */
   smoothed: z.strictObject({ photo: z.array(area), "3d": z.array(area) }).optional(),
+  /**
+   * The 3D templates with a V neck repeat a sliver of the cloth down the middle, under the collar. It only shows when
+   * a small mark falls on it: this joins the two halves.
+   */
+  joined: z.literal(true).optional(),
   /** The inside of the back, seen through the neck. */
   inside: color,
   /** Without it, the artwork of the sleeve goes on to the end. */

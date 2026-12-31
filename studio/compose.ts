@@ -24,6 +24,8 @@ const EYELETS = "#203a4a";
 const CONTRAST: Record<Technique, number> = { photo: 1.45, "3d": 1.1 };
 /** Black cloth still shows some light. */
 const SHEEN = 0.04;
+/** The most that the middle of the chest repeats, in the units of `u`: beyond it the row belongs to the collar. */
+const SLIVER = 100;
 /** The part of a smoothed area, at its foot, that fades into the cloth. */
 const FADE = 0.3;
 
@@ -154,9 +156,45 @@ function smooth(
   return out;
 }
 
+/** Where each pixel looks across the artwork, without the sliver that the middle of the chest repeats. */
+export function join({ u, part, width, height }: Pick<Template, "u" | "part" | "width" | "height">): Uint16Array {
+  const out = u.slice();
+  const middle = Math.round(width / 2);
+  const reach = Math.round(width * 0.03);
+  for (let y = 0; y < height; y++) {
+    const row = y * width;
+    const at = (x: number): number => u[row + x] ?? 0;
+    for (let x = middle - 5; x < middle + 5; x++) {
+      const cloth = part[row + x - 5] === PART.body && part[row + x + 6] === PART.body;
+      if (!cloth || at(x + 1) >= at(x)) {
+        continue;
+      }
+      const repeated = at(x) + (at(x) - at(x - 5)) / 5 - at(x + 1);
+      if (repeated > SLIVER) {
+        break;
+      }
+      // Each half gives way by half of it at the seam, and by less and less further out.
+      for (let far = 0; far < reach; far++) {
+        const give = Math.round((repeated / 2) * (1 - far / reach));
+        for (const [index, move] of [
+          [row + x - far, -give],
+          [row + x + 1 + far, give],
+        ] as const) {
+          if (part[index] === PART.body) {
+            out[index] = (u[index] ?? 0) + move;
+          }
+        }
+      }
+      break;
+    }
+  }
+  return out;
+}
+
 /** The shirt cut out, as RGBA at the size of the template. */
 export function compose(spec: Spec, artwork: Drawn, template: Template, technique: Technique): Uint8ClampedArray {
-  const { width, height, u, v, part, alpha } = template;
+  const { width, height, v, part, alpha } = template;
+  const u = spec.joined === true && technique === "3d" ? join(template) : template.u;
   const baked = spec.collar.buttoned === true ? template.closed : template.shade;
   if (baked === undefined) {
     throw new Error(`${spec.id}: the neck of this cut cannot be buttoned up`);

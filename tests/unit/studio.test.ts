@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test";
 import { drawArtwork, drawOnNeck } from "../../studio/artwork.ts";
 import { changedShare } from "../../studio/baseline.ts";
-import { compose } from "../../studio/compose.ts";
+import { compose, join } from "../../studio/compose.ts";
 import type { Pixels } from "../../studio/compose.ts";
 import {
   pieceFile,
@@ -242,4 +242,16 @@ describe("trial of the reviewer", () => {
       costUsd: 4,
     });
   });
+});
+
+test("the two halves of a 3D chest can be joined where the template repeats a sliver", () => {
+  const width = 400;
+  // A step back of two pixels of cloth in the very middle, on one row.
+  const u = Uint16Array.from({ length: width }, (_, x) => 1000 + (x <= 200 ? x : x - 2) * 10);
+  const part = new Uint8Array(width).fill(PART.body);
+  const joined = join({ u, part, width, height: 1 });
+  const steps = Array.from({ length: width - 1 }, (_, x) => (joined[x + 1] ?? 0) - (joined[x] ?? 0));
+  expect(Math.min(...steps)).toBeGreaterThan(5);
+  expect(joined[0]).toBe(u[0] ?? -1);
+  expect(joined[width - 1]).toBe(u[width - 1] ?? -1);
 });
