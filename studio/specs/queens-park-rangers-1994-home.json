@@ -18,14 +18,37 @@
       "color": "#f3f3f1"
     },
     {
-      "type": "bars",
-      "direction": "horizontal",
-      "color": "#202c88",
-      "bars": [
-        [0, 110],
-        [220, 115],
-        [449, 102],
-        [650, 100]
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#202c88",
+          "bars": [
+            [0, 110],
+            [225, 115],
+            [457, 100],
+            [653, 97]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#202c88",
+          "bars": [
+            [0, 110],
+            [222, 115],
+            [451, 101],
+            [650, 100]
+          ]
+        }
       ]
     },
     {
@@ -90,7 +113,7 @@
     {
       "type": "cuff-lines",
       "color": "#8f97c4",
-      "at": [11, 14.5],
+      "at": [15.5, 19],
       "width": 0.8,
       "opacity": 0.7,
       "dash": [3, 1.5]
@@ -98,8 +121,8 @@
     {
       "type": "cuff-lines",
       "color": "#f3f3f1",
-      "at": [0.4],
-      "width": 3.4
+      "at": [0],
+      "width": 14
     }
   ],
   "collar": {
@@ -247,20 +270,20 @@
     {
       "piece": "crests/queens-park-rangers-1994",
       "x": 662,
-      "y": 277,
+      "y": 281,
       "width": 83
     },
     {
       "piece": "makers/clubhouse-1994-queens-park-rangers",
       "x": 333,
-      "y": 280,
-      "width": 104
+      "y": 284,
+      "width": 96
     },
     {
       "piece": "sponsors/compaq-1994-queens-park-rangers",
       "x": 491,
-      "y": 392,
-      "width": 388
+      "y": 397,
+      "width": 350
     }
   ],
   "sources": [
@@ -268,6 +291,7 @@
   ],
   "differences": [],
   "notes": [
+    "Hoops: on the flat shirt of photo 2 each is about 0.27 of the chest, but the shirts of the templates are shorter for their width: with all the hoops of the real one, in order and even, they come to 0.17-0.23. The sponsor is made smaller with them, so that it fills its white hoop as in photo 2 (letters 0.44 of the hoop). It is 0.62 of the chest: 0.75 on the flat photo 2 and about 0.58 on the larger shirt of photo 3.",
     "The end of the short sleeves changes with the size: blue with a thin white edge in the main photo, white in photo 3. It is drawn like the main one.",
     "The maker and the crest are those of photos 1, 2 and 4: patches of a lighter blue. The signed shirt of photo 3 has them embroidered in white straight on the cloth.",
     "The blue is much lighter in photos 1 and 4, taken with a flash, than in the others: it is drawn in between.",
