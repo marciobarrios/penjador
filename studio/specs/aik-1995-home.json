@@ -119,9 +119,9 @@
       "piece": "makers/puma-1995-aik-tape",
       "color": "#1b1a1c",
       "at": 28,
-      "width": 40.5,
-      "every": 41,
-      "starts": [198, 14]
+      "width": 39,
+      "every": 38.5,
+      "starts": [198, 13]
     },
     {
       "type": "only",
@@ -131,18 +131,18 @@
           "type": "cuff-lines",
           "color": "#eab91f",
           "at": [1],
-          "width": 60
+          "width": 82
         },
         {
           "type": "cuff-lines",
           "color": "#a37f12",
-          "at": [31],
+          "at": [42],
           "width": 0.9
         },
         {
           "type": "cuff-lines",
           "color": "#1b1a1c",
-          "at": [14],
+          "at": [20],
           "width": 4.4
         }
       ]
@@ -155,18 +155,18 @@
           "type": "cuff-lines",
           "color": "#eab91f",
           "at": [-1],
-          "width": 60
+          "width": 68
         },
         {
           "type": "cuff-lines",
           "color": "#a37f12",
-          "at": [29],
+          "at": [33],
           "width": 0.9
         },
         {
           "type": "cuff-lines",
           "color": "#1b1a1c",
-          "at": [13.5],
+          "at": [15.5],
           "width": 4.2
         }
       ]
@@ -398,7 +398,7 @@
   "notes": [
     "One photo, hung on a hanger, 720 pixels wide.",
     "The crest is the one of Wikipedia with the colours of the embroidered patch: pale lines, dark letters. The photo shows its shape, the sash and the date, but not the towers or the sun in detail.",
-    "The black pumas of the tape are traced from the photo. The sleeves of the template are shorter than the real ones, so the four of each sleeve are closer together and about a tenth smaller than those of the shoulder, or they would touch; there are seven on each side, as in the photo.",
+    "The black pumas of the tape are traced from the photo. The sleeves of the template are shorter than the real ones, so the four of each sleeve are closer together and a little smaller than those of the shoulder, or they would touch; there are seven on each side, as in the photo.",
     "The tonal print of the fabric (groups of five lines, pumas and the word PUMA in slanted rows) was read by raising the contrast of the photo. Its spacing is measured; the small emblem before the word is not legible and is drawn as an oval.",
     "The yellow tape has a faint tonal print too, which cannot be made out in the photo and is left out.",
     "The flags and sizes of the neck label are not legible in the photo: they are those of other Puma labels of the time.",
