@@ -166,7 +166,7 @@
     "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
     "The stripes of the sleeves and the inside of the neck are seen better in the second source.",
     "The label inside the neck comes from the second source: the small print and the size are only hinted at.",
-    "The collars of both templates end in a point below the straight seam of the panel at the neck. Their colour stops at the seam, as in the photo, but a faint V of light and shadow of the template still shows on the white panel."
+    "The collars of both templates end in a point below the straight seam of the panel at the neck. Their colour stops at the seam, as in the photo, and a picture for each template (patterns/porto-1994-neck-panel) evens out the light and shadow of that point on the white panel. White cannot be made lighter than the shadow of the template, so the 3D one keeps a soft shade under the seam, without the shape of a V."
   ],
   "neck": {
     "photo": [
@@ -223,6 +223,18 @@
             "color": "#cfd1d9",
             "width": 1.1,
             "path": "M420.500 227H576.500"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "pieces": [
+          {
+            "piece": "patterns/porto-1994-neck-panel-photo",
+            "x": 500,
+            "y": 262.939453125,
+            "width": 190.4296875,
+            "height": 70.80078125
           }
         ]
       },
@@ -290,8 +302,8 @@
           {
             "piece": "makers/adidas-trefoil-word",
             "x": 500,
-            "y": 142.0,
-            "width": 20.0,
+            "y": 142,
+            "width": 20,
             "color": "#a5a9ae"
           }
         ]
@@ -373,6 +385,18 @@
         ]
       },
       {
+        "on": ["collar", "body"],
+        "pieces": [
+          {
+            "piece": "patterns/porto-1994-neck-panel-3d",
+            "x": 500,
+            "y": 233.33333333333334,
+            "width": 190.66666666666666,
+            "height": 69.33333333333333
+          }
+        ]
+      },
+      {
         "on": ["inside"],
         "layers": [
           {
@@ -437,7 +461,7 @@
             "piece": "makers/adidas-trefoil-word",
             "x": 500,
             "y": 130.2,
-            "width": 16.0,
+            "width": 16,
             "color": "#a5a9ae"
           }
         ]
