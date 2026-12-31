@@ -82,8 +82,8 @@
           {
             "piece": "makers/kelme-1996-label",
             "x": 503,
-            "y": 176,
-            "width": 38
+            "y": 178,
+            "width": 43
           }
         ]
       },
@@ -197,8 +197,8 @@
           {
             "piece": "makers/kelme-1996-label",
             "x": 498,
-            "y": 133,
-            "width": 34
+            "y": 135,
+            "width": 39
           }
         ]
       },
@@ -314,8 +314,8 @@
     {
       "piece": "crests/real-madrid-1997",
       "x": 491,
-      "y": 296,
-      "width": 69
+      "y": 298,
+      "width": 73
     },
     {
       "piece": "sponsors/teka-1994",
