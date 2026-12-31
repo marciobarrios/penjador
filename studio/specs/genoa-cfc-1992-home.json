@@ -1,0 +1,702 @@
+{
+  "id": "genoa-cfc-1992-home",
+  "team": "Genoa CFC",
+  "season": "1992-93",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#e01f33"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1992-genoa",
+          "color": "#fb4352",
+          "opacity": 0.55
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1992-genoa-weave",
+          "color": "#ff9aa2",
+          "opacity": 0.28
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#1b1f4b",
+      "bars": [[490, 400]]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 400
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1992-genoa",
+          "color": "#384090"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1992-genoa-weave",
+          "color": "#8088cc",
+          "opacity": 0.21
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#2b1433",
+      "width": 0.9,
+      "path": "M490 0V800"
+    },
+    {
+      "type": "line",
+      "color": "#c4182c",
+      "width": 0.8,
+      "path": "M200 757H490M200 760.500H490"
+    },
+    {
+      "type": "line",
+      "color": "#a02a48",
+      "width": 0.8,
+      "path": "M490 757H790M490 760.500H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#1b1f4b"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1992-genoa",
+          "color": "#384090",
+          "moved": {
+            "from": [572.7, 324.6],
+            "to": [104.6, 159],
+            "rotate": 79.4
+          }
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1992-genoa-weave",
+          "color": "#8088cc",
+          "opacity": 0.12,
+          "moved": {
+            "from": [572.7, 324.6],
+            "to": [104.6, 159],
+            "rotate": 79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#e01f33"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1992-genoa",
+          "color": "#fb4352",
+          "opacity": 0.55,
+          "moved": {
+            "from": [572.7, 324.6],
+            "to": [848, 141.6],
+            "rotate": -79.4
+          }
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/errea-1992-genoa-weave",
+          "color": "#ff9aa2",
+          "opacity": 0.13,
+          "moved": {
+            "from": [572.7, 324.6],
+            "to": [848, 141.6],
+            "rotate": -79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#111a3a",
+      "at": [14],
+      "width": 29
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#eceae4",
+      "at": [20],
+      "width": 5,
+      "dash": [9, 9],
+      "dashOffset": 0
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d42a3a",
+      "at": [12.6],
+      "width": 5,
+      "dash": [9, 9],
+      "dashOffset": 0
+    }
+  ],
+  "collar": {
+    "color": "#111a3a",
+    "stand": {
+      "color": "#111a3a"
+    },
+    "placket": "#e01f33",
+    "buttoned": true
+  },
+  "inside": "#c3c7d4",
+  "pieces": [
+    {
+      "piece": "makers/errea",
+      "x": 391,
+      "y": 218,
+      "width": 43,
+      "color": "#f6f3ec"
+    },
+    {
+      "piece": "crests/genoa-1992",
+      "x": 572,
+      "y": 214,
+      "width": 66
+    },
+    {
+      "piece": "sponsors/saiwa-1992",
+      "x": 491,
+      "y": 336,
+      "width": 274
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/genoa-1992-centenary-patch",
+      "x": 877,
+      "y": 147,
+      "width": 52,
+      "rotate": 10.6
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/g/genoa-cfc/old-genoa-cfc-football-shirt-s44985.html",
+    "https://www.oldfootballshirts.com/en/teams/g/genoa-cfc/old-genoa-cfc-football-shirt-s31445.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The centenary patch is only on the shirt of the main photo; the other shirts photographed do not have it.",
+    "The smallest words on the centenary patch are barely legible in the photo; they were read as 1893-1993 and UN SECOLO DI CALCIO IN ITALIA.",
+    "The woven stripes, shields and diamonds show or vanish with the light, so they are drawn at one middle strength.",
+    "The template has a taller front collar stand than the real shirt, where the leaves almost meet at the button.",
+    "The red under the hem in the main photo is the back of the shirt, so it is not drawn."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "pieces": [
+          {
+            "piece": "patterns/errea-1992-genoa-placket",
+            "x": 495.0,
+            "y": 314.9,
+            "width": 137.2,
+            "height": 202.79999999999998
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b4bacb",
+            "path": "M400 60H492.0V217H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eb9f98",
+            "path": "M492.0 60H620V217H492.0Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/errea-1992-genoa-label",
+            "x": 494,
+            "y": 166,
+            "width": 60
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2b1433",
+            "width": 0.9,
+            "path": "M495.0 217V309.1"
+          },
+          {
+            "type": "line",
+            "color": "#2a0f2c",
+            "width": 1.7,
+            "path": "M472.5 217V302.3"
+          },
+          {
+            "type": "line",
+            "color": "#a5142a",
+            "width": 1,
+            "path": "M472.5 302.3H495.0"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0a0f26",
+            "path": "M425 140C425 140 428 153.8 430 160C432 166.2 434.2 171.8 437 177C439.8 182.2 442.8 186.7 447 191C451.2 195.3 455.6 199.4 462 203C468.8 206.8 494.0 217 494.0 217L501 220.5C493 221 456.7 224 447 225.5C440.4 226.5 430 229 430 229L425 140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#111a3a",
+            "path": "M425 140C425 140 428 153.8 430 160C432 166.2 434.2 171.8 437 177C439.8 182.2 442.8 186.7 447 191C451.2 195.3 455.6 199.4 462 203C468.8 206.8 494.0 217 494.0 217L501 220.5C493 221 456.7 224 447 225.5C440.4 226.5 430 229 430 229L425 140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#111a3a",
+            "path": "M577 140C577 140 573.2 155.3 571 162C568.8 168.7 567 174.7 564 180C561 185.3 558 189.8 553 194C548 198.2 541.8 202.1 534 205.5C526.2 208.9 490.0 217 490.0 217L499 220.5C501 221 536.5 223.5 546 225C552.5 226 557.3 226.5 563 227.5C568.7 228.5 580 231 580 231L577 140Z"
+          },
+          {
+            "type": "line",
+            "color": "#060a1c",
+            "width": 0.8,
+            "path": "M492.0 217V220.3"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#5d0f1c",
+            "path": "M478.00 230.60A5.6 5.6 0 1 0 489.20 230.60A5.6 5.6 0 1 0 478.00 230.60Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efece2",
+            "path": "M478.10 230.00A5.3 5.3 0 1 0 488.70 230.00A5.3 5.3 0 1 0 478.10 230.00Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcabc",
+            "width": 0.6,
+            "path": "M479.30 230.00A4.1 4.1 0 1 0 487.50 230.00A4.1 4.1 0 1 0 479.30 230.00Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M398.4 237.7L396.5 229.2L401.5 228.1L403.3 236.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M405.4 235.4L403.5 226.8L408.3 225.8L410.2 234.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M394.5 220.2L392.7 211.6L397.6 210.5L399.5 219.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M401.5 217.8L399.7 209.2L404.5 208.2L406.3 216.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M390.7 202.6L388.8 194.0L393.8 192.9L395.7 201.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M397.7 200.2L395.8 191.6L400.6 190.6L402.5 199.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M386.9 185.0L385.0 176.4L390.0 175.3L391.8 183.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M393.9 182.6L392.0 174.1L396.8 173.0L398.7 181.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M383.0 167.4L381.2 158.8L386.1 157.7L388.0 166.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M390.0 165.0L388.2 156.5L393.0 155.4L394.8 164.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M382.0 151.7L382.8 143.0L387.9 143.4L387.1 152.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M389.4 151.5L390.2 142.8L395.1 143.2L394.3 152.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M619.6 237.3L620.7 228.6L615.6 228.0L614.6 236.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M612.4 235.6L613.5 226.9L608.6 226.3L607.6 235.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M621.7 219.4L622.7 210.7L617.7 210.1L616.7 218.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M614.5 217.7L615.5 209.0L610.7 208.5L609.7 217.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M623.8 201.5L624.8 192.8L619.8 192.2L618.8 200.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M616.6 199.9L617.6 191.1L612.8 190.6L611.7 199.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M625.9 183.6L626.9 174.9L621.9 174.3L620.8 183.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M618.7 182.0L619.7 173.3L614.9 172.7L613.8 181.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M628.0 165.8L629.0 157.0L624.0 156.4L622.9 165.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M620.8 164.1L621.8 155.4L616.9 154.8L615.9 163.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M628.2 149.2L627.8 140.4L622.7 140.7L623.1 149.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M620.8 148.7L620.4 140.0L615.5 140.2L615.9 149.0Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/genoa-1992-collar",
+            "x": 601.1,
+            "y": 188.1,
+            "width": 64.35,
+            "rotate": -83.3
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "pieces": [
+          {
+            "piece": "patterns/errea-1992-genoa-placket",
+            "x": 502.5,
+            "y": 243.9,
+            "width": 132.29999999999998,
+            "height": 199.47199999999998
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b4bacb",
+            "path": "M400 60H499.5V157H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eb9f98",
+            "path": "M499.5 60H620V157H499.5Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/errea-1992-genoa-label",
+            "x": 499,
+            "y": 125,
+            "width": 55
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2b1433",
+            "width": 0.9,
+            "path": "M502.5 157V238.2"
+          },
+          {
+            "type": "line",
+            "color": "#2a0f2c",
+            "width": 1.7,
+            "path": "M480.8 157V231.5"
+          },
+          {
+            "type": "line",
+            "color": "#a5142a",
+            "width": 1,
+            "path": "M480.8 231.5H502.5"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0a0f26",
+            "path": "M424 92C424 92 432.5 110.3 436 117C439.1 123 441.3 127.7 445 132C448.7 136.3 452.1 140.1 458 143C465.5 146.7 502.5 157 502.5 157L502 160C495 160 460.8 159.5 452.5 160.5C447.4 161 440 164.5 440 164.5L424 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#111a3a",
+            "path": "M424 92C424 92 432.5 110.3 436 117C439.1 123 441.3 127.7 445 132C448.7 136.3 452.1 140.1 458 143C465.5 146.7 502.5 157 502.5 157L502 160C495 160 460.8 159.5 452.5 160.5C447.4 161 440 164.5 440 164.5L424 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#111a3a",
+            "path": "M566 90C566 90 559.2 105.7 556 112C552.8 118.3 550.8 123 547 128C543.2 133 539.4 137.8 533 142C526.4 146.3 498.5 157 498.5 157L500 160C503 160 534.4 158 542.5 158.5C548 159 556 163 556 163L566 90Z"
+          },
+          {
+            "type": "line",
+            "color": "#060a1c",
+            "width": 0.8,
+            "path": "M499.5 157V160.3"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#5d0f1c",
+            "path": "M485.50 170.60A5.6 5.6 0 1 0 496.70 170.60A5.6 5.6 0 1 0 485.50 170.60Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efece2",
+            "path": "M485.60 170.00A5.3 5.3 0 1 0 496.20 170.00A5.3 5.3 0 1 0 485.60 170.00Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcabc",
+            "width": 0.6,
+            "path": "M486.80 170.00A4.1 4.1 0 1 0 495.00 170.00A4.1 4.1 0 1 0 486.80 170.00Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M410.1 180.3L407.7 172.1L412.4 170.7L414.8 178.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M416.7 177.5L414.2 169.3L418.8 167.9L421.2 176.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M405.0 163.1L402.5 154.8L407.2 153.4L409.7 161.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M411.6 160.3L409.1 152.0L413.6 150.7L416.1 158.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M399.9 145.8L397.4 137.5L402.1 136.1L404.6 144.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M406.4 143.0L404.0 134.8L408.5 133.4L411.0 141.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M394.7 128.6L392.3 120.3L397.0 118.9L399.4 127.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M401.3 125.8L398.8 117.5L403.4 116.2L405.8 124.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M389.6 111.3L387.1 103.0L391.9 101.6L394.3 109.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M396.2 108.5L393.7 100.3L398.2 98.9L400.7 107.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M389.4 96.2L390.5 87.6L395.3 88.2L394.3 96.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M396.6 96.3L397.6 87.7L402.3 88.2L401.3 96.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M589.3 174.7L591.2 166.3L586.4 165.2L584.5 173.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M582.6 172.4L584.5 163.9L579.9 162.9L578.0 171.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M593.3 157.1L595.2 148.7L590.4 147.6L588.5 156.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M586.5 154.8L588.4 146.4L583.8 145.3L581.9 153.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M597.2 139.6L599.1 131.1L594.3 130.1L592.4 138.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M590.5 137.2L592.4 128.8L587.7 127.8L585.9 136.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M601.1 122.0L603.0 113.6L598.2 112.5L596.3 120.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M594.4 119.7L596.3 111.2L591.7 110.2L589.8 118.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M604.1 106.1L603.1 97.6L598.2 98.2L599.2 106.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M597.0 106.2L595.9 97.6L591.2 98.2L592.3 106.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d42a3a",
+            "path": "M602.0 88.8L600.9 80.2L596.0 80.8L597.1 89.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e6df",
+            "path": "M594.8 88.8L593.7 80.3L589.1 80.9L590.1 89.4Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/genoa-1992-collar",
+            "x": 576.7,
+            "y": 124.8,
+            "width": 63.294,
+            "rotate": -77.4
+          }
+        ]
+      }
+    ]
+  }
+}
