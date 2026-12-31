@@ -260,13 +260,6 @@
   "inside": "#a81a2c",
   "pieces": [
     {
-      "piece": "makers/adidas-1992-arsenal-equipment",
-      "x": 490,
-      "y": 209,
-      "width": 61,
-      "color": "#f3f1ec"
-    },
-    {
       "piece": "crests/bayern-munich-1993",
       "x": 614,
       "y": 262,
@@ -347,6 +340,18 @@
             "height": 50
           }
         ]
+      },
+      {
+        "on": ["collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1992-arsenal-equipment",
+            "x": 501,
+            "y": 284.5,
+            "width": 57.5,
+            "color": "#f3f1ec"
+          }
+        ]
       }
     ],
     "3d": [
@@ -407,6 +412,18 @@
             "y": 137,
             "width": 25,
             "height": 44
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1992-arsenal-equipment",
+            "x": 502,
+            "y": 247.5,
+            "width": 57,
+            "color": "#f3f1ec"
           }
         ]
       }
