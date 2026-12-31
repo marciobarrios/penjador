@@ -55,8 +55,14 @@
           "color": "#8a8e98",
           "opacity": 0.115,
           "moved": {
-            "from": [212, 80],
-            "to": [212, 80],
+            "from": [
+              212,
+              80
+            ],
+            "to": [
+              212,
+              80
+            ],
             "rotate": -10.6
           }
         }
@@ -75,8 +81,14 @@
           "color": "#8a8e98",
           "opacity": 0.115,
           "moved": {
-            "from": [763, 80],
-            "to": [763, 80],
+            "from": [
+              763,
+              80
+            ],
+            "to": [
+              763,
+              80
+            ],
             "rotate": 10.6
           }
         }
@@ -92,7 +104,9 @@
         {
           "type": "cuff-lines",
           "color": "#cf1322",
-          "at": [8],
+          "at": [
+            8
+          ],
           "width": 18
         }
       ]
@@ -107,7 +121,9 @@
         {
           "type": "cuff-lines",
           "color": "#19191b",
-          "at": [8],
+          "at": [
+            8
+          ],
           "width": 18
         }
       ]
@@ -115,7 +131,9 @@
     {
       "type": "cuff-lines",
       "color": "#d9dade",
-      "at": [18.5],
+      "at": [
+        18.5
+      ],
       "width": 1
     }
   ],
@@ -158,7 +176,9 @@
   "neck": {
     "photo": [
       {
-        "on": ["inside"],
+        "on": [
+          "inside"
+        ],
         "layers": [
           {
             "type": "shape",
@@ -181,7 +201,9 @@
         ]
       },
       {
-        "on": ["placket"],
+        "on": [
+          "placket"
+        ],
         "layers": [
           {
             "type": "shape",
@@ -201,7 +223,10 @@
         ]
       },
       {
-        "on": ["placket", "body"],
+        "on": [
+          "placket",
+          "body"
+        ],
         "layers": [
           {
             "type": "shape",
@@ -221,7 +246,11 @@
         ]
       },
       {
-        "on": ["placket", "body", "inside"],
+        "on": [
+          "placket",
+          "body",
+          "inside"
+        ],
         "layers": [
           {
             "type": "shape",
@@ -248,7 +277,9 @@
         ]
       },
       {
-        "on": ["collar"],
+        "on": [
+          "collar"
+        ],
         "layers": [
           {
             "type": "shape",
@@ -265,7 +296,9 @@
     ],
     "3d": [
       {
-        "on": ["inside"],
+        "on": [
+          "inside"
+        ],
         "layers": [
           {
             "type": "shape",
@@ -282,13 +315,15 @@
           {
             "piece": "makers/lotto-1993-milan-label",
             "x": 499,
-            "y": 124,
+            "y": 134,
             "width": 47
           }
         ]
       },
       {
-        "on": ["placket"],
+        "on": [
+          "placket"
+        ],
         "layers": [
           {
             "type": "shape",
@@ -308,7 +343,10 @@
         ]
       },
       {
-        "on": ["placket", "body"],
+        "on": [
+          "placket",
+          "body"
+        ],
         "layers": [
           {
             "type": "shape",
@@ -328,7 +366,11 @@
         ]
       },
       {
-        "on": ["placket", "body", "inside"],
+        "on": [
+          "placket",
+          "body",
+          "inside"
+        ],
         "layers": [
           {
             "type": "shape",
@@ -355,7 +397,9 @@
         ]
       },
       {
-        "on": ["collar"],
+        "on": [
+          "collar"
+        ],
         "layers": [
           {
             "type": "shape",
@@ -371,7 +415,9 @@
       }
     ]
   },
-  "sources": ["https://www.oldfootballshirts.com/en/teams/a/ac-milan/old-ac-milan-football-shirt-s4684.html"],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/a/ac-milan/old-ac-milan-football-shirt-s4684.html"
+  ],
   "differences": [],
   "notes": [
     "The page puts this shirt in 1995-97, with Opel. The maker, Lotto, is read on the shirts.",
