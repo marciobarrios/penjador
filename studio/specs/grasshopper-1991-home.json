@@ -1,0 +1,483 @@
+{
+  "id": "grasshopper-1991-home",
+  "team": "Grasshopper Club Zürich",
+  "season": "1991-92",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "Nissan",
+    "colors": ["blue", "white"],
+    "pattern": "halves"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5f4f1"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#1f3da3",
+          "bars": [[-450, 947.5]]
+        },
+        {
+          "type": "group",
+          "clip": {
+            "x": -450,
+            "width": 947.5
+          },
+          "layers": [
+            {
+              "type": "line",
+              "color": "#d9deee",
+              "width": 0.9,
+              "path": "M200 757H790"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": {
+            "x": 497.5,
+            "width": 700
+          },
+          "layers": [
+            {
+              "type": "line",
+              "color": "#cfcecb",
+              "width": 0.9,
+              "path": "M200 757H790"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#1f3da3",
+          "bars": [[-450, 936.5]]
+        },
+        {
+          "type": "group",
+          "clip": {
+            "x": -450,
+            "width": 936.5
+          },
+          "layers": [
+            {
+              "type": "line",
+              "color": "#d9deee",
+              "width": 0.9,
+              "path": "M200 757H790"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": {
+            "x": 486.5,
+            "width": 700
+          },
+          "layers": [
+            {
+              "type": "line",
+              "color": "#cfcecb",
+              "width": 0.9,
+              "path": "M200 757H790"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#f5f4f1"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#1f3da3",
+          "at": [13.5, 34.5, 55.5],
+          "width": 10.5
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#cfcecb",
+          "at": [17],
+          "width": 1
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#1f3da3"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f5f4f1",
+          "at": [13.5, 34.5, 55.5],
+          "width": 10.5
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#152d82",
+          "at": [17],
+          "width": 1
+        }
+      ],
+      "mirrored": true
+    }
+  ],
+  "collar": {
+    "color": "#1f3da3",
+    "trims": [
+      {
+        "from": 0.77,
+        "to": 1.01,
+        "color": "#f5f4f1"
+      }
+    ],
+    "stand": {
+      "color": "#1f3da3"
+    },
+    "placket": "#1f3da3",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f3da3",
+            "path": "M430 160H503.5V335H430Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f5f4f1",
+            "path": "M503.5 160H580V335H503.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f3da3",
+            "path": "M442 160H503.5V335H442Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f5f4f1",
+            "path": "M503.5 160H566V335H503.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#24418f",
+            "path": "M400 60H519V294H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eeedea",
+            "path": "M519 60H600V294H519Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#6480b8",
+            "path": "M424.3 160H519V234.6L503.5 256Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eeedea",
+            "path": "M519 160H584.7L519 238.6Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#6480b8",
+            "path": "M400 197C430 200 470 191 519 193V294H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#7484ad",
+            "width": 2.6,
+            "path": "M519 195V234.6"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1990-label",
+            "x": 508,
+            "y": 174,
+            "width": 33
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f3da3",
+            "path": "M435.5 197L492.3 268.0L503.5 282V335H400V197Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f4f1",
+            "path": "M405.9 160L492.3 268.0L503.5 254L428.3 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cfccc7",
+            "path": "M458 216H466.5L468 219L464 222.3L461 222.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f3da3",
+            "path": "M601.1 160L503.5 282L492.3 268.0L503.5 254L578.7 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f3da3",
+            "path": "M554 219L563.5 224V196Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9bcc8",
+            "width": 0.9,
+            "path": "M428.3 160L503.5 254"
+          },
+          {
+            "type": "line",
+            "color": "#142c80",
+            "width": 0.9,
+            "path": "M405.9 160L492.3 268.0"
+          },
+          {
+            "type": "line",
+            "color": "#132a7c",
+            "width": 1,
+            "path": "M578.7 160L492.3 268.0L503.5 282L601.1 160"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f3da3",
+            "path": "M430 105H500.5V275H430Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f5f4f1",
+            "path": "M500.5 105H580V275H500.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f3da3",
+            "path": "M442 105H500.5V275H442Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f5f4f1",
+            "path": "M500.5 105H566V275H500.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#24418f",
+            "path": "M400 60H515V235H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eeedea",
+            "path": "M515 60H600V235H515Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#6480b8",
+            "path": "M424.5 105H515V176.9L500.5 197Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eeedea",
+            "path": "M515 105H578.5L515 180.9Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#6480b8",
+            "path": "M400 147C430 150 470 141 515 143V235H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#7484ad",
+            "width": 2.6,
+            "path": "M515 145V176.9"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1990-label",
+            "x": 504,
+            "y": 128,
+            "width": 30
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f3da3",
+            "path": "M440.5 147L489.7 208.5L500.5 222V275H400V147Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f4f1",
+            "path": "M406.9 105L489.7 208.5L500.5 195L428.5 105Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f3da3",
+            "path": "M594.1 105L500.5 222L489.7 208.5L500.5 195L572.5 105Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9bcc8",
+            "width": 0.9,
+            "path": "M428.5 105L500.5 195"
+          },
+          {
+            "type": "line",
+            "color": "#142c80",
+            "width": 0.9,
+            "path": "M406.9 105L489.7 208.5"
+          },
+          {
+            "type": "line",
+            "color": "#132a7c",
+            "width": 1,
+            "path": "M572.5 105L489.7 208.5L500.5 222L594.1 105"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#24418f",
+  "pieces": [
+    {
+      "piece": "sponsors/nissan-1991",
+      "x": 495,
+      "y": 315,
+      "width": 366
+    },
+    {
+      "piece": "crests/grasshopper-1991",
+      "x": 604,
+      "y": 193,
+      "width": 83
+    },
+    {
+      "piece": "makers/adidas-trefoil-word",
+      "x": 392,
+      "y": 222,
+      "width": 37,
+      "color": "#f5f4f1"
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/g/grasshoppers/old-grasshoppers-football-shirt-s44319.html"],
+  "differences": [],
+  "notes": [
+    "The stripes start at the seam of the sleeve, not at the collar. The real ones run on the fold at the top of the sleeve, so from the front only two are seen in some photos. The three are drawn whole.",
+    "The number and the sponsor of the back are left out, and also the way they show through the white half in one photo.",
+    "Two of the photos are of shirts with long sleeves and ribbed ends. It is drawn with short sleeves, as the main one.",
+    "The sponsor goes from 58% to 70% of the width of the chest in the photos, with the size of the shirt. It is drawn at 65%."
+  ]
+}
