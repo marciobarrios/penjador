@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g28-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "54f059f2523982ab",
+    "photo": "0ae618182cf68e8c",
+    "shirt": "AFC Ajax 1988-89 home",
+    "found": [
+      "Maker logo (photo and 3d): the real Kappa figures show each arm resting on the raised knee, outlined by red cut lines inside the white shapes (main photo, photo 2 and 5); the generated logo is a plain solid silhouette with only one opening per figure, the arms and hands are missing."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g26-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "afde9a32a0ab2ee9",
+    "photo": "0ae618182cf68e8c",
+    "shirt": "AFC Ajax 1988-89 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second94-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "afde9a32a0ab2ee9",
+    "photo": "0ae618182cf68e8c",
+    "shirt": "AFC Ajax 1988-89 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
