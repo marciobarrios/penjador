@@ -139,8 +139,8 @@
     },
     {
       "piece": "makers/registered-mark",
-      "x": 393.5,
-      "y": 221,
+      "x": 385,
+      "y": 223,
       "width": 7,
       "color": "#8f9fe0"
     },
@@ -166,7 +166,8 @@
     "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
     "The stripes of the sleeves and the inside of the neck are seen better in the second source.",
     "The label inside the neck comes from the second source: the small print and the size are only hinted at.",
-    "The collars of both templates end in a point below the straight seam of the panel at the neck. Their colour stops at the seam, as in the photo, and a picture for each template (patterns/porto-1994-neck-panel) evens out the light and shadow of that point on the white panel. White cannot be made lighter than the shadow of the template, so the 3D one keeps a soft shade under the seam, without the shape of a V."
+    "The collars of both templates end in a point below the straight seam of the panel at the neck. Their colour stops at the seam, as in the photo, and a picture for each template (patterns/porto-1994-neck-panel) evens out the light and shadow of that point on the white panel. White cannot be made lighter than the shadow of the template, so the 3D one keeps a soft shade under the seam, without the shape of a V.",
+    "The small logo is placed by its height in the panel of the neck, 44% of the way down as measured on the photo. The chest of both templates is shorter than the real one, so the crest starts nearer to the neck and the logo is less clearly above it."
   ],
   "neck": {
     "photo": [
@@ -309,14 +310,14 @@
         ]
       },
       {
-        "on": ["body"],
+        "on": ["collar", "body"],
         "layers": [],
         "pieces": [
           {
-            "piece": "makers/adidas-three-bars",
+            "piece": "makers/adidas-1994-porto-neck-bars",
             "x": 500,
-            "y": 282,
-            "width": 31,
+            "y": 260.5,
+            "width": 34,
             "color": "#4a6f9c"
           }
         ]
@@ -467,14 +468,14 @@
         ]
       },
       {
-        "on": ["body"],
+        "on": ["collar", "body"],
         "layers": [],
         "pieces": [
           {
-            "piece": "makers/adidas-three-bars",
-            "x": 501,
-            "y": 246,
-            "width": 30,
+            "piece": "makers/adidas-1994-porto-neck-bars",
+            "x": 500.5,
+            "y": 228.5,
+            "width": 33,
             "color": "#4a6f9c"
           }
         ]
