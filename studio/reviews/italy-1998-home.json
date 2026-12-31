@@ -1,0 +1,68 @@
+[
+  {
+    "reviewer": "g37-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0f40c95b8d2b8f78",
+    "photo": "5a6bd1e1954e05d9",
+    "shirt": "Italy 1998 home",
+    "found": [
+      "Bottom of the V neck (both pictures): the real shirt has a short overlapping placket tab that goes below the point of the V and ends square, with a stitched rectangle (photos 2 and 5); 3d has a plain V with crossing seam lines and no tab, and photo has only a tab that tapers to a point, without the square stitched end."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first119-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "69526848ee028f19",
+    "photo": "5a6bd1e1954e05d9",
+    "shirt": "Italy 1998 home",
+    "found": [
+      "crest: the disc above the shield is a light azure (paler than the shirt) in the photos; photo and 3d draw it a dark royal blue (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second120-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "69526848ee028f19",
+    "photo": "5a6bd1e1954e05d9",
+    "shirt": "Italy 1998 home",
+    "found": [
+      "crest circle: real (main photo, photo 2) is a bright light/azure blue clearly lighter than the shirt (mid steel blue in photo 4); in photo and 3d it is a dark royal blue, almost the colour of the cloth"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second122-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fb603c5ec3f30943",
+    "photo": "5a6bd1e1954e05d9",
+    "shirt": "Italy 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first127-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fb603c5ec3f30943",
+    "photo": "5a6bd1e1954e05d9",
+    "shirt": "Italy 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
