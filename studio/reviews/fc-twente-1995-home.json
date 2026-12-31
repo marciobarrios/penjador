@@ -1,0 +1,84 @@
+[
+  {
+    "reviewer": "next247-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "56cebb0e52c3c277",
+    "photo": "8ab58cbb2fbac78a",
+    "shirt": "FC Twente 1995-96 home",
+    "found": [
+      "Diamond band (both): the diamonds are too tall and narrow. On the flat photo (.2.jpg) one repeat is about 3 times wider than tall (about 0.116 x 0.038 of the chest width, 0.23 x 0.08 of the SNS width); ours is about 2.2 times (about 0.104 x 0.047 of the chest, 0.20 x 0.092 of SNS). Make them flatter and a little wider."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next249-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7c8a3449c7d9461a",
+    "photo": "8ab58cbb2fbac78a",
+    "shirt": "FC Twente 1995-96 home",
+    "found": [
+      "Diamond band (photo and 3d): below the armpit the real band on the shirt laid flat (reference photo 2) is about 0.24-0.25 of the chest wide (about 0.5 of the sponsor width); the generated one is about 0.20 (about 0.4 of the sponsor width), so fewer columns of diamonds show (about 1.8 against 2.3).",
+      "Diamonds (photo and 3d): on the flat shirt each diamond is about 2.8 times as wide as high (height 0.13 of the sponsor height); generated they are about 2.45 times (height 0.16 of the sponsor height), taller as on the hanger photo, so there are visibly fewer rows."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next252-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4fb8b9aafa2843ad",
+    "photo": "8ab58cbb2fbac78a",
+    "shirt": "FC Twente 1995-96 home",
+    "found": [
+      "Crest position (photo and 3d): the crest sits too far out towards the side. Real (photos 1 and 2) its centre is about 0.42-0.46 of the SNS bank width to the right of the centre of the word, and its right edge passes the end of the word by only about 0.06 of that width; generated the centre is 0.54 across and the right edge passes by about 0.16. Move it about 0.11 of the sponsor width (0.05 of the chest) towards the middle.",
+      "Crest lettering (photo and 3d): reads 'FC T WENTE', with a clear gap between T and W; the real crest has 'FC TWENTE' with the T and W tight."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next254-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "207572d39004cb60",
+    "photo": "8ab58cbb2fbac78a",
+    "shirt": "FC Twente 1995-96 home",
+    "found": [
+      "Diamond print on the viewer's left sleeve (photo and 3d): on the real shirt the diamonds stop about one diamond column past the armpit line, and the outer and lower part of the sleeve is plain red under the three stripes (clear in the flat photo 2, and in photos 1 and 3). Ours cover almost the whole sleeve, to just short of the cuff, with clipped and shifted slivers along the sleeve seam. End the print near the sleeve seam and leave the rest of the sleeve red."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next256-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "939eed089b99056d",
+    "photo": "8ab58cbb2fbac78a",
+    "shirt": "FC Twente 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next257-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "939eed089b99056d",
+    "photo": "8ab58cbb2fbac78a",
+    "shirt": "FC Twente 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
