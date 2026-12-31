@@ -35,6 +35,36 @@
       "piece": "patterns/umbro-1987-chequer",
       "color": "#7d8492",
       "opacity": 0.04
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#d0d3d7",
+          "bars": [
+            [750, 0.9],
+            [754.5, 0.9]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#d0d3d7",
+          "bars": [
+            [757, 0.9],
+            [762.5, 0.9]
+          ]
+        }
+      ]
     }
   ],
   "sleeves": [

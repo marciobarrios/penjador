@@ -20,10 +20,6 @@
         {
           "type": "fill",
           "color": "#fdfdfd"
-        },
-        {
-          "type": "pattern",
-          "piece": "patterns/besiktas-2002-satin"
         }
       ]
     },
@@ -41,10 +37,6 @@
     {
       "type": "fill",
       "color": "#fdfdfd"
-    },
-    {
-      "type": "pattern",
-      "piece": "patterns/besiktas-2002-satin"
     },
     {
       "type": "cuff-lines",
@@ -92,7 +84,7 @@
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
     "In the photo the ovals of Aria go over the fold of the sleeves, which hides half of each: the letters behind are the rest of the word.",
-    "The middle and the sleeves are of satin and the side panels are matte. The sheen of the satin is drawn, and does not follow the folds of each picture.",
+    "The middle and the sleeves are of plain glossy satin and the side panels are matte: the panels are drawn a little darker. In the photo the shine only follows the creases, with no pattern of its own, and the light of the templates is that of matte cloth, so it is not drawn.",
     "The small print at the bottom of the label inside the neck cannot be read in the photo, so it is drawn as strokes."
   ],
   "sleevePieces": [
