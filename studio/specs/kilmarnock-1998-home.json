@@ -26,12 +26,20 @@
           "direction": "vertical",
           "color": "#27429a",
           "bars": [
-            [461, 64],
-            [333, 64],
-            [589, 64],
-            [140, 129],
-            [717, 90]
+            [454, 78],
+            [298, 78],
+            [610, 78]
           ]
+        },
+        {
+          "type": "shape",
+          "color": "#27429a",
+          "path": "M220 200L220 330L238 800H100V200Z"
+        },
+        {
+          "type": "shape",
+          "color": "#27429a",
+          "path": "M766 200L766 330L748 800H900V200Z"
         }
       ]
     },
@@ -44,12 +52,20 @@
           "direction": "vertical",
           "color": "#27429a",
           "bars": [
-            [455, 64],
-            [327, 64],
-            [583, 64],
-            [140, 123],
-            [711, 90]
+            [448, 78],
+            [292, 78],
+            [604, 78]
           ]
+        },
+        {
+          "type": "shape",
+          "color": "#27429a",
+          "path": "M214 200L214 330L232 800H100V200Z"
+        },
+        {
+          "type": "shape",
+          "color": "#27429a",
+          "path": "M760 200L760 330L742 800H900V200Z"
         }
       ]
     },
@@ -76,7 +92,7 @@
         {
           "type": "shape",
           "color": "#27429a",
-          "path": "M337.4 155.3L-282.6 271.1L-271.2 334.1L348.8 218.2Z"
+          "path": "M339.9 167L-280.1 282.8L-266.2 357.5L353.8 241.7Z"
         }
       ]
     },
@@ -93,7 +109,7 @@
         {
           "type": "shape",
           "color": "#27429a",
-          "path": "M337.4 155.3L-282.6 271.1L-271.2 334.1L348.8 218.2Z"
+          "path": "M339.9 167L-280.1 282.8L-266.2 357.5L353.8 241.7Z"
         }
       ]
     },
@@ -253,13 +269,13 @@
           {
             "type": "line",
             "color": "#ecece8",
-            "width": 9.6,
+            "width": 14,
             "path": "M380.3 65.6L412.9 264.7"
           },
           {
             "type": "line",
             "color": "#ecece8",
-            "width": 9.6,
+            "width": 14,
             "path": "M621.7 70.1L609.5 266.5"
           }
         ]
@@ -275,7 +291,7 @@
           {
             "type": "shape",
             "color": "#27429a",
-            "path": "M467.2 190H529.8V335H467.2Z"
+            "path": "M460 190H537V335H460Z"
           }
         ]
       },
@@ -323,13 +339,13 @@
           {
             "type": "line",
             "color": "#ecece8",
-            "width": 9.6,
+            "width": 14,
             "path": "M381.1 22.3L425.5 206.8"
           },
           {
             "type": "line",
             "color": "#ecece8",
-            "width": 9.6,
+            "width": 14,
             "path": "M605.3 20.0L574.7 201.7"
           }
         ]
@@ -345,7 +361,7 @@
           {
             "type": "shape",
             "color": "#27429a",
-            "path": "M470 190H532V335H470Z"
+            "path": "M463 190H540V335H463Z"
           }
         ]
       },
@@ -391,28 +407,28 @@
   "pieces": [
     {
       "piece": "makers/puma-1998-kilmarnock",
-      "x": 364,
-      "y": 280,
-      "width": 55,
+      "x": 336,
+      "y": 284,
+      "width": 67,
       "color": "#e3cb2e"
     },
     {
       "piece": "crests/kilmarnock-1998",
-      "x": 618,
-      "y": 272,
-      "width": 63
+      "x": 647,
+      "y": 283,
+      "width": 77
     },
     {
       "piece": "sponsors/sports-division-1998-kilmarnock",
       "x": 490,
-      "y": 394,
-      "width": 195
+      "y": 402,
+      "width": 232
     }
   ],
   "sources": ["https://www.oldfootballshirts.com/en/teams/k/kilmarnock/old-kilmarnock-football-shirt-s15445.html"],
   "differences": [],
   "notes": [
-    "The photos show the shirt on mannequins, so sizes come from the width of the stripes: the sponsor is three stripes wide and the crest is one.",
+    "The photos show the shirt on mannequins, so sizes come from the width of the stripes: seven of them, blue in the middle and white at both armholes, fill the front from shoulder to shoulder, with a strip of blue at each side below the arms. The sponsor is three stripes wide and the crest is one.",
     "The sleeves hang in every photo: their stripes were read from the first two photos and laid along the open sleeve.",
     "No photo shows the inside of the neck or its label, so the inside is plain and has no label.",
     "The diamonds of the shiny weave are drawn faintly; the photos show them only up close."
