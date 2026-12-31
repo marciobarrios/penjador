@@ -1,0 +1,68 @@
+[
+  {
+    "reviewer": "next276-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5bfc861b7587f7bb",
+    "photo": "93cb48d6af3285b6",
+    "shirt": "Sporting de Gijón 1991-92 home",
+    "found": [
+      "Cloth watermark (photo and 3d): the real woven marks are flat, wide lozenges with stepped ends like the Lotto double-diamond, about 1.7 times as wide as tall (about 0.06 x 0.035 of chest width, see the white and red stripes below the sponsor); ours are plain, nearly square hollow diamonds (about 0.048 x 0.042). Minor: faint print, visible only enlarged."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next278-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dce3f4978bd15049",
+    "photo": "93cb48d6af3285b6",
+    "shirt": "Sporting de Gijón 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next280-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dce3f4978bd15049",
+    "photo": "93cb48d6af3285b6",
+    "shirt": "Sporting de Gijón 1991-92 home",
+    "found": [
+      "Sleeve stripes: the real red and white stripes of the sleeves are about 0.10-0.11 of the chest wide, ours are about 0.07-0.09 (clearly narrower than the body stripes, which match) (both)",
+      "Cloth print: the real woven Lotto diamonds on the white stripes are white tone-on-tone, ours are visibly pink/red marks on white (both)",
+      "Back of collar: the real neck shows from top to bottom a red edge, a white band and the red neckband; the red top edge is missing in ours, the collar ends in white at the top (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next282-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "251f13929c2a1a22",
+    "photo": "93cb48d6af3285b6",
+    "shirt": "Sporting de Gijón 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next284-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "251f13929c2a1a22",
+    "photo": "93cb48d6af3285b6",
+    "shirt": "Sporting de Gijón 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

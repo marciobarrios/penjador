@@ -1,0 +1,67 @@
+[
+  {
+    "reviewer": "next274-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f5826eab8f16d8c7",
+    "photo": "fac67502db6cea53",
+    "shirt": "Peñarol 1991-92 home",
+    "found": [
+      "Shoulder tapes: on the real shirt each Nanque logo sits whole inside the yellow tape; ours are cut off by the outer edge of the shoulder, so most show only the lower two pieces and two small tips and read as hearts or cubes (photo: nearly all, both sides; 3d: the upper ones near the shoulders).",
+      "Side black stripes: the real shirt has a clear black strip down both sides (about .04 of the chest at the armpit, .10-.13 near the hem); in the photo picture it is a hair-line at chest level (.01) and stays under .05 at the hem (photo mainly, 3d thinner than real too)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next278-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1b36257901bde991",
+    "photo": "fac67502db6cea53",
+    "shirt": "Peñarol 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next280-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1b36257901bde991",
+    "photo": "fac67502db6cea53",
+    "shirt": "Peñarol 1991-92 home",
+    "found": [
+      "Shoulder and sleeve tape emblem: the real one is the Nanque mark of the chest, a flattened lens with pointed ends, much wider across the tape than tall, nearly filling its width; ours is a roughly square/tall hexagon cut in pieces like a cube, and narrower in the tape (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next282-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e1acd0f5924c8521",
+    "photo": "fac67502db6cea53",
+    "shirt": "Peñarol 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next284-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e1acd0f5924c8521",
+    "photo": "fac67502db6cea53",
+    "shirt": "Peñarol 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
