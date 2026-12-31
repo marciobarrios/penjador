@@ -1,0 +1,322 @@
+{
+  "id": "luton-town-1989-home",
+  "team": "Luton Town",
+  "season": "1989-90",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Umbro",
+    "sponsor": "Bedford",
+    "colors": ["white", "navy", "orange"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5f5f6"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1989-luton-zigzag"
+    },
+    {
+      "type": "line",
+      "color": "#cfced4",
+      "width": 0.9,
+      "path": "M190 757H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5f5f6"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1989-luton-zigzag"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f5f5f6",
+          "path": "M9.1 77.1L59.2 352.9L102.5 345.0L52.4 69.2Z"
+        },
+        {
+          "type": "shape",
+          "color": "#141a33",
+          "path": "M9.1 77.1L23.0 153.9L66.4 146.1L52.4 69.2Z"
+        },
+        {
+          "type": "shape",
+          "color": "#e4572a",
+          "path": "M28.0 181.5L34.5 217.0L77.8 209.1L71.4 173.6Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f5f5f6",
+          "path": "M966.0 77.1L915.8 352.9L872.5 345.0L922.6 69.2Z"
+        },
+        {
+          "type": "shape",
+          "color": "#141a33",
+          "path": "M966.0 77.1L952.0 153.9L908.6 146.1L922.6 69.2Z"
+        },
+        {
+          "type": "shape",
+          "color": "#e4572a",
+          "path": "M947.0 181.5L940.5 217.0L897.2 209.1L903.6 173.6Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f5f5f6",
+          "path": "M9.1 77.1L59.2 352.9L102.5 345.0L52.4 69.2Z"
+        },
+        {
+          "type": "shape",
+          "color": "#141a33",
+          "path": "M9.1 77.1L23.0 153.9L66.4 146.1L52.4 69.2Z"
+        },
+        {
+          "type": "shape",
+          "color": "#e4572a",
+          "path": "M28.0 181.5L34.5 217.0L77.8 209.1L71.4 173.6Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f5f5f6",
+          "path": "M966.0 77.1L915.8 352.9L872.5 345.0L922.6 69.2Z"
+        },
+        {
+          "type": "shape",
+          "color": "#141a33",
+          "path": "M966.0 77.1L952.0 153.9L908.6 146.1L922.6 69.2Z"
+        },
+        {
+          "type": "shape",
+          "color": "#e4572a",
+          "path": "M947.0 181.5L940.5 217.0L897.2 209.1L903.6 173.6Z"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfced4",
+      "at": [31],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f4f1e6",
+    "trims": [
+      {
+        "from": 0.88,
+        "to": 1,
+        "color": "#e4572a"
+      },
+      {
+        "from": 0.76,
+        "to": 0.83,
+        "color": "#e4572a"
+      }
+    ],
+    "stand": {
+      "color": "#f1eee2"
+    },
+    "placket": "#f5f5f6",
+    "buttoned": true
+  },
+  "inside": "#e4e4ea",
+  "pieces": [
+    {
+      "piece": "crests/luton-town-1989",
+      "x": 632,
+      "y": 241,
+      "width": 98
+    },
+    {
+      "piece": "makers/umbro-1989-luton",
+      "x": 333,
+      "y": 230,
+      "width": 69,
+      "color": "#141a33"
+    },
+    {
+      "piece": "sponsors/bedford-1989-luton",
+      "x": 486,
+      "y": 350,
+      "width": 314
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/l/luton-town/old-luton-town-football-shirt-s10149.html"],
+  "differences": [],
+  "notes": [
+    "Main photo: the front from above, with the sleeves folded over the sides and the hem out of the picture. The hem and the whole width come from the small photo of a shirt laid flat (.3).",
+    "The end of the sleeve has a navy and an orange block. Their place and the orange one come from photo .3: in the main one and in .2 only the navy block can be seen.",
+    "The crest is the one of raised patches of the main photo and the close-up; the shirt of photo .3 has an embroidered one, smaller, with the words round it.",
+    "The shirt of the main photo has lost its neck label, so none is drawn. In the template the neck opens wider than in the photo, so more of the navy flap under the buttons shows, as in photo .2.",
+    "The tone of the woven zigzags is a little stronger than in the brightest parts of the photo, or they would be lost."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f5f6",
+            "path": "M448.6 210.0L461.4 210.0L482.9 312.1L464.3 312.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141a33",
+            "path": "M454.3 214.3L461.4 208.6L467.1 212.9L509.3 254.3L493.6 272.9L485.7 307.1L482.9 310.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f3f3",
+            "path": "M567.1 212.9L547.1 230.0L509.3 254.3L505.1 260.2L501.3 266.1L497.9 271.9L494.9 277.6L492.3 283.2L490.2 288.7L488.4 294.2L487.1 299.5L486.2 304.8L485.7 310.0L485.7 312.1L534.3 312.1L571.4 224.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c5cc",
+            "width": 1,
+            "path": "M547.1 230.0L509.3 254.3L505.1 260.2L501.3 266.1L497.9 271.9L494.9 277.6L492.3 283.2L490.2 288.7L488.4 294.2L487.1 299.5L486.2 304.8L485.7 310.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3d0d6",
+            "width": 0.9,
+            "path": "M561.4 225.7L534.3 310.0L484.3 310.0"
+          },
+          {
+            "type": "line",
+            "color": "#dcd9de",
+            "width": 0.8,
+            "path": "M534.3 305.0L485.7 305.0"
+          },
+          {
+            "type": "shape",
+            "color": "#c3bfc6",
+            "path": "M515.4 273.6A4.4 4.4 0 1 0 524.3 273.6A4.4 4.4 0 1 0 515.4 273.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f5ee",
+            "path": "M515.3 272.9A4.0 4.0 0 1 0 523.3 272.9A4.0 4.0 0 1 0 515.3 272.9Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9c2b0",
+            "path": "M405.0 225.7A4.9 4.9 0 1 0 414.7 225.7A4.9 4.9 0 1 0 405.0 225.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbf9f1",
+            "path": "M404.9 225.0A4.4 4.4 0 1 0 413.7 225.0A4.4 4.4 0 1 0 404.9 225.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c9c2b0",
+            "path": "M607.1 225.0A4.9 4.9 0 1 0 616.9 225.0A4.9 4.9 0 1 0 607.1 225.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbf9f1",
+            "path": "M607.0 224.3A4.4 4.4 0 1 0 615.9 224.3A4.4 4.4 0 1 0 607.0 224.3Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f5f6",
+            "path": "M437.1 148.6L450.0 148.6L480.0 239.3L461.4 239.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141a33",
+            "path": "M442.9 152.9L450.0 147.1L455.7 151.4L502.9 191.4L487.1 210.0L482.9 234.3L480.0 237.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f3f3",
+            "path": "M547.9 146.4L527.9 163.6L502.9 191.4L499.3 195.5L496.1 199.7L493.3 203.9L490.7 208.3L488.6 212.9L486.7 217.5L485.3 222.2L484.1 227.1L483.3 232.1L482.9 237.1L482.9 239.3L527.1 237.9L552.1 157.9Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c5cc",
+            "width": 1,
+            "path": "M527.9 163.6L502.9 191.4L499.3 195.5L496.1 199.7L493.3 203.9L490.7 208.3L488.6 212.9L486.7 217.5L485.3 222.2L484.1 227.1L483.3 232.1L482.9 237.1"
+          },
+          {
+            "type": "line",
+            "color": "#d3d0d6",
+            "width": 0.9,
+            "path": "M542.1 159.3L527.1 235.7L481.4 237.1"
+          },
+          {
+            "type": "line",
+            "color": "#dcd9de",
+            "width": 0.8,
+            "path": "M527.1 230.7L482.9 232.1"
+          },
+          {
+            "type": "shape",
+            "color": "#c3bfc6",
+            "path": "M508.3 207.9A4.4 4.4 0 1 0 517.1 207.9A4.4 4.4 0 1 0 508.3 207.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f5ee",
+            "path": "M508.1 207.1A4.0 4.0 0 1 0 516.1 207.1A4.0 4.0 0 1 0 508.1 207.1Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9c2b0",
+            "path": "M416.4 168.6A4.9 4.9 0 1 0 426.1 168.6A4.9 4.9 0 1 0 416.4 168.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbf9f1",
+            "path": "M416.3 167.9A4.4 4.4 0 1 0 425.1 167.9A4.4 4.4 0 1 0 416.3 167.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c9c2b0",
+            "path": "M577.9 165.0A4.9 4.9 0 1 0 587.6 165.0A4.9 4.9 0 1 0 577.9 165.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbf9f1",
+            "path": "M577.7 164.3A4.4 4.4 0 1 0 586.6 164.3A4.4 4.4 0 1 0 577.7 164.3Z"
+          }
+        ]
+      }
+    ]
+  }
+}

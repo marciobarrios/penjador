@@ -1,0 +1,133 @@
+{
+  "id": "brescia-1992-home",
+  "team": "Brescia Calcio",
+  "season": "1992-94",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Uhlsport",
+    "sponsor": "CAB",
+    "colors": ["blue", "white"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#0d47b2"
+    },
+    {
+      "type": "shape",
+      "color": "#eff0f1",
+      "path": "M493 405L183.3 0H120.6L493 487L865.4 0H802.7Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/uhlsport-1992-brescia"
+    },
+    {
+      "type": "line",
+      "color": "#0a3587",
+      "width": 0.9,
+      "path": "M190 755H790M190 758.5H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#0d47b2"
+    },
+    {
+      "type": "shape",
+      "color": "#eff0f1",
+      "path": "M493 405L183.3 0H120.6L493 487L865.4 0H802.7Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/uhlsport-1992-brescia"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#0a3587",
+      "at": [14, 17],
+      "width": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#0e43a6",
+    "stand": {
+      "color": "#0d3d99"
+    },
+    "placket": "#0e43a6"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/uhlsport-1992-brescia-label",
+            "x": 502,
+            "y": 174,
+            "width": 54
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0e43a6",
+            "path": "M428.6 158.6L455.7 158.6L497.1 215.7L501.4 239.3L428.6 239.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e43a6",
+            "path": "M545.7 155.7L571.4 155.7L571.4 239.3L505.7 239.3L510.0 220.0L534.3 187.1Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/uhlsport-1992-brescia-label",
+            "x": 495,
+            "y": 129,
+            "width": 52
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#b9cbe6",
+  "pieces": [
+    {
+      "piece": "crests/brescia-1992",
+      "x": 609,
+      "y": 179,
+      "width": 55
+    },
+    {
+      "piece": "makers/uhlsport-1992-brescia",
+      "x": 371,
+      "y": 182,
+      "width": 40
+    },
+    {
+      "piece": "sponsors/cab-1992-brescia",
+      "x": 487,
+      "y": 255.5,
+      "width": 191
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/b/brescia/old-brescia-football-shirt-s24392.html"],
+  "differences": [],
+  "notes": [
+    "Main photo: short sleeves, laid flat and seen in perspective; the sizes were measured after straightening it with the lozenges of its own fabric. The other photos of the page are long-sleeved shirts of the same design and close-ups.",
+    "The real shirt has a smaller neck, with the point of the V higher on the chest, and the white V ends at the top of a dropped shoulder. In the template its outer edge goes a little on to the sleeve.",
+    "The woven pattern (lozenges, ribs, the maker's ball and the crest) follows the photo; it is not drawn on the collar, where it hardly shows. In the photo the crests of the fabric are irregular, and here they are simplified.",
+    "The label inside the neck is the one of the main photo (uhlsport Classics); other shirts of the page have a plain uhlsport one. Its smallest print cannot be read."
+  ]
+}
