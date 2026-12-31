@@ -18,9 +18,26 @@
       "color": "#6fa8e2"
     },
     {
-      "type": "pattern",
-      "piece": "patterns/penalty-1995-gremio-print",
-      "opacity": 0.2
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/penalty-1995-gremio-rings-body-photo",
+          "opacity": 0.24
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/penalty-1995-gremio-rings-body-3d",
+          "opacity": 0.24
+        }
+      ]
     },
     {
       "type": "bars",
@@ -56,6 +73,30 @@
       "type": "shape",
       "color": "#1a181d",
       "path": "M297 305H668V395H297Z"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#b4b2b6",
+          "width": 0.8,
+          "path": "M200 739H249.5M265 739H328M343.5 739H406.5M422 739H485M500.5 739H563.5M579 739H642M657.5 739H720.5M736 739H782M200 746H249.5M265 746H328M343.5 746H406.5M422 746H485M500.5 746H563.5M579 746H642M657.5 746H720.5M736 746H782"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#b4b2b6",
+          "width": 0.8,
+          "path": "M200 747H249.5M265 747H328M343.5 747H406.5M422 747H485M500.5 747H563.5M579 747H642M657.5 747H720.5M736 747H782M200 754H249.5M265 754H328M343.5 754H406.5M422 754H485M500.5 754H563.5M579 754H642M657.5 754H720.5M736 754H782"
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -64,15 +105,45 @@
       "color": "#6fa8e2"
     },
     {
-      "type": "pattern",
-      "piece": "patterns/penalty-1995-gremio-print",
-      "opacity": 0.2
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/penalty-1995-gremio-rings-sleeves-photo",
+          "opacity": 0.24
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/penalty-1995-gremio-rings-sleeves-3d",
+          "opacity": 0.24
+        }
+      ]
     },
     {
       "type": "shoulder-lines",
       "color": "#1a181d",
       "at": [-8],
       "width": 72
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1a181d",
+      "at": [152.5],
+      "width": 63
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#b4b2b6",
+      "at": [14, 20],
+      "width": 0.8,
+      "opacity": 0.9
     },
     {
       "type": "shoulder-lines",
@@ -88,23 +159,9 @@
     },
     {
       "type": "shoulder-lines",
-      "color": "#1a181d",
-      "at": [152.5],
-      "width": 63
-    },
-    {
-      "type": "shoulder-lines",
       "color": "#f6f5f1",
       "at": [191.5],
       "width": 15.5
-    },
-    {
-      "type": "cuff-lines",
-      "color": "#8f8f98",
-      "at": [14],
-      "width": 1,
-      "opacity": 0.7,
-      "dash": [3, 1.2]
     },
     {
       "type": "only",
@@ -427,7 +484,7 @@
       "piece": "crests/gremio-1995",
       "x": 610,
       "y": 232,
-      "width": 85
+      "width": 88
     },
     {
       "piece": "sponsors/renner-1995-gremio",
@@ -450,6 +507,8 @@
     "Photos 3 and 4 are of the same design with another collar (straight lines) and other sleeves; the drawing follows the main photo.",
     "The scalloped edge of the collar is cut inside the straight edge of the template, so the leaves are about 1% of the chest narrower at the notches; a faint line of the light of the template stays where its edge was.",
     "The sleeve patches are straight rectangles on purpose. The S-shaped wave in the main photo and photo 3 is the fold of the sleeve, which runs along the white stripe under the patch and also breaks the letters RENNER; where the patch lies flat (left sleeve of photo 3, both sleeves of photo 2) its edges and bands are straight.",
-    "Size of the sleeve patches, against one black, white, blue and white of the body: 0.43 wide and 0.50 tall. The width is from the main photo and photo 3, the height from the sides that lie flat in photos 2 and 3."
+    "Size of the sleeve patches, against one black, white, blue and white of the body: 0.43 wide and 0.50 tall. The width is from the main photo and photo 3, the height from the sides that lie flat in photos 2 and 3.",
+    "The print of the light blue stripes was read on the back photo with its perspective taken out and the contrast raised, and checked on the front: GREMIO upright and upside down in turn, each word inside a nearly round ring (0.14 of the chest wide), and pairs of parallel waves that weave between the rows. It repeats every 0.17 of the chest across and 0.25 down, and on the sleeves the words read across the stripe. The same print also shows, very faintly, on the white and black stripes of the real shirt; it is left out there, because white on white cannot be drawn.",
+    "The crest is a little wider than tall (0.92 in both front photos, about 0.94 without the tilt of the camera), and its middle star is dull: it hardly shows in either photo."
   ]
 }

@@ -62,8 +62,24 @@
       "color": "#233f97"
     },
     {
-      "type": "pattern",
-      "piece": "patterns/diadora-1994-duisburg-sleeves"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/diadora-1994-duisburg-sleeves"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/diadora-1994-duisburg-sleeves-3d"
+        }
+      ]
     },
     {
       "type": "cuff-lines",
@@ -82,16 +98,28 @@
       "picture": "photo",
       "layers": [
         {
-          "type": "cuff-lines",
-          "color": "#f4f2ee",
-          "at": [8.5],
-          "width": 3.4
+          "type": "line",
+          "color": "#213d90",
+          "width": 24,
+          "path": "M23.6 94.8L27.1 114.5L28.9 124.4L32.8 133.8L35.9 143.4L38.9 153.0L41.7 162.7L44.2 172.4L46.5 182.2L48.5 191.9L50.3 201.8L52.1 211.6L53.4 221.5L54.8 231.5L55.9 241.4L57.3 251.3L58.5 261.3L59.1 271.3L59.1 281.5L59.0 291.7L60.2 301.6L62.4 311.4L64.8 321.1"
         },
         {
-          "type": "cuff-lines",
-          "color": "#16265f",
-          "at": [0.3999999999999999],
-          "width": 12.8
+          "type": "line",
+          "color": "#f4f2ee",
+          "width": 3.6,
+          "path": "M35.4 92.7L39.0 112.4L40.7 122.2L44.6 131.7L47.7 141.3L50.7 150.9L53.5 160.5L56.0 170.3L58.3 180.0L60.3 189.8L62.1 199.6L63.9 209.5L65.2 219.4L66.6 229.3L67.7 239.3L69.1 249.2L70.3 259.1L70.9 269.2L70.9 279.3L70.8 289.5L72.0 299.5L74.2 309.2L76.6 319.0"
+        },
+        {
+          "type": "line",
+          "color": "#213d90",
+          "width": 24,
+          "path": "M951.2 94.8L947.7 114.5L945.9 124.3L943.1 134.0L940.2 143.6L937.4 153.3L934.4 162.9L931.8 172.6L929.0 182.2L926.8 192.0L924.9 201.8L923.5 211.7L922.3 221.7L921.0 231.6L920.1 241.6L919.1 251.6L918.1 261.6L917.7 271.7L917.0 281.7L916.3 291.7L915.0 301.7L912.8 311.4L910.2 321.1"
+        },
+        {
+          "type": "line",
+          "color": "#f4f2ee",
+          "width": 3.6,
+          "path": "M939.4 92.7L935.9 112.3L934.1 122.2L931.3 131.8L928.4 141.5L925.5 151.1L922.6 160.7L920.0 170.4L917.2 180.1L914.9 189.8L913.1 199.7L911.7 209.6L910.5 219.5L909.2 229.5L908.3 239.5L907.3 249.4L906.3 259.4L905.9 269.5L905.2 279.6L904.5 289.6L903.2 299.5L901.0 309.3L898.4 319.0"
         }
       ]
     },
@@ -101,15 +129,15 @@
       "layers": [
         {
           "type": "cuff-lines",
-          "color": "#f4f2ee",
-          "at": [8.5],
-          "width": 3.4
+          "color": "#213d90",
+          "at": [0],
+          "width": 13
         },
         {
           "type": "cuff-lines",
-          "color": "#16265f",
-          "at": [0.3999999999999999],
-          "width": 12.8
+          "color": "#f4f2ee",
+          "at": [8.2],
+          "width": 3.6
         }
       ]
     }
@@ -118,14 +146,14 @@
     "color": "#274a9f",
     "trims": [
       {
-        "from": 0.79,
-        "to": 0.89,
+        "from": 0.868,
+        "to": 0.925,
         "color": "#f4f2ee"
       },
       {
-        "from": 0.89,
+        "from": 0.925,
         "to": 1.1,
-        "color": "#18285f"
+        "color": "#213d90"
       }
     ],
     "stand": {
@@ -171,7 +199,9 @@
     "The photos show long sleeves; they are drawn short. The band of triangles is where it is on the long ones, and the end (ribbed blue with a white line and a dark edge) is copied from the end of the long sleeve: no photo of the short ones was found.",
     "The real shirt is longer than the template: every hoop is about 10% narrower than in the photo so that all of them fit, and the crest is a little smaller (0.14 of the chest instead of 0.15) to stay inside its hoop.",
     "The small words of the ring of the crest are read from the bigger crest of the 1997-98 shirt (page 27848), which is the same; in the main photo they are blurred.",
-    "The page gives 1994 to 1997 for this shirt; the first season is used."
+    "The page gives 1994 to 1997 for this shirt; the first season is used.",
+    "The triangles of the sleeve band point the right way. On both photos the long sleeves hang down, so the flat side of the white triangles, which is the edge of the band towards the cuff, lies level and the points go up to the shoulder. The short sleeves of the template stick out, so the same flat side runs down along the cuff and the same points go towards the collar. Compare them with the cuff and not with the top of the picture; the triangles are nearly equilateral (base 0.084 of the chest, height 0.071), so they can be read either way.",
+    "The edge outside the white line of the collar and cuffs is the blue of the rest, as the back photo shows; it only looks darker in the main photo."
   ],
   "neck": {
     "photo": [
@@ -206,6 +236,11 @@
             "type": "shape",
             "color": "#233f97",
             "path": "M440 280.4H580V330H440Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d3585",
+            "path": "M540 190H572V224H540Z"
           }
         ]
       },
@@ -267,6 +302,18 @@
             "color": "#1d3585",
             "width": 5,
             "path": "M452 160L501 219L547 148"
+          },
+          {
+            "type": "line",
+            "color": "#1d3585",
+            "width": 4,
+            "path": "M445 161L494 227"
+          },
+          {
+            "type": "line",
+            "color": "#1d3585",
+            "width": 4,
+            "path": "M553 159L540 183"
           }
         ]
       },

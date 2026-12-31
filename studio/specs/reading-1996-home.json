@@ -20,12 +20,22 @@
     {
       "type": "only",
       "picture": "photo",
-      "layers": [{ "type": "pattern", "piece": "patterns/mizuno-1996-reading-hoops" }]
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mizuno-1996-reading-hoops"
+        }
+      ]
     },
     {
       "type": "only",
       "picture": "3d",
-      "layers": [{ "type": "pattern", "piece": "patterns/mizuno-1996-reading-hoops-3d" }]
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mizuno-1996-reading-hoops-3d"
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -36,12 +46,22 @@
     {
       "type": "only",
       "picture": "photo",
-      "layers": [{ "type": "pattern", "piece": "patterns/mizuno-1996-reading-sleeve-hoops" }]
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mizuno-1996-reading-sleeve-hoops"
+        }
+      ]
     },
     {
       "type": "only",
       "picture": "3d",
-      "layers": [{ "type": "pattern", "piece": "patterns/mizuno-1996-reading-sleeve-hoops-3d" }]
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mizuno-1996-reading-sleeve-hoops-3d"
+        }
+      ]
     },
     {
       "type": "cuff-lines",
@@ -60,18 +80,18 @@
     "trims": [
       {
         "color": "#c5281f",
-        "from": 0.36,
-        "to": 0.42
+        "from": 0.3,
+        "to": 0.375
       },
       {
         "color": "#0c2092",
-        "from": 0.42,
-        "to": 0.74
+        "from": 0.375,
+        "to": 0.675
       },
       {
         "color": "#c5281f",
-        "from": 0.74,
-        "to": 0.8
+        "from": 0.675,
+        "to": 0.75
       }
     ]
   },
@@ -133,22 +153,49 @@
           {
             "type": "shape",
             "color": "#0c2092",
-            "path": "M417.0 220.1L505.0 265.0L505.0 280.0L417.0 235.1Z"
+            "path": "M417.0 220.1L505.0 265.0L505.0 277.8L417.0 232.9Z"
           },
           {
             "type": "shape",
             "color": "#c5281f",
-            "path": "M417.0 234.6L505.0 279.5L505.0 283.5L417.0 238.6Z"
+            "path": "M417.0 232.4L505.0 277.3L505.0 281.8L417.0 236.9Z"
           },
           {
             "type": "shape",
             "color": "#0c2092",
-            "path": "M593.0 220.1L473.0 281.3L478.7 293.4L593.0 235.1Z"
+            "path": "M593.0 220.1L476.1 279.7L484.0 288.5L593.0 232.9Z"
           },
           {
             "type": "shape",
             "color": "#c5281f",
-            "path": "M593.0 234.6L478.5 293.0L480.0 296.2L593.0 238.6Z"
+            "path": "M593.0 232.4L483.7 288.2L486.5 291.3L593.0 236.9Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f5ee",
+            "path": "M411.8 158.3L410.6 145.7L410.9 133.7L412.7 118.7L416.6 97.7L428.6 94.7L428.6 144.2L420.5 152.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f5ee",
+            "path": "M592.4 158.3L593.6 145.7L593.9 133.7L592.4 118.7L589.4 106.7L582.5 93.2L572.6 93.2L572.6 144.2L585.5 153.2Z"
+          },
+          {
+            "type": "line",
+            "color": "#c5281f",
+            "width": 4.6,
+            "path": "M411.8 158.3L410.6 145.7L410.9 133.7L412.7 118.7L416.6 97.7"
+          },
+          {
+            "type": "line",
+            "color": "#c5281f",
+            "width": 4.6,
+            "path": "M592.4 158.3L593.6 145.7L593.9 133.7L592.4 118.7L589.4 106.7"
           }
         ]
       }
@@ -210,22 +257,22 @@
           {
             "type": "shape",
             "color": "#0c2092",
-            "path": "M421.0 167.2L499.0 199.8L499.0 212.1L421.0 179.5Z"
+            "path": "M421.0 167.2L499.0 199.8L499.0 211.4L421.0 178.8Z"
           },
           {
             "type": "shape",
             "color": "#c5281f",
-            "path": "M421.0 179.1L499.0 211.7L499.0 214.9L421.0 182.3Z"
+            "path": "M421.0 178.3L499.0 210.9L499.0 214.8L421.0 182.2Z"
           },
           {
             "type": "shape",
             "color": "#0c2092",
-            "path": "M577.0 167.2L467.0 213.2L472.7 223.1L577.0 179.5Z"
+            "path": "M577.0 167.2L470.2 211.9L478.8 219.8L577.0 178.8Z"
           },
           {
             "type": "shape",
             "color": "#c5281f",
-            "path": "M577.0 179.1L472.5 222.7L474.0 225.4L577.0 182.3Z"
+            "path": "M577.0 178.3L478.5 219.5L481.4 222.2L577.0 182.2Z"
           }
         ]
       },
@@ -236,6 +283,22 @@
             "type": "shape",
             "color": "#f8f5ee",
             "path": "M417.500 50H430V84H417.500ZM558 50H569.500V84H558Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0c2092",
+            "path": "M609 92.5H612.4V99H609Z"
+          },
+          {
+            "type": "line",
+            "color": "#f6f7f9",
+            "width": 0.9,
+            "path": "M612.9 91V99"
           }
         ]
       }
@@ -275,6 +338,7 @@
     "The photo shows long sleeves. The hoops of the short sleeves follow the upper part of those, and their plain white end is a guess: no photo of the short sleeves was found. The first one bends and ends at the armhole just above the hoop with the crest, as in the main photo, so the sleeve is white beside that hoop.",
     "The letters of the sponsor come from the 1994-96 shirt (page 3722), which has the same print, because a fold breaks them in the main photo.",
     "The dashed blue edge of the back hem, seen below the front in the photo, is not drawn: the template has no back hem.",
-    "The white lines are parallel and at right angles to the hoops, as on the real cloth. The fan in the photos is how the shirt hangs: the hoops fall towards the sides by the same angle that the lines lean (both about 9 degrees at the left of the third hoop), and where a hoop goes level again, at the right edge, its lines are vertical. The hoops of the templates are straight, so their lines are too."
+    "The white lines are parallel and at right angles to the hoops, as on the real cloth. The fan in the photos is how the shirt hangs: the hoops fall towards the sides by the same angle that the lines lean (both about 9 degrees at the left of the third hoop), and where a hoop goes level again, at the right edge, its lines are vertical. The hoops of the templates are straight, so their lines are too.",
+    "The tape of the collar leaves has a white margin outside it, as in both photos (about a quarter of the leaf). Over the white cloth it is hard to tell from the shirt: look at it beside the blue hoop of the shoulders."
   ]
 }
