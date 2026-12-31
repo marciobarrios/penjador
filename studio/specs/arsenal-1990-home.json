@@ -125,26 +125,24 @@
           "color": "#f8f8f9"
         },
         {
-          "type": "pattern",
-          "piece": "patterns/adidas-1990-arsenal-shades",
-          "color": "#dcdee6",
-          "opacity": 0.34,
-          "moved": {
-            "from": [490, 232],
-            "to": [148, 206],
-            "rotate": 79
-          }
+          "type": "only",
+          "picture": "photo",
+          "layers": [
+            {
+              "type": "pattern",
+              "piece": "patterns/adidas-1990-arsenal-sleeves-photo"
+            }
+          ]
         },
         {
-          "type": "pattern",
-          "piece": "patterns/adidas-1990-arsenal-patches",
-          "color": "#cfd2dd",
-          "opacity": 0.33,
-          "moved": {
-            "from": [490, 232],
-            "to": [148, 206],
-            "rotate": 79
-          }
+          "type": "only",
+          "picture": "3d",
+          "layers": [
+            {
+              "type": "pattern",
+              "piece": "patterns/adidas-1990-arsenal-sleeves-3d"
+            }
+          ]
         },
         {
           "type": "shoulder-lines",
@@ -176,26 +174,24 @@
           "color": "#f8f8f9"
         },
         {
-          "type": "pattern",
-          "piece": "patterns/adidas-1990-arsenal-shades",
-          "color": "#dcdee6",
-          "opacity": 0.34,
-          "moved": {
-            "from": [490, 232],
-            "to": [148, 206],
-            "rotate": 79
-          }
+          "type": "only",
+          "picture": "photo",
+          "layers": [
+            {
+              "type": "pattern",
+              "piece": "patterns/adidas-1990-arsenal-sleeves-photo"
+            }
+          ]
         },
         {
-          "type": "pattern",
-          "piece": "patterns/adidas-1990-arsenal-patches",
-          "color": "#cfd2dd",
-          "opacity": 0.33,
-          "moved": {
-            "from": [490, 232],
-            "to": [148, 206],
-            "rotate": 79
-          }
+          "type": "only",
+          "picture": "3d",
+          "layers": [
+            {
+              "type": "pattern",
+              "piece": "patterns/adidas-1990-arsenal-sleeves-3d"
+            }
+          ]
         },
         {
           "type": "shoulder-lines",
@@ -256,7 +252,9 @@
     "The print is traced: the light patches from the main photo and the dark zigzags from a photo with other light, each repeated with its own measured repeat. How much each shows depends on the light, so both are drawn faintly.",
     "The neck of the template is wider and deeper than the real one (about 0.28 of the width of the body, and 0.18 on the shirt). Its bottom is drawn higher and rounder than the V of the template, with the small crossover of the photos; to make it narrower as well is not possible.",
     "The motto of the crest is in plain capitals, as in the drawing of Wikimedia Commons; on the shirt it is in black letter. It is too small to be read here.",
-    "The small print of the label inside the neck cannot be read in the photos; it is drawn as lines."
+    "The small print of the label inside the neck cannot be read in the photos; it is drawn as lines.",
+    "The zigzags woven into the white cloth of the sleeves are traced from the photo where they show best (a sleeve folded over the body), and drawn as faint as in most photos.",
+    "patterns/adidas-1990-arsenal-neck-shading evens out the point of the V of the template below the round collar and carries the print on over it. It has the colours of the print in it, so it must be made again if they change."
   ],
   "neck": {
     "photo": [
@@ -385,6 +383,18 @@
             "width": 38
           }
         ]
+      },
+      {
+        "on": ["body", "collar", "inside"],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-1990-arsenal-neck-shading-photo",
+            "x": 500.0,
+            "y": 214.84375,
+            "width": 230.46875,
+            "height": 169.921875
+          }
+        ]
       }
     ],
     "3d": [
@@ -511,6 +521,18 @@
             "x": 500,
             "y": 138,
             "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["body", "collar", "inside"],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-1990-arsenal-neck-shading-3d",
+            "x": 500.0,
+            "y": 183.66666666666666,
+            "width": 229.33333333333334,
+            "height": 156.66666666666666
           }
         ]
       }

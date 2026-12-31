@@ -183,9 +183,27 @@
         "layers": [
           {
             "type": "line",
+            "color": "#8c1020",
+            "width": 1.1,
+            "path": "M503 276Q493.75 293.75 487.5 311.5"
+          },
+          {
+            "type": "line",
+            "color": "#9d1324",
+            "width": 0.9,
+            "path": "M487.5 311.5H522.5"
+          },
+          {
+            "type": "line",
             "color": "#a81426",
             "width": 0.8,
-            "path": "M447 226L462 262L488 309.5L527 311L541 262L547 236"
+            "path": "M522.5 311.5L525.5 283.5L533 254"
+          },
+          {
+            "type": "line",
+            "color": "#e2485a",
+            "width": 0.45,
+            "path": "M489.7 309.3H520.9"
           }
         ]
       },
@@ -218,6 +236,18 @@
         ]
       },
       {
+        "on": ["placket", "body"],
+        "pieces": [
+          {
+            "piece": "patterns/nike-1998-arsenal-tab-3d",
+            "x": 497.6666666666667,
+            "y": 219.0,
+            "width": 104.66666666666667,
+            "height": 98.0
+          }
+        ]
+      },
+      {
         "on": ["placket"],
         "layers": [
           {
@@ -237,15 +267,27 @@
         "layers": [
           {
             "type": "line",
-            "color": "#a81426",
-            "width": 0.8,
-            "path": "M447 164L465 205L486 249L514 248L530 205L549 168"
+            "color": "#8c1020",
+            "width": 1.1,
+            "path": "M501.2 216Q493.6 235.0 489 254"
+          },
+          {
+            "type": "line",
+            "color": "#9d1324",
+            "width": 0.9,
+            "path": "M489 254H523.5"
           },
           {
             "type": "line",
             "color": "#a81426",
-            "width": 0.9,
-            "path": "M501.2 215L486 249"
+            "width": 0.8,
+            "path": "M523.5 254L526.5 226L536 193"
+          },
+          {
+            "type": "line",
+            "color": "#e2485a",
+            "width": 0.45,
+            "path": "M491.2 251.8H521.9"
           }
         ]
       }
@@ -303,6 +345,7 @@
     "Compared with the front photos of the shirts on the page of oldfootballshirts.com. The badges of the champions of 1997-98 on the sleeves of some are left out: the main photo does not have them.",
     "The real hem is rounded, lower in the middle than at the sides. The template has a straight hem, so it cannot be shown.",
     "The size on the label near the hem changes from shirt to shirt: it is the L of the main photo. The small print inside the neck cannot be read and is drawn as lines.",
-    "The real cloth is shiny; the pictures have the folds and the light of the template."
+    "The real cloth is shiny; the pictures have the folds and the light of the template.",
+    "The tab below the neck is as wide and as deep as in the photos. In the 3D picture patterns/nike-1998-arsenal-tab-3d evens out the placket of the template around it."
   ]
 }
