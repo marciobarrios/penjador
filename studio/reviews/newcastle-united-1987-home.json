@@ -1,0 +1,94 @@
+[
+  {
+    "reviewer": "p1b-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8c53cda8f95742f6",
+    "photo": "f31c3ae440ebc0cc",
+    "shirt": "Newcastle United 1987-88 home",
+    "found": [
+      "neck label: real is a white sewn label with printed text (Umbro, size, England); generated is a blank cream see-through rectangle (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "bc86bc27311eec73",
+    "photo": "f31c3ae440ebc0cc",
+    "shirt": "Newcastle United 1987-88 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second9-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "bc86bc27311eec73",
+    "photo": "f31c3ae440ebc0cc",
+    "shirt": "Newcastle United 1987-88 home",
+    "found": [
+      "Hem: the real shirt (photo 2) has two thin white stitch lines running along the hem, clearly visible across the black stripes; the photo and 3d pictures show no such lines on the hem, only on the sleeve ends (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix21-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9d011d73cf8047bc",
+    "photo": "f31c3ae440ebc0cc",
+    "shirt": "Newcastle United 1987-88 home",
+    "found": [
+      "Sleeve ends: the main (long-sleeved, Greenalls) shirt ends each sleeve in a white ribbed cuff with thin black stripes (same trim family as the collar); the generated short sleeves have no cuff or trim, the black and white stripes run straight to the end with only two thin stitch lines (as on the sponsorless short-sleeved photo 2). Both photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second32-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9d011d73cf8047bc",
+    "photo": "f31c3ae440ebc0cc",
+    "shirt": "Newcastle United 1987-88 home",
+    "found": [
+      "sleeves: real white stripes on the short sleeves have the same tonal diamond weave as the body; the generated sleeves are flat white (diamonds all but missing, only a trace near the underarm) while the body has them (photo only; 3d is right)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix45-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e35adc97fa6ee0a9",
+    "photo": "f31c3ae440ebc0cc",
+    "shirt": "Newcastle United 1987-88 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second50-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e35adc97fa6ee0a9",
+    "photo": "f31c3ae440ebc0cc",
+    "shirt": "Newcastle United 1987-88 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
