@@ -291,6 +291,10 @@
       }
     ]
   },
+  "smoothed": {
+    "photo": [[455, 235, 100, 35]],
+    "3d": [[462, 203, 72, 35]]
+  },
   "inside": "#efc3cb",
   "pieces": [
     {
@@ -328,7 +332,7 @@
   "differences": [],
   "notes": [
     "The shirt drawn is the match shirt of the first two photos, with AKAI in white on a sewn red patch. The third photo is the same shirt with the patch the other way round (red on white) and badges of Urengoygazprom and Stimorol on the sleeves; the fourth is the replica, without sponsor.",
-    "The V-neck template has a narrower collar than the real one, which is wide and cut straight at the bottom. The rest of the collar is drawn on the cloth, and the tip of the template's V still shows faintly below it.",
+    "The V-neck template has a narrower collar than the real one, which is wide and cut straight at the bottom. The rest of the collar is drawn on the cloth.",
     "On the hanger the sleeves hide the middle of the stripes; how they cross the armhole comes from the third and fourth photos.",
     "The small print of the neck label cannot be read in any photo."
   ]
