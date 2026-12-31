@@ -263,7 +263,8 @@
       "x": 490,
       "y": 414,
       "width": 195,
-      "color": "#f6f7fa"
+      "color": "#f6f7fa",
+      "height": 201.2
     }
   ],
   "sources": [
@@ -277,6 +278,7 @@
     "Laid flat, the front shows two of the three shoulder stripes and the back shows the third. All three are drawn in front, as in the other shirts of the catalogue.",
     "The purple goes from blue to almost black in the photos. The colour drawn is between them.",
     "The sleeve of the template is shorter than the real one, so its blocks are narrower in the same proportion.",
-    "On one of the photos (6) the crest and the trefoil are swapped. The other photos have the crest at the left, and so does the drawing."
+    "On one of the photos (6) the crest and the trefoil are swapped. The other photos have the crest at the left, and so does the drawing.",
+    "The G is 1.04 times as high as it is wide: the middle value of six photos, each corrected with the ring of its crest, which is round. Its height is set in the spec because the template stretches it."
   ]
 }

@@ -84,7 +84,8 @@
     "stand": {
       "color": "#f2f2f2"
     },
-    "placket": "#fafafa"
+    "placket": "#fafafa",
+    "buttoned": true
   },
   "inside": "#ececec",
   "neck": {
@@ -114,27 +115,48 @@
         ]
       },
       {
-        "on": ["placket", "body"],
+        "on": ["inside"],
         "layers": [
           {
-            "type": "shape",
-            "color": "#26272a",
-            "path": "M556.5 195.8L519.7 240.1L505.9 263.1L504.6 276.3L487.8 305.9L488.5 309.8L520.4 312.4L543.4 269.7L565.7 240.1L585.4 225.4L585.4 195.8Z"
+            "type": "line",
+            "color": "#d6d6d8",
+            "width": 6,
+            "path": "M463 217Q484 243 507 252L562 196"
           }
         ]
       },
       {
-        "on": ["placket", "body"],
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M463 217Q484 243 507 252L562 196V330H440V217Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#26272a",
+            "path": "M562 196L507 252L498 309L530.5 310.5L538 252Q546 236 567 222L590 215V196Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
         "layers": [
           {
             "type": "shape",
             "color": "#55565a",
-            "path": "M458.5 227.7A4 4 0 1 0 466.5 227.7A4 4 0 1 0 458.5 227.7Z"
+            "path": "M483 256A4 4 0 1 0 491 256A4 4 0 1 0 483 256Z"
           },
           {
             "type": "shape",
             "color": "#141416",
-            "path": "M543 247A4 4 0 1 0 551 247A4 4 0 1 0 543 247Z"
+            "path": "M519 256A4 4 0 1 0 527 256A4 4 0 1 0 519 256Z"
           }
         ]
       }
@@ -165,38 +187,48 @@
         ]
       },
       {
-        "on": ["placket", "body", "inside"],
+        "on": ["inside"],
         "layers": [
           {
             "type": "line",
-            "color": "#26272a",
-            "width": 4,
-            "path": "M551 163L519 217"
+            "color": "#d6d6d8",
+            "width": 6,
+            "path": "M436 116L455 147Q476 176 504 187L552 130"
           }
         ]
       },
       {
-        "on": ["placket", "body"],
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M436 116L455 147Q476 176 504 187L552 130V265H425V116Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
         "layers": [
           {
             "type": "shape",
             "color": "#26272a",
-            "path": "M536.1 150.7L513.1 183.6L501.0 213.1L492.8 227.9L487.5 249.9L520.4 250.9L549.3 208.2L577.2 167.1L565.7 150.7Z"
+            "path": "M552 130L504 187L495 240L528 241.5L535.5 188Q543 171 560 158L580 150V130Z"
           }
         ]
       },
       {
-        "on": ["placket", "body"],
+        "on": ["inside", "placket", "body"],
         "layers": [
           {
             "type": "shape",
             "color": "#55565a",
-            "path": "M455.5 171A3.8 3.8 0 1 0 463.1 171A3.8 3.8 0 1 0 455.5 171Z"
+            "path": "M479.2 191A3.8 3.8 0 1 0 486.8 191A3.8 3.8 0 1 0 479.2 191Z"
           },
           {
             "type": "shape",
             "color": "#141416",
-            "path": "M541 183A3.8 3.8 0 1 0 548.6 183A3.8 3.8 0 1 0 541 183Z"
+            "path": "M515.2 191A3.8 3.8 0 1 0 522.8 191A3.8 3.8 0 1 0 515.2 191Z"
           }
         ]
       }
@@ -260,6 +292,7 @@
     "The sponsor is also on both sleeves, across the top fold, so only half of it is seen on each, as in the main photo.",
     "The sponsor waves in the photos because of the folds. It is drawn straight, as its line is on the back.",
     "The template has no raglan sleeves. The black piping is drawn where it goes on the shirt, and the seam of the template is still seen beside it.",
-    "The two white labels under the blue one cannot be read in the photo and are drawn without words. The number of the back shows through the cloth and is not drawn."
+    "The two white labels under the blue one cannot be read in the photo and are drawn without words. The number of the back shows through the cloth and is not drawn.",
+    "The points of the collar are further apart in the template than on the shirt, so the top of the dark strip leans to the right to reach the collar. Below the opening it hangs as in the photos."
   ]
 }
