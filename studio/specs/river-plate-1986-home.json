@@ -1,0 +1,157 @@
+{
+  "id": "river-plate-1986-home",
+  "team": "River Plate",
+  "season": "1986-87",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5f3ec"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#c4141f",
+          "path": "M150.0 599.3L213.6 541.3L221.8 533.8L230.0 526.4L238.3 519.0L246.5 511.8L254.7 504.6L263.0 497.6L271.2 490.6L279.5 483.4L287.7 475.4L295.9 466.7L304.2 457.7L312.4 448.8L320.6 440.1L328.9 431.5L337.1 422.9L345.3 414.5L353.6 406.2L361.8 397.9L370.1 389.8L378.3 381.8L386.5 373.9L394.8 366.1L403.0 358.4L411.2 350.8L419.5 343.3L427.7 335.9L436.0 328.6L444.2 321.4L452.4 314.2L460.7 307.2L468.9 300.2L477.1 293.3L485.4 286.5L493.6 279.7L501.9 273.1L510.1 266.5L518.3 260.0L526.6 253.6L534.8 247.3L543.0 241.0L551.3 234.8L559.5 228.7L567.8 222.6L576.0 216.7L584.2 210.8L592.5 204.9L600.7 199.2L608.9 193.5L617.2 187.8L625.4 182.2L633.7 176.7L641.9 171.2L650.1 165.8L658.4 160.4L666.6 155.1L674.8 149.8L683.1 144.5L691.3 139.4L699.5 134.2L707.8 128.9L716.0 123.7L724.3 118.6L732.5 113.5L740.7 108.3L749.0 103.2L757.2 98.1L765.4 93.0L773.7 87.5L781.9 83.3L830.0 58.5L830.0 236.4L781.9 259.0L773.5 263.0L765.1 267.1L756.7 271.4L748.3 275.8L739.9 280.3L731.5 285.0L723.1 289.8L714.6 294.8L706.2 299.9L697.8 305.1L689.4 310.5L681.0 316.0L672.6 321.6L664.2 327.3L655.8 333.2L647.4 339.1L639.0 345.2L630.6 351.4L622.2 357.7L613.7 364.1L605.3 370.7L596.9 377.3L588.5 384.1L580.1 390.9L571.7 397.9L563.3 405.0L554.9 412.2L546.5 419.4L538.1 426.8L529.7 434.3L521.2 441.8L512.8 449.4L504.4 457.1L496.0 464.9L487.6 472.7L479.2 479.9L470.8 486.4L462.4 492.5L454.0 498.6L445.6 504.7L437.2 510.8L428.7 517.0L420.3 523.3L411.9 529.6L403.5 535.9L395.1 542.3L386.7 548.7L378.3 555.1L369.9 561.6L361.5 568.2L353.1 574.8L344.7 581.4L336.3 588.1L327.8 594.8L319.4 601.5L311.0 608.3L302.6 615.1L294.2 621.9L285.8 628.8L277.4 635.6L269.0 642.5L260.6 649.5L252.2 656.4L243.8 663.3L235.3 670.3L226.9 677.3L218.5 684.3L210.1 691.3L201.7 698.4L150.0 741.6Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#c4141f",
+          "path": "M150.0 577.8L213.6 508.5L221.8 499.5L230.0 490.6L238.3 481.9L246.5 473.2L254.7 464.7L263.0 456.3L271.2 448.0L279.5 439.7L287.7 431.6L295.9 423.6L304.2 415.7L312.4 407.9L320.6 400.3L328.9 392.7L337.1 385.2L345.3 377.7L353.6 370.4L361.8 363.2L370.1 356.1L378.3 349.1L386.5 342.1L394.8 335.2L403.0 328.5L411.2 321.8L419.5 315.2L427.7 308.7L436.0 302.2L444.2 295.9L452.4 289.6L460.7 283.4L468.9 277.2L477.1 271.2L485.4 265.2L493.6 259.3L501.9 253.4L510.1 247.7L518.3 242.0L526.6 236.3L534.8 230.7L543.0 225.2L551.3 219.8L559.5 214.4L567.8 209.1L576.0 203.8L584.2 198.6L592.5 193.4L600.7 188.3L608.9 183.2L617.2 178.2L625.4 173.3L633.7 168.4L641.9 163.5L650.1 158.7L658.4 154.0L666.6 149.2L674.8 144.6L683.1 139.9L691.3 135.3L699.5 130.7L707.8 126.2L716.0 121.7L724.3 117.3L732.5 112.8L740.7 108.5L749.0 104.1L757.2 99.8L765.4 95.4L773.7 91.2L781.9 86.9L830.0 62.0L830.0 221.1L781.9 241.1L773.5 244.6L765.1 248.2L756.7 251.9L748.3 255.8L739.9 259.8L731.5 263.9L723.1 268.1L714.6 272.5L706.2 277.0L697.8 281.6L689.4 286.3L681.0 291.1L672.6 296.0L664.2 301.1L655.8 306.2L647.4 311.5L639.0 316.8L630.6 322.3L622.2 327.8L613.7 333.5L605.3 339.2L596.9 345.1L588.5 351.0L580.1 357.1L571.7 363.2L563.3 369.4L554.9 375.7L546.5 382.1L538.1 388.6L529.7 395.1L521.2 401.7L512.8 408.4L504.4 415.2L496.0 422.1L487.6 429.0L479.2 436.0L470.8 443.1L462.4 450.3L454.0 457.5L445.6 464.7L437.2 472.1L428.7 479.5L420.3 486.9L411.9 494.4L403.5 502.0L395.1 509.6L386.7 517.3L378.3 525.0L369.9 532.8L361.5 540.6L353.1 548.5L344.7 556.4L336.3 564.4L327.8 572.4L319.4 580.4L311.0 588.5L302.6 596.6L294.2 604.7L285.8 612.9L277.4 621.1L269.0 629.4L260.6 637.6L252.2 645.9L243.8 654.2L235.3 662.6L226.9 670.9L218.5 679.3L210.1 687.7L201.7 696.1L150.0 747.7Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#f5f3ec"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#c4141f",
+          "at": [-1, 17, 35],
+          "width": 10.5
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#f5f3ec"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#c4141f",
+          "at": [-1, 17, 35],
+          "width": 10.5
+        }
+      ],
+      "mirrored": true
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#c4141f",
+      "width": 4.2
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5f3ec"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c4141f",
+      "at": [-1, 17, 35],
+      "width": 10.5
+    }
+  ],
+  "collar": {
+    "color": "#c4141f"
+  },
+  "inside": "#eceae2",
+  "cuffs": "#c4141f",
+  "pieces": [
+    {
+      "piece": "crests/river-plate-1986-lion",
+      "x": 341,
+      "y": 166,
+      "width": 98
+    },
+    {
+      "piece": "sponsors/fate-o-1986",
+      "x": 372,
+      "y": 258,
+      "width": 220,
+      "rotate": -9,
+      "color": "#3b3f45"
+    },
+    {
+      "piece": "makers/adidas-trefoil",
+      "x": 638,
+      "y": 254,
+      "width": 80,
+      "color": "#f5f3ec"
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/river-plate-1986-neck-label",
+            "x": 478,
+            "y": 130,
+            "width": 24
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/river-plate-1986-neck-label",
+            "x": 478,
+            "y": 122,
+            "width": 20
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/river-plate/old-river-plate-football-shirt-s12935.html",
+    "https://www.oldfootballshirts.com/en/teams/r/river-plate/old-river-plate-football-shirt-s1704.html",
+    "https://www.oldfootballshirts.com/en/teams/r/river-plate/old-river-plate-football-shirt-s12937.html",
+    "https://www.oldfootballshirts.com/en/teams/r/river-plate/old-river-plate-football-shirt-s59646.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn as the main photo, 720 pixels wide, whose page says 1987: it is the shirt of the 1986-87 season, with the lion, the sponsor and the trefoil on the sash. The page of 1986-88 (s1704) has the same shirt in a photo of 576 pixels, with the sponsor level and a little lower.",
+    "The main photo has long sleeves. The short ones, with a red band at the end, are those of the photos of s1704 and s59646.",
+    "Shirts of the 1986 finals had no sponsor, as in s12938. Those of 1985-86 have the crest on the sash (s59646).",
+    "The sponsor is a little narrower than in the main photo, because the sleeves of the template start further in. It is between those of the two photos.",
+    "The real shirt is narrower and longer than the template, so the sash is a little less steep. It meets the sides at the same share of the height.",
+    "The label inside has nothing that can be read."
+  ]
+}

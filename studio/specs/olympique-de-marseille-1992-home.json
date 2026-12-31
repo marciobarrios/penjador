@@ -129,22 +129,23 @@
           {
             "type": "shape",
             "color": "#fbfbfb",
-            "path": "M455 224L545 224L523 257L476 257Z"
+            "path": "M455 224L545 224L523 261L476 261Z"
           },
           {
             "type": "line",
             "color": "#c3c6cd",
             "width": 1.1,
-            "path": "M476 257H523L545 224H455L476 257"
+            "path": "M476 261H523L545 224H455L476 261"
           }
         ],
         "pieces": [
           {
             "piece": "makers/adidas-equipment-1991",
             "x": 499.5,
-            "y": 241,
-            "width": 37,
-            "color": "#16171b"
+            "y": 243.7,
+            "width": 44.5,
+            "color": "#16171b",
+            "height": 31.4
           }
         ]
       },
@@ -154,7 +155,7 @@
           {
             "type": "shape",
             "color": "#fbfbfb",
-            "path": "M511.5 231L519 231L519 240L511.5 240Z"
+            "path": "M516.1 236.1H522.1V242.1H516.1Z"
           }
         ]
       }
@@ -206,22 +207,23 @@
           {
             "type": "shape",
             "color": "#fbfbfb",
-            "path": "M455 196L545 196L522 229L477 229Z"
+            "path": "M455 196L545 196L523 232L476 232Z"
           },
           {
             "type": "line",
             "color": "#c3c6cd",
             "width": 1.1,
-            "path": "M477 229H522L545 196H455L477 229"
+            "path": "M476 232H523L545 196H455L476 232"
           }
         ],
         "pieces": [
           {
             "piece": "makers/adidas-equipment-1991",
             "x": 499.5,
-            "y": 213,
-            "width": 36,
-            "color": "#16171b"
+            "y": 215.3,
+            "width": 43.5,
+            "color": "#16171b",
+            "height": 30.7
           }
         ]
       },
@@ -231,7 +233,7 @@
           {
             "type": "shape",
             "color": "#fbfbfb",
-            "path": "M511 203.5L518.5 203.5L518.5 212.5L511 212.5Z"
+            "path": "M515.6 207.8H521.6V213.8H515.6Z"
           }
         ]
       },
@@ -239,16 +241,38 @@
         "on": ["body"],
         "layers": [
           {
-            "type": "line",
-            "color": "#c9ccd3",
-            "width": 1.2,
-            "path": "M411 88Q428 140 455 196"
+            "type": "shape",
+            "color": "#ffffff",
+            "path": "M411 86Q428 140 455 196L500 196L430 86Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ffffff",
+            "path": "M587 86Q571 140 545 196L500 196L570 86Z"
           },
           {
             "type": "line",
-            "color": "#c9ccd3",
-            "width": 1.2,
-            "path": "M587 88Q571 140 545 196"
+            "color": "#dfe1e6",
+            "width": 3,
+            "path": "M409.8 87Q426.8 140.5 452.5 194"
+          },
+          {
+            "type": "line",
+            "color": "#dfe1e6",
+            "width": 3,
+            "path": "M588.2 87Q572.2 140.5 547.5 194"
+          },
+          {
+            "type": "line",
+            "color": "#a3a9b5",
+            "width": 1.7,
+            "path": "M411 86Q428 140 455 196"
+          },
+          {
+            "type": "line",
+            "color": "#a3a9b5",
+            "width": 1.7,
+            "path": "M587 86Q571 140 545 196"
           }
         ]
       }

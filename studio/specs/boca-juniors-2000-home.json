@@ -1,0 +1,191 @@
+{
+  "id": "boca-juniors-2000-home",
+  "team": "Boca Juniors",
+  "season": "2000",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#1b4fc4"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#f6d02f",
+      "bars": [[253, 166]]
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#cda51d",
+      "bars": [
+        [257, 0.9],
+        [414, 0.9]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#1b4fc4",
+      "path": "M398 40C334 82 280 160 259 252C250 285 232 315 200 340L-100 340L-100 -20L398 -20Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1b4fc4",
+      "path": "M577.0 40C641.0 82 695.0 160 716.0 252C725.0 285 743.0 315 775.0 340L1075.0 340L1075.0 -20L577.0 -20Z"
+    },
+    {
+      "type": "line",
+      "color": "#1740a2",
+      "width": 2.2,
+      "path": "M398 40C334 82 280 160 259 252C250 285 232 315 200 340"
+    },
+    {
+      "type": "line",
+      "color": "#1740a2",
+      "width": 2.2,
+      "path": "M577.0 40C641.0 82 695.0 160 716.0 252C725.0 285 743.0 315 775.0 340"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1b4fc4"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1740a2",
+      "at": [21],
+      "width": 1.6
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f6d02f",
+      "at": [-1.5],
+      "width": 15
+    }
+  ],
+  "collar": {
+    "color": "#1c49b8",
+    "stand": {
+      "color": "#1c49b8"
+    }
+  },
+  "inside": "#1a47b0",
+  "pieces": [
+    {
+      "piece": "makers/nike",
+      "x": 389,
+      "y": 206,
+      "width": 56,
+      "color": "#f3dc7c"
+    },
+    {
+      "piece": "crests/boca-juniors-2000",
+      "x": 611,
+      "y": 199,
+      "width": 69
+    },
+    {
+      "piece": "sponsors/quilmes-1996",
+      "x": 494,
+      "y": 336,
+      "width": 294,
+      "color": "#2b5fc0"
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "makers/nike-2000-boca-dri-fit",
+      "x": 903,
+      "y": 103,
+      "width": 66,
+      "rotate": -79,
+      "color": "#e9dd9a"
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "collar", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f6d02f",
+            "width": 4.2,
+            "path": "M427 118.500L436 118L441 118.500L452 121.500L465 124.500L482 127L512 127L530 125L545 122.500L558 119L569 118.500"
+          },
+          {
+            "type": "line",
+            "color": "#f6d02f",
+            "width": 4.2,
+            "path": "M428 117C424 128 424 142 427 155Q432 172 441 184Q452 198 462 204Q480 213 502 214.500Q525 212 538 206Q551 195 561 184Q568 172 571.500 155L572.500 130L569.500 117"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike",
+            "x": 485,
+            "y": 152,
+            "width": 20,
+            "color": "#c9d2ea"
+          },
+          {
+            "piece": "makers/nike-print-1999",
+            "x": 512,
+            "y": 155,
+            "width": 22,
+            "color": "#b9c5e6"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "collar", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f6d02f",
+            "width": 3.4,
+            "path": "M419 100.500L490 100.500L520 99L545 95.500L562 90.500L581 84"
+          },
+          {
+            "type": "line",
+            "color": "#f6d02f",
+            "width": 3.6,
+            "path": "M419 101L434 107.500L442 110.500L454 121.500Q470 136 490 141.500Q500 142 512 140Q530 134 542 122L562 96L573 87"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike",
+            "x": 492,
+            "y": 128,
+            "width": 17,
+            "color": "#c9d2ea"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/b/boca-juniors/old-boca-juniors-football-shirt-s17742.html",
+    "https://commons.wikimedia.org/wiki/File:Quilmes_Logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "The main photo is on the page of the 2000 shirt. Its caption says 1999-2000; the same shirt was worn in 2000.",
+    "The crest is redrawn from the photos: rows of 6, 7 and 6 stars over the letters and 5, 4, 3, 2 and 1 under them, as counted on them.",
+    "The hem of the real shirt is curved at the sides. The template has a straight one.",
+    "On the sleeve only the start of the word DRI-FIT is seen from the front. It goes on over the top to the back, as in the photos of both sides.",
+    "The print inside the neck is too small to read in any photo: the size table is that of another Nike shirt of those years."
+  ]
+}

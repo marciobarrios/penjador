@@ -1,0 +1,163 @@
+{
+  "id": "river-plate-1996-home",
+  "team": "River Plate",
+  "season": "1996-97",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7f7f5"
+    },
+    {
+      "type": "shape",
+      "color": "#dd2027",
+      "path": "M150.0 656.0L204.6 587.6L242.7 540.0L280.7 494.2L318.7 450.1L356.7 407.8L394.7 367.1L432.8 328.0L470.8 290.5L508.8 254.5L546.8 219.9L584.8 186.8L622.9 155.0L660.9 124.5L698.9 95.2L830.0 -5.6L830.0 107.5L774.1 154.8L730.8 191.5L687.5 228.5L644.2 266.4L600.9 305.3L557.6 345.8L514.3 388.0L471.0 432.5L427.7 479.5L384.4 529.4L341.2 582.5L297.9 639.2L254.6 699.9L211.3 764.9L150.0 856.9Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1996-river-plate"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7f7f5"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1996-river-plate-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#dd2027",
+      "at": [42, 68, 94],
+      "width": 17.5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d5d5d3",
+      "at": [4],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f4f1e6",
+    "stand": {
+      "color": "#f4f1e6"
+    },
+    "placket": "#f7f7f5",
+    "trims": [
+      {
+        "from": 0.93,
+        "to": 1.1,
+        "color": "#cf2630"
+      },
+      {
+        "from": 0.81,
+        "to": 0.87,
+        "color": "#1b1b20"
+      },
+      {
+        "from": 0.69,
+        "to": 0.75,
+        "color": "#cf2630"
+      }
+    ]
+  },
+  "inside": "#ececea",
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 492,
+      "y": 222,
+      "width": 88,
+      "color": "#15161b"
+    },
+    {
+      "piece": "crests/river-plate-1996",
+      "x": 633,
+      "y": 223,
+      "width": 80
+    },
+    {
+      "piece": "sponsors/quilmes-1996",
+      "x": 484,
+      "y": 346,
+      "width": 286,
+      "color": "#111216",
+      "outline": {
+        "color": "#f7f7f5",
+        "width": 4.6
+      }
+    },
+    {
+      "piece": "crests/river-plate-1996-side-tag",
+      "x": 767,
+      "y": 580,
+      "width": 17
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/river-plate-1996-sleeve-label",
+      "x": 181,
+      "y": 99,
+      "width": 36,
+      "rotate": 79
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-river-plate-label",
+            "x": 499,
+            "y": 170,
+            "width": 28
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-1996-river-plate-motif",
+            "x": 498,
+            "y": 286,
+            "width": 44
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-river-plate-label",
+            "x": 500,
+            "y": 130,
+            "width": 25
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/river-plate/old-river-plate-football-shirt-s1708.html",
+    "https://www.oldfootballshirts.com/en/teams/r/river-plate/old-river-plate-football-shirt-s44515.html",
+    "https://commons.wikimedia.org/wiki/File:Quilmes_Logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "The main photo is one of the examples on the page of 1996-97, 1500 pixels wide and with short sleeves. The first photo of that page has long ones.",
+    "On the right of the picture the print of the sleeve is upside down, and on the left it is upright, as in the main photo.",
+    "The label on the sleeve goes over the shoulder in the main photo. Its drawing comes from two other photos of the same page.",
+    "The label at the side seam sticks out of the real shirt. Here it is on the cloth, because the outline of the template cannot change.",
+    "The small print of the labels cannot be read in any photo."
+  ]
+}

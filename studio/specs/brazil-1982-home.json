@@ -1,0 +1,115 @@
+{
+  "id": "brazil-1982-home",
+  "team": "Brazil",
+  "season": "1982",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7bd22"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7bd22"
+    },
+    {
+      "type": "shape",
+      "color": "#0f4736",
+      "path": "M930 75L922 100L894 188L878 254L866 302L855 340L970 360L990 90Z"
+    },
+    {
+      "type": "shape",
+      "color": "#0f4736",
+      "path": "M45 75L53 100L81 188L97 254L109 302L120 340L5 360L-15 90Z"
+    }
+  ],
+  "collar": {
+    "color": "#0f4736"
+  },
+  "inside": "#e6ac1c",
+  "cuffs": "#0f4736",
+  "pieces": [
+    {
+      "piece": "crests/brazil-1982",
+      "x": 638,
+      "y": 285,
+      "width": 104
+    },
+    {
+      "piece": "sponsors/cafe-do-brasil-1982",
+      "x": 392,
+      "y": 231,
+      "width": 48
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "makers/topper-1982",
+      "x": 868,
+      "y": 136,
+      "width": 35,
+      "rotate": -80
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0f4736",
+            "path": "M420 120H580V150Q500 166 420 150Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/topper-1982-label",
+            "x": 500,
+            "y": 173,
+            "width": 26
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/topper-1982-label",
+            "x": 500,
+            "y": 128,
+            "width": 19
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0f4736",
+            "path": "M410.5 90H418.5V113Q412 107 410.5 90Z"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/b/brazil/old-brazil-football-shirt-s23596.html",
+    "https://www.oldfootballshirts.com/en/teams/b/brazil/old-brazil-football-shirt-s2937.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn as the shirt of the 1982 World Cup, with the crest with the cup. Two photos show the crest with the cross, of other shirts of 1981.",
+    "The word under the coffee branch is only in the photos with the crest with the cross, so it is left out.",
+    "The maker is only on the sleeve on the right of the picture. It is turned with the sleeve, as in the photo of the shirt laid flat.",
+    "The label inside is only partly readable: its drawing is simplified.",
+    "In the 3d picture the right end of the collar is higher than the left one, as in the template."
+  ]
+}
