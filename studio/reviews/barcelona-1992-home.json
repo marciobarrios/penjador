@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "fix43-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "00833ee48ab996b3",
+    "photo": "37912ad4093f7613",
+    "shirt": "FC Barcelona 1992-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second52-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "00833ee48ab996b3",
+    "photo": "37912ad4093f7613",
+    "shirt": "FC Barcelona 1992-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "g10-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "acf9b8623598523c",
+    "photo": "42cfa042af360152",
+    "shirt": "Real Madrid 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second42-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "acf9b8623598523c",
+    "photo": "42cfa042af360152",
+    "shirt": "Real Madrid 1994-95 home",
+    "found": [
+      "Collar paws: the real collar has on each flap a large paw with pointed claws, about 40% of the flap width and turned along the flap (main photo, photos 2, 6, 9); generated has a tiny plain upright paw about half that size (both photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix49-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4906c756d3479235",
+    "photo": "42cfa042af360152",
+    "shirt": "Real Madrid 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second52-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4906c756d3479235",
+    "photo": "42cfa042af360152",
+    "shirt": "Real Madrid 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
