@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first145-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5a5526f47d7c7718",
+    "photo": "f43ae2f587fb91e9",
+    "shirt": "Italy 2000-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second146-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5a5526f47d7c7718",
+    "photo": "f43ae2f587fb91e9",
+    "shirt": "Italy 2000-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
