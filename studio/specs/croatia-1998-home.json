@@ -1,0 +1,397 @@
+{
+  "id": "croatia-1998-home",
+  "team": "Croatia",
+  "season": "1998-99",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f8f6f3"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1996-croatia-crests",
+      "color": "#8f9094",
+      "opacity": 0.13
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1998-croatia"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#d3cfca",
+      "bars": [[757, 0.9]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f8f6f3"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1996-croatia-crests",
+      "color": "#8f9094",
+      "opacity": 0.13
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1998-croatia"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbf9f6",
+      "at": [14],
+      "width": 29
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9202e",
+      "at": [16.5],
+      "width": 6
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#23409a",
+      "at": [3.5],
+      "width": 8.5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfcac3",
+      "at": [28.7],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#f8f6f3",
+    "stand": {
+      "color": "#f8f6f3"
+    },
+    "trims": [
+      {
+        "from": 0.7,
+        "to": 0.79,
+        "color": "#c9202e"
+      },
+      {
+        "from": 0.88,
+        "to": 1.01,
+        "color": "#23409a"
+      }
+    ],
+    "placket": "#cf1f2c",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d41f2c",
+            "path": "M440 292H502.500V330H440Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a3a1a0",
+            "path": "M502.500 292H513V330H502.500Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f6f3",
+            "path": "M513 292H580V330H513Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f6f3",
+            "path": "M528 292L556 254H590V292Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#efb3b0",
+            "path": "M474 60L490 60L486 232L470 232Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efb3b0",
+            "path": "M518 60L538 60L534 232L514 232Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/lotto-1996-croatia-label",
+            "x": 502,
+            "y": 183,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1f2c",
+            "path": "M418.2 185L497.5 292L504 292L504 284L434.2 185Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf1f2c",
+            "path": "M589.8 185L510.5 292L504 292L504 284L573.8 185Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1f2c",
+            "path": "M442 206L476.1 221.1L504 232L531.9 221.1L566 206L566 292L442 292Z"
+          },
+          {
+            "type": "line",
+            "color": "#8f1019",
+            "width": 1,
+            "path": "M442 206L476.1 221.1L504 232L531.9 221.1L566 206"
+          },
+          {
+            "type": "line",
+            "color": "#a3141f",
+            "width": 1,
+            "path": "M504 232L526 246"
+          },
+          {
+            "type": "shape",
+            "color": "#d41f2c",
+            "path": "M440 292H502.500V330H440Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a3a1a0",
+            "path": "M502.500 292H513V330H502.500Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f6f3",
+            "path": "M513 292H580V330H513Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f6f3",
+            "path": "M528 292L556 254H590V292Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1f2c",
+            "path": "M496.5 292L511.5 292L524.5 274L512 262L496 262L483.5 274Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f6f3",
+            "path": "M401.2 185L480.5 292L497.5 292L418.2 185Z"
+          },
+          {
+            "type": "shape",
+            "color": "#23409a",
+            "path": "M405.7 185L484.9 292L490.0 292L410.8 185Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c9202e",
+            "path": "M414.8 185L494.1 292L497.5 292L418.2 185Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f6f3",
+            "path": "M606.8 185L527.5 292L510.5 292L589.8 185Z"
+          },
+          {
+            "type": "shape",
+            "color": "#23409a",
+            "path": "M602.3 185L523.1 292L518.0 292L597.2 185Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c9202e",
+            "path": "M593.2 185L513.9 292L510.5 292L589.8 185Z"
+          },
+          {
+            "type": "line",
+            "color": "#bdb9b4",
+            "width": 1,
+            "path": "M401.2 185L480.5 292L527.5 292L606.8 185"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": []
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#efb3b0",
+            "path": "M472 60L488 60L484 178L468 178Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efb3b0",
+            "path": "M516 60L536 60L532 178L512 178Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/lotto-1996-croatia-label",
+            "x": 500,
+            "y": 134,
+            "width": 30
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1f2c",
+            "path": "M421.2 128L495.5 232L502 232L502 224L437.2 128Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf1f2c",
+            "path": "M582.8 128L508.5 232L502 232L502 224L566.8 128Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1f2c",
+            "path": "M440 157L474.1 169.2L502 178L529.9 169.2L564 157L564 232L440 232Z"
+          },
+          {
+            "type": "line",
+            "color": "#8f1019",
+            "width": 1,
+            "path": "M440 157L474.1 169.2L502 178L529.9 169.2L564 157"
+          },
+          {
+            "type": "line",
+            "color": "#a3141f",
+            "width": 1,
+            "path": "M502 178L524 192"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1f2c",
+            "path": "M494.5 232L509.5 232L522.5 214L510 208L494 208L481.5 214Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f6f3",
+            "path": "M404.2 128L478.5 232L495.5 232L421.2 128Z"
+          },
+          {
+            "type": "shape",
+            "color": "#23409a",
+            "path": "M408.6 128L482.9 232L488.0 232L413.7 128Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c9202e",
+            "path": "M417.8 128L492.1 232L495.5 232L421.2 128Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f6f3",
+            "path": "M599.8 128L525.5 232L508.5 232L582.8 128Z"
+          },
+          {
+            "type": "shape",
+            "color": "#23409a",
+            "path": "M595.4 128L521.1 232L516.0 232L590.3 128Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c9202e",
+            "path": "M586.2 128L511.9 232L508.5 232L582.8 128Z"
+          },
+          {
+            "type": "line",
+            "color": "#bdb9b4",
+            "width": 1,
+            "path": "M404.2 128L478.5 232L525.5 232L599.8 128"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#f0e3e0",
+  "pieces": [
+    {
+      "piece": "makers/lotto-1998",
+      "x": 486,
+      "y": 231,
+      "width": 112,
+      "color": "#232f66"
+    },
+    {
+      "piece": "crests/croatia-1996",
+      "x": 491,
+      "y": 297,
+      "width": 68
+    },
+    {
+      "piece": "crests/croatia-1998-hem-label",
+      "x": 298,
+      "y": 688,
+      "width": 82,
+      "rotate": -3
+    },
+    {
+      "piece": "makers/lotto-1998-side-tag",
+      "x": 768,
+      "y": 690,
+      "width": 17
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/c/croatia/old-croatia-football-shirt-s3482.html",
+    "https://www.oldfootballshirts.com/en/teams/c/croatia/old-croatia-football-shirt-s94652.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Number and the words FIFA WORLD CUP FRANCE 98 are left out: only the shirts of players have them, not the main photo.",
+    "The flag was drawn point by point from the main photo. Its place against the body changes a little with the size of each shirt.",
+    "Photo 11 has long sleeves and another weave in the cloth: not followed.",
+    "The small words at both sides of the crest on the label of the hem are read from photo 3; the left ones are hardly legible."
+  ]
+}

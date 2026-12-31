@@ -1,0 +1,215 @@
+{
+  "id": "croatia-1996-home",
+  "team": "Croatia",
+  "season": "1996-98",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbf9f6"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1996-croatia",
+      "color": "#dc2230"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1996-croatia-crests",
+      "color": "#e9a5a5",
+      "opacity": 0.17
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#e9b7b7",
+      "bars": [[757, 0.9]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbf9f6"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1996-croatia-sleeves",
+      "color": "#dc2230"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1996-croatia-crests",
+      "color": "#e9a5a5",
+      "opacity": 0.17
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbf9f6",
+      "at": [14],
+      "width": 29
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9202e",
+      "at": [16.5],
+      "width": 6
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#23409a",
+      "at": [3.5],
+      "width": 8.5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfcac3",
+      "at": [28.7],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#fbf9f6",
+    "stand": {
+      "color": "#fbf9f6"
+    },
+    "trims": [
+      {
+        "from": 0.7,
+        "to": 0.79,
+        "color": "#c9202e"
+      },
+      {
+        "from": 0.88,
+        "to": 1.01,
+        "color": "#23409a"
+      }
+    ],
+    "placket": "#fbf9f6"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0b5b1",
+            "path": "M500 60L605 60L605 305L500 305Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/lotto-1996-croatia-label",
+            "x": 502,
+            "y": 176,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dc2230",
+            "path": "M503 271L496.9 285L605 285L605 135L509 135Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8f8a86",
+            "width": 4.4,
+            "path": "M564 223C558 230 557 238 562 238C567 238 566 230 565 223"
+          },
+          {
+            "type": "line",
+            "color": "#fbf9f6",
+            "width": 2.8,
+            "path": "M564 223C558 230 557 238 562 238C567 238 566 230 565 223"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0b5b1",
+            "path": "M508 60L613 60L613 241L508 241Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/lotto-1996-croatia-label",
+            "x": 499,
+            "y": 130,
+            "width": 32
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dc2230",
+            "path": "M504 214L503 221L613 221L613 71L510 71Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8f8a86",
+            "width": 4.4,
+            "path": "M549 157C543 164 542 172 547 172C552 172 551 164 550 157"
+          },
+          {
+            "type": "line",
+            "color": "#fbf9f6",
+            "width": 2.8,
+            "path": "M549 157C543 164 542 172 547 172C552 172 551 164 550 157"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#f3e4e0",
+  "pieces": [
+    {
+      "piece": "makers/lotto-1993",
+      "x": 371,
+      "y": 226,
+      "width": 45,
+      "color": "#23409a"
+    },
+    {
+      "piece": "crests/croatia-1996",
+      "x": 608,
+      "y": 222,
+      "width": 55
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/c/croatia/old-croatia-football-shirt-s60627.html",
+    "https://www.oldfootballshirts.com/en/teams/c/croatia/old-croatia-football-shirt-s4121.html",
+    "https://www.oldfootballshirts.com/en/teams/c/croatia/old-croatia-football-shirt-s48913.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The main photo has no number and is cut at the hem: the lower rows were counted in photos 3 and 4, which show the same shirt laid flat (their page calls it 1995-96).",
+    "The badges of Euro 96 on the sleeves, names and numbers are left out: only the shirts of players have them.",
+    "On the real shirts the checks of the sleeves are cut on their own and meet the body differently on each shirt; here they go on from the body, turned with the sleeve.",
+    "The crests woven in the cloth shine lighter or darker with the light; they are drawn faint, in the places of photo 3."
+  ]
+}

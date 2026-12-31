@@ -1,0 +1,204 @@
+{
+  "id": "portugal-2000-home",
+  "team": "Portugal",
+  "season": "2000-02",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#8b1a30"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-2000-mesh",
+      "color": "#6b1124",
+      "opacity": 0.25
+    },
+    {
+      "type": "line",
+      "color": "#6b1124",
+      "width": 1.3,
+      "path": "M200 292C262 330 268 400 262 470C258 540 240 620 236 790"
+    },
+    {
+      "type": "line",
+      "color": "#6b1124",
+      "width": 1.3,
+      "path": "M775 292C713 330 707 400 713 470C717 540 735 620 739 790"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#6b1124",
+      "bars": [[765, 1]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#8b1a30"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-2000-mesh",
+      "color": "#6b1124",
+      "opacity": 0.25
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f0b534",
+      "at": [3.5],
+      "width": 9
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#6b1124",
+      "at": [8.6],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#6f1226",
+    "trims": [
+      {
+        "from": -0.1,
+        "to": 0.42,
+        "color": "#f0b534"
+      }
+    ],
+    "stand": {
+      "color": "#6f1226"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#6f1226",
+            "path": "M380 70H436V101L424 99L413 103L409 110L398 106L392 100Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6f1226",
+            "path": "M620 70H564V101L576 99L587 103L591 110L602 106L608 100Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#4a0a18",
+            "width": 1,
+            "path": "M500 205V232"
+          },
+          {
+            "type": "line",
+            "color": "#b98420",
+            "width": 1,
+            "path": "M500 232V262"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-print-1998",
+            "x": 500,
+            "y": 155,
+            "width": 40,
+            "color": "#c9b9c2"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#6f1226",
+            "path": "M417.5 84H448V108H436L424 104Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6f1226",
+            "path": "M582.5 84H552V108H564L576 104Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#4a0a18",
+            "width": 1,
+            "path": "M500 180V203"
+          },
+          {
+            "type": "line",
+            "color": "#b98420",
+            "width": 1,
+            "path": "M500 203V225"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-print-1998",
+            "x": 500,
+            "y": 140,
+            "width": 36,
+            "color": "#c9b9c2"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#7a162a",
+  "pieces": [
+    {
+      "piece": "makers/nike",
+      "x": 377,
+      "y": 242,
+      "width": 64,
+      "color": "#f0b534"
+    },
+    {
+      "piece": "crests/portugal-2000",
+      "x": 602,
+      "y": 228,
+      "width": 68
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "makers/nike-2000-portugal-dots",
+      "x": 903,
+      "y": 196,
+      "width": 30,
+      "color": "#efbf7a",
+      "rotate": -80
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/p/portugal/old-portugal-football-shirt-s14405.html"],
+  "differences": [],
+  "notes": [
+    "Main photo with number 10, which is left out like the badges and names of other shirts.",
+    "The colour goes from dark burgundy to bright red with the light of each photo: it follows the main one.",
+    "The five small dots over the end of the left sleeve are those of the main photo; other shirts of the page have a small blue Dri-Fit tag there instead.",
+    "The hem of the real shirt is curved; the template has a straight one.",
+    "The words of the print inside the neck cannot be read in any photo: its lines are approximate."
+  ]
+}
