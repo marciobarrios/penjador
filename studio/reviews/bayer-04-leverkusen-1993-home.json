@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g27-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0d426c595021209c",
+    "photo": "f6752712adce3c4d",
+    "shirt": "Bayer 04 Leverkusen 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second92-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0d426c595021209c",
+    "photo": "f6752712adce3c4d",
+    "shirt": "Bayer 04 Leverkusen 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
