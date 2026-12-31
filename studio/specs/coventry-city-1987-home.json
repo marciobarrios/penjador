@@ -1,0 +1,458 @@
+{
+  "id": "coventry-city-1987-home",
+  "team": "Coventry City",
+  "season": "1987-88",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#86b4e2"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#a9cbee",
+      "start": -455.0,
+      "every": 12.6,
+      "width": 6.3
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#f4f5f7"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "vertical",
+          "color": "#86b4e2",
+          "start": -455.0,
+          "every": 12.6,
+          "width": 6.3
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#86b4e2"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#a9cbee",
+          "start": 32,
+          "every": 12.6,
+          "width": 6.3
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f4f5f7",
+          "at": [-6],
+          "width": 59
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/hummel-chevron-1987-coventry",
+          "color": "#86b4e2",
+          "at": -6,
+          "width": 49,
+          "every": 44,
+          "starts": [22, 22]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#f4f5f7"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#86b4e2",
+          "start": 32,
+          "every": 12.6,
+          "width": 6.3
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f4f5f7",
+          "at": [-6],
+          "width": 59
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/hummel-chevron-1987-coventry",
+          "color": "#86b4e2",
+          "at": -6,
+          "width": 49,
+          "every": 44,
+          "starts": [22, 22]
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#14203c",
+      "width": 3.2
+    },
+    {
+      "type": "line",
+      "color": "#dfe8f2",
+      "width": 0.9,
+      "path": "M200 755H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#86b4e2"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#a9cbee",
+          "start": 32,
+          "every": 12.6,
+          "width": 6.3
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f4f5f7",
+          "at": [-6],
+          "width": 59
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/hummel-chevron-1987-coventry",
+          "color": "#86b4e2",
+          "at": -6,
+          "width": 49,
+          "every": 44,
+          "starts": [22, 22]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#f4f5f7"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#86b4e2",
+          "start": 32,
+          "every": 12.6,
+          "width": 6.3
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f4f5f7",
+          "at": [-6],
+          "width": 59
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/hummel-chevron-1987-coventry",
+          "color": "#86b4e2",
+          "at": -6,
+          "width": 49,
+          "every": 44,
+          "starts": [22, 22]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 197,
+        "width": 293
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#f4f5f7"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "vertical",
+          "color": "#86b4e2",
+          "start": -455.0,
+          "every": 12.6,
+          "width": 6.3
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 288
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#86b4e2"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "vertical",
+          "color": "#a9cbee",
+          "start": -455.0,
+          "every": 12.6,
+          "width": 6.3
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#86b4e2"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#a9cbee",
+          "start": 32,
+          "every": 12.6,
+          "width": 6.3
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f4f5f7",
+          "at": [-6],
+          "width": 59
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/hummel-chevron-1987-coventry",
+          "color": "#86b4e2",
+          "at": -6,
+          "width": 49,
+          "every": 44,
+          "starts": [22, 22]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#f4f5f7"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#86b4e2",
+          "start": 32,
+          "every": 12.6,
+          "width": 6.3
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f4f5f7",
+          "at": [-6],
+          "width": 59
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/hummel-chevron-1987-coventry",
+          "color": "#86b4e2",
+          "at": -6,
+          "width": 49,
+          "every": 44,
+          "starts": [22, 22]
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#14203c",
+      "width": 3.2
+    },
+    {
+      "type": "line",
+      "color": "#14203c",
+      "width": 3.2,
+      "path": "M197 335L195 372M778 335L780 372"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#dfe8f2",
+      "at": [12, 15.5],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#f4f4f2",
+    "stand": {
+      "color": "#ecebe6"
+    }
+  },
+  "inside": "#e6ebf1",
+  "pieces": [
+    {
+      "piece": "makers/hummel-1990",
+      "x": 384,
+      "y": 252,
+      "width": 108,
+      "color": "#2b3f80"
+    },
+    {
+      "piece": "crests/coventry-city-1987",
+      "x": 591,
+      "y": 233,
+      "width": 70,
+      "height": 89
+    },
+    {
+      "piece": "sponsors/granada-bingo-1987-coventry",
+      "x": 492,
+      "y": 383,
+      "width": 239
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/c/coventry-city/old-coventry-city-football-shirt-s4832.html",
+    "https://www.oldfootballshirts.com/en/teams/c/coventry-city/old-coventry-city-football-shirt-s1545.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Worn in 1987-88 and 1988-89. The main photo has short sleeves and the sponsor; other photos have long sleeves or no sponsor, which are not drawn.",
+    "The crest is traced from the photo of the shirt, with the scroll of the FA Cup won at Wembley in 1987 above it.",
+    "The label in the neck is cut out or cannot be read on any photo, so it is not drawn.",
+    "The template shows a little more of the chevron band over the shoulder than a shirt seen from the front."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cfdbe8",
+            "path": "M424 110H428.5V240H424ZM433 110H437.5V240H433ZM442 110H446.5V240H442ZM451 110H455.5V240H451ZM460 110H464.5V240H460ZM469 110H473.5V240H469ZM478 110H482.5V240H478ZM487 110H491.5V240H487ZM496 110H500.5V240H496ZM505 110H509.5V240H505ZM514 110H518.5V240H514ZM523 110H527.5V240H523ZM532 110H536.5V240H532ZM541 110H545.5V240H541ZM550 110H554.5V240H550ZM559 110H563.5V240H559ZM568 110H572.5V240H568ZM577 110H581.5V240H577Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f4f2",
+            "path": "M420 105H580V117Q500 134 420 118Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9ccd0",
+            "width": 0.8,
+            "path": "M432 119.5Q500 133 572 118.5"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#14203c",
+            "width": 13.5,
+            "path": "M415 78C407 96 406 116 411 134C418 160 438 188 460 209C474 222 486 231 498 239"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f4f2",
+            "path": "M501 221L472 243.500L498 268L524 243Z"
+          },
+          {
+            "type": "line",
+            "color": "#14203c",
+            "width": 13.5,
+            "path": "M582 78C590 96 591 116 586 134C579 160 558 188 535 209C520 222 504 233 480 252"
+          },
+          {
+            "type": "line",
+            "color": "#a9a9aa",
+            "width": 1.1,
+            "path": "M500.5 221.500L475 242"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#14203c",
+            "width": 2.4,
+            "path": "M268 238L261 253.5M730 262L737 278"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cfdbe8",
+            "path": "M424 90H428.5V220H424ZM433 90H437.5V220H433ZM442 90H446.5V220H442ZM451 90H455.5V220H451ZM460 90H464.5V220H460ZM469 90H473.5V220H469ZM478 90H482.5V220H478ZM487 90H491.5V220H487ZM496 90H500.5V220H496ZM505 90H509.5V220H505ZM514 90H518.5V220H514ZM523 90H527.5V220H523ZM532 90H536.5V220H532ZM541 90H545.5V220H541ZM550 90H554.5V220H550ZM559 90H563.5V220H559ZM568 90H572.5V220H568ZM577 90H581.5V220H577Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#14203c",
+            "width": 10,
+            "path": "M412 80L426 103C435 124 443 137 450.5 149C460 164 480 188 500 211"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f4f2",
+            "path": "M501 192.500L478 217L500 234L523 204Z"
+          },
+          {
+            "type": "line",
+            "color": "#14203c",
+            "width": 10,
+            "path": "M588 80L574 103C565 124 557 137 549.5 149C540 164 520 188 489 224"
+          },
+          {
+            "type": "line",
+            "color": "#a3a3a5",
+            "width": 1.1,
+            "path": "M500 193.500L482.5 211.500"
+          }
+        ]
+      }
+    ]
+  }
+}
