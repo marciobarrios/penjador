@@ -36,6 +36,42 @@
           "color": "#d4141f"
         }
       ]
+    },
+    {
+      "type": "line",
+      "color": "#c8202f",
+      "width": 1.1,
+      "path": "M207.0 290.0L193.0 294.5M209.8 298.6L195.8 303.1M205.6 290.5L208.3 299.0M202.7 291.4L205.5 299.9M199.9 292.3L202.6 300.9M197.0 293.2L199.8 301.8M194.1 294.1L196.9 302.7"
+    },
+    {
+      "type": "line",
+      "color": "#fbfbfb",
+      "width": 1.1,
+      "path": "M768.0 290.0L782.0 294.5M765.2 298.6L779.2 303.1M769.4 290.5L766.7 299.0M772.3 291.4L769.5 299.9M775.1 292.3L772.4 300.9M778.0 293.2L775.2 301.8M780.9 294.1L778.1 302.7"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#f3d9da",
+          "width": 1.1,
+          "path": "M100 740H493M100 746H493"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#f3d9da",
+          "width": 1.1,
+          "path": "M100 747H493M100 753H493"
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -63,14 +99,14 @@
     {
       "type": "line",
       "color": "#c8202f",
-      "width": 1.3,
-      "path": "M205.0 297.4L202.5 300.8L200.0 297.8L197.5 301.3L195.0 298.3L192.5 301.7L190.0 298.7L187.5 302.2L185.0 299.2L182.5 302.6L180.0 299.6L177.5 303.0L175.0 300.1L172.5 303.5L170.0 300.5L167.5 303.9L165.0 301.0L162.5 304.4L160.0 301.4"
+      "width": 1.1,
+      "path": "M243.0 304.4L170.0 286.9M240.9 313.2L167.9 295.7M241.5 304.1L239.4 312.8M238.6 303.4L236.5 312.1M235.7 302.7L233.6 311.4M232.8 302.0L230.7 310.7M229.9 301.3L227.8 310.0M227.0 300.6L224.9 309.3M224.0 299.9L221.9 308.6M221.1 299.2L219.0 307.9M218.2 298.5L216.1 307.2M215.3 297.8L213.2 306.5M212.4 297.1L210.3 305.8M209.5 296.4L207.4 305.1M206.5 295.7L204.4 304.4M203.6 295.0L201.5 303.7M200.7 294.3L198.6 303.0M197.8 293.6L195.7 302.3M194.9 292.9L192.8 301.6M191.9 292.2L189.8 300.9M189.0 291.5L186.9 300.2M186.1 290.8L184.0 299.5M183.2 290.1L181.1 298.8M180.3 289.4L178.2 298.1M177.4 288.7L175.3 297.4M174.4 288.0L172.3 296.7M171.5 287.3L169.4 296.0"
     },
     {
       "type": "line",
       "color": "#fbfbfb",
-      "width": 1.3,
-      "path": "M770.0 297.4L772.5 300.8L775.0 297.8L777.5 301.3L780.0 298.3L782.5 301.7L785.0 298.7L787.5 302.2L790.0 299.2L792.5 302.6L795.0 299.6L797.5 303.0L800.0 300.1L802.5 303.5L805.0 300.5L807.5 303.9L810.0 301.0L812.5 304.4L815.0 301.4"
+      "width": 1.1,
+      "path": "M732.0 304.4L805.0 286.9M734.1 313.2L807.1 295.7M733.5 304.1L735.6 312.8M736.4 303.4L738.5 312.1M739.3 302.7L741.4 311.4M742.2 302.0L744.3 310.7M745.1 301.3L747.2 310.0M748.0 300.6L750.1 309.3M751.0 299.9L753.1 308.6M753.9 299.2L756.0 307.9M756.8 298.5L758.9 307.2M759.7 297.8L761.8 306.5M762.6 297.1L764.7 305.8M765.5 296.4L767.6 305.1M768.5 295.7L770.6 304.4M771.4 295.0L773.5 303.7M774.3 294.3L776.4 303.0M777.2 293.6L779.3 302.3M780.1 292.9L782.2 301.6M783.1 292.2L785.2 300.9M786.0 291.5L788.1 300.2M788.9 290.8L791.0 299.5M791.8 290.1L793.9 298.8M794.7 289.4L796.8 298.1M797.6 288.7L799.7 297.4M800.6 288.0L802.7 296.7M803.5 287.3L805.6 296.0"
     }
   ],
   "collar": {
@@ -135,7 +171,8 @@
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
     "In the photo picture the light strip inside the neck shows the edge of a label. It is a shadow of the shirt that was photographed for the template, and it cannot be taken away in the spec.",
-    "The sleeves of the pictures are spread and those of the photo hang down, so the Kappa figures are turned between the slant of the sleeve and the upright look of the photo."
+    "The sleeves of the pictures are spread and those of the photo hang down, so the Kappa figures are turned between the slant of the sleeve and the upright look of the photo.",
+    "The ladder stitching under the arms goes behind a fold of the sleeve in the photo, so where it ends is a guess."
   ],
   "neck": {
     "photo": [
