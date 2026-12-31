@@ -7,7 +7,7 @@
     "maker": "Puma",
     "sponsor": null,
     "colors": ["white", "black"],
-    "pattern": "solid"
+    "pattern": "stripes"
   },
   "status": "draft",
   "cut": "polo",
@@ -121,10 +121,10 @@
         "on": ["inside"],
         "pieces": [
           {
-            "piece": "makers/puma-1990-koln-label",
+            "piece": "makers/puma-1990-austria-label",
             "x": 499,
-            "y": 177,
-            "width": 33
+            "y": 172,
+            "width": 34
           }
         ]
       },
@@ -181,10 +181,10 @@
         "on": ["inside"],
         "pieces": [
           {
-            "piece": "makers/puma-1990-koln-label",
+            "piece": "makers/puma-1990-austria-label",
             "x": 498,
-            "y": 129,
-            "width": 30
+            "y": 125,
+            "width": 32
           }
         ]
       },
@@ -245,6 +245,6 @@
     "The match shirt of the last photo has a NEFF patch on the front, of one match. The other three have none, and it is left out.",
     "The crest is the printed one of the main photo, with a thin dark edge. Match shirts have it sewn on, with a wide black edge. The eagle is the federal one of Commons, with the same drawing.",
     "The real sleeves are gathered a little where the black band starts. Here they end open and flat.",
-    "The size and the small print of the label inside the neck cannot be read well. It is the Puma one of those years drawn for Cologne, whose shirt has the same design."
+    "The size and the small print of the label inside the neck cannot be read well. It is the Puma one of those years, white as in the main photo, with its small print only hinted at."
   ]
 }
