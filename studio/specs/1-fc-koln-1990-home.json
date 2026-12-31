@@ -96,13 +96,13 @@
     {
       "type": "cuff-lines",
       "color": "#d6202e",
-      "at": [14],
-      "width": 29
+      "at": [18],
+      "width": 37
     },
     {
       "type": "cuff-lines",
       "color": "#b01824",
-      "at": [28],
+      "at": [36],
       "width": 1
     }
   ],
