@@ -1,0 +1,134 @@
+[
+  {
+    "reviewer": "next245-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e8171f5dc655266c",
+    "photo": "bd79bd0d594ad8a4",
+    "shirt": "Standard Liège 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next247-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e8171f5dc655266c",
+    "photo": "bd79bd0d594ad8a4",
+    "shirt": "Standard Liège 1993-94 home",
+    "found": [
+      "Lower white bands (both): they start too high, almost touching the OPEL letters. Real: gap between the bottom of OPEL and the top of the three bands is about 0.11 of the OPEL width (nearly half a letter height); photo picture about 0.05, 3d about 0.03. Lower the tops of the bands (or keep them and check against standard-liege-1993-home.jpg)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next249-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "247b01fbadf4f87c",
+    "photo": "bd79bd0d594ad8a4",
+    "shirt": "Standard Liège 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next252-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "247b01fbadf4f87c",
+    "photo": "bd79bd0d594ad8a4",
+    "shirt": "Standard Liège 1993-94 home",
+    "found": [
+      "Maker logo (3d): a thin vertical slit at the middle of the chest cuts through the 'i' of 'adidas' and the middle bar of the mark above it, so the letter looks double; the real logo is whole, as in the photo picture."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next254-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d11bd8b6e94d9dcc",
+    "photo": "bd79bd0d594ad8a4",
+    "shirt": "Standard Liège 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next255-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d11bd8b6e94d9dcc",
+    "photo": "bd79bd0d594ad8a4",
+    "shirt": "Standard Liège 1993-94 home",
+    "found": [
+      "Collar bottom (photo and 3d): on the real shirt the two collar arms end on a curved seam that arches upwards, the red front rising into the bottom of the V (photo 2, above the adidas logo). Generated arms meet in a downward point with a crossover or seam there. Make the lower edge of the collar the upward arc of red."
+    ],
+    "isRightShirt": true,
+    "guessed": [
+      "back of the collar and neck label: no photo shows them"
+    ],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next258-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "284efe98456d4818",
+    "photo": "bd79bd0d594ad8a4",
+    "shirt": "Standard Liège 1993-94 home",
+    "found": [
+      "Lower white bands, 3d: they lean clearly more than the others, about 31 degrees from vertical (about 0.59 across for 1 down), while the upper bands of the same picture and both sets of the photo picture are about 24 degrees (0.45), and the real hem bands on the main photo about 21 degrees (0.38). Draw the lower bands of the 3d steeper so they match the upper ones and the real shirt."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next261-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "46da27642858ffe9",
+    "photo": "bd79bd0d594ad8a4",
+    "shirt": "Standard Liège 1993-94 home",
+    "found": [
+      "Crest monogram (photo and 3d): on photo 2 the gold L is a ribbon whose upper end curls over into a hook inside the upper bowl of the S; in the pictures the L stem is a straight thin line ending in a point, with no hook."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next263-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "47d5214942942df2",
+    "photo": "bd79bd0d594ad8a4",
+    "shirt": "Standard Liège 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next265-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "47d5214942942df2",
+    "photo": "bd79bd0d594ad8a4",
+    "shirt": "Standard Liège 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

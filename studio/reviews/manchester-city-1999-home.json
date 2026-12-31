@@ -1,0 +1,80 @@
+[
+  {
+    "reviewer": "next252-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e33872c6cc96cab8",
+    "photo": "577272169b52fc0e",
+    "shirt": "Manchester City 1999-01 home",
+    "found": [
+      "Crest, ship in the upper pale blue panel (photo and 3d): the real one (photos 2, 8 and 1) is a large sailing ship with masts and sails filling most of the panel, about two thirds of its height; generated it is a small low gold shape, about a third of the panel's height, that does not read as a ship."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next255-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "04b9046ff85a3c6e",
+    "photo": "577272169b52fc0e",
+    "shirt": "Manchester City 1999-01 home",
+    "found": [
+      "Hem corner (photo and 3d): the navy M.C.F.C. triangle is too narrow. On the flat shirt (photo 3) it is about 0.22 of the chest wide and 0.26 high, its cut running at about 50 degrees. Generated is about 0.17 wide and 0.25 high, a steeper cut. Widen it along the hem by about a quarter and move the letters with it."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next258-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c1f28460d1db2540",
+    "photo": "577272169b52fc0e",
+    "shirt": "Manchester City 1999-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next261-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c1f28460d1db2540",
+    "photo": "577272169b52fc0e",
+    "shirt": "Manchester City 1999-01 home",
+    "found": [
+      "Maker wordmark too big (photo and 3d): on the flat photos 3 and 4 'le coq sportif' is 0.14-0.155 of the chest wide and about 0.25 of the EIDOS width (1.2-1.5 crest widths); in the pictures it is 0.21 of the chest and 0.33 of EIDOS. It should be about 0.17 of the chest with EIDOS at 0.65."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next263-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "68e3af178c48cb9e",
+    "photo": "577272169b52fc0e",
+    "shirt": "Manchester City 1999-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next265-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "68e3af178c48cb9e",
+    "photo": "577272169b52fc0e",
+    "shirt": "Manchester City 1999-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
