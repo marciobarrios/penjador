@@ -1,0 +1,317 @@
+{
+  "id": "aston-villa-1993-away",
+  "team": "Aston Villa",
+  "season": "1993-95",
+  "kind": "away",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#17804f"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#1b1d28",
+      "bars": [
+        [450.5, 79],
+        [287, 81.5],
+        [611.5, 81.5],
+        [50, 155],
+        [775, 155]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#d6202b",
+      "bars": [
+        [281.5, 11],
+        [363.0, 11],
+        [445.0, 11],
+        [524.0, 11],
+        [606.0, 11],
+        [687.5, 11],
+        [195, 23],
+        [768, 22]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#17804f"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1b1d28",
+      "at": [74.5],
+      "width": 61
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1b1d28",
+      "at": [225],
+      "width": 118
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#d6202b",
+      "at": [44],
+      "width": 11
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#d6202b",
+      "at": [105],
+      "width": 11
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#d6202b",
+      "at": [166],
+      "width": 11
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#0d3f2a",
+      "at": [15],
+      "width": 1,
+      "opacity": 0.5,
+      "dash": [4, 2]
+    }
+  ],
+  "collar": {
+    "color": "#15151a",
+    "placket": "#1b1d28",
+    "stand": {
+      "color": "#15151a"
+    }
+  },
+  "inside": "#b9b4b8",
+  "pieces": [
+    {
+      "piece": "makers/asics-1993-villa-patch",
+      "x": 371,
+      "y": 222,
+      "width": 58
+    },
+    {
+      "piece": "crests/aston-villa-1993",
+      "x": 607,
+      "y": 214,
+      "width": 53
+    },
+    {
+      "piece": "sponsors/muller-1993",
+      "x": 490,
+      "y": 345,
+      "width": 194
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d79ba6",
+            "path": "M425 140H447V300H425Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d79ba6",
+            "path": "M533 140H547V300H533Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a5c2b2",
+            "path": "M547 140H580V300H547Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/asics-1993-label",
+            "x": 496,
+            "y": 163,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d6202b",
+            "path": "M452 214L468 214L501 264L503 280L488 272Q460 264 448 234Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d6202b",
+            "path": "M497 275L507 275L501.5 350Z"
+          },
+          {
+            "type": "line",
+            "color": "#0b0b10",
+            "width": 1.4,
+            "path": "M507 275L502 350"
+          },
+          {
+            "type": "line",
+            "color": "#0b0b10",
+            "width": 1,
+            "path": "M502 350H526"
+          },
+          {
+            "type": "shape",
+            "color": "#d6202b",
+            "path": "M572 190L560 200L548 220L530 243L516 259L503 265L500 286Q520 274 542 266Q564 256 568 238Z"
+          },
+          {
+            "type": "line",
+            "color": "#0b0b10",
+            "width": 1.3,
+            "path": "M500 286Q520 274 542 266Q564 256 568 238"
+          },
+          {
+            "type": "line",
+            "color": "#5b0a12",
+            "width": 1.8,
+            "path": "M556 234L552 247"
+          },
+          {
+            "type": "shape",
+            "color": "#15161c",
+            "path": "M510.4 287A4.6 4.6 0 1 0 519.6 287A4.6 4.6 0 1 0 510.4 287Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a3c48",
+            "path": "M512.4 287A2.6 2.6 0 1 0 517.6 287A2.6 2.6 0 1 0 512.4 287Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d79ba6",
+            "path": "M425 80H447V240H425Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d79ba6",
+            "path": "M527 80H541V240H527Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a5c2b2",
+            "path": "M541 80H570V240H541Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/asics-1993-label",
+            "x": 494,
+            "y": 124,
+            "width": 44
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d6202b",
+            "width": 4,
+            "path": "M446 160L490 222"
+          },
+          {
+            "type": "line",
+            "color": "#d6202b",
+            "width": 4,
+            "path": "M554 156L540 185"
+          },
+          {
+            "type": "line",
+            "color": "#d6202b",
+            "width": 4,
+            "path": "M524 208L519 216"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d6202b",
+            "path": "M440 152L456 152L500 212L502 230L490 226Q456 204 440 170Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d6202b",
+            "path": "M496 222L506 222L501 292Z"
+          },
+          {
+            "type": "line",
+            "color": "#0b0b10",
+            "width": 1.4,
+            "path": "M506 222L501.5 292"
+          },
+          {
+            "type": "line",
+            "color": "#0b0b10",
+            "width": 1,
+            "path": "M501.5 292H524"
+          },
+          {
+            "type": "shape",
+            "color": "#d6202b",
+            "path": "M556 148L540 155L521 192L502 213L499 233Q520 222 536 212Q554 196 557 170Z"
+          },
+          {
+            "type": "line",
+            "color": "#0b0b10",
+            "width": 1.3,
+            "path": "M499 233Q520 222 536 212Q554 196 557 170"
+          },
+          {
+            "type": "line",
+            "color": "#5b0a12",
+            "width": 1.8,
+            "path": "M545 172L539 185"
+          },
+          {
+            "type": "shape",
+            "color": "#15161c",
+            "path": "M509.6 235A4.4 4.4 0 1 0 518.4 235A4.4 4.4 0 1 0 509.6 235Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a3c48",
+            "path": "M511.5 235A2.5 2.5 0 1 0 516.5 235A2.5 2.5 0 1 0 511.5 235Z"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/a/aston-villa/old-aston-villa-football-shirt-s1583.html",
+    "https://www.oldfootballshirts.com/en/teams/a/aston-villa/old-aston-villa-football-shirt-s6117.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The orange behind the sponsor in the main photo is a faded red: most of the other photos show it red.",
+    "The maker's patch is the one with the word alone, as in the main photo. One photo has a later patch with the spiral, and some shirts of 1993-94 say muller yogurt.",
+    "The crest was traced from a match shirt with the League Cup final embroidery above it, which is left out, as are the Premier League badges.",
+    "The stripes seen through the cloth inside the neck are only suggested."
+  ]
+}
