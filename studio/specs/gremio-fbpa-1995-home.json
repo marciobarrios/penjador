@@ -105,6 +105,26 @@
       "width": 1,
       "opacity": 0.7,
       "dash": [3, 1.2]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/renner-1995-gremio-sleeve-patches-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/renner-1995-gremio-sleeve-patches-3d"
+        }
+      ]
     }
   ],
   "collar": {
@@ -147,6 +167,21 @@
             "x": 502,
             "y": 170,
             "width": 38
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a181d",
+            "path": "M382.4 136.2L382.9 137.7L382.6 139.2L382.6 140.6L382.2 142.1L381.6 143.6L380.7 145.0L379.4 146.5L378.5 147.9L377.7 149.4L377.2 150.9L377.0 152.3L376.5 153.8L376.9 155.3L377.5 156.7L378.3 158.2L379.2 159.7L380.1 161.1L380.4 162.6L380.9 164.1L381.6 165.5L381.6 167.0L381.7 168.5L381.6 169.9L380.8 171.4L380.4 172.9L380.0 174.3L379.3 175.8L379.2 177.2L379.4 178.7L379.5 180.2L380.3 181.6L381.4 183.1L382.2 184.6L383.5 186.0L384.9 187.5L385.7 189.0L386.7 190.4L387.5 191.9L387.5 193.4L387.6 194.8L387.5 196.3L386.8 197.8L386.4 199.2L386.0 200.7L385.2 202.1L385.1 203.6L385.3 205.1L385.3 206.5L386.1 208.0L387.2 209.5L387.9 210.9L389.3 212.4L390.7 213.9L391.5 215.3L392.5 216.8L393.3 218.3L393.4 219.7L393.5 221.2L393.5 222.7L392.7 224.1L392.3 225.6L391.9 227.1L391.1 228.5L391.0 230.0L391.2 231.4L391.1 232.9L385.1 232.9L384.6 230.0L383.2 224.1L382.2 218.3L380.7 212.4L379.3 206.5L378.3 200.7L376.8 194.8L375.3 189.0L374.4 183.1L372.9 177.2L371.4 171.4L370.5 165.5L370.5 159.7L370.5 153.8L371.0 147.9L371.4 142.1L371.9 136.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#5688bd",
+            "path": "M628.4 140.1L627.6 141.6L626.5 143.1L626.2 144.5L626.2 146.0L626.6 147.5L627.2 148.9L627.5 150.4L628.5 151.9L629.4 153.3L630.1 154.8L630.6 156.3L630.4 157.7L630.2 159.2L629.8 160.6L629.1 162.1L628.2 163.6L626.8 165.0L625.9 166.5L625.2 168.0L624.8 169.4L624.2 170.9L624.4 172.4L625.0 173.8L625.7 175.3L626.6 176.8L627.1 178.2L627.9 179.7L628.5 181.2L628.9 182.6L628.9 184.1L628.1 185.5L627.5 187.0L626.6 188.5L625.7 189.9L624.8 191.4L623.5 192.9L623.0 194.3L622.7 195.8L622.8 197.3L623.2 198.7L623.4 200.2L624.3 201.7L625.2 203.1L626.1 204.6L626.3 206.1L626.8 207.5L627.0 209.0L626.8 210.4L626.3 211.9L625.0 213.4L624.1 214.8L623.2 216.3L622.4 217.8L621.7 219.2L620.8 220.7L620.8 222.2L621.1 223.6L621.7 225.1L622.5 226.6L622.9 228.0L623.8 229.5L624.6 231.0L625.2 232.4L625.0 233.9L624.9 235.4L631.0 235.4L631.0 233.9L631.5 228.0L632.0 222.2L632.5 216.3L633.0 210.4L633.4 204.6L633.9 198.7L633.9 192.9L634.4 187.0L634.9 181.2L635.4 175.3L635.9 169.4L636.4 163.6L636.4 157.7L636.9 151.9L637.3 146.0L637.8 140.1Z"
           }
         ]
       },
@@ -277,6 +312,21 @@
         "on": ["collar"],
         "layers": [
           {
+            "type": "shape",
+            "color": "#1a181d",
+            "path": "M387.3 93.3L386.9 95.3L385.5 97.3L384.3 99.3L382.9 101.3L382.7 103.3L383.2 105.3L383.6 107.3L384.9 109.3L386.2 111.3L387.7 113.3L387.9 115.3L388.0 117.3L387.7 119.3L386.3 121.3L385.8 123.3L385.6 125.3L386.0 127.3L387.1 129.3L388.8 131.3L391.5 133.3L393.4 135.3L394.9 137.3L395.9 139.3L396.1 141.3L395.8 143.3L395.1 145.3L394.5 147.3L394.3 149.3L394.7 151.3L395.7 153.3L397.4 155.3L399.3 157.3L400.6 159.3L402.2 161.3L403.2 163.3L403.5 165.3L403.2 167.3L402.6 169.3L402.0 171.3L401.7 173.3L402.0 175.3L402.0 176.0L396.0 176.0L395.3 173.3L392.7 165.3L390.7 157.3L388.0 149.3L385.3 141.3L382.7 133.3L379.3 125.3L377.3 117.3L376.0 109.3L376.7 101.3L376.7 93.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#699fd8",
+            "path": "M601.6 86.0L601.5 88.0L602.1 90.0L603.9 92.0L605.3 94.0L607.2 96.0L608.6 98.0L608.6 100.0L607.9 102.0L607.4 104.0L606.0 106.0L604.9 108.0L603.5 110.0L603.6 112.0L603.7 114.0L604.9 116.0L605.6 118.0L606.1 120.0L606.0 122.0L605.2 124.0L604.3 126.0L602.4 128.0L600.4 130.0L598.6 132.0L597.5 134.0L597.7 136.0L597.9 138.0L598.6 140.0L599.3 142.0L600.3 144.0L600.0 146.0L599.0 148.0L597.4 150.0L596.0 152.0L594.1 154.0L592.4 156.0L592.1 158.0L591.9 160.0L592.2 162.0L593.6 164.0L594.2 166.0L594.4 168.0L594.7 170.0L600.7 170.0L601.3 166.0L603.3 158.0L604.7 150.0L606.7 142.0L608.7 134.0L611.3 126.0L613.3 118.0L614.7 110.0L614.7 102.0L613.3 94.0L612.7 86.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
             "type": "line",
             "color": "#c9c3b4",
             "width": 1.1,
@@ -388,24 +438,6 @@
       "color": "#f6f5f1"
     }
   ],
-  "sleevePieces": [
-    {
-      "piece": "sponsors/renner-1995-gremio-sleeve-patch",
-      "x": 93,
-      "y": 148,
-      "width": 66,
-      "height": 77,
-      "rotate": 80
-    },
-    {
-      "piece": "sponsors/renner-1995-gremio-sleeve-patch",
-      "x": 882,
-      "y": 148,
-      "width": 66,
-      "height": 77,
-      "rotate": -80
-    }
-  ],
   "sources": [
     "https://www.oldfootballshirts.com/en/teams/g/gremio/old-gremio-football-shirt-s64859.html",
     "https://www.oldfootballshirts.com/en/teams/g/gremio/old-gremio-football-shirt-s4803.html"
@@ -414,7 +446,9 @@
   "notes": [
     "The main photo was taken in warm light, which turns the white to cream and the black to brown. Whites, black and light blue are corrected with the photos of page 4803.",
     "The signatures on the shirt of the main photo are left out.",
-    "The wavy edge of the collar is drawn only as its zigzag line: the template has a straight edge.",
-    "Photos 3 and 4 are of the same design with another collar (straight lines) and other sleeves; the drawing follows the main photo."
+    "Photos 3 and 4 are of the same design with another collar (straight lines) and other sleeves; the drawing follows the main photo.",
+    "The scalloped edge of the collar is cut inside the straight edge of the template, so the leaves are about 1% of the chest narrower at the notches; a faint line of the light of the template stays where its edge was.",
+    "The sleeve patches are straight rectangles on purpose. The S-shaped wave in the main photo and photo 3 is the fold of the sleeve, which runs along the white stripe under the patch and also breaks the letters RENNER; where the patch lies flat (left sleeve of photo 3, both sleeves of photo 2) its edges and bands are straight.",
+    "Size of the sleeve patches, against one black, white, blue and white of the body: 0.43 wide and 0.50 tall. The width is from the main photo and photo 3, the height from the sides that lie flat in photos 2 and 3."
   ]
 }
