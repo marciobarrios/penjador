@@ -24,5 +24,29 @@
     "isRightShirt": true,
     "guessed": [],
     "isRequestDone": null
+  },
+  {
+    "reviewer": "fix15-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a525bea51839faf3",
+    "photo": "9bda8da4c19fce3e",
+    "shirt": "Ajax 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix21-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a525bea51839faf3",
+    "photo": "9bda8da4c19fce3e",
+    "shirt": "Ajax 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
   }
 ]
