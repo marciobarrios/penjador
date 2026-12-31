@@ -1,0 +1,82 @@
+[
+  {
+    "reviewer": "first159-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3f04c8658058207a",
+    "photo": "dcb4ea29f59d764f",
+    "shirt": "Chelsea 1999-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second162-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3f04c8658058207a",
+    "photo": "dcb4ea29f59d764f",
+    "shirt": "Chelsea 1999-01 home",
+    "found": [
+      "Shoulder/sleeve tape, photo and 3d: the real tape is a straight band with straight edge stripes and only large concentric Umbro diamonds in a row (photos .4, .11, .21, .45, .51); ours draws wavy, scalloped outlines pinching in around the diamonds plus a small linking diamond between each pair, a chain pattern the real shirt does not have."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first166-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "548eba11332cff28",
+    "photo": "dcb4ea29f59d764f",
+    "shirt": "Chelsea 1999-01 home",
+    "found": [
+      "Sleeve cuffs: real white-blue-white rib is broad (main photo about 35 px of 1118 wide, roughly 0.08-0.09 of the AUTOGLASS width; same in photos 31/32); generated is about half that (about 0.05 of the AUTOGLASS width). Photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth170-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "08de4a622a6ecc3b",
+    "photo": "dcb4ea29f59d764f",
+    "shirt": "Chelsea 1999-01 home",
+    "found": [
+      "Hem: the real shirt has a wide hem band across the whole bottom, set off by a horizontal double seam (main photo, .2, .8, .10, .12, .34), and the centre pinstripes stop above it. Generated: the pinstripes run down to the bottom edge and there is only a very faint thin line, no band (both).",
+      "Shoulder tape: on the real shirt the thin lines edging the diamond tape are continuous woven stripes (.11, .32). Generated: the line under the diamonds is a row of separate dashes that reads like stitching (both).",
+      "Side vents: the real shirt has a white piping tick at both bottom corners. 3d: only the one at the viewer's left shows; the right one is practically gone (3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second173-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "578572fa350a4662",
+    "photo": "dcb4ea29f59d764f",
+    "shirt": "Chelsea 1999-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third174-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "578572fa350a4662",
+    "photo": "dcb4ea29f59d764f",
+    "shirt": "Chelsea 1999-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
