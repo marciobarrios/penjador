@@ -1,0 +1,78 @@
+[
+  {
+    "reviewer": "big30-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8d6c8e07b09c33d6",
+    "photo": "1518f0fba2bc522e",
+    "shirt": "Manchester City 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "second38-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8d6c8e07b09c33d6",
+    "photo": "1518f0fba2bc522e",
+    "shirt": "Manchester City 1991-92 home",
+    "found": [
+      "Fabric print (photo and 3d): on the real shirt the 'MCFc' lettering and its chevrons run in DIAGONAL rows, tilted about 30 degrees and descending to the viewer's right (front .3 and .4, back .5). The generated ones set the lettering in level, horizontal rows with upright letters. Rotate the lettering/chevron layer of the print to the real angle."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "fix49-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5eddaaa1d0a45624",
+    "photo": "1518f0fba2bc522e",
+    "shirt": "Manchester City 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "second52-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5eddaaa1d0a45624",
+    "photo": "1518f0fba2bc522e",
+    "shirt": "Manchester City 1991-92 home",
+    "found": [
+      "Right-sleeve navy bands (viewer's left): on the flat front view (.3) the upper band runs towards the outer edge of the sleeve as it goes down, and the lower band has its torn end at the upper, shoulder side, then a long leg down to the outer side and a short leg turning back near the cuff. Generated: the bands lean the other way relative to the sleeve axis, the lower band has two similar legs with its torn end at the bottom near the cuff and a plain top. Both photo and 3d. (The turned sleeves in .4 and the main mannequin shot .jpg look closer to ours; judge against .3.)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "fix62-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8e10338d9ecf0262",
+    "photo": "1518f0fba2bc522e",
+    "shirt": "Manchester City 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "second68-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8e10338d9ecf0262",
+    "photo": "1518f0fba2bc522e",
+    "shirt": "Manchester City 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  }
+]

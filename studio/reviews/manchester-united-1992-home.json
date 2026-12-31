@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "fix43-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b7cee01dba53df7d",
+    "photo": "ad4879fe53d1e0c3",
+    "shirt": "Manchester United 1992-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second52-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b7cee01dba53df7d",
+    "photo": "ad4879fe53d1e0c3",
+    "shirt": "Manchester United 1992-94 home",
+    "found": [
+      "Sponsor SHARP: real letters read as solid white with only a faint stitch line hugging the edge (photos .12, .11); the generated letters have a clearly grey line well inside the outline, so they look like double-line lettering. Both photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix62-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c308853c6a8040d4",
+    "photo": "ad4879fe53d1e0c3",
+    "shirt": "Manchester United 1992-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second68-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c308853c6a8040d4",
+    "photo": "ad4879fe53d1e0c3",
+    "shirt": "Manchester United 1992-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

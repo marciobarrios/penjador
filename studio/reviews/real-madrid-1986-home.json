@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "g10-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "129f56ab72ecccbc",
+    "photo": "3bfb541ae402e648",
+    "shirt": "Real Madrid 1986-87 home",
+    "found": [
+      "Sleeve tape (photo and 3d, both sleeves): the real hummel tape shows complete purple chevrons (V/arrow shapes) along the sleeve from shoulder to end; ours shows only one half of each, as parallel slanted bars running off the sleeve outline. Move the tape inboard (or make it wide enough on the visible face) so both arms of every chevron show, apex toward the cuff."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g13-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c1e2502984cc08b5",
+    "photo": "3bfb541ae402e648",
+    "shirt": "Real Madrid 1986-87 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second53-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c1e2502984cc08b5",
+    "photo": "3bfb541ae402e648",
+    "shirt": "Real Madrid 1986-87 home",
+    "found": [
+      "Sleeve/shoulder tape (photo and 3d): on the real short sleeves lying flat and open (.9, .10, .5 right side) the purple/white tape seen from the front is a narrow strip, about 3% of the body width, with short slanted stripes. Ours shows straight stripes on a strip about 5-7% of the body width, so the stripes are much longer and bolder. Narrow the tape to about 60% of its current width (keep the same lean: \\ left, / right), with the stripe pitch a little finer."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix63-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f4168da302811ccd",
+    "photo": "3bfb541ae402e648",
+    "shirt": "Real Madrid 1986-87 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second67-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f4168da302811ccd",
+    "photo": "3bfb541ae402e648",
+    "shirt": "Real Madrid 1986-87 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
