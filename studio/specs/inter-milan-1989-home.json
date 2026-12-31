@@ -28,10 +28,29 @@
       "color": "#1a1a1d"
     },
     {
-      "type": "shoulder-lines",
-      "color": "#2f6cbc",
-      "at": [54, 182],
-      "width": 64
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#2f6cbc",
+          "at": [94, 222],
+          "width": 64
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#2f6cbc",
+          "at": [54, 182],
+          "width": 64
+        }
+      ]
     },
     {
       "type": "cuff-lines",
@@ -285,8 +304,8 @@
   "sleevePieces": [
     {
       "piece": "crests/inter-1989-sleeve",
-      "x": 135,
-      "y": 106,
+      "x": 128,
+      "y": 129,
       "width": 54,
       "rotate": 79
     }
@@ -298,6 +317,6 @@
   "notes": [
     "Drawn from the four photos of one page, which are of two shirts: a match-worn one and a replica.",
     "The blue is darker in the photos of the first shirt than in those of the second. It is drawn between them.",
-    "The round badge is sewn on the black stripe along the fold of the right sleeve. Laid flat, part of it goes behind, as in the photo of the whole second shirt, so it is cut by the edge."
+    "The round badge is sewn whole on a full black stripe of the right sleeve, with its top towards the shoulder. In the main photo the sleeve hangs, so the badge looks upright; on our open sleeve it follows the sleeve. The stripes of that sleeve start with the full black one, as in the main photo."
   ]
 }
