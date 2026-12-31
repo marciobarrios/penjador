@@ -281,7 +281,8 @@
     "The print is traced from the back of photo 12 and laid as on the main photo, where its large points look up. Other shirts have it upside down or shifted: it depends on how the cloth was cut.",
     "The sponsor is as large as on the main photo; on larger sizes it takes less of the chest.",
     "League badges on the sleeves of some photos and the long sleeves with white cuffs are left out.",
-    "In the 3D picture the neck is shallower and lower on one side: that is the shape of the template of the round neck."
+    "In the 3D picture the neck is shallower and lower on one side: that is the shape of the template of the round neck.",
+    "3D picture: the neck is shallower than on the photos, because the round-neck template of the 3D picture has a shallow neck. This is a limit of the template and cannot be corrected in this spec."
   ],
   "neck": {
     "photo": [

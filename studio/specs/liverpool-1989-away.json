@@ -308,7 +308,8 @@
   "notes": [
     "The sponsor is as large as on the main photo, a small size; on larger sizes it takes less of the chest.",
     "The print moves with the cut of the cloth from one shirt to another; it is laid as on the main photo.",
-    "In the 3D picture the neck is shallower and lower on one side: that is the shape of the template of the round neck."
+    "In the 3D picture the neck is shallower and lower on one side: that is the shape of the template of the round neck.",
+    "3D picture: the neck is shallower than on the photos, because the round-neck template of the 3D picture has a shallow neck. This is a limit of the template and cannot be corrected in this spec."
   ],
   "neck": {
     "photo": [
