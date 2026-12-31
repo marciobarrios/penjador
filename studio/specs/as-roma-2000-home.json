@@ -40,6 +40,26 @@
       "at": [13],
       "width": 1.1,
       "opacity": 0.9
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-2000-roma-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-2000-roma-sleeves-3d"
+        }
+      ]
     }
   ],
   "collar": {
@@ -73,32 +93,6 @@
       "y": 358,
       "width": 228,
       "color": "#f8f6f6"
-    }
-  ],
-  "sleevePieces": [
-    {
-      "piece": "makers/kappa-omini",
-      "x": 138,
-      "y": 143,
-      "width": 62,
-      "rotate": 79.4,
-      "color": "#f5a01f",
-      "outline": {
-        "color": "#1d1014",
-        "width": 1.7
-      }
-    },
-    {
-      "piece": "makers/kappa-omini",
-      "x": 837,
-      "y": 143,
-      "width": 62,
-      "rotate": -79.4,
-      "color": "#f5a01f",
-      "outline": {
-        "color": "#1d1014",
-        "width": 1.7
-      }
     }
   ],
   "neck": {

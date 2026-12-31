@@ -18,7 +18,7 @@
       "type": "pattern",
       "piece": "patterns/umbro-1990-diamonds",
       "color": "#5b97f0",
-      "opacity": 0.045
+      "opacity": 0.17
     },
     {
       "type": "line",
@@ -40,7 +40,7 @@
       "type": "pattern",
       "piece": "patterns/umbro-1990-diamonds",
       "color": "#5b97f0",
-      "opacity": 0.045
+      "opacity": 0.17
     },
     {
       "type": "shape",
@@ -383,6 +383,7 @@
   "notes": [
     "Drawn from the two photos of its page. The second one shows the print best, and the first one the woven diamonds and the label.",
     "The print of the body was traced from the second photo. What the shop's watermark, the sponsor and the badge hide was completed by eye, and the sleeves repeat the cloth of the body, because no photo shows them flat.",
+    "The cloth has a woven pattern of large nested diamonds that depends on the light: under the flash of the first photo it is clear all over, and in the even light of the second it can hardly be seen. It is drawn in between, so that it can be made out at normal size but stays behind the print.",
     "The label inside is faded in both photos: only the diamond and the word can be read.",
     "The white pieces of the sleeves go over to the back. Only their front half can be seen here."
   ]
