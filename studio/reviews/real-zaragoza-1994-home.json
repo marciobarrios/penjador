@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g14-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1069dfeca6410269",
+    "photo": "96624cdd2d8b9050",
+    "shirt": "Real Zaragoza 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second59-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1069dfeca6410269",
+    "photo": "96624cdd2d8b9050",
+    "shirt": "Real Zaragoza 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

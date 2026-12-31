@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g15-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dbc4c280dd7b8ef7",
+    "photo": "a508dc6c18ce3274",
+    "shirt": "Manchester United 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second56-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dbc4c280dd7b8ef7",
+    "photo": "a508dc6c18ce3274",
+    "shirt": "Manchester United 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
