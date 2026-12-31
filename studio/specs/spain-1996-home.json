@@ -17,7 +17,8 @@
     },
     {
       "type": "pattern",
-      "piece": "patterns/adidas-1996-spain-ball"
+      "piece": "patterns/adidas-1996-spain-ball",
+      "opacity": 0.55
     },
     {
       "type": "group",
@@ -435,7 +436,7 @@
       "piece": "crests/spain-1996-sleeve-flag",
       "x": 897,
       "y": 166,
-      "width": 56,
+      "width": 71,
       "rotate": -80
     }
   ],
