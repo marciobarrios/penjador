@@ -1,0 +1,381 @@
+{
+  "id": "aberdeen-1990-home",
+  "team": "Aberdeen",
+  "season": "1990-92",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Umbro",
+    "sponsor": "Abtrust",
+    "colors": ["red", "white"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c81822"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1990-aberdeen-shards"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c81822"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1990-aberdeen-shards"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#a81424",
+          "at": [25.5],
+          "width": 51
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#d6868a",
+          "at": [25.5],
+          "width": 51,
+          "dash": [1.9, 1.8]
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#7d0b17",
+          "at": [51.5],
+          "width": 1.2,
+          "opacity": 0.8
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#a81424",
+          "at": [18.5],
+          "width": 37
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#d6868a",
+          "at": [18.5],
+          "width": 37,
+          "dash": [1.9, 1.8]
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#7d0b17",
+          "at": [37.5],
+          "width": 1.2,
+          "opacity": 0.8
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#ad131f",
+    "stand": {
+      "color": "#ad131f"
+    },
+    "placket": "#c81822",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c81822",
+            "path": "M430 190H580V330H430Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1990-aberdeen-shards",
+            "x": 493.5,
+            "y": 495.3,
+            "width": 1832,
+            "height": 783
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b8505a",
+            "path": "M400 60H600V300H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3ece4",
+            "path": "M441 221L486 210.5L501 208L516 210.5L567 221L504 322Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbf8f3",
+            "path": "M505 216L561 222L522 272L506 292Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c9b6a8",
+            "path": "M498.5 220L504.5 226Q506.5 256 502.5 286Q499 282 498.5 250Z"
+          },
+          {
+            "type": "line",
+            "color": "#a08d82",
+            "width": 1,
+            "path": "M504.5 226Q506.5 256 502.5 286"
+          },
+          {
+            "type": "line",
+            "color": "#8e1019",
+            "width": 1.2,
+            "path": "M441 222L504 322L567 222"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ad131f",
+            "path": "M425 140L430 160C433 172 437 181 443 190C452 202 480 209 494 212L492 216C478 215 460 219 447 224L425 228Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ad131f",
+            "path": "M577 140L572 162C569 174 567 184 561 194C552 204 524 209 509 212L511 216C526 215 545 219 562 224L580 228Z"
+          },
+          {
+            "type": "line",
+            "color": "#7c0b15",
+            "width": 1,
+            "path": "M447 224C460 219 478 215 492 216M562 224C545 219 526 215 511 216"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c3121f",
+            "width": 2.4,
+            "path": "M493 216Q504 216 504.5 221Q504 225 493 223"
+          },
+          {
+            "type": "shape",
+            "color": "#5a070e",
+            "path": "M482 219A7 7 0 1 0 496 219A7 7 0 1 0 482 219Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b3101c",
+            "path": "M483.2 219A5.8 5.8 0 1 0 494.8 219A5.8 5.8 0 1 0 483.2 219Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d0911",
+            "path": "M486 219A3 3 0 1 0 492 219A3 3 0 1 0 486 219Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f29a92",
+            "path": "M485.4 216A1.3 1.3 0 1 0 488 216A1.3 1.3 0 1 0 485.4 216Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#efc9bb",
+            "width": 1.9,
+            "path": "M381.3 131.8L387.7 133.0 M380.9 135.3L388.2 136.7 M380.4 138.9L387.7 140.3 M380.4 142.5L387.2 143.9 M380.4 146.1L387.2 147.5 M379.9 149.7L386.7 151.1 M379.9 153.4L386.2 154.6 M379.4 156.9L386.2 158.3 M379.4 160.5L386.2 161.9 M379.4 164.1L386.2 165.5 M379.9 167.7L387.2 169.1 M380.9 171.3L387.7 172.7 M381.3 174.9L388.7 176.3 M382.3 178.5L389.6 179.9 M383.3 182.1L390.6 183.5 M384.3 185.7L391.1 187.1 M384.8 189.3L392.1 190.7 M385.7 192.9L393.1 194.3 M386.2 196.4L394.0 198.0 M387.2 200.0L395.0 201.6 M388.2 203.6L396.0 205.2 M389.2 207.2L397.0 208.8 M390.1 210.8L397.9 212.4 M391.1 214.4L398.9 216.0 M391.6 218.0L399.9 219.6 M392.6 221.6L400.9 223.2 M393.6 225.2L401.9 226.8 M394.0 228.7L403.3 230.5 M395.5 232.3L404.3 234.1 M395.5 236.1L402.3 237.5 M620.6 136.4L625.0 135.6 M620.1 140.4L628.4 138.8 M620.1 144.0L627.9 142.4 M620.1 147.6L627.9 146.0 M620.1 151.1L627.4 149.7 M620.1 154.7L627.4 153.3 M619.6 158.3L627.0 156.9 M619.6 161.9L627.0 160.5 M619.1 165.5L626.5 164.1 M619.1 169.1L626.5 167.7 M618.7 172.7L626.0 171.3 M618.2 176.4L626.0 174.8 M617.7 180.0L625.5 178.4 M617.2 183.6L625.5 182.0 M617.2 187.2L625.0 185.6 M616.7 190.8L625.0 189.2 M616.2 194.4L624.5 192.8 M615.7 198.1L624.5 196.3 M615.2 201.6L623.5 200.0 M614.7 205.3L623.5 203.5 M614.7 208.8L623.0 207.2 M613.8 212.5L623.0 210.7 M613.8 216.1L622.6 214.3 M612.8 219.7L622.1 217.9 M612.8 223.3L622.1 221.5 M611.8 227.0L621.6 225.0 M611.3 230.6L621.1 228.6 M610.8 234.2L620.6 232.2"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c81822",
+            "path": "M430 110H580V250H430Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1990-aberdeen-shards",
+            "x": 500,
+            "y": 415.3,
+            "width": 1764,
+            "height": 735
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b8505a",
+            "path": "M400 60H600V300H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3ece4",
+            "path": "M443 157L484 148.5L499 146L514 148.5L556 157L501.5 253Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbf8f3",
+            "path": "M503.5 150L550 158L520.5 204L504.5 224Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c9b6a8",
+            "path": "M497.0 154L503.0 160Q505.0 190 501.0 218Q497.5 214 497.0 184Z"
+          },
+          {
+            "type": "line",
+            "color": "#a08d82",
+            "width": 1,
+            "path": "M503.0 160Q505.0 190 501.0 218"
+          },
+          {
+            "type": "line",
+            "color": "#8e1019",
+            "width": 1.2,
+            "path": "M443 158L501.5 253L556 158"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ad131f",
+            "path": "M425 90L430 100C433 112 438 124 446 133C456 142 480 147 493 149.500L491 153C478 153 464 155 452 161L432 165Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ad131f",
+            "path": "M566 90L560 100C557 114 552 126 545 134C536 142 518 147 505 149.500L507 153C520 153 533 154 545 158L566 164Z"
+          },
+          {
+            "type": "line",
+            "color": "#7c0b15",
+            "width": 1,
+            "path": "M452 161C464 155 478 153 491 153M545 158C533 154 520 153 507 153"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c3121f",
+            "width": 2.4,
+            "path": "M491.5 151Q502.5 151 503.0 156Q502.5 160 491.5 158"
+          },
+          {
+            "type": "shape",
+            "color": "#5a070e",
+            "path": "M480.5 154A7 7 0 1 0 494.5 154A7 7 0 1 0 480.5 154Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b3101c",
+            "path": "M481.7 154A5.8 5.8 0 1 0 493.3 154A5.8 5.8 0 1 0 481.7 154Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d0911",
+            "path": "M484.5 154A3 3 0 1 0 490.5 154A3 3 0 1 0 484.5 154Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f29a92",
+            "path": "M483.9 151A1.3 1.3 0 1 0 486.5 151A1.3 1.3 0 1 0 483.9 151Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#efc9bb",
+            "width": 1.75,
+            "path": "M386.0 82.9L390.0 83.7 M384.0 86.0L390.0 87.2 M384.0 89.4L389.3 90.4 M384.0 92.7L389.3 93.7 M385.3 96.1L389.3 96.9 M384.7 99.3L389.3 100.3 M384.7 102.6L389.3 103.6 M384.7 105.9L390.0 106.9 M384.7 109.2L390.0 110.2 M384.7 112.3L391.3 113.7 M385.3 115.6L392.0 117.0 M386.7 118.9L393.3 120.3 M388.0 122.3L394.0 123.5 M388.7 125.5L395.3 126.9 M390.0 128.8L396.7 130.2 M391.3 132.1L398.0 133.5 M392.0 135.4L398.7 136.8 M393.3 138.7L400.0 140.1 M394.7 142.0L401.3 143.4 M396.0 145.3L402.7 146.7 M396.7 148.6L403.3 150.0 M398.0 152.0L404.0 153.2 M398.7 155.2L405.3 156.6 M400.0 158.5L406.7 159.9 M400.7 161.8L407.3 163.2 M402.0 165.1L408.7 166.5 M402.7 168.4L410.0 169.8 M404.0 171.7L410.7 173.1 M404.7 175.0L412.0 176.4 M406.0 178.7L409.3 179.3 M600.0 83.9L606.0 82.7 M600.7 87.1L606.0 86.1 M600.7 90.4L605.3 89.4 M601.3 93.6L605.3 92.8 M601.3 97.0L606.0 96.0 M601.3 100.3L606.7 99.3 M601.3 103.6L606.7 102.6 M600.7 107.0L606.7 105.8 M600.0 110.3L606.0 109.1 M599.3 113.6L605.3 112.4 M598.0 117.0L604.7 115.6 M597.3 120.3L604.0 118.9 M596.7 123.6L603.3 122.2 M595.3 126.9L602.0 125.5 M594.7 130.2L601.3 128.8 M594.0 133.5L600.7 132.1 M592.7 136.8L599.3 135.4 M592.0 140.1L598.7 138.7 M591.3 143.4L598.0 142.0 M590.7 146.7L597.3 145.3 M590.0 150.0L596.7 148.6 M588.7 153.3L595.3 151.9 M588.0 156.6L594.7 155.2 M587.3 159.9L594.0 158.5 M586.7 163.2L593.3 161.8 M585.3 166.5L592.7 165.1 M584.7 169.8L592.0 168.4 M584.0 173.1L591.3 171.7"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#b8505a",
+  "pieces": [
+    {
+      "piece": "makers/umbro-1991",
+      "x": 342,
+      "y": 262,
+      "width": 74,
+      "color": "#f4dccb"
+    },
+    {
+      "piece": "crests/aberdeen-1990",
+      "x": 647,
+      "y": 282,
+      "width": 94,
+      "height": 100
+    },
+    {
+      "piece": "sponsors/abtrust-1990",
+      "x": 488,
+      "y": 408,
+      "width": 394,
+      "height": 107
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/a/aberdeen/old-aberdeen-football-shirt-s2036.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the one photo of the page: the whole shirt on a dummy, front, from the collar to the hem.",
+    "The cloth is woven with angular shards that shine with the light. The clearest ones of the chest and of the middle of the body are traced where they are in the photo; the rest, on the sides and the sleeves, cannot be read and are others of the same shapes and sizes.",
+    "The neck of the dummy hides the inside of the collar: what label it has is not seen, and none is drawn.",
+    "The dummy turns the crest and the maker sideways and squeezes the crest; both are drawn flat and level."
+  ]
+}

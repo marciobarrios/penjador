@@ -1,0 +1,305 @@
+{
+  "id": "aj-auxerre-1999-home",
+  "team": "AJ Auxerre",
+  "season": "1999-00",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "PlayStation",
+    "colors": ["white", "blue"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f4f4f4"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1999-auxerre-pinstripes",
+      "opacity": 0.3
+    },
+    {
+      "type": "shape",
+      "color": "#f4f4f4",
+      "path": "M424 132C345 155 288 188 257 242C240 272 226 312 212 350L-450 350L-450 -10L424 -10Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f4f4f4",
+      "path": "M551.0 132 C630.0 155 687.0 188 718.0 242 C735.0 272 749.0 312 763.0 350 L1425.0 350 L1425.0 -10 L551.0 -10Z"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#332f8c",
+      "at": [18, 40, 62],
+      "width": 13
+    },
+    {
+      "type": "line",
+      "color": "#332f8c",
+      "width": 5,
+      "path": "M424 132C345 155 288 188 257 242C240 272 226 312 212 350"
+    },
+    {
+      "type": "line",
+      "color": "#332f8c",
+      "width": 5,
+      "path": "M551.0 132 C630.0 155 687.0 188 718.0 242 C735.0 272 749.0 312 763.0 350"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f4f4f4"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#b9bbc6",
+      "at": [14],
+      "width": 1,
+      "opacity": 0.7
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#332f8c",
+      "at": [18, 40, 62],
+      "width": 13
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#332f8c",
+          "width": 5,
+          "path": "M421 132C342 155 285 188 254 242C237 272 223 312 209 350"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#332f8c",
+          "width": 5,
+          "path": "M424 132C345 155 288 188 257 242C240 272 226 312 212 350"
+        },
+        {
+          "type": "line",
+          "color": "#332f8c",
+          "width": 5,
+          "path": "M551.0 132 C630.0 155 687.0 188 718.0 242 C735.0 272 749.0 312 763.0 350"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#332f8c",
+    "stand": {
+      "color": "#332f8c"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f4f4",
+            "path": "M425 190H577V275H425Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#332f8c",
+            "path": "M385 96C385.5 100.3 386.5 113.7 388.0 122.0C389.5 130.3 391.2 137.7 394.0 146.0C396.8 154.3 400.3 163.0 405.0 172.0C409.7 181.0 415.2 191.0 422.0 200.0C428.8 209.0 437.3 219.0 446.0 226.0C454.7 233.0 464.9 237.7 474.0 242.0C483.1 246.3 491.7 252.0 500.5 252.0C509.3 252.0 517.9 246.3 527.0 242.0C536.1 237.7 546.3 233.0 555.0 226.0C563.7 219.0 572.2 209.0 579.0 200.0C585.8 191.0 591.3 181.0 596.0 172.0C600.7 163.0 604.2 154.3 607.0 146.0C609.8 137.7 611.5 130.3 613.0 122.0C614.5 113.7 615.5 100.3 616.0 96.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#23205f",
+            "width": 1.2,
+            "path": "M385 96C385.5 100.3 386.5 113.7 388.0 122.0C389.5 130.3 391.2 137.7 394.0 146.0C396.8 154.3 400.3 163.0 405.0 172.0C409.7 181.0 415.2 191.0 422.0 200.0C428.8 209.0 437.3 219.0 446.0 226.0C454.7 233.0 464.9 237.7 474.0 242.0C483.1 246.3 491.7 252.0 500.5 252.0C509.3 252.0 517.9 246.3 527.0 242.0C536.1 237.7 546.3 233.0 555.0 226.0C563.7 219.0 572.2 209.0 579.0 200.0C585.8 191.0 591.3 181.0 596.0 172.0C600.7 163.0 604.2 154.3 607.0 146.0C609.8 137.7 611.5 130.3 613.0 122.0C614.5 113.7 615.5 100.3 616.0 96.0"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d9dae0",
+            "path": "M424 117H440V132H424Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9dae0",
+            "path": "M563 117H576V132H563Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#eef1f3",
+            "width": 6,
+            "path": "M414 81.500L430 83.500L457 86.500L500 90.500L539 87L565 83L584 80"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#23205f",
+            "width": 9,
+            "path": "M414 78L417 100L427 122L434 137L446.700 163L462.700 190L481 209L500 222L516 209L534 193L553 167L568 145L574 126L581 104L583 78"
+          },
+          {
+            "type": "line",
+            "color": "#eef1f3",
+            "width": 7.4,
+            "path": "M414 78L417 100L427 122L434 137L446.700 163L462.700 190L481 209L500 222L516 209L534 193L553 167L568 145L574 126L581 104L583 78"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#23205f",
+            "width": 5,
+            "path": "M499 221.500L490 229L482 237L477 249"
+          },
+          {
+            "type": "line",
+            "color": "#eef1f3",
+            "width": 3.6,
+            "path": "M499 221.500L490 229L482 237L477 249"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f4f4",
+            "path": "M425 170H575V245H425Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#332f8c",
+            "path": "M408 84C408.7 87.3 409.8 96.0 412.0 104.0C414.2 112.0 417.3 122.7 421.0 132.0C424.7 141.3 429.0 150.7 434.0 160.0C439.0 169.3 444.3 179.3 451.0 188.0C457.7 196.7 465.8 206.3 474.0 212.0C482.2 217.7 491.3 222.0 500.0 222.0C508.7 222.0 517.8 217.7 526.0 212.0C534.2 206.3 542.3 196.7 549.0 188.0C555.7 179.3 561.0 169.3 566.0 160.0C571.0 150.7 575.3 141.3 579.0 132.0C582.7 122.7 585.8 112.0 588.0 104.0C590.2 96.0 591.3 87.3 592.0 84.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#23205f",
+            "width": 1.2,
+            "path": "M408 84C408.7 87.3 409.8 96.0 412.0 104.0C414.2 112.0 417.3 122.7 421.0 132.0C424.7 141.3 429.0 150.7 434.0 160.0C439.0 169.3 444.3 179.3 451.0 188.0C457.7 196.7 465.8 206.3 474.0 212.0C482.2 217.7 491.3 222.0 500.0 222.0C508.7 222.0 517.8 217.7 526.0 212.0C534.2 206.3 542.3 196.7 549.0 188.0C555.7 179.3 561.0 169.3 566.0 160.0C571.0 150.7 575.3 141.3 579.0 132.0C582.7 122.7 585.8 112.0 588.0 104.0C590.2 96.0 591.3 87.3 592.0 84.0"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#eef1f3",
+            "width": 6,
+            "path": "M421 87L440 91L464 94.500L500 97L535.500 94.500L560 91L579 87"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#23205f",
+            "width": 9,
+            "path": "M431 80L434 94L446.700 113.300L460 136L473 157.800L486 177L500 194.500L514 177L526.700 157.800L540 136L553 113L566 93L569 80"
+          },
+          {
+            "type": "line",
+            "color": "#eef1f3",
+            "width": 7.4,
+            "path": "M431 80L434 94L446.700 113.300L460 136L473 157.800L486 177L500 194.500L514 177L526.700 157.800L540 136L553 113L566 93L569 80"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#23205f",
+            "width": 5,
+            "path": "M499 194L491 201L484 209L480 220"
+          },
+          {
+            "type": "line",
+            "color": "#eef1f3",
+            "width": 3.6,
+            "path": "M499 194L491 201L484 209L480 220"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e3e4e8",
+  "pieces": [
+    {
+      "piece": "makers/adidas-bars",
+      "x": 494,
+      "y": 266,
+      "width": 82,
+      "color": "#332f8c"
+    },
+    {
+      "piece": "crests/aj-auxerre-1999",
+      "x": 634,
+      "y": 288,
+      "width": 94
+    },
+    {
+      "piece": "sponsors/playstation-1999-auxerre",
+      "x": 490,
+      "y": 416,
+      "width": 440
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/a/auxerre/old-auxerre-football-shirt-s27145.html",
+    "https://www.oldfootballshirts.com/en/teams/a/auxerre/old-auxerre-football-shirt-s28540.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the one photo of its page: the whole shirt on a dummy, seen a little from its left.",
+    "The first letters of the sponsor go round the side of the dummy. The word is traced from the flat photo of another Auxerre shirt of 1998-2000 (second source), and has the same letters where both can be seen.",
+    "The body of the dummy is narrower than the shirt laid flat, so the crest, the maker and the sponsor are a larger share of the width in the photo. They keep there the sizes they have against each other.",
+    "The neck of the dummy hides the inside of the collar: what label it has is not seen, and none is drawn."
+  ]
+}
