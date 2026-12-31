@@ -1,0 +1,207 @@
+{
+  "id": "england-1982-home",
+  "team": "England",
+  "season": "1980-83",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f8f7f5"
+    },
+    {
+      "type": "shape",
+      "color": "#23389c",
+      "path": "M200 -53.7L490 -86.1L490 94.9L200 127.3Z"
+    },
+    {
+      "type": "shape",
+      "color": "#23389c",
+      "path": "M775 -53.7L485 -86.1L485 94.9L775 127.3Z"
+    },
+    {
+      "type": "shape",
+      "color": "#dc2334",
+      "path": "M200 127.3L490 94.9L490 136.9L200 169.3Z"
+    },
+    {
+      "type": "shape",
+      "color": "#dc2334",
+      "path": "M775 127.3L485 94.9L485 136.9L775 169.3Z"
+    },
+    {
+      "type": "shape",
+      "color": "#23389c",
+      "path": "M200 192.3L490 159.9L490 173.9L200 206.3Z"
+    },
+    {
+      "type": "shape",
+      "color": "#23389c",
+      "path": "M775 192.3L485 159.9L485 173.9L775 206.3Z"
+    },
+    {
+      "type": "line",
+      "color": "#c9c6c2",
+      "width": 0.9,
+      "path": "M205 206.800L490 174.900L770 206.300"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f8f7f5"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#26295f",
+      "at": [15.3],
+      "width": 4.6
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c02235",
+      "at": [19.9],
+      "width": 4.8
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#bdbab6",
+      "at": [35],
+      "width": 1,
+      "opacity": 0.7
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfccc8",
+      "at": [6.5],
+      "width": 13,
+      "opacity": 0.4,
+      "dash": [1.2, 2.2]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfccc8",
+      "at": [28.5],
+      "width": 12,
+      "opacity": 0.4,
+      "dash": [1.2, 2.2]
+    }
+  ],
+  "collar": {
+    "color": "#f8f7f5",
+    "trims": [
+      {
+        "from": 0.38,
+        "to": 0.51,
+        "color": "#c02235"
+      },
+      {
+        "from": 0.51,
+        "to": 0.645,
+        "color": "#26295f"
+      }
+    ],
+    "stand": {
+      "color": "#f8f7f5"
+    }
+  },
+  "inside": "#efeeec",
+  "pieces": [
+    {
+      "piece": "makers/admiral-1982-england",
+      "x": 338,
+      "y": 229,
+      "width": 60
+    },
+    {
+      "piece": "crests/england-1982",
+      "x": 643,
+      "y": 262,
+      "width": 91,
+      "outline": {
+        "color": "#e9e7e3",
+        "width": 4.5
+      }
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/admiral-1982-england-label",
+            "x": 500,
+            "y": 134,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f7f5",
+            "path": "M401 112L404 96L416 78H434V113L418 113Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f7f5",
+            "path": "M599 112L596 96L584 78H566V113L582 113Z"
+          },
+          {
+            "type": "line",
+            "color": "#c02235",
+            "width": 5.8,
+            "path": "M407.5 113L409 107L413 97L424 74M592.8 113L591.3 107L587.3 97L576.3 74"
+          },
+          {
+            "type": "line",
+            "color": "#26295f",
+            "width": 6,
+            "path": "M413.9 113L415.5 106.5L419.3 97L430 74M586.4 113L584.8 106.5L581.0 97L570.3 74"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/admiral-1982-england-label",
+            "x": 500,
+            "y": 130,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f7f5",
+            "path": "M431.5 82H567V104.500L499 107.500L433 104.500Z"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/e/england/old-england-football-shirt-s59148.html",
+    "https://www.oldfootballshirts.com/en/teams/e/england/old-england-football-shirt-s20156.html",
+    "https://www.oldfootballshirts.com/en/teams/e/england/old-england-football-shirt-s38746.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Made for 1980 to 1983 and worn at the World Cup of 1982, so the photos say 1980 - 1983. The main photo is .jpg; the badge, the logo and the label come from the flat photo .2.",
+    "The V-neck of the template is less deep than the real one. The bands of the shoulders keep their order and their place just above the point of the V, so together they are about a tenth less tall than in the main photo.",
+    "The bands slope down to the sleeves more or less depending on how the shirt hangs: level in .2, clearly in the main photo. Something in between is drawn. They end at the seam: the sleeves are white.",
+    "Other shirts of the page have the crest in light blue, or with the words YOUTH or SCHOOLS under it. The navy one of the main photo is drawn.",
+    "The cuffs are elastic and gather the sleeve in the photos. They are drawn open and flat, with their rib and lines.",
+    "The small print of the neck label cannot be read."
+  ]
+}

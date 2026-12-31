@@ -1,0 +1,356 @@
+{
+  "id": "england-1990-third",
+  "team": "England",
+  "season": "1990-92",
+  "kind": "third",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#4a90d0"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1990-england-third"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#4a90d0"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 940
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1990-england-third",
+          "moved": {
+            "from": [490, 400],
+            "to": [121, 200],
+            "rotate": 79.7
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1990-england-third",
+          "moved": {
+            "from": [490, 400],
+            "to": [854, 200],
+            "rotate": -79.7
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#2c66a8",
+      "at": [21],
+      "width": 0.9,
+      "opacity": 0.6
+    }
+  ],
+  "collar": {
+    "color": "#1e2238",
+    "stand": {
+      "color": "#1e2238"
+    },
+    "placket": "#4a90d0",
+    "buttoned": true
+  },
+  "inside": "#bcdcee",
+  "pieces": [
+    {
+      "piece": "makers/umbro-1978",
+      "x": 358,
+      "y": 270,
+      "width": 62,
+      "color": "#1a1d36"
+    },
+    {
+      "piece": "crests/england-1990",
+      "x": 622,
+      "y": 276,
+      "width": 83
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "patterns/umbro-1990-england-tape",
+      "x": 87.9,
+      "y": 205.8,
+      "width": 240,
+      "rotate": 79.7
+    },
+    {
+      "piece": "patterns/umbro-1990-england-tape",
+      "x": 887.1,
+      "y": 205.8,
+      "width": 240,
+      "rotate": -79.7
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#4a90d0",
+            "path": "M430 190H580V330H430Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1990-england-third",
+            "x": 493.5,
+            "y": 495.3,
+            "width": 1832,
+            "height": 783
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#bcdcee",
+            "path": "M400 60H600V300H400Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1990-england-label-white",
+            "x": 501,
+            "y": 168,
+            "width": 40
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#181c3c",
+            "path": "M450.0 220.0L486.0 210.5L501.0 208.0L516.0 210.5L558.0 220.0L558.0 222.0L501.5 318.0L450.0 222.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#0c0e22",
+            "width": 1.3,
+            "path": "M502 214L502 291.1"
+          },
+          {
+            "type": "line",
+            "color": "#3a4070",
+            "width": 1.2,
+            "path": "M492 291.1H511"
+          },
+          {
+            "type": "line",
+            "color": "#0e1120",
+            "width": 1.1,
+            "path": "M450 222L501.5 318L558 222"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1e2238",
+            "path": "M425 140L430 160C433 172 437 181 443 190C452 202 480 209 494 212L492 216C478 215 460 219 447 224L425 228Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1e2238",
+            "path": "M577 140L572 162C569 174 567 184 561 194C552 204 524 209 509 212L511 216C526 215 545 219 562 224L580 228Z"
+          },
+          {
+            "type": "line",
+            "color": "#0c0f1e",
+            "width": 1,
+            "path": "M447 224C460 219 478 215 492 216M562 224C545 219 526 215 511 216"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a0c12",
+            "path": "M490.8 219A5.2 5.2 0 1 0 501.2 219A5.2 5.2 0 1 0 490.8 219Z"
+          },
+          {
+            "type": "shape",
+            "color": "#4a2630",
+            "path": "M491.9 219A4.1 4.1 0 1 0 500.1 219A4.1 4.1 0 1 0 491.9 219Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a0c12",
+            "path": "M494.2 218.4h1.200v1.200h-1.200zM496.7 218.4h1.200v1.200h-1.200z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#e6e7ea",
+            "width": 1.9,
+            "path": "M381.3 131.8L387.7 133.0 M380.9 135.3L388.2 136.7 M380.4 138.9L387.7 140.3 M380.4 142.5L387.2 143.9 M380.4 146.1L387.2 147.5 M379.9 149.7L386.7 151.1 M379.9 153.4L386.2 154.6 M379.4 156.9L386.2 158.3 M379.4 160.5L386.2 161.9 M379.4 164.1L386.2 165.5 M379.9 167.7L387.2 169.1 M380.9 171.3L387.7 172.7 M381.3 174.9L388.7 176.3 M382.3 178.5L389.6 179.9 M383.3 182.1L390.6 183.5 M384.3 185.7L391.1 187.1 M384.8 189.3L392.1 190.7 M385.7 192.9L393.1 194.3 M386.2 196.4L394.0 198.0 M387.2 200.0L395.0 201.6 M388.2 203.6L396.0 205.2 M389.2 207.2L397.0 208.8 M390.1 210.8L397.9 212.4 M391.1 214.4L398.9 216.0 M391.6 218.0L399.9 219.6 M392.6 221.6L400.9 223.2 M393.6 225.2L401.9 226.8 M394.0 228.7L403.3 230.5 M395.5 232.3L404.3 234.1 M395.5 236.1L402.3 237.5 M620.6 136.4L625.0 135.6 M620.1 140.4L628.4 138.8 M620.1 144.0L627.9 142.4 M620.1 147.6L627.9 146.0 M620.1 151.1L627.4 149.7 M620.1 154.7L627.4 153.3 M619.6 158.3L627.0 156.9 M619.6 161.9L627.0 160.5 M619.1 165.5L626.5 164.1 M619.1 169.1L626.5 167.7 M618.7 172.7L626.0 171.3 M618.2 176.4L626.0 174.8 M617.7 180.0L625.5 178.4 M617.2 183.6L625.5 182.0 M617.2 187.2L625.0 185.6 M616.7 190.8L625.0 189.2 M616.2 194.4L624.5 192.8 M615.7 198.1L624.5 196.3 M615.2 201.6L623.5 200.0 M614.7 205.3L623.5 203.5 M614.7 208.8L623.0 207.2 M613.8 212.5L623.0 210.7 M613.8 216.1L622.6 214.3 M612.8 219.7L622.1 217.9 M612.8 223.3L622.1 221.5 M611.8 227.0L621.6 225.0 M611.3 230.6L621.1 228.6 M610.8 234.2L620.6 232.2"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#4a90d0",
+            "path": "M430 110H580V250H430Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1990-england-third",
+            "x": 500,
+            "y": 415.3,
+            "width": 1764,
+            "height": 735
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#bcdcee",
+            "path": "M400 60H600V300H400Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1990-england-label-white",
+            "x": 499,
+            "y": 126,
+            "width": 36.800000000000004
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#181c3c",
+            "path": "M451.0 156.0L484.0 148.5L499.0 146.0L514.0 148.5L547.0 156.0L547.0 158.0L499.5 251.0L451.0 158.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#0c0e22",
+            "width": 1.3,
+            "path": "M500 150L500 225.0"
+          },
+          {
+            "type": "line",
+            "color": "#3a4070",
+            "width": 1.2,
+            "path": "M490 225.0H509"
+          },
+          {
+            "type": "line",
+            "color": "#0e1120",
+            "width": 1.1,
+            "path": "M451 158L499.5 251L547 158"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1e2238",
+            "path": "M425 90L430 100C433 112 438 124 446 133C456 142 480 147 493 149.500L491 153C478 153 464 155 452 161L432 165Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1e2238",
+            "path": "M566 90L560 100C557 114 552 126 545 134C536 142 518 147 505 149.500L507 153C520 153 533 154 545 158L566 164Z"
+          },
+          {
+            "type": "line",
+            "color": "#0c0f1e",
+            "width": 1,
+            "path": "M452 161C464 155 478 153 491 153M545 158C533 154 520 153 507 153"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a0c12",
+            "path": "M489.2 154A4.8 4.8 0 1 0 498.8 154A4.8 4.8 0 1 0 489.2 154Z"
+          },
+          {
+            "type": "shape",
+            "color": "#4a2630",
+            "path": "M490.3 154A3.6999999999999997 3.6999999999999997 0 1 0 497.7 154A3.6999999999999997 3.6999999999999997 0 1 0 490.3 154Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a0c12",
+            "path": "M492.2 153.4h1.200v1.200h-1.200zM494.7 153.4h1.200v1.200h-1.200z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#e6e7ea",
+            "width": 1.75,
+            "path": "M386.0 82.9L390.0 83.7 M384.0 86.0L390.0 87.2 M384.0 89.4L389.3 90.4 M384.0 92.7L389.3 93.7 M385.3 96.1L389.3 96.9 M384.7 99.3L389.3 100.3 M384.7 102.6L389.3 103.6 M384.7 105.9L390.0 106.9 M384.7 109.2L390.0 110.2 M384.7 112.3L391.3 113.7 M385.3 115.6L392.0 117.0 M386.7 118.9L393.3 120.3 M388.0 122.3L394.0 123.5 M388.7 125.5L395.3 126.9 M390.0 128.8L396.7 130.2 M391.3 132.1L398.0 133.5 M392.0 135.4L398.7 136.8 M393.3 138.7L400.0 140.1 M394.7 142.0L401.3 143.4 M396.0 145.3L402.7 146.7 M396.7 148.6L403.3 150.0 M398.0 152.0L404.0 153.2 M398.7 155.2L405.3 156.6 M400.0 158.5L406.7 159.9 M400.7 161.8L407.3 163.2 M402.0 165.1L408.7 166.5 M402.7 168.4L410.0 169.8 M404.0 171.7L410.7 173.1 M404.7 175.0L412.0 176.4 M406.0 178.7L409.3 179.3 M600.0 83.9L606.0 82.7 M600.7 87.1L606.0 86.1 M600.7 90.4L605.3 89.4 M601.3 93.6L605.3 92.8 M601.3 97.0L606.0 96.0 M601.3 100.3L606.7 99.3 M601.3 103.6L606.7 102.6 M600.7 107.0L606.7 105.8 M600.0 110.3L606.0 109.1 M599.3 113.6L605.3 112.4 M598.0 117.0L604.7 115.6 M597.3 120.3L604.0 118.9 M596.7 123.6L603.3 122.2 M595.3 126.9L602.0 125.5 M594.7 130.2L601.3 128.8 M594.0 133.5L600.7 132.1 M592.7 136.8L599.3 135.4 M592.0 140.1L598.7 138.7 M591.3 143.4L598.0 142.0 M590.7 146.7L597.3 145.3 M590.0 150.0L596.7 148.6 M588.7 153.3L595.3 151.9 M588.0 156.6L594.7 155.2 M587.3 159.9L594.0 158.5 M586.7 163.2L593.3 161.8 M585.3 166.5L592.7 165.1 M584.7 169.8L592.0 168.4 M584.0 173.1L591.3 171.7"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/e/england/old-england-football-shirt-s184.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of the page; the main one is the whole shirt, and the print is measured on the flat photo .2, piece by piece, from several repeats.",
+    "The blue goes from turquoise to violet with the light of each photo; that of .2 and the main photo is drawn. The print repeats every 40 % of the width of the body, as in the main photo; it is larger on smaller shirts.",
+    "The small print of the neck label cannot be read and is left out.",
+    "The tape of the sleeves is the same on both: its bars and diamonds lean to the right on each sleeve when it is seen with the hem below, as in all the photos. It is not mirrored. Where the diamonds fall changes from one shirt to another.",
+    "The crest is traced from the close photo of its badge; the ten roses are redrawn as one same rose at the places they have in the photo."
+  ]
+}
