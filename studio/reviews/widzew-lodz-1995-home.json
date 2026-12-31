@@ -1,0 +1,28 @@
+[
+  {
+    "reviewer": "next259-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6cd47fabbecb449c",
+    "photo": "d205d532e17d9cb0",
+    "shirt": "Widzew Łódź 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next262-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6cd47fabbecb449c",
+    "photo": "d205d532e17d9cb0",
+    "shirt": "Widzew Łódź 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [
+      "Crest interior (RTS, WIDZEW, the leaf and 1910): the only photo of this shirt is too soft and the sponsor patch covers its bottom; only the ring and the white pennant can be checked."
+    ],
+    "isRequestDone": null
+  }
+]
