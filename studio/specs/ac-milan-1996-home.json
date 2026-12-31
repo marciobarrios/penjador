@@ -123,14 +123,37 @@
             "type": "shape",
             "color": "#8f9199",
             "path": "M468 130H526V300H468Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1c1a1e",
+            "path": "M420 120H590V158Q505 160 420 158Z"
           }
         ],
         "pieces": [
           {
             "piece": "makers/lotto-1993-milan-label",
             "x": 498,
-            "y": 170,
+            "y": 178,
             "width": 56
+          },
+          {
+            "piece": "makers/lotto-1996-word-red",
+            "x": 467,
+            "y": 153,
+            "width": 29
+          },
+          {
+            "piece": "makers/lotto-1996-word-red",
+            "x": 506,
+            "y": 153.5,
+            "width": 29
+          },
+          {
+            "piece": "makers/lotto-1996-word-red",
+            "x": 545,
+            "y": 153,
+            "width": 29
           }
         ]
       },
@@ -213,14 +236,39 @@
             "type": "shape",
             "color": "#8f9199",
             "path": "M471 80H527V230H471Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1c1a1e",
+            "path": "M420 70H580V105Q499 137 420 107Z"
           }
         ],
         "pieces": [
           {
             "piece": "makers/lotto-1993-milan-label",
             "x": 499,
-            "y": 134,
+            "y": 141,
             "width": 49
+          },
+          {
+            "piece": "makers/lotto-1996-word-red",
+            "x": 470,
+            "y": 111.5,
+            "width": 26,
+            "rotate": 10
+          },
+          {
+            "piece": "makers/lotto-1996-word-red",
+            "x": 503,
+            "y": 116.5,
+            "width": 26
+          },
+          {
+            "piece": "makers/lotto-1996-word-red",
+            "x": 536,
+            "y": 111.5,
+            "width": 26,
+            "rotate": -10
           }
         ]
       },
