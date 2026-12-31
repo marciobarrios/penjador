@@ -8,6 +8,8 @@ const review = (reviewer: string, changes: Partial<Review> = {}): Review => ({
   model: "test",
   date: "2026-12-31",
   version,
+  photo: "aaaaaaaaaaaaaaaa",
+  shirt: "Ajax 1990 home",
   found: [],
   isRightShirt: true,
   guessed: [],
@@ -17,6 +19,8 @@ const review = (reviewer: string, changes: Partial<Review> = {}): Review => ({
 const good = {
   spec: { differences: [] },
   version,
+  photo: "aaaaaaaaaaaaaaaa",
+  shirt: "Ajax 1990 home",
   reviews: [review("a"), review("b")],
   width: 800,
   comment: "",
@@ -31,6 +35,8 @@ test("anything else leaves the shirt for a person", () => {
   const cases: Array<Partial<Parameters<typeof obstacles>[0]>> = [
     { spec: { differences: ["The crest"] } },
     { width: 599 },
+    { photo: "bbbbbbbbbbbbbbbb" },
+    { shirt: "Ajax 1991 home" },
     { width: null },
     { reviews: [] },
     { reviews: [review("a")] },

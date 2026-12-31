@@ -8,7 +8,7 @@ import { deleteFile, getFile, putFile } from "../src/server/bucket.ts";
 import { obstaclesOf } from "./approval.ts";
 import { lookTheSame } from "./baseline.ts";
 import { inBatches, picture } from "./build.ts";
-import { readSpec, specFile } from "./files.ts";
+import { hashOf, readSpec, specFile } from "./files.ts";
 import { readReferences, referencePath } from "./references.ts";
 import { TECHNIQUES } from "./settings.ts";
 
@@ -33,14 +33,6 @@ async function withDatabase<T>(work: (client: pg.Client) => Promise<T>): Promise
     await client.end();
   }
 }
-
-const hashOf = (...parts: ReadonlyArray<Uint8Array>): string => {
-  const hash = new Bun.CryptoHasher("sha256");
-  for (const part of parts) {
-    hash.update(part);
-  }
-  return hash.digest("hex").slice(0, 16);
-};
 
 const small = async (bytes: Uint8Array): Promise<Uint8Array> =>
   // `rotate` without an angle turns a photo the way its camera says.
@@ -133,6 +125,7 @@ export async function push(ids: ReadonlyArray<string>, log: (line: string) => vo
            sources = $8, club_id = $11, first_year = $12, last_year = $13, updated_at = now(),
            automatic_version = case when $10 and drawings.automatic_version = drawings.version then $5
              else drawings.automatic_version end,
+           is_automatic = $10 and drawings.is_automatic,
            status = case when $10 then drawings.status else 'pending' end,
            decided_by = case when $10 then drawings.decided_by end,
            decided_at = case when $10 then drawings.decided_at end`,
@@ -170,17 +163,23 @@ export async function push(ids: ReadonlyArray<string>, log: (line: string) => vo
  */
 export async function approveReviewed(ids: ReadonlyArray<string>, log: (line: string) => void): Promise<void> {
   await withDatabase(async (client) => {
-    const { rows } = await client.query<{ id: string; version: string; comment: string; is_taken_back: boolean }>(
-      `select id, version, comment, automatic_version is not distinct from version as is_taken_back
+    const { rows } = await client.query<{
+      id: string;
+      version: string;
+      comment: string;
+      photo: string | null;
+      is_taken_back: boolean;
+    }>(
+      `select id, version, comment, photos->0->>'name' as photo, automatic_version is not distinct from version as is_taken_back
        from drawings where id = any($1) and status = 'pending' order by id`,
       [ids],
     );
     let approved = 0;
-    for (const { id, version, comment, is_taken_back: isTakenBack } of rows) {
+    for (const { id, version, comment, photo, is_taken_back: isTakenBack } of rows) {
       const reasons = [
-        ...(isTakenBack ? ["a person took back its automatic approval"] : []),
+        ...(isTakenBack ? ["a person took back the approval of these pictures"] : []),
         ...(version === (await versionOf(id)) ? [] : ["the web has other pictures: push first"]),
-        ...(await obstaclesOf(id, version, comment)),
+        ...(await obstaclesOf(id, version, photo, comment)),
       ];
       if (reasons.length > 0) {
         log(`${id}: left for a person: ${reasons.join("; ")}`);
@@ -188,9 +187,10 @@ export async function approveReviewed(ids: ReadonlyArray<string>, log: (line: st
       }
       // Somebody may have decided meanwhile.
       const { rowCount } = await client.query(
-        `update drawings set status = 'approved', automatic_version = version, decided_by = null, decided_at = now()
-         where id = $1 and version = $2 and status = 'pending' and comment = $3`,
-        [id, version, comment],
+        `update drawings set status = 'approved', is_automatic = true, automatic_version = version, decided_by = null, decided_at = now()
+         where id = $1 and version = $2 and status = 'pending' and comment = $3 and photos->0->>'name' = $4
+           and automatic_version is distinct from version`,
+        [id, version, comment, photo],
       );
       approved += rowCount ?? 0;
       log(`${id}: ${rowCount === 1 ? "approved" : "decided by somebody meanwhile"}`);

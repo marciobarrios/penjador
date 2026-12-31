@@ -2,7 +2,7 @@
 import path from "node:path";
 import sharp from "sharp";
 import { z } from "zod";
-import { readSpec } from "./files.ts";
+import { hashOf, readSpec } from "./files.ts";
 import { readReferences, referencePath } from "./references.ts";
 import type { Spec } from "./spec.ts";
 
@@ -13,6 +13,10 @@ const reviewSchema = z.strictObject({
   date: z.iso.date(),
   /** What `studio version` said about the pictures that were looked at. */
   version: z.string().regex(/^[\da-f]{16}$/),
+  /** What `studio version` said about the main photo they were compared with. */
+  photo: z.string().regex(/^[\da-f]{16}$/),
+  /** What it had to be a shirt of: the team, the season and the kind of the spec. */
+  shirt: z.string().min(1),
   /** Every difference with the real shirt. None means that the review is clean. */
   found: z.array(z.string().min(1)),
   /** Whether the main photo is of the shirt of that very season and kind. */
@@ -40,12 +44,17 @@ export async function readReviews(id: string): Promise<Array<Review>> {
 export function obstacles({
   spec,
   version,
+  photo,
+  shirt,
   reviews,
   width,
   comment,
 }: {
   spec: Pick<Spec, "differences">;
   version: string;
+  /** Names the main photo, or null when there is none. */
+  photo: string | null;
+  shirt: string;
   reviews: ReadonlyArray<Review>;
   /** Of the main photo, or null when there is none. */
   width: number | null;
@@ -55,12 +64,14 @@ export function obstacles({
   const last = reviews.slice(-NEEDED);
   const isReviewed =
     last.length === NEEDED &&
-    last.every((review) => review.version === version) &&
+    last.every((review) => review.version === version && review.photo === photo && review.shirt === shirt) &&
     new Set(last.map(({ reviewer }) => reviewer)).size === NEEDED;
   return [
     ...(spec.differences.length > 0 ? ["it has differences to correct"] : []),
     ...(width === null || width < LEAST_WIDTH ? [`the main photo is less than ${LEAST_WIDTH} pixels wide`] : []),
-    ...(isReviewed ? [] : [`its last ${NEEDED} reviews are not of these pictures, by different reviewers`]),
+    ...(isReviewed
+      ? []
+      : [`its last ${NEEDED} reviews are not of these pictures, this photo and this shirt, by different reviewers`]),
     ...last.flatMap(({ found }) => found),
     ...last.flatMap(({ guessed }) => guessed.map((guess) => `guessed: ${guess}`)),
     ...(last.every(({ isRightShirt }) => isRightShirt) ? [] : ["the main photo is of another season or kind"]),
@@ -70,9 +81,38 @@ export function obstacles({
   ];
 }
 
-export async function obstaclesOf(id: string, version: string, comment: string): Promise<Array<string>> {
+export const shirtOf = ({ team, season, kind }: Pick<Spec, "team" | "season" | "kind">): string =>
+  `${team} ${season} ${kind}`;
+
+/** The main photo of a shirt, or null when this computer does not have it. */
+export async function mainPhoto(id: string): Promise<{ name: string; width: number } | null> {
   const [main] = (await readReferences())[id] ?? [];
-  const width =
-    main === undefined ? null : ((await sharp(referencePath(main.file)).metadata()).autoOrient.width ?? null);
-  return obstacles({ spec: await readSpec(id), version, reviews: await readReviews(id), width, comment });
+  if (main === undefined || !(await Bun.file(referencePath(main.file)).exists())) {
+    return null;
+  }
+  const bytes = await Bun.file(referencePath(main.file)).bytes();
+  return { name: hashOf(bytes), width: (await sharp(bytes).metadata()).autoOrient.width };
+}
+
+/** `webPhoto` is the main photo that a person sees on the web. */
+export async function obstaclesOf(
+  id: string,
+  version: string,
+  webPhoto: string | null,
+  comment: string,
+): Promise<Array<string>> {
+  const [spec, main] = await Promise.all([readSpec(id), mainPhoto(id)]);
+  if (main === null) {
+    return ["the main photo is not on this computer: pull first"];
+  }
+  if (main.name !== webPhoto) {
+    return ["the web has another main photo: push first"];
+  }
+  try {
+    const reviews = await readReviews(id);
+    return obstacles({ spec, version, photo: main.name, shirt: shirtOf(spec), reviews, width: main.width, comment });
+  } catch (error) {
+    // One file with a mistake should not stop the rest.
+    return [`its reviews cannot be read: ${String(error)}`];
+  }
 }
