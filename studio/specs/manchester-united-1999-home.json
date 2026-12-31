@@ -28,7 +28,7 @@
     {
       "type": "shoulder-lines",
       "color": "#b31422",
-      "at": [60.5, 64, 67.5, 71, 74.5, 78],
+      "at": [64, 67.5, 71, 74.5, 78],
       "width": 1
     },
     {
@@ -46,39 +46,39 @@
     {
       "type": "shoulder-lines",
       "color": "#f5f4f1",
-      "at": [14.6],
-      "width": 3.4
+      "at": [14.2],
+      "width": 3.6
     },
     {
       "type": "shoulder-lines",
       "color": "#17161c",
-      "at": [29.2],
-      "width": 26.6
+      "at": [30.4],
+      "width": 29.2
     },
     {
       "type": "shoulder-lines",
       "color": "#f5f4f1",
-      "at": [44],
-      "width": 3.4
+      "at": [46.6],
+      "width": 3.6
     },
     {
       "type": "shoulder-lines",
       "color": "#cf1a29",
-      "at": [49.7],
-      "width": 8.4
+      "at": [52.3],
+      "width": 8
     },
     {
       "type": "shoulder-lines",
       "color": "#f5f4f1",
-      "at": [55.4],
+      "at": [57.8],
       "width": 3.2
     },
     {
       "type": "shoulder-repeat",
-      "piece": "makers/umbro-1998-tape-diamond-wide",
+      "piece": "makers/umbro-1998-tape-chain",
       "color": "#f5f4f1",
-      "at": 29.2,
-      "width": 51.5,
+      "at": 30.4,
+      "width": 54.6,
       "every": 54,
       "starts": [36, 26.7]
     },
@@ -118,7 +118,7 @@
     {
       "type": "shoulder-lines",
       "color": "#b31422",
-      "at": [60.5, 64, 67.5, 71, 74.5, 78],
+      "at": [64, 67.5, 71, 74.5, 78],
       "width": 1
     },
     {
@@ -136,39 +136,39 @@
     {
       "type": "shoulder-lines",
       "color": "#f5f4f1",
-      "at": [14.6],
-      "width": 3.4
+      "at": [14.2],
+      "width": 3.6
     },
     {
       "type": "shoulder-lines",
       "color": "#17161c",
-      "at": [29.2],
-      "width": 26.6
+      "at": [30.4],
+      "width": 29.2
     },
     {
       "type": "shoulder-lines",
       "color": "#f5f4f1",
-      "at": [44],
-      "width": 3.4
+      "at": [46.6],
+      "width": 3.6
     },
     {
       "type": "shoulder-lines",
       "color": "#cf1a29",
-      "at": [49.7],
-      "width": 8.4
+      "at": [52.3],
+      "width": 8
     },
     {
       "type": "shoulder-lines",
       "color": "#f5f4f1",
-      "at": [55.4],
+      "at": [57.8],
       "width": 3.2
     },
     {
       "type": "shoulder-repeat",
-      "piece": "makers/umbro-1998-tape-diamond-wide",
+      "piece": "makers/umbro-1998-tape-chain",
       "color": "#f5f4f1",
-      "at": 29.2,
-      "width": 51.5,
+      "at": 30.4,
+      "width": 54.6,
       "every": 54,
       "starts": [36, 26.7]
     },
@@ -239,15 +239,10 @@
       "width": 77
     },
     {
-      "piece": "sponsors/sharp",
+      "piece": "sponsors/sharp-1998",
       "x": 490,
       "y": 330,
-      "width": 289,
-      "color": "#f5f4f1",
-      "outline": {
-        "color": "#1b1c3c",
-        "width": 2.2
-      }
+      "width": 296
     },
     {
       "piece": "makers/umbro-1998-vapa-tech",
