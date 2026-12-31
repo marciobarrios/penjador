@@ -295,13 +295,13 @@
       "piece": "crests/gold-star-black-1995",
       "x": 549,
       "y": 226,
-      "width": 25
+      "width": 29
     },
     {
       "piece": "crests/gold-star-black-1995",
       "x": 583,
       "y": 226,
-      "width": 25
+      "width": 29
     },
     {
       "piece": "sponsors/sony-1995",
@@ -482,8 +482,8 @@
           {
             "piece": "crests/juventus-1995-neck",
             "x": 500.5,
-            "y": 242,
-            "width": 17.5
+            "y": 241,
+            "width": 22.4
           }
         ]
       }
@@ -627,8 +627,8 @@
           {
             "piece": "crests/juventus-1995-neck",
             "x": 498.5,
-            "y": 179,
-            "width": 16.5
+            "y": 178,
+            "width": 21
           }
         ]
       }
