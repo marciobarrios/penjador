@@ -1,0 +1,515 @@
+{
+  "id": "chelsea-1997-home",
+  "team": "Chelsea",
+  "season": "1997-99",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#2459c6"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#1a48ad",
+      "start": 210,
+      "every": 5,
+      "width": 1.3,
+      "opacity": 0.45
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#3268d8",
+      "bars": [
+        [71, 40],
+        [185, 40],
+        [299, 40],
+        [413, 40],
+        [527, 40],
+        [641, 40],
+        [755, 40],
+        [869, 40]
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#2459c6"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#3268d8",
+          "at": [58, 172],
+          "width": 40
+        },
+        {
+          "type": "shape",
+          "color": "#f3f4f7",
+          "path": "M257 169C215 192 150 212 110 226C88 233 70 241 50 251L0 270L0 350L197 336C206 290 226 220 257 169Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f4f7",
+          "path": "M718 169C760 192 825 212 865 226C887 233 905 241 925 251L975 270L975 350L778 336C769 290 749 220 718 169Z"
+        },
+        {
+          "type": "line",
+          "color": "#ecc92f",
+          "width": 6,
+          "path": "M257 168C215 191 150 211 110 225C88 232 70 240 50 250L10 267"
+        },
+        {
+          "type": "line",
+          "color": "#ecc92f",
+          "width": 6,
+          "path": "M718 168C760 191 825 211 865 225C887 232 905 240 925 250L965 267"
+        },
+        {
+          "type": "line",
+          "color": "#141a38",
+          "width": 5.5,
+          "path": "M257 173.5C215 196.5 150 216.5 110 230.5C88 237.5 70 245.5 50 255.5L10 272.5"
+        },
+        {
+          "type": "line",
+          "color": "#141a38",
+          "width": 5.5,
+          "path": "M718 173.5C760 196.5 825 216.5 865 230.5C887 237.5 905 245.5 925 255.5L965 272.5"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#2459c6"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#3268d8",
+          "at": [58, 172],
+          "width": 40
+        },
+        {
+          "type": "shape",
+          "color": "#f3f4f7",
+          "path": "M257 169C215 192 150 212 110 226C88 233 70 241 50 251L0 270L0 350L197 336C206 290 226 220 257 169Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f4f7",
+          "path": "M718 169C760 192 825 212 865 226C887 233 905 241 925 251L975 270L975 350L778 336C769 290 749 220 718 169Z"
+        },
+        {
+          "type": "line",
+          "color": "#ecc92f",
+          "width": 6,
+          "path": "M257 168C215 191 150 211 110 225C88 232 70 240 50 250L10 267"
+        },
+        {
+          "type": "line",
+          "color": "#ecc92f",
+          "width": 6,
+          "path": "M718 168C760 191 825 211 865 225C887 232 905 240 925 250L965 267"
+        },
+        {
+          "type": "line",
+          "color": "#141a38",
+          "width": 5.5,
+          "path": "M257 173.5C215 196.5 150 216.5 110 230.5C88 237.5 70 245.5 50 255.5L10 272.5"
+        },
+        {
+          "type": "line",
+          "color": "#141a38",
+          "width": 5.5,
+          "path": "M718 173.5C760 196.5 825 216.5 865 230.5C887 237.5 905 245.5 925 255.5L965 272.5"
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#1b469f",
+      "width": 1.6
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#2459c6"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#1a48ad",
+      "start": 210,
+      "every": 5,
+      "width": 1.3,
+      "opacity": 0.45
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#3268d8",
+      "bars": [
+        [71, 40],
+        [185, 40],
+        [299, 40],
+        [413, 40],
+        [527, 40],
+        [641, 40],
+        [755, 40],
+        [869, 40]
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#2459c6"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#3268d8",
+          "at": [58, 172],
+          "width": 40
+        },
+        {
+          "type": "shape",
+          "color": "#f3f4f7",
+          "path": "M257 169C215 192 150 212 110 226C88 233 70 241 50 251L0 270L0 350L197 336C206 290 226 220 257 169Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f4f7",
+          "path": "M718 169C760 192 825 212 865 226C887 233 905 241 925 251L975 270L975 350L778 336C769 290 749 220 718 169Z"
+        },
+        {
+          "type": "line",
+          "color": "#ecc92f",
+          "width": 6,
+          "path": "M257 168C215 191 150 211 110 225C88 232 70 240 50 250L10 267"
+        },
+        {
+          "type": "line",
+          "color": "#ecc92f",
+          "width": 6,
+          "path": "M718 168C760 191 825 211 865 225C887 232 905 240 925 250L965 267"
+        },
+        {
+          "type": "line",
+          "color": "#141a38",
+          "width": 5.5,
+          "path": "M257 173.5C215 196.5 150 216.5 110 230.5C88 237.5 70 245.5 50 255.5L10 272.5"
+        },
+        {
+          "type": "line",
+          "color": "#141a38",
+          "width": 5.5,
+          "path": "M718 173.5C760 196.5 825 216.5 865 230.5C887 237.5 905 245.5 925 255.5L965 272.5"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#2459c6"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#3268d8",
+          "at": [58, 172],
+          "width": 40
+        },
+        {
+          "type": "shape",
+          "color": "#f3f4f7",
+          "path": "M257 169C215 192 150 212 110 226C88 233 70 241 50 251L0 270L0 350L197 336C206 290 226 220 257 169Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f4f7",
+          "path": "M718 169C760 192 825 212 865 226C887 233 905 241 925 251L975 270L975 350L778 336C769 290 749 220 718 169Z"
+        },
+        {
+          "type": "line",
+          "color": "#ecc92f",
+          "width": 6,
+          "path": "M257 168C215 191 150 211 110 225C88 232 70 240 50 250L10 267"
+        },
+        {
+          "type": "line",
+          "color": "#ecc92f",
+          "width": 6,
+          "path": "M718 168C760 191 825 211 865 225C887 232 905 240 925 250L965 267"
+        },
+        {
+          "type": "line",
+          "color": "#141a38",
+          "width": 5.5,
+          "path": "M257 173.5C215 196.5 150 216.5 110 230.5C88 237.5 70 245.5 50 255.5L10 272.5"
+        },
+        {
+          "type": "line",
+          "color": "#141a38",
+          "width": 5.5,
+          "path": "M718 173.5C760 196.5 825 216.5 865 230.5C887 237.5 905 245.5 925 255.5L965 272.5"
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#1b469f",
+      "width": 1.6
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8fa6d6",
+      "at": [14, 18],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "buttoned": true,
+    "color": "#f3f4f7",
+    "trims": [
+      {
+        "from": 0.64,
+        "to": 0.73,
+        "color": "#ecc92f"
+      },
+      {
+        "from": 0.73,
+        "to": 0.82,
+        "color": "#141a38"
+      }
+    ],
+    "stand": {
+      "color": "#f3f4f7"
+    },
+    "placket": "#2459c6"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2459c6",
+            "path": "M420 182L505 250L590 182L590 335L420 335Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f4f7",
+            "path": "M425 187.6L425 229.6L505 292.0L505 250.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141a38",
+            "path": "M425 194.7L425 200.6L505 263.0L505 257.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ecc92f",
+            "path": "M425 200.6L425 206.5L505 268.9L505 263.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f4f7",
+            "path": "M478.1 271.0L505.0 292.0L583 231.2L583 189.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141a38",
+            "path": "M482.7 274.6L486.4 277.5L583 202.2L583 196.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ecc92f",
+            "path": "M486.4 277.5L490.2 280.4L583 208.1L583 202.2Z"
+          },
+          {
+            "type": "line",
+            "color": "#b3b7c4",
+            "width": 1.1,
+            "path": "M570 199.300L478.1 271L505 292"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1997-label",
+            "x": 502,
+            "y": 171,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f4f7",
+            "path": "M420 136L584 136L580 149L540 151L500 152L445 150.5L424 151Z"
+          },
+          {
+            "type": "line",
+            "color": "#c5c8d2",
+            "width": 2,
+            "path": "M424 151.5L445 151L500 152.5L540 151.5L580 149.5"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f4f7",
+            "path": "M420 62H427.5V86H420ZM561 58H568V82H561Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2459c6",
+            "path": "M424.8 119.4L508.1 184.7L591.4 119.4L591.4 266.3L424.8 266.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f4f7",
+            "path": "M429.7 124.8L429.7 165.1L508.1 225.0L508.1 184.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141a38",
+            "path": "M429.7 131.6L429.7 137.3L508.1 197.2L508.1 191.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ecc92f",
+            "path": "M429.7 137.3L429.7 142.9L508.1 202.8L508.1 197.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f4f7",
+            "path": "M481.7 204.9L508.1 225.0L584.5 166.7L584.5 126.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141a38",
+            "path": "M486.2 208.3L489.9 211.1L584.5 138.8L584.5 133.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ecc92f",
+            "path": "M489.9 211.1L493.6 213.9L584.5 144.5L584.5 138.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#b3b7c4",
+            "width": 1.1,
+            "path": "M571.8 136.0L481.7 204.9L508.1 225.0"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1997-label",
+            "x": 499.2,
+            "y": 125.9,
+            "width": 41.4
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c5c8d2",
+            "width": 2,
+            "path": "M427 96.5L446 103.5L470 107.8L502 109L530 107L546 102.5L561 95.5"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#2150b4",
+  "pieces": [
+    {
+      "piece": "makers/umbro-word-1997",
+      "x": 369,
+      "y": 249,
+      "width": 110,
+      "color": "#f3f4f7"
+    },
+    {
+      "piece": "crests/chelsea-1997",
+      "x": 621,
+      "y": 242,
+      "width": 94
+    },
+    {
+      "piece": "sponsors/autoglass-1997",
+      "x": 491,
+      "y": 362,
+      "width": 292,
+      "outline": {
+        "color": "#141a38",
+        "width": 1.7
+      }
+    },
+    {
+      "piece": "crests/chelsea-1997-stamford-bridge",
+      "x": 273,
+      "y": 700,
+      "width": 54
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/c/chelsea/old-chelsea-football-shirt-s19911.html",
+    "https://www.oldfootballshirts.com/en/teams/c/chelsea/old-chelsea-football-shirt-s2136.html"
+  ],
+  "differences": [],
+  "notes": [
+    "There are two prints of the sponsor in the photos, one with thin tall letters and one with heavier letters. The thin one is drawn, which most of the shirts have.",
+    "The badges of the league on the sleeves and the words of the cup finals of 1998 over the maker are left out: only some of the shirts have them.",
+    "The words CHELSEA F.C. are on the outside of the back of the collar, which the front does not show."
+  ]
+}

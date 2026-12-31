@@ -1,0 +1,350 @@
+{
+  "id": "arsenal-2001-away",
+  "team": "Arsenal",
+  "season": "2001-02",
+  "kind": "away",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c9ab79"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#8e7040",
+      "start": -448,
+      "every": 4.2,
+      "width": 1.3,
+      "opacity": 0.2
+    },
+    {
+      "type": "shape",
+      "color": "#1c2247",
+      "path": "M232 215C250 280 263 335 257 396C251 455 226 508 192 560L150 560L150 336L197 336C203 300 215 258 232 215Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1c2247",
+      "path": "M743 215C725 280 712 335 718 396C724 455 749 508 783 560L825 560L825 336L778 336C772 300 760 258 743 215Z"
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#c5303a",
+      "width": 4.2
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c9ab79"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#8e7040",
+      "start": 2,
+      "every": 4.2,
+      "width": 1.3,
+      "opacity": 0.2
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M234 215C252 280 265 335 259 396C253 455 228 508 194 560L152 560L152 336L199 336C205 300 217 258 234 215Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M740.5 215C722.5 280 709.5 335 715.5 396C721.5 455 746.5 508 780.5 560L822.5 560L822.5 336L775.5 336C769.5 300 757.5 258 740.5 215Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M230 215C248 280 261 335 255 396C249 455 224 508 190 560L148 560L148 336L195 336C201 300 213 258 230 215Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M744 215C726 280 713 335 719 396C725 455 750 508 784 560L826 560L826 336L779 336C773 300 761 258 744 215Z"
+        },
+        {
+          "type": "line",
+          "color": "#c5303a",
+          "width": 4.2,
+          "path": "M394 58C298 78 220 190 195 336"
+        },
+        {
+          "type": "line",
+          "color": "#c5303a",
+          "width": 4.2,
+          "path": "M580 58C676 78 754 190 779 336"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M232 215C250 280 263 335 257 396C251 455 226 508 192 560L150 560L150 336L197 336C203 300 215 258 232 215Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M743 215C725 280 712 335 718 396C724 455 749 508 783 560L825 560L825 336L778 336C772 300 760 258 743 215Z"
+        },
+        {
+          "type": "raglan-seam",
+          "color": "#c5303a",
+          "width": 4.2
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "buttoned": true,
+    "color": "#1c2247",
+    "stand": {
+      "color": "#1c2247"
+    },
+    "placket": "#c9ab79"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9ab79",
+            "path": "M436 205L447 214C462 238 488 262 505 304C522 262 548 238 563 214L574 205L574 335L436 335Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a2044",
+            "path": "M464 240Q505 234 546 240C530 258 515 280 505 304C495 280 480 258 464 240Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#927446",
+            "width": 1.5,
+            "path": "M447 214C462 238 488 262 505 304C522 262 548 238 563 214"
+          },
+          {
+            "type": "line",
+            "color": "#a78a58",
+            "width": 0.9,
+            "path": "M438 226C452 244 476 266 497 304M572 226C558 244 534 266 513 304"
+          },
+          {
+            "type": "line",
+            "color": "#a78a58",
+            "width": 1,
+            "path": "M428 240L505 342L582 240"
+          },
+          {
+            "type": "line",
+            "color": "#927446",
+            "width": 1.2,
+            "path": "M505 304L505 310"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#4a4a5a",
+            "width": 0.8,
+            "path": "M491 190L519 190L519 202L491 202ZM491 194L519 194M491 198L519 198M505 190L505 202"
+          },
+          {
+            "type": "line",
+            "color": "#4a4a5a",
+            "width": 1.1,
+            "path": "M492 205.5L518 205.5M495 210L515 210"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/nike",
+            "x": 505,
+            "y": 182,
+            "width": 14,
+            "color": "#3a3d55"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a98c5a",
+            "width": 1.6,
+            "path": "M431 156L450 155L500 157L545 155.5L572 154"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c2247",
+            "path": "M420 62H427.5V86H420ZM561 58H568V82H561Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9ab79",
+            "path": "M440.5 141.5L451.3 150.1C466.0 173.2 491.4 196.2 508.1 236.5C524.8 196.2 550.2 173.2 564.9 150.1L575.7 141.5L575.7 266.3L440.5 266.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a2044",
+            "path": "M467.9 175.1Q508.1 169.3 548.3 175.1C532.6 192.4 517.9 213.5 508.1 236.5C498.3 213.5 483.6 192.4 467.9 175.1Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#927446",
+            "width": 1.5,
+            "path": "M451.3 150.1C466.0 173.2 491.4 196.2 508.1 236.5C524.8 196.2 550.2 173.2 564.9 150.1"
+          },
+          {
+            "type": "line",
+            "color": "#a78a58",
+            "width": 0.9,
+            "path": "M442.4 161.7C456.2 178.9 479.7 200.1 500.3 236.5M573.8 161.7C560.0 178.9 536.5 200.1 515.9 236.5"
+          },
+          {
+            "type": "line",
+            "color": "#a78a58",
+            "width": 1,
+            "path": "M432.6 175.1L508.1 273.0L583.6 175.1"
+          },
+          {
+            "type": "line",
+            "color": "#927446",
+            "width": 1.2,
+            "path": "M508.1 236.5L508.1 242.3"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#4a4a5a",
+            "width": 0.8,
+            "path": "M486 133L514 133L514 145L486 145ZM486 137L514 137M486 141L514 141M500 133L500 145"
+          },
+          {
+            "type": "line",
+            "color": "#4a4a5a",
+            "width": 1.1,
+            "path": "M487 148.5L513 148.5M490 153L510 153"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/nike",
+            "x": 500,
+            "y": 126,
+            "width": 14,
+            "color": "#3a3d55"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a98c5a",
+            "width": 1.6,
+            "path": "M431 101L450 108L476 112.5L502 113.5L528 111.5L545 107L560 99"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#bd9f6d",
+  "cuffs": "#1c2247",
+  "pieces": [
+    {
+      "piece": "makers/nike",
+      "x": 367,
+      "y": 258,
+      "width": 64,
+      "color": "#1c2247"
+    },
+    {
+      "piece": "crests/arsenal-2001-badge",
+      "x": 620,
+      "y": 246,
+      "width": 84
+    },
+    {
+      "piece": "sponsors/sega",
+      "x": 488,
+      "y": 378,
+      "width": 262,
+      "color": "#1c2247"
+    },
+    {
+      "piece": "makers/nike-dri-fit-2001",
+      "x": 693,
+      "y": 704,
+      "width": 36
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/a/arsenal/old-arsenal-football-shirt-s6660.html",
+    "https://commons.wikimedia.org/wiki/File:Arsenal_FC_logo_(2001-2002).svg",
+    "https://commons.wikimedia.org/wiki/File:SEGA_logo_(no_R_mark).svg"
+  ],
+  "differences": [],
+  "notes": [
+    "The gold goes from pale cream to tan in the photos, depending on the light: the drawing has a tone in between.",
+    "The badges of the league and the Champions League on the sleeves are left out.",
+    "The back is longer than the front in the photos and shows below the hem with two navy bands: the template has no such tail.",
+    "Of the print inside the neck only the logo, the box and the lines of text are drawn."
+  ]
+}
