@@ -26,25 +26,25 @@
     {
       "type": "shoulder-lines",
       "color": "#f6f6f7",
-      "at": [19],
-      "width": 52
+      "at": [28],
+      "width": 72
     },
     {
       "type": "shoulder-lines",
       "color": "#15151a",
-      "at": [36],
-      "width": 17
+      "at": [49.5],
+      "width": 23
     },
     {
       "type": "shoulder-lines",
       "color": "#15151a",
-      "at": [3],
-      "width": 17
+      "at": [5.75],
+      "width": 22.5
     },
     {
       "type": "shoulder-lines",
       "color": "#cfcfd4",
-      "at": [45.5],
+      "at": [61.5],
       "width": 1
     }
   ],
@@ -91,14 +91,14 @@
     {
       "type": "shoulder-lines",
       "color": "#f6f6f7",
-      "at": [19],
-      "width": 52
+      "at": [28],
+      "width": 72
     },
     {
       "type": "shoulder-lines",
       "color": "#15151a",
-      "at": [36],
-      "width": 17
+      "at": [49.5],
+      "width": 23
     },
     {
       "type": "only",
@@ -107,21 +107,21 @@
         {
           "type": "shoulder-lines",
           "color": "#15151a",
-          "at": [-1.5],
-          "width": 26
+          "at": [1.25],
+          "width": 31.5
         }
       ]
     },
     {
       "type": "shoulder-lines",
       "color": "#15151a",
-      "at": [3],
-      "width": 17
+      "at": [5.75],
+      "width": 22.5
     },
     {
       "type": "shoulder-lines",
       "color": "#cfcfd4",
-      "at": [45.5],
+      "at": [61.5],
       "width": 1
     },
     {
