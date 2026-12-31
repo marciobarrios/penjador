@@ -209,9 +209,9 @@
     "color": "#f7f7f8",
     "trims": [
       {
-        "from": 0.9,
+        "from": 0.89,
         "to": 1.2,
-        "color": "#3b44a4"
+        "color": "#5a63c4"
       },
       {
         "from": 0.56,
