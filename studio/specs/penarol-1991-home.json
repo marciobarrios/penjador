@@ -1,0 +1,432 @@
+{
+  "id": "penarol-1991-home",
+  "team": "Peñarol",
+  "season": "1991-92",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Nanque",
+    "sponsor": "Parmalat",
+    "colors": ["yellow", "black"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#dda40f"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nanque-1991-herringbone",
+      "color": "#f6cf45",
+      "opacity": 0.4
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#1c1a21",
+      "bars": [
+        [322.5, 112],
+        [545.5, 107]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#1c1a21",
+      "path": "M212 330C216 420 222 560 246 800H100V330ZM769 330C767 420 760 560 736 800H900V330Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1c1a21",
+      "path": "M372 20L340 72L305 128L262 188L236 240L214 280L150 258L100 -10L372 -10Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1c1a21",
+      "path": "M603 20L635 72L670 128L713 188L739 240L761 280L825 258L875 -10L603 -10Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nanque-1991-herringbone",
+      "color": "#ffffff",
+      "opacity": 0.035
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#3a3114",
+          "at": [40],
+          "width": 1.4
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#dda40f",
+          "at": [10],
+          "width": 60
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/nanque-1991-tape",
+          "color": "#2b2a20",
+          "at": 4,
+          "width": 30,
+          "every": 57,
+          "starts": [12, 10]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#3a3114",
+          "at": [40],
+          "width": 1.4
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#dda40f",
+          "at": [10],
+          "width": 60
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/nanque-1991-tape",
+          "color": "#2b2a20",
+          "at": 1,
+          "width": 30,
+          "every": 51,
+          "starts": [45, 26]
+        }
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#1d1b22",
+      "path": "M271 276H710V442H271Z"
+    },
+    {
+      "type": "line",
+      "color": "#0c0b10",
+      "width": 1.4,
+      "path": "M271 276H710V442H271Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#dda40f"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nanque-1991-herringbone-sleeves",
+      "color": "#f6cf45",
+      "opacity": 0.4
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1c1a21",
+          "path": "M300 290L214 280C170 266 110 238 20 212L-300 130V-10H300Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1c1a21",
+          "path": "M675 290L761 280C805 266 865 238 955 212L1275 130V-10H675Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1c1a21",
+          "path": "M300 290L214 285C170 271 110 238 20 212L-300 130V-10H300Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1c1a21",
+          "path": "M675 290L761 285C805 271 865 238 955 212L1275 130V-10H675Z"
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nanque-1991-herringbone-sleeves",
+      "color": "#ffffff",
+      "opacity": 0.035
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#3a3114",
+          "at": [40],
+          "width": 1.4
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#dda40f",
+          "at": [10],
+          "width": 60
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/nanque-1991-tape",
+          "color": "#2b2a20",
+          "at": 4,
+          "width": 30,
+          "every": 57,
+          "starts": [12, 10]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#3a3114",
+          "at": [40],
+          "width": 1.4
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#dda40f",
+          "at": [10],
+          "width": 60
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/nanque-1991-tape",
+          "color": "#2b2a20",
+          "at": 1,
+          "width": 30,
+          "every": 51,
+          "starts": [45, 26]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#17151b",
+          "at": [26],
+          "width": 32
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#17151b",
+          "at": [19],
+          "width": 34
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#17151b",
+    "buttoned": true
+  },
+  "inside": "#d3a23a",
+  "cuffs": "#17151b",
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dda40f",
+            "path": "M425 175.8H585V327H425Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e7b525",
+            "path": "M442.5 253.0L462.7 238.0V248.0L442.5 263.0ZM462.7 249.0L482.9 264.0V274.0L462.7 259.0ZM442.5 275.0L462.7 260.0V270.0L442.5 285.0ZM462.7 271.0L482.9 286.0V296.0L462.7 281.0ZM442.5 297.0L462.7 282.0V292.0L442.5 307.0ZM462.7 293.0L482.9 308.0V318.0L462.7 303.0ZM442.5 319.0L462.7 304.0V314.0L442.5 329.0ZM462.7 315.0L482.9 330.0V340.0L462.7 325.0ZM442.5 341.0L462.7 326.0V336.0L442.5 351.0ZM462.7 337.0L482.9 352.0V362.0L462.7 347.0ZM442.5 363.0L462.7 348.0V358.0L442.5 373.0ZM462.7 359.0L482.9 374.0V384.0L462.7 369.0ZM482.9 253.0L503.1 238.0V248.0L482.9 263.0ZM503.1 249.0L523.2 264.0V274.0L503.1 259.0ZM482.9 275.0L503.1 260.0V270.0L482.9 285.0ZM503.1 271.0L523.2 286.0V296.0L503.1 281.0ZM482.9 297.0L503.1 282.0V292.0L482.9 307.0ZM503.1 293.0L523.2 308.0V318.0L503.1 303.0ZM482.9 319.0L503.1 304.0V314.0L482.9 329.0ZM503.1 315.0L523.2 330.0V340.0L503.1 325.0ZM482.9 341.0L503.1 326.0V336.0L482.9 351.0ZM503.1 337.0L523.2 352.0V362.0L503.1 347.0ZM482.9 363.0L503.1 348.0V358.0L482.9 373.0ZM503.1 359.0L523.2 374.0V384.0L503.1 369.0ZM523.2 253.0L543.4 238.0V248.0L523.2 263.0ZM543.4 249.0L563.6 264.0V274.0L543.4 259.0ZM523.2 275.0L543.4 260.0V270.0L523.2 285.0ZM543.4 271.0L563.6 286.0V296.0L543.4 281.0ZM523.2 297.0L543.4 282.0V292.0L523.2 307.0ZM543.4 293.0L563.6 308.0V318.0L543.4 303.0ZM523.2 319.0L543.4 304.0V314.0L523.2 329.0ZM543.4 315.0L563.6 330.0V340.0L543.4 325.0ZM523.2 341.0L543.4 326.0V336.0L523.2 351.0ZM543.4 337.0L563.6 352.0V362.0L543.4 347.0ZM523.2 363.0L543.4 348.0V358.0L523.2 373.0ZM543.4 359.0L563.6 374.0V384.0L543.4 369.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d3a23a",
+            "path": "M425 115.80000000000001H585V205.8L505 279L425 205.8Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#4b4a52",
+            "path": "M420 130H459V260H420Z"
+          },
+          {
+            "type": "shape",
+            "color": "#4b4a52",
+            "path": "M544 130H590V260H544Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/nanque-1991-label",
+            "x": 510,
+            "y": 168,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17151b",
+            "path": "M440 212L461 214L470 228L440 226ZM556 206.500L564 192H574V228H540Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17151b",
+            "path": "M452.5 205.8L505 267L557.5 205.8L582.2 227.0L505 317L427.8 227.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#07060a",
+            "width": 1,
+            "path": "M427.8 227.0L505 317L582.2 227.0"
+          },
+          {
+            "type": "line",
+            "color": "#38363e",
+            "width": 0.8,
+            "path": "M452.5 205.8L505 267L557.5 205.8"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dda40f",
+            "path": "M422.5 95.5H582.5V273H422.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e7b525",
+            "path": "M442.5 253.0L462.7 238.0V248.0L442.5 263.0ZM462.7 249.0L482.9 264.0V274.0L462.7 259.0ZM442.5 275.0L462.7 260.0V270.0L442.5 285.0ZM462.7 271.0L482.9 286.0V296.0L462.7 281.0ZM442.5 297.0L462.7 282.0V292.0L442.5 307.0ZM462.7 293.0L482.9 308.0V318.0L462.7 303.0ZM442.5 319.0L462.7 304.0V314.0L442.5 329.0ZM462.7 315.0L482.9 330.0V340.0L462.7 325.0ZM442.5 341.0L462.7 326.0V336.0L442.5 351.0ZM462.7 337.0L482.9 352.0V362.0L462.7 347.0ZM442.5 363.0L462.7 348.0V358.0L442.5 373.0ZM462.7 359.0L482.9 374.0V384.0L462.7 369.0ZM482.9 253.0L503.1 238.0V248.0L482.9 263.0ZM503.1 249.0L523.2 264.0V274.0L503.1 259.0ZM482.9 275.0L503.1 260.0V270.0L482.9 285.0ZM503.1 271.0L523.2 286.0V296.0L503.1 281.0ZM482.9 297.0L503.1 282.0V292.0L482.9 307.0ZM503.1 293.0L523.2 308.0V318.0L503.1 303.0ZM482.9 319.0L503.1 304.0V314.0L482.9 329.0ZM503.1 315.0L523.2 330.0V340.0L503.1 325.0ZM482.9 341.0L503.1 326.0V336.0L482.9 351.0ZM503.1 337.0L523.2 352.0V362.0L503.1 347.0ZM482.9 363.0L503.1 348.0V358.0L482.9 373.0ZM503.1 359.0L523.2 374.0V384.0L503.1 369.0ZM523.2 253.0L543.4 238.0V248.0L523.2 263.0ZM543.4 249.0L563.6 264.0V274.0L543.4 259.0ZM523.2 275.0L543.4 260.0V270.0L523.2 285.0ZM543.4 271.0L563.6 286.0V296.0L543.4 281.0ZM523.2 297.0L543.4 282.0V292.0L523.2 307.0ZM543.4 293.0L563.6 308.0V318.0L543.4 303.0ZM523.2 319.0L543.4 304.0V314.0L523.2 329.0ZM543.4 315.0L563.6 330.0V340.0L543.4 325.0ZM523.2 341.0L543.4 326.0V336.0L523.2 351.0ZM543.4 337.0L563.6 352.0V362.0L543.4 347.0ZM523.2 363.0L543.4 348.0V358.0L523.2 373.0ZM543.4 359.0L563.6 374.0V384.0L543.4 369.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d3a23a",
+            "path": "M422.5 35.5H582.5V125.5L502.5 225L422.5 125.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#4b4a52",
+            "path": "M420 90H458V200H420Z"
+          },
+          {
+            "type": "shape",
+            "color": "#4b4a52",
+            "path": "M541 90H590V200H541Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/nanque-1991-label",
+            "x": 507,
+            "y": 129,
+            "width": 40
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17151b",
+            "path": "M436.2 125.5L502.5 213L568.8 125.5L592.9 143.7L502.5 263L412.1 143.7Z"
+          },
+          {
+            "type": "line",
+            "color": "#07060a",
+            "width": 1,
+            "path": "M412.1 143.7L502.5 263L592.9 143.7"
+          },
+          {
+            "type": "line",
+            "color": "#38363e",
+            "width": 0.8,
+            "path": "M436.2 125.5L502.5 213L568.8 125.5"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/nanque-1991-penarol",
+      "x": 375,
+      "y": 246.5,
+      "width": 99
+    },
+    {
+      "piece": "sponsors/parmalat-1991-penarol",
+      "x": 490,
+      "y": 356,
+      "width": 383,
+      "color": "#f7f6f8"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/p/penarol/old-penarol-football-shirt-s60967.html",
+    "https://www.oldfootballshirts.com/en/teams/p/penarol/old-penarol-football-shirt-s6310.html",
+    "https://www.oldfootballshirts.com/en/teams/p/penarol/old-penarol-football-shirt-s10427.html",
+    "https://www.oldfootballshirts.com/en/teams/p/penarol/old-penarol-football-shirt-s10428.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of a match shirt with Parmalat of 1991-93. Those of 1991-92 without a sponsor and of 1993 with long sleeves show the word Nanque whole, the tape and the leaves of the emblem.",
+    "It has no crest: none of the photos of these seasons shows one.",
+    "The black patch of the sponsor is sewn over the foot of the word Nanque, as in the main photo.",
+    "The shirts without a sponsor have the V of the neck and the ends of the sleeves in yellow. Those of the main photo are black.",
+    "The shirt widens a lot towards the hem and the template does not, so the black sides are narrower at the hem than in the photo.",
+    "The label inside the neck is washed out in the photo and its text is drawn as lines."
+  ]
+}
