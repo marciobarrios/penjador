@@ -1,0 +1,145 @@
+{
+  "id": "argentina-1986-home",
+  "team": "Argentina",
+  "season": "1986",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f8f8f4"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#7cc3e6",
+      "bars": [
+        [100, 157.5],
+        [350.5, 93],
+        [536.5, 93],
+        [722.5, 160]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/le-coq-sportif-1986-aertex",
+      "color": "#3d5a5c",
+      "opacity": 0.5
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#b9c6ca",
+          "bars": [[757, 1]]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#b9c6ca",
+          "bars": [[760, 1]]
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#7cc3e6"
+    },
+    {
+      "type": "shape",
+      "color": "#f8f8f4",
+      "path": "M330 213L205 236L57 257L-450 342L-450 500L330 500Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f8f8f4",
+      "path": "M 645 213 L 770 236 L 918 257 L 1425 342 L 1425 500 L 645 500 Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/le-coq-sportif-1986-aertex",
+      "color": "#3d5a5c",
+      "opacity": 0.5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#a9c3cc",
+      "at": [16],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f8f8f4",
+    "stand": {
+      "color": "#f1f1ec"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/le-coq-sportif-1986-home-label",
+            "x": 500,
+            "y": 172,
+            "width": 34
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/le-coq-sportif-1986-home-label",
+            "x": 500,
+            "y": 130,
+            "width": 24
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e9eeee",
+  "pieces": [
+    {
+      "piece": "makers/le-coq-sportif-1986-home",
+      "x": 351,
+      "y": 258,
+      "width": 100,
+      "color": "#20262a"
+    },
+    {
+      "piece": "crests/argentina-1986-home",
+      "x": 627,
+      "y": 255,
+      "width": 88
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/a/argentina/old-argentina-football-shirt-s36606.html",
+    "https://www.oldfootballshirts.com/en/teams/a/argentina/old-argentina-football-shirt-s53292.html",
+    "https://www.oldfootballshirts.com/en/teams/a/argentina/old-argentina-football-shirt-s15849.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Main photo: the shirt of cloth with holes, white in the middle, 1125 pixels wide. It is on a dummy and seen from the left, so the widths of the stripes, logo and crest were measured on photo 2, which is framed and seen from the front.",
+    "The shirts with a blue stripe in the middle and Campeon Mundial under the crest (photos 3 to 5) are of after the title and are not the one drawn.",
+    "The main photo does not show the label inside: it is taken from the other le coq sportif shirts of 1986 (photo 6).",
+    "The colour of the main photo is exaggerated: the blue is between it and photo 2."
+  ]
+}

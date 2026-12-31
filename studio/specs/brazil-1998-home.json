@@ -1,0 +1,228 @@
+{
+  "id": "brazil-1998-home",
+  "team": "Brazil",
+  "season": "1998",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7c71b"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#12834f",
+      "at": [1],
+      "width": 32
+    },
+    {
+      "type": "line",
+      "color": "#12834f",
+      "width": 3.8,
+      "path": "M445 104L400 111C330 120 270 129 212 136L30 168L-420 246"
+    },
+    {
+      "type": "line",
+      "color": "#12834f",
+      "width": 3.8,
+      "path": "M 530 104 L 575 111 C 645 120 705 129 763 136 L 945 168 L 1395 246"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#c99a0c",
+          "bars": [[757, 1]]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#c99a0c",
+          "bars": [[760, 1]]
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#12834f",
+      "width": 4,
+      "path": "M773.500 676L773.500 790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7c71b"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#12834f",
+      "at": [1],
+      "width": 32
+    },
+    {
+      "type": "line",
+      "color": "#12834f",
+      "width": 3.8,
+      "path": "M445 104L400 111C330 120 270 129 212 136L30 168L-420 246"
+    },
+    {
+      "type": "line",
+      "color": "#12834f",
+      "width": 3.8,
+      "path": "M 530 104 L 575 111 C 645 120 705 129 763 136 L 945 168 L 1395 246"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#12834f",
+      "at": [17],
+      "width": 24
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f3cf2e",
+      "at": [-6],
+      "width": 22.4
+    }
+  ],
+  "collar": {
+    "color": "#12834f",
+    "stand": {
+      "color": "#12834f",
+      "trims": [
+        {
+          "from": 0.05,
+          "to": 0.1,
+          "color": "#f3cf2e"
+        },
+        {
+          "from": 0.17,
+          "to": 0.22,
+          "color": "#f3cf2e"
+        }
+      ]
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f3cf2e",
+            "width": 9,
+            "path": "M424 118C424 150 430 178 460 204C475 213 487 215.500 499 215.500C513 215.500 525 213 540 204C570 178 574 150 574 118"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f3cf2e",
+            "width": 6,
+            "path": "M424 120L428 117L433 116L444 119.500C470 126 485 127 500 127C515 127 530 125 556 119.500L567 116L572 117L576 120"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-print-1999",
+            "x": 500,
+            "y": 176,
+            "width": 40
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f3cf2e",
+            "width": 7,
+            "path": "M432 106C438 114 445 118 451 123C462 133 480 143 500 143C520 143 535 129 551 114C558 106 562 100 566 92"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f3cf2e",
+            "width": 5,
+            "path": "M418 98.500L449 99.500L500 97.700L551 92.500L580 84.500"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-print-1999",
+            "x": 500,
+            "y": 136,
+            "width": 32
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#eebd1c",
+  "pieces": [
+    {
+      "piece": "makers/nike",
+      "x": 398,
+      "y": 255,
+      "width": 58,
+      "color": "#137a58"
+    },
+    {
+      "piece": "crests/brazil-1998",
+      "x": 577,
+      "y": 257,
+      "width": 46
+    },
+    {
+      "piece": "makers/nike-team-tag-1998-large",
+      "x": 688,
+      "y": 719,
+      "width": 75
+    },
+    {
+      "piece": "makers/nike-1998-dri-fit",
+      "x": 274,
+      "y": 729,
+      "width": 32
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/b/brazil/old-brazil-football-shirt-s1277.html",
+    "https://commons.wikimedia.org/wiki/File:Confedera%C3%A7%C3%A3o_Brasileira_de_Futebol_logo_(1999%E2%80%932002).svg"
+  ],
+  "differences": [],
+  "notes": [
+    "Main photo: a plain XL laid flat, 1500 pixels wide. The crest and the logo look small because they were measured on it; on smaller sizes they take more of the width.",
+    "The label of the hem has the L of other photos instead of the XL of the main one. The print inside the neck cannot be read: its lines are approximate.",
+    "The numbers and the words of the World Cup of some photos are left out.",
+    "The real shirt has slits at the sides and a longer back. The template has a straight hem: only the green tape of the right slit is drawn.",
+    "In the 3d picture the left end of the collar has a fold of the template."
+  ]
+}
