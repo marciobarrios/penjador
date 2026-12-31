@@ -18,8 +18,24 @@
       "opacity": 0.23
     },
     {
-      "type": "pattern",
-      "piece": "patterns/puma-1992-tenerife"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1992-tenerife-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1992-tenerife-3d"
+        }
+      ]
     },
     {
       "type": "pattern",
@@ -55,8 +71,24 @@
           }
         },
         {
-          "type": "pattern",
-          "piece": "patterns/puma-1992-tenerife-sleeves"
+          "type": "only",
+          "picture": "photo",
+          "layers": [
+            {
+              "type": "pattern",
+              "piece": "patterns/puma-1992-tenerife-sleeves-photo"
+            }
+          ]
+        },
+        {
+          "type": "only",
+          "picture": "3d",
+          "layers": [
+            {
+              "type": "pattern",
+              "piece": "patterns/puma-1992-tenerife-sleeves-3d"
+            }
+          ]
         }
       ]
     },
@@ -282,7 +314,7 @@
   "notes": [
     "The back of the neck is hidden by the mannequin in both photos, so no label is drawn inside.",
     "The black and white tag sewn near the end of the left sleeve is out of focus: its words cannot be read and are only suggested.",
-    "The blue stripes do not meet at the seam of the sleeve in the main photo either: the second stripe of the body ends lower there than the one of the sleeve.",
+    "In the main photo too, the second blue stripe goes on lower along the seam on the body than on the sleeve. The stripes are drawn apart for each picture, so that their edges stay parallel up to the shoulder; there the second one is narrower than on the real shirt.",
     "The dots of the front were traced from the photo; at the top of the shoulder and on the sleeve, where it does not separate them, they are placed by a program, closer together towards the top as in the photo.",
     "The woven pumas and double lines were measured on the back and the front. How strongly they show depends on the light.",
     "The sponsor was redrawn straight from the photo, where the cloth bends it. The number is left out: it is on the back.",
