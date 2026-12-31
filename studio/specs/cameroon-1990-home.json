@@ -1,0 +1,524 @@
+{
+  "id": "cameroon-1990-home",
+  "team": "Cameroon",
+  "season": "1990",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#00804f"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#0b9562",
+      "bars": [
+        [190.0, 8.8],
+        [207.7, 8.8],
+        [225.4, 8.8],
+        [243.1, 8.8],
+        [260.8, 8.8],
+        [278.5, 8.8],
+        [296.2, 8.8],
+        [313.9, 8.8],
+        [331.6, 8.8],
+        [349.3, 8.8],
+        [367.0, 8.8],
+        [384.7, 8.8],
+        [402.4, 8.8],
+        [420.1, 8.8],
+        [437.8, 8.8],
+        [455.5, 8.8],
+        [473.2, 8.8],
+        [490.9, 8.8],
+        [508.6, 8.8],
+        [526.3, 8.8],
+        [544.0, 8.8],
+        [561.7, 8.8],
+        [579.4, 8.8],
+        [597.1, 8.8],
+        [614.8, 8.8],
+        [632.5, 8.8],
+        [650.2, 8.8],
+        [667.9, 8.8],
+        [685.6, 8.8],
+        [703.3, 8.8],
+        [721.0, 8.8],
+        [738.7, 8.8],
+        [756.4, 8.8],
+        [774.1, 8.8],
+        [791.8, 8.8]
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1990-cameroon-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1990-cameroon-3d"
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#006a41",
+      "width": 1,
+      "path": "M200 764H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5f6f4"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1990-cameroon-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1990-cameroon-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8fae9f",
+      "at": [17],
+      "width": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#f5f6f4",
+    "stand": {
+      "color": "#f5f6f4"
+    }
+  },
+  "inside": "#c3d8d7",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 8,
+            "path": "M424.0 90.0L424.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 8,
+            "path": "M441.0 90.0L441.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 8,
+            "path": "M458.0 90.0L458.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 8,
+            "path": "M475.0 90.0L475.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 8,
+            "path": "M492.0 90.0L492.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 8,
+            "path": "M509.0 90.0L509.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 8,
+            "path": "M526.0 90.0L526.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 8,
+            "path": "M543.0 90.0L543.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 8,
+            "path": "M560.0 90.0L560.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 8,
+            "path": "M577.0 90.0L577.0 270.0"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5.5,
+            "path": "M498.0 206.5L447.6 244.3"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5.5,
+            "path": "M488.1 192.2L437.8 230.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5.5,
+            "path": "M478.3 177.9L427.9 215.7"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5.5,
+            "path": "M468.4 163.6L418.0 201.4"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5.5,
+            "path": "M458.6 149.3L408.2 187.1"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5.5,
+            "path": "M448.7 135.1L398.3 172.9"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5.5,
+            "path": "M438.9 120.8L388.5 158.6"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5.5,
+            "path": "M500.2 206.5L550.6 244.3"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5.5,
+            "path": "M510.4 192.2L560.8 230.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5.5,
+            "path": "M520.5 177.9L570.9 215.7"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5.5,
+            "path": "M530.6 163.6L581.0 201.4"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5.5,
+            "path": "M540.8 149.3L591.2 187.1"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5.5,
+            "path": "M550.9 135.1L601.3 172.9"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5.5,
+            "path": "M561.1 120.8L611.5 158.6"
+          },
+          {
+            "type": "line",
+            "color": "#b9c0c1",
+            "width": 1.3,
+            "path": "M499.0 222.0L471.0 246.0"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8fa3a4",
+            "path": "M486.4 122.0H513.6V134.8H486.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eceae3",
+            "path": "M487.0 122.0H513.0V134.0H487.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6a6a68",
+            "path": "M491.4 126.3H493.2V129.9H491.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6a6a68",
+            "path": "M505.7 126.3H508.3V129.9H505.7Z"
+          },
+          {
+            "type": "line",
+            "color": "#4a4a48",
+            "width": 1.17,
+            "path": "M498.18 128.00A1.82 1.82 0 1 1 501.82 128.00A1.82 1.82 0 1 1 498.18 128.00Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 7,
+            "path": "M424.0 90.0L424.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 7,
+            "path": "M441.0 90.0L441.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 7,
+            "path": "M458.0 90.0L458.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 7,
+            "path": "M475.0 90.0L475.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 7,
+            "path": "M492.0 90.0L492.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 7,
+            "path": "M509.0 90.0L509.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 7,
+            "path": "M526.0 90.0L526.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 7,
+            "path": "M543.0 90.0L543.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 7,
+            "path": "M560.0 90.0L560.0 270.0"
+          },
+          {
+            "type": "line",
+            "color": "#d3e3e2",
+            "width": 7,
+            "path": "M577.0 90.0L577.0 270.0"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5,
+            "path": "M499.0 177.1L446.1 211.1"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5,
+            "path": "M488.6 161.6L435.7 195.6"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5,
+            "path": "M478.3 146.1L425.4 180.1"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5,
+            "path": "M468.0 130.6L415.1 164.6"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5,
+            "path": "M457.6 115.1L404.7 149.1"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5,
+            "path": "M447.3 99.6L394.4 133.6"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5,
+            "path": "M501.0 177.1L554.0 211.1"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5,
+            "path": "M511.4 161.6L564.3 195.6"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5,
+            "path": "M521.7 146.1L574.6 180.1"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5,
+            "path": "M532.0 130.6L585.0 164.6"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5,
+            "path": "M542.4 115.1L595.3 149.1"
+          },
+          {
+            "type": "line",
+            "color": "#e9ecec",
+            "width": 5,
+            "path": "M552.7 99.6L605.6 133.6"
+          },
+          {
+            "type": "line",
+            "color": "#b9c0c1",
+            "width": 1.3,
+            "path": "M500.0 193.0L478.0 214.0"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8fa3a4",
+            "path": "M488.4 114.0H511.6V124.8H488.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eceae3",
+            "path": "M489.0 114.0H511.0V124.0H489.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6a6a68",
+            "path": "M492.7 117.6H494.3V120.6H492.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6a6a68",
+            "path": "M504.8 117.6H507.0V120.6H504.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#4a4a48",
+            "width": 0.99,
+            "path": "M498.46 119.00A1.54 1.54 0 1 1 501.54 119.00A1.54 1.54 0 1 1 498.46 119.00Z"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word-1987",
+      "x": 371,
+      "y": 206,
+      "width": 38,
+      "color": "#f5f6f4"
+    },
+    {
+      "piece": "crests/cameroon-1990",
+      "x": 627,
+      "y": 231,
+      "width": 117
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/c/cameroon/old-cameroon-football-shirt-s5172.html",
+    "https://www.oldfootballshirts.com/en/teams/c/cameroon/old-cameroon-football-shirt-s96454.html",
+    "https://www.oldfootballshirts.com/en/teams/c/cameroon/old-cameroon-football-shirt-s79561.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The lion is traced from the main photo and the fold and the hanging tilt are taken away; its place, its size and the straight CAMEROUN come from the shirt laid flat (photo 2).",
+    "Only two of the three shoulder stripes show whole on the main photo. All three are drawn, moved down so that the template shows them; photo 2 shows them flat.",
+    "The label at the back of the neck cannot be read on any photo: only its marks are drawn.",
+    "Photo 4 (long sleeves, embroidered lion) and photo 5 (piping on the chest) are other versions, used only to check."
+  ]
+}

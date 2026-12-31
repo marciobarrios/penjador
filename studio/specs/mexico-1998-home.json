@@ -1,0 +1,414 @@
+{
+  "id": "mexico-1998-home",
+  "team": "Mexico",
+  "season": "1998",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#28a56c"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mexico-1998-sun-stone-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mexico-1998-sun-stone-3d"
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/mexico-1998-aba-sport-words",
+      "color": "#ffffff",
+      "opacity": 0.065
+    },
+    {
+      "type": "line",
+      "color": "#1d7a53",
+      "width": 1,
+      "path": "M200 768H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#28a56c"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mexico-1998-sun-stone-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mexico-1998-sun-stone-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/mexico-1998-aba-sport-words",
+      "color": "#ffffff",
+      "opacity": 0.065
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mexico-1998-cuffs-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mexico-1998-cuffs-3d"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#f6f5f2",
+    "buttoned": true,
+    "stand": {
+      "color": "#f6f5f2"
+    },
+    "trims": [
+      {
+        "from": 0.78,
+        "to": 1.01,
+        "color": "#c92c35"
+      },
+      {
+        "from": 0.745,
+        "to": 0.785,
+        "color": "#1d2023"
+      }
+    ],
+    "placket": "#28a56c"
+  },
+  "inside": "#dfe8e6",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#b3c3c2",
+            "width": 3,
+            "path": "M446 185L480 172L478 150"
+          },
+          {
+            "type": "line",
+            "color": "#b3c3c2",
+            "width": 3,
+            "path": "M520 150L536 178L566 186"
+          },
+          {
+            "type": "line",
+            "color": "#b3c3c2",
+            "width": 3,
+            "path": "M536 178L530 226"
+          },
+          {
+            "type": "line",
+            "color": "#b3c3c2",
+            "width": 3,
+            "path": "M480 172L486 226"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/mexico-1998-aba-sport-label",
+            "x": 504,
+            "y": 170,
+            "width": 38
+          }
+        ]
+      },
+      {
+        "on": ["stand", "inside"],
+        "pieces": [
+          {
+            "piece": "makers/mexico-1998-aba-sport",
+            "x": 452,
+            "y": 148.5,
+            "width": 12,
+            "color": "#8d9391"
+          },
+          {
+            "piece": "makers/mexico-1998-aba-sport",
+            "x": 476,
+            "y": 144.5,
+            "width": 12,
+            "color": "#8d9391"
+          },
+          {
+            "piece": "makers/mexico-1998-aba-sport",
+            "x": 500,
+            "y": 143.5,
+            "width": 12,
+            "color": "#8d9391"
+          },
+          {
+            "piece": "makers/mexico-1998-aba-sport",
+            "x": 524,
+            "y": 144,
+            "width": 12,
+            "color": "#8d9391"
+          },
+          {
+            "piece": "makers/mexico-1998-aba-sport",
+            "x": 548,
+            "y": 147,
+            "width": 12,
+            "color": "#8d9391"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "pieces": [
+          {
+            "piece": "patterns/mexico-1998-placket-photo",
+            "x": 515,
+            "y": 240,
+            "width": 190
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1f7f56",
+            "width": 1.6,
+            "path": "M463 216L500 249L562 219"
+          },
+          {
+            "type": "line",
+            "color": "#17543f",
+            "width": 1.6,
+            "path": "M500 249L500 306"
+          },
+          {
+            "type": "line",
+            "color": "#22895c",
+            "width": 0.8,
+            "path": "M474 235L474 306"
+          },
+          {
+            "type": "shape",
+            "color": "#e9ebe2",
+            "path": "M473 239A5 5 0 1 0 483 239A5 5 0 1 0 473 239Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6b756e",
+            "path": "M476 237.4h1.3v1.3h-1.3ZM478.7 237.4h1.3v1.3h-1.3ZM476 239.6h1.3v1.3h-1.3ZM478.7 239.6h1.3v1.3h-1.3Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#b3c3c2",
+            "width": 3,
+            "path": "M462 130L484 122L484 106"
+          },
+          {
+            "type": "line",
+            "color": "#b3c3c2",
+            "width": 3,
+            "path": "M516 106L528 128L546 134"
+          },
+          {
+            "type": "line",
+            "color": "#b3c3c2",
+            "width": 3,
+            "path": "M528 128L524 166"
+          },
+          {
+            "type": "line",
+            "color": "#b3c3c2",
+            "width": 3,
+            "path": "M484 122L488 166"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/mexico-1998-aba-sport-label",
+            "x": 501,
+            "y": 126,
+            "width": 33
+          }
+        ]
+      },
+      {
+        "on": ["stand", "inside"],
+        "pieces": [
+          {
+            "piece": "makers/mexico-1998-aba-sport",
+            "x": 459,
+            "y": 98,
+            "width": 12,
+            "color": "#8d9391"
+          },
+          {
+            "piece": "makers/mexico-1998-aba-sport",
+            "x": 480,
+            "y": 101,
+            "width": 12,
+            "color": "#8d9391"
+          },
+          {
+            "piece": "makers/mexico-1998-aba-sport",
+            "x": 502,
+            "y": 102,
+            "width": 12,
+            "color": "#8d9391"
+          },
+          {
+            "piece": "makers/mexico-1998-aba-sport",
+            "x": 524,
+            "y": 101,
+            "width": 12,
+            "color": "#8d9391"
+          },
+          {
+            "piece": "makers/mexico-1998-aba-sport",
+            "x": 545,
+            "y": 98,
+            "width": 12,
+            "color": "#8d9391"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "pieces": [
+          {
+            "piece": "patterns/mexico-1998-placket-3d",
+            "x": 515,
+            "y": 240,
+            "width": 190
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1f7f56",
+            "width": 1.6,
+            "path": "M453 157L500 184L546 155"
+          },
+          {
+            "type": "line",
+            "color": "#17543f",
+            "width": 1.6,
+            "path": "M500 184L500 232"
+          },
+          {
+            "type": "line",
+            "color": "#22895c",
+            "width": 0.8,
+            "path": "M474 170L474 232"
+          },
+          {
+            "type": "shape",
+            "color": "#e9ebe2",
+            "path": "M463 176A5 5 0 1 0 473 176A5 5 0 1 0 463 176Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6b756e",
+            "path": "M466 174.4h1.3v1.3h-1.3ZM468.7 174.4h1.3v1.3h-1.3ZM466 176.6h1.3v1.3h-1.3ZM468.7 176.6h1.3v1.3h-1.3Z"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/mexico-1998-aba-sport",
+      "x": 346,
+      "y": 269.5,
+      "width": 52,
+      "color": "#f4f7f8"
+    },
+    {
+      "piece": "crests/mexico-1998-word",
+      "x": 477.9,
+      "y": 271.2,
+      "width": 122,
+      "color": "#f4f7f8"
+    },
+    {
+      "piece": "crests/mexico-1998",
+      "x": 599.6,
+      "y": 241.8,
+      "width": 66
+    },
+    {
+      "piece": "crests/mexico-1998-world-cup",
+      "x": 599.2,
+      "y": 301.4,
+      "width": 99,
+      "color": "#eef3f3"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/m/mexico/old-mexico-football-shirt-s74707.html",
+    "https://www.oldfootballshirts.com/en/teams/m/mexico/old-mexico-football-shirt-s63020.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The print is traced from the main photo; what the number 15 covers there is taken from photo 2. The front number is not part of the shirt as sold and is left out.",
+    "The lower part of the left sleeve is folded on the main photo: its ring and bands are completed after the right sleeve.",
+    "A sleeve covers half of the ribbon of the crest on photo 2: that half is redrawn after the other one.",
+    "Photo 5 looks like a later copy and is only used to check. The small flag that some shirts have on a sleeve is not on the main photo and is left out.",
+    "The neck is drawn closed with one button, as on the main photo."
+  ]
+}
