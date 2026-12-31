@@ -39,14 +39,48 @@
           "opacity": 1
         },
         {
-          "type": "shape",
-          "color": "#1b86cf",
-          "path": "M171 70L171 88L178 150L190 230L205 350L320 350L320 60Z"
+          "type": "only",
+          "picture": "photo",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#1b86cf",
+              "path": "M161 60L161 90C175 135 204 170 211 225C214 255 217 285 220 308L220 400L320 400L320 60Z"
+            }
+          ]
         },
         {
-          "type": "shape",
-          "color": "#1b86cf",
-          "path": "M91 90L91 103L103 170L117 250L131 340L170 345L157 250L143 170L131 95L131 80Z"
+          "type": "only",
+          "picture": "3d",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#1b86cf",
+              "path": "M155 50L155 84C161 125 169 160 172 200C174 235 175 262 177 290L177 400L320 400L320 50Z"
+            }
+          ]
+        },
+        {
+          "type": "only",
+          "picture": "photo",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#1b86cf",
+              "path": "M82 60L82 104C94 155 109 195 126 232C142 268 165 310 200 372L200 400L320 400L220 308C204 294 178 264 165 232C149 195 133 150 122 97L122 60Z"
+            }
+          ]
+        },
+        {
+          "type": "only",
+          "picture": "3d",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#1b86cf",
+              "path": "M77 50L77 99C86 145 96 185 108 220C120 255 136 290 160 335L175 400L320 400L177 290C165 278 150 252 142 226C131 195 121 145 116 92L116 50Z"
+            }
+          ]
         },
         {
           "type": "pinstripes",
@@ -78,14 +112,48 @@
           "opacity": 1
         },
         {
-          "type": "shape",
-          "color": "#1b86cf",
-          "path": "M171 70L171 88L178 150L190 230L205 350L320 350L320 60Z"
+          "type": "only",
+          "picture": "photo",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#1b86cf",
+              "path": "M161 60L161 90C175 135 204 170 211 225C214 255 217 285 220 308L220 400L320 400L320 60Z"
+            }
+          ]
         },
         {
-          "type": "shape",
-          "color": "#1b86cf",
-          "path": "M91 90L91 103L103 170L117 250L131 340L170 345L157 250L143 170L131 95L131 80Z"
+          "type": "only",
+          "picture": "3d",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#1b86cf",
+              "path": "M155 50L155 84C161 125 169 160 172 200C174 235 175 262 177 290L177 400L320 400L320 50Z"
+            }
+          ]
+        },
+        {
+          "type": "only",
+          "picture": "photo",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#1b86cf",
+              "path": "M82 60L82 104C94 155 109 195 126 232C142 268 165 310 200 372L200 400L320 400L220 308C204 294 178 264 165 232C149 195 133 150 122 97L122 60Z"
+            }
+          ]
+        },
+        {
+          "type": "only",
+          "picture": "3d",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#1b86cf",
+              "path": "M77 50L77 99C86 145 96 185 108 220C120 255 136 290 160 335L175 400L320 400L177 290C165 278 150 252 142 226C131 195 121 145 116 92L116 50Z"
+            }
+          ]
         },
         {
           "type": "pinstripes",
@@ -263,7 +331,8 @@
       "piece": "crests/olympique-de-marseille-1990",
       "x": 634,
       "y": 224,
-      "width": 66
+      "width": 66,
+      "height": 65
     },
     {
       "piece": "sponsors/panasonic-1990",
@@ -280,7 +349,7 @@
   ],
   "differences": [],
   "notes": [
-    "The shirts of the photos have long sleeves with knitted cuffs; it is drawn with short sleeves, whose three bands are the same.",
+    "The shirts of the photos have long sleeves with knitted cuffs; it is drawn with short sleeves. The fold of the sleeves hides part of their design in the main photo: how the white area closes and the band joins the panel of the armhole is taken from photos 2, 3 and 4.",
     "Drawn from the main photo: light blue sponsor and trefoil without the word. The shirt of photos 3 and 4 has the sponsor in navy and the word adidas under the trefoil."
   ]
 }
