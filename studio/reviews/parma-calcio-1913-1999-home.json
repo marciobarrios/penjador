@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first158-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c397def4133f14ce",
+    "photo": "7071fabd39931b91",
+    "shirt": "Parma Calcio 1913 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second161-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c397def4133f14ce",
+    "photo": "7071fabd39931b91",
+    "shirt": "Parma Calcio 1913 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
