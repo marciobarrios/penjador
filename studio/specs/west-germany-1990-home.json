@@ -91,10 +91,10 @@
   "inside": "#f3f3f0",
   "pieces": [
     {
-      "piece": "makers/adidas-trefoil-word-1987",
+      "piece": "makers/adidas-trefoil-word",
       "x": 383,
-      "y": 246,
-      "width": 40,
+      "y": 229,
+      "width": 50,
       "color": "#17171a"
     },
     {

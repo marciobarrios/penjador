@@ -43,32 +43,12 @@
     {
       "type": "shoulder-lines",
       "color": "#b5202f",
-      "at": [-4],
-      "width": 18
+      "at": [-10],
+      "width": 71
     },
     {
-      "type": "shoulder-lines",
-      "color": "#b5202f",
-      "at": [12.9],
-      "width": 25.4
-    },
-    {
-      "type": "shoulder-repeat",
-      "piece": "patterns/meyba-1991-notch-edges",
-      "color": "#0c1540",
-      "at": 13.5,
-      "width": 29,
-      "every": 29,
-      "starts": [2, 9]
-    },
-    {
-      "type": "shoulder-repeat",
-      "piece": "patterns/meyba-1991-notches",
-      "color": "#2145bd",
-      "at": 13.5,
-      "width": 29,
-      "every": 29,
-      "starts": [2, 9]
+      "type": "pattern",
+      "piece": "patterns/meyba-1984-tape"
     }
   ],
   "sleeves": [
@@ -91,32 +71,12 @@
     {
       "type": "shoulder-lines",
       "color": "#b5202f",
-      "at": [-4],
-      "width": 18
+      "at": [-10],
+      "width": 71
     },
     {
-      "type": "shoulder-lines",
-      "color": "#b5202f",
-      "at": [13.2],
-      "width": 26
-    },
-    {
-      "type": "shoulder-repeat",
-      "piece": "patterns/meyba-1991-notch-edges",
-      "color": "#0c1540",
-      "at": 13.5,
-      "width": 29,
-      "every": 29,
-      "starts": [2, 3]
-    },
-    {
-      "type": "shoulder-repeat",
-      "piece": "patterns/meyba-1991-notches",
-      "color": "#2145bd",
-      "at": 13.5,
-      "width": 29,
-      "every": 29,
-      "starts": [2, 3]
+      "type": "pattern",
+      "piece": "patterns/meyba-1984-tape"
     },
     {
       "type": "only",
@@ -423,6 +383,7 @@
     "The place of the maker's patch and the crest changes by a few centimetres from shirt to shirt; they are where the main photo has them.",
     "Photos 24 and 25 look like a later replica, with darker blue: they were not followed. Photo 14 is of a player.",
     "The mesh under the arm is drawn as plain dark blue.",
+    "The tape of the shoulders was measured in photos 1 and 15: its zigzag reads as a row of N on both shoulders, it is not mirrored.",
     "The label inside the neck is from photos 15, 16 and 18; in the main photo it is worn away."
   ],
   "status": "draft"
