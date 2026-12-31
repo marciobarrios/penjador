@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 34 604 1140" stroke-linejoin="round"><path d="M62 310H190C168 210 190 150 262 128C290 66 325 48 354 48C384 48 420 66 446 128C520 150 542 210 520 310H646V500C640 760 540 990 354 1160C168 990 68 760 62 500Z" fill="#17130f" stroke="#e6dfa0" stroke-width="13"/>
+<path d="M112 508H596C586 730 500 920 354 1070C208 920 122 730 112 508Z" fill="#17130f" stroke="#e6dfa0" stroke-width="12"/>
+<path d="M118 514H354V752H166C140 676 124 600 118 514ZM354 752H542C500 870 440 970 354 1060Z" fill="#ead92a"/><path d="M354 752H166M354 752V1060M354 514V752H542" fill="none" stroke="#e6dfa0" stroke-width="7"/>
+<path d="M56 500H652" stroke="#e6dfa0" stroke-width="13"/>
+<text font-family="Liberation Sans, Arial" font-weight="700" font-size="86" fill="#e6dfa0" text-anchor="middle" x="354" y="440" textLength="520" lengthAdjust="spacingAndGlyphs">K. LIERSE S.K.</text>
+<g fill="none" stroke="#e6d85a" stroke-width="13"><path d="M262 318Q354 288 446 318M270 292Q354 262 438 292M262 300C240 270 226 230 236 212C262 190 300 200 312 264M446 300C468 270 482 230 472 212C446 190 408 200 396 264M354 262V176M312 264C308 210 330 180 354 176C378 180 400 210 396 264"/><path d="M354 90V170M330 112H378" stroke-width="12"/></g></svg>
