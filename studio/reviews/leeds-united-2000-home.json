@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "g21-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dcfced41848b165b",
+    "photo": "d28863ffdfa6df69",
+    "shirt": "Leeds United 2000-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix78-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dcfced41848b165b",
+    "photo": "d28863ffdfa6df69",
+    "shirt": "Leeds United 2000-02 home",
+    "found": [
+      "shoulders/sleeves: real has a mesh strip with seams along the top of each shoulder, starting at the collar (photos 1, 14, 22), with the curved seam below running from the collar down to the underarm; ours has no shoulder-top strip and instead a mesh band between two lines running diagonally across the middle of the sleeve down to the cuff (photo and 3d)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix84-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dcfced41848b165b",
+    "photo": "d28863ffdfa6df69",
+    "shirt": "Leeds United 2000-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second90-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dcfced41848b165b",
+    "photo": "d28863ffdfa6df69",
+    "shirt": "Leeds United 2000-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

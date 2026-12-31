@@ -1,0 +1,55 @@
+[
+  {
+    "reviewer": "g22-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3bc0b27e65c78328",
+    "photo": "d4d0128d065094d7",
+    "shirt": "Newcastle United 1993-94 home",
+    "found": [
+      "Sponsor star, skyline: the real tallest building at the left is the cathedral lantern spire, an open crown with side pinnacles and a thin pointed tip (photos main, 3, 4); ours is a solid blunt tower with a rounded knob on top, the crown is missing (photo and 3d).",
+      "Crest: the real supporters are two seahorses with clear horse heads in profile (long muzzle, open mouth), and the flag is held by a heraldic lion with mane and paws; ours have short round heads that read as cats or bears, and the flag holder is a smooth round-headed figure like a monkey (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix81-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4db85a91c404fe7c",
+    "photo": "d4d0128d065094d7",
+    "shirt": "Newcastle United 1993-94 home",
+    "found": [
+      "Sleeves (3d): a thin, ragged white sliver runs along the top edge of both sleeves outside the top black stripe; the real shirt (and our photo picture) has plain black there. The stripe ends beside the armhole seam are also jagged."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix84-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "efc5b39bfe972994",
+    "photo": "d4d0128d065094d7",
+    "shirt": "Newcastle United 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second92-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "efc5b39bfe972994",
+    "photo": "d4d0128d065094d7",
+    "shirt": "Newcastle United 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
