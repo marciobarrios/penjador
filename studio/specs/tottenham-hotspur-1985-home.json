@@ -1,0 +1,284 @@
+{
+  "id": "tottenham-hotspur-1985-home",
+  "team": "Tottenham Hotspur",
+  "season": "1985-86",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f9f9f7"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/hummel-1985-tottenham"
+    },
+    {
+      "type": "shape",
+      "color": "#f9f9f7",
+      "path": "M299 246L309 232H410L419 246V262L410 274H308Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f9f9f7",
+      "path": "M588 200H636L644 246L660 258V284L632 296H586L556 290V250L574 240Z"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f9f9f7",
+              "path": "M397 84C350 94 322 110 300 137C276 168 262 215 252 270C247 302 238 345 224 380L-450 380V-10H397Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f9f9f7",
+              "path": "M397 84C350 94 322 110 300 137C276 168 262 215 252 270C247 302 238 345 224 380L-450 380V-10H397Z"
+            }
+          ]
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/hummel-1985-chevron",
+          "color": "#1d1f45",
+          "at": 0.5,
+          "width": 50,
+          "every": 54,
+          "starts": [40, 31]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#1d1f45",
+              "width": 3.4,
+              "path": "M397 84C350 94 322 110 300 137C276 168 262 215 252 270C247 302 238 345 224 380"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "line",
+              "color": "#1d1f45",
+              "width": 3.4,
+              "path": "M397 84C350 94 322 110 300 137C276 168 262 215 252 270C247 302 238 345 224 380"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f9f9f7",
+              "path": "M397 84C350 94 322 110 300 137C270 172 250 232 227 293L197 336L-450 336V-10H397Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f9f9f7",
+              "path": "M397 84C350 94 322 110 300 137C270 172 250 232 227 293L197 336L-450 336V-10H397Z"
+            }
+          ]
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "patterns/hummel-1985-chevron",
+          "color": "#1d1f45",
+          "at": 0.5,
+          "width": 50,
+          "every": 54,
+          "starts": [40, 31]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#1d1f45",
+              "width": 3.4,
+              "path": "M397 84C350 94 322 110 300 137C270 172 250 232 227 293L197 336"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "line",
+              "color": "#1d1f45",
+              "width": 3.4,
+              "path": "M397 84C350 94 322 110 300 137C270 172 250 232 227 293L197 336"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f9f9f7"
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "patterns/hummel-1985-chevron",
+      "color": "#1d1f45",
+      "at": 0.5,
+      "width": 50,
+      "every": 54,
+      "starts": [40, 31]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#1d1f45",
+              "width": 3.4,
+              "path": "M397 84C350 94 322 110 300 137C270 172 250 232 227 293L197 336"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "line",
+              "color": "#1d1f45",
+              "width": 3.4,
+              "path": "M397 84C350 94 322 110 300 137C270 172 250 232 227 293L197 336"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f9f9f7",
+      "at": [12],
+      "width": 24
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9c9cc",
+      "at": [24],
+      "width": 1.2,
+      "opacity": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#f9f9f7",
+    "stand": {
+      "color": "#f9f9f7"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/hummel-1985-tottenham-label",
+            "x": 500,
+            "y": 146,
+            "width": 44
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/hummel-1985-tottenham-label",
+            "x": 500,
+            "y": 136,
+            "width": 36
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#f3f3f1",
+  "pieces": [
+    {
+      "piece": "makers/hummel-1985-tottenham",
+      "x": 359,
+      "y": 253,
+      "width": 108,
+      "color": "#1d1f45"
+    },
+    {
+      "piece": "crests/tottenham-hotspur-1985",
+      "x": 611,
+      "y": 250,
+      "width": 62
+    },
+    {
+      "piece": "sponsors/holsten-1985",
+      "x": 492,
+      "y": 430,
+      "width": 296,
+      "height": 91,
+      "color": "#1d1f45"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/t/tottenham-hotspur/old-tottenham-hotspur-football-shirt-s4690.html",
+    "https://en.wikipedia.org/w/index.php?title=1986%E2%80%9387_Tottenham_Hotspur_F.C._season&oldid=1388289801"
+  ],
+  "differences": [],
+  "notes": [
+    "The page dates this shirt to 1986-87. The club wore the same home shirt in 1985-86: Wikipedia says that the season of 1986-87 kept the one of the season before.",
+    "The print is dark navy in the photos taken from above and looks purple in others, because of the light or of the wash. It is drawn navy.",
+    "The shoulder tape is folded along the points of its chevrons, so mostly their front half is seen.",
+    "The sleeves of the photos end in a ribbed white band. It is drawn flat, without elastic.",
+    "Labels inside the neck differ between the photos. The one drawn is that of photo 2; its small print cannot be read.",
+    "A modern replica, on another page of the site, is not among the photos."
+  ]
+}
