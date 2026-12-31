@@ -1,0 +1,41 @@
+[
+  {
+    "reviewer": "g14-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "15564e2be8674972",
+    "photo": "1f934bdea3fc85c7",
+    "shirt": "RC Celta de Vigo 1998-99 home",
+    "found": [
+      "Sleeve navy piping line (3d): on the real shirt it runs from the cuff to the raglan seam and simply ends there. In the 3d both sleeves have a short hook at the inner end, where the line turns back and bends down at the seam (looks like a drawing glitch).",
+      "Watermark crests on the body (photo and 3d): on the real shirt the tonal crest-and-sword jacquard is very faint, barely readable in the main photo and only subtle in photos 2 and 9. Ours are solid pale shapes that stand out clearly at a glance, above and below CITROËN."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix62-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f408397e61a198c5",
+    "photo": "1f934bdea3fc85c7",
+    "shirt": "RC Celta de Vigo 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second67-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f408397e61a198c5",
+    "photo": "1f934bdea3fc85c7",
+    "shirt": "RC Celta de Vigo 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
