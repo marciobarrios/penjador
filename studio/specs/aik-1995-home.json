@@ -51,7 +51,7 @@
       "piece": "makers/puma-1995-aik-tape",
       "color": "#1b1a1c",
       "at": 28,
-      "width": 37.1,
+      "width": 45.5,
       "every": 54,
       "starts": [90, 14]
     },
@@ -119,7 +119,7 @@
       "piece": "makers/puma-1995-aik-tape",
       "color": "#1b1a1c",
       "at": 28,
-      "width": 37.1,
+      "width": 40.5,
       "every": 41,
       "starts": [198, 14]
     },
@@ -268,7 +268,7 @@
             "piece": "makers/puma-1995-aik-cat",
             "x": 441,
             "y": 205,
-            "width": 25,
+            "width": 33,
             "rotate": 12,
             "color": "#4a3a14"
           }
@@ -355,7 +355,7 @@
             "piece": "makers/puma-1995-aik-cat",
             "x": 441,
             "y": 148,
-            "width": 24,
+            "width": 33,
             "rotate": 12,
             "color": "#4a3a14"
           }
@@ -398,7 +398,7 @@
   "notes": [
     "One photo, hung on a hanger, 720 pixels wide.",
     "The crest is the one of Wikipedia with the colours of the embroidered patch: pale lines, dark letters. The photo shows its shape, the sash and the date, but not the towers or the sun in detail.",
-    "The black pumas of the tape are traced from the photo. The sleeves of the template are shorter than the real ones, so the four of each sleeve are closer together and about a tenth smaller; there are seven on each side, as in the photo.",
+    "The black pumas of the tape are traced from the photo. The sleeves of the template are shorter than the real ones, so the four of each sleeve are closer together and about a tenth smaller than those of the shoulder, or they would touch; there are seven on each side, as in the photo.",
     "The tonal print of the fabric (groups of five lines, pumas and the word PUMA in slanted rows) was read by raising the contrast of the photo. Its spacing is measured; the small emblem before the word is not legible and is drawn as an oval.",
     "The yellow tape has a faint tonal print too, which cannot be made out in the photo and is left out.",
     "The flags and sizes of the neck label are not legible in the photo: they are those of other Puma labels of the time.",
