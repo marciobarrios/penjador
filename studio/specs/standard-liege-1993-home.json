@@ -1,7 +1,7 @@
 {
-  "id": "standard-liege-1992-home",
+  "id": "standard-liege-1993-home",
   "team": "Standard Liège",
-  "season": "1992-94",
+  "season": "1993-94",
   "kind": "home",
   "catalogue": {
     "maker": "Adidas",
@@ -327,14 +327,14 @@
   "inside": "#b51b27",
   "pieces": [
     {
-      "piece": "makers/adidas-1992-standard-liege-equipment",
+      "piece": "makers/adidas-1993-standard-liege-equipment",
       "x": 491,
       "y": 216.8,
       "width": 64,
       "color": "#f6f6f3"
     },
     {
-      "piece": "crests/standard-liege-1992",
+      "piece": "crests/standard-liege-1993",
       "x": 629.4,
       "y": 238.5,
       "width": 65
@@ -363,6 +363,6 @@
   "notes": [
     "No photo shows the inside of the neck: the back of the collar repeats the front, and no label is drawn.",
     "The photos are of a mannequin, which hides the sides: sizes across are measured on the middle of the chest and unrolled.",
-    "The page dates it 1992 to 1994. The same site has another home shirt of 1992-93, with a chequered chest."
+    "The page dates it 1992 to 1994, but the home shirt of 1992-93 was another one, with a chequered band on the chest: this is the one of 1993-94."
   ]
 }
