@@ -1,0 +1,80 @@
+[
+  {
+    "reviewer": "first125-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6d59cebf90af6ff0",
+    "photo": "1253ed028d934355",
+    "shirt": "Spain 1994-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second126-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6d59cebf90af6ff0",
+    "photo": "1253ed028d934355",
+    "shirt": "Spain 1994-96 home",
+    "found": [
+      "Crest: the real patch is an oval with a rounded arched top and bottom; generated is a squarish rounded rectangle (both).",
+      "Crest: the lion is red on the real shirt (main photo) and purple in the generated one (both).",
+      "Crest: the pillar capitals on the real shirt are clear spread crowns; generated are tiny pointed tufts (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second134-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2ee66ecbe9ff4dbf",
+    "photo": "1253ed028d934355",
+    "shirt": "Spain 1994-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first135-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2ee66ecbe9ff4dbf",
+    "photo": "1253ed028d934355",
+    "shirt": "Spain 1994-96 home",
+    "found": [
+      "crest (photo and 3d): the badge is too small and too square. On the real shirt the oval red patch is about 0.7-0.75 as wide and 0.9-0.95 as tall as the 'adidas' wordmark is wide (photo 1 and photo 8); in ours it is about 0.67 wide and 0.74 tall, and the arms inside it are about a fifth smaller. Enlarge the arms and the patch, mostly in height."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second138-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "efed5e06f2797182",
+    "photo": "1253ed028d934355",
+    "shirt": "Spain 1994-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first139-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "efed5e06f2797182",
+    "photo": "1253ed028d934355",
+    "shirt": "Spain 1994-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
