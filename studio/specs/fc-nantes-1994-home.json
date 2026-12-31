@@ -1,0 +1,286 @@
+{
+  "id": "fc-nantes-1994-home",
+  "status": "draft",
+  "team": "FC Nantes",
+  "season": "1994-95",
+  "kind": "home",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f4e522"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#12876a",
+      "bars": [
+        [231, 74],
+        [379, 74],
+        [527, 74],
+        [675, 74]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#c9bd1c",
+      "bars": [[765, 0.8]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f4e522"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#12876a",
+      "at": [74, 222],
+      "width": 74
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f4e522",
+      "at": [11],
+      "width": 26
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#b5a812",
+      "at": [24],
+      "width": 1.2,
+      "opacity": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#f4e522",
+    "stand": {
+      "color": "#f4e522"
+    },
+    "placket": "#f4e522",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ebe6a4",
+            "path": "M380 60L640 60L640 450L380 450Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8fbfb9",
+            "path": "M420 120L462 120L462 330L420 330Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8fbfb9",
+            "path": "M549 120L592 120L592 330L549 330Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#12876a",
+            "path": "M400 180H462V340H400ZM532 180H620V340H532Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f4e522",
+            "width": 9,
+            "path": "M462 262L505 303L548 262"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ebe6a4",
+            "path": "M446 198L446 206L505 258L564 206L564 198Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8fbfb9",
+            "path": "M446 198L462 198L462 220.1L446 206Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8fbfb9",
+            "path": "M549 198L564 198L564 206L549 219.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4e522",
+            "path": "M446 200L505 258L526 281L505 300L424 224L424 200Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4e522",
+            "path": "M564 200L505 258L484 280L505 300L586 224L586 200Z"
+          },
+          {
+            "type": "line",
+            "color": "#b5a812",
+            "width": 1.1,
+            "path": "M446 203L505 258L564 203M505 258L484 280M424 224L505 300L586 224"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/diadora-1994-label",
+            "x": 502,
+            "y": 172,
+            "width": 46
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ebe6a4",
+            "path": "M393.5 12.7 L617.1 12.7 L617.1 363.7 L393.5 363.7 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8fbfb9",
+            "path": "M427.9 66.7 L464.02 66.7 L464.02 255.7 L427.9 255.7 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8fbfb9",
+            "path": "M538.84 66.7 L575.82 66.7 L575.82 255.7 L538.84 255.7 Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#12876a",
+            "path": "M400 140H471V330H400ZM549 140H620V330H549Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4e522",
+            "path": "M471 140H549V330H471Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f4e522",
+            "width": 9,
+            "path": "M464.02 194.5 L501 231.4 L537.98 194.5"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ebe6a4",
+            "path": "M450.26 136.9 L450.26 144.1 L501 190.9 L551.74 144.1 L551.74 136.9 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8fbfb9",
+            "path": "M450.26 136.9 L464.02 136.9 L464.02 156.79 L450.26 144.1 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8fbfb9",
+            "path": "M538.84 136.9 L551.74 136.9 L551.74 144.1 L538.84 155.98 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4e522",
+            "path": "M450.26 138.7 L501 190.9 L519.06 211.6 L501 228.7 L431.34 160.3 L431.34 138.7 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4e522",
+            "path": "M551.74 138.7 L501 190.9 L482.94 210.7 L501 228.7 L570.66 160.3 L570.66 138.7 Z"
+          },
+          {
+            "type": "line",
+            "color": "#b5a812",
+            "width": 1.1,
+            "path": "M450.26 141.4 L501 190.9 L551.74 141.4 M501 190.9 L482.94 210.7 M431.34 160.3 L501 228.7 L570.66 160.3"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/diadora-1994-label",
+            "x": 498.4,
+            "y": 122.5,
+            "width": 39.6
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#ebe6a4",
+  "pieces": [
+    {
+      "piece": "makers/diadora-1994-patch",
+      "x": 384,
+      "y": 219,
+      "width": 95
+    },
+    {
+      "piece": "crests/fc-nantes-1994",
+      "x": 602,
+      "y": 221,
+      "width": 70
+    },
+    {
+      "piece": "sponsors/eurest-1994",
+      "x": 490,
+      "y": 381,
+      "width": 302,
+      "color": "#17171b"
+    },
+    {
+      "piece": "makers/diadora-1997-side-tag",
+      "x": 771,
+      "y": 560,
+      "width": 8
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/n/nantes/old-nantes-football-shirt-s15210.html"],
+  "differences": [],
+  "notes": [
+    "The page of the season has two versions of the badge: the round one with the whole name, as in the main photo and photos 2 and 3, and one without a circle (photo 4). The round one is drawn.",
+    "The match shirts of other pages of that season have a plain yellow panel behind the sponsor and other sponsors: not followed.",
+    "The small words of the label inside the neck cannot be read in any photo; the size is the one of the main photo."
+  ]
+}

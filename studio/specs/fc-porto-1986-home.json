@@ -1,0 +1,232 @@
+{
+  "id": "fc-porto-1986-home",
+  "status": "draft",
+  "team": "FC Porto",
+  "season": "1986-87",
+  "kind": "home",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fafaf7"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#1f3fa6",
+      "bars": [
+        [297, 126],
+        [558, 126]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#fafaf7",
+      "path": "M297 318H684V420H297Z"
+    },
+    {
+      "type": "line",
+      "color": "#cfd1d6",
+      "width": 1,
+      "path": "M297 318H684V420H297Z"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#d3d5dc",
+      "bars": [[765, 0.8]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fafaf7"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1f3fa6",
+      "at": [8, 26, 44],
+      "width": 10.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1f3fa6",
+      "at": [172],
+      "width": 124
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c3c7d6",
+      "at": [17],
+      "width": 1,
+      "opacity": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#fafaf7",
+    "stand": {
+      "color": "#fafaf7"
+    },
+    "placket": "#fafaf7",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ecebe6",
+            "path": "M380 60L640 60L640 450L380 450Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#fafaf7",
+            "width": 9,
+            "path": "M462 262L505 303L548 262"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ecebe6",
+            "path": "M446 198L446 206L505 258L564 206L564 198Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fafaf7",
+            "path": "M446 200L505 258L526 281L505 300L424 224L424 200Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fafaf7",
+            "path": "M564 200L505 258L484 280L505 300L586 224L586 200Z"
+          },
+          {
+            "type": "line",
+            "color": "#c6c7c9",
+            "width": 1.1,
+            "path": "M446 203L505 258L564 203M505 258L484 280M424 224L505 300L586 224"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/porto-1986-tag",
+            "x": 506,
+            "y": 168,
+            "width": 34
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ecebe6",
+            "path": "M393.5 12.7 L617.1 12.7 L617.1 363.7 L393.5 363.7 Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#fafaf7",
+            "width": 9,
+            "path": "M464.02 194.5 L501 231.4 L537.98 194.5"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ecebe6",
+            "path": "M450.26 136.9 L450.26 144.1 L501 190.9 L551.74 144.1 L551.74 136.9 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fafaf7",
+            "path": "M450.26 138.7 L501 190.9 L519.06 211.6 L501 228.7 L431.34 160.3 L431.34 138.7 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fafaf7",
+            "path": "M551.74 138.7 L501 190.9 L482.94 210.7 L501 228.7 L570.66 160.3 L570.66 138.7 Z"
+          },
+          {
+            "type": "line",
+            "color": "#c6c7c9",
+            "width": 1.1,
+            "path": "M450.26 141.4 L501 190.9 L551.74 141.4 M501 190.9 L482.94 210.7 M431.34 160.3 L501 228.7 L570.66 160.3"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/porto-1986-tag",
+            "x": 501.9,
+            "y": 120.9,
+            "width": 29.2
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#ecebe6",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word-1987",
+      "x": 362,
+      "y": 240,
+      "width": 46,
+      "color": "#fafaf7"
+    },
+    {
+      "piece": "crests/porto-1985",
+      "x": 628,
+      "y": 247,
+      "width": 72
+    },
+    {
+      "piece": "sponsors/revigres-1985",
+      "x": 491,
+      "y": 366,
+      "width": 378,
+      "color": "#1b3796"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/p/porto/old-porto-football-shirt-s35127.html",
+    "https://www.oldfootballshirts.com/en/teams/p/porto/old-porto-football-shirt-s28165.html",
+    "https://www.oldfootballshirts.com/en/teams/p/porto/old-porto-football-shirt-s48521.html",
+    "https://en.wikipedia.org/w/index.php?title=1986%E2%80%9387_FC_Porto_season&oldid=1388291780"
+  ],
+  "differences": [],
+  "notes": [
+    "No photo of an original shirt of 1986-87 was found. The main photo is of 1985-86 and others are of 1988-90: both have the same cut, stripes, logo and sponsor, so the one between them is taken to be the same. A person should confirm the season.",
+    "The last two photos are of a modern replica of the 1987 European Cup final shirt, without maker or sponsor: used only for the sleeves seen flat.",
+    "The main photo has long sleeves; the short ones follow the photos of 1988-90 and the replica.",
+    "The badge of the 1985-86 shirt is on a white oval patch, and that is the one drawn; in 1988-90 it has no white patch.",
+    "The label inside the neck is folded and faded in the only photos that show it: a white tag with grey lines instead of words."
+  ]
+}
