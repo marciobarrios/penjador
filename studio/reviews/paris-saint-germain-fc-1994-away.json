@@ -8,10 +8,7 @@
     "shirt": "Paris Saint-Germain FC 1994-95 away",
     "found": [],
     "isRightShirt": true,
-    "guessed": [
-      "shadow print exact lettering/star layout",
-      "hem tag lettering"
-    ],
+    "guessed": ["shadow print exact lettering/star layout", "hem tag lettering"],
     "isRequestDone": null
   },
   {
