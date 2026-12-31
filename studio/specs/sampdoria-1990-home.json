@@ -36,6 +36,27 @@
     {
       "type": "fill",
       "color": "#2058cc"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "crests/sampdoria-baciccia-sleeve",
+          "moved": { "from": [849.5, 136.8], "to": [846, 163], "rotate": 0 }
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "crests/sampdoria-baciccia-sleeve"
+        }
+      ]
     }
   ],
   "collar": {
@@ -62,14 +83,6 @@
       "x": 380,
       "y": 179,
       "width": 62
-    }
-  ],
-  "sleevePieces": [
-    {
-      "piece": "crests/sampdoria-baciccia-sleeve",
-      "x": 849.5,
-      "y": 136.8,
-      "width": 121.7
     }
   ],
   "sources": [

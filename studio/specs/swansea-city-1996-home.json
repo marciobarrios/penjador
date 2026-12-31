@@ -40,25 +40,37 @@
     },
     {
       "type": "cuff-lines",
+      "color": "#f7f7f5",
+      "at": [2],
+      "width": 14
+    },
+    {
+      "type": "cuff-lines",
       "color": "#171717",
-      "at": [16.5],
-      "width": 30
+      "at": [22],
+      "width": 28
     },
     {
       "type": "cuff-lines",
       "color": "#f7f7f5",
-      "at": [4, 14, 24],
-      "width": 5,
-      "dash": [5, 5],
-      "dashOffset": 0
+      "at": [11.5, 25.5],
+      "width": 7,
+      "dash": [6, 6],
+      "dashOffset": 3
     },
     {
       "type": "cuff-lines",
       "color": "#f7f7f5",
-      "at": [9, 19, 29],
-      "width": 5,
-      "dash": [5, 5],
-      "dashOffset": 5
+      "at": [18.5, 32.5],
+      "width": 7,
+      "dash": [6, 6],
+      "dashOffset": 9
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d5d6d6",
+      "at": [7.6],
+      "width": 0.8
     }
   ],
   "collar": {

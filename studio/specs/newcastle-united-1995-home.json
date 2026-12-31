@@ -12,7 +12,7 @@
     },
     {
       "type": "pattern",
-      "piece": "patterns/newcastle-united-1995-stripes"
+      "piece": "patterns/newcastle-united-1995-stripes-large"
     },
     {
       "type": "pattern",
@@ -21,7 +21,7 @@
     {
       "type": "shape",
       "color": "#17171a",
-      "path": "M286 212H374V236H286Z"
+      "path": "M306.4 213H385.6V234.6H306.4Z"
     }
   ],
   "sleeves": [
@@ -57,9 +57,9 @@
   "pieces": [
     {
       "piece": "makers/adidas-word",
-      "x": 329,
+      "x": 345.1,
       "y": 223.5,
-      "width": 77,
+      "width": 69.3,
       "color": "#fdfdfd",
       "outline": {
         "color": "#fdfdfd",
@@ -68,34 +68,35 @@
     },
     {
       "piece": "makers/registered-mark",
-      "x": 370.5,
-      "y": 215.5,
-      "width": 4,
+      "x": 382.45,
+      "y": 216.3,
+      "width": 3.6,
       "color": "#c9c9cc"
     },
     {
       "piece": "sponsors/newcastle-brown-ale",
-      "x": 490,
+      "x": 490.0,
       "y": 402,
-      "width": 155
+      "width": 139.5
     },
     {
       "piece": "crests/newcastle-united-1995",
-      "x": 651,
+      "x": 634.9,
       "y": 212,
-      "width": 80
+      "width": 72.0
     },
     {
       "piece": "crests/newcastle-united-1995-label",
-      "x": 288,
+      "x": 308.2,
       "y": 668,
-      "width": 76
+      "width": 68.4
     },
     {
       "piece": "makers/adidas-side-bars-1995",
       "x": 762,
       "y": 676,
-      "width": 10
+      "width": 10,
+      "color": "#17171a"
     }
   ],
   "sources": [
@@ -106,7 +107,7 @@
   "differences": [],
   "notes": [
     "Drawn from photos of the shirt of 1995. The first picture is of the club's reissue, whose stripes and star have other proportions and blues.",
-    "The stripes have the same width in all sizes, so larger shirts show a white stripe more at the sides. A medium one is drawn, with seven stripes at the front.",
+    "The stripes have the same width in all sizes. It is drawn as the shirts laid flat in the photos, with nine stripes at the front, the white ones of the sides cut by the seams; smaller shirts show seven.",
     "The small flags of the washing label inside the neck cannot be read one by one in any photo.",
     "League badges, name and number are left out."
   ],
@@ -147,33 +148,44 @@
         ]
       },
       {
-        "on": ["placket", "collar", "body", "inside", "stand"],
+        "on": ["placket", "collar"],
         "layers": [
           {
             "type": "shape",
+            "color": "#d2d0ca",
+            "path": "M466 178L479 189Q486 192 489.5 199L498.8 214L507.5 199Q511 192 518 189L530 178Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9b7b1",
+            "width": 1.2,
+            "path": "M477 188Q486 192 489.5 199L498.8 214L507.5 199Q511 192 520 188"
+          },
+          {
+            "type": "shape",
             "color": "#d3d1cc",
-            "path": "M493.3 198.2A6.8 6.8 0 1 0 506.9 198.2A6.8 6.8 0 1 0 493.3 198.2Z"
+            "path": "M475.9 205.0A6 6 0 1 0 487.9 205.0A6 6 0 1 0 475.9 205.0Z"
           },
           {
             "type": "shape",
             "color": "#a9a7a2",
-            "path": "M491.7 196A6.8 6.8 0 1 0 505.3 196A6.8 6.8 0 1 0 491.7 196Z"
+            "path": "M474.5 203.0A6 6 0 1 0 486.5 203.0A6 6 0 1 0 474.5 203.0Z"
           },
           {
             "type": "shape",
             "color": "#fbfaf6",
-            "path": "M492.5 196A6.0 6.0 0 1 0 504.5 196A6.0 6.0 0 1 0 492.5 196Z"
+            "path": "M475.3 203.0A5.2 5.2 0 1 0 485.7 203.0A5.2 5.2 0 1 0 475.3 203.0Z"
           },
           {
             "type": "line",
             "color": "#dddad3",
             "width": 0.9,
-            "path": "M494.7 196A3.8 3.8 0 1 0 502.3 196A3.8 3.8 0 1 0 494.7 196Z"
+            "path": "M477.5 203.0A3 3 0 1 0 483.5 203.0A3 3 0 1 0 477.5 203.0Z"
           },
           {
             "type": "shape",
             "color": "#77746e",
-            "path": "M495.8 193.3h1.6v1.6h-1.6zM495.8 197.1h1.6v1.6h-1.6zM499.6 193.3h1.6v1.6h-1.6zM499.6 197.1h1.6v1.6h-1.6z"
+            "path": "M477.8 200.3h1.6v1.6h-1.6zM477.8 204.1h1.6v1.6h-1.6zM481.6 200.3h1.6v1.6h-1.6zM481.6 204.1h1.6v1.6h-1.6z"
           }
         ]
       },
@@ -245,33 +257,50 @@
         ]
       },
       {
-        "on": ["placket", "collar", "body"],
+        "on": ["placket", "collar"],
         "layers": [
           {
             "type": "shape",
+            "color": "#d2d0ca",
+            "path": "M480 136L484 140.5Q491 142 493 147L500.5 160L508 147Q510 142 517 140.5L521 136Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9b7b1",
+            "width": 1.2,
+            "path": "M483 140.2Q491 142 493 147L500.5 160L508 147Q510 142 518 140.2"
+          },
+          {
+            "type": "line",
+            "color": "#cfcdc8",
+            "width": 1,
+            "path": "M500.5 160L499 164"
+          },
+          {
+            "type": "shape",
             "color": "#d3d1cc",
-            "path": "M496.4 152.2A6.2 6.2 0 1 0 508.8 152.2A6.2 6.2 0 1 0 496.4 152.2Z"
+            "path": "M481.0 153.5A5.4 5.4 0 1 0 491.8 153.5A5.4 5.4 0 1 0 481.0 153.5Z"
           },
           {
             "type": "shape",
             "color": "#a9a7a2",
-            "path": "M494.8 150A6.2 6.2 0 1 0 507.2 150A6.2 6.2 0 1 0 494.8 150Z"
+            "path": "M479.6 151.5A5.4 5.4 0 1 0 490.4 151.5A5.4 5.4 0 1 0 479.6 151.5Z"
           },
           {
             "type": "shape",
             "color": "#fbfaf6",
-            "path": "M495.6 150A5.4 5.4 0 1 0 506.4 150A5.4 5.4 0 1 0 495.6 150Z"
+            "path": "M480.4 151.5A4.6 4.6 0 1 0 489.6 151.5A4.6 4.6 0 1 0 480.4 151.5Z"
           },
           {
             "type": "line",
             "color": "#dddad3",
             "width": 0.9,
-            "path": "M497.8 150A3.2 3.2 0 1 0 504.2 150A3.2 3.2 0 1 0 497.8 150Z"
+            "path": "M482.6 151.5A2.4 2.4 0 1 0 487.4 151.5A2.4 2.4 0 1 0 482.6 151.5Z"
           },
           {
             "type": "shape",
             "color": "#77746e",
-            "path": "M498.3 147.3h1.6v1.6h-1.6zM498.3 151.1h1.6v1.6h-1.6zM502.1 147.3h1.6v1.6h-1.6zM502.1 151.1h1.6v1.6h-1.6z"
+            "path": "M482.3 148.8h1.6v1.6h-1.6zM482.3 152.6h1.6v1.6h-1.6zM486.1 148.8h1.6v1.6h-1.6zM486.1 152.6h1.6v1.6h-1.6z"
           }
         ]
       }

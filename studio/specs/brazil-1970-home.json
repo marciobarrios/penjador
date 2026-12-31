@@ -49,7 +49,8 @@
   "notes": [
     "Drawn as the shirt of the 1970 World Cup, with the crest without stars. The photos with three stars over the crest are of later shirts.",
     "The label inside is only seen in the photos of the later shirts, where it also has three small stars over the word. They are left out here.",
-    "The colour is that of the shirt in the museum. The other old shirts have faded to gold."
+    "The colour is that of the shirt in the museum. The other old shirts have faded to gold.",
+    "In the 3d picture the right end of the collar is higher than the left one, as in the template and in the photos of the shirt laid down. The outline of the template cannot be changed."
   ],
   "neck": {
     "photo": [
@@ -81,6 +82,16 @@
             "x": 500,
             "y": 129,
             "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#146b3c",
+            "path": "M410.5 90H418.5V113Q412 107 410.5 90Z"
           }
         ]
       }

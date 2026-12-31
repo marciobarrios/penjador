@@ -14,103 +14,103 @@
       "type": "pattern",
       "piece": "patterns/bukta-1991-watford",
       "color": "#fff6b0",
-      "opacity": 0.32
+      "opacity": 0.13
     },
     {
       "type": "shape",
       "color": "#e0261f",
-      "path": "M116.23 316L175.24 316L207.8 492L148.8 492Z"
+      "path": "M110.9 316L169.91 316L215.42 492L156.41 492Z"
     },
     {
       "type": "shape",
       "color": "#e0261f",
-      "path": "M209.24 316L268.24 316L300.8 492L241.8 492Z"
+      "path": "M203.9 316L262.9 316L308.42 492L249.42 492Z"
     },
     {
       "type": "shape",
       "color": "#e0261f",
-      "path": "M302.24 316L361.24 316L393.8 492L334.8 492Z"
+      "path": "M296.9 316L355.9 316L401.42 492L342.42 492Z"
     },
     {
       "type": "shape",
       "color": "#e0261f",
-      "path": "M395.24 316L454.24 316L486.8 492L427.8 492Z"
+      "path": "M389.9 316L448.9 316L494.42 492L435.42 492Z"
     },
     {
       "type": "shape",
       "color": "#e0261f",
-      "path": "M488.24 316L547.24 316L579.79 492L520.79 492Z"
+      "path": "M482.9 316L541.9 316L587.42 492L528.42 492Z"
     },
     {
       "type": "shape",
       "color": "#e0261f",
-      "path": "M581.24 316L640.24 316L672.79 492L613.79 492Z"
+      "path": "M575.9 316L634.9 316L680.42 492L621.42 492Z"
     },
     {
       "type": "shape",
       "color": "#e0261f",
-      "path": "M674.24 316L733.24 316L765.79 492L706.79 492Z"
+      "path": "M668.9 316L727.9 316L773.42 492L714.42 492Z"
     },
     {
       "type": "shape",
       "color": "#e0261f",
-      "path": "M767.24 316L826.24 316L858.79 492L799.79 492Z"
+      "path": "M761.9 316L820.9 316L866.42 492L807.42 492Z"
     },
     {
       "type": "shape",
       "color": "#e0261f",
-      "path": "M860.24 316L919.24 316L951.79 492L892.79 492Z"
+      "path": "M854.9 316L913.9 316L959.42 492L900.42 492Z"
     },
     {
       "type": "shape",
       "color": "#23203f",
-      "path": "M60.5 285L119.5 285L151.32 457L92.32 457Z"
+      "path": "M56.38 285L107.88 285L152.36 457L100.86 457Z"
     },
     {
       "type": "shape",
       "color": "#23203f",
-      "path": "M153.5 285L212.5 285L244.32 457L185.32 457Z"
+      "path": "M149.38 285L200.88 285L245.36 457L193.86 457Z"
     },
     {
       "type": "shape",
       "color": "#23203f",
-      "path": "M246.5 285L305.5 285L337.32 457L278.32 457Z"
+      "path": "M242.38 285L293.88 285L338.36 457L286.86 457Z"
     },
     {
       "type": "shape",
       "color": "#23203f",
-      "path": "M339.5 285L398.5 285L430.32 457L371.32 457Z"
+      "path": "M335.38 285L386.88 285L431.36 457L379.86 457Z"
     },
     {
       "type": "shape",
       "color": "#23203f",
-      "path": "M432.5 285L491.5 285L523.32 457L464.32 457Z"
+      "path": "M428.38 285L479.88 285L524.36 457L472.86 457Z"
     },
     {
       "type": "shape",
       "color": "#23203f",
-      "path": "M525.5 285L584.5 285L616.32 457L557.32 457Z"
+      "path": "M521.38 285L572.88 285L617.36 457L565.86 457Z"
     },
     {
       "type": "shape",
       "color": "#23203f",
-      "path": "M618.5 285L677.5 285L709.32 457L650.32 457Z"
+      "path": "M614.38 285L665.88 285L710.36 457L658.86 457Z"
     },
     {
       "type": "shape",
       "color": "#23203f",
-      "path": "M711.5 285L770.5 285L802.32 457L743.32 457Z"
+      "path": "M707.38 285L758.88 285L803.36 457L751.86 457Z"
     },
     {
       "type": "shape",
       "color": "#23203f",
-      "path": "M804.5 285L863.5 285L895.32 457L836.32 457Z"
+      "path": "M800.38 285L851.88 285L896.36 457L844.86 457Z"
     },
     {
       "type": "pattern",
       "piece": "patterns/bukta-1991-watford",
       "color": "#ffffff",
-      "opacity": 0.11
+      "opacity": 0.05
     }
   ],
   "sleeves": [
@@ -126,7 +126,7 @@
           "type": "pattern",
           "piece": "patterns/bukta-1991-watford",
           "color": "#fff6b0",
-          "opacity": 0.32,
+          "opacity": 0.13,
           "moved": {
             "from": [490, 257],
             "to": [118, 197],
@@ -146,7 +146,7 @@
           "type": "pattern",
           "piece": "patterns/bukta-1991-watford",
           "color": "#fff6b0",
-          "opacity": 0.32,
+          "opacity": 0.13,
           "moved": {
             "from": [490, 257],
             "to": [857, 197],
@@ -714,7 +714,7 @@
   "notes": [
     "All the photos are of the shirt of 1991-93 with the crest of the centenary, which says 1991-92, so that is the crest drawn. No photo shows whether it was changed for 1992-93.",
     "The neck, the short sleeves and the print of the cloth are drawn after a child's shirt (photos 1 and 3), and the sponsor and the chest band after an adult one with long sleeves (photo 2).",
-    "The print of the cloth is the club's shield in outline, as visible as in photo 3; the hart inside it is simplified.",
+    "The print of the cloth is the club's shield in outline, as faint as in the photos; the hart inside it is simplified.",
     "The label inside the neck has only the name; its size and country are left out."
   ]
 }

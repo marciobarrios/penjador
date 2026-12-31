@@ -123,17 +123,13 @@
       },
       {
         "on": ["inside", "stand"],
-        "layers": [
+        "pieces": [
           {
-            "type": "shape",
-            "color": "#efe9d8",
-            "path": "M466 103L503 105L502 141L465 139Z"
-          },
-          {
-            "type": "line",
-            "color": "#d3ccb8",
-            "width": 0.8,
-            "path": "M465.600 122L502.500 124"
+            "piece": "makers/umbro-1987-newcastle-label",
+            "x": 484,
+            "y": 120.5,
+            "width": 39,
+            "rotate": 2
           }
         ]
       },
@@ -217,17 +213,13 @@
       },
       {
         "on": ["inside", "stand"],
-        "layers": [
+        "pieces": [
           {
-            "type": "shape",
-            "color": "#efe9d8",
-            "path": "M470 103L502 104L501 134L469 133Z"
-          },
-          {
-            "type": "line",
-            "color": "#d3ccb8",
-            "width": 0.8,
-            "path": "M469.500 118L501.500 119"
+            "piece": "makers/umbro-1987-newcastle-label",
+            "x": 485.5,
+            "y": 117,
+            "width": 33,
+            "rotate": 1.5
           }
         ]
       },
@@ -338,6 +330,6 @@
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
     "Drawn with the short sleeves and flat hems of the second photo, and with the sponsor of the first one, which has long sleeves.",
-    "The label inside the neck cannot be read in the photos, so it is drawn plain."
+    "The label inside the neck is folded in the photos: only a dark logo, some small marks and what looks like ENGLAND up its side can be made out. It is drawn flat, with Umbro's logo of those years."
   ]
 }

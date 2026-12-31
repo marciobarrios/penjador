@@ -72,7 +72,7 @@
   "differences": [],
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with four photos of the shirt.",
-    "The photos are of a long-sleeved shirt with black ribbed cuffs. The end of a short sleeve is drawn without a cuff because no photo shows one.",
+    "The photos are of a long-sleeved shirt with black ribbed cuffs. The short sleeves are drawn with a band of that black at their end; no photo shows a short one.",
     "The short bars beside the armholes in the photos are the same stripes of the sleeve, seen beyond the fold it makes when it is laid down. On a spread sleeve they run along it, as drawn.",
     "No photo shows the back of the neck under the collar, so no label is drawn."
   ],
@@ -204,5 +204,6 @@
         ]
       }
     ]
-  }
+  },
+  "cuffs": "#171717"
 }
