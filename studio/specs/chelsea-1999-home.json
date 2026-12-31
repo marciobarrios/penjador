@@ -46,6 +46,30 @@
           "width": 61
         },
         {
+          "type": "shoulder-lines",
+          "color": "#15308f",
+          "at": [-9, 49],
+          "width": 4.4
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#4470e0",
+          "at": [-9, 49],
+          "width": 2.9
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#15308f",
+          "at": [4.75, 35.25],
+          "width": 2.5
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#3a63d6",
+          "at": [6.9, 33.1],
+          "width": 0.8
+        },
+        {
           "type": "shoulder-repeat",
           "piece": "patterns/umbro-1999-chelsea-tape-lines",
           "color": "#15308f",
@@ -79,6 +103,30 @@
           "color": "#1d42b6",
           "at": [20],
           "width": 61
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#15308f",
+          "at": [-9, 49],
+          "width": 4.4
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#4470e0",
+          "at": [-9, 49],
+          "width": 2.9
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#15308f",
+          "at": [4.75, 35.25],
+          "width": 2.5
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#3a63d6",
+          "at": [6.9, 33.1],
+          "width": 0.8
         },
         {
           "type": "shoulder-repeat",
@@ -158,16 +206,98 @@
       "path": "M579.0 58.0L545.0 53.0"
     },
     {
-      "type": "line",
-      "color": "#fbfbfd",
-      "width": 2.4,
-      "path": "M213.5 744.0L213.5 782.0"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#2349c4",
+          "path": "M150 734L825 734L825 800L150 800Z"
+        },
+        {
+          "type": "line",
+          "color": "#17339a",
+          "width": 1.7,
+          "path": "M150 734L825 734"
+        },
+        {
+          "type": "line",
+          "color": "#3e66dd",
+          "width": 1.1,
+          "path": "M150 735.5L825 735.5"
+        },
+        {
+          "type": "line",
+          "color": "#17339a",
+          "width": 1.7,
+          "path": "M150 741L825 741"
+        },
+        {
+          "type": "line",
+          "color": "#3e66dd",
+          "width": 1.1,
+          "path": "M150 742.5L825 742.5"
+        },
+        {
+          "type": "line",
+          "color": "#fbfbfd",
+          "width": 3.6,
+          "path": "M215.5 744L215.5 782"
+        },
+        {
+          "type": "line",
+          "color": "#fbfbfd",
+          "width": 3.6,
+          "path": "M770.5 744L770.5 782"
+        }
+      ]
     },
     {
-      "type": "line",
-      "color": "#fbfbfd",
-      "width": 2.4,
-      "path": "M772.0 744.0L772.0 782.0"
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#2349c4",
+          "path": "M150 738L825 738L825 800L150 800Z"
+        },
+        {
+          "type": "line",
+          "color": "#17339a",
+          "width": 1.7,
+          "path": "M150 738L825 738"
+        },
+        {
+          "type": "line",
+          "color": "#3e66dd",
+          "width": 1.1,
+          "path": "M150 739.5L825 739.5"
+        },
+        {
+          "type": "line",
+          "color": "#17339a",
+          "width": 1.7,
+          "path": "M150 744.5L825 744.5"
+        },
+        {
+          "type": "line",
+          "color": "#3e66dd",
+          "width": 1.1,
+          "path": "M150 746L825 746"
+        },
+        {
+          "type": "line",
+          "color": "#fbfbfd",
+          "width": 3.6,
+          "path": "M213.5 744L214.5 782"
+        },
+        {
+          "type": "line",
+          "color": "#fbfbfd",
+          "width": 3.6,
+          "path": "M757 744L755.5 782"
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -180,6 +310,30 @@
       "color": "#1d42b6",
       "at": [20],
       "width": 61
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#15308f",
+      "at": [-9, 49],
+      "width": 4.4
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#4470e0",
+      "at": [-9, 49],
+      "width": 2.9
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#15308f",
+      "at": [4.75, 35.25],
+      "width": 2.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#3a63d6",
+      "at": [6.9, 33.1],
+      "width": 0.8
     },
     {
       "type": "shoulder-repeat",
@@ -401,6 +555,6 @@
     "Sleeve badges and cup final embroidery are left out: only some copies carry them.",
     "The side vents are only marked by their white piping: the template has a straight hem.",
     "Some copies carry a light blue neck label; the dark one is drawn.",
-    "The top edge of the shoulder tape is partly hidden by the template, and its thin lines break slightly at the template's sleeve seam."
+    "The top edge of the shoulder tape is partly hidden by the template, and its diamonds shift slightly at the template's sleeve seam."
   ]
 }
