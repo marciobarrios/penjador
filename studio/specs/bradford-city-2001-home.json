@@ -20,7 +20,7 @@
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#7e1c42",
+      "color": "#821937",
       "bars": [
         [190, 91],
         [363.4, 83.6],
@@ -180,22 +180,25 @@
         "layers": [
           {
             "type": "shape",
-            "color": "#7e1c42",
+            "color": "#821937",
             "path": "M534.4 180H600V340H534.4Z"
           },
           {
             "type": "shape",
-            "color": "#7e1c42",
+            "color": "#821937",
             "path": "M400 180H452.5V340H400Z"
           }
-        ],
+        ]
+      },
+      {
+        "on": ["placket", "body"],
         "pieces": [
           {
             "piece": "crests/bradford-city-2001",
-            "x": 495.1,
-            "y": 335.4,
-            "width": 54.2,
-            "height": 65.2,
+            "x": 494.7,
+            "y": 335.8,
+            "width": 53.4,
+            "height": 64.4,
             "rotate": 0.5
           }
         ]
@@ -224,13 +227,13 @@
             "type": "line",
             "color": "#17161a",
             "width": 5.76,
-            "path": "M503.5 263.1L490.2 272.6"
+            "path": "M503.5 263.1L493 270.6"
           },
           {
             "type": "line",
             "color": "#7a1838",
             "width": 3.6,
-            "path": "M555.0 225.2L487.2 268.7"
+            "path": "M555.0 225.2L489.5 267.2"
           },
           {
             "type": "shape",
@@ -280,15 +283,18 @@
         "layers": [
           {
             "type": "shape",
-            "color": "#7e1c42",
+            "color": "#821937",
             "path": "M539.5 120H600V260H540.5Z"
           }
-        ],
+        ]
+      },
+      {
+        "on": ["placket", "body"],
         "pieces": [
           {
             "piece": "crests/bradford-city-2001",
             "x": 502.7,
-            "y": 265.3,
+            "y": 266,
             "width": 51.6,
             "height": 62.6,
             "rotate": -0.8
@@ -302,7 +308,7 @@
             "type": "line",
             "color": "#f5ab2a",
             "width": 4.5,
-            "path": "M459 180L490 222"
+            "path": "M456.8 176.5L490 222"
           },
           {
             "type": "line",
@@ -312,15 +318,15 @@
           },
           {
             "type": "line",
-            "color": "#7e1c42",
+            "color": "#821937",
             "width": 5,
-            "path": "M449 163L457.5 178"
+            "path": "M443 158L456.8 176.5"
           },
           {
             "type": "line",
-            "color": "#7e1c42",
+            "color": "#821937",
             "width": 5,
-            "path": "M553 163L542 182"
+            "path": "M555 158L540 184"
           }
         ]
       },
@@ -348,13 +354,13 @@
             "type": "line",
             "color": "#17161a",
             "width": 5.47,
-            "path": "M499.6 200.8L486.8 210.7"
+            "path": "M499.6 200.8L490 208.2"
           },
           {
             "type": "line",
             "color": "#7a1838",
             "width": 3.42,
-            "path": "M549.0 161.9L483.9 206.9"
+            "path": "M549.0 161.9L487 204.8"
           },
           {
             "type": "shape",
@@ -402,12 +408,6 @@
   "inside": "#f3dcae",
   "pieces": [
     {
-      "piece": "crests/bradford-city-2001",
-      "x": 489,
-      "y": 237,
-      "width": 55
-    },
-    {
       "piece": "sponsors/jct600-2001-bradford-city",
       "x": 490.5,
       "y": 346,
@@ -423,7 +423,7 @@
   "notes": [
     "Main photo laid flat, 1500 pixels wide; the second one is the back. The page dates the shirt 2001 to 2003.",
     "It has no maker's logo. The club made it itself: its own label is in the neck, and Wikipedia calls the maker BCFC Leisure.",
-    "The crest is the one of Wikipedia inside the shield of the patch, with the changes of the patch: no white outline, no grass, a yellow ribbon. The sponsor is drawn over the photo, with its stitched edge.",
+    "The crest is the one of Wikipedia inside the shield of the patch, with the changes of the patch: no white outline around it, no grass, a wide white border inside the small shield, and a yellow ribbon with dark letters. The sponsor is drawn over the photo, with its stitched edge.",
     "The sleeves of the photo lie at different heights: the maroon side of the wearer's left goes up to the black piping and the other ends lower. It is drawn like that.",
     "The black piping meets the collar near its corner, as in the photo. The collar of the template comes further down the shoulder, so the piping is flatter there than on the real shirt.",
     "The back is longer than the front and shows under the hem in the photo: the template cannot show it.",

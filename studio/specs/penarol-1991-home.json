@@ -33,9 +33,31 @@
       ]
     },
     {
-      "type": "shape",
-      "color": "#1c1a21",
-      "path": "M212 330C216 420 222 560 246 800H100V330ZM769 330C767 420 760 560 736 800H900V330Z"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1c1a21",
+          "path": "M150 312H224L270 800H100ZM850 312H765L719 800H900Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1c1a21",
+          "path": "M198 306H206L264 800H100V306ZM780 320H770L711 800H900V320Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1c1a21",
+          "path": "M236 240L213 280L203 281.5L150 285V240ZM739 240L762 280L772 281.5L825 285V240Z"
+        }
+      ]
     },
     {
       "type": "shape",
@@ -60,23 +82,23 @@
         {
           "type": "shoulder-lines",
           "color": "#3a3114",
-          "at": [40],
+          "at": [44],
           "width": 1.4
         },
         {
           "type": "shoulder-lines",
           "color": "#dda40f",
           "at": [10],
-          "width": 60
+          "width": 68
         },
         {
           "type": "shoulder-repeat",
           "piece": "makers/nanque-1991-tape",
           "color": "#2b2a20",
-          "at": 4,
-          "width": 30,
-          "every": 57,
-          "starts": [12, 10]
+          "at": 23.5,
+          "width": 27,
+          "every": 55,
+          "starts": [124, 700]
         }
       ]
     },
@@ -87,23 +109,23 @@
         {
           "type": "shoulder-lines",
           "color": "#3a3114",
-          "at": [40],
+          "at": [44],
           "width": 1.4
         },
         {
           "type": "shoulder-lines",
           "color": "#dda40f",
           "at": [10],
-          "width": 60
+          "width": 68
         },
         {
           "type": "shoulder-repeat",
           "piece": "makers/nanque-1991-tape",
           "color": "#2b2a20",
-          "at": 1,
-          "width": 30,
-          "every": 51,
-          "starts": [45, 26]
+          "at": 24,
+          "width": 27,
+          "every": 50,
+          "starts": [100, 700]
         }
       ]
     },
@@ -175,23 +197,23 @@
         {
           "type": "shoulder-lines",
           "color": "#3a3114",
-          "at": [40],
+          "at": [44],
           "width": 1.4
         },
         {
           "type": "shoulder-lines",
           "color": "#dda40f",
           "at": [10],
-          "width": 60
+          "width": 68
         },
         {
           "type": "shoulder-repeat",
           "piece": "makers/nanque-1991-tape",
           "color": "#2b2a20",
-          "at": 4,
-          "width": 30,
-          "every": 57,
-          "starts": [12, 10]
+          "at": 23,
+          "width": 26,
+          "every": 47,
+          "starts": [260, 18]
         }
       ]
     },
@@ -202,23 +224,23 @@
         {
           "type": "shoulder-lines",
           "color": "#3a3114",
-          "at": [40],
+          "at": [44],
           "width": 1.4
         },
         {
           "type": "shoulder-lines",
           "color": "#dda40f",
           "at": [10],
-          "width": 60
+          "width": 68
         },
         {
           "type": "shoulder-repeat",
-          "piece": "makers/nanque-1991-tape",
+          "piece": "makers/nanque-1991-penarol-tape-3d",
           "color": "#2b2a20",
-          "at": 1,
-          "width": 30,
-          "every": 51,
-          "starts": [45, 26]
+          "at": 16,
+          "width": 18.5,
+          "every": 34,
+          "starts": [260, 29]
         }
       ]
     },
@@ -426,7 +448,8 @@
     "It has no crest: none of the photos of these seasons shows one.",
     "The black patch of the sponsor is sewn over the foot of the word Nanque, as in the main photo.",
     "The shirts without a sponsor have the V of the neck and the ends of the sleeves in yellow. Those of the main photo are black.",
-    "The shirt widens a lot towards the hem and the template does not, so the black sides are narrower at the hem than in the photo.",
+    "The black side is a straight wedge: a hair at the armpit, about .10 of the width at the hem (.08 and .13 in the photo). The shirt widens towards the hem and the template does not, so the outer yellow stripes end narrower there.",
+    "On the front of the shoulder of the photo the tape folds over to the back and cuts the emblems. They are drawn whole all along, as they are on the sleeve, about .06 of the chest wide in a tape of .075.",
     "The label inside the neck is washed out in the photo and its text is drawn as lines."
   ]
 }
