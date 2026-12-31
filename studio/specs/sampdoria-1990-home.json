@@ -124,13 +124,20 @@
         ]
       },
       {
+        "on": ["inside", "body", "placket"],
+        "pieces": [
+          {
+            "piece": "makers/asics-1990-sampdoria-lining-photo",
+            "x": 548.095703125,
+            "y": 209.9609375,
+            "width": 48.33984375,
+            "height": 64.453125
+          }
+        ]
+      },
+      {
         "on": ["placket", "inside"],
         "layers": [
-          {
-            "type": "shape",
-            "color": "#bccad8",
-            "path": "M562 190L558 198Q550 209 541 218L537 225H562Z"
-          },
           {
             "type": "shape",
             "color": "#cbd7e4",
