@@ -77,6 +77,16 @@
       "color": "#182a82",
       "at": [21],
       "width": 1.2
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [{ "type": "pattern", "piece": "patterns/adidas-1996-france-sleeve-badges-photo" }]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [{ "type": "pattern", "piece": "patterns/adidas-1996-france-sleeve-badges-3d" }]
     }
   ],
   "collar": {
@@ -369,22 +379,6 @@
       "x": 332,
       "y": 650,
       "width": 76
-    }
-  ],
-  "sleevePieces": [
-    {
-      "piece": "crests/france-1996-sleeve-badge",
-      "x": 83,
-      "y": 137,
-      "width": 54,
-      "rotate": 79.4
-    },
-    {
-      "piece": "crests/france-1996-sleeve-badge",
-      "x": 892,
-      "y": 137,
-      "width": 54,
-      "rotate": -79.4
     }
   ],
   "sources": ["https://www.oldfootballshirts.com/en/teams/f/france/old-france-football-shirt-s4118.html"],

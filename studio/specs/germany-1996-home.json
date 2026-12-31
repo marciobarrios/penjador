@@ -11,9 +11,14 @@
       "color": "#f8f8f6"
     },
     {
-      "type": "pattern",
-      "piece": "patterns/adidas-1996-germany-monograms",
-      "opacity": 0.5
+      "type": "only",
+      "picture": "photo",
+      "layers": [{ "type": "pattern", "piece": "patterns/adidas-1996-germany-cloth-photo", "opacity": 0.5 }]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [{ "type": "pattern", "piece": "patterns/adidas-1996-germany-cloth", "opacity": 0.5 }]
     },
     {
       "type": "shoulder-lines",
@@ -35,7 +40,7 @@
     },
     {
       "type": "pattern",
-      "piece": "patterns/adidas-1996-germany-monograms",
+      "piece": "patterns/adidas-1996-germany-cloth-sleeves",
       "opacity": 0.5
     },
     {
@@ -538,7 +543,7 @@
   "notes": [
     "Numbers, sleeve badges and later prints that some of the photos show are not drawn: the main photo has none.",
     "The template has no knitted collar with a buttoned placket: the high round collar is used and the V opening, the placket, its two buttons and the flag tab are drawn over it.",
-    "The woven stripes and monograms are drawn at one even strength; on the photos they come and go with the light.",
+    "The woven cloth is traced from the photos: the small marks and the groups of three stripes from the back, the wide bands and the large hatched, meshed and plain marks from the front, placed as on the main photo, for each shirt was cut at a different point of the cloth. It is drawn at one even strength; on the photos it comes and goes with the light. The faintest large marks near the hem and the sides cannot be made out and are left out.",
     "The neck label is the one of the same maker and years; its small text is only suggested.",
     "The three stripes sit a little lower than on a shirt laid flat, so that all of them are seen whole from the collar to the cuff: the template shows less of the top of the shoulder."
   ]
