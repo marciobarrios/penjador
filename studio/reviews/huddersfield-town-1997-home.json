@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next286-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "86150b9c1980ac06",
+    "photo": "4c54cc0131ed5434",
+    "shirt": "Huddersfield Town 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next288-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "86150b9c1980ac06",
+    "photo": "4c54cc0131ed5434",
+    "shirt": "Huddersfield Town 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

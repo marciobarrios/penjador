@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next286-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "465f9bd67805d973",
+    "photo": "d9b8e0a17e7dbf1b",
+    "shirt": "KV Mechelen 1988-89 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next288-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "465f9bd67805d973",
+    "photo": "d9b8e0a17e7dbf1b",
+    "shirt": "KV Mechelen 1988-89 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
