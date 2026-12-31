@@ -24,6 +24,8 @@ const EYELETS = "#203a4a";
 const CONTRAST: Record<Technique, number> = { photo: 1.45, "3d": 1.1 };
 /** Black cloth still shows some light. */
 const SHEEN = 0.04;
+/** The part of a smoothed area, at its foot, that fades into the cloth. */
+const FADE = 0.3;
 
 /** The width of a check of the collar, for a picture 1000 wide. */
 const CHECK = 5.5;
@@ -118,13 +120,48 @@ function sample(from: Pixels, x: number, y: number, into: Float32Array): void {
   }
 }
 
+/** The light of the template, without the seams inside the given areas. */
+function smooth(
+  shade: Uint8Array,
+  { width, height }: Template,
+  areas: Array<[number, number, number, number]>,
+): Uint8Array {
+  if (areas.length === 0) {
+    return shade;
+  }
+  const out = shade.slice();
+  const scale = width / 1000;
+  for (const area of areas) {
+    const [left = 0, top = 0, wide = 1, tall = 1] = area.map((one) => Math.round(one * scale));
+    const edge = (x: number, y: number): number => {
+      let total = 0;
+      for (let near = -2; near <= 2; near++) {
+        total += shade[y * width + x + near] ?? 0;
+      }
+      return total / 5;
+    };
+    for (let y = Math.max(top, 0); y < Math.min(top + tall, height); y++) {
+      const [from, to] = [edge(left, y), edge(left + wide, y)];
+      // The last rows fade into the cloth below.
+      const share = Math.min((top + tall - y) / (tall * FADE), 1);
+      for (let x = left; x <= left + wide; x++) {
+        const even = from + ((to - from) * (x - left)) / wide;
+        const index = y * width + x;
+        out[index] = Math.round(even * share + (shade[index] ?? 0) * (1 - share));
+      }
+    }
+  }
+  return out;
+}
+
 /** The shirt cut out, as RGBA at the size of the template. */
 export function compose(spec: Spec, artwork: Drawn, template: Template, technique: Technique): Uint8ClampedArray {
   const { width, height, u, v, part, alpha } = template;
-  const shade = spec.collar.buttoned === true ? template.closed : template.shade;
-  if (shade === undefined) {
+  const baked = spec.collar.buttoned === true ? template.closed : template.shade;
+  if (baked === undefined) {
     throw new Error(`${spec.id}: the neck of this cut cannot be buttoned up`);
   }
+  const shade = smooth(baked, template, spec.smoothed?.[technique] ?? []);
   const collar = rgb(spec.collar.color);
   const otherHalf = rgb(spec.collar.otherHalf ?? spec.collar.color);
   const half = spec.collar.otherHalf === undefined ? width : middle(template);

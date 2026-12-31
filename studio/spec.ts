@@ -10,6 +10,7 @@ export type Cut = (typeof CUTS)[number];
 
 const color = z.string().regex(/^#[0-9a-f]{6}$/, "a colour such as #1d3a9b");
 /** A file of studio/library without its extension: crests/ajax-1990. */
+const area = z.tuple([z.number(), z.number(), z.number().positive(), z.number().positive()]);
 const piece = z.string().regex(/^(?:crests|makers|patterns|sponsors)\/[\da-z-]+$/);
 const opacity = z.number().min(0).max(1).optional();
 /** Numbers and the letters of an SVG path, so that nothing else can enter the drawing. */
@@ -201,6 +202,11 @@ export const specSchema = z.strictObject({
   }),
   /** Drawn over the neck of each picture, in this order. */
   neck: z.strictObject({ photo: z.array(onNeck), "3d": z.array(onNeck) }).optional(),
+  /**
+   * Where the seams of the neck of the template do not belong, such as the tip of a V under a collar that is cut
+   * straight: `[x, y, width, height]`, measured like `neck`. The light there goes evenly from one side to the other.
+   */
+  smoothed: z.strictObject({ photo: z.array(area), "3d": z.array(area) }).optional(),
   /** The inside of the back, seen through the neck. */
   inside: color,
   /** Without it, the artwork of the sleeve goes on to the end. */
