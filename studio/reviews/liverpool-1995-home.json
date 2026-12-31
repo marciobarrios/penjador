@@ -1,0 +1,41 @@
+[
+  {
+    "reviewer": "g17-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "83596330ee64dc40",
+    "photo": "4dafd0032155afc5",
+    "shirt": "Liverpool 1995-96 home",
+    "found": [
+      "Sleeve/shoulder stripes (photo and 3d, both sides): the real shirt has three white stripes (refs 2, 4, 5, 6), the generated has only two.",
+      "Sleeves (photo and 3d): the real sleeves are plain red, the generated ones have clear diagonal light/dark bands."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix71-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2a8089602c550ca4",
+    "photo": "4dafd0032155afc5",
+    "shirt": "Liverpool 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second76-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2a8089602c550ca4",
+    "photo": "4dafd0032155afc5",
+    "shirt": "Liverpool 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
