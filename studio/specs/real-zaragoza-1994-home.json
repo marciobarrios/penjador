@@ -1,0 +1,249 @@
+{
+  "id": "real-zaragoza-1994-home",
+  "team": "Real Zaragoza",
+  "season": "1994-95",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7f9fa"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1994-mesh",
+      "opacity": 0.35
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#c3ccd1",
+      "width": 1.6
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7f9fa"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1994-mesh",
+      "opacity": 0.35
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c3ccd1",
+      "at": [13],
+      "width": 1.2
+    }
+  ],
+  "collar": {
+    "color": "#f0eed8",
+    "stand": {
+      "color": "#f0eed8"
+    },
+    "placket": "#f7f9fa",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f9fa",
+            "path": "M400 60H610V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e3e9ec",
+            "path": "M425 143L432 173L446 204L502 226L567 204L570 173L577 143Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9c2c7",
+            "width": 1.2,
+            "path": "M446 204L502 226L567 204"
+          },
+          {
+            "type": "line",
+            "color": "#b9c2c7",
+            "width": 1.1,
+            "path": "M497 225L497 290"
+          },
+          {
+            "type": "line",
+            "color": "#cfd6da",
+            "width": 1.1,
+            "path": "M464 242L504 319L551 246"
+          },
+          {
+            "type": "shape",
+            "color": "#c2cace",
+            "path": "M501.4 247A4.6 4.6 0 1 0 510.6 247A4.6 4.6 0 1 0 501.4 247Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fdfdfd",
+            "path": "M502.3 246.4A3.7 3.7 0 1 0 509.7 246.4A3.7 3.7 0 1 0 502.3 246.4Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1994-zaragoza-label",
+            "x": 502,
+            "y": 168,
+            "width": 63
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0eed8",
+            "path": "M420 136L584 136L580 149L540 151L500 152L445 150.5L424 151Z"
+          },
+          {
+            "type": "line",
+            "color": "#d9d6bc",
+            "width": 2,
+            "path": "M424 151.5L445 151L500 152.5L540 151.5L580 149.5"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0eed8",
+            "path": "M420 62H427.5V86H420ZM561 58H568V82H561Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f9fa",
+            "path": "M400 60H610V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e3e9ec",
+            "path": "M425 85L432 115L449 152L501 171L546 150L558 113L565 83Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9c2c7",
+            "width": 1.2,
+            "path": "M447.8 150.1L501.0 171.0L562.8 150.1"
+          },
+          {
+            "type": "line",
+            "color": "#b9c2c7",
+            "width": 1.1,
+            "path": "M496.2 170.1L496.2 231.8"
+          },
+          {
+            "type": "line",
+            "color": "#cfd6da",
+            "width": 1.1,
+            "path": "M464.9 186.2L502.9 259.4L547.5 190.0"
+          },
+          {
+            "type": "shape",
+            "color": "#c2cace",
+            "path": "M500.8 190.5A4.2 4.2 0 1 0 509.2 190.5A4.2 4.2 0 1 0 500.8 190.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fdfdfd",
+            "path": "M501.6 190A3.4 3.4 0 1 0 508.4 190A3.4 3.4 0 1 0 501.6 190Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1994-zaragoza-label",
+            "x": 501,
+            "y": 122.5,
+            "width": 58
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d9d6bc",
+            "width": 2,
+            "path": "M427 96.5L446 103.5L470 107.8L502 109L530 107L546 102.5L561 95.5"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e3e9ec",
+  "pieces": [
+    {
+      "piece": "makers/puma-1995",
+      "x": 383,
+      "y": 238,
+      "width": 71,
+      "color": "#2447a0"
+    },
+    {
+      "piece": "crests/real-zaragoza-1994",
+      "x": 580,
+      "y": 227,
+      "width": 54
+    },
+    {
+      "piece": "sponsors/pikolin-1994",
+      "x": 486,
+      "y": 352,
+      "width": 382
+    },
+    {
+      "piece": "makers/puma-1995-side-tag",
+      "x": 766,
+      "y": 617,
+      "width": 11
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/real-zaragoza/old-real-zaragoza-football-shirt-s16131.html",
+    "https://en.wikipedia.org/wiki/File:Real_Zaragoza_logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the only photo there is of this shirt on that page.",
+    "The collar is cream in the photo, and the cloth white. It is drawn like that, although the collar may have yellowed.",
+    "The small words of the label inside cannot be read in the photo. They are drawn as SPORTSWEAR OFFICIAL.",
+    "The words of the green side tag cannot be read either: they are those of the tag of other Puma shirts of those years."
+  ]
+}

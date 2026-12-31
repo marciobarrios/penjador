@@ -1,0 +1,377 @@
+{
+  "id": "rc-celta-de-vigo-1998-home",
+  "team": "RC Celta de Vigo",
+  "season": "1998-99",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#93c1f0"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1997-celta"
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#93c1f0"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#b9daf9",
+          "start": 4,
+          "every": 9,
+          "width": 2.6,
+          "opacity": 0.75
+        },
+        {
+          "type": "line",
+          "color": "#11131f",
+          "width": 3.4,
+          "path": "M72 203C100 214 160 238 226 262"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#93c1f0"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#b9daf9",
+          "start": 4,
+          "every": 9,
+          "width": 2.6,
+          "opacity": 0.75
+        },
+        {
+          "type": "line",
+          "color": "#11131f",
+          "width": 3.4,
+          "path": "M72 203C100 214 160 238 226 262"
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#6d9ac9",
+      "width": 1.8
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#93c1f0"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#b9daf9",
+      "start": 4,
+      "every": 9,
+      "width": 2.6,
+      "opacity": 0.75
+    },
+    {
+      "type": "line",
+      "color": "#11131f",
+      "width": 3.4,
+      "path": "M66 201C100 213 160 236 226 262L276 281"
+    },
+    {
+      "type": "line",
+      "color": "#11131f",
+      "width": 3.4,
+      "path": "M909 201C875 213 815 236 749 262L699 281"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#7fabd8",
+      "at": [16],
+      "width": 1.1
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfa",
+      "path": "M21.9 103.3L40.6 205.6L54.8 203.0L36.2 100.7ZM953.1 103.3L934.4 205.6L920.2 203.0L938.8 100.7Z"
+    },
+    {
+      "type": "shape",
+      "color": "#7fb2e6",
+      "path": "M36.2 100.7L54.8 203.0L59.3 202.2L40.6 99.9ZM938.8 100.7L920.2 203.0L915.7 202.2L934.4 99.9Z"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfa",
+      "path": "M40.6 99.9L59.3 202.2L64.7 201.2L46.1 98.9ZM934.4 99.9L915.7 202.2L910.3 201.2L928.9 98.9Z"
+    },
+    {
+      "type": "shape",
+      "color": "#11131f",
+      "path": "M46.1 98.9L64.7 201.2L74.5 199.4L55.9 97.1ZM928.9 98.9L910.3 201.2L900.5 199.4L919.1 97.1Z"
+    }
+  ],
+  "collar": {
+    "color": "#11131f",
+    "trims": [
+      {
+        "from": 0.7,
+        "to": 0.79,
+        "color": "#fbfbfa"
+      },
+      {
+        "from": 0.79,
+        "to": 0.86,
+        "color": "#7fb2e6"
+      },
+      {
+        "from": 0.86,
+        "to": 1.01,
+        "color": "#fbfbfa"
+      }
+    ],
+    "stand": {
+      "color": "#11131f"
+    },
+    "placket": "#93c1f0",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#9cc3ea",
+            "path": "M425 143L432 173L446 204L489 228L534 215L567 204L570 173L577 143Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfa",
+            "path": "M462 212L489 228L485 325L480 325Z"
+          },
+          {
+            "type": "shape",
+            "color": "#11131f",
+            "path": "M489 228L534 214L523 326L484 326Z"
+          },
+          {
+            "type": "line",
+            "color": "#5d86b4",
+            "width": 1,
+            "path": "M462 212L480 325"
+          },
+          {
+            "type": "line",
+            "color": "#5d86b4",
+            "width": 1,
+            "path": "M535 214L524 327L483 327"
+          },
+          {
+            "type": "line",
+            "color": "#3b3e50",
+            "width": 0.8,
+            "path": "M494 233L489 321L519 321L529 222"
+          },
+          {
+            "type": "shape",
+            "color": "#8f8f92",
+            "path": "M501 255.8A7 7 0 1 0 515 255.8A7 7 0 1 0 501 255.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f3ee",
+            "path": "M501.6 255A6.4 6.4 0 1 0 514.4 255A6.4 6.4 0 1 0 501.6 255Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b9b8b4",
+            "path": "M505.5 255A0.9 0.9 0 1 0 507.29999999999995 255A0.9 0.9 0 1 0 505.5 255Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b9b8b4",
+            "path": "M508.70000000000005 255A0.9 0.9 0 1 0 510.5 255A0.9 0.9 0 1 0 508.70000000000005 255Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1997-label",
+            "x": 502,
+            "y": 170,
+            "width": 45
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#11131f",
+            "path": "M420 136L584 136L580 149L540 151L500 152L445 150.5L424 151Z"
+          },
+          {
+            "type": "line",
+            "color": "#050610",
+            "width": 2,
+            "path": "M424 151.5L445 151L500 152.5L540 151.5L580 149.5"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#11131f",
+            "path": "M420 62H427.5V86H420ZM561 58H568V82H561Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#9cc3ea",
+            "path": "M425 85L432 115L449 152L489 173L532 160L546 150L558 113L565 83Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfa",
+            "path": "M463.0 157.7L488.6 172.9L484.9 265.1L480.1 265.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#11131f",
+            "path": "M488.6 172.9L531.4 159.6L521.0 266.0L483.9 266.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#5d86b4",
+            "width": 1,
+            "path": "M463.0 157.7L480.1 265.1"
+          },
+          {
+            "type": "line",
+            "color": "#5d86b4",
+            "width": 1,
+            "path": "M532.4 159.6L521.9 266.9L482.9 266.9"
+          },
+          {
+            "type": "line",
+            "color": "#3b3e50",
+            "width": 0.8,
+            "path": "M493.4 177.7L488.6 261.2L517.1 261.2L526.6 167.2"
+          },
+          {
+            "type": "shape",
+            "color": "#8f8f92",
+            "path": "M500 199.8A7 7 0 1 0 514 199.8A7 7 0 1 0 500 199.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f3ee",
+            "path": "M500.6 199A6.4 6.4 0 1 0 513.4 199A6.4 6.4 0 1 0 500.6 199Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b9b8b4",
+            "path": "M504.5 199A0.9 0.9 0 1 0 506.29999999999995 199A0.9 0.9 0 1 0 504.5 199Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b9b8b4",
+            "path": "M507.70000000000005 199A0.9 0.9 0 1 0 509.5 199A0.9 0.9 0 1 0 507.70000000000005 199Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1997-label",
+            "x": 500,
+            "y": 127,
+            "width": 41
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#050610",
+            "width": 2,
+            "path": "M427 96.5L446 103.5L470 107.8L502 109L530 107L546 102.5L561 95.5"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#9cc3ea",
+  "pieces": [
+    {
+      "piece": "makers/umbro-word-1997",
+      "x": 368,
+      "y": 246,
+      "width": 118,
+      "color": "#141a35"
+    },
+    {
+      "piece": "crests/celta-vigo-1997",
+      "x": 604,
+      "y": 257,
+      "width": 60
+    },
+    {
+      "piece": "sponsors/citroen-1997",
+      "x": 490,
+      "y": 384,
+      "width": 366,
+      "outline": {
+        "color": "#fdfdfd",
+        "width": 5
+      }
+    },
+    {
+      "piece": "makers/umbro-1997-side-tag",
+      "x": 217,
+      "y": 560,
+      "width": 11
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/c/celta-vigo/old-celta-vigo-football-shirt-s22395.html",
+    "https://en.wikipedia.org/wiki/File:RC_Celta_de_Vigo_logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "The shirt was worn from 1997 to 1999. The main photo is of that shirt, and one of the others has the patch of the 75 years of the club, 1923-1998, on its sleeve.",
+    "The patches of the league and of the 75 years are left out, as in the other shirts.",
+    "The photos go from pale to strong blue. The colour is that of the main one.",
+    "Shirts with long sleeves have dark piping along the whole raglan seam. The short ones, as drawn, only have it under the sleeve.",
+    "The large crest of the print is partly under the sponsor. Its hidden part follows the crest of the shirt."
+  ]
+}
