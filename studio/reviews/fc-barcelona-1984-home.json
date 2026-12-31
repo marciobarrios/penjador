@@ -1,0 +1,50 @@
+[
+  {
+    "reviewer": "g8-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2e3b2556d67ba7e3",
+    "photo": "678665138aa4096d",
+    "shirt": "FC Barcelona 1984-85 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix31-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1d389407e019f9ce",
+    "photo": "678665138aa4096d",
+    "shirt": "FC Barcelona 1984-85 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second40-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ad2d4acd1003a747",
+    "photo": "678665138aa4096d",
+    "shirt": "FC Barcelona 1984-85 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix45-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ad2d4acd1003a747",
+    "photo": "678665138aa4096d",
+    "shirt": "FC Barcelona 1984-85 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
