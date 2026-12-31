@@ -53,26 +53,12 @@
     {
       "type": "shoulder-lines",
       "color": "#b5202f",
-      "at": [12.9],
-      "width": 25.4
+      "at": [-10],
+      "width": 71
     },
     {
-      "type": "shoulder-repeat",
-      "piece": "patterns/meyba-1991-notch-edges",
-      "color": "#0c1540",
-      "at": 13.5,
-      "width": 29,
-      "every": 29,
-      "starts": [2, 9]
-    },
-    {
-      "type": "shoulder-repeat",
-      "piece": "patterns/meyba-1991-notches",
-      "color": "#1f3fb4",
-      "at": 13.5,
-      "width": 29,
-      "every": 29,
-      "starts": [2, 9]
+      "type": "pattern",
+      "piece": "patterns/meyba-1989-tape"
     },
     {
       "type": "shape",
@@ -109,26 +95,12 @@
     {
       "type": "shoulder-lines",
       "color": "#b5202f",
-      "at": [13.2],
-      "width": 26
+      "at": [-10],
+      "width": 71
     },
     {
-      "type": "shoulder-repeat",
-      "piece": "patterns/meyba-1991-notch-edges",
-      "color": "#0c1540",
-      "at": 13.5,
-      "width": 29,
-      "every": 29,
-      "starts": [2, 9]
-    },
-    {
-      "type": "shoulder-repeat",
-      "piece": "patterns/meyba-1991-notches",
-      "color": "#1f3fb4",
-      "at": 13.5,
-      "width": 29,
-      "every": 29,
-      "starts": [2, 9]
+      "type": "pattern",
+      "piece": "patterns/meyba-1989-tape"
     }
   ],
   "collar": {
@@ -197,7 +169,8 @@
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
     "The embroidery of the final at Wembley that some of the photos show is left out: this is the shirt of the league.",
-    "The label inside the neck is drawn without its small print."
+    "The tape of the shoulders was drawn from the photos: its zigzag reads as a row of N on both shoulders, it is not mirrored.",
+    "The label inside the neck is drawn without its small print, which no photo shows."
   ],
   "cuffs": "#1f3fb4",
   "neck": {
