@@ -254,6 +254,46 @@
             "path": "M564.2 206.9L558.1 210.9L538.5 234.6L541.2 236.6L564.2 219Z"
           }
         ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1d50bd",
+            "path": "M502.5 275.5L489 309L523 309L530 284Z"
+          },
+          {
+            "type": "line",
+            "color": "#2f60c8",
+            "width": 1.1,
+            "path": "M493.0 309L497.9 291.4M497.0 309L501.9 291.4M501.0 309L505.9 291.4M505.0 309L509.9 291.4M509.0 309L513.9 291.4M513.0 309L517.9 291.4M517.0 309L521.9 291.4M521.0 309L525.9 291.4"
+          },
+          {
+            "type": "line",
+            "color": "#153f9c",
+            "width": 1,
+            "path": "M523 309Q530 284 548 252"
+          },
+          {
+            "type": "line",
+            "color": "#3c6bd0",
+            "width": 0.7,
+            "path": "M491.5 304.5L522 304.5"
+          },
+          {
+            "type": "line",
+            "color": "#0d2d78",
+            "width": 1.3,
+            "path": "M502.5 275.5L489 309"
+          },
+          {
+            "type": "line",
+            "color": "#0d2d78",
+            "width": 1.7,
+            "path": "M448 224L464 262L487 309L523 309"
+          }
+        ]
       }
     ],
     "3d": [
@@ -315,6 +355,46 @@
             "path": "M543.2 157.6L538.5 163L522.3 187.3L524.3 188.6L547.3 164.3Z"
           }
         ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1d50bd",
+            "path": "M498.5 217.5L500 238L530 238L535 217Z"
+          },
+          {
+            "type": "line",
+            "color": "#2f60c8",
+            "width": 1.1,
+            "path": "M504.0 238L508.0 221.2M508.0 238L512.0 221.2M512.0 238L516.0 221.2M516.0 238L520.0 221.2M520.0 238L524.0 221.2M524.0 238L528.0 221.2M528.0 238L532.0 221.2"
+          },
+          {
+            "type": "line",
+            "color": "#153f9c",
+            "width": 1,
+            "path": "M530 238Q535 217 546 196"
+          },
+          {
+            "type": "line",
+            "color": "#3c6bd0",
+            "width": 0.7,
+            "path": "M502.5 233.5L529 233.5"
+          },
+          {
+            "type": "line",
+            "color": "#0d2d78",
+            "width": 1.3,
+            "path": "M498.5 217.5L500 238"
+          },
+          {
+            "type": "line",
+            "color": "#0d2d78",
+            "width": 1.7,
+            "path": "M490 223L498 238L530 238"
+          }
+        ]
       }
     ]
   },
@@ -355,6 +435,7 @@
     "The real shirt has a curved hem, longer at the back. The templates have a straight one.",
     "The white line of the side tape is on the seam, so each photo shows more or less of it depending on how the shirt lies. It is drawn just inside both edges. It goes on under the sleeve, where the front does not show it.",
     "The sizes on the labels are those of a shirt of size L; the photos show M and XL. The proportions of the logo and the crest are between those of both.",
-    "The collar is ribbed across in the photos. The templates give the collar a single colour."
+    "The collar is ribbed across in the photos. The templates give the collar a single colour.",
+    "The gold edge of the crest looks pale, almost white, in the bright photos (2, 5 and 6) and yellow in photos 3 and 4. Measured on 2, 3 and 4 it is about as wide as the white inside it."
   ]
 }
