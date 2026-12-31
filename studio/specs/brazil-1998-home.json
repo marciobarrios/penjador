@@ -37,6 +37,21 @@
           "direction": "horizontal",
           "color": "#c99a0c",
           "bars": [[757, 1]]
+        },
+        {
+          "type": "shape",
+          "color": "#12834f",
+          "path": "M775.5 708L773 735L771.2 775H775.6L776.6 735Z"
+        },
+        {
+          "type": "shape",
+          "color": "#12834f",
+          "path": "M217 758.8H228.500V775H217Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f3cf2e",
+          "path": "M222 758.8H223.500V775H222Z"
         }
       ]
     },
@@ -49,14 +64,23 @@
           "direction": "horizontal",
           "color": "#c99a0c",
           "bars": [[760, 1]]
+        },
+        {
+          "type": "shape",
+          "color": "#12834f",
+          "path": "M772.500 706L769 735L764 780H768.500L773 735Z"
+        },
+        {
+          "type": "shape",
+          "color": "#12834f",
+          "path": "M218 767H230V788H218Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f3cf2e",
+          "path": "M223.3 767H224.8V788H223.3Z"
         }
       ]
-    },
-    {
-      "type": "line",
-      "color": "#12834f",
-      "width": 4,
-      "path": "M773.500 676L773.500 790"
     }
   ],
   "sleeves": [
@@ -215,6 +239,13 @@
       "x": 274,
       "y": 729,
       "width": 32
+    },
+    {
+      "piece": "makers/nike-1998-brazil-side-tab",
+      "x": 222.5,
+      "y": 642,
+      "width": 14.7,
+      "rotate": -3
     }
   ],
   "sources": [
@@ -226,7 +257,8 @@
     "Main photo: a plain XL laid flat, 1500 pixels wide. The crest and the logo look small because they were measured on it; on smaller sizes they take more of the width.",
     "The label of the hem has the L of other photos instead of the XL of the main one. The print inside the neck cannot be read: its lines are approximate.",
     "The numbers and the words of the World Cup of some photos are left out.",
-    "The real shirt has slits at the sides and a longer back. The template has a straight hem: only the green tape of the right slit is drawn.",
+    "The real shirt has slits at the sides and a longer back. The template has a straight hem, so the slits are not cut: the green tape is drawn where the main photo shows it, along the slit on the right and its end under the hem on the left.",
+    "The BRASIL tab of the side seam is placed as in the photo of the shirt on a hanger, where the seam turns to the front. On the shirts laid flat it is at the edge and cannot be read.",
     "In the 3d picture the left end of the collar has a fold of the template."
   ]
 }
