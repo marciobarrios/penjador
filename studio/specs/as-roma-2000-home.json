@@ -115,17 +115,28 @@
         ]
       },
       {
+        "on": ["inside", "stand", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-2000-roma-collar-photo",
+            "x": 500,
+            "y": 149.902,
+            "width": 1000
+          }
+        ]
+      },
+      {
         "on": ["collar"],
         "layers": [
           {
             "type": "line",
-            "color": "#a8322a",
+            "color": "#7a1a2a",
             "width": 3.2,
             "path": "M445 155L396 165M559 155L608 165"
           },
           {
             "type": "line",
-            "color": "#7d1526",
+            "color": "#460a1a",
             "width": 0.9,
             "path": "M445 155L396 165M559 155L608 165"
           }
@@ -136,7 +147,7 @@
         "layers": [
           {
             "type": "line",
-            "color": "#a8322a",
+            "color": "#7a1a2a",
             "width": 2.6,
             "path": "M442 108L436 152M558 108L564 152"
           }
@@ -150,8 +161,19 @@
           {
             "piece": "makers/kappa-1995-gara-label",
             "x": 498,
-            "y": 137,
+            "y": 130.5,
             "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-2000-roma-collar-3d",
+            "x": 500,
+            "y": 150,
+            "width": 1000
           }
         ]
       },
@@ -160,15 +182,15 @@
         "layers": [
           {
             "type": "line",
-            "color": "#a8322a",
+            "color": "#7a1a2a",
             "width": 3.2,
-            "path": "M460 125L418 121.5M545 114L584 98"
+            "path": "M452 124.3L418 121.5M545 114L584 98"
           },
           {
             "type": "line",
-            "color": "#7d1526",
+            "color": "#460a1a",
             "width": 0.9,
-            "path": "M460 125L418 121.5M545 114L584 98"
+            "path": "M452 124.3L418 121.5M545 114L584 98"
           }
         ]
       },
@@ -177,7 +199,7 @@
         "layers": [
           {
             "type": "line",
-            "color": "#a8322a",
+            "color": "#7a1a2a",
             "width": 2.6,
             "path": "M451 90L455 122M546 85L541 119"
           }
@@ -190,7 +212,7 @@
   "notes": [
     "Drawn from the shirt of photos 1 and 2, checked with photos of ten more shirts.",
     "Inside the neck is the Kappa Gara label of photo 1. Photos 3, 7 and 21 show another version, with a black tape with the word Kappa.",
-    "The collar of the real shirt is smooth. The fine ribs of the 3D picture are those of the template.",
+    "The real collar is a smooth band that stands up. `makers/kappa-2000-roma-collar-*` paints it over the ribs of the template and makes its front taller. It cannot rise above the outline of the template.",
     "The league badge of photos 17, 18 and 21 was added for matches and is left out.",
     "The raglan seams are drawn on the body because the template joins the sleeves at the armhole."
   ]
