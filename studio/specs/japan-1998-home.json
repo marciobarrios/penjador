@@ -68,9 +68,33 @@
       ]
     },
     {
-      "type": "raglan-seam",
-      "color": "#f4f4f5",
-      "width": 4
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "raglan-seam",
+          "color": "#f4f4f5",
+          "width": 4
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#f4f4f5",
+          "width": 4,
+          "path": "M394 58C298 78 220 190 195 336"
+        },
+        {
+          "type": "line",
+          "color": "#f4f4f5",
+          "width": 4,
+          "path": "M579 58C675 78 753 190 778 336"
+        }
+      ]
     },
     {
       "type": "cuff-lines",

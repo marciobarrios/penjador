@@ -75,8 +75,8 @@
       "type": "shoulder-lines",
       "color": "#ae152b",
       "at": [
-        7.0, 12.2, 17.4, 33.0, 38.2, 43.4, 59.0, 64.2, 69.4, 85.0, 90.2, 95.4, 111.0, 116.2, 121.4, 137.0, 142.2, 147.4,
-        163.0, 168.2, 173.4, 189.0, 194.2, 199.4, 215.0, 220.2, 225.4
+        7, 12.2, 17.4, 33, 38.2, 43.4, 59, 64.2, 69.4, 85, 90.2, 95.4, 111, 116.2, 121.4, 137, 142.2, 147.4, 163, 168.2,
+        173.4, 189, 194.2, 199.4, 215, 220.2, 225.4
       ],
       "width": 3.1
     },
@@ -93,8 +93,8 @@
           "type": "shoulder-lines",
           "color": "#171b3a",
           "at": [
-            7.0, 12.2, 17.4, 33.0, 38.2, 43.4, 59.0, 64.2, 69.4, 85.0, 90.2, 95.4, 111.0, 116.2, 121.4, 137.0, 142.2,
-            147.4, 163.0, 168.2, 173.4, 189.0, 194.2, 199.4, 215.0, 220.2, 225.4
+            7, 12.2, 17.4, 33, 38.2, 43.4, 59, 64.2, 69.4, 85, 90.2, 95.4, 111, 116.2, 121.4, 137, 142.2, 147.4, 163,
+            168.2, 173.4, 189, 194.2, 199.4, 215, 220.2, 225.4
           ],
           "width": 3.1
         }
@@ -446,7 +446,8 @@
     "The word in the frame at the top of the hem label cannot be read in any photo: only its shape is suggested.",
     "The badges of Euro 96 and the numbers are left out: only some of the shirts have them.",
     "The photos show the neck buttoned to different heights, or open. It is drawn with the band closed by its button, as on the main photo, with the small V that its two ends leave above and the navy strip of the placket showing beside the flap.",
-    "The template has no stand-up band that opens at the front: the high round collar is used, and the V between its two ends, the overlap, the slit of the placket and the three buttons are drawn flat over it, so they do not lift from the cloth nor cast a shadow of their own."
+    "The template has no stand-up band that opens at the front: the high round collar is used, and the V between its two ends, the overlap, the slit of the placket and the three buttons are drawn flat over it, so they do not lift from the cloth nor cast a shadow of their own.",
+    "The navy cloth has only the fine vertical stripes: the shapes that seem to show in it in some photos are folds and noise of the pictures."
   ],
   "status": "draft",
   "differences": []
