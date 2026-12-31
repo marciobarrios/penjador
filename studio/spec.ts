@@ -3,7 +3,8 @@ import { z } from "zod";
 import { TECHNIQUES } from "./settings.ts";
 import type { Technique } from "./settings.ts";
 
-export const CUTS = ["crew", "v", "polo", "grandad", "long"] as const;
+/** `mock` is a round neck whose collar is high and stands up. */
+export const CUTS = ["crew", "v", "polo", "grandad", "long", "mock"] as const;
 export type Cut = (typeof CUTS)[number];
 
 const color = z.string().regex(/^#[0-9a-f]{6}$/, "a colour such as #1d3a9b");
