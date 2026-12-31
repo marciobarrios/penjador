@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next299-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0822996282e5427b",
+    "photo": "5a69be404f715275",
+    "shirt": "Oldham Athletic 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next302-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0822996282e5427b",
+    "photo": "5a69be404f715275",
+    "shirt": "Oldham Athletic 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

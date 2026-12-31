@@ -1,0 +1,84 @@
+[
+  {
+    "reviewer": "next283-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1846902a86348f7f",
+    "photo": "f659ca01b74c4e9d",
+    "shirt": "Grêmio FBPA 1995-96 home",
+    "found": [
+      "sleeve patches RENNER (both sleeves, photo and 3d): the patch is too narrow and tall. Real (main photo and photo 3) is nearly square, height about 1.1 times width, about 0.43-0.45 of a stripe period (black+white+blue+white) wide; ours is about 1.6 times as tall as wide, about 0.35 of a period wide. Widen it (and keep or slightly reduce the height).",
+      "sleeve patches RENNER (both, photo and 3d): the real patch has a waving, flag-like outline: the top and bottom white and black bands curve in an S. Ours is a straight-sided rectangle.",
+      "collar (both): the real white collar of the main photo has a wavy, scalloped outer edge following the zigzag; ours has a straight edge with only the zigzag line drawn (the spec notes call this a template limit, but it is visible at normal size)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next285-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "050a8cd9c81e4735",
+    "photo": "f659ca01b74c4e9d",
+    "shirt": "Grêmio FBPA 1995-96 home",
+    "found": [
+      "Penalty logo arrow (photo and 3d): on both real front photos the striped triangle is wider than the word PENALTY (about 1.1 of it), starting level with the P and reaching well past the Y; ours is narrower than the word (about 0.93), its left lines starting inside the P and its tip only just past the Y."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next289-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dbfed326167bf3e0",
+    "photo": "f659ca01b74c4e9d",
+    "shirt": "Grêmio FBPA 1995-96 home",
+    "found": [
+      "Fabric watermark in the light blue stripes (photo and 3d): the real print (clearest in the back photo, lower part, also visible on the front) is big rounded interlinked loops, chains of ∞ / figure-eights running slantwise and across with round lobes, with slanted GREMIO between them (some upright, some upside down). Ours is a different motif: a thin lattice of tall pointed lens / globe arcs, mostly vertical, with upright GREMIO. Redraw it as the looping ∞ chains."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next295-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "00577e0c3ceac61b",
+    "photo": "f659ca01b74c4e9d",
+    "shirt": "Grêmio FBPA 1995-96 home",
+    "found": [
+      "Sleeve patches, both sleeves, photo and 3d: the real RENNER horse (photos 1 and 3) is a solid white shape with a thick neck and broad chest that runs into a full mane, with no eye; ours has a thin neck separated from the mane by a long black slit and a black eye dot, so it looks slighter. Minor."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next298-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "00577e0c3ceac61b",
+    "photo": "f659ca01b74c4e9d",
+    "shirt": "Grêmio FBPA 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next302-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "00577e0c3ceac61b",
+    "photo": "f659ca01b74c4e9d",
+    "shirt": "Grêmio FBPA 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
