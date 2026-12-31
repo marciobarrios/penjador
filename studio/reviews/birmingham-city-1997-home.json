@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next266-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b997bd3bbf349710",
+    "photo": "7434cad0eaea58d3",
+    "shirt": "Birmingham City 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next268-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b997bd3bbf349710",
+    "photo": "7434cad0eaea58d3",
+    "shirt": "Birmingham City 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

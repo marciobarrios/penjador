@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next266-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "10e7b4be16529550",
+    "photo": "a7ebe6e0fa60d6e1",
+    "shirt": "Wimbledon 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next268-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "10e7b4be16529550",
+    "photo": "a7ebe6e0fa60d6e1",
+    "shirt": "Wimbledon 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
