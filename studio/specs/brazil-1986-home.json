@@ -1,0 +1,204 @@
+{
+  "id": "brazil-1986-home",
+  "team": "Brazil",
+  "season": "1986",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5bd1f"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5bd1f"
+    }
+  ],
+  "collar": {
+    "color": "#12503f",
+    "buttoned": true,
+    "stand": {
+      "color": "#135443"
+    },
+    "placket": "#0f4a39"
+  },
+  "inside": "#e2a81c",
+  "pieces": [
+    {
+      "piece": "makers/topper-1986",
+      "x": 333,
+      "y": 283,
+      "width": 86
+    },
+    {
+      "piece": "crests/brazil-1986",
+      "x": 640,
+      "y": 330,
+      "width": 116
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/b/brazil/old-brazil-football-shirt-s2946.html",
+    "https://www.oldfootballshirts.com/en/teams/b/brazil/old-brazil-football-shirt-s12461.html",
+    "https://www.oldfootballshirts.com/en/teams/b/brazil/old-brazil-football-shirt-s12465.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of the Topper shirt of 1986-89 of oldfootballshirts.com: green folded collar, green V and green ends of the sleeves. The main photo has long sleeves; the short ones are in the others.",
+    "The crest is the one without the coffee branch, as in the main photo and in the one said to be worn by Casagrande, who played the 1986 World Cup. Other shirts of 1985-86 have the branch in a white circle.",
+    "The size of the crest changes from one shirt to another, from a sixth to more than a fifth of the width; the ones without the branch, which are larger, were followed.",
+    "The blue of the crest also changes, from royal to navy. Only the maker can be read on the label inside the neck."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5bd1f",
+            "path": "M434 212H574L530 321H466Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0f4a39",
+            "path": "M440 218Q470.0 267.5 500 311Q534.0 267.5 568 218L556 204L452 204Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e2a81c",
+            "path": "M444 201L448 206Q478.0 247.0 497 266Q500 269 503 266Q526.0 247.0 560 206L564 201Z"
+          },
+          {
+            "type": "line",
+            "color": "#0a3327",
+            "width": 0.9,
+            "path": "M440 218Q470.0 267.5 500 311Q534.0 267.5 568 218"
+          },
+          {
+            "type": "line",
+            "color": "#0a3327",
+            "width": 0.8,
+            "path": "M500 268V311"
+          },
+          {
+            "type": "line",
+            "color": "#0a3327",
+            "width": 1,
+            "path": "M448 206Q478.0 247.0 497 266Q500 269 503 266Q526.0 247.0 560 206"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/topper-1986-label",
+            "x": 503,
+            "y": 164,
+            "width": 30,
+            "height": 30
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0f4a39",
+            "path": "M553 206L564 195L572 212L560 214Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c98f12",
+            "width": 1,
+            "path": "M436.500 221Q466.500 270.500 500 316Q537.500 270.500 571.500 221"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5bd1f",
+            "path": "M437 152H562L530 247H466Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0f4a39",
+            "path": "M443 158Q471.5 200.5 500 237Q528.0 200.5 556 158L551 144L448 144Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e2a81c",
+            "path": "M440 141L444 146Q476.0 189.5 497 211Q500 214 503 211Q523.5 189.5 555 146L559 141Z"
+          },
+          {
+            "type": "line",
+            "color": "#0a3327",
+            "width": 0.9,
+            "path": "M443 158Q471.5 200.5 500 237Q528.0 200.5 556 158"
+          },
+          {
+            "type": "line",
+            "color": "#0a3327",
+            "width": 0.8,
+            "path": "M500 213V237"
+          },
+          {
+            "type": "line",
+            "color": "#0a3327",
+            "width": 1,
+            "path": "M444 146Q476.0 189.5 497 211Q500 214 503 211Q523.5 189.5 555 146"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/topper-1986-label",
+            "x": 500,
+            "y": 120,
+            "width": 27,
+            "height": 27
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c98f12",
+            "width": 1,
+            "path": "M439.500 160.500Q468 203 500 241.500Q531.500 203 559.500 160.500"
+          }
+        ]
+      }
+    ]
+  },
+  "cuffs": "#0f4a39"
+}

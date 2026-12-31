@@ -1,0 +1,339 @@
+{
+  "id": "soviet-union-1988-home",
+  "team": "Soviet Union",
+  "season": "1988",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1988-soviet-union-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1988-soviet-union"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c8172d",
+      "at": [16],
+      "width": 57
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f6f7",
+      "at": [-6, 16, 38],
+      "width": 12.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f6f7",
+      "at": [-16],
+      "width": 16
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "fill",
+              "color": "#c8172d"
+            },
+            {
+              "type": "pattern",
+              "piece": "patterns/adidas-1988-soviet-union-sleeves-photo"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "fill",
+              "color": "#c8172d"
+            },
+            {
+              "type": "pattern",
+              "piece": "patterns/adidas-1988-soviet-union-sleeves-photo"
+            }
+          ],
+          "mirrored": true
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "fill",
+              "color": "#c8172d"
+            },
+            {
+              "type": "pattern",
+              "piece": "patterns/adidas-1988-soviet-union-sleeves-3d"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "fill",
+              "color": "#c8172d"
+            },
+            {
+              "type": "pattern",
+              "piece": "patterns/adidas-1988-soviet-union-sleeves-3d"
+            }
+          ],
+          "mirrored": true
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c8172d",
+      "at": [16],
+      "width": 57
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f6f7",
+      "at": [-6, 16, 38],
+      "width": 12.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f6f7",
+      "at": [-16],
+      "width": 16
+    }
+  ],
+  "collar": {
+    "color": "#f6f6f7",
+    "trims": [
+      {
+        "from": 0.74,
+        "to": 1,
+        "color": "#c8172d"
+      }
+    ],
+    "stand": {
+      "color": "#f6f6f7",
+      "trims": [
+        {
+          "from": 0.72,
+          "to": 1,
+          "color": "#c8172d"
+        }
+      ]
+    }
+  },
+  "inside": "#efccd7",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word-1988-soviet-union",
+      "x": 376,
+      "y": 271,
+      "width": 64,
+      "color": "#241a26"
+    },
+    {
+      "piece": "crests/soviet-union-1988",
+      "x": 603,
+      "y": 256,
+      "width": 81
+    },
+    {
+      "piece": "sponsors/soviet-union-1988-cccp",
+      "x": 490,
+      "y": 412,
+      "width": 285
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/c/cccp-ussr/old-cccp-ussr-football-shirt-s7120.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of the page of 1988-90 of oldfootballshirts.com: the adidas shirt with the geometric print of Euro 88, whose cloth and collar are those of the Dutch shirt of that year in other colours.",
+    "The same site shows other red shirts of 1988: a plain one of the Olympic Games, one with diagonal bands worn in friendlies and one with raglan sleeves. This one has the print and the crest of the football federation.",
+    "The red looks from pink to scarlet from one photo to another. The two hung in daylight and lamp light were followed.",
+    "The small print of the label inside the neck cannot be read in the photos; it is drawn as lines."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["stand", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f6f7",
+            "path": "M415 74L585 74L585 114L576 120.5L570 122L430 122L425 120.5L415 114Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c8172d",
+            "path": "M415 70L585 70L585 91.5C562 94.5 532 98.5 500 98.5C468 98.5 440 97 415 93.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c8172d",
+            "path": "M410 84L411 96L414 106L416.6 115L418.8 123L422.5 131.5L433 131L428.5 121.5L423.5 114L420 104L419 94L419 80Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c8172d",
+            "path": "M591 84L590 96L587 106L584.4 115L582.2 123L578.5 131.5L568 131L572.5 121.5L577.5 114L581 104L582 94L582 80Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f6f7",
+            "path": "M499 220L505.5 227.5L530 258L498 275L466 250Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c8172d",
+            "path": "M500 217L507 224L475.5 250L467 243.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c5a6b6",
+            "width": 1,
+            "path": "M436 122L456 150M456 128V150L478 124M456 150L440 168M544 128V150L522 124M544 150L560 168M544 150L566 124"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1988-soviet-union-label",
+            "x": 500,
+            "y": 151,
+            "width": 33
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8c0f1f",
+            "width": 1,
+            "path": "M502.5 219.4L470.5 245.6"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["stand", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f6f7",
+            "path": "M432 90L568 90L553 115L447 115Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c8172d",
+            "path": "M421 80L579 80L571.2 93.5L566 97C560 98.5 530 102 500 102C470 102 440 98.5 434 97L425.3 93.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c8172d",
+            "path": "M428.5 92.5L434.46 92.5L448.57 117.14L451.79 123.21L449.6 125.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c8172d",
+            "path": "M570.4 92.5L561.6 92.5L550.4 117.14L547.5 123.21L551 125.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f6f7",
+            "path": "M501.5 191.5L505 196.5L519 211L503 228L484 213Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c8172d",
+            "path": "M500 188.5L505.6 194.8L490 213.2L483 207.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c5a6b6",
+            "width": 1,
+            "path": "M448 118L464 140M464 120V140L480 120M464 140L456 150M536 120V140L520 120M536 140L552 118"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1988-soviet-union-label",
+            "x": 500,
+            "y": 137,
+            "width": 27
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8c0f1f",
+            "width": 1,
+            "path": "M503.5 191.2L486 211.5"
+          }
+        ]
+      }
+    ]
+  }
+}
