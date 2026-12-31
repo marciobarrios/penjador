@@ -1,0 +1,222 @@
+{
+  "id": "parma-calcio-1913-1995-home",
+  "team": "Parma Calcio 1913",
+  "season": "1995-96",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7f6f8"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1995-diamonds"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1995-parma-shoulders-body"
+    },
+    {
+      "type": "line",
+      "color": "#1f3a80",
+      "width": 3,
+      "path": "M424 128L335 189L212 198M556 128L645 189L768 198"
+    },
+    {
+      "type": "line",
+      "color": "#c9c7cf",
+      "width": 1.3,
+      "path": "M335 189L290 235L245 285L205 330M645 189L690 235L735 285L775 330"
+    },
+    {
+      "type": "line",
+      "color": "#c9c7cf",
+      "width": 1,
+      "path": "M205 764H785"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7f6f8"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1995-diamonds-sleeves"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1995-parma-shoulders"
+    },
+    {
+      "type": "line",
+      "color": "#1f3a80",
+      "width": 3,
+      "path": "M424 128L335 189L212 198L47 207L-60 212"
+    },
+    {
+      "type": "line",
+      "color": "#1f3a80",
+      "width": 3,
+      "path": "M551 128L640 189L763 198L928 207L1035 212"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f3cd1d",
+      "at": [12],
+      "width": 24
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1f4aa8",
+      "at": [6.5],
+      "width": 13
+    }
+  ],
+  "collar": {
+    "color": "#f7f6f8",
+    "trims": [
+      {
+        "from": 0.67,
+        "to": 0.775,
+        "color": "#f3cd1d"
+      },
+      {
+        "from": 0.775,
+        "to": 0.855,
+        "color": "#1f4aa8"
+      },
+      {
+        "from": 0.855,
+        "to": 0.89,
+        "color": "#f3cd1d"
+      },
+      {
+        "from": 0.89,
+        "to": 1,
+        "color": "#1f4aa8"
+      }
+    ],
+    "stand": {
+      "color": "#f7f6f8"
+    },
+    "placket": "#f7f6f8",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f6f8",
+            "path": "M455 212L503 226L570 196L572 222L527 292H484V222Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9b7c0",
+            "width": 1.5,
+            "path": "M462 214L484 222L503 226L530 214L562 198"
+          },
+          {
+            "type": "line",
+            "color": "#b5b3bd",
+            "width": 1.5,
+            "path": "M484 222V292"
+          },
+          {
+            "type": "line",
+            "color": "#d0ced6",
+            "width": 1.1,
+            "path": "M527 222V292M484 284H527M484 292H527"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1995-label",
+            "x": 501,
+            "y": 177,
+            "width": 50
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f6f8",
+            "path": "M446 144L503 172L556 140L566 156L526 233H486V165Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9b7c0",
+            "width": 1.5,
+            "path": "M450 150L486 167L503 172L526 161L552 145"
+          },
+          {
+            "type": "line",
+            "color": "#b5b3bd",
+            "width": 1.5,
+            "path": "M486 167V233"
+          },
+          {
+            "type": "line",
+            "color": "#d0ced6",
+            "width": 1.1,
+            "path": "M526 162V233M486 226H526M486 233H526"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1995-label",
+            "x": 500,
+            "y": 132,
+            "width": 46
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#ecebef",
+  "pieces": [
+    {
+      "piece": "makers/puma-1998",
+      "x": 414,
+      "y": 226,
+      "width": 52,
+      "color": "#1f2c74"
+    },
+    {
+      "piece": "crests/parma-1995",
+      "x": 572,
+      "y": 218,
+      "width": 45
+    },
+    {
+      "piece": "sponsors/parmalat-1995",
+      "x": 490,
+      "y": 328.5,
+      "width": 254
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/p/parma/old-parma-football-shirt-s61963.html"],
+  "differences": [],
+  "notes": [
+    "The main photo has long sleeves. The short ones follow photo 3: the same print cut by the piping, white underarm and flat blue and yellow cuffs.",
+    "The yellow bands and the speckle were drawn from photo 3 on the left sleeve and mirrored; every real shirt cuts the print a little differently.",
+    "The ribbed collar yellows with age in the photos: it is drawn white, as on the newest ones.",
+    "The diamonds and the big leaping puma are a tone on tone print that shines more or less with the light."
+  ]
+}

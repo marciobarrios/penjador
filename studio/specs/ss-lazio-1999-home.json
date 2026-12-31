@@ -1,0 +1,342 @@
+{
+  "id": "ss-lazio-1999-home",
+  "team": "SS Lazio",
+  "season": "1999-00",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#86b7e3"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1998-grid",
+      "opacity": 0.34
+    },
+    {
+      "type": "shape",
+      "color": "#f1eeec",
+      "path": "M150 222H436.5V290H150ZM543.5 222H840V290H543.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#17171d",
+      "path": "M150 226.6H436.5V285.4H150ZM543.5 226.6H840V285.4H543.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#5688b8",
+      "width": 1.1,
+      "path": "M436.5 222H543.5M436.5 290H543.5M436.5 222V290M543.5 222V290"
+    },
+    {
+      "type": "line",
+      "color": "#5688b8",
+      "width": 0.9,
+      "path": "M205 764H785"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#86b7e3"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1998-grid",
+      "opacity": 0.34
+    },
+    {
+      "type": "shape",
+      "color": "#17171d",
+      "path": "M-60 246L30 238L212 224L260 222L260 290L212 290L30 290L-60 291Z"
+    },
+    {
+      "type": "shape",
+      "color": "#17171d",
+      "path": "M1035 246L945 238L763 224L715 222L715 290L763 290L945 290L1035 291Z"
+    },
+    {
+      "type": "line",
+      "color": "#f1eeec",
+      "width": 4.6,
+      "path": "M-60 246L30 238L212 224L260 222"
+    },
+    {
+      "type": "line",
+      "color": "#f1eeec",
+      "width": 4.6,
+      "path": "M1035 246L945 238L763 224L715 222"
+    },
+    {
+      "type": "line",
+      "color": "#f1eeec",
+      "width": 4.6,
+      "path": "M-60 291L30 290L212 290L260 290"
+    },
+    {
+      "type": "line",
+      "color": "#f1eeec",
+      "width": 4.6,
+      "path": "M1035 291L945 290L763 290L715 290"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#86b7e3",
+      "at": [16],
+      "width": 36
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#5688b8",
+      "at": [34],
+      "width": 1.2
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f1eeec",
+      "at": [7.5, 27],
+      "width": 5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#17171d",
+      "at": [17.2],
+      "width": 14.6
+    }
+  ],
+  "collar": {
+    "color": "#86b7e3",
+    "trims": [
+      {
+        "from": 0.4,
+        "to": 0.49,
+        "color": "#f1eeec"
+      },
+      {
+        "from": 0.49,
+        "to": 0.81,
+        "color": "#17171d"
+      },
+      {
+        "from": 0.81,
+        "to": 0.9,
+        "color": "#f1eeec"
+      }
+    ],
+    "stand": {
+      "color": "#86b7e3"
+    },
+    "placket": "#86b7e3",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#86b7e3",
+            "path": "M422.5 96L418.5 113L414.5 126L410.5 140L408.8 152L425 152L428 118L428 96Z"
+          },
+          {
+            "type": "shape",
+            "color": "#86b7e3",
+            "path": "M573 94H584L588.5 107L592 124L595 138L597 155L580 155L573 115Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17171d",
+            "path": "M435 218L462 215.5L503 262V304H481Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17171d",
+            "path": "M572 218L564 194L503 262V304H525Z"
+          },
+          {
+            "type": "line",
+            "color": "#f1eeec",
+            "width": 4.4,
+            "path": "M435 218L481 304M572 218L525 304"
+          },
+          {
+            "type": "line",
+            "color": "#050508",
+            "width": 1.1,
+            "path": "M503 262V304"
+          },
+          {
+            "type": "line",
+            "color": "#33333c",
+            "width": 1.5,
+            "path": "M462 215.5L503 262L564 194"
+          },
+          {
+            "type": "line",
+            "color": "#5688b8",
+            "width": 1.2,
+            "path": "M478.5 304.6H527.5"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#5688b8",
+            "width": 1.2,
+            "path": "M429 155L445 152L503 156L560 152L573 155"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/puma-1998-label",
+            "x": 500,
+            "y": 166.5,
+            "width": 60
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#86b7e3",
+            "path": "M420 65H426V84H420ZM563 61H568L566.8 78H563Z"
+          },
+          {
+            "type": "line",
+            "color": "#f1eeec",
+            "width": 3,
+            "path": "M601.6 77L603 84L603.4 92"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17171d",
+            "path": "M440 150L448 150L503 207V240H484Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17171d",
+            "path": "M565 150L553 146L503 207V240H522Z"
+          },
+          {
+            "type": "line",
+            "color": "#f1eeec",
+            "width": 4.4,
+            "path": "M440 150L484 240M565 150L522 240"
+          },
+          {
+            "type": "line",
+            "color": "#050508",
+            "width": 1.1,
+            "path": "M503 207V240"
+          },
+          {
+            "type": "line",
+            "color": "#33333c",
+            "width": 1.5,
+            "path": "M448 150L503 207L553 146"
+          },
+          {
+            "type": "line",
+            "color": "#5688b8",
+            "width": 1.2,
+            "path": "M481.5 240.6H524.5"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#5688b8",
+            "width": 1.2,
+            "path": "M429 98L446 107L470 111L503 112.5L530 111L545 107.500L562 98"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/puma-1998-label",
+            "x": 498,
+            "y": 127,
+            "width": 54
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#7fb0dc",
+  "pieces": [
+    {
+      "piece": "makers/puma-cat",
+      "x": 490,
+      "y": 256.5,
+      "width": 43,
+      "height": 36.5,
+      "color": "#1b1b22"
+    },
+    {
+      "piece": "crests/ss-lazio-1998",
+      "x": 633,
+      "y": 275,
+      "width": 115.5
+    },
+    {
+      "piece": "makers/registered-mark",
+      "x": 671,
+      "y": 268,
+      "width": 6,
+      "color": "#f1eeec"
+    },
+    {
+      "piece": "sponsors/cirio-1998-badge",
+      "x": 491,
+      "y": 331,
+      "width": 66
+    },
+    {
+      "piece": "sponsors/cirio-1998-dark",
+      "x": 490,
+      "y": 393,
+      "width": 267
+    },
+    {
+      "piece": "makers/puma-1998-lazio-label",
+      "x": 320,
+      "y": 692,
+      "width": 51
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/l/lazio/old-lazio-football-shirt-s3499.html",
+    "https://www.oldfootballshirts.com/en/teams/l/lazio/old-lazio-football-shirt-s48406.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The hem of the real shirt is curved, longer at the back. The template has a straight one.",
+    "The words S.S. LAZIO on the back of the collar are behind it and cannot be seen from the front.",
+    "The same shirt was worn in 1998-99 and 1999-2000: the page of the main photo gives 1999-2000. The striped and white ones with other sponsors on the site were for Europe and later seasons.",
+    "Photos 6 to 9 have long sleeves or the cockade of the Coppa Italia, which is left out.",
+    "Photo 5 is an unofficial copy, with another crest and no Puma logo: not followed."
+  ]
+}

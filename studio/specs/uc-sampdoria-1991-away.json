@@ -1,0 +1,234 @@
+{
+  "id": "uc-sampdoria-1991-away",
+  "team": "UC Sampdoria",
+  "season": "1991-92",
+  "kind": "away",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5f5f3"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#2850b8",
+      "bars": [
+        [372, 35],
+        [537, 31]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#d01f2b",
+      "bars": [[440, 34]]
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#1a191c",
+      "bars": [[474, 33]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5f5f3"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#2850b8",
+          "width": 15,
+          "path": "M27.8 98L38.7 128L43.8 142L48 156L51.6 170L54.8 184L57.1 198L59.5 212L61.6 226L63.3 240L65 254L66.1 268L66.4 282L66.4 296L66.7 326"
+        },
+        {
+          "type": "line",
+          "color": "#2850b8",
+          "width": 15,
+          "path": "M945.2 98L936.8 128L932.9 142L928.7 156L924.7 170L921 184L917.9 198L915.8 212L914.3 226L912.6 240L911.4 254L910.6 268L910 282L908.7 296L906.8 326"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#2850b8",
+          "width": 15,
+          "path": "M34.6 98L38.9 128L40.9 142L43.2 156L45.5 170L47.7 184L51.1 198L53.9 212L56.3 226L58.9 240L61.6 254L63.9 268L66.3 282L69.5 296L75.1 326"
+        },
+        {
+          "type": "line",
+          "color": "#2850b8",
+          "width": 15,
+          "path": "M940 98L937.2 128L935.9 142L933.1 156L930.6 170L928 184L925.6 198L922.6 212L919.9 226L916.7 240L914.6 254L912 268L908.9 282L906.2 296L900.4 326"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#2850b8",
+    "stand": {
+      "color": "#2850b8"
+    },
+    "buttoned": true
+  },
+  "inside": "#d4d4d3",
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f5f3",
+            "path": "M430 190H580V335H430Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d4d4d3",
+            "path": "M420 140H590V200L560 208Q532 234 521 262Q513 284 505 288Q498 284 489 262Q478 236 452 212L420 200Z"
+          },
+          {
+            "type": "line",
+            "color": "#1d3f9c",
+            "width": 7.6,
+            "path": "M440 201L452 212Q478 236 489 262Q498 284 505 288Q513 284 521 262Q532 234 560 208L568 201"
+          },
+          {
+            "type": "line",
+            "color": "#2850b8",
+            "width": 6.4,
+            "path": "M440 201L452 212Q478 236 489 262Q498 284 505 288Q513 284 521 262Q532 234 560 208L568 201"
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2850b8",
+            "width": 3,
+            "path": "M632.5 141L629.5 200L625.5 238L562 223M377.500 138L376.500 166L393 239L466 217"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f5f3",
+            "path": "M420 140H580V262H420Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d4d4d3",
+            "path": "M420 80H580V148H556Q531 176 519 206Q509 229 502 232Q495 229 484 206Q470 178 443 150L420 140Z"
+          },
+          {
+            "type": "line",
+            "color": "#1d3f9c",
+            "width": 7.6,
+            "path": "M436 142L443 150Q470 178 484 206Q495 229 502 232Q509 229 519 206Q531 176 556 148L560 142"
+          },
+          {
+            "type": "line",
+            "color": "#2850b8",
+            "width": 6.4,
+            "path": "M436 142L443 150Q470 178 484 206Q495 229 502 232Q509 229 519 206Q531 176 556 148L560 142"
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2850b8",
+            "width": 3,
+            "path": "M607 82L610 108L594 175L545 156M383 84L382 112L404 180.500L452 159"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#bfbfbd",
+            "path": "M425 85H462V159H425ZM530 85H565V159H530Z"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/asics-1991",
+      "x": 386,
+      "y": 223,
+      "width": 68,
+      "color": "#d42a33"
+    },
+    {
+      "piece": "crests/scudetto-1991-sampdoria",
+      "x": 638,
+      "y": 216,
+      "width": 64
+    },
+    {
+      "piece": "sponsors/erg",
+      "x": 491,
+      "y": 312,
+      "width": 248,
+      "height": 98,
+      "color": "#2850b8"
+    },
+    {
+      "piece": "crests/sampdoria-shield",
+      "x": 490,
+      "y": 473,
+      "width": 80
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/sampdoria-baciccia",
+      "x": 861,
+      "y": 140,
+      "width": 70,
+      "rotate": -79
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/s/sampdoria/old-sampdoria-football-shirt-s15768.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of two match shirts on one page.",
+    "Both shirts are on a dummy, where the hoops hang lower in the middle. They are drawn straight, a little higher than they look there with respect to the neck.",
+    "The leaves of the collar open wider on the shirt than in both templates.",
+    "The badge of the sleeve is cut off at the edge of the main photo and hardly seen in the others; the whole drawing is the one of the library. It follows the sleeve, with its top towards the shoulder.",
+    "No photo shows the inside of the neck, so no label is drawn. The number of the back is left out."
+  ],
+  "status": "draft"
+}

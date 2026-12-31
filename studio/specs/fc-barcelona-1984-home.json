@@ -1,0 +1,429 @@
+{
+  "id": "fc-barcelona-1984-home",
+  "team": "FC Barcelona",
+  "season": "1984-85",
+  "kind": "home",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#2145bd"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#b5202f",
+      "bars": [
+        [314.5, 117],
+        [548.5, 117]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#b5202f",
+      "path": "M190 316L201 330L210 350L215.500 376L218 404V800H150V316ZM830 316H784L775 332L769 354L766.500 380L766 404V600L764.500 742L764 800H830Z"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#1c1c4c",
+      "bars": [
+        [314.05, 0.9],
+        [431.05, 0.9],
+        [548.05, 0.9],
+        [665.05, 0.9]
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#1c1c4c",
+      "width": 0.8,
+      "path": "M190 316L201 330L210 350L215.500 376L218 404V800M784 316L775 332L769 354L766.500 380L766 404V600L764.500 742L764 800"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#b5202f",
+      "at": [-4],
+      "width": 18
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#b5202f",
+      "at": [12.9],
+      "width": 25.4
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "patterns/meyba-1991-notch-edges",
+      "color": "#0c1540",
+      "at": 13.5,
+      "width": 29,
+      "every": 29,
+      "starts": [2, 9]
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "patterns/meyba-1991-notches",
+      "color": "#2145bd",
+      "at": 13.5,
+      "width": 29,
+      "every": 29,
+      "starts": [2, 9]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#2145bd"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1c1c4c",
+      "at": [211],
+      "width": 93.4
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#b5202f",
+      "at": [211],
+      "width": 92
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#b5202f",
+      "at": [-4],
+      "width": 18
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#b5202f",
+      "at": [13.2],
+      "width": 26
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "patterns/meyba-1991-notch-edges",
+      "color": "#0c1540",
+      "at": 13.5,
+      "width": 29,
+      "every": 29,
+      "starts": [2, 3]
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "patterns/meyba-1991-notches",
+      "color": "#2145bd",
+      "at": 13.5,
+      "width": 29,
+      "every": 29,
+      "starts": [2, 3]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#1b2f6e",
+              "path": "M240 296V364H158Q186 338 199 312Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#1b2f6e",
+              "path": "M240 296V364H158Q186 338 199 312Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#1b2f6e",
+              "path": "M240 262V364H146Q172 318 206 286Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#1b2f6e",
+              "path": "M240 262V364H146Q172 318 206 286Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#2145bd",
+    "stand": {
+      "color": "#2145bd"
+    },
+    "buttoned": true
+  },
+  "inside": "#1d3fae",
+  "cuffs": "#2145bd",
+  "neck": {
+    "photo": [
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2349c4",
+            "path": "M393 239L397.500 263L461 219Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f41b0",
+            "path": "M625.500 237L623.500 262L560 224Z"
+          },
+          {
+            "type": "line",
+            "color": "#2145bd",
+            "width": 2.4,
+            "path": "M632.5 141L629.5 200L625.5 238L562 223M377.500 138L376.500 166L393 239L466 217"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2145bd",
+            "path": "M436 200H575V330H436Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1e40b2",
+            "path": "M431 220L455 206L505 267V308Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2247c0",
+            "path": "M560 206L505 267L487.200 286.800L505 308L585 220Z"
+          },
+          {
+            "type": "line",
+            "color": "#16307f",
+            "width": 1.1,
+            "path": "M431 220L505 308L585 220"
+          },
+          {
+            "type": "line",
+            "color": "#16307f",
+            "width": 1.2,
+            "path": "M505 267L487.200 286.800"
+          },
+          {
+            "type": "line",
+            "color": "#16307f",
+            "width": 0.8,
+            "path": "M455 206L505 267L560 206"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#4468d6",
+            "width": 0.8,
+            "path": "M399 236L401 254L458 215M618.500 234L617.500 251L566 221"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#3f86dc",
+            "width": 2,
+            "path": "M432 149Q500 152 572 149"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/meyba-1984-label",
+            "x": 503,
+            "y": 173,
+            "width": 40
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ab1f30",
+            "path": "M247 393L239.200 421L234.400 445L230.800 469L229.800 495L229.600 504H215V393Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ab1f30",
+            "path": "M756 393L761.700 419L762.900 445L763.600 469L763.800 495V504H790V393Z"
+          },
+          {
+            "type": "line",
+            "color": "#1c1c4c",
+            "width": 0.8,
+            "path": "M247 393L239.200 421L234.400 445L230.800 469L229.800 495L229.600 504M756 393L761.700 419L762.900 445L763.600 469L763.800 495V504"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2349c4",
+            "path": "M404 180L409.700 201L455 157Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f41b0",
+            "path": "M593.500 174L591.500 196L546 155Z"
+          },
+          {
+            "type": "line",
+            "color": "#2145bd",
+            "width": 2.4,
+            "path": "M607 82L610 108L594 175L545 156M383 84L382 112L404 180.500L452 159"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2145bd",
+            "path": "M436 140H566V260H436Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1e40b2",
+            "path": "M428 160L446 146L502 212V247Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2247c0",
+            "path": "M556 146L502 212L487.400 229.800L502 247L572 160Z"
+          },
+          {
+            "type": "line",
+            "color": "#16307f",
+            "width": 1.1,
+            "path": "M428 160L502 247L572 160"
+          },
+          {
+            "type": "line",
+            "color": "#16307f",
+            "width": 1.2,
+            "path": "M502 212L487.400 229.800"
+          },
+          {
+            "type": "line",
+            "color": "#16307f",
+            "width": 0.8,
+            "path": "M446 146L502 212L556 146"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#4468d6",
+            "width": 0.8,
+            "path": "M409.500 176L412.500 192L451 153M587.500 170L586 187L551 153"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#3f86dc",
+            "width": 2,
+            "path": "M426 97Q455 112 495 111.500Q540 111 562 96"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/meyba-1984-label",
+            "x": 499,
+            "y": 127,
+            "width": 38
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/meyba-1984",
+      "x": 372,
+      "y": 207,
+      "width": 40
+    },
+    {
+      "piece": "crests/barcelona-1991",
+      "x": 607,
+      "y": 228,
+      "width": 63
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s5048.html"],
+  "differences": [],
+  "notes": [
+    "The page has photos of many shirts of 1984 to 1989, all of the same design. The main one shows it whole and flat.",
+    "The blue and the red change a lot from photo to photo, by light and by age. They are drawn between them.",
+    "The place of the maker's patch and the crest changes by a few centimetres from shirt to shirt; they are where the main photo has them.",
+    "Photos 24 and 25 look like a later replica, with darker blue: they were not followed. Photo 14 is of a player.",
+    "The mesh under the arm is drawn as plain dark blue.",
+    "The label inside the neck is from photos 15, 16 and 18; in the main photo it is worn away."
+  ],
+  "status": "draft"
+}
