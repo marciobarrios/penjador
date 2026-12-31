@@ -1,0 +1,43 @@
+[
+  {
+    "reviewer": "first147-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "191f94ea6edc4d15",
+    "photo": "912905413fd7144c",
+    "shirt": "Chile 1998 home",
+    "found": [
+      "Cuffs (photo and 3d, both sleeves): on the real shirt the white slanted ticks are short and float between the two white lines without touching them, as on the collar; the generated cuffs have long bars running from line to line, which reads as a ladder.",
+      "Maker (photo and 3d): the Reebok logo on the shoulder is too small. Real wordmark is about 1.25-1.3 times the width of the round crest (main photo and photo 6); generated is about equal to the crest. Enlarge it by about a quarter.",
+      "Placket (photo and 3d): the real placket is a white strip of cloth down from the button to a stitched box of the same cloth; generated shows a pale hollow outline box with a loose line drawn over red and white, which looks like a wireframe rather than a sewn placket.",
+      "Hem label (photo and 3d): the real blue label has the word 'CHILE' below the three lines of text, at its lower right (photos 2 and 5); the generated label leaves that part empty."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second148-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ebcc1d383630b7c6",
+    "photo": "912905413fd7144c",
+    "shirt": "Chile 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second151-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ebcc1d383630b7c6",
+    "photo": "912905413fd7144c",
+    "shirt": "Chile 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
