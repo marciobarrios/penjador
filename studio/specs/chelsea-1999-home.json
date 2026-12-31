@@ -202,13 +202,13 @@
     {
       "type": "cuff-lines",
       "color": "#17339a",
-      "at": [27],
+      "at": [34.5],
       "width": 0.8
     },
     {
       "type": "cuff-lines",
       "color": "#17339a",
-      "at": [22.5],
+      "at": [30],
       "width": 0.8
     },
     {
@@ -219,13 +219,13 @@
           "type": "cuff-lines",
           "color": "#fbfbfd",
           "at": [0],
-          "width": 21
+          "width": 35
         },
         {
           "type": "cuff-lines",
           "color": "#27409f",
-          "at": [2.6],
-          "width": 3
+          "at": [7.4],
+          "width": 4
         }
       ]
     },
@@ -237,13 +237,13 @@
           "type": "cuff-lines",
           "color": "#fbfbfd",
           "at": [3],
-          "width": 27
+          "width": 31.6
         },
         {
           "type": "cuff-lines",
           "color": "#27409f",
-          "at": [8.2],
-          "width": 3
+          "at": [8.4],
+          "width": 4
         }
       ]
     }
