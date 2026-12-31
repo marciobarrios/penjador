@@ -1,0 +1,314 @@
+{
+  "id": "hajduk-split-1997-home",
+  "team": "Hajduk Split",
+  "season": "1997-98",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Diadora",
+    "sponsor": "Splitska banka",
+    "colors": ["white", "blue", "red"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#eceef0"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/diadora-1997-hajduk-body-photo",
+          "opacity": 0.75
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/diadora-1997-hajduk-body-3d",
+          "opacity": 0.75
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#eceef0"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/diadora-1997-hajduk-sleeves",
+      "opacity": 0.75
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/diadora-1997-hajduk-cuffs-photo",
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/diadora-1997-hajduk-cuffs-3d",
+          "opacity": 1
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#223d97",
+    "buttoned": true,
+    "placket": "#eceef0",
+    "stand": {
+      "color": "#223d97"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eceef0",
+            "path": "M400 218L489 212H610V344H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#223d97",
+            "path": "M474 211H491V248.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f4f6",
+            "path": "M489 212H521V284H489Z"
+          },
+          {
+            "type": "line",
+            "color": "#aeb3bb",
+            "width": 0.9,
+            "path": "M489 212V284H521V212"
+          },
+          {
+            "type": "line",
+            "color": "#c3c7cd",
+            "width": 0.6,
+            "path": "M489 278.0H521"
+          },
+          {
+            "type": "shape",
+            "color": "#1d5fae",
+            "path": "M499.7 227.8A4.3 4.3 0 1 0 508.3 227.8A4.3 4.3 0 1 0 499.7 227.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d5fae",
+            "path": "M499.7 259.5A4.3 4.3 0 1 0 508.3 259.5A4.3 4.3 0 1 0 499.7 259.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#7fa8da",
+            "width": 0.8,
+            "path": "M502.0 226.3L505.0 225.2M502.0 258.0L505.0 256.9"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#223d97",
+            "path": "M427 146L490 213L462 222L440 226L424 180Z"
+          },
+          {
+            "type": "shape",
+            "color": "#223d97",
+            "path": "M573 150L524 205L563 221L580 226Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "patterns/diadora-1997-hajduk-collar-photo",
+            "x": 500,
+            "y": 500.0,
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/diadora-1996-rapid-label",
+            "x": 497,
+            "y": 176,
+            "width": 30,
+            "rotate": -5
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eceef0",
+            "path": "M400 159L489 153H610V283H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#223d97",
+            "path": "M474 152H491V188.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f4f6",
+            "path": "M489 153H520V223H489Z"
+          },
+          {
+            "type": "line",
+            "color": "#aeb3bb",
+            "width": 0.9,
+            "path": "M489 153V223H520V153"
+          },
+          {
+            "type": "line",
+            "color": "#c3c7cd",
+            "width": 0.6,
+            "path": "M489 217.0H520"
+          },
+          {
+            "type": "shape",
+            "color": "#1d5fae",
+            "path": "M499.2 168.4A4.3 4.3 0 1 0 507.8 168.4A4.3 4.3 0 1 0 499.2 168.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d5fae",
+            "path": "M499.2 199.2A4.3 4.3 0 1 0 507.8 199.2A4.3 4.3 0 1 0 499.2 199.2Z"
+          },
+          {
+            "type": "line",
+            "color": "#7fa8da",
+            "width": 0.8,
+            "path": "M501.5 166.9L504.5 165.8M501.5 197.7L504.5 196.6"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#223d97",
+            "path": "M428 95L490 154L460 163L440 164Z"
+          },
+          {
+            "type": "shape",
+            "color": "#223d97",
+            "path": "M563 92L520 150L553 161L570 164Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "patterns/diadora-1997-hajduk-collar-3d",
+            "x": 500,
+            "y": 420.0,
+            "width": 1000,
+            "height": 840
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/diadora-1996-rapid-label",
+            "x": 496,
+            "y": 124,
+            "width": 30,
+            "rotate": -5
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e3e6ea",
+  "pieces": [
+    {
+      "piece": "makers/diadora-1997-hajduk",
+      "x": 397,
+      "y": 218,
+      "width": 101
+    },
+    {
+      "piece": "crests/hajduk-split-1997",
+      "x": 605,
+      "y": 228,
+      "width": 73
+    },
+    {
+      "piece": "sponsors/splitska-banka-1997-hajduk",
+      "x": 496,
+      "y": 340,
+      "width": 381
+    },
+    {
+      "piece": "makers/diadora-1996-rapid-side-tag",
+      "x": 769,
+      "y": 500,
+      "width": 9,
+      "height": 46
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/h/hajduk-split/old-hajduk-split-football-shirt-s50730.html",
+    "https://www.oldfootballshirts.com/en/teams/h/hajduk-split/old-hajduk-split-football-shirt-s94755.html",
+    "https://www.oldfootballshirts.com/en/teams/h/hajduk-split/old-hajduk-split-football-shirt-s9429.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The shirt drawn is the one of the first two photos, with the sponsor and without a tape on the shoulders. Others of the same season (photos 3, 5, 6 and 7) have a red and blue Diadora tape along the back edge of the shoulder.",
+    "The jacquard (triangles with bars and flames, in pairs of columns) was measured on the close photos and its size on the main one. Where each figure falls is approximate, and on the sleeves only its direction can be seen.",
+    "The template opens the collar more than the real one, so the placket starts lower. The side tag has the size and place of the main photo.",
+    "The small print of the neck label cannot be read in any photo."
+  ]
+}
