@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first157-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2f03c8f6e2d94b9f",
+    "photo": "094709e048864ddb",
+    "shirt": "Republic of Ireland 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second160-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2f03c8f6e2d94b9f",
+    "photo": "094709e048864ddb",
+    "shirt": "Republic of Ireland 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
