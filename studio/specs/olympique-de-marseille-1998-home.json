@@ -1,0 +1,596 @@
+{
+  "id": "olympique-de-marseille-1998-home",
+  "team": "Olympique de Marseille",
+  "season": "1998-99",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1998-ribs",
+      "opacity": 0.42
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#10153a",
+      "at": [8, 37, 66],
+      "width": 17
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#55aadd",
+      "at": [8, 37, 66],
+      "width": 13.6
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#55aadd",
+          "width": 4.4,
+          "path": "M425 121.500C352 127.500 303 172 277 237C263 277 242 308.500 207 334.500"
+        },
+        {
+          "type": "line",
+          "color": "#10153a",
+          "width": 3,
+          "path": "M424 118C350 124 300 170 274 236C260 276 240 306 205 332"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#55aadd",
+          "width": 4.4,
+          "path": "M425 121.500C352 127.500 303 172 277 237C263 277 242 308.500 207 334.500"
+        },
+        {
+          "type": "line",
+          "color": "#10153a",
+          "width": 3,
+          "path": "M424 118C350 124 300 170 274 236C260 276 240 306 205 332"
+        }
+      ],
+      "mirrored": true
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1998-ribs",
+      "opacity": 0.42
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfd1d9",
+      "at": [22],
+      "width": 1.2
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#10153a",
+      "at": [8, 37, 66],
+      "width": 17
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#55aadd",
+      "at": [8, 37, 66],
+      "width": 13.6
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#55aadd",
+          "path": "M28 111L36 106L46 104.5L82 104.6L60 111L30 117Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#55aadd",
+          "path": "M28 111L36 106L46 104.5L82 104.6L60 111L30 117Z"
+        }
+      ],
+      "mirrored": true
+    }
+  ],
+  "collar": {
+    "color": "#55aadd",
+    "buttoned": true,
+    "placket": "#fbfbfb",
+    "stand": {
+      "color": "#55aadd"
+    },
+    "trims": [
+      {
+        "from": 0.79,
+        "to": 0.83,
+        "color": "#10153a"
+      },
+      {
+        "from": 0.88,
+        "to": 0.92,
+        "color": "#10153a"
+      },
+      {
+        "from": 0.965,
+        "to": 1.01,
+        "color": "#10153a"
+      }
+    ]
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f8fa",
+            "path": "M501 151L531 151L531 204L501 204Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-bars",
+            "x": 516,
+            "y": 166,
+            "width": 22,
+            "color": "#2f78b4"
+          },
+          {
+            "piece": "makers/adidas-1998-flags-label",
+            "x": 516,
+            "y": 192,
+            "width": 24
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M440 219L464 219L490 226L512 229L536 226L562 222L590 222L560 330L450 330Z"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M455.0 231.0L560.0 231.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M455.0 237.0L560.0 237.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M455.0 243.0L560.0 243.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M455.0 249.0L560.0 249.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M455.0 255.0L560.0 255.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M455.0 261.0L560.0 261.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M455.0 267.0L560.0 267.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M455.0 273.0L560.0 273.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M455.0 279.0L560.0 279.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M455.0 285.0L560.0 285.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M455.0 291.0L560.0 291.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M455.0 297.0L560.0 297.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M455.0 303.0L560.0 303.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M455.0 309.0L560.0 309.0"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c6c8d0",
+            "width": 0.4,
+            "path": "M464.0 219.0L464.5 219.0"
+          },
+          {
+            "type": "line",
+            "color": "#c6c8d0",
+            "width": 1.2,
+            "path": "M464.0 219.0L512.0 229.0"
+          },
+          {
+            "type": "line",
+            "color": "#c6c8d0",
+            "width": 1.2,
+            "path": "M512.0 229.0L562.0 222.0"
+          },
+          {
+            "type": "shape",
+            "color": "#b9bcc6",
+            "path": "M511.5 228L514.6 228L511.6 300L510.4 300Z"
+          },
+          {
+            "type": "line",
+            "color": "#d5d7dd",
+            "width": 1,
+            "path": "M531.0 227.0L531.0 300.0"
+          },
+          {
+            "type": "shape",
+            "color": "#c2c5ce",
+            "path": "M513.5 239.8A7.5 7.5 0 1 0 528.5 239.8A7.5 7.5 0 1 0 513.5 239.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fdfdfd",
+            "path": "M514.0 239.0A7 7 0 1 0 528.0 239.0A7 7 0 1 0 514.0 239.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#8d919d",
+            "width": 1.5,
+            "path": "M518.5 237.2H519.9"
+          },
+          {
+            "type": "line",
+            "color": "#8d919d",
+            "width": 1.5,
+            "path": "M518.5 240.8H519.9"
+          },
+          {
+            "type": "line",
+            "color": "#8d919d",
+            "width": 1.5,
+            "path": "M522.1 237.2H523.5"
+          },
+          {
+            "type": "line",
+            "color": "#8d919d",
+            "width": 1.5,
+            "path": "M522.1 240.8H523.5"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1998-marseille-tape",
+            "x": 502,
+            "y": 140,
+            "width": 146
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f8fa",
+            "path": "M491 114L521 114L521 167L491 167Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-bars",
+            "x": 506,
+            "y": 129,
+            "width": 22,
+            "color": "#2f78b4"
+          },
+          {
+            "piece": "makers/adidas-1998-flags-label",
+            "x": 506,
+            "y": 151,
+            "width": 18
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M434.1 160.7L455.7 160.7L479.1 167.2L498.9 170L520.5 167.2L543.9 163.5L569.1 163.5L542.1 263.9L443.1 263.9Z"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M447.6 171.8L542.1 171.8"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M447.6 177.4L542.1 177.4"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M447.6 183.0L542.1 183.0"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M447.6 188.6L542.1 188.6"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M447.6 194.2L542.1 194.2"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M447.6 199.7L542.1 199.7"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M447.6 205.3L542.1 205.3"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M447.6 210.9L542.1 210.9"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M447.6 216.5L542.1 216.5"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M447.6 222.1L542.1 222.1"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M447.6 227.6L542.1 227.6"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M447.6 233.2L542.1 233.2"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M447.6 238.8L542.1 238.8"
+          },
+          {
+            "type": "line",
+            "color": "#e9eaed",
+            "width": 1.1,
+            "path": "M447.6 244.4L542.1 244.4"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c6c8d0",
+            "width": 0.4,
+            "path": "M455.7 160.7L456.2 160.7"
+          },
+          {
+            "type": "line",
+            "color": "#c6c8d0",
+            "width": 1.2,
+            "path": "M455.7 160.7L498.9 170.0"
+          },
+          {
+            "type": "line",
+            "color": "#c6c8d0",
+            "width": 1.2,
+            "path": "M498.9 170.0L543.9 163.5"
+          },
+          {
+            "type": "shape",
+            "color": "#b9bcc6",
+            "path": "M498.4 169.32L501.5 169.32L498.6 236L497.4 236Z"
+          },
+          {
+            "type": "line",
+            "color": "#d5d7dd",
+            "width": 1,
+            "path": "M516.0 168.1L516.0 236.0"
+          },
+          {
+            "type": "shape",
+            "color": "#c2c5ce",
+            "path": "M499.5 180.1A7.5 7.5 0 1 0 514.5 180.1A7.5 7.5 0 1 0 499.5 180.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fdfdfd",
+            "path": "M500.0 179.3A7 7 0 1 0 514.0 179.3A7 7 0 1 0 500.0 179.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#8d919d",
+            "width": 1.5,
+            "path": "M504.5 177.5H505.9"
+          },
+          {
+            "type": "line",
+            "color": "#8d919d",
+            "width": 1.5,
+            "path": "M504.5 181.1H505.9"
+          },
+          {
+            "type": "line",
+            "color": "#8d919d",
+            "width": 1.5,
+            "path": "M508.1 177.5H509.5"
+          },
+          {
+            "type": "line",
+            "color": "#8d919d",
+            "width": 1.5,
+            "path": "M508.1 181.1H509.5"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#55aadd",
+            "width": 12,
+            "path": "M425 100Q455 112 502 112.500Q545 111 568 97"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1998-marseille-tape",
+            "x": 498,
+            "y": 110,
+            "width": 112
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#eff0f1",
+  "pieces": [
+    {
+      "piece": "makers/adidas-bars",
+      "x": 365,
+      "y": 287,
+      "width": 61,
+      "color": "#10153a"
+    },
+    {
+      "piece": "crests/olympique-de-marseille-1998",
+      "x": 622,
+      "y": 278,
+      "width": 78
+    },
+    {
+      "piece": "sponsors/ericsson-1998",
+      "x": 492,
+      "y": 395,
+      "width": 408,
+      "color": "#10153a"
+    },
+    {
+      "piece": "crests/olympique-de-marseille-1998-label",
+      "x": 292,
+      "y": 676,
+      "width": 50
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/o/olympique-marseille/old-olympique-marseille-football-shirt-s13846.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The shirt of the centenary: its crest has 100 and 1899-1999.",
+    "Some photos show the league badge and a number patch on the sleeves. The main photo has none, so they are left out.",
+    "The panels under the arms are of a smoother cloth, a difference that the template does not show.",
+    "The lines of text of the label over the hem are too small to read, so they are drawn as lines.",
+    "The words of the neck tape repeat behind the collar. Only one whole name is drawn, as wide as the visible part of the neck.",
+    "The cloth is shiny satin. The templates have the light of a matt one, so its shine is not drawn."
+  ]
+}

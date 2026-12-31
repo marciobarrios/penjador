@@ -1,0 +1,276 @@
+{
+  "id": "olympique-de-marseille-1992-home",
+  "team": "Olympique de Marseille",
+  "season": "1992-93",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "shape",
+      "color": "#1b87ca",
+      "path": "M304 43L372 31L441 179L393 207Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1b87ca",
+      "path": "M217 56L286 45L378 234L322 255Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1b87ca",
+      "path": "M126 60L194 50L305 288L247 313Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "shape",
+      "color": "#1b87ca",
+      "path": "M304 43L372 31L441 179L393 207Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1b87ca",
+      "path": "M217 56L286 45L378 234L322 255Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1b87ca",
+      "path": "M126 60L194 50L305 288L247 313Z"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d5d7dc",
+      "at": [13],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f8f8f9",
+    "stand": {
+      "color": "#f1f2f4"
+    },
+    "trims": [
+      {
+        "from": 0.62,
+        "to": 0.68,
+        "color": "#2c4a9e"
+      },
+      {
+        "from": 0.75,
+        "to": 0.81,
+        "color": "#d8434a"
+      }
+    ]
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1992-marseille-label",
+            "x": 507,
+            "y": 150,
+            "width": 26
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M455 224L545 224L523 257L476 257Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3c6cd",
+            "width": 1.1,
+            "path": "M476 257H523L545 224H455L476 257"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-equipment-1991",
+            "x": 499.5,
+            "y": 241,
+            "width": 37,
+            "color": "#16171b"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M511.5 231L519 231L519 240L511.5 240Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f8f9",
+            "path": "M418 96L434 96L434 115L419 115Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f8f9",
+            "path": "M582.5 96L566 96L566 115L581.5 115Z"
+          },
+          {
+            "type": "line",
+            "color": "#2c4a9e",
+            "width": 2,
+            "path": "M416.500 116Q416 100 419 81"
+          },
+          {
+            "type": "line",
+            "color": "#d8434a",
+            "width": 2,
+            "path": "M421.500 116Q421 100 424 83"
+          },
+          {
+            "type": "line",
+            "color": "#2c4a9e",
+            "width": 2,
+            "path": "M585 116Q585 100 582 81"
+          },
+          {
+            "type": "line",
+            "color": "#d8434a",
+            "width": 2,
+            "path": "M580 116Q580 100 577 83"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1992-marseille-label",
+            "x": 506,
+            "y": 141,
+            "width": 25
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M455 196L545 196L522 229L477 229Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3c6cd",
+            "width": 1.1,
+            "path": "M477 229H522L545 196H455L477 229"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-equipment-1991",
+            "x": 499.5,
+            "y": 213,
+            "width": 36,
+            "color": "#16171b"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M511 203.5L518.5 203.5L518.5 212.5L511 212.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f8f9",
+            "path": "M437 88L447 88L452 112L446 112Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f8f9",
+            "path": "M560 88L550 88L545 112L551 112Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c9ccd3",
+            "width": 1.2,
+            "path": "M411 88Q428 140 455 196"
+          },
+          {
+            "type": "line",
+            "color": "#c9ccd3",
+            "width": 1.2,
+            "path": "M587 88Q571 140 545 196"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#ecedf0",
+  "pieces": [
+    {
+      "piece": "sponsors/panasonic-1990",
+      "x": 494,
+      "y": 305,
+      "width": 279,
+      "height": 58,
+      "color": "#2f95cd"
+    },
+    {
+      "piece": "crests/olympique-de-marseille-1992",
+      "x": 618,
+      "y": 200,
+      "width": 63,
+      "height": 55
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/o/olympique-marseille/old-olympique-marseille-football-shirt-s50871.html",
+    "https://www.oldfootballshirts.com/en/teams/o/olympique-marseille/old-olympique-marseille-football-shirt-s25604.html",
+    "https://www.oldfootballshirts.com/en/teams/o/olympique-marseille/old-olympique-marseille-football-shirt-s62523.html",
+    "https://www.oldfootballshirts.com/en/teams/o/olympique-marseille/old-olympique-marseille-football-shirt-s62997.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Main photo: the short-sleeved shirt with Panasonic. Other photos show the same shirt with long sleeves, with RMC and with the Eurest of the cup. It is drawn with short sleeves and Panasonic.",
+    "The three bars are only on the shoulder at the left of the picture, as in every photo. The neck of the template is wider than the real one, so they start a little further out.",
+    "The V of the template goes below the panel with the Adidas Equipment logo, so the shading of its point is faintly seen on it.",
+    "The collar of the 3D template is a narrow rib. The outer edge of the real, wider collar is drawn as a thin seam.",
+    "The small text of the neck label is worn off in the photos, so it is drawn as lines.",
+    "The cloth is shiny satin. The templates have the light of a matt one, so its shine is not drawn."
+  ]
+}
