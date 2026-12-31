@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first201-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6d6c2bcb5cbf0b80",
+    "photo": "6701fa2e33dfb4ed",
+    "shirt": "Venezia FC 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second205-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6d6c2bcb5cbf0b80",
+    "photo": "6701fa2e33dfb4ed",
+    "shirt": "Venezia FC 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
