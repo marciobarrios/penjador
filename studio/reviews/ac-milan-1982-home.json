@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "p1-first",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c2f293cc6db8b53d",
+    "photo": "b92bd783381a210c",
+    "shirt": "AC Milan 1982-83 home",
+    "found": [
+      "Sleeve ends: the real shirt (long sleeves) ends in solid black ribbed cuffs; the generated short sleeves end in bare stripes with no black cuff (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix1-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "64577f3a025b5c16",
+    "photo": "b92bd783381a210c",
+    "shirt": "AC Milan 1982-83 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second8-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "64577f3a025b5c16",
+    "photo": "b92bd783381a210c",
+    "shirt": "AC Milan 1982-83 home",
+    "found": [
+      "Sleeve stripe direction: real upper sleeve has red/black bars crossing the arm at about 45 degrees (in our spread pose they would lie near horizontal); photo and 3d draw the stripes parallel to the arm (lengthwise)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix21-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "64577f3a025b5c16",
+    "photo": "b92bd783381a210c",
+    "shirt": "AC Milan 1982-83 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third29-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "64577f3a025b5c16",
+    "photo": "b92bd783381a210c",
+    "shirt": "AC Milan 1982-83 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
