@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g34-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c7692440a95bf395",
+    "photo": "ed8be5e5d04354ac",
+    "shirt": "Boca Juniors 2000 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix114-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c7692440a95bf395",
+    "photo": "ed8be5e5d04354ac",
+    "shirt": "Boca Juniors 2000 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
