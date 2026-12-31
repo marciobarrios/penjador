@@ -61,11 +61,16 @@
     "trims": [
       {
         "from": 0,
-        "to": 0.5,
+        "to": 0.3,
+        "color": "#17171c"
+      },
+      {
+        "from": 0.3,
+        "to": 0.65,
         "color": "#cf1b2a"
       },
       {
-        "from": 0.5,
+        "from": 0.65,
         "to": 1,
         "color": "#f6a81c"
       }
@@ -113,27 +118,39 @@
         "layers": [
           {
             "type": "line",
-            "color": "#cf1b2a",
-            "width": 13,
-            "path": "M407 74C402 95 402 122 409 149"
+            "color": "#17171c",
+            "width": 14,
+            "path": "M402 74C397 95 397 122 404 149"
+          },
+          {
+            "type": "line",
+            "color": "#17171c",
+            "width": 14,
+            "path": "M598 74C603 95 603 122 596 149"
           },
           {
             "type": "line",
             "color": "#cf1b2a",
-            "width": 13,
-            "path": "M593 74C598 95 598 122 591 149"
+            "width": 11,
+            "path": "M413 74C408 95 409 122 417 149"
+          },
+          {
+            "type": "line",
+            "color": "#cf1b2a",
+            "width": 11,
+            "path": "M587 74C592 95 591 122 583 149"
           },
           {
             "type": "line",
             "color": "#f6a81c",
-            "width": 14,
-            "path": "M421 74C418 100 423 130 436 156"
+            "width": 11,
+            "path": "M423 74C420 100 425 130 438 156"
           },
           {
             "type": "line",
             "color": "#f6a81c",
-            "width": 14,
-            "path": "M579 74C582 100 577 130 564 156"
+            "width": 11,
+            "path": "M577 74C580 100 575 130 562 156"
           }
         ],
         "pieces": [
@@ -215,14 +232,14 @@
         "pieces": [
           {
             "piece": "crests/germany-1994-monogram",
-            "x": 446,
+            "x": 459,
             "y": 147,
             "width": 9,
             "color": "#f4f1ee"
           },
           {
             "piece": "crests/germany-1994-monogram",
-            "x": 554,
+            "x": 541,
             "y": 147,
             "width": 9,
             "color": "#f4f1ee"
