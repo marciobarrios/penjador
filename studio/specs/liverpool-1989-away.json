@@ -31,28 +31,101 @@
       ]
     },
     {
-      "type": "shoulder-lines",
-      "color": "#c0142b",
-      "at": [0],
-      "width": 94
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#f1ece6",
+          "at": [40.1],
+          "width": 70.2
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#c0142b",
+          "at": [40.1],
+          "width": 66.7
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f1ece6",
+          "at": [26.6, 53.6],
+          "width": 14.3
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#8b8f91",
+          "at": [26.6, 53.6],
+          "width": 10.8
+        }
+      ]
     },
     {
-      "type": "shoulder-lines",
-      "color": "#f1ece6",
-      "at": [-17, 22],
-      "width": 20
-    },
-    {
-      "type": "shoulder-lines",
-      "color": "#8b8f91",
-      "at": [-17, 22],
-      "width": 14.5
-    },
-    {
-      "type": "shoulder-lines",
-      "color": "#f1ece6",
-      "at": [47.5],
-      "width": 2.6
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#f1ece6",
+              "width": 70.2,
+              "path": "M441.8 68.7L221.4 126.2L40.3 170.0L-410.3 248.0"
+            },
+            {
+              "type": "line",
+              "color": "#c0142b",
+              "width": 66.7,
+              "path": "M441.8 68.7L221.4 126.2L40.3 170.0L-410.3 248.0"
+            },
+            {
+              "type": "line",
+              "color": "#f1ece6",
+              "width": 14.3,
+              "path": "M438.4 55.6L218.7 112.9L37.8 156.7L-412.6 234.7M445.1 81.8L224.1 139.4L42.7 183.2L-408.0 261.2"
+            },
+            {
+              "type": "line",
+              "color": "#8b8f91",
+              "width": 10.8,
+              "path": "M438.4 55.6L218.7 112.9L37.8 156.7L-412.6 234.7M445.1 81.8L224.1 139.4L42.7 183.2L-408.0 261.2"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "line",
+              "color": "#f1ece6",
+              "width": 70.2,
+              "path": "M441.8 68.7L221.4 126.2L40.3 170.0L-410.3 248.0"
+            },
+            {
+              "type": "line",
+              "color": "#c0142b",
+              "width": 66.7,
+              "path": "M441.8 68.7L221.4 126.2L40.3 170.0L-410.3 248.0"
+            },
+            {
+              "type": "line",
+              "color": "#f1ece6",
+              "width": 14.3,
+              "path": "M438.4 55.6L218.7 112.9L37.8 156.7L-412.6 234.7M445.1 81.8L224.1 139.4L42.7 183.2L-408.0 261.2"
+            },
+            {
+              "type": "line",
+              "color": "#8b8f91",
+              "width": 10.8,
+              "path": "M438.4 55.6L218.7 112.9L37.8 156.7L-412.6 234.7M445.1 81.8L224.1 139.4L42.7 183.2L-408.0 261.2"
+            }
+          ]
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -97,28 +170,101 @@
       ]
     },
     {
-      "type": "shoulder-lines",
-      "color": "#c0142b",
-      "at": [0],
-      "width": 94
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#f1ece6",
+          "at": [40.1],
+          "width": 70.2
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#c0142b",
+          "at": [40.1],
+          "width": 66.7
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f1ece6",
+          "at": [26.6, 53.6],
+          "width": 14.3
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#8b8f91",
+          "at": [26.6, 53.6],
+          "width": 10.8
+        }
+      ]
     },
     {
-      "type": "shoulder-lines",
-      "color": "#f1ece6",
-      "at": [-17, 22],
-      "width": 20
-    },
-    {
-      "type": "shoulder-lines",
-      "color": "#8b8f91",
-      "at": [-17, 22],
-      "width": 14.5
-    },
-    {
-      "type": "shoulder-lines",
-      "color": "#f1ece6",
-      "at": [47.5],
-      "width": 2.6
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#f1ece6",
+              "width": 70.2,
+              "path": "M441.8 68.7L221.4 126.2L40.3 170.0L-410.3 248.0"
+            },
+            {
+              "type": "line",
+              "color": "#c0142b",
+              "width": 66.7,
+              "path": "M441.8 68.7L221.4 126.2L40.3 170.0L-410.3 248.0"
+            },
+            {
+              "type": "line",
+              "color": "#f1ece6",
+              "width": 14.3,
+              "path": "M438.4 55.6L218.7 112.9L37.8 156.7L-412.6 234.7M445.1 81.8L224.1 139.4L42.7 183.2L-408.0 261.2"
+            },
+            {
+              "type": "line",
+              "color": "#8b8f91",
+              "width": 10.8,
+              "path": "M438.4 55.6L218.7 112.9L37.8 156.7L-412.6 234.7M445.1 81.8L224.1 139.4L42.7 183.2L-408.0 261.2"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "line",
+              "color": "#f1ece6",
+              "width": 70.2,
+              "path": "M441.8 68.7L221.4 126.2L40.3 170.0L-410.3 248.0"
+            },
+            {
+              "type": "line",
+              "color": "#c0142b",
+              "width": 66.7,
+              "path": "M441.8 68.7L221.4 126.2L40.3 170.0L-410.3 248.0"
+            },
+            {
+              "type": "line",
+              "color": "#f1ece6",
+              "width": 14.3,
+              "path": "M438.4 55.6L218.7 112.9L37.8 156.7L-412.6 234.7M445.1 81.8L224.1 139.4L42.7 183.2L-408.0 261.2"
+            },
+            {
+              "type": "line",
+              "color": "#8b8f91",
+              "width": 10.8,
+              "path": "M438.4 55.6L218.7 112.9L37.8 156.7L-412.6 234.7M445.1 81.8L224.1 139.4L42.7 183.2L-408.0 261.2"
+            }
+          ]
+        }
+      ]
     }
   ],
   "collar": {

@@ -118,28 +118,40 @@
       ]
     },
     {
-      "type": "shoulder-lines",
-      "color": "#e8b84a",
-      "at": [26],
-      "width": 14.6
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#e8b84a",
+          "at": [11.5, 28, 44.5],
+          "width": 10.2
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#171a26",
+          "at": [11.5, 28, 44.5],
+          "width": 8.4
+        }
+      ]
     },
     {
-      "type": "shoulder-lines",
-      "color": "#171a26",
-      "at": [26],
-      "width": 11.6
-    },
-    {
-      "type": "shoulder-lines",
-      "color": "#e8b84a",
-      "at": [-3.5],
-      "width": 25
-    },
-    {
-      "type": "shoulder-lines",
-      "color": "#171a26",
-      "at": [-5],
-      "width": 25
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#e8b84a",
+          "at": [18.5, 35, 51.5],
+          "width": 10.2
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#171a26",
+          "at": [18.5, 35, 51.5],
+          "width": 8.4
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -192,28 +204,40 @@
       ]
     },
     {
-      "type": "shoulder-lines",
-      "color": "#e8b84a",
-      "at": [26],
-      "width": 14.6
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#e8b84a",
+          "at": [11.5, 28, 44.5],
+          "width": 10.2
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#171a26",
+          "at": [11.5, 28, 44.5],
+          "width": 8.4
+        }
+      ]
     },
     {
-      "type": "shoulder-lines",
-      "color": "#171a26",
-      "at": [26],
-      "width": 11.6
-    },
-    {
-      "type": "shoulder-lines",
-      "color": "#e8b84a",
-      "at": [-3.5],
-      "width": 25
-    },
-    {
-      "type": "shoulder-lines",
-      "color": "#171a26",
-      "at": [-5],
-      "width": 25
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#e8b84a",
+          "at": [18.5, 35, 51.5],
+          "width": 10.2
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#171a26",
+          "at": [18.5, 35, 51.5],
+          "width": 8.4
+        }
+      ]
     }
   ],
   "collar": {
@@ -392,7 +416,6 @@
   "differences": [],
   "notes": [
     "Worn in 1998-99 and 1999-2000: the page dates it 1998 - 2000, and the crest, the sponsor and the cut are the same in all its photos.",
-    "The third black stripe of each shoulder falls behind the shoulder: from the front only two are seen when the shirt lies flat.",
     "The back of the real shirt is longer than the front and shows its pink inside under the hem. The template has a straight hem, so it cannot be shown.",
     "The badges of the league that some photos have on the sleeve are left out, and so are the signatures of the shirt signed by the team.",
     "The cloth is satin. The templates have the light of a matt one, so its shine is not drawn."

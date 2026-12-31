@@ -58,10 +58,28 @@
       ]
     },
     {
-      "type": "shoulder-lines",
-      "color": "#25409a",
-      "at": [10, 31],
-      "width": 11
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#25409a",
+          "at": [11.5, 29, 46.5],
+          "width": 9.1
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#25409a",
+          "at": [18.5, 36, 53.5],
+          "width": 9.1
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -70,10 +88,28 @@
       "color": "#faf9f5"
     },
     {
-      "type": "shoulder-lines",
-      "color": "#25409a",
-      "at": [10, 31],
-      "width": 11
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#25409a",
+          "at": [11.5, 29, 46.5],
+          "width": 9.1
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#25409a",
+          "at": [18.5, 36, 53.5],
+          "width": 9.1
+        }
+      ]
     },
     {
       "type": "cuff-lines",
@@ -287,7 +323,6 @@
   "notes": [
     "The page has two versions of 1986-87: most have white sleeves, and photos 6 to 9 have blue stripes along the sleeves. The one drawn has white sleeves, as the main photo.",
     "The blue looks lilac, bright or navy from one photo to another. It follows the main photo.",
-    "The label inside the neck has faded in every photo, so only its shape and a pale trefoil are drawn.",
-    "The third stripe of the shoulders is behind the fold, as in the photos."
+    "The label inside the neck has faded in every photo, so only its shape and a pale trefoil are drawn."
   ]
 }
