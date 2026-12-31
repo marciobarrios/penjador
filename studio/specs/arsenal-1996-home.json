@@ -1,0 +1,412 @@
+{
+  "id": "arsenal-1996-home",
+  "team": "Arsenal",
+  "season": "1996-98",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c4152a"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1996-arsenal-gunners-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1996-arsenal-gunners"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f3e9e9",
+      "at": [43],
+      "width": 2
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f9f9f9"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-1996-arsenal-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#be1230",
+      "at": [29.2],
+      "width": 11.8
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f9f9f9",
+      "at": [17.4],
+      "width": 11.8
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#be1230",
+      "at": [2],
+      "width": 19.4
+    }
+  ],
+  "collar": {
+    "color": "#f9f9f9",
+    "trims": [
+      {
+        "from": 0.63,
+        "to": 0.81,
+        "color": "#be1230"
+      }
+    ],
+    "stand": {
+      "color": "#f9f9f9"
+    },
+    "placket": "#c4152a",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b5142a",
+            "path": "M451.5 205.0L486.0 298.0L524.0 298.0L558.5 205.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ba1227",
+            "path": "M453.0 226.0L499.0 254.0L511.0 276.0L507.0 300.0L486.0 300.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c3152a",
+            "path": "M561.0 224.0L499.0 254.0L477.0 270.0L486.0 300.0L524.0 300.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#8b0d1e",
+            "width": 1.1,
+            "path": "M453.0 226.0L499.0 254.0"
+          },
+          {
+            "type": "line",
+            "color": "#8b0d1e",
+            "width": 1.2,
+            "path": "M561.0 224.0L499.0 254.0L476.0 269.0"
+          },
+          {
+            "type": "shape",
+            "color": "#b81228",
+            "path": "M437.2 205.0L477.0 298.0L486.0 298.0L451.5 205.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f3ef",
+            "path": "M427.0 205.0L469.0 298.0L477.0 298.0L437.2 205.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#4a1026",
+            "width": 0.6,
+            "path": "M427.0 205.0L469.0 298.0"
+          },
+          {
+            "type": "line",
+            "color": "#4a1026",
+            "width": 0.5,
+            "path": "M437.2 205.0L477.0 298.0"
+          },
+          {
+            "type": "line",
+            "color": "#8b0d1e",
+            "width": 0.9,
+            "path": "M451.5 205.0L486.0 298.0"
+          },
+          {
+            "type": "line",
+            "color": "#8f1022",
+            "width": 0.8,
+            "path": "M423.0 205.0L466.4 301.0"
+          },
+          {
+            "type": "shape",
+            "color": "#b81228",
+            "path": "M572.8 205.0L533.0 298.0L524.0 298.0L558.5 205.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f3ef",
+            "path": "M583.0 205.0L541.0 298.0L533.0 298.0L572.8 205.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#4a1026",
+            "width": 0.6,
+            "path": "M583.0 205.0L541.0 298.0"
+          },
+          {
+            "type": "line",
+            "color": "#4a1026",
+            "width": 0.5,
+            "path": "M572.8 205.0L533.0 298.0"
+          },
+          {
+            "type": "line",
+            "color": "#8b0d1e",
+            "width": 0.9,
+            "path": "M558.5 205.0L524.0 298.0"
+          },
+          {
+            "type": "line",
+            "color": "#8f1022",
+            "width": 0.8,
+            "path": "M587.0 205.0L543.6 301.0"
+          },
+          {
+            "type": "line",
+            "color": "#8b0d1e",
+            "width": 1.1,
+            "path": "M468.0 298.0L542.0 298.0"
+          },
+          {
+            "type": "line",
+            "color": "#8f1022",
+            "width": 0.8,
+            "path": "M464.0 302.0L546.0 302.0"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/arsenal-1996-neck-tape",
+            "x": 501,
+            "y": 152,
+            "width": 150,
+            "height": 14
+          },
+          {
+            "piece": "makers/nike-1996-premier-label",
+            "x": 501,
+            "y": 184.0,
+            "width": 42
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b5142a",
+            "path": "M444.4 140.0L480.4 234.0L516.5 234.0L552.6 140.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ba1227",
+            "path": "M449.1 167.8L492.8 193.5L504.2 213.8L500.4 235.8L480.4 235.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c3152a",
+            "path": "M551.7 166.0L492.8 193.5L471.9 208.3L480.4 235.8L516.5 235.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#8b0d1e",
+            "width": 1.1,
+            "path": "M449.1 167.8L492.8 193.5"
+          },
+          {
+            "type": "line",
+            "color": "#8b0d1e",
+            "width": 1.2,
+            "path": "M551.7 166.0L492.8 193.5L470.9 207.3"
+          },
+          {
+            "type": "shape",
+            "color": "#b81228",
+            "path": "M430.4 140.0L471.9 234.0L480.4 234.0L444.4 140.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f3ef",
+            "path": "M420.4 140.0L464.3 234.0L471.9 234.0L430.4 140.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#4a1026",
+            "width": 0.6,
+            "path": "M420.4 140.0L464.3 234.0"
+          },
+          {
+            "type": "line",
+            "color": "#4a1026",
+            "width": 0.5,
+            "path": "M430.4 140.0L471.9 234.0"
+          },
+          {
+            "type": "line",
+            "color": "#8b0d1e",
+            "width": 0.9,
+            "path": "M444.4 140.0L480.4 234.0"
+          },
+          {
+            "type": "line",
+            "color": "#8f1022",
+            "width": 0.8,
+            "path": "M416.6 140.0L461.9 237.0"
+          },
+          {
+            "type": "shape",
+            "color": "#b81228",
+            "path": "M566.6 140.0L525.1 234.0L516.5 234.0L552.6 140.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f3ef",
+            "path": "M576.6 140.0L532.7 234.0L525.1 234.0L566.6 140.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#4a1026",
+            "width": 0.6,
+            "path": "M576.6 140.0L532.7 234.0"
+          },
+          {
+            "type": "line",
+            "color": "#4a1026",
+            "width": 0.5,
+            "path": "M566.6 140.0L525.1 234.0"
+          },
+          {
+            "type": "line",
+            "color": "#8b0d1e",
+            "width": 0.9,
+            "path": "M552.6 140.0L516.5 234.0"
+          },
+          {
+            "type": "line",
+            "color": "#8f1022",
+            "width": 0.8,
+            "path": "M580.4 140.0L535.1 237.0"
+          },
+          {
+            "type": "line",
+            "color": "#8b0d1e",
+            "width": 1.1,
+            "path": "M463.4 234.0L533.6 234.0"
+          },
+          {
+            "type": "line",
+            "color": "#8f1022",
+            "width": 0.8,
+            "path": "M459.6 238.0L537.5 238.0"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/arsenal-1996-neck-tape",
+            "x": 498,
+            "y": 116.5,
+            "width": 142,
+            "height": 12
+          },
+          {
+            "piece": "makers/nike-1996-premier-label",
+            "x": 498,
+            "y": 144.5,
+            "width": 37
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f9f9f9",
+            "path": "M421.0 74.0L429.0 74.0L429.0 84.0L421.0 84.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f9f9f9",
+            "path": "M562.0 70.0L570.0 70.0L570.0 80.0L562.0 80.0Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#b5142a",
+  "pieces": [
+    {
+      "piece": "makers/nike",
+      "x": 397,
+      "y": 266,
+      "width": 58,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "crests/arsenal-1998",
+      "x": 574,
+      "y": 271,
+      "width": 67
+    },
+    {
+      "piece": "sponsors/jvc",
+      "x": 481,
+      "y": 372,
+      "width": 187,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "makers/nike-1994-arsenal-hem-label",
+      "x": 293,
+      "y": 682,
+      "width": 71
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/arsenal-1996-sleeve-tab",
+      "x": 58,
+      "y": 139,
+      "width": 36,
+      "height": 24,
+      "rotate": 79.7
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/a/arsenal/old-arsenal-football-shirt-s7088.html"],
+  "differences": [],
+  "notes": [
+    "The longer back hem with side slits cannot be made by the template.",
+    "The parts of the woven Gunners print under the sponsor and the crest are not visible in any photo.",
+    "The sleeve zigzag is very faint in the photos; its direction was read with raised local contrast from two of them.",
+    "The cup final embroidery of some copies is left out."
+  ]
+}
