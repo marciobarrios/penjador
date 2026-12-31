@@ -1,0 +1,67 @@
+[
+  {
+    "reviewer": "next269-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6041c05695391031",
+    "photo": "5e194e71b0b3cf45",
+    "shirt": "AIK Fotboll 1995 home",
+    "found": [
+      "Sleeve tape pumas (photo and 3d): real ones are long leaping pumas about .094 of the chest from hind foot to nose, filling about .8 of the tape width (tape about .11); ours are about .074, about .67 of a tape of the same width, so roughly 20% too small. Enlarge all 7 on each side without changing their direction or turn; the notes allow only about a tenth for the shorter template sleeve.",
+      "Small puma on the collar leaf at the viewer's left (photo and 3d): real one about .048 wide x .042 high of the chest, ours about .036 x .027. Make it about a third bigger."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next272-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4ddd1dfdc45ff5c8",
+    "photo": "5e194e71b0b3cf45",
+    "shirt": "AIK Fotboll 1995 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next273-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4ddd1dfdc45ff5c8",
+    "photo": "5e194e71b0b3cf45",
+    "shirt": "AIK Fotboll 1995 home",
+    "found": [
+      "Sleeve cuffs: real yellow ribbed cuff is deep, about 0.06-0.07 of chest width from seam to edge; generated is about 0.036-0.04 in photo and about 0.05 in 3d. Widen it (black line kept at the same relative place)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next275-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "41d228bb46fb591d",
+    "photo": "5e194e71b0b3cf45",
+    "shirt": "AIK Fotboll 1995 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next277-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "41d228bb46fb591d",
+    "photo": "5e194e71b0b3cf45",
+    "shirt": "AIK Fotboll 1995 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

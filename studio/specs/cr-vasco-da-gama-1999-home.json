@@ -9,7 +9,7 @@
     "colors": ["white", "black"],
     "pattern": "sash"
   },
-  "status": "draft",
+  "status": "approved",
   "cut": "v",
   "looseSleeves": true,
   "body": [
