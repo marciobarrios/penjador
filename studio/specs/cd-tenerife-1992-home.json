@@ -1,0 +1,291 @@
+{
+  "id": "cd-tenerife-1992-home",
+  "team": "CD Tenerife",
+  "season": "1992-93",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5f4f8"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1992-tenerife-weave",
+      "color": "#a9a8b6",
+      "opacity": 0.23
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1992-tenerife"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1992-tenerife-weave",
+      "color": "#8f9bd8",
+      "opacity": 0.1
+    },
+    {
+      "type": "line",
+      "color": "#c9c8d2",
+      "width": 1,
+      "path": "M190 758H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5f4f8"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1992-tenerife-weave",
+          "color": "#a9a8b6",
+          "opacity": 0.23,
+          "moved": {
+            "from": [300, 300],
+            "to": [118, 200],
+            "rotate": 72
+          }
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1992-tenerife-sleeves"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1992-tenerife-weave",
+          "color": "#a9a8b6",
+          "opacity": 0.23,
+          "moved": {
+            "from": [600, 300],
+            "to": [857, 200],
+            "rotate": -72
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c4c3cf",
+      "at": [16],
+      "width": 1
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1992-tenerife-sleeve-tag-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1992-tenerife-sleeve-tag-3d"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#30437f",
+    "stand": {
+      "color": "#30437f"
+    },
+    "placket": "#f5f4f8",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f4f8",
+            "path": "M400 60H610V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfdee8",
+            "path": "M400 60H610V186H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#30437f",
+            "path": "M428 186H576L502 291Z"
+          },
+          {
+            "type": "line",
+            "color": "#283a70",
+            "width": 0.8,
+            "path": "M431.7 186V191.2M435.4 186V196.5M439.1 186V201.8M442.8 186V207.0M446.5 186V212.2M450.2 186V217.5M453.9 186V222.7M457.6 186V228.0M461.3 186V233.3M465.0 186V238.5M468.7 186V243.7M472.4 186V249.0M476.1 186V254.3M479.8 186V259.5M483.5 186V264.8M487.2 186V270.0M490.9 186V275.2M494.6 186V280.5M498.3 186V285.8M502.0 186V291.0M505.7 186V285.8M509.4 186V280.5M513.1 186V275.2M516.8 186V270.0M520.5 186V264.8M524.2 186V259.5M527.9 186V254.3M531.6 186V249.0M535.3 186V243.8M539.0 186V238.5M542.7 186V233.2M546.4 186V228.0M550.1 186V222.7M553.8 186V217.5M557.5 186V212.2M561.2 186V207.0M564.9 186V201.8M568.6 186V196.5M572.3 186V191.3"
+          },
+          {
+            "type": "line",
+            "color": "#4a5d9e",
+            "width": 1.6,
+            "path": "M428 186.8H576"
+          },
+          {
+            "type": "line",
+            "color": "#2b3a7c",
+            "width": 1,
+            "path": "M428 186L502 291L576 186"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1992-tenerife-collar",
+            "x": 609,
+            "y": 188,
+            "width": 60,
+            "rotate": 79
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f4f8",
+            "path": "M400 60H610V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfdee8",
+            "path": "M400 60H610V130H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#30437f",
+            "path": "M426 130H574L501 234Z"
+          },
+          {
+            "type": "line",
+            "color": "#283a70",
+            "width": 0.8,
+            "path": "M429.7 130V133.8M433.4 130V139.0M437.1 130V144.2M440.8 130V149.4M444.5 130V154.6M448.2 130V159.8M451.9 130V165.0M455.6 130V170.2M459.3 130V175.4M463.0 130V180.6M466.7 130V185.8M470.4 130V191.0M474.1 130V196.2M477.8 130V201.4M481.5 130V206.6M485.2 130V211.8M488.9 130V217.0M492.6 130V222.2M496.3 130V227.4M500.0 130V232.6M503.7 130V230.2M507.4 130V225.0M511.1 130V219.8M514.8 130V214.6M518.5 130V209.4M522.2 130V204.2M525.9 130V199.0M529.6 130V193.8M533.3 130V188.6M537.0 130V183.4M540.7 130V178.2M544.4 130V173.0M548.1 130V167.8M551.8 130V162.6M555.5 130V157.4M559.2 130V152.2M562.9 130V147.0M566.6 130V141.8M570.3 130V136.6"
+          },
+          {
+            "type": "line",
+            "color": "#4a5d9e",
+            "width": 1.6,
+            "path": "M426 130.8H574"
+          },
+          {
+            "type": "line",
+            "color": "#2b3a7c",
+            "width": 1,
+            "path": "M426 130L501 234L574 128"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#30437f",
+            "path": "M420 62H427.500V86H420ZM561 58H568V82H561Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1992-tenerife-collar",
+            "x": 584,
+            "y": 126,
+            "width": 54,
+            "rotate": 74
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#dfdee8",
+  "pieces": [
+    {
+      "piece": "makers/puma-1995",
+      "x": 339,
+      "y": 238,
+      "width": 60,
+      "color": "#25317f"
+    },
+    {
+      "piece": "crests/cd-tenerife-1992",
+      "x": 629,
+      "y": 247,
+      "width": 84
+    },
+    {
+      "piece": "sponsors/platano-de-canarias-1992",
+      "x": 488,
+      "y": 430,
+      "width": 350,
+      "height": 121
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/t/tenerife/old-tenerife-football-shirt-s48395.html",
+    "https://en.wikipedia.org/wiki/CD_Tenerife"
+  ],
+  "differences": [],
+  "notes": [
+    "The back of the neck is hidden by the mannequin in both photos, so no label is drawn inside.",
+    "The black and white tag sewn near the end of the left sleeve is out of focus: its words cannot be read and are only suggested.",
+    "The blue stripes do not meet at the seam of the sleeve in the main photo either: the second stripe of the body ends lower there than the one of the sleeve.",
+    "The dots of the front were traced from the photo; at the top of the shoulder and on the sleeve, where it does not separate them, they are placed by a program, closer together towards the top as in the photo.",
+    "The woven pumas and double lines were measured on the back and the front. How strongly they show depends on the light.",
+    "The sponsor was redrawn straight from the photo, where the cloth bends it. The number is left out: it is on the back.",
+    "The page of the photos dates the shirt 1992 - 1993. The one of 1991 - 1992 on the same site is another design, without the stripes."
+  ]
+}
