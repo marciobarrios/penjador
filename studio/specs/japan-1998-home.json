@@ -74,15 +74,15 @@
     },
     {
       "type": "cuff-lines",
-      "color": "#2033a0",
-      "at": [9],
-      "width": 20
+      "color": "#1e3096",
+      "at": [14],
+      "width": 30
     },
     {
       "type": "cuff-lines",
-      "color": "#172474",
-      "at": [19],
-      "width": 1.3
+      "color": "#131e62",
+      "at": [29.5],
+      "width": 2
     }
   ],
   "collar": {
