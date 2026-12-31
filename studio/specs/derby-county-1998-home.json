@@ -32,14 +32,14 @@
     {
       "type": "shoulder-lines",
       "color": "#15151a",
-      "at": [34.5],
-      "width": 18
+      "at": [36],
+      "width": 17
     },
     {
       "type": "shoulder-lines",
       "color": "#15151a",
-      "at": [5],
-      "width": 18
+      "at": [3],
+      "width": 17
     },
     {
       "type": "shoulder-lines",
@@ -97,8 +97,8 @@
     {
       "type": "shoulder-lines",
       "color": "#15151a",
-      "at": [34.5],
-      "width": 18
+      "at": [36],
+      "width": 17
     },
     {
       "type": "only",
@@ -107,16 +107,16 @@
         {
           "type": "shoulder-lines",
           "color": "#15151a",
-          "at": [0],
-          "width": 28
+          "at": [-1.5],
+          "width": 26
         }
       ]
     },
     {
       "type": "shoulder-lines",
       "color": "#15151a",
-      "at": [5],
-      "width": 18
+      "at": [3],
+      "width": 17
     },
     {
       "type": "shoulder-lines",
