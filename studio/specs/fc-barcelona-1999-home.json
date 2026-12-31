@@ -1,0 +1,427 @@
+{
+  "id": "fc-barcelona-1999-home",
+  "team": "FC Barcelona",
+  "season": "1999-00",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c21230"
+    },
+    {
+      "type": "shape",
+      "color": "#2a56b4",
+      "path": "M490 -20H1000V900H490Z"
+    },
+    {
+      "type": "line",
+      "color": "#2b2f7a",
+      "width": 1,
+      "path": "M490 0V800"
+    },
+    {
+      "type": "shape",
+      "color": "#151c38",
+      "path": "M440 40L372 106C332 126 292 148 273 168C257 186 259 215 254 242C249 276 234 312 204 345L100 345V-20H440Z"
+    },
+    {
+      "type": "shape",
+      "color": "#151c38",
+      "path": "M540 40L608 106C648 126 688 148 707 168C723 186 721 215 726 242C731 276 746 312 776 345L880 345V-20H540Z"
+    },
+    {
+      "type": "line",
+      "color": "#0c1228",
+      "width": 1.1,
+      "path": "M440 40L372 106C332 126 292 148 273 168C257 186 259 215 254 242C249 276 234 312 204 345"
+    },
+    {
+      "type": "line",
+      "color": "#0c1228",
+      "width": 1.1,
+      "path": "M540 40L608 106C648 126 688 148 707 168C723 186 721 215 726 242C731 276 746 312 776 345"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#3a1440",
+      "bars": [[766, 0.7]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#151c38"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1a2744",
+      "at": [19],
+      "width": 30
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#090e1f",
+      "at": [34],
+      "width": 1.2
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#3f6cc4",
+      "at": [9.4],
+      "width": 2
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#b8152f",
+      "at": [3.4],
+      "width": 10
+    }
+  ],
+  "collar": {
+    "color": "#151c38",
+    "placket": "#151c38"
+  },
+  "inside": "#c21230",
+  "pieces": [
+    {
+      "piece": "crests/barcelona-1998",
+      "x": 490,
+      "y": 306,
+      "width": 75
+    },
+    {
+      "piece": "crests/barcelona-1999-1899",
+      "x": 406,
+      "y": 300,
+      "width": 68,
+      "color": "#d9c08c"
+    },
+    {
+      "piece": "crests/barcelona-1999-1999",
+      "x": 574,
+      "y": 300,
+      "width": 67,
+      "color": "#d9c08c"
+    },
+    {
+      "piece": "makers/nike",
+      "x": 490,
+      "y": 379,
+      "width": 53,
+      "color": "#dcc48e",
+      "outline": {
+        "color": "#1b2350",
+        "width": 1.6
+      }
+    },
+    {
+      "piece": "makers/nike-team-size-label-1998",
+      "x": 643,
+      "y": 686,
+      "width": 79
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/barcelona-1999-centenary",
+      "x": 823.9,
+      "y": 115.8,
+      "width": 104,
+      "height": 72,
+      "rotate": -63
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a56b4",
+            "path": "M503 60H700V400H505Z"
+          },
+          {
+            "type": "line",
+            "color": "#5a1236",
+            "width": 1.4,
+            "path": "M503 60L505 400"
+          },
+          {
+            "type": "shape",
+            "color": "#151c38",
+            "path": "M390 60H610V153L580 159Q502 171 420 161L390 155Z"
+          },
+          {
+            "type": "line",
+            "color": "#a5142f",
+            "width": 1.5,
+            "path": "M420 154.5Q502 164.5 580 152.5"
+          },
+          {
+            "type": "line",
+            "color": "#a5142f",
+            "width": 1.5,
+            "path": "M420 158Q502 168 580 156"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/nike-print-1999",
+            "x": 526,
+            "y": 190,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#151c38",
+            "path": "M432 210L457 202L505 268L560 198L585 206L518 289H476Z"
+          },
+          {
+            "type": "line",
+            "color": "#a5142f",
+            "width": 1.6,
+            "path": "M575.9 208.0L497.3 288.0"
+          },
+          {
+            "type": "line",
+            "color": "#a5142f",
+            "width": 1.6,
+            "path": "M578.7 210.8L502.9 288.0"
+          },
+          {
+            "type": "line",
+            "color": "#a5142f",
+            "width": 1.6,
+            "path": "M441.3 211.5L501.0 276.2"
+          },
+          {
+            "type": "line",
+            "color": "#a5142f",
+            "width": 1.6,
+            "path": "M438.3 214.2L501.0 282.1"
+          },
+          {
+            "type": "line",
+            "color": "#0b1024",
+            "width": 1,
+            "path": "M505 268L496 289"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a2744",
+            "path": "M383.0 250.0L472.0 224.3L464.3 197.4L375.2 223.1Z"
+          },
+          {
+            "type": "line",
+            "color": "#0a0f22",
+            "width": 1,
+            "path": "M375.2 223.1L464.3 197.4"
+          },
+          {
+            "type": "line",
+            "color": "#b3162f",
+            "width": 1.9,
+            "path": "M379.1 236.5L468.1 210.9"
+          },
+          {
+            "type": "line",
+            "color": "#b3162f",
+            "width": 1.9,
+            "path": "M377.7 231.7L466.8 206.1"
+          },
+          {
+            "type": "shape",
+            "color": "#1a2744",
+            "path": "M546.2 227.9L635.5 249.6L642.1 222.4L552.8 200.7Z"
+          },
+          {
+            "type": "line",
+            "color": "#0a0f22",
+            "width": 1,
+            "path": "M552.8 200.7L642.1 222.4"
+          },
+          {
+            "type": "line",
+            "color": "#b3162f",
+            "width": 1.9,
+            "path": "M549.5 214.3L638.8 236.0"
+          },
+          {
+            "type": "line",
+            "color": "#b3162f",
+            "width": 1.9,
+            "path": "M550.7 209.5L640.0 231.1"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a56b4",
+            "path": "M500 60H700V400H503Z"
+          },
+          {
+            "type": "line",
+            "color": "#5a1236",
+            "width": 1.4,
+            "path": "M500 60L503 400"
+          },
+          {
+            "type": "shape",
+            "color": "#151c38",
+            "path": "M406 60H596V98L566 104Q501 124 436 111L406 105Z"
+          },
+          {
+            "type": "line",
+            "color": "#a5142f",
+            "width": 1.5,
+            "path": "M436 104.5Q501 117.5 566 97.5"
+          },
+          {
+            "type": "line",
+            "color": "#a5142f",
+            "width": 1.5,
+            "path": "M436 108Q501 121 566 101"
+          },
+          {
+            "type": "line",
+            "color": "#151c38",
+            "width": 16,
+            "path": "M439 144L495 226"
+          },
+          {
+            "type": "line",
+            "color": "#151c38",
+            "width": 16,
+            "path": "M559 141L511 226"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/nike-print-1999",
+            "x": 520,
+            "y": 140,
+            "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#151c38",
+            "path": "M418 150L451 142L503 214L547 139L580 147L524.5 238H482.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#a5142f",
+            "width": 1.6,
+            "path": "M569.0 151.6L507.4 237.0"
+          },
+          {
+            "type": "line",
+            "color": "#a5142f",
+            "width": 1.6,
+            "path": "M572.2 153.9L512.3 237.0"
+          },
+          {
+            "type": "line",
+            "color": "#a5142f",
+            "width": 1.6,
+            "path": "M429.0 156.9L499.0 235.0"
+          },
+          {
+            "type": "line",
+            "color": "#a5142f",
+            "width": 1.6,
+            "path": "M426.0 159.6L495.4 237.0"
+          },
+          {
+            "type": "line",
+            "color": "#0b1024",
+            "width": 1,
+            "path": "M503 214L494 238"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a2744",
+            "path": "M397.0 194.2L467.7 161.0L455.8 135.7L385.1 168.9Z"
+          },
+          {
+            "type": "line",
+            "color": "#0a0f22",
+            "width": 1,
+            "path": "M385.1 168.9L455.8 135.7"
+          },
+          {
+            "type": "line",
+            "color": "#b3162f",
+            "width": 1.9,
+            "path": "M391.0 181.6L461.7 148.4"
+          },
+          {
+            "type": "line",
+            "color": "#b3162f",
+            "width": 1.9,
+            "path": "M388.9 177.0L459.6 143.8"
+          },
+          {
+            "type": "shape",
+            "color": "#1a2744",
+            "path": "M528.7 161.7L604.5 187.4L613.5 160.9L537.7 135.2Z"
+          },
+          {
+            "type": "line",
+            "color": "#0a0f22",
+            "width": 1,
+            "path": "M537.7 135.2L613.5 160.9"
+          },
+          {
+            "type": "line",
+            "color": "#b3162f",
+            "width": 1.9,
+            "path": "M533.2 148.4L609.0 174.1"
+          },
+          {
+            "type": "line",
+            "color": "#b3162f",
+            "width": 1.9,
+            "path": "M534.9 143.7L610.6 169.4"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2408.html"],
+  "differences": [],
+  "notes": [
+    "The badge of the centenary is on the sleeve in the main photo and in most others, so it is drawn. The white ball of the Champions League, only in some photos, is not.",
+    "The small print inside the neck and on the label of the hem changes with the size: the sizes here are those of an L.",
+    "The hem of the real shirt is curved and a small black tag sticks out of one side. The template has a straight hem and nothing can stick out of it.",
+    "The real collar closes higher over a small knitted piece. The template has an open neck, so more of that piece is seen."
+  ]
+}

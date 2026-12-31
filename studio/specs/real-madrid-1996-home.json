@@ -1,0 +1,208 @@
+{
+  "id": "real-madrid-1996-home",
+  "team": "Real Madrid",
+  "season": "1996-97",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "pattern",
+      "piece": "patterns/kelme-1996-real-madrid"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "pattern",
+      "piece": "patterns/kelme-1996-real-madrid-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9c9d0",
+      "at": [20],
+      "width": 1,
+      "opacity": 0.6
+    }
+  ],
+  "collar": {
+    "color": "#f3f3f1",
+    "placket": "#fbfbfb"
+  },
+  "inside": "#fbfbfb",
+  "pieces": [
+    {
+      "piece": "makers/kelme-1996",
+      "x": 379,
+      "y": 284,
+      "width": 102,
+      "color": "#371c72"
+    },
+    {
+      "piece": "crests/real-madrid-1996",
+      "x": 604,
+      "y": 290,
+      "width": 52
+    },
+    {
+      "piece": "sponsors/teka-1994",
+      "x": 490,
+      "y": 388,
+      "width": 210,
+      "color": "#371c72"
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kelme-1996-label",
+            "x": 505,
+            "y": 178,
+            "width": 52
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M415 216L457 206L505 268L560 202L602 212L536 283H474Z"
+          },
+          {
+            "type": "line",
+            "color": "#40319a",
+            "width": 5.2,
+            "path": "M437.8 217.4L498.4 283"
+          },
+          {
+            "type": "line",
+            "color": "#c9cbd2",
+            "width": 1.1,
+            "path": "M426.1 228.2L474.8 281"
+          },
+          {
+            "type": "line",
+            "color": "#40319a",
+            "width": 5.2,
+            "path": "M579.1 213.9L511.3 283"
+          },
+          {
+            "type": "line",
+            "color": "#c9cbd2",
+            "width": 1.1,
+            "path": "M590.5 225.2L535.7 281"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/kelme-1996-triangle",
+            "x": 505,
+            "y": 305,
+            "width": 70
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#40319a",
+            "width": 4.2,
+            "path": "M386.3 129.9L399 238"
+          },
+          {
+            "type": "line",
+            "color": "#40319a",
+            "width": 4.2,
+            "path": "M622.4 134.2L616 236"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kelme-1996-label",
+            "x": 497,
+            "y": 130,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M409 156L451 146L503 214L547 143L589 153L534 228H472Z"
+          },
+          {
+            "type": "line",
+            "color": "#40319a",
+            "width": 5.2,
+            "path": "M429.2 159.4L490.7 228"
+          },
+          {
+            "type": "line",
+            "color": "#c9cbd2",
+            "width": 1.1,
+            "path": "M419.9 167.8L472.1 226"
+          },
+          {
+            "type": "line",
+            "color": "#40319a",
+            "width": 5.2,
+            "path": "M569.0 154.1L515.7 228"
+          },
+          {
+            "type": "line",
+            "color": "#c9cbd2",
+            "width": 1.1,
+            "path": "M579.2 161.4L532.6 226"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/kelme-1996-triangle",
+            "x": 503,
+            "y": 250,
+            "width": 70
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#40319a",
+            "width": 4.2,
+            "path": "M394.9 80.6L414 176"
+          },
+          {
+            "type": "line",
+            "color": "#40319a",
+            "width": 4.2,
+            "path": "M597.5 74.6L588 170"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/r/real-madrid/old-real-madrid-football-shirt-s6653.html"],
+  "differences": [],
+  "notes": [
+    "The words and crests of the cloth are woven, so on the real shirt they shine or fade with the light. Here they are always slightly grey.",
+    "The league badge of some photos was added to the sleeve. It is not drawn.",
+    "The dashes of the shoulders fade in small dots on the real shirt. At this size they are drawn as an even fade.",
+    "The words REAL MADRID knitted under the back of the collar are not seen from the front."
+  ]
+}
