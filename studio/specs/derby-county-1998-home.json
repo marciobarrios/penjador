@@ -1,0 +1,397 @@
+{
+  "id": "derby-county-1998-home",
+  "team": "Derby County",
+  "season": "1998-99",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Puma",
+    "sponsor": "EDS",
+    "colors": ["white", "black"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f6f6f7"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1998-derby",
+      "color": "#b3b3bb",
+      "opacity": 0.34
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f6f7",
+      "at": [16],
+      "width": 46
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#15151a",
+      "at": [27],
+      "width": 21
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#cfcfd4",
+      "at": [39.5],
+      "width": 1
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f6f6f7"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1998-derby",
+          "color": "#b3b3bb",
+          "opacity": 0.34,
+          "moved": {
+            "from": [490, 400],
+            "to": [100, 220],
+            "rotate": 80
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1998-derby",
+          "color": "#b3b3bb",
+          "opacity": 0.34,
+          "moved": {
+            "from": [490, 400],
+            "to": [100, 220],
+            "rotate": 80
+          }
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f6f7",
+      "at": [16],
+      "width": 46
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#15151a",
+      "at": [27],
+      "width": 21
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#cfcfd4",
+      "at": [39.5],
+      "width": 1
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#15151a",
+          "at": [14.5],
+          "width": 45
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#15151a",
+          "at": [10],
+          "width": 38
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#15151a",
+    "stand": {
+      "color": "#15151a"
+    },
+    "placket": "#f6f6f7",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9e9ec",
+            "path": "M425 143L432 173L446 204L489 228L534 215L567 204L570 173L577 143Z"
+          },
+          {
+            "type": "shape",
+            "color": "#15151a",
+            "path": "M474 220.5L489 228L525 217L522 311L482 311Z"
+          },
+          {
+            "type": "line",
+            "color": "#3a3a44",
+            "width": 0.9,
+            "path": "M476 222L486.5 310"
+          },
+          {
+            "type": "line",
+            "color": "#8f8f96",
+            "width": 1,
+            "path": "M473 220L481.2 311.7L522.8 311.7L526 217"
+          },
+          {
+            "type": "shape",
+            "color": "#77777a",
+            "path": "M495.3 239.9A7.7 7.7 0 1 0 510.7 239.9A7.7 7.7 0 1 0 495.3 239.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efeee6",
+            "path": "M495.8 239A7.2 7.2 0 1 0 510.2 239A7.2 7.2 0 1 0 495.8 239Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d2d0c6",
+            "path": "M499.2 239A3.844 3.844 0 1 0 506.8 239A3.844 3.844 0 1 0 499.2 239Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d8b84",
+            "path": "M500.8 239A0.8 0.8 0 1 0 502.4 239A0.8 0.8 0 1 0 500.8 239Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d8b84",
+            "path": "M503.6 239A0.8 0.8 0 1 0 505.2 239A0.8 0.8 0 1 0 503.6 239Z"
+          },
+          {
+            "type": "shape",
+            "color": "#77777a",
+            "path": "M496.3 276.9A7.7 7.7 0 1 0 511.7 276.9A7.7 7.7 0 1 0 496.3 276.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efeee6",
+            "path": "M496.8 276A7.2 7.2 0 1 0 511.2 276A7.2 7.2 0 1 0 496.8 276Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d2d0c6",
+            "path": "M500.2 276A3.844 3.844 0 1 0 507.8 276A3.844 3.844 0 1 0 500.2 276Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d8b84",
+            "path": "M501.8 276A0.8 0.8 0 1 0 503.4 276A0.8 0.8 0 1 0 501.8 276Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d8b84",
+            "path": "M504.6 276A0.8 0.8 0 1 0 506.2 276A0.8 0.8 0 1 0 504.6 276Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1998-derby-label",
+            "x": 501,
+            "y": 176,
+            "width": 58
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#15151a",
+            "path": "M420 136L584 136L580 149L540 151L500 152L445 150.5L424 151Z"
+          },
+          {
+            "type": "line",
+            "color": "#050610",
+            "width": 2,
+            "path": "M424 151.5L445 151L500 152.5L540 151.5L580 149.5"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#15151a",
+            "path": "M420 62H427.5V86H420ZM561 58H568V82H561Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9e9ec",
+            "path": "M425 85L432 115L449 152L489 173L532 160L546 150L558 113L565 83Z"
+          },
+          {
+            "type": "shape",
+            "color": "#15151a",
+            "path": "M474 165.5L489 173L525 162L522 252L482 252Z"
+          },
+          {
+            "type": "line",
+            "color": "#3a3a44",
+            "width": 0.9,
+            "path": "M476 167L486.5 251"
+          },
+          {
+            "type": "line",
+            "color": "#8f8f96",
+            "width": 1,
+            "path": "M473 165L481.2 252.7L522.8 252.7L526 162"
+          },
+          {
+            "type": "shape",
+            "color": "#77777a",
+            "path": "M495.3 184.9A7.7 7.7 0 1 0 510.7 184.9A7.7 7.7 0 1 0 495.3 184.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efeee6",
+            "path": "M495.8 184A7.2 7.2 0 1 0 510.2 184A7.2 7.2 0 1 0 495.8 184Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d2d0c6",
+            "path": "M499.2 184A3.844 3.844 0 1 0 506.8 184A3.844 3.844 0 1 0 499.2 184Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d8b84",
+            "path": "M500.8 184A0.8 0.8 0 1 0 502.4 184A0.8 0.8 0 1 0 500.8 184Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d8b84",
+            "path": "M503.6 184A0.8 0.8 0 1 0 505.2 184A0.8 0.8 0 1 0 503.6 184Z"
+          },
+          {
+            "type": "shape",
+            "color": "#77777a",
+            "path": "M496.3 218.9A7.7 7.7 0 1 0 511.7 218.9A7.7 7.7 0 1 0 496.3 218.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efeee6",
+            "path": "M496.8 218A7.2 7.2 0 1 0 511.2 218A7.2 7.2 0 1 0 496.8 218Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d2d0c6",
+            "path": "M500.2 218A3.844 3.844 0 1 0 507.8 218A3.844 3.844 0 1 0 500.2 218Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d8b84",
+            "path": "M501.8 218A0.8 0.8 0 1 0 503.4 218A0.8 0.8 0 1 0 501.8 218Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d8b84",
+            "path": "M504.6 218A0.8 0.8 0 1 0 506.2 218A0.8 0.8 0 1 0 504.6 218Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1998-derby-label",
+            "x": 499,
+            "y": 133,
+            "width": 54
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#050610",
+            "width": 2,
+            "path": "M427 96.5L446 103.5L470 107.8L502 109L530 107L546 102.5L561 95.5"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e9e9ec",
+  "cuffs": "#15151a",
+  "pieces": [
+    {
+      "piece": "makers/puma-1998",
+      "x": 374,
+      "y": 203,
+      "width": 85,
+      "color": "#15151c"
+    },
+    {
+      "piece": "crests/derby-county-1998",
+      "x": 606,
+      "y": 206,
+      "width": 86
+    },
+    {
+      "piece": "sponsors/eds-1998-derby",
+      "x": 490,
+      "y": 334,
+      "width": 274
+    },
+    {
+      "piece": "makers/puma-1998-derby-hem-label",
+      "x": 323,
+      "y": 690,
+      "width": 106
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/d/derby-county/old-derby-county-football-shirt-s12703.html",
+    "https://www.oldfootballshirts.com/en/teams/d/derby-county/old-derby-county-football-shirt-s10457.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Season: the shirt with Puma as sponsor is of 1997-98; the same shirt with EDS and the plain Puma mark is of 1998-99.",
+    "The main photo is taken from near the hem, which makes the top look short, so the heights of the crest and the sponsor are between those of the main photo and the closer second one.",
+    "The tape of the shoulder has a second black stripe that is behind the fold: laid flat only one is seen from the front, as here.",
+    "The label in the neck is that of the third photo (size L); the one of the main photo cannot be read.",
+    "The Premier League patches of the photos with a player's name are left out: they were added to some shirts, and the main photo has none.",
+    "The jacquard of rams and zigzags is traced from the crest and measured on the photos; the photos of the 1997-98 shirt show it closer."
+  ]
+}
