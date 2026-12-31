@@ -1,0 +1,137 @@
+{
+  "id": "argentina-1990-home",
+  "team": "Argentina",
+  "season": "1990",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5f5f6"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#8dbbe0",
+      "bars": [
+        [195, 77.5],
+        [335.5, 63],
+        [461.5, 63],
+        [587.5, 63],
+        [713.5, 75]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5f5f6"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#8dbbe0",
+      "at": [0, 26],
+      "width": 14
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfd2d8",
+      "at": [22],
+      "width": 1.2
+    }
+  ],
+  "collar": {
+    "color": "#f5f5f6",
+    "trims": [
+      {
+        "from": 0.56,
+        "to": 0.66,
+        "color": "#6c80cf"
+      },
+      {
+        "from": 0.77,
+        "to": 0.87,
+        "color": "#6c80cf"
+      }
+    ],
+    "stand": {
+      "color": "#f5f5f6",
+      "trims": [
+        {
+          "from": 0.48,
+          "to": 0.58,
+          "color": "#6c80cf"
+        },
+        {
+          "from": 0.73,
+          "to": 0.83,
+          "color": "#6c80cf"
+        }
+      ]
+    }
+  },
+  "inside": "#f5f5f6",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word-1987",
+      "x": 369,
+      "y": 240,
+      "width": 50,
+      "color": "#17181c"
+    },
+    {
+      "piece": "crests/argentina-1990",
+      "x": 617,
+      "y": 240,
+      "width": 54
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/a/argentina/old-argentina-football-shirt-s33434.html",
+    "https://www.oldfootballshirts.com/en/teams/a/argentina/old-argentina-football-shirt-s46960.html"
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#83add0",
+            "path": "M467 100H529V280H467Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b3b7bb",
+            "path": "M478 122L521 117L525 126L481 132Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#83add0",
+            "path": "M475 100H536V240H475Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b3b7bb",
+            "path": "M478 118L518 114L522 122L481 128Z"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Drawn from the photo of the shirt as worn in the World Cup, with two blue lines in the neck and the badge sewn straight on the cloth. The page of 1990 - 1991, the second source, was only used for the letters and leaves of the badge and the three stripes of the sleeve; its shirts have a plain neck and a badge on a blue ground.",
+    "The label inside the neck is folded over in the photo and only its grey back shows, so it has no words.",
+    "The third stripe of the sleeve is on the back of it. The hem of the sleeves is folded in the photo.",
+    "The number of the back is not drawn, as only the front is."
+  ],
+  "differences": []
+}

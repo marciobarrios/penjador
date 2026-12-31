@@ -1,0 +1,89 @@
+{
+  "id": "argentina-1986-away",
+  "team": "Argentina",
+  "season": "1986",
+  "kind": "away",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#1c55ab"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#2c72c4",
+      "bars": [
+        [258, 68],
+        [390, 68],
+        [522, 68],
+        [654, 68]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1c55ab"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#2c72c4",
+      "at": [65],
+      "width": 66
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#2c72c4",
+      "at": [195],
+      "width": 66
+    }
+  ],
+  "collar": {
+    "color": "#ececee"
+  },
+  "inside": "#1c55ab",
+  "cuffs": "#ececee",
+  "pieces": [
+    {
+      "piece": "makers/le-coq-sportif-1986-argentina",
+      "x": 322,
+      "y": 250,
+      "width": 90,
+      "color": "#dfe2e6"
+    },
+    {
+      "piece": "crests/argentina-1986-away",
+      "x": 655,
+      "y": 262,
+      "width": 86,
+      "height": 117
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/a/argentina/old-argentina-football-shirt-s33035.html"],
+  "neck": {
+    "photo": [],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#b4b6bd",
+            "width": 1.1,
+            "path": "M500 193.500L487 210"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "The only photo of the page shows the front and the back of the shirt worn by José Luis Brown against England; the front is some 430 pixels wide. Another page (s96304) shows a shirt of darker blues with a wider neck and other badge, a different make, so it was not followed.",
+    "The shadow stripes are drawn as two flat blues. In the photo the light ones shine more or less with the light, which the matt templates cannot do.",
+    "The mannequin turns the sides away, so how wide the outer stripes are and how the stripes run on the sleeves are estimated from what shows.",
+    "The mannequin hides the inside of the neck: no label is drawn, as none can be seen.",
+    "The badge is upright and flat here; on the photo it leans and follows the chest. The silver grey of the maker's logo comes from the text of the page and the photo."
+  ],
+  "differences": []
+}

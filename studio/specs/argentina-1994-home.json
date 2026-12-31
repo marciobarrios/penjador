@@ -1,0 +1,367 @@
+{
+  "id": "argentina-1994-home",
+  "team": "Argentina",
+  "season": "1994",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5f5f6"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#5ea9e0",
+      "bars": [
+        [195, 77.5],
+        [335.5, 63],
+        [461.5, 63],
+        [587.5, 63],
+        [713.5, 75]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5f5f6"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#5ea9e0",
+      "at": [2, 23],
+      "width": 10.5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfd2d8",
+      "at": [22],
+      "width": 1.2
+    }
+  ],
+  "collar": {
+    "color": "#f5f5f6",
+    "trims": [
+      {
+        "from": 0.63,
+        "to": 0.7,
+        "color": "#5ea9e0"
+      },
+      {
+        "from": 0.84,
+        "to": 0.91,
+        "color": "#5ea9e0"
+      }
+    ],
+    "stand": {
+      "color": "#f5f5f6"
+    },
+    "placket": "#5ea9e0",
+    "buttoned": true
+  },
+  "inside": "#dfe2e6",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#5a9dd0",
+            "path": "M467.5 80H529.5V247H467.5Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1994-argentina-neck-label",
+            "x": 499,
+            "y": 178,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f5f6",
+            "path": "M440 200L458 214Q478 227 498 228Q530 226 552 212L572 200V330H440Z"
+          },
+          {
+            "type": "shape",
+            "color": "#5ea9e0",
+            "path": "M467.5 227H529.5V330H467.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#3f86bd",
+            "width": 1.3,
+            "path": "M481 228L480 283"
+          },
+          {
+            "type": "line",
+            "color": "#4289bf",
+            "width": 1,
+            "path": "M480 283H514V294H480Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#3f86bd",
+            "width": 1.3,
+            "path": "M458 214Q478 227 498 228Q530 226 552 212"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f5f6",
+            "path": "M590 128L575 130L499 220L499 228L625 223L582 206Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f5f5f6",
+            "path": "M412 128L428 130L499 220L499 228L396 223L438 206Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9bdc6",
+            "width": 1.4,
+            "path": "M402 223.6L499 228.8L619 223.6"
+          },
+          {
+            "type": "line",
+            "color": "#a9aeb8",
+            "width": 1,
+            "path": "M428 130L499 220L575 130"
+          },
+          {
+            "type": "line",
+            "color": "#a9aeb8",
+            "width": 1,
+            "path": "M499 220L499 228"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c3c7ce",
+            "path": "M493.6 238A5.4 5.4 0 1 0 504.4 238A5.4 5.4 0 1 0 493.6 238Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M494.5 237.6A4.5 4.5 0 1 0 503.5 237.6A4.5 4.5 0 1 0 494.5 237.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c3c7ce",
+            "path": "M496.90000000000003 237.6A0.7 0.7 0 1 0 498.3 237.6A0.7 0.7 0 1 0 496.90000000000003 237.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c3c7ce",
+            "path": "M499.7 237.6A0.7 0.7 0 1 0 501.09999999999997 237.6A0.7 0.7 0 1 0 499.7 237.6Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-word",
+            "x": 497,
+            "y": 312,
+            "width": 83,
+            "rotate": 0,
+            "color": "#17181c"
+          },
+          {
+            "piece": "makers/registered-mark",
+            "x": 541.0,
+            "y": 305,
+            "width": 5,
+            "color": "#3a3b40"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#5a9dd0",
+            "path": "M478 80H535.5V182H478Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1994-argentina-neck-label",
+            "x": 503,
+            "y": 122,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f5f6",
+            "path": "M430 143L446 152Q474 163.500 502 163.500Q528 163.500 550 150L570 140V245H430Z"
+          },
+          {
+            "type": "shape",
+            "color": "#5ea9e0",
+            "path": "M471.7 161L474.4 209L476.7 246H536.6L535.8 209L534.5 161Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#3f86bd",
+            "width": 1.3,
+            "path": "M487 163L486 216"
+          },
+          {
+            "type": "line",
+            "color": "#4289bf",
+            "width": 1,
+            "path": "M486 216H518V227H486Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#3f86bd",
+            "width": 1.1,
+            "path": "M446 152Q474 163.500 502 163.500Q528 163.500 550 150"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f5f6",
+            "path": "M581 86L565 88L502 158L502 166L593 171L567 157Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f5f5f6",
+            "path": "M410 86L426 88L502 158L502 166L408 176L434 158Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9bdc6",
+            "width": 1.4,
+            "path": "M414 176.6L502 166.8L587 171.6"
+          },
+          {
+            "type": "line",
+            "color": "#a9aeb8",
+            "width": 1,
+            "path": "M426 88L502 158L565 88"
+          },
+          {
+            "type": "line",
+            "color": "#a9aeb8",
+            "width": 1,
+            "path": "M502 158L502 166"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c3c7ce",
+            "path": "M496.6 175A5.4 5.4 0 1 0 507.4 175A5.4 5.4 0 1 0 496.6 175Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M497.5 174.6A4.5 4.5 0 1 0 506.5 174.6A4.5 4.5 0 1 0 497.5 174.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c3c7ce",
+            "path": "M499.90000000000003 174.6A0.7 0.7 0 1 0 501.3 174.6A0.7 0.7 0 1 0 499.90000000000003 174.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c3c7ce",
+            "path": "M502.7 174.6A0.7 0.7 0 1 0 504.09999999999997 174.6A0.7 0.7 0 1 0 502.7 174.6Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-word",
+            "x": 503.5,
+            "y": 243,
+            "width": 79,
+            "rotate": -1,
+            "color": "#17181c"
+          },
+          {
+            "piece": "makers/registered-mark",
+            "x": 545.5,
+            "y": 235.3,
+            "width": 5,
+            "color": "#3a3b40"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "crests/argentina-1994",
+      "x": 620,
+      "y": 227,
+      "width": 57
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/a/argentina/old-argentina-football-shirt-s4124.html"],
+  "notes": [
+    "Drawn from the shirt without a number (photos 1 and 2). The front number of the match shirts is left out.",
+    "The shirt of photos 3 and 4, dated 1995 with a question mark by its owner, has the letters AFA woven all over the cloth. The others are plain, and so is this one.",
+    "The stripes were measured on photo 3, which lies flat: nine of the same width.",
+    "The template has an open collar. Its leaves are lengthened with a drawing until they meet above the button.",
+    "The words of the grey label inside the neck are hardly readable; it has the word adidas, which can be made out in photo 3.",
+    "The third stripe of the sleeve is on the back of it. The cloth is satin and the templates are matt."
+  ],
+  "differences": []
+}
