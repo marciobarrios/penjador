@@ -141,7 +141,8 @@
     "The embroidery of the last Old Firm match (main photo, 9 and 10), of the CIS cup final (photo 2) and the sleeve badges are left out on purpose.",
     "Photo 4 is another shirt, with words woven in the cloth and no ribbed panels, and the shirt of photo 6 has another label and plain panels. Neither was followed.",
     "The hem is open at both sides and longer at the back. The templates have a closed hem, so only the seams of the openings are drawn.",
-    "The small Vapa Tech tag sticks out of the side seam. The templates have nothing outside the outline, so it is drawn on the edge of the cloth."
+    "The small Vapa Tech tag sticks out of the side seam. The templates have nothing outside the outline, so it is drawn on the edge of the cloth.",
+    "In the 3D picture the round neck of the template is a wide ring, so the rib, the V and the opening are painted over it, with the light evened out."
   ],
   "neck": {
     "photo": [
@@ -233,61 +234,24 @@
         ]
       },
       {
-        "on": ["collar", "body"],
-        "layers": [
+        "on": ["inside", "collar", "body"],
+        "pieces": [
           {
-            "type": "shape",
-            "color": "#17703a",
-            "path": "M413 90C413.0 92.8 412.5 102.2 413.0 107.0C413.5 111.8 413.7 114.8 416.0 119.0C418.3 123.2 422.8 128.2 427.0 132.5C431.2 136.8 436.0 141.0 441.0 145.0C446.0 149.0 447.2 151.9 457.0 156.5C466.8 161.1 492.8 169.8 500.0 172.5L500 172.5C506.8 169.8 531.5 160.8 541.0 156.0C550.5 151.2 552.0 148.8 557.0 144.0C562.0 139.2 567.1 132.7 571.0 127.0C574.9 121.3 578.0 115.0 580.5 110.0C583.0 105.0 584.7 102.0 586.0 97.0C587.3 92.0 588.1 82.8 588.5 80.0Z"
-          },
-          {
-            "type": "shape",
-            "color": "#fbfbfb",
-            "path": "M394 86C394.0 89.3 393.2 99.3 394.0 106.0C394.8 112.7 395.7 119.3 399.0 126.0C402.3 132.7 408.0 139.8 414.0 146.0C420.0 152.2 426.3 158.0 435.0 163.0C443.7 168.0 455.2 173.0 466.0 176.0C476.8 179.0 494.3 180.2 500.0 181.0L500 172.5C492.8 169.8 466.8 161.1 457.0 156.5C447.2 151.9 446.0 149.0 441.0 145.0C436.0 141.0 431.2 136.8 427.0 132.5C422.8 128.2 418.3 123.2 416.0 119.0C413.7 114.8 413.5 111.8 413.0 107.0C412.5 102.2 413.0 92.8 413.0 90.0Z"
-          },
-          {
-            "type": "shape",
-            "color": "#fbfbfb",
-            "path": "M607 74C606.7 78.2 606.3 91.5 605.0 99.0C603.7 106.5 601.8 112.3 599.0 119.0C596.2 125.7 592.8 132.5 588.0 139.0C583.2 145.5 578.8 152.0 570.0 158.0C561.2 164.0 546.7 171.2 535.0 175.0C523.3 178.8 505.8 180.0 500.0 181.0L500 172.5C506.8 169.8 531.5 160.8 541.0 156.0C550.5 151.2 552.0 148.8 557.0 144.0C562.0 139.2 567.1 132.7 571.0 127.0C574.9 121.3 578.0 115.0 580.5 110.0C583.0 105.0 584.7 102.0 586.0 97.0C587.3 92.0 588.1 82.8 588.5 80.0Z"
-          },
-          {
-            "type": "shape",
-            "color": "#2b7048",
-            "path": "M401.98 87.68C402.0 90.8 401.3 100.5 402.0 106.4C402.7 112.3 403.2 117.4 406.1 123.1C409.1 128.7 414.2 134.9 419.5 140.3C424.7 145.7 430.4 150.9 437.5 155.4C444.6 160.0 451.8 164.1 462.2 167.8C472.6 171.5 493.7 175.8 500.0 177.4L500 175.9C493.4 174.0 470.8 168.2 460.6 164.3C450.4 160.4 445.1 156.6 438.6 152.2C432.1 147.8 426.7 143.0 421.8 137.9C416.9 132.8 411.9 127.0 409.2 121.8C406.5 116.6 406.0 112.2 405.4 106.6C404.8 101.0 405.4 91.4 405.4 88.4Z"
-          },
-          {
-            "type": "shape",
-            "color": "#2b7048",
-            "path": "M599.23 76.52C598.9 80.1 598.4 91.7 597.0 98.2C595.7 104.6 593.9 109.3 591.2 115.2C588.5 121.2 585.3 127.8 580.9 134.0C576.4 140.1 571.8 146.6 564.5 152.1C557.3 157.6 548.3 162.8 537.5 167.0C526.8 171.2 506.3 175.7 500.0 177.4L500 175.9C506.4 173.8 528.2 168.0 538.6 163.6C549.0 159.2 555.7 154.9 562.2 149.6C568.7 144.3 573.5 137.8 577.8 131.8C582.1 125.8 585.3 119.3 587.9 113.6C590.5 107.9 592.3 103.8 593.6 97.8C594.9 91.8 595.5 81.0 595.9 77.6Z"
-          },
-          {
-            "type": "shape",
-            "color": "#fbfbfb",
-            "path": "M455 173C470 172.500 486 174.500 500 172.500C514 174.500 530 172.500 545 173L530 178.500L500 182L470 178.500Z"
-          },
-          {
-            "type": "line",
-            "color": "#c9ccca",
-            "width": 0.9,
-            "path": "M452 173.500C470 177 486 178.200 500 178.200C514 178.200 530 177 548 173.500"
+            "piece": "makers/umbro-1999-celtic-neck-3d",
+            "x": 500,
+            "y": 165,
+            "width": 240
           }
         ]
       },
       {
-        "on": ["inside"],
-        "layers": [
-          {
-            "type": "shape",
-            "color": "#dcead8",
-            "path": "M420 100H580V129C545 134 470 132 420 126Z"
-          }
-        ],
+        "on": ["inside", "collar"],
         "pieces": [
           {
             "piece": "makers/umbro-1999-label",
-            "x": 499,
-            "y": 131,
-            "width": 36,
+            "x": 500,
+            "y": 136,
+            "width": 31,
             "rotate": -1
           }
         ]
