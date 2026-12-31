@@ -1,0 +1,55 @@
+[
+  {
+    "reviewer": "p4c-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e8bbe493df3f6aff",
+    "photo": "38ac471fa47100f3",
+    "shirt": "Juventus FC 1997-98 home",
+    "found": [
+      "Hem: the real shirt shows, along the bottom edge below the front hem (the longer back hem, between the split sides), a black tape repeating white 'Kappa' all the way across (photos 1, 2, 6, 8, 10); the generated shirt ends in a plain stitched hem with no tape (photo and 3d).",
+      "Collar opening: the real one is a narrow tapered notch with a rounded end below the white leaves (photos 1, 7, 11); the generated one is a thin grey line with a pointed end that reads like a zip (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix8-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7a3fd0ca71b889bb",
+    "photo": "38ac471fa47100f3",
+    "shirt": "Juventus FC 1997-98 home",
+    "found": [
+      "Short sleeve underside (both sleeves, photo and 3d): on the real shirt the lower/inner edge of each sleeve is black from the armpit to the cuff, below the white stripe, continuing the black mesh side panel (juventus-fc-1997-home.2, .6, .8, .10). Generated: below the black band the sleeve is white all the way to its lower edge, so the order from top of sleeve down lacks the final black band."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix17-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1d1724b69b519426",
+    "photo": "38ac471fa47100f3",
+    "shirt": "Juventus FC 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix23-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1d1724b69b519426",
+    "photo": "38ac471fa47100f3",
+    "shirt": "Juventus FC 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
