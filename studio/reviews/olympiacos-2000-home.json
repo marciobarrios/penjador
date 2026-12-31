@@ -1,0 +1,69 @@
+[
+  {
+    "reviewer": "first203-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dd1af2d6abe2f7b4",
+    "photo": "c17f18838e313aa2",
+    "shirt": "Olympiacos 2000-01 home",
+    "found": [
+      "Faint 75-years badge (photo): placed too low. On the real, the ring top sits well behind the sponsor box and the letters Μ...Α are about 0.6 of the SIEMENS band width below the top of the teal band (main photo and .3); in the photo picture about 0.82, so the ring and '1925-2000' are about 0.10 of chest width lower. Raise it. The 3d picture is about right.",
+      "Sleeve 75-years badge (both), laurel: the real has two big filled leaf branches (red leaves with white outline) spread sideways across the lower half of the 75, clearly reaching past the ring left and right. Generated has thin small white leaves, as a sprig running off the ring at one end and another at the other.",
+      "Sleeve 75-years badge (both), shape: the real ring is about round (81 x 80 px, chest 720); generated is a narrow tall oval, about 1.3 times as tall as wide.",
+      "Sponsor white box (both): reaches too low. Real margin under 'mobile phones' is about .17 of the box width (box height .56 of width); generated about .22 (.61)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next210-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "bb8c03d301b3253e",
+    "photo": "c17f18838e313aa2",
+    "shirt": "Olympiacos 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next211-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "bb8c03d301b3253e",
+    "photo": "c17f18838e313aa2",
+    "shirt": "Olympiacos 2000-01 home",
+    "found": [
+      "Crest (photo and 3d): the real ring has a round dot on each side of '1925' (· 1925 ·); the generated crest has '1925' with no dots. Add the two dots."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next213-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1b20473f5db69d11",
+    "photo": "c17f18838e313aa2",
+    "shirt": "Olympiacos 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next214-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1b20473f5db69d11",
+    "photo": "c17f18838e313aa2",
+    "shirt": "Olympiacos 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
