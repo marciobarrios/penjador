@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "p3-first",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b84fa091cc9c51ca",
+    "photo": "d860931ae1fb49d1",
+    "shirt": "Brazil 1970 home",
+    "found": [
+      "Collar: the real one is an even, round green crew neck with the same height on both sides; in the 3d picture it is lopsided, the left back side cut off flat at the shoulder with a step in the yellow fabric and the right side rising to a point (3d)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix1-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "425641f6938e02f2",
+    "photo": "d860931ae1fb49d1",
+    "shirt": "Brazil 1970 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second8-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "425641f6938e02f2",
+    "photo": "d860931ae1fb49d1",
+    "shirt": "Brazil 1970 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

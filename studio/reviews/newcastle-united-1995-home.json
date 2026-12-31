@@ -1,0 +1,41 @@
+[
+  {
+    "reviewer": "p2-first",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5ac32ed4e8ea2834",
+    "photo": "71c26abafd2e9a4b",
+    "shirt": "Newcastle United 1995-97 home",
+    "found": [
+      "Body stripes (photo and 3d): real front has 9 vertical stripes, 5 white and 4 black, with a white stripe at each side edge (flat photos .6, .8, back .7). Generated has only 7, 3 white and 4 black, black at both side edges, so the outer white stripes are missing and each stripe is too wide relative to the body and sponsor.",
+      "Collar front (photo and 3d): real white stand-up (grandad) collar is split at the centre, its two rounded ends meeting above the placket with a small V notch (main photo, .2, .6). Generated collar is one continuous curved band with no notch."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix1-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "05dc406f3ad8ba75",
+    "photo": "71c26abafd2e9a4b",
+    "shirt": "Newcastle United 1995-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second8-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "05dc406f3ad8ba75",
+    "photo": "71c26abafd2e9a4b",
+    "shirt": "Newcastle United 1995-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
