@@ -1,0 +1,67 @@
+[
+  {
+    "reviewer": "g36-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f224bf6bac5c3600",
+    "photo": "fa298f52e00f9bef",
+    "shirt": "Argentina 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second108-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4aef98069d3dc7c7",
+    "photo": "fa298f52e00f9bef",
+    "shirt": "Argentina 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix107-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4aef98069d3dc7c7",
+    "photo": "fa298f52e00f9bef",
+    "shirt": "Argentina 1990 home",
+    "found": [
+      "Crest laurel: real has slim pointed leaves forming a fine branch on each side of the shield; generated has chunky separate three-lobed blobs (photo and 3d).",
+      "Collar, back corners: real lines run cleanly up the V to the back of the neck; generated outer V line curves round into a second line across the back while the inner line stops short, giving a closed loop (photo only; 3d is right)."
+    ],
+    "isRightShirt": true,
+    "guessed": [
+      "Three stripes on the sleeves: neither listed photo shows three, only one band along the top edge of each sleeve."
+    ],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix114-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e6c94bbc9523926b",
+    "photo": "fa298f52e00f9bef",
+    "shirt": "Argentina 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second115-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e6c94bbc9523926b",
+    "photo": "fa298f52e00f9bef",
+    "shirt": "Argentina 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

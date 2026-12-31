@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "g35-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4a9d35c81ce4bd44",
+    "photo": "0dc421b355053ef0",
+    "shirt": "Argentina 1986 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second104-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4a9d35c81ce4bd44",
+    "photo": "0dc421b355053ef0",
+    "shirt": "Argentina 1986 home",
+    "found": [
+      "Crest laurel (photo and 3d): the real badge (photos 1 and 2) has a continuous olive branch up each side, many overlapping leaves in sprigs joined to stems that cross at the bottom; ours has about five small, separate three-pointed leaf marks per side floating on the navy with no stem, so it reads as scattered dots instead of a laurel. Redraw both branches with stems and denser, overlapping leaves."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second115-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "78e361c753508160",
+    "photo": "0dc421b355053ef0",
+    "shirt": "Argentina 1986 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix114-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "78e361c753508160",
+    "photo": "0dc421b355053ef0",
+    "shirt": "Argentina 1986 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

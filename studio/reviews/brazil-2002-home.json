@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g35-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "925980fffa7f771f",
+    "photo": "2787368bc078e8be",
+    "shirt": "Brazil 2002 home",
+    "found": [
+      "Collar: the real ribbed round collar is a narrow band, about half as wide as the one drawn (main photo and photo 3); in photo and 3d it is a thick chunky rib that stands out at once. (The spec notes call this a template limit; reported so it can be decided.)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix114-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "587e657f89adc6fa",
+    "photo": "2787368bc078e8be",
+    "shirt": "Brazil 2002 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second115-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "587e657f89adc6fa",
+    "photo": "2787368bc078e8be",
+    "shirt": "Brazil 2002 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
