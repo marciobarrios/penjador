@@ -1,0 +1,55 @@
+[
+  {
+    "reviewer": "p2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8b745b25e6cd45c6",
+    "photo": "e8e441e5308ebed9",
+    "shirt": "Bologna FC 1909 2001-02 home",
+    "found": [
+      "Sleeve, Macron figure logo on the wearer's left sleeve (photo and 3d): the real one is large (about 6% of the shirt's sleeve-to-sleeve width), as wide as it is tall with the arms spread, and straddles the red/blue seam. The generated one is about a third smaller, narrower/squashed, and sits mostly on the red half below the seam. Enlarge it, restore its proportions and centre it on the colour seam."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "fix4-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1bdb0dafcff289a2",
+    "photo": "e8e441e5308ebed9",
+    "shirt": "Bologna FC 1909 2001-02 home",
+    "found": [
+      "Macron figure on the wearer's left sleeve (photo and 3d): real one stands upright, a V with the head between the arms, leaning only slightly with the sleeve; generated one is rotated about 60 degrees anticlockwise (arms pointing left and up-left), against the slant of the spread sleeve. It should lean only a little, the other way.",
+      "Lega Calcio patch on the wearer's right sleeve (photo and 3d): real one is upright with 'LEGA CALCIO' arched over the top and the green band horizontal; generated one is rotated about 70 degrees clockwise, lettering down the right side and green band nearly vertical. It should follow the sleeve only a little (part of the sleeve drawings that were asked for)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": false
+  },
+  {
+    "reviewer": "fix8-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1bdb0dafcff289a2",
+    "photo": "e8e441e5308ebed9",
+    "shirt": "Bologna FC 1909 2001-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "second14-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1bdb0dafcff289a2",
+    "photo": "e8e441e5308ebed9",
+    "shirt": "Bologna FC 1909 2001-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  }
+]

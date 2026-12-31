@@ -1,0 +1,56 @@
+[
+  {
+    "reviewer": "p2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f8cc136626d0c73c",
+    "photo": "c4315bba92527d1c",
+    "shirt": "Arsenal 1991-93 away",
+    "found": [
+      "Cloth (photo and 3d): the generated fabric has legible 'AFC' lettering repeated all over the dark triangles and sleeves. No reference photo shows any lettering there, not even the 1000px close-up (arsenal-1991-away.jpg), which shows only a shiny jacquard of thin vertical bars and soft shapes. Remove the AFC text or make it as faint as it can only be guessed."
+    ],
+    "isRightShirt": true,
+    "guessed": [
+      "'AFC' lettering in the fabric jacquard"
+    ],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix4-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "52821f937ec67cbf",
+    "photo": "c4315bba92527d1c",
+    "shirt": "Arsenal 1991-93 away",
+    "found": [
+      "Sleeve seam (photo): on the real shirt the red raglan piping runs from the collar to the underarm; in the photo picture it stops about halfway down the seam and the lower part to the armpit has no red (the 3d carries it to the armpit)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix8-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "86c7fcbaff552743",
+    "photo": "c4315bba92527d1c",
+    "shirt": "Arsenal 1991-93 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second14-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "86c7fcbaff552743",
+    "photo": "c4315bba92527d1c",
+    "shirt": "Arsenal 1991-93 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
