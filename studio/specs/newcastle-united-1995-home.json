@@ -82,15 +82,11 @@
   "inside": "#f3f3f0",
   "pieces": [
     {
-      "piece": "makers/adidas-word",
+      "piece": "makers/adidas-word-1995-newcastle",
       "x": 345.1,
       "y": 223.5,
-      "width": 69.3,
-      "color": "#fdfdfd",
-      "outline": {
-        "color": "#fdfdfd",
-        "width": 0.7
-      }
+      "width": 70.7,
+      "color": "#fdfdfd"
     },
     {
       "piece": "makers/registered-mark",
@@ -165,7 +161,7 @@
             "height": 42
           },
           {
-            "piece": "makers/adidas-word",
+            "piece": "makers/adidas-word-1995-newcastle",
             "x": 509,
             "y": 151,
             "width": 20,
@@ -274,7 +270,7 @@
             "height": 42
           },
           {
-            "piece": "makers/adidas-word",
+            "piece": "makers/adidas-word-1995-newcastle",
             "x": 508,
             "y": 128.5,
             "width": 20,
