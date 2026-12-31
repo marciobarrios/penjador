@@ -7974,6 +7974,33 @@
       "label": "FC Twente Home football shirt 1995 - 1996"
     }
   ],
+  "fc-zurich-2000-home": [
+    {
+      "file": "fc-zurich-2000-home.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/z/zurich/old-zurich-football-shirt-s15232.html",
+      "label": "2000-01, front, with the green print"
+    },
+    {
+      "file": "fc-zurich-2000-home.2.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/z/zurich/old-zurich-football-shirt-s56982.html",
+      "label": "The same shirt with the black print of agri.ch and Cable & Wireless: front"
+    },
+    {
+      "file": "fc-zurich-2000-home.3.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/z/zurich/old-zurich-football-shirt-s49493.html",
+      "label": "The same shirt without a sponsor: front"
+    },
+    {
+      "file": "fc-zurich-2000-home.4.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/z/zurich/old-zurich-football-shirt-s49493.html",
+      "label": "The same shirt without a sponsor: back"
+    },
+    {
+      "file": "fc-zurich-2000-home.5.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/z/zurich/old-zurich-football-shirt-s56982.html",
+      "label": "The same shirt with the black print: back"
+    }
+  ],
   "fenerbahce-1996-home": [
     {
       "file": "fenerbahce-1996-home.jpg",
@@ -8583,6 +8610,28 @@
       "file": "grasshopper-1991-home.7.jpg",
       "page": "https://www.oldfootballshirts.com/en/teams/g/grasshoppers/old-grasshoppers-football-shirt-s44319.html",
       "label": "Grasshoppers Home football shirt 1991 - 1992"
+    }
+  ],
+  "gremio-fbpa-1995-home": [
+    {
+      "file": "gremio-fbpa-1995-home.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/g/gremio/old-gremio-football-shirt-s64859.html",
+      "label": "1995-96, front"
+    },
+    {
+      "file": "gremio-fbpa-1995-home.2.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/g/gremio/old-gremio-football-shirt-s64859.html",
+      "label": "1995-96, back"
+    },
+    {
+      "file": "gremio-fbpa-1995-home.3.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/g/gremio/old-gremio-football-shirt-s4803.html",
+      "label": "1994-96, the same design with another collar: front"
+    },
+    {
+      "file": "gremio-fbpa-1995-home.4.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/g/gremio/old-gremio-football-shirt-s4803.html",
+      "label": "1994-96, the same design with another collar: back"
     }
   ],
   "hajduk-split-1997-home": [
@@ -13729,6 +13778,18 @@
       "file": "rcd-mallorca-2002-home.4.jpg",
       "page": "https://www.oldfootballshirts.com/en/teams/m/mallorca/old-mallorca-football-shirt-s14876.html",
       "label": "Mallorca Home football shirt 2002 - 2003"
+    }
+  ],
+  "reading-1996-home": [
+    {
+      "file": "reading-1996-home.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/r/reading/old-reading-football-shirt-s142.html",
+      "label": "1996-97, front"
+    },
+    {
+      "file": "reading-1996-home.2.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/r/reading/old-reading-football-shirt-s142.html",
+      "label": "1996-97, back"
     }
   ],
   "real-betis-2000-home": [

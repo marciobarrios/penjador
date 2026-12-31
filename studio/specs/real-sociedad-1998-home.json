@@ -147,8 +147,24 @@
       ]
     },
     {
-      "type": "pattern",
-      "piece": "patterns/astore-1998-real-sociedad-shoulders"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/astore-1998-real-sociedad-shoulders"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/astore-1998-real-sociedad-shoulders-3d"
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -222,8 +238,24 @@
       ]
     },
     {
-      "type": "pattern",
-      "piece": "patterns/astore-1998-real-sociedad-shoulders"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/astore-1998-real-sociedad-shoulders"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/astore-1998-real-sociedad-shoulders-3d"
+        }
+      ]
     },
     {
       "type": "cuff-lines",

@@ -1,0 +1,420 @@
+{
+  "id": "gremio-fbpa-1995-home",
+  "team": "Grêmio FBPA",
+  "season": "1995-96",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Penalty",
+    "sponsor": "Renner",
+    "colors": ["skyblue", "black", "white"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#6fa8e2"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/penalty-1995-gremio-print",
+      "opacity": 0.2
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#1a181d",
+      "bars": [
+        [100, 149.5],
+        [343.5, 63],
+        [500.5, 63],
+        [657.5, 63]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#f6f5f1",
+      "bars": [
+        [249.5, 15.5],
+        [328, 15.5],
+        [406.5, 15.5],
+        [485, 15.5],
+        [563.5, 15.5],
+        [642, 15.5],
+        [720.5, 15.5]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#f6f5f1",
+      "path": "M335 217H415V278H335Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1a181d",
+      "path": "M297 305H668V395H297Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#6fa8e2"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/penalty-1995-gremio-print",
+      "opacity": 0.2
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1a181d",
+      "at": [-8],
+      "width": 72
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f5f1",
+      "at": [35],
+      "width": 15.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f5f1",
+      "at": [113.5],
+      "width": 15.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1a181d",
+      "at": [152.5],
+      "width": 63
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f5f1",
+      "at": [191.5],
+      "width": 15.5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8f8f98",
+      "at": [14],
+      "width": 1,
+      "opacity": 0.7,
+      "dash": [3, 1.2]
+    }
+  ],
+  "collar": {
+    "color": "#f6f5f1",
+    "buttoned": true,
+    "placket": "#b6c6dc",
+    "stand": {
+      "color": "#f1efe8"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b6c6dc",
+            "path": "M385.0 130.0L625.0 130.0L625.0 310.0L385.0 310.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#748190",
+            "path": "M509.0 130.0L625.0 130.0L625.0 310.0L509.0 310.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ebe8e0",
+            "path": "M493.0 130.0L511.0 130.0L511.0 310.0L493.0 310.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#94a0aa",
+            "path": "M465.0 290.0L469.0 262.0L479.0 247.0L493.0 240.0L509.0 240.0L523.0 247.0L533.0 262.0L537.0 290.0Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/penalty-1995-gremio-neck-label",
+            "x": 502,
+            "y": 170,
+            "width": 38
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c9c3b4",
+            "width": 1.1,
+            "path": "M399.1 134.5L399.0 145.3L393.9 152.8L403.8 160.9L403.7 171.7L398.5 179.3L408.4 187.4L408.4 198.2L403.2 205.8L413.1 213.9L413.0 224.7L407.8 232.2"
+          },
+          {
+            "type": "line",
+            "color": "#1d1c2c",
+            "width": 2.8,
+            "path": "M399.1 134.5L399.0 145.3M403.8 160.9L403.7 171.7M408.4 187.4L408.4 198.2M413.1 213.9L413.0 224.7"
+          },
+          {
+            "type": "line",
+            "color": "#c9c3b4",
+            "width": 1.1,
+            "path": "M616.8 140.2L618.4 150.6L624.6 157.9L615.8 165.7L617.4 176.1L623.6 183.4L614.8 191.2L616.4 201.6L622.6 208.9L613.8 216.7L615.4 227.1L621.6 234.4"
+          },
+          {
+            "type": "line",
+            "color": "#1d1c2c",
+            "width": 2.8,
+            "path": "M616.8 140.2L618.4 150.6M615.8 165.7L617.4 176.1M614.8 191.2L616.4 201.6M613.8 216.7L615.4 227.1"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#6fa8e2",
+            "path": "M435.0 280.0L491.0 280.0L491.0 335.0L435.0 335.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f5f1",
+            "path": "M491.0 280.0L506.5 280.0L506.5 335.0L491.0 335.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a181d",
+            "path": "M506.5 280.0L575.0 280.0L575.0 335.0L506.5 335.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#6d6a66",
+            "width": 2.4,
+            "path": "M425.0 226.0L425.0 249.0L429.0 259.5L495.0 288.5L499.0 299.0L515.0 291.5L571.0 263.5L582.0 247.0L582.0 230.0"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f5f1",
+            "path": "M439.0 176.0L424.0 226.0L425.0 249.0L429.0 258.0L495.0 287.0L507.0 266.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f5f1",
+            "path": "M567.0 176.0L582.0 224.0L582.0 246.0L571.0 262.0L515.0 290.0L500.0 298.0L496.0 294.0L507.0 266.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9b4a8",
+            "width": 1.2,
+            "path": "M507.0 266.0L496.0 284.0L495.0 287.0L429.0 258.0L425.0 249.0"
+          },
+          {
+            "type": "line",
+            "color": "#b9b4a8",
+            "width": 1.2,
+            "path": "M500.0 298.0L515.0 290.0L571.0 262.0L582.0 246.0"
+          },
+          {
+            "type": "line",
+            "color": "#efeee9",
+            "width": 1.3,
+            "path": "M513.0 303.0L537.0 304.0"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b6c6dc",
+            "path": "M379.0 89.1L619.0 89.1L619.0 236.7L379.0 236.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#748190",
+            "path": "M503.0 89.1L619.0 89.1L619.0 236.7L503.0 236.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ebe8e0",
+            "path": "M487.0 89.1L505.0 89.1L505.0 236.7L487.0 236.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#94a0aa",
+            "path": "M459.0 220.3L463.0 197.3L473.0 185.0L487.0 179.3L503.0 179.3L517.0 185.0L527.0 197.3L531.0 220.3Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/penalty-1995-gremio-neck-label",
+            "x": 496,
+            "y": 126,
+            "width": 38
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c9c3b4",
+            "width": 1.1,
+            "path": "M397.7 85.9L398.5 95.8L393.9 102.8L404.5 110.2L405.3 120.1L400.8 127.0L411.4 134.4L412.2 144.4L407.7 151.3L418.3 158.7L419.1 168.6L414.5 175.5"
+          },
+          {
+            "type": "line",
+            "color": "#1d1c2c",
+            "width": 2.8,
+            "path": "M397.7 85.9L398.5 95.8M404.5 110.2L405.3 120.1M411.4 134.4L412.2 144.4M418.3 158.7L419.1 168.6"
+          },
+          {
+            "type": "line",
+            "color": "#c9c3b4",
+            "width": 1.1,
+            "path": "M591.0 82.8L591.4 92.4L596.8 99.1L587.1 106.3L587.5 115.9L592.9 122.6L583.2 129.8L583.6 139.4L589.0 146.1L579.3 153.3L579.7 162.9L585.1 169.6"
+          },
+          {
+            "type": "line",
+            "color": "#1d1c2c",
+            "width": 2.8,
+            "path": "M591.0 82.8L591.4 92.4M587.1 106.3L587.5 115.9M583.2 129.8L583.6 139.4M579.3 153.3L579.7 162.9"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#6fa8e2",
+            "path": "M429.0 212.1L498.0 212.1L498.0 257.2L429.0 257.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f5f1",
+            "path": "M498.0 212.1L513.5 212.1L513.5 257.2L498.0 257.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a181d",
+            "path": "M513.5 212.1L569.0 212.1L569.0 257.2L513.5 257.2Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#6d6a66",
+            "width": 2.4,
+            "path": "M419.0 167.8L419.0 186.7L423.0 195.3L489.0 219.1L493.0 227.7L509.0 221.5L565.0 198.6L576.0 185.0L576.0 171.1"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f5f1",
+            "path": "M433.0 126.8L418.0 167.8L419.0 186.7L423.0 194.0L489.0 217.8L501.0 200.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f5f1",
+            "path": "M561.0 126.8L576.0 166.2L576.0 184.2L565.0 197.3L509.0 220.3L494.0 226.8L490.0 223.6L501.0 200.6Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9b4a8",
+            "width": 1.2,
+            "path": "M501.0 200.6L490.0 215.4L489.0 217.8L423.0 194.0L419.0 186.7"
+          },
+          {
+            "type": "line",
+            "color": "#b9b4a8",
+            "width": 1.2,
+            "path": "M494.0 226.8L509.0 220.3L565.0 197.3L576.0 184.2"
+          },
+          {
+            "type": "line",
+            "color": "#efeee9",
+            "width": 1.3,
+            "path": "M507.0 230.9L531.0 231.8"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#b6c6dc",
+  "pieces": [
+    {
+      "piece": "makers/penalty-1992",
+      "x": 372,
+      "y": 247,
+      "width": 82,
+      "height": 52,
+      "color": "#1a181d"
+    },
+    {
+      "piece": "crests/gremio-1995",
+      "x": 610,
+      "y": 232,
+      "width": 85
+    },
+    {
+      "piece": "sponsors/renner-1995-gremio",
+      "x": 484,
+      "y": 349.5,
+      "width": 345,
+      "height": 61,
+      "color": "#f6f5f1"
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "sponsors/renner-1995-gremio-sleeve-patch",
+      "x": 93,
+      "y": 148,
+      "width": 66,
+      "height": 77,
+      "rotate": 80
+    },
+    {
+      "piece": "sponsors/renner-1995-gremio-sleeve-patch",
+      "x": 882,
+      "y": 148,
+      "width": 66,
+      "height": 77,
+      "rotate": -80
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/g/gremio/old-gremio-football-shirt-s64859.html",
+    "https://www.oldfootballshirts.com/en/teams/g/gremio/old-gremio-football-shirt-s4803.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The main photo was taken in warm light, which turns the white to cream and the black to brown. Whites, black and light blue are corrected with the photos of page 4803.",
+    "The signatures on the shirt of the main photo are left out.",
+    "The wavy edge of the collar is drawn only as its zigzag line: the template has a straight edge.",
+    "Photos 3 and 4 are of the same design with another collar (straight lines) and other sleeves; the drawing follows the main photo."
+  ]
+}

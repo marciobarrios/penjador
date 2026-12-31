@@ -40,6 +40,11 @@
           "type": "shape",
           "color": "#27429a",
           "path": "M766 200L766 330L748 800H900V200Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1a2036",
+          "path": "M229 672H237V688H229Z"
         }
       ]
     },
@@ -66,6 +71,11 @@
           "type": "shape",
           "color": "#27429a",
           "path": "M760 200L760 330L742 800H900V200Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1a2036",
+          "path": "M223 672H231V688H223Z"
         }
       ]
     },
@@ -408,14 +418,14 @@
     {
       "piece": "makers/puma-1998-kilmarnock",
       "x": 336,
-      "y": 284,
+      "y": 264,
       "width": 67,
       "color": "#e3cb2e"
     },
     {
       "piece": "crests/kilmarnock-1998",
       "x": 647,
-      "y": 283,
+      "y": 257,
       "width": 77
     },
     {
@@ -431,6 +441,7 @@
     "The photos show the shirt on mannequins, so sizes come from the width of the stripes: seven of them, blue in the middle and white at both armholes, fill the front from shoulder to shoulder, with a strip of blue at each side below the arms. The sponsor is three stripes wide and the crest is one.",
     "The sleeves hang in every photo: their stripes were read from the first two photos and laid along the open sleeve.",
     "No photo shows the inside of the neck or its label, so the inside is plain and has no label.",
-    "The diamonds of the shiny weave are drawn faintly; the photos show them only up close."
+    "The diamonds of the shiny weave are drawn faintly; the photos show them only up close.",
+    "The small dark tab on the side seam, a little above the hem, is blurred in both photos: it is drawn plain, with no mark."
   ]
 }
