@@ -62,6 +62,10 @@
           "type": "pattern",
           "piece": "patterns/reebok-1999-sporting-script-photo",
           "opacity": 0.3
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/reebok-1999-sporting-hydromove-photo"
         }
       ]
     },
@@ -103,6 +107,10 @@
           "type": "pattern",
           "piece": "patterns/reebok-1999-sporting-script-3d",
           "opacity": 0.3
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/reebok-1999-sporting-hydromove-3d"
         }
       ]
     },
@@ -348,7 +356,7 @@
     "The page of 1999-2000 has only one photo, cut above the hem. What is below comes from photos of the same shirt on the page of 2000-01, when it was still worn.",
     "The hoops, the size of the crest and the distance to the sponsor follow the 1999-2000 photo. The bigger shirts of 2000-01 have one hoop less above the sponsor, wider hoops and a smaller crest for their width.",
     "The shield of Portugal on the left sleeve, in the photos of both pages, is the badge of the champions and is left out, as in the other shirts.",
-    "The Hydromove label near the hem is only seen on the photos of 2000-01 and is not drawn.",
+    "The Hydromove print near the hem comes from the photos of 2000-01, because the 1999-2000 photo is cut above it.",
     "The sleeves carry the mark of the maker on the right one and the sponsor on the left one, over the white that cuts the hoop, as in all the photos.",
     "The words and vectors woven in the green hoops are faint in the 1999-2000 photo; their spacing comes from the photos of 2000-01."
   ]
