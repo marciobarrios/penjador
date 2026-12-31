@@ -125,7 +125,7 @@
           {
             "type": "shape",
             "color": "#c9ab79",
-            "path": "M436 205L447 214C462 238 488 262 505 304C522 262 548 238 563 214L574 205L574 335L436 335Z"
+            "path": "M436 205L447 214C462 230 486 257 497.5 275C500.5 281 503 294 505 304C507 294 509.5 281 512.5 275C524 257 548 230 563 214L574 205L574 335L436 335Z"
           }
         ]
       },
@@ -135,7 +135,7 @@
           {
             "type": "shape",
             "color": "#1a2044",
-            "path": "M464 240Q505 234 546 240C530 258 515 280 505 304C495 280 480 258 464 240Z"
+            "path": "M472.9 243.0Q505 239 537.1 243.0C527.5 254.3 518.4 265.8 512.5 275.0C509.5 281 507 294 505 304C503 294 500.5 281 497.5 275C491.6 265.8 482.5 254.3 472.9 243.0Z"
           }
         ]
       },
@@ -146,13 +146,7 @@
             "type": "line",
             "color": "#927446",
             "width": 1.5,
-            "path": "M447 214C462 238 488 262 505 304C522 262 548 238 563 214"
-          },
-          {
-            "type": "line",
-            "color": "#a78a58",
-            "width": 0.9,
-            "path": "M438 226C452 244 476 266 497 304M572 226C558 244 534 266 513 304"
+            "path": "M447 214C462 230 486 257 497.5 275C500.5 281 503 294 505 304M505 304C507 294 509.5 281 512.5 275C524 257 548 230 563 214"
           },
           {
             "type": "line",
@@ -223,7 +217,7 @@
           {
             "type": "shape",
             "color": "#c9ab79",
-            "path": "M440.5 141.5L451.3 150.1C466.0 173.2 491.4 196.2 508.1 236.5C524.8 196.2 550.2 173.2 564.9 150.1L575.7 141.5L575.7 266.3L440.5 266.3Z"
+            "path": "M440.5 141.5L451.3 150.1C466.0 165.5 489.5 191.4 500.8 208.7C503.7 214.5 506.1 226.9 508.1 236.5C510.1 226.9 512.5 214.5 515.5 208.7C526.7 191.4 550.2 165.5 564.9 150.1L575.7 141.5L575.7 266.3L440.5 266.3Z"
           }
         ]
       },
@@ -233,7 +227,7 @@
           {
             "type": "shape",
             "color": "#1a2044",
-            "path": "M467.9 175.1Q508.1 169.3 548.3 175.1C532.6 192.4 517.9 213.5 508.1 236.5C498.3 213.5 483.6 192.4 467.9 175.1Z"
+            "path": "M476.6 178.0Q508.1 174.1 539.6 178.0C530.2 188.8 521.2 199.9 515.5 208.7C512.5 214.5 510.1 226.9 508.1 236.5C506.1 226.9 503.7 214.5 500.8 208.7C495.0 199.9 486.0 188.8 476.6 178.0Z"
           }
         ]
       },
@@ -244,13 +238,7 @@
             "type": "line",
             "color": "#927446",
             "width": 1.5,
-            "path": "M451.3 150.1C466.0 173.2 491.4 196.2 508.1 236.5C524.8 196.2 550.2 173.2 564.9 150.1"
-          },
-          {
-            "type": "line",
-            "color": "#a78a58",
-            "width": 0.9,
-            "path": "M442.4 161.7C456.2 178.9 479.7 200.1 500.3 236.5M573.8 161.7C560.0 178.9 536.5 200.1 515.9 236.5"
+            "path": "M451.3 150.1C466.0 165.5 489.5 191.4 500.8 208.7C503.7 214.5 506.1 226.9 508.1 236.5M508.1 236.5C510.1 226.9 512.5 214.5 515.5 208.7C526.7 191.4 550.2 165.5 564.9 150.1"
           },
           {
             "type": "line",
@@ -346,6 +334,7 @@
     "The badges of the league and the Champions League on the sleeves are left out.",
     "The back is longer than the front in the photos and shows below the hem with two navy bands: the template has no such tail.",
     "Of the print inside the neck only the logo, the box and the lines of text are drawn.",
-    "Measured as shares of the width of the body, laid flat (.2, .7, .9, .18, .21) and hung (main photo, .16, .4): SEGA 0.41-0.45 and 0.47-0.56; from the centre of the swoosh to the centre of the crest 0.32-0.34 and 0.40-0.50; the crest 0.09-0.10 and 0.14-0.16. Against the width of SEGA, laid flat: that distance 0.75-0.79, the crest 0.22-0.25, the swoosh 0.20. Hung shirts look narrower, so the drawing is in between: SEGA 0.46, distance 0.37, crest 0.12."
+    "Measured as shares of the width of the body, laid flat (.2, .7, .9, .18, .21) and hung (main photo, .16, .4): SEGA 0.41-0.45 and 0.47-0.56; from the centre of the swoosh to the centre of the crest 0.32-0.34 and 0.40-0.50; the crest 0.09-0.10 and 0.14-0.16. Against the width of SEGA, laid flat: that distance 0.75-0.79, the crest 0.22-0.25, the swoosh 0.20. Hung shirts look narrower, so the drawing is in between: SEGA 0.46, distance 0.37, crest 0.12.",
+    "How far the neck opens changes the navy piece under the V: a thin spike when it is closed (.5, .21), wide at the top and pinched to a spike when it is open (main photo, .2, .18). It is drawn open, as in the main photo."
   ]
 }
