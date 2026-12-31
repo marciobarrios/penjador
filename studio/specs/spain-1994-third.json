@@ -120,9 +120,9 @@
     },
     {
       "piece": "makers/registered-mark",
-      "x": 530.5,
-      "y": 210,
-      "width": 6,
+      "x": 529.8,
+      "y": 218,
+      "width": 4.6,
       "color": "#c9cfe6"
     },
     {
@@ -180,26 +180,64 @@
             "color": "#161d3e",
             "width": 1.3,
             "path": "M458 214Q478 227 498 228Q530 226 552 212"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c8142f",
+            "path": "M590 128L575 130L499 220L499 228L625 223L582 206Z"
           },
           {
             "type": "shape",
+            "color": "#c8142f",
+            "path": "M412 128L428 130L499 220L499 228L396 223L438 206Z"
+          },
+          {
+            "type": "line",
+            "color": "#141b3c",
+            "width": 1.4,
+            "path": "M402 223.6L499 228.8L619 223.6"
+          },
+          {
+            "type": "line",
+            "color": "#8e0f22",
+            "width": 1,
+            "path": "M428 130L499 220L575 130"
+          },
+          {
+            "type": "line",
+            "color": "#8e0f22",
+            "width": 1,
+            "path": "M499 220L499 228"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
             "color": "#141a38",
-            "path": "M493.6 240A5.4 5.4 0 1 0 504.4 240A5.4 5.4 0 1 0 493.6 240Z"
+            "path": "M493.6 238A5.4 5.4 0 1 0 504.4 238A5.4 5.4 0 1 0 493.6 238Z"
           },
           {
             "type": "shape",
             "color": "#35427c",
-            "path": "M494.5 239.6A4.5 4.5 0 1 0 503.5 239.6A4.5 4.5 0 1 0 494.5 239.6Z"
+            "path": "M494.5 237.6A4.5 4.5 0 1 0 503.5 237.6A4.5 4.5 0 1 0 494.5 237.6Z"
           },
           {
             "type": "shape",
             "color": "#141a38",
-            "path": "M496.90000000000003 239.6A0.7 0.7 0 1 0 498.3 239.6A0.7 0.7 0 1 0 496.90000000000003 239.6Z"
+            "path": "M496.90000000000003 237.6A0.7 0.7 0 1 0 498.3 237.6A0.7 0.7 0 1 0 496.90000000000003 237.6Z"
           },
           {
             "type": "shape",
             "color": "#141a38",
-            "path": "M499.7 239.6A0.7 0.7 0 1 0 501.09999999999997 239.6A0.7 0.7 0 1 0 499.7 239.6Z"
+            "path": "M499.7 237.6A0.7 0.7 0 1 0 501.09999999999997 237.6A0.7 0.7 0 1 0 499.7 237.6Z"
           }
         ]
       }
@@ -251,26 +289,64 @@
             "color": "#161d3e",
             "width": 1.1,
             "path": "M446 152Q474 163.500 502 163.500Q528 163.500 550 150"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c8142f",
+            "path": "M581 86L565 88L502 158L502 166L593 171L567 157Z"
           },
           {
             "type": "shape",
+            "color": "#c8142f",
+            "path": "M410 86L426 88L502 158L502 166L408 176L434 158Z"
+          },
+          {
+            "type": "line",
+            "color": "#141b3c",
+            "width": 1.4,
+            "path": "M414 176.6L502 166.8L587 171.6"
+          },
+          {
+            "type": "line",
+            "color": "#8e0f22",
+            "width": 1,
+            "path": "M426 88L502 158L565 88"
+          },
+          {
+            "type": "line",
+            "color": "#8e0f22",
+            "width": 1,
+            "path": "M502 158L502 166"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
             "color": "#141a38",
-            "path": "M496.6 174A5.4 5.4 0 1 0 507.4 174A5.4 5.4 0 1 0 496.6 174Z"
+            "path": "M496.6 175A5.4 5.4 0 1 0 507.4 175A5.4 5.4 0 1 0 496.6 175Z"
           },
           {
             "type": "shape",
             "color": "#35427c",
-            "path": "M497.5 173.6A4.5 4.5 0 1 0 506.5 173.6A4.5 4.5 0 1 0 497.5 173.6Z"
+            "path": "M497.5 174.6A4.5 4.5 0 1 0 506.5 174.6A4.5 4.5 0 1 0 497.5 174.6Z"
           },
           {
             "type": "shape",
             "color": "#141a38",
-            "path": "M499.90000000000003 173.6A0.7 0.7 0 1 0 501.3 173.6A0.7 0.7 0 1 0 499.90000000000003 173.6Z"
+            "path": "M499.90000000000003 174.6A0.7 0.7 0 1 0 501.3 174.6A0.7 0.7 0 1 0 499.90000000000003 174.6Z"
           },
           {
             "type": "shape",
             "color": "#141a38",
-            "path": "M502.7 173.6A0.7 0.7 0 1 0 504.09999999999997 173.6A0.7 0.7 0 1 0 502.7 173.6Z"
+            "path": "M502.7 174.6A0.7 0.7 0 1 0 504.09999999999997 174.6A0.7 0.7 0 1 0 502.7 174.6Z"
           }
         ]
       }
@@ -284,6 +360,7 @@
   "notes": [
     "Drawn from the only photo of the shirt on its page. The crest and the label inside the neck are too small there, so their details come from the photos of the home shirt of the same set, the second source.",
     "The page gives the year 1994 only.",
+    "The template has an open collar. Its leaves are lengthened with a drawing until they meet above the button, so the crease of the open collar still shows in the light and shadow.",
     "The fine wavy lines of the cloth in the photo are the camera catching the knit, not a print, so they are not drawn."
   ]
 }
