@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first202-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "49809eceb963fc4c",
+    "photo": "fa1de1e73c2669c9",
+    "shirt": "Fenerbahçe S.K. 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second208-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "49809eceb963fc4c",
+    "photo": "fa1de1e73c2669c9",
+    "shirt": "Fenerbahçe S.K. 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

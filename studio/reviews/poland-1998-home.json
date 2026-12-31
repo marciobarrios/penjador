@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first204-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b98c82766476743f",
+    "photo": "4bc4b1c6a34c4a18",
+    "shirt": "Poland 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second208-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b98c82766476743f",
+    "photo": "4bc4b1c6a34c4a18",
+    "shirt": "Poland 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
