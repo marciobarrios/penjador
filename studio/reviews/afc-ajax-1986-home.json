@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "p2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5df3ef9b4839cb73",
+    "photo": "bba2ecb5a233cf12",
+    "shirt": "AFC Ajax 1986-87 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second3-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5df3ef9b4839cb73",
+    "photo": "bba2ecb5a233cf12",
+    "shirt": "AFC Ajax 1986-87 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
