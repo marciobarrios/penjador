@@ -119,25 +119,25 @@
           {
             "type": "shape",
             "color": "#f8f5f2",
-            "path": "M446 218Q500 221 558 218L502 300Z"
+            "path": "M456 218Q500 221 561 218L504 295Z"
           },
           {
             "type": "line",
             "color": "#c9bfbc",
             "width": 1.2,
-            "path": "M446 218Q500 221 558 218"
+            "path": "M456 218Q500 221 561 218"
           },
           {
             "type": "line",
             "color": "#ffffff",
             "width": 1.6,
-            "path": "M446 220Q500 223 558 220"
+            "path": "M456 220Q500 223 561 220"
           },
           {
             "type": "line",
             "color": "#8d0c13",
             "width": 1.3,
-            "path": "M443 218L502 300L561 218"
+            "path": "M454 218L504 295L563 218"
           }
         ]
       },
@@ -146,8 +146,8 @@
         "pieces": [
           {
             "piece": "crests/perugia-1996-griffin",
-            "x": 503,
-            "y": 250,
+            "x": 505.5,
+            "y": 249.5,
             "width": 43
           }
         ]
@@ -196,25 +196,25 @@
           {
             "type": "shape",
             "color": "#f8f5f2",
-            "path": "M446 152Q500 155 552 152L499 232Z"
+            "path": "M453 152Q500 155 546 152L499 228Z"
           },
           {
             "type": "line",
             "color": "#c9bfbc",
             "width": 1.2,
-            "path": "M446 152Q500 155 552 152"
+            "path": "M453 152Q500 155 546 152"
           },
           {
             "type": "line",
             "color": "#ffffff",
             "width": 1.6,
-            "path": "M446 154Q500 157 552 154"
+            "path": "M453 154Q500 157 546 154"
           },
           {
             "type": "line",
             "color": "#8d0c13",
             "width": 1.3,
-            "path": "M443 152L499 232L555 152"
+            "path": "M451 152L499 228L548 152"
           }
         ]
       },
@@ -233,9 +233,9 @@
         "pieces": [
           {
             "piece": "crests/perugia-1996-griffin",
-            "x": 499.5,
-            "y": 182,
-            "width": 40
+            "x": 500,
+            "y": 181.5,
+            "width": 39
           }
         ]
       },
@@ -296,6 +296,7 @@
   "notes": [
     "The name and number of the player on the back show through the neck in the photo. They are left out, as the shirt is drawn without a number.",
     "The Galex figures of the cloth shine only where the light falls: those that can be seen in the photo are drawn, where they are. The faintest ones near the shoulders are left out.",
-    "The sleeve patch of the league is half hidden in the photos. The one drawn is the same patch of that season as on other shirts. The template stretches it differently in each picture: it is slanted halfway the other way, so it is not perfectly round in either."
+    "The sleeve patch of the league is half hidden in the photos. The one drawn is the same patch of that season as on other shirts. The template stretches it differently in each picture: it is slanted halfway the other way, so it is not perfectly round in either.",
+    "The folded collar of the template is wider than that of the real shirt (about 0.34 of the chest). The white V has to fill the space between its two leaves, so it is also wider than the real one: narrower, it would leave a gap beside them."
   ]
 }
