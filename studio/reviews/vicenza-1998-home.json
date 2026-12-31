@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next292-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ec2a55b8b728226a",
+    "photo": "6ff363dc9a0a1c31",
+    "shirt": "LR Vicenza 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next293-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ec2a55b8b728226a",
+    "photo": "6ff363dc9a0a1c31",
+    "shirt": "LR Vicenza 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

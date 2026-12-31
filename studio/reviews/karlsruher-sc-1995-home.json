@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "next285-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "247dee11560e47c3",
+    "photo": "3ebef302a4fe4ebc",
+    "shirt": "Karlsruher SC 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next287-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "247dee11560e47c3",
+    "photo": "3ebef302a4fe4ebc",
+    "shirt": "Karlsruher SC 1995-96 home",
+    "found": [
+      "Woven KSC print (photo and 3d): on the real shirt each column alternates normal KSC and mirrored KSC row by row (zoom under the sponsor at about x 320-450, y 270-400 of the photo). Ours has every word in a column facing the same way and alternates the orientation between columns instead."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next291-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f43893ce72fec531",
+    "photo": "3ebef302a4fe4ebc",
+    "shirt": "Karlsruher SC 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next293-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f43893ce72fec531",
+    "photo": "3ebef302a4fe4ebc",
+    "shirt": "Karlsruher SC 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
