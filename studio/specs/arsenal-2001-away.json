@@ -310,16 +310,16 @@
   "pieces": [
     {
       "piece": "makers/nike",
-      "x": 367,
-      "y": 258,
-      "width": 64,
+      "x": 396,
+      "y": 244,
+      "width": 56,
       "color": "#1c2247"
     },
     {
       "piece": "crests/arsenal-2001-badge",
-      "x": 620,
-      "y": 246,
-      "width": 84
+      "x": 606,
+      "y": 234,
+      "width": 66
     },
     {
       "piece": "sponsors/sega",
@@ -345,6 +345,7 @@
     "The gold goes from pale cream to tan in the photos, depending on the light: the drawing has a tone in between.",
     "The badges of the league and the Champions League on the sleeves are left out.",
     "The back is longer than the front in the photos and shows below the hem with two navy bands: the template has no such tail.",
-    "Of the print inside the neck only the logo, the box and the lines of text are drawn."
+    "Of the print inside the neck only the logo, the box and the lines of text are drawn.",
+    "Measured as shares of the width of the body, laid flat (.2, .7, .9, .18, .21) and hung (main photo, .16, .4): SEGA 0.41-0.45 and 0.47-0.56; from the centre of the swoosh to the centre of the crest 0.32-0.34 and 0.40-0.50; the crest 0.09-0.10 and 0.14-0.16. Against the width of SEGA, laid flat: that distance 0.75-0.79, the crest 0.22-0.25, the swoosh 0.20. Hung shirts look narrower, so the drawing is in between: SEGA 0.46, distance 0.37, crest 0.12."
   ]
 }
