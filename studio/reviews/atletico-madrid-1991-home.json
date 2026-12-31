@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g12-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dc7b9987bfa9bd47",
+    "photo": "6596a47099075b97",
+    "shirt": "Atlético Madrid 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second47-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dc7b9987bfa9bd47",
+    "photo": "6596a47099075b97",
+    "shirt": "Atlético Madrid 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

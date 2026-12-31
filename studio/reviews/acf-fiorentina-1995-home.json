@@ -1,0 +1,55 @@
+[
+  {
+    "reviewer": "g8-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c34dda5d5f7c8d4e",
+    "photo": "57c24f6c58175293",
+    "shirt": "ACF Fiorentina 1995-96 home",
+    "found": [
+      "Placket: real is a closed polo placket with visible small pink/red buttons under the collar; generated has no buttons at all (photo and 3d)",
+      "Placket/neck: real collar closes over a stitched fabric placket flap; generated shows an open round neck with a hard dark outline, a single dark line and an empty outlined rectangle that reads as a drawn box, not a placket (photo and 3d)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third29-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c3ef1e56ff0d4d6f",
+    "photo": "57c24f6c58175293",
+    "shirt": "ACF Fiorentina 1995-96 home",
+    "found": [
+      "Collar edge trim, both pictures: ours has a broad red outer edge with a thin white band inside, matching the main photo; but photos 4, 6, 7 and 10 of the same shirt show the opposite, a broad white outer edge with a thin red line inside. Decide which to follow; the majority of photos show white outside."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix41-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e5fe12bf804afbf0",
+    "photo": "57c24f6c58175293",
+    "shirt": "ACF Fiorentina 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second47-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e5fe12bf804afbf0",
+    "photo": "57c24f6c58175293",
+    "shirt": "ACF Fiorentina 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
