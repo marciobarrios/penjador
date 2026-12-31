@@ -122,10 +122,11 @@
         "pieces": [
           {
             "piece": "crests/brazil-1994-placket",
-            "x": 543,
-            "y": 244,
-            "width": 22,
-            "rotate": 28
+            "x": 529,
+            "y": 262,
+            "width": 24.5,
+            "rotate": 31,
+            "height": 14
           }
         ]
       },
@@ -177,10 +178,11 @@
         "pieces": [
           {
             "piece": "crests/brazil-1994-placket",
-            "x": 536,
-            "y": 189,
-            "width": 20,
-            "rotate": 28
+            "x": 524.5,
+            "y": 205,
+            "width": 22.5,
+            "rotate": 29,
+            "height": 13
           }
         ]
       },

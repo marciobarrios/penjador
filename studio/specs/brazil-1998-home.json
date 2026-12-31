@@ -192,7 +192,11 @@
       "x": 398,
       "y": 255,
       "width": 58,
-      "color": "#137a58"
+      "color": "#137a58",
+      "outline": {
+        "color": "#2b4a96",
+        "width": 1.05
+      }
     },
     {
       "piece": "crests/brazil-1998",

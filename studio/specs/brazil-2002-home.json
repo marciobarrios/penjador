@@ -75,14 +75,48 @@
       "path": "M 779 602 C 735 616 675 640 612 657 L 611 667 C 675 650 735 627 779 613 Z"
     },
     {
-      "type": "shape",
-      "color": "#1d8c3f",
-      "path": "M452 92L400 106L348 141L424 131L464 121Z"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1d8c3f",
+          "path": "M452 92L400 106L348 141L424 131L464 121Z"
+        }
+      ]
     },
     {
-      "type": "shape",
-      "color": "#1d8c3f",
-      "path": "M 523 92 L 575 106 L 627 141 L 551 131 L 511 121 Z"
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1d8c3f",
+          "path": "M452 92L400 106L348 141L424 131L462 118Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1d8c3f",
+          "path": "M 523 92 L 575 106 L 627 141 L 551 131 L 511 121 Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1d8c3f",
+          "path": "M523 92L575 106L627 141L551 131L513 118Z"
+        }
+      ]
     },
     {
       "type": "only",
@@ -147,6 +181,17 @@
   "neck": {
     "photo": [
       {
+        "on": ["stand", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/nike-2002-brazil-collar-photo",
+            "x": 499.756,
+            "y": 149.902,
+            "width": 279.785
+          }
+        ]
+      },
+      {
         "on": ["inside"],
         "pieces": [
           {
@@ -160,6 +205,17 @@
       }
     ],
     "3d": [
+      {
+        "on": ["stand", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/nike-2002-brazil-collar-3d",
+            "x": 500,
+            "y": 150,
+            "width": 280
+          }
+        ]
+      },
       {
         "on": ["inside"],
         "pieces": [
@@ -197,7 +253,7 @@
   "differences": [],
   "notes": [
     "Main photo: laid flat, 1024 pixels wide. The panels, the logo and the crest were measured on it.",
-    "The ribbed collar of the real shirt is about half as wide. The template cannot make it narrower.",
+    "The ring of the template is about twice as wide as the real collar. `makers/nike-2002-brazil-collar-*` paints a band of half the width beside the opening, and cloth and green panels over the rest, with the light of the body. The opening and the back of the collar keep the size of the template.",
     "The hem of the real shirt is curved. The template has a straight one.",
     "The numbers, the World Cup badge of the sleeve and the small Dri-Fit print that some shirts have at the hem are left out: the main photo has none.",
     "The print inside the neck cannot be read: its lines are approximate.",
