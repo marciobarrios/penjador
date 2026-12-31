@@ -1,0 +1,95 @@
+[
+  {
+    "reviewer": "g6-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e3f83225386cee96",
+    "photo": "9989fcbcfea83418",
+    "shirt": "AS Roma 1997-98 home",
+    "found": [
+      "Sleeve wolf patch (photo and 3d): the real wolf head (main photo) has two tall pointed ears standing up, a level snout pointing right and an open mouth with a long lower jaw. The generated head has a flat low top with short sideways ears, looks tipped clockwise, and the mouth is a small upward hook, so it reads as a different animal shape. Redraw the silhouette after the real patch."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix12-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6341b8573879b544",
+    "photo": "9989fcbcfea83418",
+    "shirt": "AS Roma 1997-98 home",
+    "found": [
+      "Sleeve patch (photo and 3d): the real wolf roundel is round (near circular in the photos, also on the sleeve); the generated one is a clearly squashed, narrow oval, about two thirds as wide as tall once turned upright. Widen it to a circle."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g7-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f841a9eae4aceb35",
+    "photo": "9989fcbcfea83418",
+    "shirt": "AS Roma 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second28-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f841a9eae4aceb35",
+    "photo": "9989fcbcfea83418",
+    "shirt": "AS Roma 1997-98 home",
+    "found": [
+      "Sleeve badge (photo and 3d): the round wolf-head badge is about 15-25% too small. On the main photo its height is about 0.52 of the chest DIADORA width (about 0.57 on photo 5); in ours about 0.44.",
+      "Maker (photo and 3d): the chest DIADORA wordmark is too small beside the sponsor. Real width is about 0.8 of the INA oval width (main photo, about 143 vs 179 px); ours about 0.68 (163 vs 239 px in the photo render)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix43-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "72acc5807003d176",
+    "photo": "9989fcbcfea83418",
+    "shirt": "AS Roma 1997-98 home",
+    "found": [
+      "Front tonal Colosseum print (both photo and 3d): the real one (main photo, also faintly photo 3) is a large three-quarter view of the Colosseum with a tall, stepped outer wall and tiers of arches that rises behind the crest, its top at about crest height, and runs to well below Assitalia. The generated one is a flat, symmetrical oval stadium ring that starts below the crest, just above the INA oval, so it is much lower in height (about two thirds of the real) and has no tall wall."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g14-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ba53e04728a993bb",
+    "photo": "9989fcbcfea83418",
+    "shirt": "AS Roma 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second59-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ba53e04728a993bb",
+    "photo": "9989fcbcfea83418",
+    "shirt": "AS Roma 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
