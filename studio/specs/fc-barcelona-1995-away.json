@@ -13,142 +13,153 @@
     {
       "type": "shape",
       "color": "#24849b",
-      "path": "M242.74 278.38L361.3 239.14L353.69 600.15L353.69 809.43L228.79 809.43L233.23 508.59Z"
+      "path": "M242.74 275.82L361.3 239.13L353.69 576.68L353.69 815.16L228.79 815.16L233.23 491.07Z"
     },
     {
       "type": "shape",
       "color": "#24849b",
-      "path": "M353.69 600.15L444.35 564.18L450.06 260.07L450.69 256.15L474.78 256.15L465.91 644.62L483.66 638.08L483.66 809.43L353.69 809.43Z"
+      "path": "M353.69 576.68L444.35 543.04L450.06 258.7L450.69 255.03L474.78 255.03L465.91 618.26L483.66 612.14L483.66 815.16L353.69 815.16Z"
     },
     {
       "type": "shape",
       "color": "#24849b",
-      "path": "M474.78 -21.15L593.34 -21.15L587 595.57L465.91 644.62L474.78 184.86Z"
+      "path": "M474.78 -21.15L593.34 -21.15L587 572.39L465.91 618.26L474.78 184.86Z"
     },
     {
       "type": "shape",
       "color": "#24849b",
-      "path": "M621.24 494.2L707.46 462.81L710.63 314.35L797.49 286.23L797.49 809.43L626.31 809.43Z"
+      "path": "M621.24 477.61L707.46 448.26L710.63 309.45L797.49 283.16L797.49 815.16L626.31 815.16Z"
     },
     {
       "type": "shape",
       "color": "#33278f",
-      "path": "M311.21 -21.15L337.84 -21.15L336.57 246.99L309.31 256.15Z"
+      "path": "M311.21 -21.15L337.84 -21.15L336.57 246.47L309.31 255.03Z"
     },
     {
       "type": "shape",
       "color": "#33278f",
-      "path": "M710.63 -21.15L797.49 -21.15L797.49 286.23L710.63 314.35Z"
+      "path": "M710.63 -21.15L797.49 -21.15L797.49 283.16L710.63 309.45Z"
     },
     {
       "type": "shape",
       "color": "#d23440",
-      "path": "M450.69 -21.15L474.78 -21.15L472.88 256.15L450.69 264.65Z"
+      "path": "M450.69 -21.15L474.78 -21.15L472.88 255.03L450.69 262.98Z"
     },
     {
       "type": "shape",
       "color": "#33278f",
-      "path": "M353.69 600.15L367 594.92L363.83 809.43L347.35 809.43Z"
+      "path": "M353.69 576.68L367 571.78L363.83 815.16L347.35 815.16Z"
     },
     {
       "type": "shape",
       "color": "#d23440",
-      "path": "M484.29 637.43L500.14 630.89L501.41 809.43L483.66 809.43Z"
+      "path": "M484.29 611.53L500.14 605.42L501.41 815.16L363.83 815.16L366 777L484 730Z"
+    },
+    {
+      "type": "shape",
+      "color": "#33278f",
+      "path": "M626 786L800 713L797.49 815.16L626.31 815.16Z"
     },
     {
       "type": "shape",
       "color": "#d23440",
-      "path": "M195.19 715.25L231.33 696.94L228.79 809.43L195.19 809.43Z"
+      "path": "M195.19 684.3L231.33 667.18L228.79 815.16L195.19 815.16Z"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M242.74 278.38L361.3 239.14"
+      "path": "M242.74 275.82L361.3 239.13"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M242.74 278.38L233.23 508.59L228.79 809.43"
+      "path": "M242.74 275.82L233.23 491.07L228.79 815.16"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M361.3 227.37L353.69 600.15L444.35 564.18L450.06 260.07L450.06 -21.15"
+      "path": "M361.3 227.37L353.69 576.68L444.35 543.04L450.06 258.7L450.06 -21.15"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M309.31 -21.15L309.31 256.15"
+      "path": "M309.31 -21.15L309.31 255.03"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M337.84 -21.15L336.57 246.99"
+      "path": "M337.84 -21.15L336.57 246.47"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M450.69 264.65L472.88 256.15"
+      "path": "M450.69 262.98L472.88 255.03"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M474.78 -21.15L474.78 184.86L465.91 644.62L587 595.57L593.34 -21.15"
+      "path": "M474.78 -21.15L474.78 184.86L465.91 618.26L587 572.39L593.34 -21.15"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M353.69 600.15L347.35 809.43"
+      "path": "M353.69 576.68L347.35 815.16"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M367 594.92L363.83 809.43"
+      "path": "M367 571.78L363.83 815.16"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M484.29 637.43L483.66 809.43"
+      "path": "M484.29 611.53L484 730L366 777"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M500.14 630.89L501.41 809.43"
+      "path": "M626 786L800 713"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M588.27 505.32L707.46 462.81L711.27 -21.15"
+      "path": "M500.14 605.42L501.41 815.16"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M619.97 494.2L626.31 809.43"
+      "path": "M588.27 488.01L707.46 448.26L711.27 -21.15"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M710.63 314.35L797.49 286.23"
+      "path": "M619.97 477.61L626.31 815.16"
     },
     {
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M195.19 715.25L231.33 696.94"
+      "path": "M710.63 309.45L797.49 283.16"
+    },
+    {
+      "type": "line",
+      "color": "#13263c",
+      "width": 2.3,
+      "path": "M195.19 684.3L231.33 667.18"
     },
     {
       "type": "pattern",
@@ -312,7 +323,7 @@
       "type": "cuff-lines",
       "color": "#33278f",
       "at": [3],
-      "width": 14
+      "width": 24
     }
   ],
   "collar": {
@@ -346,7 +357,7 @@
       "piece": "crests/barcelona-1995",
       "x": 579.394,
       "y": 231.29399999999998,
-      "width": 54
+      "width": 55
     }
   ],
   "neck": {
@@ -735,9 +746,9 @@
   "sources": ["https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s1987.html"],
   "differences": [],
   "notes": [
-    "The page is of one shirt, worn in 1995-96 and 1996-97. Main photo: number 1, and all the shapes of the front were measured in it.",
+    "The page is of one shirt, worn in 1995-96 and 1996-97. Main photo: number 1. The width of the shapes of the front was measured in it, and their height in photo 8, which is flat too and longer.",
     "The colour goes from green to blue with the light of each photo: it follows photo 1.",
-    "Bigger sizes, as in photo 17, also have a purple corner at the hem, at the right of the picture. The shirt of photo 1 does not show it.",
+    "The red diagonal and the purple corner at the hem are from photos 8, 15 and 17. The shirt of photo 1 is a small size and is cut just above them.",
     "The front is not symmetrical: only the sleeves and the tape are mirrored. The back, which shows a little below the hem in photo 1, does not fit in the template.",
     "In the photo picture the folds of the flap of the template still show below the V. The shirt has none."
   ]

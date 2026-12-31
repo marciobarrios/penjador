@@ -158,7 +158,7 @@
       "width": 45
     },
     {
-      "piece": "crests/barcelona-1991",
+      "piece": "crests/barcelona-1989",
       "x": 620,
       "y": 278,
       "width": 68
@@ -652,7 +652,7 @@
         ],
         "pieces": [
           {
-            "piece": "crests/barcelona-1991",
+            "piece": "crests/barcelona-1989",
             "x": 511.7,
             "y": 170.0,
             "width": 12.0
@@ -1165,7 +1165,7 @@
         ],
         "pieces": [
           {
-            "piece": "crests/barcelona-1991",
+            "piece": "crests/barcelona-1989",
             "x": 506.0,
             "y": 124.0,
             "width": 11.1
