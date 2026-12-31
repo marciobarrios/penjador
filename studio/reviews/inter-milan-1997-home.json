@@ -1,0 +1,54 @@
+[
+  {
+    "reviewer": "g4-first",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "64980717caf2e8a9",
+    "photo": "c5337b80a8ac01a3",
+    "shirt": "Inter Milan 1997-98 home",
+    "found": [
+      "V-neck inner ribbed trim: real is a mid/royal blue, about the same blue as the shirt stripes; generated is a much lighter sky blue (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "p4a-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "82af7a4f6c09049b",
+    "photo": "c5337b80a8ac01a3",
+    "shirt": "Inter Milan 1997-98 home",
+    "found": [
+      "hem lettering (both): the real INTER is bold, bright white embroidered capitals (about 0.16 of the Pirelli width); in photo and 3d it is a thin, light-weight, smaller and dimmer INTER"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second6-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "96a38374767654ae",
+    "photo": "c5337b80a8ac01a3",
+    "shirt": "Inter Milan 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third11-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "96a38374767654ae",
+    "photo": "c5337b80a8ac01a3",
+    "shirt": "Inter Milan 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

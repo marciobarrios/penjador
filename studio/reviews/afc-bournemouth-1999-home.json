@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "p3-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a867c775643ae709",
+    "photo": "90c8e1c952a01657",
+    "shirt": "AFC Bournemouth 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [
+      "inside neck label (mannequin covers the neck)"
+    ],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a867c775643ae709",
+    "photo": "90c8e1c952a01657",
+    "shirt": "AFC Bournemouth 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third11-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a867c775643ae709",
+    "photo": "90c8e1c952a01657",
+    "shirt": "AFC Bournemouth 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

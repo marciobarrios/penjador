@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "p3-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ba621cf71a820c6b",
+    "photo": "f4d904c48151a87e",
+    "shirt": "CR Flamengo 1981 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [
+      "inside neck label (no photo shows it)"
+    ],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ba621cf71a820c6b",
+    "photo": "f4d904c48151a87e",
+    "shirt": "CR Flamengo 1981 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third11-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ba621cf71a820c6b",
+    "photo": "f4d904c48151a87e",
+    "shirt": "CR Flamengo 1981 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
