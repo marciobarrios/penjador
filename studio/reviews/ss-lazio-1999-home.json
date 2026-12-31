@@ -1,0 +1,67 @@
+[
+  {
+    "reviewer": "g7-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7a2481df00eec7b6",
+    "photo": "984eee0a839f4c0d",
+    "shirt": "SS Lazio 1999-00 home",
+    "found": [
+      "Crest eagle: the real one has a defined head with beak in profile and feather detail; the generated one is a flat smooth gold silhouette with a round white blob where the head is (photo and 3d).",
+      "Collar stripes: the real white lines on the collar leaves are clean and straight; the generated ones are jagged and stair-stepped at the edges (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix41-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0649f94bc1d78ec0",
+    "photo": "984eee0a839f4c0d",
+    "shirt": "SS Lazio 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second47-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0649f94bc1d78ec0",
+    "photo": "984eee0a839f4c0d",
+    "shirt": "SS Lazio 1999-00 home",
+    "found": [
+      "Sleeve cuffs (photo and 3d, both sleeves): the real cuff has a broad light blue band at the very end, then thin white, black, thin white, light blue; the outer light blue band is about as wide as or wider than the black (close-ups .13 left and right). In ours the white/black/white sits right at the sleeve end with only a sliver of light blue outside it, and the black and white are heavier. Move the stripes inward from the end and narrow them."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g17-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4b501b76cf0b395b",
+    "photo": "984eee0a839f4c0d",
+    "shirt": "SS Lazio 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second68-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4b501b76cf0b395b",
+    "photo": "984eee0a839f4c0d",
+    "shirt": "SS Lazio 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
