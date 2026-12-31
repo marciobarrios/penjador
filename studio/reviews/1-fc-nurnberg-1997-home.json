@@ -1,0 +1,81 @@
+[
+  {
+    "reviewer": "next257-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ec11a34c0a7f4598",
+    "photo": "b4be13a9ce1dd828",
+    "shirt": "1. FC Nürnberg 1997-98 home",
+    "found": [
+      "Small tonal 1.FCN crests in the sleeve jacquard (photo and 3d, both sleeves): on the real cloth half of them are upside down, rows of upright ones alternating with rows turned 180 degrees (photo 8, back and sleeve, reads clearly). Ours are all upright.",
+      "Neck label (photo and 3d): the adidas three-bar logo on the real white label is blue (photo 2, photo 1); ours is black."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next260-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7c141e1860da4d32",
+    "photo": "b4be13a9ce1dd828",
+    "shirt": "1. FC Nürnberg 1997-98 home",
+    "found": [
+      "Sleeve tonal stripes (photo and 3d, both sleeves): on the real shirt the thin tonal stripes of the sleeves run lengthwise, from shoulder to cuff (main photo both sleeves, photo 8 hanging sleeves). Generated stripes run almost vertically like the body ones, crossing the spread sleeves at a slant, nearly along the cuff. Turn the sleeve stripe pattern with the sleeve axis."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next265-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1381cd85b46369aa",
+    "photo": "b4be13a9ce1dd828",
+    "shirt": "1. FC Nürnberg 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next267-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1381cd85b46369aa",
+    "photo": "b4be13a9ce1dd828",
+    "shirt": "1. FC Nürnberg 1997-98 home",
+    "found": [
+      "Black sleeve (photo and 3d): the real small tonal crests are barely visible, soft black-on-black discs (photos 1 and 2); ours are grey outline rings with grey letters and read as a printed pattern at first sight. Lower their contrast (and that of the grey stripes) to near the black of the cloth."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next270-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "330c463e4564f7e9",
+    "photo": "b4be13a9ce1dd828",
+    "shirt": "1. FC Nürnberg 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next272-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "330c463e4564f7e9",
+    "photo": "b4be13a9ce1dd828",
+    "shirt": "1. FC Nürnberg 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
