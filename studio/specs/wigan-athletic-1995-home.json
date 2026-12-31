@@ -1,0 +1,405 @@
+{
+  "id": "wigan-athletic-1995-home",
+  "team": "Wigan Athletic",
+  "season": "1995-96",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Puma",
+    "sponsor": "JJB Sports",
+    "colors": ["blue", "white", "green"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5f5f7"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#3542a6",
+          "path": "M349.5 0L349.5 205L337.0 800L641.0 800L628.5 205L628.5 0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#3aa066",
+          "path": "M336.5 0L336.5 205L322.0 800L267.0 800L287.5 205L287.5 0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#3542a6",
+          "path": "M275.5 0L275.5 205L253.0 800L236.0 800L260.0 205L260.0 0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#3aa066",
+          "path": "M641.5 0L641.5 205L656.0 800L711.0 800L690.5 205L690.5 0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#3542a6",
+          "path": "M702.5 0L702.5 205L725.0 800L742.0 800L718.0 205L718.0 0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f5f5f7",
+          "path": "M284.5 247H335.4V303H284.5Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#3542a6",
+          "bars": [[345.5, 284.0]]
+        },
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#3aa066",
+          "bars": [
+            [278.5, 53],
+            [643.5, 53]
+          ]
+        },
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#3542a6",
+          "bars": [
+            [247.5, 17],
+            [710.5, 17]
+          ]
+        },
+        {
+          "type": "shape",
+          "color": "#f5f5f7",
+          "path": "M277.9 247H332.1V303H277.9Z"
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1994-mesh",
+      "color": "#1b2150",
+      "opacity": 0.09
+    },
+    {
+      "type": "line",
+      "color": "#c3c6dc",
+      "width": 0.9,
+      "path": "M200 757H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5f5f7"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1994-mesh",
+      "color": "#1b2150",
+      "opacity": 0.09
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#3aa066",
+          "path": "M-7.2 77.1L10.9 176.4L75.8 164.6L57.7 65.3Z"
+        },
+        {
+          "type": "shape",
+          "color": "#3aa066",
+          "path": "M982.2 77.1L964.1 176.4L899.2 164.6L917.3 65.3Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f5f5f7",
+          "path": "M10.9 176.4L17.5 212.8L82.4 201.0L75.8 164.6Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f5f5f7",
+          "path": "M964.1 176.4L957.5 212.8L892.6 201.0L899.2 164.6Z"
+        },
+        {
+          "type": "shape",
+          "color": "#3542a6",
+          "path": "M17.5 212.8L54.1 414.5L119.1 402.7L82.4 201.0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#3542a6",
+          "path": "M957.5 212.8L920.9 414.5L855.9 402.7L892.6 201.0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#c9cbd6",
+          "path": "M57.7 65.3L119.1 402.7L120.0 402.6L58.6 65.1Z"
+        },
+        {
+          "type": "shape",
+          "color": "#c9cbd6",
+          "path": "M917.3 65.3L855.9 402.7L855.0 402.6L916.4 65.1Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#3aa066",
+          "path": "M-11.0 56.4L7.8 159.7L68.8 148.6L50.0 45.3Z"
+        },
+        {
+          "type": "shape",
+          "color": "#3aa066",
+          "path": "M986.0 56.4L967.2 159.7L906.2 148.6L925.0 45.3Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f5f5f7",
+          "path": "M7.8 159.7L14.6 197.1L75.6 186.0L68.8 148.6Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f5f5f7",
+          "path": "M967.2 159.7L960.4 197.1L899.4 186.0L906.2 148.6Z"
+        },
+        {
+          "type": "shape",
+          "color": "#3542a6",
+          "path": "M14.6 197.1L54.1 414.5L115.1 403.4L75.6 186.0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#3542a6",
+          "path": "M960.4 197.1L920.9 414.5L859.9 403.4L899.4 186.0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#c9cbd6",
+          "path": "M50.0 45.3L115.1 403.4L116.0 403.3L50.9 45.1Z"
+        },
+        {
+          "type": "shape",
+          "color": "#c9cbd6",
+          "path": "M925.0 45.3L859.9 403.4L859.0 403.3L924.1 45.1Z"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#f7f7f8",
+    "trims": [
+      {
+        "from": 0.9,
+        "to": 1.2,
+        "color": "#3b44a4"
+      },
+      {
+        "from": 0.7,
+        "to": 0.81,
+        "color": "#27a07d"
+      }
+    ],
+    "stand": {
+      "color": "#f7f7f8"
+    },
+    "placket": "#3542a6"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f8",
+            "path": "M436 215L486 294H535L572 215L564 198L504 268L450 198Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9bdd8",
+            "width": 0.8,
+            "path": "M436 215L486 294M535 294L572 215"
+          },
+          {
+            "type": "line",
+            "color": "#3b44a4",
+            "width": 1.3,
+            "path": "M486 294H535"
+          },
+          {
+            "type": "line",
+            "color": "#3b44a4",
+            "width": 5.6,
+            "path": "M449 199L503 269"
+          },
+          {
+            "type": "line",
+            "color": "#3b44a4",
+            "width": 5.6,
+            "path": "M565 199L505 269L495 279L491 294"
+          },
+          {
+            "type": "line",
+            "color": "#8d94cf",
+            "width": 0.7,
+            "path": "M566.8 200.6L506.8 270.6L496.8 280.5L493 293.4"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f8",
+            "path": "M436 160L481 240H525L562 160L551 130L501.5 214L444 130Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9bdd8",
+            "width": 0.8,
+            "path": "M436 160L481 240M525 240L562 160"
+          },
+          {
+            "type": "line",
+            "color": "#3b44a4",
+            "width": 1.3,
+            "path": "M481 240H525"
+          },
+          {
+            "type": "line",
+            "color": "#3b44a4",
+            "width": 5.6,
+            "path": "M443 131L500.5 215"
+          },
+          {
+            "type": "line",
+            "color": "#3b44a4",
+            "width": 5.6,
+            "path": "M552 131L502.5 215L492.5 225L488.5 240"
+          },
+          {
+            "type": "line",
+            "color": "#8d94cf",
+            "width": 0.7,
+            "path": "M553.8 132.6L504.3 216.6L494.3 226.5L490.5 239.4"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#4853ac",
+  "pieces": [
+    {
+      "piece": "makers/puma-1997-metz",
+      "x": 311,
+      "y": 275,
+      "width": 69,
+      "color": "#1c1b20"
+    },
+    {
+      "piece": "crests/wigan-athletic-1995",
+      "x": 664,
+      "y": 256,
+      "width": 95
+    },
+    {
+      "piece": "sponsors/jjb-1995-wigan",
+      "x": 489,
+      "y": 368,
+      "width": 275,
+      "color": "#f7f7f9"
+    },
+    {
+      "piece": "makers/puma-1995-wigan-side-tag",
+      "x": 766,
+      "y": 598,
+      "width": 16
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/w/wigan-athletic/old-wigan-athletic-football-shirt-s2080.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from three photos: the front and the back of one shirt on a dummy, 974 pixels wide, and a small one of another shirt laid flat.",
+    "On the dummy the sides turn away, so the stripes look closer to the side seams at the hem and the middle panel and the sponsor look wider than they are. The widths follow the photo laid flat, where the panel is 54% of the chest and the sponsor 50%. They are a little narrower here, so that the outer blue line stays on the body at the armholes of the templates.",
+    "The photo with the dummy shows the outer blue line going behind the side seam near the hem. Laid flat it goes on beside the green stripe, as it is drawn.",
+    "The cuffs are green, white and blue only on the front; the back of the cuffs is all blue.",
+    "The dummy hides the inside of the neck and its label: the inside is drawn plain blue, without a label.",
+    "The black tag of the side seam hangs outside the shirt in the photo. The templates have no cloth there, so it is drawn at the edge. Its small golden words cannot be read and are drawn as dashes."
+  ],
+  "smoothed": {
+    "photo": [[478, 294, 62, 30]],
+    "3d": [
+      [445.5, 162, 12, 8],
+      [544, 162, 12, 8],
+      [446.0, 168, 12, 6],
+      [540.5, 168, 12, 6],
+      [447.9, 171, 12, 6],
+      [539.0, 171, 12, 6],
+      [449.9, 174, 12, 6],
+      [537.5, 174, 12, 6],
+      [451.9, 177, 12, 6],
+      [536.0, 177, 12, 6],
+      [454.0, 180, 12, 6],
+      [534.6, 180, 12, 6],
+      [456.2, 183, 12, 6],
+      [533.2, 183, 12, 6],
+      [458.5, 186, 12, 6],
+      [531.9, 186, 12, 6],
+      [460.7, 189, 12, 6],
+      [530.4, 189, 12, 6],
+      [462.8, 192, 12, 6],
+      [528.6, 192, 12, 6],
+      [464.9, 195, 12, 6],
+      [526.8, 195, 12, 6],
+      [467.0, 198, 12, 6],
+      [525.0, 198, 12, 6],
+      [469.1, 201, 12, 6],
+      [522.6, 201, 12, 6],
+      [471.2, 204, 12, 6],
+      [520.2, 204, 12, 6],
+      [473.3, 207, 12, 6],
+      [517.8, 207, 12, 6],
+      [475.6, 210, 12, 6],
+      [515.4, 210, 12, 6],
+      [478.0, 213, 12, 6],
+      [513.0, 213, 12, 6],
+      [480.4, 216, 12, 6],
+      [510.6, 216, 12, 6],
+      [482.7, 219, 12, 6],
+      [508.2, 219, 12, 6],
+      [484.8, 222, 12, 6],
+      [506.0, 222, 12, 6],
+      [486.8, 225, 12, 6],
+      [503.8, 225, 12, 6],
+      [488.9, 228, 12, 6],
+      [501.5, 228, 12, 6],
+      [490.9, 231, 12, 6],
+      [499.2, 231, 12, 6]
+    ]
+  }
+}
