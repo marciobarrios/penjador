@@ -38,12 +38,12 @@
         {
           "type": "shape",
           "color": "#cd2235",
-          "path": "M260 100L210 106L184 134L197 322L260 322Z"
+          "path": "M-72.9 51.4L291.2 -14.8L313.9 110.1L-50.1 176.4Z"
         },
         {
           "type": "shape",
           "color": "#cd2235",
-          "path": "M132 60L130 90L46 236L20 262L-60 262V60Z"
+          "path": "M-27.1 303.3L337 237.1L364.6 388.6L0.5 454.8Z"
         }
       ]
     },
@@ -55,12 +55,12 @@
         {
           "type": "shape",
           "color": "#cd2235",
-          "path": "M260 100L210 106L184 134L197 322L260 322Z"
+          "path": "M-72.9 51.4L291.2 -14.8L313.9 110.1L-50.1 176.4Z"
         },
         {
           "type": "shape",
           "color": "#cd2235",
-          "path": "M132 60L130 90L46 236L20 262L-60 262V60Z"
+          "path": "M-27.1 303.3L337 237.1L364.6 388.6L0.5 454.8Z"
         }
       ]
     }
@@ -233,6 +233,7 @@
     "Drawn from the photos of four shirts of one page, all with Dexim as sponsor. The main one has short sleeves; the other three have long ones.",
     "The main shirt hangs with its sides folded back, so its stripes lean. Their widths come from the shirt photographed flat.",
     "Other shirts of these years carry Classic or no sponsor and have their own pages.",
-    "The label inside the neck is blank in the photos."
+    "The label inside the neck is blank in the photos.",
+    "On the sleeves the red stripe along the top, the white one in the middle and the red one under the arm follow the main shirt, whose sleeves are short. Its sleeves hang folded, so the white at the top of the shoulder in the photos is the slant of the fold; here the sleeves are flat and the stripes go straight from the seam to the cuff."
   ]
 }
