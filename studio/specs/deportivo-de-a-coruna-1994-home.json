@@ -1,0 +1,349 @@
+{
+  "id": "deportivo-de-a-coruna-1994-home",
+  "team": "Deportivo de A Coruña",
+  "season": "1994-95",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#eeeef1"
+    },
+    {
+      "type": "shape",
+      "color": "#17409f",
+      "path": "M150 -10H830V142H150Z"
+    },
+    {
+      "type": "shape",
+      "color": "#17409f",
+      "path": "M150 200H454V322H382V282H150Z"
+    },
+    {
+      "type": "shape",
+      "color": "#17409f",
+      "path": "M526 200H598V322H526Z"
+    },
+    {
+      "type": "shape",
+      "color": "#17409f",
+      "path": "M684 200H830V282H684Z"
+    },
+    {
+      "type": "shape",
+      "color": "#17409f",
+      "path": "M150 342H298V454H311V800H150ZM682 342H830V800H669V454H682Z"
+    },
+    {
+      "type": "shape",
+      "color": "#17409f",
+      "path": "M382 454H454V800H382ZM526 454H598V800H526Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#eeeef1"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#17409f",
+          "path": "M255 50L176 80L180 104L212 128L255 141Z"
+        },
+        {
+          "type": "shape",
+          "color": "#17409f",
+          "path": "M720 50L799 80L795 104L763 128L720 141Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#17409f",
+          "path": "M255 50L176 80L180 108L212 138L255 160Z"
+        },
+        {
+          "type": "shape",
+          "color": "#17409f",
+          "path": "M720 50L799 80L795 108L763 138L720 160Z"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#17409f",
+      "at": [14, 75],
+      "width": 30
+    }
+  ],
+  "collar": {
+    "color": "#1b5fb4",
+    "trims": [
+      {
+        "from": 0.84,
+        "to": 1.1,
+        "color": "#d9dccf"
+      }
+    ],
+    "stand": {
+      "color": "#1b5fb4"
+    },
+    "placket": "#d9dccf",
+    "buttoned": true
+  },
+  "inside": "#6f9bd2",
+  "pieces": [
+    {
+      "piece": "makers/umbro-1994-embroidered",
+      "x": 334,
+      "y": 239,
+      "width": 72,
+      "color": "#f1f1f4"
+    },
+    {
+      "piece": "makers/registered-mark",
+      "x": 359,
+      "y": 246,
+      "width": 6,
+      "color": "#f1f1f4"
+    },
+    {
+      "piece": "crests/deportivo-1994",
+      "x": 641,
+      "y": 223,
+      "width": 80
+    },
+    {
+      "piece": "sponsors/feiraco",
+      "x": 490,
+      "y": 389,
+      "width": 366,
+      "height": 104
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eeeef1",
+            "path": "M420.0 164.0L600.0 164.0L600.0 324.0L420.0 324.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17409f",
+            "path": "M427.8 164.0L564.4 164.0L564.4 243.4L427.8 243.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17409f",
+            "path": "M390.7 300.0L461.0 300.0L461.0 324.0L390.7 324.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17409f",
+            "path": "M531.2 300.0L601.5 300.0L601.5 324.0L531.2 324.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d9dccf",
+            "path": "M419.0 170.0L419.0 206.0L481.0 300.0L523.0 300.0L594.0 206.0L594.0 170.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b5fb4",
+            "path": "M426.0 173.0L440.0 205.0L495.0 299.0L509.0 299.0L573.0 205.0L576.0 173.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6f9bd2",
+            "path": "M425.0 143.0L432.0 173.0L446.0 204.0L502.0 284.0L567.0 204.0L570.0 173.0L577.0 143.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e9ec",
+            "path": "M444.0 214.0L474.0 209.0L502.0 207.0L532.0 206.0L569.0 206.0L567.0 204.0L502.0 284.0L446.0 204.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9bcc4",
+            "width": 1.2,
+            "path": "M444.0 214.0L474.0 209.0L502.0 207.0L532.0 206.0L569.0 206.0"
+          },
+          {
+            "type": "line",
+            "color": "#b9bcae",
+            "width": 0.9,
+            "path": "M419.0 206.0L481.0 300.0L523.0 300.0L594.0 206.0"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-deportivo-neck",
+            "x": 505,
+            "y": 231,
+            "width": 24
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-deportivo-label",
+            "x": 500,
+            "y": 164,
+            "width": 50
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b5fb4",
+            "path": "M420.0 136.0L584.0 136.0L580.0 149.0L540.0 151.0L500.0 152.0L445.0 150.5L424.0 151.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#174f9d",
+            "width": 2.2,
+            "path": "M424.0 151.5L445.0 151.0L500.0 152.5L540.0 151.5L580.0 149.5"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b5fb4",
+            "path": "M420 62H427.500V86H420ZM561 58H568V82H561Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eeeef1",
+            "path": "M420.0 112.0L600.0 112.0L600.0 272.0L420.0 272.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17409f",
+            "path": "M437.0 112.0L567.0 112.0L567.0 179.5L437.0 179.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17409f",
+            "path": "M401.7 233.5L468.6 233.5L468.6 272.0L401.7 272.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17409f",
+            "path": "M535.4 233.5L602.3 233.5L602.3 272.0L535.4 272.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d9dccf",
+            "path": "M425.0 118.0L425.0 154.0L480.0 245.0L522.0 245.0L570.0 152.0L570.0 116.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b5fb4",
+            "path": "M426.0 115.0L443.0 153.0L494.0 244.0L508.0 244.0L552.0 151.0L564.0 113.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6f9bd2",
+            "path": "M425.0 85.0L432.0 115.0L449.0 152.0L501.0 230.0L546.0 150.0L558.0 113.0L565.0 83.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e8e9ec",
+            "path": "M447.0 160.0L473.0 155.0L501.0 153.0L531.0 152.0L548.0 152.0L546.0 150.0L501.0 230.0L449.0 152.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9bcc4",
+            "width": 1.2,
+            "path": "M447.0 160.0L473.0 155.0L501.0 153.0L531.0 152.0L548.0 152.0"
+          },
+          {
+            "type": "line",
+            "color": "#b9bcae",
+            "width": 0.9,
+            "path": "M425.0 154.0L480.0 245.0L522.0 245.0L570.0 152.0"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-deportivo-neck",
+            "x": 504,
+            "y": 176,
+            "width": 22
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-deportivo-label",
+            "x": 499,
+            "y": 118.3,
+            "width": 45
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#174f9d",
+            "width": 2.2,
+            "path": "M427.0 96.5L446.0 103.5L470.0 107.8L502.0 109.0L530.0 107.0L546.0 102.5L561.0 95.5"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s5187.html",
+    "https://www.oldfootballshirts.com/en/teams/d/deportivo-la-coruna/old-deportivo-la-coruna-football-shirt-s29592.html"
+  ],
+  "notes": [
+    "The page dates the shirt 1994 - 1996. The third photo is the shirt of 1993-94, with the same design of stripes and another neck: it is only there for the crest and the stripes.",
+    "The photo is on a hanger, with the shoulders falling: the rows are drawn level, as when it lies flat.",
+    "The shirt of 1993-94 has crests woven in the cloth. None can be seen in the photos of this one, so it is drawn plain.",
+    "The small shield inside the neck and the label are too blurred to read: only their shapes are drawn."
+  ],
+  "differences": []
+}

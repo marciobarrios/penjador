@@ -1,0 +1,388 @@
+{
+  "id": "atletico-madrid-1991-home",
+  "team": "Atlético Madrid",
+  "season": "1991-92",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1991-atletico"
+    },
+    {
+      "type": "shape",
+      "color": "#e9e7e4",
+      "path": "M295 204H373V290H295Z"
+    },
+    {
+      "type": "shape",
+      "color": "#e9e7e4",
+      "path": "M196 130H218V300L203 430H196ZM762 130H784V430H777L762 300Z"
+    },
+    {
+      "type": "shape",
+      "color": "#cf2a22",
+      "path": "M196 60L238 66L226 130L214 230H196Z"
+    },
+    {
+      "type": "shape",
+      "color": "#cf2a22",
+      "path": "M784 60L742 66L754 130L766 230H784Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f0eff2",
+      "path": "M279 284H701V430H279Z"
+    },
+    {
+      "type": "line",
+      "color": "#cfcdd2",
+      "width": 1,
+      "path": "M279 284H701V430H279Z"
+    },
+    {
+      "type": "line",
+      "color": "#dad8dc",
+      "width": 0.8,
+      "path": "M282.500 287.500H697.500V426.500H282.500Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#e9e7e4"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#cf2a22",
+      "at": [4],
+      "width": 44
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#cf2a22",
+      "at": [142],
+      "width": 76
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1991-cats",
+          "opacity": 0.34,
+          "moved": {
+            "from": [90, 200],
+            "to": [118, 200],
+            "rotate": 72
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1991-cats",
+          "opacity": 0.34,
+          "moved": {
+            "from": [90, 200],
+            "to": [857, 200],
+            "rotate": -72
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#b9a9a5",
+      "at": [21],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#cf2a22",
+    "trims": [
+      {
+        "from": -0.1,
+        "to": 0.42,
+        "color": "#eceae8"
+      }
+    ],
+    "stand": {
+      "color": "#eceae8"
+    },
+    "placket": "#cf2a22",
+    "buttoned": true
+  },
+  "inside": "#d9928d",
+  "pieces": [
+    {
+      "piece": "makers/puma-1991",
+      "x": 334,
+      "y": 240,
+      "width": 57
+    },
+    {
+      "piece": "crests/atletico-madrid-1991",
+      "x": 652,
+      "y": 230,
+      "width": 71
+    },
+    {
+      "piece": "sponsors/marbella-1991",
+      "x": 490,
+      "y": 357,
+      "width": 374,
+      "height": 100
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9e7e4",
+            "path": "M420.0 164.0L600.0 164.0L600.0 324.0L420.0 324.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2a22",
+            "path": "M458.0 164.0L534.1 164.0L534.1 324.0L458.0 324.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf2a22",
+            "path": "M417.0 170.0L417.0 206.0L502.0 303.0L596.0 206.0L596.0 170.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9d3cf",
+            "path": "M425.0 143.0L432.0 173.0L446.0 204.0L502.0 262.0L567.0 204.0L570.0 173.0L577.0 143.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9928d",
+            "path": "M458.0 143.0L458.0 216.5L502.0 262.0L534.1 233.3L534.1 143.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#a81d18",
+            "width": 1.1,
+            "path": "M417.0 206.0L502.0 303.0L596.0 206.0"
+          },
+          {
+            "type": "line",
+            "color": "#e2493c",
+            "width": 1,
+            "path": "M442.5 206.0L501.0 267.0"
+          },
+          {
+            "type": "line",
+            "color": "#e2493c",
+            "width": 1,
+            "path": "M570.5 206.0L503.0 267.0"
+          },
+          {
+            "type": "line",
+            "color": "#a81d18",
+            "width": 1.2,
+            "path": "M502.0 262.0L480.7 283.3"
+          },
+          {
+            "type": "line",
+            "color": "#a81d18",
+            "width": 1,
+            "path": "M446.0 204.0L502.0 262.0L567.0 204.0"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1991-label",
+            "x": 505,
+            "y": 170,
+            "width": 56
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eceae8",
+            "path": "M420.0 136.0L584.0 136.0L580.0 149.0L540.0 151.0L500.0 152.0L445.0 150.5L424.0 151.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#cf2a22",
+            "width": 9,
+            "path": "M424.0 151.5L445.0 151.0L500.0 152.5L540.0 151.5L580.0 149.5"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#bdb8b4",
+            "width": 0.9,
+            "path": "M394.0 233.0L464.0 209.0"
+          },
+          {
+            "type": "line",
+            "color": "#bdb8b4",
+            "width": 0.9,
+            "path": "M625.0 232.0L564.0 213.0"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eceae8",
+            "path": "M420 62H427.500V86H420ZM561 58H568V82H561Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9e7e4",
+            "path": "M420.0 112.0L600.0 112.0L600.0 272.0L420.0 272.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2a22",
+            "path": "M465.8 112.0L538.2 112.0L538.2 272.0L465.8 272.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf2a22",
+            "path": "M423.0 118.0L423.0 154.0L501.0 246.0L572.0 152.0L572.0 116.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9d3cf",
+            "path": "M425.0 85.0L432.0 115.0L449.0 152.0L501.0 207.0L546.0 150.0L558.0 113.0L565.0 83.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9928d",
+            "path": "M465.8 85.0L465.8 169.7L501.0 207.0L538.2 159.9L538.2 85.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#a81d18",
+            "width": 1.1,
+            "path": "M423.0 154.0L501.0 246.0L572.0 152.0"
+          },
+          {
+            "type": "line",
+            "color": "#e2493c",
+            "width": 1,
+            "path": "M445.5 154.0L500.0 212.0"
+          },
+          {
+            "type": "line",
+            "color": "#e2493c",
+            "width": 1,
+            "path": "M549.5 152.0L502.0 212.0"
+          },
+          {
+            "type": "line",
+            "color": "#a81d18",
+            "width": 1.2,
+            "path": "M501.0 207.0L480.7 227.3"
+          },
+          {
+            "type": "line",
+            "color": "#a81d18",
+            "width": 1,
+            "path": "M449.0 152.0L501.0 207.0L546.0 150.0"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1991-label",
+            "x": 504,
+            "y": 123.3,
+            "width": 50
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cf2a22",
+            "width": 9,
+            "path": "M427.0 96.5L446.0 103.5L470.0 107.8L502.0 109.0L530.0 107.0L546.0 102.5L561.0 95.5"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#bdb8b4",
+            "width": 0.9,
+            "path": "M405.0 176.0L453.0 155.0"
+          },
+          {
+            "type": "line",
+            "color": "#bdb8b4",
+            "width": 0.9,
+            "path": "M593.0 170.0L543.0 152.0"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/a/atletico-madrid/old-atletico-madrid-football-shirt-s94231.html",
+    "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid"
+  ],
+  "notes": [
+    "The page of the photos dates the shirt 1991 - 1992 in its title and 1990/91 in its text. Wikipedia gives Puma and Marbella for 1990-93, and the same drawing for both seasons, so it fits both.",
+    "The sponsor is a white patch sewn on the shirt, as in the photo.",
+    "The pumas woven in the cloth shine lighter than it; how strongly depends on the light.",
+    "The shirt in the photo is longer than the template, so what is on the chest is closer together here.",
+    "The small print of the label inside the neck cannot be read and is left out."
+  ],
+  "differences": []
+}
