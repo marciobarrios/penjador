@@ -211,9 +211,9 @@
   "pieces": [
     {
       "piece": "crests/rc-strasbourg-1997",
-      "x": 622.8,
+      "x": 632,
       "y": 258.8,
-      "width": 64
+      "width": 70.5
     },
     {
       "piece": "sponsors/radiateur-adler-1997-strasbourg",
