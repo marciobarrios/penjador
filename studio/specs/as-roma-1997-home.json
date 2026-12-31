@@ -77,14 +77,14 @@
       "piece": "makers/diadora-1997",
       "x": 490,
       "y": 220,
-      "width": 122,
+      "width": 127,
       "color": "#f4eff1"
     },
     {
       "piece": "crests/roma-1997",
       "x": 490,
       "y": 281,
-      "width": 64
+      "width": 67
     },
     {
       "piece": "sponsors/ina-assitalia-1997",
@@ -231,6 +231,23 @@
         ]
       },
       {
+        "on": ["stand", "collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#951a34",
+            "width": 5,
+            "path": "M573.0 89.6C572.1 91.5 569.8 97.2 567.6 101.2C565.4 105.2 562.4 109.7 559.6 113.7C556.8 117.7 554.7 121.0 550.7 125.3C546.7 129.6 540.4 135.7 535.5 139.6C530.6 143.5 523.8 147.3 521.5 148.8"
+          },
+          {
+            "type": "line",
+            "color": "#ef7f22",
+            "width": 5,
+            "path": "M577.0 92.6C576.1 94.5 573.8 100.2 571.6 104.2C569.4 108.2 566.4 112.7 563.6 116.7C560.8 120.7 558.7 124.0 554.7 128.3C550.7 132.6 544.4 138.7 539.5 142.6C534.6 146.5 527.8 150.3 525.5 151.8"
+          }
+        ]
+      },
+      {
         "on": ["inside"],
         "layers": [
           {
@@ -265,6 +282,16 @@
             "x": 502,
             "y": 121.5,
             "width": 116
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#951a34",
+            "path": "M536 106H552V117.6H536Z"
           }
         ]
       },
@@ -348,6 +375,7 @@
     "The mark on the front is a view of the Colosseum in the same colour as the cloth. No photo shows all of it, so its small lines are simplified.",
     "The wolf is only on the wearer's left sleeve. The league badge of photo 6 was added for matches and is left out.",
     "The raglan sleeves are drawn on the body because the template joins the sleeves at the armhole.",
-    "The white Diadora tag sticks out of the side seam. The template cannot go past its outline, so it is drawn lying on the edge."
+    "The white Diadora tag sticks out of the side seam. The template cannot go past its outline, so it is drawn lying on the edge.",
+    "Photo 1 was taken from above, so what is high on the shirt looks larger in it and what is low looks smaller. Sizes follow photos 3 and 5, taken straight on: the word Diadora is 0.7 of the width of the INA oval there (0.8 in photo 1), and the words as roma 0.46 (0.33 in photo 1)."
   ]
 }
