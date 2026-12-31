@@ -24,22 +24,22 @@
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M395.0 0H291.0V236H395.0Z"
+          "path": "M396 0H266V236H396Z"
         },
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M397.4 388H292.9L298.0 800H404.0Z"
+          "path": "M398 388H267.5L273 800H405Z"
         },
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M583.0 0H687.0V236H583.0Z"
+          "path": "M582 0H712V236H582Z"
         },
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M580.6 388H685.1L680.0 800H574.0Z"
+          "path": "M580 388H710.5L705 800H573Z"
         }
       ]
     },
@@ -50,22 +50,22 @@
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M393.5 0H289.5V236H393.5Z"
+          "path": "M394.5 0H264.5V236H394.5Z"
         },
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M395.9 388H291.4L296.5 800H402.5Z"
+          "path": "M396.5 388H266.0L271.5 800H403.5Z"
         },
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M581.5 0H685.5V236H581.5Z"
+          "path": "M580.5 0H710.5V236H580.5Z"
         },
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M579.1 388H683.6L678.5 800H572.5Z"
+          "path": "M578.5 388H709.0L703.5 800H571.5Z"
         }
       ]
     },
@@ -183,23 +183,23 @@
   "pieces": [
     {
       "piece": "crests/fc-groningen-1991",
-      "x": 341,
+      "x": 331,
       "y": 181,
-      "width": 93
+      "width": 103
     },
     {
       "piece": "makers/puma-1990-koln",
-      "x": 637,
+      "x": 648,
       "y": 180,
-      "width": 62,
+      "width": 69,
       "color": "#f3f4f0"
     },
     {
       "piece": "sponsors/pioneer-1991-groningen",
       "x": 490,
       "y": 308,
-      "width": 340,
-      "height": 69.4
+      "width": 396,
+      "height": 80.8
     }
   ],
   "sources": [
@@ -212,7 +212,8 @@
     "The dummy narrows and folds the cloth, so the green stripes seem to come together at the hem. They are drawn almost straight, as on the back.",
     "The stripe of the sleeve lies along its top edge and goes on behind: the front only shows about half of it.",
     "The hexagon of the crest was checked with the present logo in Commons; the ring, the words and the thinner gaps are those of the photos. The crest looks turned there because of the folds, and is drawn upright.",
-    "The dummy hides the label inside the neck: it is not drawn."
+    "The dummy hides the label inside the neck: it is not drawn.",
+    "No photo shows the shirt laid flat. The dummy hides part of its width, so the words and the green blocks were sized against each other: the words are about three times as wide as a block."
   ],
   "smoothed": {
     "photo": [

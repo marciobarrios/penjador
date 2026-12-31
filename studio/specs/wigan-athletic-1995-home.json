@@ -214,8 +214,8 @@
         "color": "#3b44a4"
       },
       {
-        "from": 0.7,
-        "to": 0.81,
+        "from": 0.56,
+        "to": 0.72,
         "color": "#27a07d"
       }
     ],
@@ -305,6 +305,21 @@
             "color": "#8d94cf",
             "width": 0.7,
             "path": "M553.8 132.6L504.3 216.6L494.3 226.5L490.5 239.4"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "collar", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f8",
+            "path": "M417 72H430V92H417Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f7f8",
+            "path": "M560 72H573V92H560Z"
           }
         ]
       }
