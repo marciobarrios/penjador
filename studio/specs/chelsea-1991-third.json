@@ -1,0 +1,448 @@
+{
+  "id": "chelsea-1991-third",
+  "team": "Chelsea",
+  "season": "1991-93",
+  "kind": "third",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7de0b"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1991-chelsea",
+      "color": "#fff59a",
+      "opacity": 0.42
+    },
+    {
+      "type": "shape",
+      "color": "#1f3aa6",
+      "path": "M196.0 422.0L388.0 475.0L420.0 385.0L524.0 420.0L555.0 377.0L602.0 396.0L760.0 105.0L776.0 123.0L613.0 423.0L568.0 403.0L536.0 451.0L438.0 418.0L406.0 505.0L196.0 454.0Z"
+    },
+    {
+      "type": "line",
+      "color": "#1a2350",
+      "width": 2.1,
+      "path": "M388.0 398.0L368.0 454.0M381.1 398.7L362.1 451.9M374.2 399.4L356.2 449.8M367.3 400.1L350.3 447.7M360.4 400.8L344.4 445.6M353.5 401.5L338.5 443.5M346.6 402.2L332.6 441.4M339.7 402.9L326.7 439.3M332.8 403.6L320.8 437.2M325.9 404.3L314.9 435.1M319.0 405.0L309.0 433.0M312.1 405.7L303.1 430.9M305.2 406.4L297.2 428.8M298.3 407.1L291.3 426.7M291.4 407.8L285.4 424.6M284.5 408.5L279.5 422.5M277.6 409.2L273.6 420.4M270.7 409.9L267.7 418.3M263.8 410.6L261.8 416.2M256.9 411.3L255.9 414.1M562.0 419.0L540.0 474.0M567.3 421.4L546.4 473.8M572.7 423.9L552.8 473.6M578.0 426.3L559.1 473.4M583.3 428.7L565.5 473.2M588.7 431.1L571.9 473.0M594.0 433.6L578.3 472.9M599.3 436.0L584.7 472.7M604.7 438.4L591.0 472.5M610.0 440.9L597.4 472.3M615.3 443.3L603.8 472.1M620.7 445.7L610.2 471.9M626.0 448.1L616.6 471.7M631.3 450.6L623.0 471.5M636.7 453.0L629.3 471.3M642.0 455.4L635.7 471.1M647.3 457.9L642.1 471.0M652.7 460.3L648.5 470.8M658.0 462.7L654.9 470.6M663.3 465.1L661.2 470.4M668.7 467.6L667.6 470.2"
+    },
+    {
+      "type": "line",
+      "color": "#c9ab00",
+      "width": 0.8,
+      "path": "M200 766H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7de0b"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1991-chelsea-sleeves",
+      "color": "#fff59a",
+      "opacity": 0.42
+    },
+    {
+      "type": "shape",
+      "color": "#1f3aa6",
+      "path": "M109.8 84.2L84.8 200.3L129.9 331.3L161.4 335.5L111.6 198.5L137.7 78.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1f3aa6",
+      "path": "M865.2 84.2L890.2 200.3L845.1 331.3L813.6 335.5L863.4 198.5L837.3 78.5Z"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#1a2350",
+          "width": 2,
+          "path": "M52.1 102.4L62.1 168.5M56.0 101.8L65.2 162.4M60.0 101.2L68.4 156.3M63.9 100.6L71.5 150.2M67.9 100.1L74.6 144.1M71.8 99.5L77.7 138.0M75.8 98.9L80.8 131.9M79.7 98.3L83.9 125.8M83.7 97.7L87.0 119.7M87.6 97.1L90.1 113.6M91.6 96.5L93.3 107.5M95.5 95.9L96.4 101.4M922.9 102.4L912.9 168.5M919.0 101.8L909.8 162.4M915.0 101.2L906.6 156.3M911.1 100.6L903.5 150.2M907.1 100.1L900.4 144.1M903.2 99.5L897.3 138.0M899.2 98.9L894.2 131.9M895.3 98.3L891.1 125.8M891.3 97.7L888.0 119.7M887.4 97.1L884.9 113.6M883.4 96.5L881.7 107.5M879.5 95.9L878.6 101.4"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#1a2350",
+          "width": 1.7,
+          "path": "M72.6 85.3L76.9 166.8M75.9 85.1L79.7 157.6M79.2 84.9L82.5 148.3M82.5 84.7L85.3 139.1M85.7 84.5L88.1 129.8M89.0 84.3L90.9 120.6M92.3 84.1L93.7 111.3M95.5 83.9L96.5 102.0M98.8 83.7L99.3 92.8M902.4 85.3L898.1 166.8M899.1 85.1L895.3 157.6M895.8 84.9L892.5 148.3M892.5 84.7L889.7 139.1M889.3 84.5L886.9 129.8M886.0 84.3L884.1 120.6M882.7 84.1L881.3 111.3M879.5 83.9L878.5 102.0M876.2 83.7L875.7 92.8"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9ab00",
+      "at": [15],
+      "width": 0.8,
+      "opacity": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#1d49b0",
+    "placket": "#f7de0b",
+    "trims": [
+      {
+        "from": 0.7,
+        "to": 0.79,
+        "color": "#f4f4f1"
+      },
+      {
+        "from": 0.79,
+        "to": 0.85,
+        "color": "#1a2350"
+      },
+      {
+        "from": 0.85,
+        "to": 1,
+        "color": "#f7de0b"
+      }
+    ],
+    "stand": {
+      "color": "#1d49b0"
+    },
+    "buttoned": true
+  },
+  "inside": "#efe9b4",
+  "pieces": [
+    {
+      "piece": "makers/umbro-1991-wide",
+      "x": 374,
+      "y": 208,
+      "width": 58,
+      "color": "#1c2a68"
+    },
+    {
+      "piece": "crests/chelsea-1991",
+      "x": 618,
+      "y": 206,
+      "width": 47
+    },
+    {
+      "piece": "sponsors/commodore-1991",
+      "x": 490,
+      "y": 301,
+      "width": 338,
+      "color": "#c0141f"
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7de0b",
+            "path": "M400 100H640V340H400Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1991-chelsea",
+            "color": "#fae847",
+            "x": 493.7,
+            "y": 495.3,
+            "width": 1836.4
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#efe9b4",
+            "path": "M420 140L582 140L560 195L507 217L489 217L440 195Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f2e4",
+            "path": "M485 187.5H515V197.5H485Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfc9a0",
+            "width": 0.7,
+            "path": "M485 188.5V197.5H515V188.5"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1991-chelsea-label",
+            "x": 499,
+            "y": 173,
+            "width": 50,
+            "height": 31
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1d49b0",
+            "path": "M420 140L582 140L580 148C580 148 563.3 151.7 555 153C546.7 154.3 539.2 155.3 530 156C520.8 156.7 510 157 500 157C490 157 479.2 156.6 470 156C460.8 155.4 452.5 154.5 445 153.5C437.5 152.5 425 150 425 150Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#fff17a",
+            "width": 1.2,
+            "path": "M499.2 215L498.6 299"
+          },
+          {
+            "type": "line",
+            "color": "#7a6400",
+            "width": 1.1,
+            "path": "M497 214L496.5 299"
+          },
+          {
+            "type": "line",
+            "color": "#b89c00",
+            "width": 0.9,
+            "path": "M496.5 299H522"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1d49b0",
+            "path": "M425 140C425 140 428 153.8 430 160C432 166.2 434.2 171.8 437 177C439.8 182.2 442.8 186.7 447 191C451.2 195.3 455.6 199.4 462 203C468.8 206.8 494 215 494 215L493 218.500C493 218.500 456.7 222.3 447 224C440.4 225 430 227.500 430 227.500L425 140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d49b0",
+            "path": "M577 140C577 140 573.2 155.3 571 162C568.8 168.7 567 174.7 564 180C561 185.3 558 189.8 553 194C548 198.2 541.8 202.1 534 205.5C526.2 208.9 500 215 500 215L501 218.500C501 218.500 536.5 222.4 546 224C552.5 225.1 557.3 225.5 563 226.5C568.7 227.5 580 230 580 230L577 140Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c4a600",
+            "path": "M508.6 226A4.6 4.6 0 1 1 499.4 226A4.6 4.6 0 1 1 508.6 226Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbe534",
+            "path": "M507.8 225.7A3.8 3.8 0 1 1 500.2 225.7A3.8 3.8 0 1 1 507.8 225.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#12307e",
+            "path": "M404.4 217.6A3.4 3.4 0 1 1 397.6 217.6A3.4 3.4 0 1 1 404.4 217.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#12307e",
+            "path": "M617.4 217.6A3.4 3.4 0 1 1 610.6 217.6A3.4 3.4 0 1 1 617.4 217.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a6fd2",
+            "path": "M403.8 217.3A2.8 2.8 0 1 1 398.2 217.3A2.8 2.8 0 1 1 403.8 217.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a6fd2",
+            "path": "M616.8 217.3A2.8 2.8 0 1 1 611.2 217.3A2.8 2.8 0 1 1 616.8 217.3Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7de0b",
+            "path": "M400 100H640V340H400Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1991-chelsea",
+            "color": "#fae847",
+            "x": 505.1,
+            "y": 418.8,
+            "width": 1760,
+            "rotate": -1.5
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#efe9b4",
+            "path": "M420 80L582 80L556 140L508 157L491 157L440 140Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f2e4",
+            "path": "M485 136H515V146H485Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfc9a0",
+            "width": 0.7,
+            "path": "M485 137V146H515V137"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1991-chelsea-label",
+            "x": 499,
+            "y": 123,
+            "width": 46,
+            "height": 28
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1d49b0",
+            "path": "M429 93L446 98V104.5L438 99.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1d49b0",
+            "path": "M446.6 101.5A3.6 3.6 0 1 1 439.4 101.5A3.6 3.6 0 1 1 446.6 101.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#fff17a",
+            "width": 1.2,
+            "path": "M500.2 155L499.6 231"
+          },
+          {
+            "type": "line",
+            "color": "#7a6400",
+            "width": 1.1,
+            "path": "M498 154L497.5 231"
+          },
+          {
+            "type": "line",
+            "color": "#b89c00",
+            "width": 0.9,
+            "path": "M497.5 231H523"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1d49b0",
+            "path": "M424 92C424 92 432.5 110.3 436 117C439.1 123 441.3 127.7 445 132C448.7 136.3 452.1 140.1 458 143C465.5 146.7 496 155 496 155L495 158C495 158 460.8 158 452.5 159C447.4 159.5 440 163 440 163L424 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d49b0",
+            "path": "M566 90C566 90 559.2 105.7 556 112C552.8 118.3 550.8 123 547 128C543.2 133 539.4 137.8 533 142C526.4 146.3 502 155 502 155L503 158C503 158 534.4 156.2 542.5 157C548 157.4 556 161.500 556 161.500L566 90Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c4a600",
+            "path": "M509.6 166A4.6 4.6 0 1 1 500.4 166A4.6 4.6 0 1 1 509.6 166Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbe534",
+            "path": "M508.8 165.7A3.8 3.8 0 1 1 501.2 165.7A3.8 3.8 0 1 1 508.8 165.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#12307e",
+            "path": "M412.4 161A3.4 3.4 0 1 1 405.6 161A3.4 3.4 0 1 1 412.4 161Z"
+          },
+          {
+            "type": "shape",
+            "color": "#12307e",
+            "path": "M590.4 161A3.4 3.4 0 1 1 583.6 161A3.4 3.4 0 1 1 590.4 161Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a6fd2",
+            "path": "M411.8 160.7A2.8 2.8 0 1 1 406.2 160.7A2.8 2.8 0 1 1 411.8 160.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a6fd2",
+            "path": "M589.8 160.7A2.8 2.8 0 1 1 584.2 160.7A2.8 2.8 0 1 1 589.8 160.7Z"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/c/chelsea/old-chelsea-football-shirt-s3464.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the four photos of its page. The first one is the short-sleeved shirt that is drawn here.",
+    "One photo shows the shirt with long sleeves, blue cuffs, the badges of the Football League and the word umbro in small letters. None of that is on the short-sleeved shirt, so it is left out.",
+    "No photo shows a short sleeve flat. Where the blue band and the lined triangle cross the top of the sleeve is approximate, and the triangle goes on over the back.",
+    "In the 3D picture the lined triangle of the sleeve has 9 lines instead of 12 and sits further from the cuff, because the template bends thin lines next to the cuff.",
+    "The small lines of the label are too small to read, so they are left as in the Umbro label of the same year."
+  ]
+}

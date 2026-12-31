@@ -413,6 +413,18 @@
       "label": "Ajax Home football shirt 1985 - 1987"
     }
   ],
+  "afc-ajax-1990-away": [
+    {
+      "file": "afc-ajax-1990-away.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/a/ajax/old-ajax-football-shirt-s5247.html",
+      "label": "Ajax Away football shirt 1990 - 1991. Sponsored by TDK"
+    },
+    {
+      "file": "afc-ajax-1990-away.2.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/a/ajax/old-ajax-football-shirt-s5247.html",
+      "label": "Ajax Away football shirt 1990 - 1991. Sponsored by TDK"
+    }
+  ],
   "afc-bournemouth-1999-home": [
     {
       "file": "afc-bournemouth-1999-home.jpg",
@@ -1081,6 +1093,28 @@
       "label": "Celtic Home football shirt 1999 - 2001"
     }
   ],
+  "chelsea-1991-third": [
+    {
+      "file": "chelsea-1991-third.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/c/chelsea/old-chelsea-football-shirt-s3464.html",
+      "label": "Chelsea Third football shirt 1991 - 1993. Sponsored by Commodore"
+    },
+    {
+      "file": "chelsea-1991-third.2.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/c/chelsea/old-chelsea-football-shirt-s3464.html",
+      "label": "Chelsea Third football shirt 1991 - 1993. Sponsored by Commodore"
+    },
+    {
+      "file": "chelsea-1991-third.3.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/c/chelsea/old-chelsea-football-shirt-s3464.html",
+      "label": "Chelsea Third football shirt 1991 - 1993. Sponsored by Commodore"
+    },
+    {
+      "file": "chelsea-1991-third.4.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/c/chelsea/old-chelsea-football-shirt-s3464.html",
+      "label": "Chelsea Third football shirt 1991 - 1993. Sponsored by Commodore"
+    }
+  ],
   "cr-flamengo-1981-home": [
     {
       "file": "cr-flamengo-1981-home.jpg",
@@ -1217,6 +1251,73 @@
       "label": "Barcelona Home football shirt 1989 - 1992"
     }
   ],
+  "fc-barcelona-1997-away": [
+    {
+      "file": "fc-barcelona-1997-away.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2619.html",
+      "label": "Barcelona Away football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-barcelona-1997-away.2.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2619.html",
+      "label": "Barcelona Away football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-barcelona-1997-away.3.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2619.html",
+      "label": "Barcelona Away football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-barcelona-1997-away.4.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2619.html",
+      "label": "Barcelona Away football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-barcelona-1997-away.5.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2619.html",
+      "label": "Barcelona Away football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-barcelona-1997-away.6.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2619.html",
+      "label": "Barcelona Away football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-barcelona-1997-away.7.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2619.html",
+      "label": "Barcelona Away football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-barcelona-1997-away.8.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2619.html",
+      "label": "Barcelona Away football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-barcelona-1997-away.9.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2619.html",
+      "label": "Barcelona Away football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-barcelona-1997-away.10.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2619.html",
+      "label": "Barcelona Away football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-barcelona-1997-away.11.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2619.html",
+      "label": "Barcelona Away football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-barcelona-1997-away.12.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2619.html",
+      "label": "Barcelona Away football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-barcelona-1997-away.13.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2619.html",
+      "label": "Barcelona Away football shirt 1997 - 1998"
+    }
+  ],
   "fc-bayern-munich-1985-home": [
     {
       "file": "fc-bayern-munich-1985-home.jpg",
@@ -1237,6 +1338,53 @@
       "file": "fc-bayern-munich-1985-home.4.jpg",
       "page": "https://www.oldfootballshirts.com/en/teams/b/bayern-munich/old-bayern-munich-football-shirt-s8120.html",
       "label": "Bayern Munich Home football shirt 1985 - 1986"
+    }
+  ],
+  "fc-bayern-munich-1995-home": [
+    {
+      "file": "fc-bayern-munich-1995-home.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/bayern-munich/old-bayern-munich-football-shirt-s5218.html",
+      "label": "Bayern Munich Home football shirt 1995 - 1997. Sponsored by Opel"
+    },
+    {
+      "file": "fc-bayern-munich-1995-home.2.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/bayern-munich/old-bayern-munich-football-shirt-s5218.html",
+      "label": "Bayern Munich Home football shirt 1995 - 1997. Sponsored by Opel"
+    },
+    {
+      "file": "fc-bayern-munich-1995-home.3.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/bayern-munich/old-bayern-munich-football-shirt-s5218.html",
+      "label": "Bayern Munich Home football shirt 1995 - 1997. Sponsored by Opel"
+    },
+    {
+      "file": "fc-bayern-munich-1995-home.4.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/bayern-munich/old-bayern-munich-football-shirt-s5218.html",
+      "label": "Bayern Munich Home football shirt 1995 - 1997. Sponsored by Opel"
+    },
+    {
+      "file": "fc-bayern-munich-1995-home.5.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/bayern-munich/old-bayern-munich-football-shirt-s5218.html",
+      "label": "Bayern Munich Home football shirt 1995 - 1997. Sponsored by Opel"
+    },
+    {
+      "file": "fc-bayern-munich-1995-home.6.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/bayern-munich/old-bayern-munich-football-shirt-s5218.html",
+      "label": "Bayern Munich Home football shirt 1995 - 1997. Sponsored by Opel"
+    },
+    {
+      "file": "fc-bayern-munich-1995-home.7.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/bayern-munich/old-bayern-munich-football-shirt-s5218.html",
+      "label": "Bayern Munich Home football shirt 1995 - 1997. Sponsored by Opel"
+    },
+    {
+      "file": "fc-bayern-munich-1995-home.8.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/bayern-munich/old-bayern-munich-football-shirt-s5218.html",
+      "label": "Bayern Munich Home football shirt 1995 - 1997. Sponsored by Opel"
+    },
+    {
+      "file": "fc-bayern-munich-1995-home.9.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/bayern-munich/old-bayern-munich-football-shirt-s5218.html",
+      "label": "Bayern Munich Home football shirt 1995 - 1997. Sponsored by Opel"
     }
   ],
   "fc-porto-1994-home": [
