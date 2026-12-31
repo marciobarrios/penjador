@@ -1,0 +1,291 @@
+{
+  "id": "club-brugge-1995-home",
+  "team": "Club Brugge KV",
+  "season": "1995-96",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#1b43de"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#141a1f",
+      "bars": [
+        [226, 75.5],
+        [377, 75.5],
+        [527.5, 75.5],
+        [678.5, 75.5]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#141a1f",
+      "path": "M190 0H227V300L209 345H190ZM753 0H790V345H774L753 300Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1995-brugge-mesh",
+      "color": "#8fa0b0",
+      "opacity": 0.16
+    },
+    {
+      "type": "line",
+      "color": "#0e1a6a",
+      "width": 0.9,
+      "path": "M200 757H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1b43de"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f7f7f5",
+      "at": [44, 67, 90],
+      "width": 12
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#17299a",
+      "at": [24],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#141a1f",
+    "trims": [
+      {
+        "from": 0.66,
+        "to": 0.78,
+        "color": "#2a47c8"
+      },
+      {
+        "from": 0.86,
+        "to": 1.1,
+        "color": "#f7f7f5"
+      }
+    ],
+    "stand": {
+      "color": "#141a1f"
+    },
+    "placket": "#1b43de",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b43de",
+            "path": "M380 60H640V330H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141a1f",
+            "path": "M380 60H459V330H380ZM533 60H640V330H533Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#141a1f",
+            "path": "M431 161Q500 165 571 161L582 157V120H420V157Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1995-brugge-label",
+            "x": 502,
+            "y": 178,
+            "width": 33,
+            "rotate": -4
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#14248a",
+            "width": 1.3,
+            "path": "M474 215V293H512"
+          },
+          {
+            "type": "line",
+            "color": "#0b0e12",
+            "width": 2.2,
+            "path": "M430 229C440 227 456 224.500 501 220.500C536 223 556 226 580 231"
+          },
+          {
+            "type": "shape",
+            "color": "#141a1f",
+            "path": "M425 140C425 140 428 153.8 430 160C432 166.2 434.2 171.8 437 177C439.8 182.2 442.8 186.7 447 191C451.2 195.3 455.6 199.4 462 203C468.8 206.8 502 217 502 217L501 220.5C493 221 456.7 224 447 225.5C440.4 226.5 430 229 430 229L425 140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141a1f",
+            "path": "M577 140C577 140 573.2 155.3 571 162C568.8 168.7 567 174.7 564 180C561 185.3 558 189.8 553 194C548 198.2 541.8 202.1 534 205.5C526.2 208.9 498 217 498 217L499 220.5C501 221 536.5 223.500 546 225C552.5 226 557.3 226.5 563 227.500C568.7 228.5 580 231 580 231L577 140Z"
+          },
+          {
+            "type": "line",
+            "color": "#3a444c",
+            "width": 0.9,
+            "path": "M500.5 219.5L509 213"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#05070a",
+            "path": "M484.84 232A6.16 6.16 0 1 0 497.16 232A6.16 6.16 0 1 0 484.84 232Z"
+          },
+          {
+            "type": "shape",
+            "color": "#23282e",
+            "path": "M485.5 232A5.5 5.5 0 1 0 496.5 232A5.5 5.5 0 1 0 485.5 232Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0d1014",
+            "path": "M487.26 232A3.74 3.74 0 1 0 494.74 232A3.74 3.74 0 1 0 487.26 232Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b43de",
+            "path": "M380 60H640V270H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141a1f",
+            "path": "M380 60H465V270H380ZM538 60H640V270H538Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#141a1f",
+            "path": "M434 110Q497 123 558 107L574 102V60H420V105Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1995-brugge-label",
+            "x": 500,
+            "y": 131,
+            "width": 31,
+            "rotate": -4
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#14248a",
+            "width": 1.3,
+            "path": "M478 155V228H514"
+          },
+          {
+            "type": "line",
+            "color": "#0b0e12",
+            "width": 2.2,
+            "path": "M440 164.500C452 160.500 470 160 502 160C530 158 545 158.500 556 163"
+          },
+          {
+            "type": "shape",
+            "color": "#141a1f",
+            "path": "M424 92C424 92 432.5 110.3 436 117C439.1 123 441.3 127.7 445 132C448.7 136.3 452.1 140.1 458 143C465.5 146.7 503 157 503 157L502 160C495 160 460.8 159.500 452.5 160.500C447.4 161 440 164.500 440 164.500L424 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141a1f",
+            "path": "M566 90C566 90 559.2 105.7 556 112C552.8 118.3 550.8 123 547 128C543.2 133 539.4 137.8 533 142C526.4 146.3 499 157 499 157L500 160C503 160 534.4 158 542.5 158.500C548 159 556 163 556 163L566 90Z"
+          },
+          {
+            "type": "line",
+            "color": "#3a444c",
+            "width": 0.9,
+            "path": "M501 159L510 152"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#05070a",
+            "path": "M487.84 171A6.16 6.16 0 1 0 500.16 171A6.16 6.16 0 1 0 487.84 171Z"
+          },
+          {
+            "type": "shape",
+            "color": "#23282e",
+            "path": "M488.5 171A5.5 5.5 0 1 0 499.5 171A5.5 5.5 0 1 0 488.5 171Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0d1014",
+            "path": "M490.26 171A3.74 3.74 0 1 0 497.74 171A3.74 3.74 0 1 0 490.26 171Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#1b43de",
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 491,
+      "y": 226,
+      "width": 86,
+      "color": "#f7f7f5"
+    },
+    {
+      "piece": "crests/club-brugge-1995",
+      "x": 618,
+      "y": 229,
+      "width": 68
+    },
+    {
+      "piece": "sponsors/vtm-1995-brugge",
+      "x": 493,
+      "y": 368,
+      "width": 341,
+      "height": 199,
+      "color": "#f7f7f5"
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/c/club-brugge/old-club-brugge-football-shirt-s5162.html"],
+  "differences": [],
+  "notes": [
+    "The players' shirts (third photo) also have a small VTM on each sleeve. The main photo and the close-ups are of the shirt without it, which is the one drawn.",
+    "The black stripes are of an openwork knit and the blue ones are plain, as in the close-up."
+  ]
+}
