@@ -38,6 +38,16 @@
           "opacity": 0.45
         },
         {
+          "type": "only",
+          "picture": "photo",
+          "layers": [{ "type": "pattern", "piece": "patterns/adidas-1996-spain-navy-balls-photo" }]
+        },
+        {
+          "type": "only",
+          "picture": "3d",
+          "layers": [{ "type": "pattern", "piece": "patterns/adidas-1996-spain-navy-balls" }]
+        },
+        {
           "type": "line",
           "color": "#11142f",
           "width": 1.4,
@@ -82,6 +92,17 @@
     },
     {
       "type": "group",
+      "clip": { "x": -450, "width": 940 },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1996-spain-red-balls",
+          "moved": { "from": [648, 439], "to": [103, 254.6], "rotate": 79.4 }
+        }
+      ]
+    },
+    {
+      "type": "group",
       "clip": "half",
       "mirrored": true,
       "layers": [
@@ -97,6 +118,17 @@
             168.2, 173.4, 189, 194.2, 199.4, 215, 220.2, 225.4
           ],
           "width": 3.1
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": { "x": 490, "width": 935 },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1996-spain-navy-balls",
+          "moved": { "from": [625, 351], "to": [786, 130], "rotate": -79.4 }
         }
       ]
     }
@@ -447,7 +479,8 @@
     "The badges of Euro 96 and the numbers are left out: only some of the shirts have them.",
     "The photos show the neck buttoned to different heights, or open. It is drawn with the band closed by its button, as on the main photo, with the small V that its two ends leave above and the navy strip of the placket showing beside the flap.",
     "The template has no stand-up band that opens at the front: the high round collar is used, and the V between its two ends, the overlap, the slit of the placket and the three buttons are drawn flat over it, so they do not lift from the cloth nor cast a shadow of their own.",
-    "The navy cloth has only the fine vertical stripes: the shapes that seem to show in it in some photos are folds and noise of the pictures."
+    "In the small balls woven into the navy cloth and the red sleeves, the lines of the far side and the tone of some panels cannot be read in any photo: they follow the big ball of the chest.",
+    "Where the small balls fall on the navy sleeve is a guess from the little of it that the fourth photo shows. On the red sleeve two of them are placed from that photo, whose edge cuts off the top of the sleeve: the others follow from the spacing measured on the navy band."
   ],
   "status": "draft",
   "differences": []
