@@ -1,0 +1,508 @@
+{
+  "id": "newcastle-united-1995-away",
+  "team": "Newcastle United",
+  "season": "1995-96",
+  "kind": "away",
+  "status": "draft",
+  "cut": "grandad",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#84233f"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#29356a",
+          "bars": [
+            [93, 46],
+            [193, 55],
+            [304, 57],
+            [419, 59],
+            [526.8, 49.2],
+            [626.0, 50.8],
+            [728.4, 101.6]
+          ]
+        },
+        {
+          "type": "line",
+          "color": "#3b4b8a",
+          "width": 0.9,
+          "path": "M200 762H790"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#29356a",
+          "bars": [
+            [93, 46],
+            [188, 52],
+            [292, 55],
+            [399, 55],
+            [508, 53],
+            [616, 55],
+            [725, 105]
+          ]
+        },
+        {
+          "type": "line",
+          "color": "#3b4b8a",
+          "width": 0.9,
+          "path": "M200 760H790"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#84233f"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#29356a",
+      "at": [41.5, 137.5],
+      "width": 49
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#4a62a6",
+      "at": [16],
+      "width": 0.9,
+      "dash": [2.6, 1.4]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#efe7d6",
+      "at": [9, 25, 41],
+      "width": 9.4
+    }
+  ],
+  "collar": {
+    "color": "#ece4d3",
+    "placket": "#ece4d3",
+    "stand": {
+      "color": "#e6decc"
+    },
+    "laces": "#202a56"
+  },
+  "inside": "#7c2a4c",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#7c2a4c",
+            "path": "M400 60H620V260H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1995-label",
+            "x": 505,
+            "y": 163,
+            "width": 28,
+            "height": 42
+          },
+          {
+            "piece": "makers/adidas-word",
+            "x": 505,
+            "y": 150.5,
+            "width": 20,
+            "color": "#2f7fc6"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#29356a",
+            "path": "M479 207H527V219.2H479Z"
+          },
+          {
+            "type": "shape",
+            "color": "#84233f",
+            "path": "M479 218.6H527V272.0H479Z"
+          },
+          {
+            "type": "shape",
+            "color": "#29356a",
+            "path": "M479 271.4H527V325.7H479Z"
+          },
+          {
+            "type": "shape",
+            "color": "#84233f",
+            "path": "M479 325.1H527V340H479Z"
+          },
+          {
+            "type": "line",
+            "color": "#e6dccb",
+            "width": 1.3,
+            "path": "M481.5 207V334"
+          },
+          {
+            "type": "line",
+            "color": "#1d2449",
+            "width": 0.9,
+            "path": "M482.7 207V334"
+          },
+          {
+            "type": "line",
+            "color": "#1d2449",
+            "width": 1,
+            "path": "M481.5 335H523"
+          },
+          {
+            "type": "shape",
+            "color": "#ece4d3",
+            "path": "M479 200H530V207L525 211C518 222 512 232 500 232C490 232 484 220 479 215Z"
+          },
+          {
+            "type": "line",
+            "color": "#bdb4a1",
+            "width": 0.9,
+            "path": "M481.5 210V217"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#151a35",
+            "path": "M491.0 224.1A7.8 7.8 0 1 0 506.6 224.1A7.8 7.8 0 1 0 491.0 224.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2c3766",
+            "path": "M490.8 222.9A7.2 7.2 0 1 0 505.2 222.9A7.2 7.2 0 1 0 490.8 222.9Z"
+          },
+          {
+            "type": "line",
+            "color": "#151a35",
+            "width": 0.8,
+            "path": "M493.0 222.9A5.04 5.04 0 1 0 503.0 222.9A5.04 5.04 0 1 0 493.0 222.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M494.9 221.0A1.22 1.22 0 1 0 497.3 221.0A1.22 1.22 0 1 0 494.9 221.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M498.7 221.0A1.22 1.22 0 1 0 501.1 221.0A1.22 1.22 0 1 0 498.7 221.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M494.9 224.8A1.22 1.22 0 1 0 497.3 224.8A1.22 1.22 0 1 0 494.9 224.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M498.7 224.8A1.22 1.22 0 1 0 501.1 224.8A1.22 1.22 0 1 0 498.7 224.8Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#151a35",
+            "path": "M492.2 252.0A7.8 7.8 0 1 0 507.8 252.0A7.8 7.8 0 1 0 492.2 252.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2c3766",
+            "path": "M492.0 250.8A7.2 7.2 0 1 0 506.4 250.8A7.2 7.2 0 1 0 492.0 250.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#151a35",
+            "width": 0.8,
+            "path": "M494.2 250.8A5.04 5.04 0 1 0 504.2 250.8A5.04 5.04 0 1 0 494.2 250.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M496.1 248.9A1.22 1.22 0 1 0 498.5 248.9A1.22 1.22 0 1 0 496.1 248.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M499.9 248.9A1.22 1.22 0 1 0 502.3 248.9A1.22 1.22 0 1 0 499.9 248.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M496.1 252.7A1.22 1.22 0 1 0 498.5 252.7A1.22 1.22 0 1 0 496.1 252.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M499.9 252.7A1.22 1.22 0 1 0 502.3 252.7A1.22 1.22 0 1 0 499.9 252.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#151a35",
+            "path": "M493.5 279.8A7.8 7.8 0 1 0 509.1 279.8A7.8 7.8 0 1 0 493.5 279.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2c3766",
+            "path": "M493.3 278.6A7.2 7.2 0 1 0 507.7 278.6A7.2 7.2 0 1 0 493.3 278.6Z"
+          },
+          {
+            "type": "line",
+            "color": "#151a35",
+            "width": 0.8,
+            "path": "M495.5 278.6A5.04 5.04 0 1 0 505.5 278.6A5.04 5.04 0 1 0 495.5 278.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M497.4 276.7A1.22 1.22 0 1 0 499.8 276.7A1.22 1.22 0 1 0 497.4 276.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M501.2 276.7A1.22 1.22 0 1 0 503.6 276.7A1.22 1.22 0 1 0 501.2 276.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M497.4 280.5A1.22 1.22 0 1 0 499.8 280.5A1.22 1.22 0 1 0 497.4 280.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M501.2 280.5A1.22 1.22 0 1 0 503.6 280.5A1.22 1.22 0 1 0 501.2 280.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#151a35",
+            "path": "M494.5 307.7A7.8 7.8 0 1 0 510.1 307.7A7.8 7.8 0 1 0 494.5 307.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2c3766",
+            "path": "M494.3 306.5A7.2 7.2 0 1 0 508.7 306.5A7.2 7.2 0 1 0 494.3 306.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#151a35",
+            "width": 0.8,
+            "path": "M496.5 306.5A5.04 5.04 0 1 0 506.5 306.5A5.04 5.04 0 1 0 496.5 306.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M498.4 304.6A1.22 1.22 0 1 0 500.8 304.6A1.22 1.22 0 1 0 498.4 304.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M502.2 304.6A1.22 1.22 0 1 0 504.6 304.6A1.22 1.22 0 1 0 502.2 304.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M498.4 308.4A1.22 1.22 0 1 0 500.8 308.4A1.22 1.22 0 1 0 498.4 308.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M502.2 308.4A1.22 1.22 0 1 0 504.6 308.4A1.22 1.22 0 1 0 502.2 308.4Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#7c2a4c",
+            "path": "M400 60H620V260H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1995-label",
+            "x": 503,
+            "y": 136,
+            "width": 28,
+            "height": 42
+          },
+          {
+            "piece": "makers/adidas-word",
+            "x": 503,
+            "y": 123.5,
+            "width": 20,
+            "color": "#2f7fc6"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#29356a",
+            "path": "M480 160H522V175.6H480Z"
+          },
+          {
+            "type": "shape",
+            "color": "#84233f",
+            "path": "M480 175.0H522V221.3H480Z"
+          },
+          {
+            "type": "shape",
+            "color": "#29356a",
+            "path": "M480 220.7H522V269.8H480Z"
+          },
+          {
+            "type": "shape",
+            "color": "#84233f",
+            "path": "M480 269.2H522V297H480Z"
+          },
+          {
+            "type": "line",
+            "color": "#e6dccb",
+            "width": 1.3,
+            "path": "M482 160V291"
+          },
+          {
+            "type": "line",
+            "color": "#1d2449",
+            "width": 0.9,
+            "path": "M483.2 160V291"
+          },
+          {
+            "type": "line",
+            "color": "#1d2449",
+            "width": 1,
+            "path": "M482 292H518"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#151a35",
+            "path": "M495.3 153.2A6.0 6.0 0 1 0 507.3 153.2A6.0 6.0 0 1 0 495.3 153.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2c3766",
+            "path": "M495.1 152A5.4 5.4 0 1 0 505.9 152A5.4 5.4 0 1 0 495.1 152Z"
+          },
+          {
+            "type": "line",
+            "color": "#151a35",
+            "width": 0.8,
+            "path": "M496.7 152A3.78 3.78 0 1 0 504.3 152A3.78 3.78 0 1 0 496.7 152Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M498.2 150.6A0.92 0.92 0 1 0 500.0 150.6A0.92 0.92 0 1 0 498.2 150.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M501.0 150.6A0.92 0.92 0 1 0 502.8 150.6A0.92 0.92 0 1 0 501.0 150.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M498.2 153.4A0.92 0.92 0 1 0 500.0 153.4A0.92 0.92 0 1 0 498.2 153.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0e1126",
+            "path": "M501.0 153.4A0.92 0.92 0 1 0 502.8 153.4A0.92 0.92 0 1 0 501.0 153.4Z"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 356,
+      "y": 221,
+      "width": 90,
+      "color": "#e3d5b8"
+    },
+    {
+      "piece": "makers/registered-mark",
+      "x": 400.5,
+      "y": 210.5,
+      "width": 4.4,
+      "color": "#e3d5b8"
+    },
+    {
+      "piece": "crests/newcastle-united-1995-away",
+      "x": 632,
+      "y": 214,
+      "width": 76
+    },
+    {
+      "piece": "sponsors/newcastle-brown-ale-1995-round",
+      "x": 491,
+      "y": 407,
+      "width": 172
+    },
+    {
+      "piece": "crests/newcastle-united-1995-away-label",
+      "x": 319,
+      "y": 647,
+      "width": 84
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/n/newcastle/old-newcastle-football-shirt-s2120.html"],
+  "differences": [],
+  "notes": [
+    "The white of the collar, stripes and sponsor has turned cream in the main photo, and other photos of the page show it nearly white: it is drawn off-white.",
+    "The photos show very different blues and reds, from navy and maroon to royal and red. The colours are between those of the main photo and the others.",
+    "The three stripes go along the top of the sleeve. Laid flat, some shirts of the page show only one or two of them at the front; here all three show, as in the photos of the shirt worn or folded.",
+    "League badges, name and number are left out."
+  ]
+}

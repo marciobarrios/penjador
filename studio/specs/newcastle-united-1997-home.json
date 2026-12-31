@@ -1,0 +1,285 @@
+{
+  "id": "newcastle-united-1997-home",
+  "team": "Newcastle United",
+  "season": "1997-99",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfa"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#19181a",
+      "bars": [
+        [226.3, 58.6],
+        [343.5, 58.6],
+        [460.7, 58.6],
+        [577.9, 58.6],
+        [695.1, 58.6]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/newcastle-united-1997-jacquard",
+      "color": "#80828a",
+      "opacity": 0.17
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#b9b9bb",
+          "width": 0.9,
+          "path": "M200 757H790M200 762H790"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#b9b9bb",
+          "width": 0.9,
+          "path": "M200 757H790M200 762H790"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfa"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#19181a",
+      "at": [28.0],
+      "width": 80
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#19181a",
+      "at": [134.0],
+      "width": 44
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#19181a",
+      "at": [250.0],
+      "width": 100
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/newcastle-united-1997-jacquard",
+      "color": "#80828a",
+      "opacity": 0.17
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f4f4f2",
+      "at": [9.5],
+      "width": 11
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f4f4f2",
+      "at": [27.5],
+      "width": 11
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f4f4f2",
+      "at": [45.5],
+      "width": 11
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#cfd0cf",
+      "at": [7.8, 11.2, 25.8, 29.2, 43.8, 47.2],
+      "width": 0.7
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#df7f2c",
+      "at": [4, 22, 40],
+      "width": 1.7
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#dcb22e",
+      "at": [15, 33, 51],
+      "width": 1.7
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#131314",
+      "at": [-6, 14],
+      "width": 40
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f6f6f4",
+      "at": [20.5],
+      "width": 9
+    }
+  ],
+  "collar": {
+    "color": "#131314",
+    "trims": [
+      {
+        "from": 0.4,
+        "to": 0.65,
+        "color": "#f6f6f4"
+      }
+    ],
+    "stand": {
+      "color": "#131314"
+    }
+  },
+  "inside": "#eeeeee",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eeeeee",
+            "path": "M380 60H640V300H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55565c",
+            "path": "M467.3 60H524.8V300H467.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55565c",
+            "path": "M380 60H410.3V300H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55565c",
+            "path": "M581.8 60H640V300H581.8Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1995-label",
+            "x": 502,
+            "y": 176,
+            "width": 24,
+            "height": 36
+          },
+          {
+            "piece": "makers/adidas-word",
+            "x": 502,
+            "y": 165.5,
+            "width": 17,
+            "color": "#17171a"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eeeeee",
+            "path": "M380 60H640V300H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55565c",
+            "path": "M478 60H533V300H478Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55565c",
+            "path": "M380 60H421V300H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55565c",
+            "path": "M590 60H640V300H590Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1995-label",
+            "x": 502,
+            "y": 134,
+            "width": 20,
+            "height": 30
+          },
+          {
+            "piece": "makers/adidas-word",
+            "x": 502,
+            "y": 125,
+            "width": 14,
+            "color": "#17171a"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#131314",
+            "path": "M380 40H640V200H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f6f6f4",
+            "width": 6.4,
+            "path": "M428.0 107.1Q435.7 116.6 442.9 122.3Q450.0 128.0 457.9 133.3Q465.7 138.6 474.3 142.8Q482.9 147.1 491.4 149.2Q500.0 151.4 508.6 150.4Q517.1 149.4 526.4 145.0Q535.7 140.6 544.3 133.2Q552.9 125.7 560.0 116.4Q567.1 107.1 571.9 98.5L576.6 90.0"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 488.5,
+      "y": 212,
+      "width": 108,
+      "color": "#e2a02a"
+    },
+    {
+      "piece": "crests/newcastle-united-1997",
+      "x": 489,
+      "y": 283,
+      "width": 91
+    },
+    {
+      "piece": "sponsors/newcastle-brown-ale",
+      "x": 490,
+      "y": 453,
+      "width": 172
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/n/newcastle/old-newcastle-football-shirt-s13982.html"],
+  "differences": [],
+  "notes": [
+    "The back is longer than the front and shows under the hem, with the words \"Newcastle United\" on a scroll. Only the front is drawn.",
+    "The cloth has a pattern in its own colour, columns of chevrons with the crest between them; its scale comes from the photos where it shines.",
+    "League badges, cup words, name and number are left out."
+  ]
+}
