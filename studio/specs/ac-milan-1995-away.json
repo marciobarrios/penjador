@@ -55,14 +55,8 @@
           "color": "#8a8e98",
           "opacity": 0.115,
           "moved": {
-            "from": [
-              212,
-              80
-            ],
-            "to": [
-              212,
-              80
-            ],
+            "from": [212, 80],
+            "to": [212, 80],
             "rotate": -10.6
           }
         }
@@ -81,14 +75,8 @@
           "color": "#8a8e98",
           "opacity": 0.115,
           "moved": {
-            "from": [
-              763,
-              80
-            ],
-            "to": [
-              763,
-              80
-            ],
+            "from": [763, 80],
+            "to": [763, 80],
             "rotate": 10.6
           }
         }
@@ -104,9 +92,7 @@
         {
           "type": "cuff-lines",
           "color": "#cf1322",
-          "at": [
-            8
-          ],
+          "at": [8],
           "width": 18
         }
       ]
@@ -121,9 +107,7 @@
         {
           "type": "cuff-lines",
           "color": "#19191b",
-          "at": [
-            8
-          ],
+          "at": [8],
           "width": 18
         }
       ]
@@ -131,9 +115,7 @@
     {
       "type": "cuff-lines",
       "color": "#d9dade",
-      "at": [
-        18.5
-      ],
+      "at": [18.5],
       "width": 1
     }
   ],
@@ -176,9 +158,7 @@
   "neck": {
     "photo": [
       {
-        "on": [
-          "inside"
-        ],
+        "on": ["inside"],
         "layers": [
           {
             "type": "shape",
@@ -201,9 +181,7 @@
         ]
       },
       {
-        "on": [
-          "placket"
-        ],
+        "on": ["placket"],
         "layers": [
           {
             "type": "shape",
@@ -223,10 +201,7 @@
         ]
       },
       {
-        "on": [
-          "placket",
-          "body"
-        ],
+        "on": ["placket", "body"],
         "layers": [
           {
             "type": "shape",
@@ -246,11 +221,7 @@
         ]
       },
       {
-        "on": [
-          "placket",
-          "body",
-          "inside"
-        ],
+        "on": ["placket", "body", "inside"],
         "layers": [
           {
             "type": "shape",
@@ -277,9 +248,7 @@
         ]
       },
       {
-        "on": [
-          "collar"
-        ],
+        "on": ["collar"],
         "layers": [
           {
             "type": "shape",
@@ -296,9 +265,7 @@
     ],
     "3d": [
       {
-        "on": [
-          "inside"
-        ],
+        "on": ["inside"],
         "layers": [
           {
             "type": "shape",
@@ -321,9 +288,7 @@
         ]
       },
       {
-        "on": [
-          "placket"
-        ],
+        "on": ["placket"],
         "layers": [
           {
             "type": "shape",
@@ -343,10 +308,7 @@
         ]
       },
       {
-        "on": [
-          "placket",
-          "body"
-        ],
+        "on": ["placket", "body"],
         "layers": [
           {
             "type": "shape",
@@ -366,11 +328,7 @@
         ]
       },
       {
-        "on": [
-          "placket",
-          "body",
-          "inside"
-        ],
+        "on": ["placket", "body", "inside"],
         "layers": [
           {
             "type": "shape",
@@ -397,9 +355,7 @@
         ]
       },
       {
-        "on": [
-          "collar"
-        ],
+        "on": ["collar"],
         "layers": [
           {
             "type": "shape",
@@ -415,15 +371,13 @@
       }
     ]
   },
-  "sources": [
-    "https://www.oldfootballshirts.com/en/teams/a/ac-milan/old-ac-milan-football-shirt-s4684.html"
-  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/a/ac-milan/old-ac-milan-football-shirt-s4684.html"],
   "differences": [],
   "notes": [
     "The page puts this shirt in 1995-97, with Opel. The maker, Lotto, is read on the shirts.",
     "Two versions are on the page. The one drawn has the star over the club's crest and nothing on the sleeves (photos 1, 5, 8 and 10); its owner dates photo 1 in 1995-96. The other, with the champions' shield and patches on the sleeves (photos 3, 6, 7, 11 to 16), is said to be of 1996-97 by most owners. One of them dates photo 16 in 1995-96.",
     "The main photo of the page is photo 16 here: photo 1 is the best one of the version drawn.",
-    "The end of each sleeve is half red and half black, and which half falls in front depends on how it is laid down. It is drawn as in photo 1: red on the left of the picture and black on the right.",
+    "The band at the end of each sleeve is half red and half black, and which part is seen depends on how the sleeve is laid down: worn or turned, both colours show at once (photos 3, 7, 11, 12 and 13). Laid flat, as in photo 1, the change of colour falls on the folds: the front of the sleeve on the left of the picture is all red and the other all black, with the second colour behind. It is drawn like that.",
     "The checks of the cloth are drawn for this project after photos 1 and 14: they grow and shrink in waves as there, but not each one in its place."
   ]
 }
