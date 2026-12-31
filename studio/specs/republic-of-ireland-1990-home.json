@@ -1,0 +1,244 @@
+{
+  "id": "republic-of-ireland-1990-home",
+  "team": "Republic of Ireland",
+  "season": "1990-92",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#1aa24f"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1990-ireland-photo"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#1aa24f",
+          "at": [32.0],
+          "width": 62
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f6f7f5",
+          "at": [12, 32, 52],
+          "width": 11
+        },
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#138443",
+          "bars": [[762, 1]]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1990-ireland-3d"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#1aa24f",
+          "at": [34.0],
+          "width": 62
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f6f7f5",
+          "at": [14, 34, 54],
+          "width": 11
+        },
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#138443",
+          "bars": [[762, 1]]
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1aa24f"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1990-ireland-sleeves-photo"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#1aa24f",
+          "at": [32.0],
+          "width": 62
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f6f7f5",
+          "at": [12, 32, 52],
+          "width": 11
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1990-ireland-sleeves-3d"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#1aa24f",
+          "at": [34.0],
+          "width": 62
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f6f7f5",
+          "at": [14, 34, 54],
+          "width": 11
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#138443",
+      "at": [17],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f7f7f5",
+    "trims": [
+      {
+        "from": 0.51,
+        "to": 0.68,
+        "color": "#ee5426"
+      }
+    ],
+    "stand": {
+      "color": "#f7f7f5",
+      "trims": [
+        {
+          "from": 0.42,
+          "to": 0.6,
+          "color": "#ee5426"
+        }
+      ]
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f5",
+            "path": "M501.0 221.8L468.0 247.2L468.0 287.2L500.0 300.0L509.9 300.0L509.9 257.2L508.0 233.4L508.0 226.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee5426",
+            "path": "M508.0 226.2L468.0 257.0L468.0 264.3L508.0 233.4Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9cbc8",
+            "width": 1,
+            "path": "M501.0 221.8L468.0 247.2"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1990-ireland-label",
+            "x": 500,
+            "y": 151,
+            "width": 34
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f5",
+            "path": "M501.0 193.1L468.0 234.2L468.0 274.2L500.0 300.0L512.7 300.0L512.7 217.6L508.0 201.1L508.0 193.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee5426",
+            "path": "M508.0 193.9L468.0 243.8L468.0 250.9L508.0 201.1Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9cbc8",
+            "width": 1,
+            "path": "M501.0 193.1L468.0 234.2"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1990-ireland-label",
+            "x": 500,
+            "y": 137,
+            "width": 28
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#2f9a55",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word-1987",
+      "x": 366,
+      "y": 267,
+      "width": 53.6,
+      "color": "#f6f7f5"
+    },
+    {
+      "piece": "crests/republic-of-ireland-1990",
+      "x": 619,
+      "y": 264,
+      "width": 69
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/republic-of-ireland/old-republic-of-ireland-football-shirt-s6343.html",
+    "https://www.oldfootballshirts.com/en/teams/r/republic-of-ireland/old-republic-of-ireland-football-shirt-s178.html"
+  ],
+  "differences": [],
+  "notes": [
+    "No sponsor, as in the main photo. Replicas with OPEL on the chest are on the same site and are not drawn.",
+    "The pattern goes the way the main photo has it; in some shirts (photo 3) the cloth is cut the other way up.",
+    "The place of the pattern on the sleeves cannot be read well in the photos: its size and direction are right, its exact start is not known.",
+    "The three stripes sit a little lower on the shoulder than in the photo, because the template shows less of the top of the shoulder and all three have to be seen.",
+    "The small print of the label inside the neck cannot be read."
+  ]
+}

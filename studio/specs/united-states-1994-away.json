@@ -1,0 +1,304 @@
+{
+  "id": "united-states-1994-away",
+  "team": "United States",
+  "season": "1994",
+  "kind": "away",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#4c6d9a"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1994-usa-denim"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-usa-stars-photo"
+        },
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#9fb0c6",
+          "bars": [
+            [757, 0.8],
+            [761, 0.8]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-usa-stars-3d"
+        },
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#9fb0c6",
+          "bars": [
+            [760, 0.8],
+            [764.5, 0.8]
+          ]
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#4c6d9a"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1994-usa-denim"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-usa-stars-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-usa-stars-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f4f4f3",
+      "at": [15],
+      "width": 30
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d5d8dd",
+      "at": [30],
+      "width": 1
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#b81c2c",
+      "at": [2],
+      "width": 14
+    }
+  ],
+  "collar": {
+    "color": "#f4f4f3",
+    "trims": [
+      {
+        "from": 0.64,
+        "to": 1,
+        "color": "#b81c2c"
+      }
+    ],
+    "stand": {
+      "color": "#f4f4f3",
+      "trims": [
+        {
+          "from": 0.72,
+          "to": 1,
+          "color": "#b81c2c"
+        }
+      ]
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["stand", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f4f3",
+            "path": "M415 74L585 74L585 114L576 120.5L570 122L430 122L425 120.5L415 114Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b81c2c",
+            "path": "M415 70L585 70L585 91.5C562 94.5 532 98.5 500 98.5C468 98.5 440 97 415 93.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b81c2c",
+            "path": "M417 92L419 94C419.8 104 423.5 114.5 432 121.5L433 132L420 128Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b81c2c",
+            "path": "M414.4 128C414.4 128 414.8 117.3 413.6 112C412.4 106.7 408.3 100.7 407 96C405.8 91.5 406 84 406 84L419 80C419 80 418.8 91 419 96C419.2 101 419.7 105.8 420.5 110C421.3 114.2 422.5 117.8 424 121C425.5 124.2 429.3 129 429.3 129L414.4 128Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b81c2c",
+            "path": "M416.4 133C416.4 133 416.7 118.2 415.4 112C414.1 105.8 410 100.7 408.8 96C407.6 91.5 408 84 408 84L417 82C417 82 417 91.3 417.3 96C417.6 100.7 418 105.8 418.8 110C419.6 114.2 420.5 117.2 422.3 121C424.1 124.8 429.5 133 429.5 133L416.4 133Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b81c2c",
+            "path": "M584 92L582 94C581.2 104 577.5 114.5 569 121.5L568 132L581 128Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b81c2c",
+            "path": "M586.6 128C586.6 128 586.2 117.3 587.4 112C588.6 106.7 592.7 100.7 594 96C595.2 91.5 595 84 595 84L582 80C582 80 582.2 91 582 96C581.8 101 581.3 105.8 580.5 110C579.7 114.2 578.5 117.8 577 121C575.5 124.2 571.7 129 571.7 129L586.6 128Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b81c2c",
+            "path": "M584.6 133C584.6 133 584.3 118.2 585.6 112C586.9 105.8 591 100.7 592.2 96C593.4 91.5 593 84 593 84L584 82C584 82 584 91.3 583.7 96C583.4 100.7 583 105.8 582.2 110C581.4 114.2 580.5 117.2 578.7 121C576.9 124.8 571.5 133 571.5 133L584.6 133Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f4f3",
+            "path": "M499 221L507.4 230.8L530 258L498 275L466 250Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b81c2c",
+            "path": "M500 217L510 227.6L479 253L467 243.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1990-label",
+            "x": 500,
+            "y": 151,
+            "width": 33.0
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#7d1220",
+            "width": 1,
+            "path": "M502.5 219.4L470.5 245.6"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["stand", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f4f3",
+            "path": "M432 90L568 90L553 115L447 115Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b81c2c",
+            "path": "M421 80L579 80L571.2 93.5L566 97C560 98.5 530 102 500 102C470 102 440 98.5 434 97L425.3 93.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b81c2c",
+            "path": "M427.86 92.5L434.46 92.5L448.57 117.14L451.79 123.21L446.43 125Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b81c2c",
+            "path": "M571.07 92.5L561.6 92.5L550.4 117.14L547.5 123.21L554.46 125Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f4f3",
+            "path": "M502 192.5L507 199.5L519 211L503 228L484 213Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b81c2c",
+            "path": "M500 188.5L508.3 198L493.5 216L483 207.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1990-label",
+            "x": 500,
+            "y": 137,
+            "width": 27.0
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#7d1220",
+            "width": 1,
+            "path": "M503.5 191.2L486 211.5"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#d3d9e2",
+  "pieces": [
+    {
+      "piece": "makers/adidas-word-1994-usa",
+      "x": 340,
+      "y": 248,
+      "width": 94.2
+    },
+    {
+      "piece": "crests/usa-1994",
+      "x": 641,
+      "y": 247,
+      "width": 77
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/u/usa/old-usa-football-shirt-s40274.html",
+    "https://www.oldfootballshirts.com/en/teams/u/usa/old-usa-football-shirt-s7142.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The stars and the denim are traced from the main photo. Other shirts have them in other places, because the cloth is cut differently in each one.",
+    "The left sleeve of the picture is plain and the right one has the stars, as in the main photo.",
+    "The label inside the neck is the adidas label of those years; its small print cannot be read in the photos."
+  ]
+}

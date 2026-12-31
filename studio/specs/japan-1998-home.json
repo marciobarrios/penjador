@@ -1,0 +1,313 @@
+{
+  "id": "japan-1998-home",
+  "team": "Japan",
+  "season": "1998",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#2438ac"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/asics-1998-japan-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/asics-1998-japan-3d"
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#f4f4f5",
+      "width": 4
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#1a2880",
+      "bars": [[757, 1.2]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#2438ac"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/asics-1998-japan-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/asics-1998-japan-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#f4f4f5",
+      "width": 4
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#2033a0",
+      "at": [9],
+      "width": 20
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#172474",
+      "at": [19],
+      "width": 1.3
+    }
+  ],
+  "collar": {
+    "color": "#f5f4f1",
+    "trims": [
+      {
+        "from": 0.75,
+        "to": 0.845,
+        "color": "#c9202f"
+      },
+      {
+        "from": 0.895,
+        "to": 1.01,
+        "color": "#1e3090"
+      }
+    ],
+    "stand": {
+      "color": "#f5f4f1"
+    },
+    "placket": "#2438ac",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-rangers-ribs-photo",
+            "x": 500,
+            "y": 150,
+            "width": 280
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-rangers-ribs-back-photo",
+            "x": 500,
+            "y": 150,
+            "width": 280
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/asics-1998-japan-label",
+            "x": 502,
+            "y": 168,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2438ac",
+            "path": "M425 176L446 204L488 229L534 213L572 180L575 345L430 345Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#131f66",
+            "width": 1.6,
+            "path": "M446 204L488 229L534 213"
+          },
+          {
+            "type": "line",
+            "color": "#141f63",
+            "width": 1.6,
+            "path": "M489 230V318"
+          },
+          {
+            "type": "line",
+            "color": "#8f9bdc",
+            "width": 0.7,
+            "path": "M490.300 230V318"
+          },
+          {
+            "type": "line",
+            "color": "#162169",
+            "width": 1.3,
+            "path": "M452 207L473 321L534 323L560 200"
+          },
+          {
+            "type": "shape",
+            "color": "#131b52",
+            "path": "M474.3 242A6.7 6.7 0 1 0 487.7 242A6.7 6.7 0 1 0 474.3 242Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efeade",
+            "path": "M475 241A6 6 0 1 0 487 241A6 6 0 1 0 475 241Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d6a60",
+            "path": "M478.5 241A.8 .8 0 1 0 480.1 241A.8 .8 0 1 0 478.5 241ZM481.9 241A.8 .8 0 1 0 483.5 241A.8 .8 0 1 0 481.9 241Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-rangers-ribs-3d",
+            "x": 500,
+            "y": 150,
+            "width": 280
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-rangers-ribs-back-3d",
+            "x": 500,
+            "y": 150,
+            "width": 280
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/asics-1998-japan-label",
+            "x": 500,
+            "y": 126,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2438ac",
+            "path": "M425 118L449 152L488 174L532 160L546 150L570 110L572 290L430 290Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#131f66",
+            "width": 1.6,
+            "path": "M449 152L488 174L532 160"
+          },
+          {
+            "type": "line",
+            "color": "#141f63",
+            "width": 1.6,
+            "path": "M489 175V262"
+          },
+          {
+            "type": "line",
+            "color": "#8f9bdc",
+            "width": 0.7,
+            "path": "M490.300 175V262"
+          },
+          {
+            "type": "line",
+            "color": "#162169",
+            "width": 1.3,
+            "path": "M455 155L474 265L532 267L556 146"
+          },
+          {
+            "type": "shape",
+            "color": "#131b52",
+            "path": "M474.3 187A6.7 6.7 0 1 0 487.7 187A6.7 6.7 0 1 0 474.3 187Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efeade",
+            "path": "M475 186A6 6 0 1 0 487 186A6 6 0 1 0 475 186Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d6a60",
+            "path": "M478.5 186A.8 .8 0 1 0 480.1 186A.8 .8 0 1 0 478.5 186ZM481.9 186A.8 .8 0 1 0 483.5 186A.8 .8 0 1 0 481.9 186Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#1f3198",
+  "pieces": [
+    {
+      "piece": "makers/asics-1998-japan-patch",
+      "x": 368,
+      "y": 262,
+      "width": 73
+    },
+    {
+      "piece": "crests/japan-1998",
+      "x": 625,
+      "y": 277,
+      "width": 86
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/j/japan/old-japan-football-shirt-s19637.html"],
+  "differences": [],
+  "notes": [
+    "The back is longer than the front in the photos; the templates have one straight hem.",
+    "The main photo hangs, with the sleeves down. The flames of the sleeves are traced from a photo of the shirt laid flat, and are the same on both sleeves, mirrored.",
+    "In the 3D picture a little more of the top of the sleeve is seen than in any photo: there the lines of the flames are continued by hand up to the fold.",
+    "The collar is drawn closed, with its button, as in the main photo. When open, a red triangle is seen inside.",
+    "The label inside the neck is black with gold letters, as in the main photo; another shirt has it navy with white letters. Its small print cannot be read.",
+    "The tag of the hem is crooked in the main photo and is drawn straight. Its smallest lines and its two emblems are simplified."
+  ]
+}
