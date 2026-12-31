@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g22-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "55bbdb3d50211fc9",
+    "photo": "feccb31627269eae",
+    "shirt": "Blackburn Rovers 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second76-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "55bbdb3d50211fc9",
+    "photo": "feccb31627269eae",
+    "shirt": "Blackburn Rovers 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
