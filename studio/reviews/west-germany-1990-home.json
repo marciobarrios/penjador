@@ -1,0 +1,67 @@
+[
+  {
+    "reviewer": "p3-first",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7c193516c344ee68",
+    "photo": "c123c359c4218c3d",
+    "shirt": "West Germany 1990 home",
+    "found": [
+      "Print under the crest: the main photo has a small black ITALIA'90 wordmark on the white gap of the black band, below the DFB crest; it is missing (photo and 3d)",
+      "Collar: the real crew neck is even on both sides; in the 3d picture it is lopsided, lower and cut flat on the left and poking up on the right (3d)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b024cef1a6a1efb1",
+    "photo": "c123c359c4218c3d",
+    "shirt": "West Germany 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second9-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b024cef1a6a1efb1",
+    "photo": "c123c359c4218c3d",
+    "shirt": "West Germany 1990 home",
+    "found": [
+      "adidas trefoil logo and wordmark: too small. Relative to the crest and the zig-zag band the real one is about 1.4-1.5 times larger (about two thirds of the crest width; generated is about half) (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix31-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a03fdd9ad990f5f7",
+    "photo": "c123c359c4218c3d",
+    "shirt": "West Germany 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second40-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a03fdd9ad990f5f7",
+    "photo": "c123c359c4218c3d",
+    "shirt": "West Germany 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
