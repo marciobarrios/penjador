@@ -148,6 +148,16 @@
             "width": 45
           }
         ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a69ea",
+            "path": "M0 240H1000V900H0Z"
+          }
+        ]
       }
     ]
   }
