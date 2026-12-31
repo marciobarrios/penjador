@@ -49,5 +49,17 @@
     "isRightShirt": true,
     "guessed": [],
     "isRequestDone": null
+  },
+  {
+    "reviewer": "fix110-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5f487c84e1e5dbd1",
+    "photo": "1370d1c99e67a61b",
+    "shirt": "FC Bayern Munich 1997-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
   }
 ]

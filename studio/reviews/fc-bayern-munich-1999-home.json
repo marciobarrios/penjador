@@ -1,0 +1,64 @@
+[
+  {
+    "reviewer": "g25-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0a91352cac97b5d1",
+    "photo": "ba0abcbfed93031a",
+    "shirt": "FC Bayern Munich 1999-01 home",
+    "found": [
+      "Shoulder/sleeve stripes: the real shirt shows three white stripes on each shoulder from collar to cuff; the generated one shows only two, the third is lost beyond the top edge of the outline with just a thin red sliver (photo, and 3d where at most a fragment of it appears)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix95-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "768c45799ca7953b",
+    "photo": "ba0abcbfed93031a",
+    "shirt": "FC Bayern Munich 1999-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second97-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5d6b4db4a63c8365",
+    "photo": "ba0abcbfed93031a",
+    "shirt": "FC Bayern Munich 1999-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second111-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5d6b4db4a63c8365",
+    "photo": "ba0abcbfed93031a",
+    "shirt": "FC Bayern Munich 1999-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix110-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5d6b4db4a63c8365",
+    "photo": "ba0abcbfed93031a",
+    "shirt": "FC Bayern Munich 1999-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
