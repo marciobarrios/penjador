@@ -8,6 +8,7 @@ import { clubSearch, normalize } from "../src/lib/normalize.ts";
 import { chunks, parseJson } from "./fetch-clubs.ts";
 import type { ClubRecord } from "./fetch-clubs.ts";
 import type { KitPeriodRecord } from "./fetch-kit-periods.ts";
+import type { ShirtPageRecord } from "./fetch-shirt-pages.ts";
 
 const BATCH = 500;
 
@@ -69,8 +70,23 @@ async function replacePeriods(
   }
 }
 
+/** A page that moved is read again. One that stays keeps what was read from it. */
+async function upsertShirtPages(client: pg.Client, pages: Array<ShirtPageRecord>): Promise<void> {
+  for (const batch of chunks(pages, BATCH)) {
+    await client.query(
+      `insert into shirt_pages (club_id, path)
+       select c.id, x.path from jsonb_to_recordset($1::jsonb) as x(wikidata_id text, path text)
+       join clubs c using (wikidata_id)
+       on conflict (club_id) do update set path = excluded.path, shirts = '[]', read_at = null
+         where shirt_pages.path <> excluded.path`,
+      [JSON.stringify(batch)],
+    );
+  }
+}
+
 const clubs = await read<ClubRecord>("clubs.json");
 const periods = await read<KitPeriodRecord>("kit-periods.json");
+const pages = await read<ShirtPageRecord>("shirt-pages.json");
 
 const client = new pg.Client({ connectionString: process.env.DATABASE_URL });
 await client.connect();
@@ -78,6 +94,7 @@ try {
   await client.query("begin");
   await upsertClubs(client, await freeSlugs(client, clubs));
   await replacePeriods(client, clubs, periods);
+  await upsertShirtPages(client, pages);
   await client.query("commit");
 
   const { rows } = await client.query<Record<string, number>>(
@@ -85,9 +102,10 @@ try {
        (select count(*)::int from clubs where kind = 'national') as national_teams,
        (select count(*)::int from club_kit_periods) as periods,
        (select count(distinct club_id)::int from club_kit_periods where kind = 'maker') as with_maker,
-       (select count(distinct club_id)::int from club_kit_periods where kind = 'sponsor') as with_sponsor`,
+       (select count(distinct club_id)::int from club_kit_periods where kind = 'sponsor') as with_sponsor,
+       (select count(*)::int from shirt_pages) as shirt_pages`,
   );
-  console.log(`read: ${clubs.length} clubs, ${periods.length} periods`);
+  console.log(`read: ${clubs.length} clubs, ${periods.length} periods, ${pages.length} shirt pages`);
   console.log("in database:", rows[0]);
 } catch (error) {
   await client.query("rollback");

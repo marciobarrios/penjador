@@ -4,6 +4,7 @@ import { compare, keep } from "./baseline.ts";
 import { build, picture, sheet } from "./build.ts";
 import { OUT, readSpec, specFile, specIds } from "./files.ts";
 import { REVIEW_MODEL, referenceFiles, review } from "./review.ts";
+import { queue } from "./queue.ts";
 import { DEFAULT_TECHNIQUE } from "./settings.ts";
 import { piecesOf } from "./spec.ts";
 import { trial } from "./trial.ts";
@@ -18,6 +19,7 @@ const HELP = `bun run studio <command> [shirts, all if none is named]
   approve          keeps them and marks them approved: only after a person has looked at both pictures
   push             takes the pictures and the photos of the real shirts to the admin of the web, to decide there
   pull             writes in the specs what was decided there, and says what has to change
+  queue            what was chosen in the admin to draw next, with the photos that their owners lend
   uses <piece>     which shirts have a piece of the library, such as crests/ajax-1990
   sheet            one picture with all of them, in studio/.out/sheet.webp
   differences      what is known to be wrong in each shirt; push does not take a shirt while it has any
@@ -156,6 +158,10 @@ switch (command) {
     const approved = await pull(ids, console.log);
     await keep(approved);
     console.log(`${approved.length} newly approved`);
+    break;
+  }
+  case "queue": {
+    await queue(console.log);
     break;
   }
   case "uses": {

@@ -1,4 +1,5 @@
 import type { Color, KitKind, Pattern } from "./domain";
+import type { KitDrawing } from "./drawing";
 
 export type KitSummary = {
   id: number;
@@ -13,6 +14,7 @@ export type KitSummary = {
   pattern: Pattern;
   isPending: boolean;
   referenceUrl: string | null;
+  drawing: KitDrawing | null;
 };
 
 export type ClubDetail = {

@@ -387,7 +387,10 @@
       "report_resolve": "Denúncia resolta",
       "drawing_approved": "Samarreta generada aprovada",
       "drawing_changes": "Canvis demanats en una samarreta generada",
-      "drawing_pending": "Decisió sobre una samarreta generada desfeta"
+      "drawing_pending": "Decisió sobre una samarreta generada desfeta",
+      "request_next": "Samarreta triada per generar",
+      "request_never": "Samarreta descartada per generar",
+      "request_open": "Samarreta tornada a la cua"
     },
     "roles": {
       "member": "membre",
@@ -443,6 +446,35 @@
     "decidedOn": "Decidit el {date}",
     "notes": "Notes",
     "noNotes": "No hi ha notes.",
-    "sources": "Fonts"
+    "sources": "Fonts",
+    "queue": {
+      "open": "Cua",
+      "title": "Cua de samarretes per generar",
+      "description": "Samarretes que algú té o vol i que encara no tenen imatge, les més demanades primer. Tria les de la propera tanda: l'estudi les llegeix amb «bun run studio queue».",
+      "show": "Mostra",
+      "states": {
+        "open": "Sense decidir",
+        "next": "Propera tanda",
+        "never": "No es generaran"
+      },
+      "emptyTitle": "No n'hi ha cap",
+      "emptyDescription": "Quan algú afegeixi una samarreta sense imatge, sortirà aquí.",
+      "shirt": "Samarreta",
+      "kind": "Tipus",
+      "maker": "Marca",
+      "sponsor": "Patrocinador",
+      "people": "Persones",
+      "lent": "Fotos cedides",
+      "peopleCount": "{count, plural, one {# persona} other {# persones}}",
+      "lentCount": "{count, plural, one {# foto cedida} other {# fotos cedides}}",
+      "selectAll": "Selecciona-les totes",
+      "select": "Selecciona {name}",
+      "toNext": "Propera tanda",
+      "toNever": "No generar",
+      "toOpen": "Torna a la cua",
+      "saved": "Fet",
+      "selected": "{count, plural, =0 {Cap de seleccionada} one {# seleccionada} other {# seleccionades}}",
+      "back": "Revisar les generades"
+    }
   }
 }

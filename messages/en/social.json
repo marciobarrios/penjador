@@ -54,6 +54,7 @@
     "follow": "<who>{name}</who> started following you",
     "like": "<who>{name}</who> likes your shirt: <what>{shirt}</what>",
     "shirt": "<who>{name}</who> hung a shirt: <what>{shirt}</what>",
+    "drawing": "The illustration of a shirt of yours is ready: <what>{shirt}</what>",
     "unread": "{count, plural, one {# new notification} other {# new notifications}}",
     "emptyTitle": "Nothing yet",
     "emptyBody": "When someone follows you or likes a shirt, or the people you follow hang a new one, it shows up here.",

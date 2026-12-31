@@ -23,6 +23,7 @@ import type { Photos } from "./use-photos";
 import { ClubPicker } from "./club-picker";
 import { ColorPicker } from "./color-picker";
 import { KitArt } from "./kit-art";
+import { MatchSource } from "./match-source";
 import { PhotoEditor } from "./photo-editor";
 import { Verdict } from "./verdict";
 
@@ -65,6 +66,7 @@ export function ShirtForm({
   const isSameClub = suggestion !== undefined && values.club?.id === suggestion.club?.id && values.club !== null;
   const verdict = (field: "maker" | "sponsor" | "season", isUntouched: boolean) =>
     suggestion !== undefined && isSameClub && isUntouched ? <Verdict value={suggestion.check[field]} /> : null;
+  const isAsFound = values.season === String(suggestion?.season ?? "") && values.kind === suggestion?.kind;
   const range = isSameClub ? (suggestion?.check.range ?? null) : null;
 
   const text = (field: "maker" | "sponsor" | "player" | "number" | "size" | "labelCode", maxLength: number) => (
@@ -169,7 +171,10 @@ export function ShirtForm({
           {text("sponsor", 80)}
         </Field>
       </div>
-      {range !== null && (
+      {suggestion !== undefined && suggestion.source !== null && isSameClub && isAsFound && (
+        <MatchSource source={suggestion.source} />
+      )}
+      {range !== null && suggestion?.source?.from !== "photos" && (
         <p className="rounded-lg bg-muted px-3 py-2 text-sm">
           {t(range.start === range.end ? "check.rangeOne" : "check.range", {
             club: values.club?.name ?? "",
@@ -314,6 +319,15 @@ export function ShirtForm({
       <div className="flex flex-col gap-2">
         <Label>{t("form.photos")}</Label>
         <PhotoEditor {...photos} />
+        {photos.photos.length > 0 && (
+          <div className="flex flex-col gap-1">
+            <Label className="font-normal">
+              <Switch checked={values.lendsPhotos} onCheckedChange={(lendsPhotos) => set({ lendsPhotos })} />
+              {t("form.lendsPhotos")}
+            </Label>
+            <p className="text-muted-foreground text-sm">{t("form.lendsPhotosHint")}</p>
+          </div>
+        )}
       </div>
 
       <div className="flex flex-wrap items-center gap-3">

@@ -80,7 +80,7 @@ export default async function KitPage({ params }: PageProps<"/kits/[slug]">) {
     <div className="mx-auto flex w-full max-w-6xl flex-col gap-12 px-4 pt-4 sm:px-6">
       <div className="grid gap-10 lg:grid-cols-5">
         <div className="relative flex flex-col items-center lg:col-span-3">
-          {photo === undefined ? (
+          {photo === undefined && kit.drawing === null ? (
             <>
               <div aria-hidden="true" className="rail-tube absolute inset-x-0 top-3" />
               <div className="hang-in rail-single w-full">
@@ -88,7 +88,11 @@ export default async function KitPage({ params }: PageProps<"/kits/[slug]">) {
               </div>
             </>
           ) : (
-            <ShirtImage eager shirt={photo} size="full" />
+            <ShirtImage
+              eager
+              shirt={{ club: kit.club, kit, photo: kit.drawing === null ? (photo?.photo ?? null) : null }}
+              size="full"
+            />
           )}
         </div>
         <div className="flex min-w-0 flex-col gap-6 lg:col-span-2 lg:pt-16">

@@ -10,7 +10,8 @@
     "view": {
       "label": "Vista",
       "rail": "Perchero",
-      "grid": "Cuadrícula"
+      "grid": "Cuadrícula",
+      "drawn": "Ilustrada"
     },
     "owned": "Colección",
     "wishlist": "Deseadas",
@@ -45,7 +46,7 @@
     "manual": "Sin foto",
     "manualHint": "Ideal para las que quieres tener.",
     "cutting": "Recortando la camiseta…",
-    "reading": "Leyendo el escudo, la marca y el patrocinador…",
+    "reading": "Leyendo la camiseta y buscando otras iguales…",
     "notShirt": "No vemos ninguna camiseta. Prueba con otra foto o rellena los datos a mano.",
     "ai": "Datos sugeridos por IA. Revísalos antes de guardar.",
     "unknownTeam": "La IA lee «{team}», pero no está en el catálogo. Búscalo con otro nombre.",
@@ -102,6 +103,8 @@
     "visibility": "Quién puede verla",
     "more": "Más detalles",
     "photos": "Fotos",
+    "lendsPhotos": "Deja que el estudio mire estas fotos para dibujar la camiseta",
+    "lendsPhotosHint": "Solo las ve quien la dibuja, no se publican nunca y puedes deshacerlo cuando quieras.",
     "addPhoto": "Añadir una foto",
     "removePhoto": "Quitar la foto",
     "useCutout": "Recortar el fondo",
@@ -123,5 +126,10 @@
     "paid": "Precio",
     "bought": "Comprada",
     "photos": "Fotos"
+  },
+  "source": {
+    "catalogue": "Tiene el mismo diseño que una camiseta de nuestro catálogo. Compruébalo antes de guardar.",
+    "photos": "Tiene el mismo diseño que <link>esta camiseta de {season}</link>, en fotos de otros coleccionistas. Échale un vistazo para comprobarlo.",
+    "web": "No hemos encontrado ninguna foto de la misma camiseta. La temporada y el tipo salen de una búsqueda en la web, así que compruébalos:"
   }
 }

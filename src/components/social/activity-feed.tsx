@@ -1,6 +1,6 @@
 "use client";
 
-import { HeartIcon, ShirtIcon, UserPlusIcon } from "lucide-react";
+import { BrushIcon, HeartIcon, ShirtIcon, UserPlusIcon } from "lucide-react";
 import Link from "next/link";
 import { useFormatter, useNow, useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
@@ -10,7 +10,7 @@ import type { ActivityEvent } from "@/lib/activity";
 import { seasonLabel } from "@/lib/domain";
 import { cn } from "@/lib/utils";
 
-const ICONS = { follow: UserPlusIcon, like: HeartIcon, shirt: ShirtIcon };
+const ICONS = { follow: UserPlusIcon, like: HeartIcon, shirt: ShirtIcon, drawing: BrushIcon };
 
 /** What is new, newest first. Opening it marks everything as seen. */
 export function ActivityFeed({ events }: { events: ReadonlyArray<ActivityEvent> }) {
@@ -33,7 +33,7 @@ export function ActivityFeed({ events }: { events: ReadonlyArray<ActivityEvent> 
         const Icon = ICONS[event.type];
         const { shirt } = event;
         const who = (chunks: ReactNode) => (
-          <Link className="font-semibold underline-offset-4 hover:underline" href={`/@${event.actor.username}`}>
+          <Link className="font-semibold underline-offset-4 hover:underline" href={`/@${event.actor?.username}`}>
             {chunks}
           </Link>
         );
@@ -45,7 +45,7 @@ export function ActivityFeed({ events }: { events: ReadonlyArray<ActivityEvent> 
         return (
           <li
             className="flex items-start gap-3 p-4"
-            key={`${event.type}-${event.actor.username}-${shirt?.id ?? ""}-${new Date(event.at).getTime()}`}
+            key={`${event.type}-${event.actor?.username ?? ""}-${shirt?.id ?? ""}-${new Date(event.at).getTime()}`}
           >
             <span
               className={cn(
@@ -58,7 +58,7 @@ export function ActivityFeed({ events }: { events: ReadonlyArray<ActivityEvent> 
             <span className="flex min-w-0 flex-col gap-0.5">
               <span>
                 {t.rich(event.type, {
-                  name: event.actor.displayName,
+                  name: event.actor?.displayName ?? "",
                   shirt: shirt === null ? "" : `${shirt.club} ${seasonLabel(shirt.seasonStart, shirt.seasonEnd)}`,
                   who,
                   what,

@@ -42,6 +42,7 @@ const shirtSchema = z
     condition: z.enum(CONDITIONS).nullable(),
     version: z.enum(VERSIONS).nullable(),
     longSleeves: z.boolean(),
+    lendsPhotos: z.boolean(),
     labelCode: optionalText(40),
     notes: z.string().trim().max(2000),
     priceCents: z.number().int().min(0).max(100_000_000).nullable(),
@@ -66,6 +67,7 @@ const shirtValues = (kitId: number, shirt: ParsedShirt) => [
   shirt.notes,
   shirt.priceCents,
   shirt.boughtOn,
+  shirt.lendsPhotos,
 ];
 
 /** Attaches the person's own photos to the shirt, and only those. */
@@ -98,8 +100,8 @@ export async function addShirt(input: ShirtInput, scanId: string | null): Promis
     }
     const { rows } = await db.query<{ id: string }>(
       `insert into shirts (kit_id, state, visibility, player, number, size, condition, version, long_sleeves,
-         label_code, notes, price_cents, bought_on, owner_id)
-       values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14) returning id`,
+         label_code, notes, price_cents, bought_on, lends_photos, owner_id)
+       values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15) returning id`,
       [...shirtValues(kit.id, shirt), viewer.id],
     );
     const shirtId = rows[0].id;
@@ -154,8 +156,8 @@ export async function updateShirt(id: string, input: ShirtInput): Promise<Result
       `update shirts set kit_id = $1, state = $2,
          visibility = case when hidden_at is null then $3 else 'private' end, player = $4, number = $5, size = $6,
          condition = $7, version = $8, long_sleeves = $9, label_code = $10, notes = $11, price_cents = $12,
-         bought_on = $13
-       where id = $14 and owner_id = $15`,
+         bought_on = $13, lends_photos = $14
+       where id = $15 and owner_id = $16`,
       [...shirtValues(kit.id, shirt), id, viewer.id],
     );
     if (before.kit_id !== kit.id) {

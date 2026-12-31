@@ -387,7 +387,10 @@
       "report_resolve": "Report resolved",
       "drawing_approved": "Generated shirt approved",
       "drawing_changes": "Changes asked for a generated shirt",
-      "drawing_pending": "Decision on a generated shirt undone"
+      "drawing_pending": "Decision on a generated shirt undone",
+      "request_next": "Shirt chosen to be generated",
+      "request_never": "Shirt ruled out for generating",
+      "request_open": "Shirt back in the queue"
     },
     "roles": {
       "member": "member",
@@ -443,6 +446,35 @@
     "decidedOn": "Decided on {date}",
     "notes": "Notes",
     "noNotes": "There are no notes.",
-    "sources": "Sources"
+    "sources": "Sources",
+    "queue": {
+      "open": "Queue",
+      "title": "Shirts to generate",
+      "description": "Shirts that somebody has or wants and that have no picture yet, the most asked for first. Choose the ones for the next batch: the studio reads them with “bun run studio queue”.",
+      "show": "Show",
+      "states": {
+        "open": "Not decided",
+        "next": "Next batch",
+        "never": "Not to be generated"
+      },
+      "emptyTitle": "Nothing here",
+      "emptyDescription": "When somebody adds a shirt without a picture, it shows up here.",
+      "shirt": "Shirt",
+      "kind": "Kind",
+      "maker": "Maker",
+      "sponsor": "Sponsor",
+      "people": "People",
+      "lent": "Lent photos",
+      "peopleCount": "{count, plural, one {# person} other {# people}}",
+      "lentCount": "{count, plural, one {# lent photo} other {# lent photos}}",
+      "selectAll": "Select all",
+      "select": "Select {name}",
+      "toNext": "Next batch",
+      "toNever": "Do not generate",
+      "toOpen": "Back to the queue",
+      "saved": "Done",
+      "selected": "{count, plural, =0 {None selected} other {# selected}}",
+      "back": "Review the generated ones"
+    }
   }
 }

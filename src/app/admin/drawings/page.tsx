@@ -1,4 +1,4 @@
-import { ImageOffIcon, ScaleIcon } from "lucide-react";
+import { ImageOffIcon, ListChecksIcon, ScaleIcon } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
@@ -29,6 +29,10 @@ export default async function DrawingsPage({ searchParams }: PageProps<"/admin/d
   return (
     <>
       <PageHeader description={t("description")} title={t("title")}>
+        <Button render={<Link href="/admin/drawings/queue" />} variant="outline">
+          <ListChecksIcon />
+          {t("queue.open")}
+        </Button>
         {first !== undefined && (
           <Button render={<Link href={`/admin/drawings/${first.id}`} />}>
             <ScaleIcon />

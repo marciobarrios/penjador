@@ -2,12 +2,13 @@ import "server-only";
 import type { ClubDetail, KitPeriod, KitSummary } from "@/lib/catalog";
 import { toColors, toPattern } from "@/lib/domain";
 import type { KitKind, ShirtState } from "@/lib/domain";
+import type { KitDrawing } from "@/lib/drawing";
 import type { Filters } from "@/lib/explore";
 import type { ShirtCard } from "@/lib/shirt";
 import type { Person } from "@/lib/social";
 import { query, queryOne } from "./db";
 import { kitConditions } from "./feed";
-import { CARD_COLUMNS, CARD_JOINS, toCard, VISIBLE_SHIRT } from "./shirts";
+import { CARD_COLUMNS, CARD_JOINS, KIT_DRAWING, toCard, VISIBLE_SHIRT } from "./shirts";
 import type { CardRow } from "./shirts";
 import { PERSON_COLUMNS, toPerson } from "./social";
 import { PUBLIC_SHIRT } from "./visibility";
@@ -21,7 +22,7 @@ export const VISIBLE_KIT = `(k.status = 'approved' or (k.status = 'pending' and 
 
 const KIT_COLUMNS = `k.id, k.slug, k.season_start, k.season_end, k.kind, k.maker, k.sponsor, k.colors, k.pattern,
   k.status, k.reference_url, c.id as club_id, c.name as club_name, c.slug as club_slug, c.country as club_country,
-  c.kind as club_kind`;
+  c.kind as club_kind, ${KIT_DRAWING}`;
 
 type KitRow = {
   id: number;
@@ -40,6 +41,7 @@ type KitRow = {
   club_slug: string;
   club_country: string | null;
   club_kind: "club" | "national";
+  drawing: KitDrawing | null;
 };
 
 const toKit = (row: KitRow): KitSummary => ({
@@ -61,6 +63,7 @@ const toKit = (row: KitRow): KitSummary => ({
   pattern: toPattern(row.pattern),
   isPending: row.status === "pending",
   referenceUrl: row.reference_url,
+  drawing: row.drawing,
 });
 
 export async function searchKits(filters: Filters, viewerId: string | null, limit = 12): Promise<Array<KitSummary>> {

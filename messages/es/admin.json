@@ -387,7 +387,10 @@
       "report_resolve": "Denuncia resuelta",
       "drawing_approved": "Camiseta generada aprobada",
       "drawing_changes": "Cambios pedidos en una camiseta generada",
-      "drawing_pending": "Decisión sobre una camiseta generada deshecha"
+      "drawing_pending": "Decisión sobre una camiseta generada deshecha",
+      "request_next": "Camiseta elegida para generar",
+      "request_never": "Camiseta descartada para generar",
+      "request_open": "Camiseta devuelta a la cola"
     },
     "roles": {
       "member": "miembro",
@@ -443,6 +446,35 @@
     "decidedOn": "Decidido el {date}",
     "notes": "Notas",
     "noNotes": "No hay notas.",
-    "sources": "Fuentes"
+    "sources": "Fuentes",
+    "queue": {
+      "open": "Cola",
+      "title": "Cola de camisetas por generar",
+      "description": "Camisetas que alguien tiene o quiere y que aún no tienen imagen, las más pedidas primero. Elige las de la próxima tanda: el estudio las lee con «bun run studio queue».",
+      "show": "Mostrar",
+      "states": {
+        "open": "Sin decidir",
+        "next": "Próxima tanda",
+        "never": "No se generarán"
+      },
+      "emptyTitle": "No hay ninguna",
+      "emptyDescription": "Cuando alguien añada una camiseta sin imagen, saldrá aquí.",
+      "shirt": "Camiseta",
+      "kind": "Tipo",
+      "maker": "Marca",
+      "sponsor": "Patrocinador",
+      "people": "Personas",
+      "lent": "Fotos cedidas",
+      "peopleCount": "{count, plural, one {# persona} other {# personas}}",
+      "lentCount": "{count, plural, one {# foto cedida} other {# fotos cedidas}}",
+      "selectAll": "Seleccionar todas",
+      "select": "Seleccionar {name}",
+      "toNext": "Próxima tanda",
+      "toNever": "No generar",
+      "toOpen": "Devolver a la cola",
+      "saved": "Hecho",
+      "selected": "{count, plural, =0 {Ninguna seleccionada} one {# seleccionada} other {# seleccionadas}}",
+      "back": "Revisar las generadas"
+    }
   }
 }

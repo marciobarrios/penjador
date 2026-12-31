@@ -10,7 +10,8 @@
     "view": {
       "label": "View",
       "rail": "Rail",
-      "grid": "Grid"
+      "grid": "Grid",
+      "drawn": "Illustrated"
     },
     "owned": "Collection",
     "wishlist": "Wishlist",
@@ -45,7 +46,7 @@
     "manual": "Without a photo",
     "manualHint": "Handy for shirts on your wishlist.",
     "cutting": "Cutting out the shirt…",
-    "reading": "Reading the crest, maker and sponsor…",
+    "reading": "Reading the shirt and looking for others like it…",
     "notShirt": "We can't see a shirt here. Try another photo or fill in the details yourself.",
     "ai": "Details suggested by AI. Check them before saving.",
     "unknownTeam": "The AI reads “{team}”, but it's not in the catalogue. Try another name.",
@@ -102,6 +103,8 @@
     "visibility": "Who can see it",
     "more": "More details",
     "photos": "Photos",
+    "lendsPhotos": "Let the studio look at these photos to draw the shirt",
+    "lendsPhotosHint": "Only whoever draws it sees them, they are never published, and you can undo this at any time.",
     "addPhoto": "Add a photo",
     "removePhoto": "Remove photo",
     "useCutout": "Remove background",
@@ -123,5 +126,10 @@
     "paid": "Paid",
     "bought": "Bought",
     "photos": "Photos"
+  },
+  "source": {
+    "catalogue": "It has the same design as a shirt in our catalogue. Check it before saving.",
+    "photos": "It has the same design as <link>this shirt from {season}</link>, in other collectors' photos. Take a look to check it.",
+    "web": "We found no photo of the same shirt. The season and the kind come from a web search, so check them:"
   }
 }

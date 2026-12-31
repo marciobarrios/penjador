@@ -1,6 +1,6 @@
 "use client";
 
-import { LayoutGridIcon, ShirtIcon, StretchHorizontalIcon } from "lucide-react";
+import { BrushIcon, LayoutGridIcon, ShirtIcon, StretchHorizontalIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import type { ReactNode } from "react";
@@ -14,6 +14,7 @@ import type { ShirtCard } from "@/lib/shirt";
 import { Rail } from "./rail";
 import { ShirtGrid } from "./shirt-grid";
 
+const VIEWS = ["rail", "grid", "drawn"] as const;
 const ALL = "all";
 const noFilters = { decade: ALL, club: ALL, maker: ALL };
 
@@ -39,7 +40,9 @@ export function Collection({
 }) {
   const t = useTranslations("shirt.rail");
   const [state, setState] = useState<ShirtState>("owned");
-  const [view, setView] = useState<"rail" | "grid">(shirts.some(({ photo }) => photo !== null) ? "grid" : "rail");
+  const [view, setView] = useState<(typeof VIEWS)[number]>(
+    shirts.some(({ photo }) => photo !== null) ? "grid" : "rail",
+  );
   const [filters, setFilters] = useState(noFilters);
 
   const inState = shirts.filter((shirt) => shirt.state === state);
@@ -49,6 +52,8 @@ export function Collection({
       (filters.club === ALL || club.slug === filters.club) &&
       (filters.maker === ALL || kit.maker === filters.maker),
   );
+  // Without photos the grid already shows them all drawn.
+  const canDraw = shirts.some(({ photo }) => photo !== null) && shirts.some(({ kit }) => kit.drawing !== null);
   const isFiltered = Object.values(filters).some((value) => value !== ALL);
   const clubNames = new Map(inState.map(({ club }) => [club.slug, club.name]));
   const all = { value: ALL, label: t("filter.all") };
@@ -124,8 +129,9 @@ export function Collection({
             aria-label={t("view.label")}
             className="ms-auto md:ms-0"
             onValueChange={(next) => {
-              if (next[0] === "rail" || next[0] === "grid") {
-                setView(next[0]);
+              const chosen = VIEWS.find((option) => option === next[0]);
+              if (chosen !== undefined) {
+                setView(chosen);
               }
             }}
             value={[view]}
@@ -136,6 +142,11 @@ export function Collection({
             <ToggleGroupItem aria-label={t("view.grid")} value="grid">
               <LayoutGridIcon />
             </ToggleGroupItem>
+            {canDraw && (
+              <ToggleGroupItem aria-label={t("view.drawn")} value="drawn">
+                <BrushIcon />
+              </ToggleGroupItem>
+            )}
           </ToggleGroup>
         )}
       </div>
@@ -160,7 +171,7 @@ export function Collection({
         <Rail key={`${state}-${Object.values(filters).join("-")}`} shirts={shown} />
       ) : (
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6">
-          <ShirtGrid shirts={shown} />
+          <ShirtGrid isDrawn={view === "drawn"} shirts={shown} />
         </div>
       )}
     </section>

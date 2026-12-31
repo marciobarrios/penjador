@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { KitArt } from "@/components/shirt/kit-art";
+import { KitPicture } from "@/components/shirt/shirt-image";
 import type { KitSummary } from "@/lib/catalog";
 import { seasonLabel } from "@/lib/domain";
 
@@ -18,7 +19,11 @@ export function KitCards({ kits, showClub = true }: { kits: ReadonlyArray<KitSum
               href={`/kits/${kit.slug}`}
             >
               <span className="flex h-24 justify-center transition-transform duration-300 group-hover:-translate-y-0.5">
-                <KitArt colors={kit.colors} pattern={kit.pattern} />
+                {kit.drawing === null ? (
+                  <KitArt colors={kit.colors} pattern={kit.pattern} />
+                ) : (
+                  <KitPicture alt="" drawing={kit.drawing} />
+                )}
               </span>
               <span className="flex min-w-0 max-w-full flex-col">
                 {showClub && (

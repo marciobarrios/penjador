@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import type { ReactNode } from "react";
 import { LegalPage, LegalSection } from "@/components/app/legal-page";
+import { SHIRT_PAGES_SITE } from "@/lib/shirt-page";
 
 export async function generateMetadata(): Promise<Metadata> {
   return { title: (await getTranslations("legal.about"))("title") };
@@ -26,6 +27,7 @@ export default async function AboutPage() {
       <LegalSection title={t("sourcesTitle")}>
         <p>{t.rich("wikidata", { link: linkTo("https://www.wikidata.org") })}</p>
         <p>{t.rich("wikipedia", { link: linkTo("https://www.wikipedia.org") })}</p>
+        <p>{t.rich("shirts", { link: linkTo(SHIRT_PAGES_SITE) })}</p>
         <p>
           {t.rich("models", {
             u2net: linkTo("https://github.com/xuebinqin/U-2-Net"),
