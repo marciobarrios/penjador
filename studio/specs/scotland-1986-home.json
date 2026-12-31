@@ -3,6 +3,7 @@
   "team": "Scotland",
   "season": "1986",
   "kind": "home",
+  "catalogue": { "maker": "Umbro", "sponsor": null, "colors": ["navy", "white"], "pattern": "hoops" },
   "status": "approved",
   "cut": "crew",
   "body": [

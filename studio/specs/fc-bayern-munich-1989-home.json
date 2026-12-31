@@ -3,6 +3,7 @@
   "team": "FC Bayern Munich",
   "season": "1989-91",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Opel", "colors": ["red"], "pattern": "solid" },
   "status": "approved",
   "cut": "crew",
   "body": [

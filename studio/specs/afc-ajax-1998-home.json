@@ -3,6 +3,7 @@
   "team": "AFC Ajax",
   "season": "1998-99",
   "kind": "home",
+  "catalogue": { "maker": "Umbro", "sponsor": "ABN AMRO", "colors": ["red", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

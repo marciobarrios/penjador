@@ -3,6 +3,7 @@
   "team": "Argentina",
   "season": "1986",
   "kind": "away",
+  "catalogue": { "maker": "Le Coq Sportif", "sponsor": null, "colors": ["blue"], "pattern": "stripes" },
   "status": "draft",
   "cut": "v",
   "body": [

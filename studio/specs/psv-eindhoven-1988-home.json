@@ -3,6 +3,7 @@
   "team": "PSV Eindhoven",
   "season": "1988-89",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Philips", "colors": ["red"], "pattern": "solid" },
   "status": "draft",
   "cut": "crew",
   "body": [

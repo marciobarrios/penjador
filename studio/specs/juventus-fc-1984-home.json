@@ -3,6 +3,7 @@
   "team": "Juventus FC",
   "season": "1984-85",
   "kind": "home",
+  "catalogue": { "maker": "Kappa", "sponsor": "Ariston", "colors": ["black", "white"], "pattern": "stripes" },
   "status": "draft",
   "cut": "polo",
   "body": [

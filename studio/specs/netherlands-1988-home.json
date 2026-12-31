@@ -3,6 +3,7 @@
   "team": "Netherlands",
   "season": "1988",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": null, "colors": ["orange", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

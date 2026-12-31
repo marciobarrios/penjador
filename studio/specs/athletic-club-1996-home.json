@@ -3,6 +3,7 @@
   "team": "Athletic Club",
   "season": "1996-97",
   "kind": "home",
+  "catalogue": { "maker": "Kappa", "sponsor": null, "colors": ["red", "white"], "pattern": "stripes" },
   "status": "approved",
   "cut": "polo",
   "body": [

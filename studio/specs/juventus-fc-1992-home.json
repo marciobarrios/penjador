@@ -3,6 +3,7 @@
   "team": "Juventus FC",
   "season": "1992-93",
   "kind": "home",
+  "catalogue": { "maker": "Kappa", "sponsor": "Danone", "colors": ["black", "white"], "pattern": "stripes" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

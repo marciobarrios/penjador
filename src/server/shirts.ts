@@ -103,6 +103,8 @@ type DetailRow = CardRow & {
   size: string | null;
   condition: Condition | null;
   version: Version | null;
+  is_signed: boolean;
+  is_limited: boolean;
   long_sleeves: boolean;
   lends_photos: boolean;
   label_code: string | null;
@@ -118,7 +120,7 @@ export async function getShirt(id: string, viewerId: string | null): Promise<Shi
   const [row, photos] = await Promise.all([
     queryOne<DetailRow>(
       `select ${CARD_COLUMNS}, s.owner_id, s.kit_id, k.club_id, k.status as kit_status, k.reference_url, s.size,
-         s.condition, s.version, s.long_sleeves, s.lends_photos, s.label_code, s.notes, s.price_cents, s.price_currency,
+         s.condition, s.version, s.is_signed, s.is_limited, s.long_sleeves, s.lends_photos, s.label_code, s.notes, s.price_cents, s.price_currency,
          s.bought_on::text, s.hidden_at is not null as is_hidden, s.created_at
        from shirts s ${CARD_JOINS} where s.id = $2 and ${VISIBLE_SHIRT}`,
       [viewerId, id],
@@ -150,6 +152,8 @@ export async function getShirt(id: string, viewerId: string | null): Promise<Shi
     size: row.size,
     condition: row.condition,
     version: row.version,
+    isSigned: row.is_signed,
+    isLimited: row.is_limited,
     longSleeves: row.long_sleeves,
     lendsPhotos: row.owner_id === viewerId && row.lends_photos,
     labelCode: row.label_code,

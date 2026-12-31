@@ -3,6 +3,12 @@
   "team": "Udinese Calcio",
   "season": "1996-97",
   "kind": "home",
+  "catalogue": {
+    "maker": "Hummel",
+    "sponsor": "Millionaire Market",
+    "colors": ["black", "white"],
+    "pattern": "stripes"
+  },
   "status": "draft",
   "cut": "polo",
   "body": [

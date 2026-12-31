@@ -3,6 +3,7 @@
   "team": "SS Lazio",
   "season": "1998-99",
   "kind": "away",
+  "catalogue": { "maker": "Puma", "sponsor": "Cirio", "colors": ["black", "skyblue"], "pattern": "band" },
   "status": "approved",
   "cut": "polo",
   "body": [

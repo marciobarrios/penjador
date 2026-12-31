@@ -3,6 +3,7 @@
   "team": "Parma Calcio 1913",
   "season": "1999-00",
   "kind": "home",
+  "catalogue": { "maker": "Champion", "sponsor": "Parmalat", "colors": ["yellow", "blue"], "pattern": "hoops" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

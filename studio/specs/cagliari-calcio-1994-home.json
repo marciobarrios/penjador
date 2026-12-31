@@ -3,6 +3,7 @@
   "team": "Cagliari Calcio",
   "season": "1994-95",
   "kind": "home",
+  "catalogue": { "maker": "Errea", "sponsor": "Pecorino Sardo", "colors": ["navy", "red"], "pattern": "halves" },
   "status": "approved",
   "cut": "polo",
   "body": [

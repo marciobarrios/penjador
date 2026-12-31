@@ -3,6 +3,7 @@
   "team": "England",
   "season": "1990-93",
   "kind": "away",
+  "catalogue": { "maker": "Umbro", "sponsor": null, "colors": ["red"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

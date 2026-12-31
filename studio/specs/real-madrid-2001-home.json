@@ -3,6 +3,7 @@
   "team": "Real Madrid",
   "season": "2001-02",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Realmadrid.com", "colors": ["white", "navy"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

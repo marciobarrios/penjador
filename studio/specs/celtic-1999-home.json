@@ -3,6 +3,7 @@
   "team": "Celtic",
   "season": "1999-00",
   "kind": "home",
+  "catalogue": { "maker": "Umbro", "sponsor": "NTL", "colors": ["white", "green"], "pattern": "hoops" },
   "status": "approved",
   "cut": "crew",
   "body": [

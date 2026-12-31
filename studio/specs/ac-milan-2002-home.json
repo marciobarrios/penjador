@@ -3,6 +3,7 @@
   "team": "AC Milan",
   "season": "2002-03",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Opel", "colors": ["red", "black"], "pattern": "stripes" },
   "status": "approved",
   "cut": "v",
   "looseSleeves": true,

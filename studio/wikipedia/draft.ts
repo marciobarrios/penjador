@@ -1,4 +1,6 @@
 /** Writes a first spec of a shirt from what Wikipedia says about it. What it does not say goes to the differences. */
+import { COLOR_NAMES, COLORS } from "../../src/lib/domain.ts";
+import type { Color as ColorName } from "../../src/lib/domain.ts";
 import type { Cut, Placed, Spec } from "../spec.ts";
 import { colorsUnder } from "./drawing.ts";
 import type { Reading } from "./drawing.ts";
@@ -67,6 +69,15 @@ export function readable(
   return { color: toHex(WHITE), outline: toHex(BLACK) };
 }
 
+/** The colour with a name that is nearest. */
+function named([r, g, b]: Color): ColorName {
+  const distance = (name: ColorName): number => {
+    const value = Number.parseInt(COLORS[name].slice(1), 16);
+    return Math.hypot(r - (value >> 16), g - ((value >> 8) & 255), b - (value & 255));
+  };
+  return COLOR_NAMES.toSorted((one, other) => distance(one) - distance(other))[0] ?? "white";
+}
+
 /** The largest size that fits in a box and keeps the proportions. */
 const fit = (ratio: number, width: number, height: number): number =>
   Math.round(Math.min(width, height * ratio) * 10) / 10;
@@ -112,12 +123,19 @@ export function draft(facts: Facts, reading: Reading, neck: Neck, logos: Logos):
   if (facts.sponsor === null && !facts.sponsorChecked) {
     differences.push("Wikipedia names no sponsor for that season: check whether it had one.");
   }
+  differences.push("The colours and the pattern in `catalogue` are a guess: check them.");
   const cut = CUT_OF[neck.shape];
   return {
     id: facts.id,
     team: facts.team,
     season: facts.season,
     kind: "home",
+    catalogue: {
+      maker: facts.maker,
+      sponsor: facts.sponsor,
+      colors: [...new Set(reading.colors.map(named))].slice(0, 3),
+      pattern: "solid",
+    },
     status: "draft",
     cut,
     body: reading.body,

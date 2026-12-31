@@ -3,6 +3,7 @@
   "team": "Argentina",
   "season": "1986",
   "kind": "home",
+  "catalogue": { "maker": "Le Coq Sportif", "sponsor": null, "colors": ["skyblue", "white"], "pattern": "stripes" },
   "status": "approved",
   "cut": "crew",
   "body": [

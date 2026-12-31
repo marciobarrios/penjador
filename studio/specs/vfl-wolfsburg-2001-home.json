@@ -3,6 +3,7 @@
   "team": "VfL Wolfsburg",
   "season": "2001-02",
   "kind": "home",
+  "catalogue": { "maker": "Puma", "sponsor": "Volkswagen", "colors": ["green", "white"], "pattern": "solid" },
   "status": "draft",
   "cut": "v",
   "body": [

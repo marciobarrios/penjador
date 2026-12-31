@@ -3,6 +3,7 @@
   "team": "VfB Stuttgart",
   "season": "2002-03",
   "kind": "home",
+  "catalogue": { "maker": "Puma", "sponsor": "Debitel", "colors": ["white", "red"], "pattern": "band" },
   "status": "approved",
   "cut": "crew",
   "body": [

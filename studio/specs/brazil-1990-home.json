@@ -3,6 +3,7 @@
   "team": "Brazil",
   "season": "1990-91",
   "kind": "home",
+  "catalogue": { "maker": "Topper", "sponsor": null, "colors": ["yellow", "green"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

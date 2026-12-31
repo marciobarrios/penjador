@@ -3,6 +3,7 @@
   "team": "AC Milan",
   "season": "1982-83",
   "kind": "home",
+  "catalogue": { "maker": "Ennerre", "sponsor": "Hitachi", "colors": ["black", "red"], "pattern": "stripes" },
   "status": "approved",
   "cut": "polo",
   "body": [

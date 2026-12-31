@@ -1,19 +1,24 @@
 "use client";
 
-import { SparklesIcon } from "lucide-react";
+import { SearchIcon, SparklesIcon } from "lucide-react";
+import Form from "next/form";
 import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
+import type { ReactNode } from "react";
 import { addShirt } from "@/actions/shirts";
 import { FileDrop } from "@/components/app/file-drop";
 import { useAction } from "@/components/app/use-action";
+import { KitPicture } from "@/components/shirt/shirt-image";
 import { ShirtForm } from "@/components/shirt/shirt-form";
 import { usePhotos } from "@/components/shirt/use-photos";
 import { useSaved } from "@/components/shirt/use-saved";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
 import { toastManager } from "@/components/ui/toast";
 import { scanPhoto } from "@/lib/api";
+import type { KitDrawing } from "@/lib/drawing";
 import type { ErrorCode } from "@/lib/result";
 import { photoUrl } from "@/lib/shirt";
 import { emptyShirt, fromSuggestion } from "@/lib/shirt-form";
@@ -27,7 +32,25 @@ type Step =
   | { name: "reading" }
   | { name: "form"; scan: { id: string; suggestion: Suggestion } | null };
 
-export function AddShirt({ prefill }: { prefill?: ShirtValues }) {
+/** What the catalogue answered to a search. */
+export type Search = {
+  q: string;
+  hasFound: boolean;
+  results: ReactNode;
+  /** The team and the season that were searched for, to fill them in by hand without writing them again. */
+  guess: ShirtValues;
+};
+
+export function AddShirt({
+  prefill,
+  drawing = null,
+  search,
+}: {
+  prefill?: ShirtValues;
+  /** The picture of the catalogue entry it starts from. */
+  drawing?: KitDrawing | null;
+  search?: Search;
+}) {
   const t = useTranslations("shirt.add");
   const errors = useTranslations("common.errors");
   const router = useRouter();
@@ -64,9 +87,36 @@ export function AddShirt({ prefill }: { prefill?: ShirtValues }) {
 
   if (step.name === "start") {
     return (
-      <div className="mx-auto flex w-full max-w-2xl flex-col gap-6 px-4 pt-4">
+      <div className="mx-auto flex w-full max-w-2xl flex-col gap-8 px-4 pt-4">
         <h1 className="font-extrabold text-5xl">{t("title")}</h1>
-        <FileDrop accept="image/*" hint={t("dropHint")} label={t("drop")} onFile={(file) => void read(file)} />
+        <Form action="/add" className="flex flex-col gap-3" role="search">
+          <label className="font-bold text-2xl" htmlFor="kit-search">
+            {t("search")}
+          </label>
+          <div className="flex gap-2">
+            <Input
+              defaultValue={search?.q}
+              id="kit-search"
+              maxLength={80}
+              name="q"
+              placeholder={t("searchPlaceholder")}
+              required
+              size="lg"
+              type="search"
+            />
+            <Button aria-label={t("find")} size="lg" type="submit">
+              <SearchIcon />
+              <span className="hidden sm:inline">{t("find")}</span>
+            </Button>
+          </div>
+        </Form>
+        {search?.results}
+        <section className="flex flex-col gap-3">
+          <h2 className="font-bold text-2xl">
+            {search === undefined ? t("orPhoto") : search.hasFound ? t("notFound") : t("missingBody")}
+          </h2>
+          <FileDrop accept="image/*" hint={t("dropHint")} label={t("drop")} onFile={(file) => void read(file)} />
+        </section>
         <div className="flex flex-wrap items-center gap-3">
           <Button onClick={() => setStep({ name: "form", scan: null })} variant="outline">
             {t("manual")}
@@ -81,6 +131,13 @@ export function AddShirt({ prefill }: { prefill?: ShirtValues }) {
   const scan = step.name === "form" ? step.scan : null;
   return (
     <div className="mx-auto grid w-full max-w-6xl gap-10 px-4 pt-4 sm:px-6 lg:grid-cols-2">
+      {photo === null && step.name === "form" && drawing !== null && (
+        <div className="relative flex flex-col items-center lg:sticky lg:top-6 lg:self-start">
+          <span className="shirt-flat photo-single p-6 sm:p-10">
+            <KitPicture alt="" drawing={drawing} eager isSmall={false} />
+          </span>
+        </div>
+      )}
       {(photo !== null || step.name === "uploading") && (
         <div className="relative flex flex-col items-center lg:sticky lg:top-6 lg:self-start">
           <span
@@ -111,7 +168,7 @@ export function AddShirt({ prefill }: { prefill?: ShirtValues }) {
               </p>
             )}
             <ShirtForm
-              initial={scan === null ? (prefill ?? emptyShirt) : fromSuggestion(scan.suggestion)}
+              initial={scan === null ? (prefill ?? search?.guess ?? emptyShirt) : fromSuggestion(scan.suggestion)}
               onSubmit={(input) =>
                 run(() => addShirt(input, scan?.id ?? null), {
                   onSuccess: ({ id, kit }) => {
@@ -132,7 +189,7 @@ export function AddShirt({ prefill }: { prefill?: ShirtValues }) {
                 }}
                 variant="ghost"
               >
-                {t("newPhoto")}
+                {t(scan === null ? "back" : "newPhoto")}
               </Button>
             </ShirtForm>
           </>

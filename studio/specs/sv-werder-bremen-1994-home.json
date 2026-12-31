@@ -3,6 +3,7 @@
   "team": "SV Werder Bremen",
   "season": "1994-95",
   "kind": "home",
+  "catalogue": { "maker": "Puma", "sponsor": "DBV", "colors": ["green", "white"], "pattern": "stripes" },
   "status": "approved",
   "cut": "polo",
   "body": [

@@ -3,6 +3,7 @@
   "team": "Lille OSC",
   "season": "2000-01",
   "kind": "home",
+  "catalogue": { "maker": "Nike", "sponsor": "ING Direct", "colors": ["maroon", "white"], "pattern": "solid" },
   "status": "draft",
   "cut": "polo",
   "body": [

@@ -3,6 +3,7 @@
   "team": "Borussia Dortmund",
   "season": "1989-90",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Die Continentale", "colors": ["yellow", "black"], "pattern": "solid" },
   "status": "approved",
   "cut": "crew",
   "body": [

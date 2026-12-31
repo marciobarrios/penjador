@@ -3,6 +3,7 @@
   "team": "FC Bayern Munich",
   "season": "1993-95",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Opel", "colors": ["red", "blue"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

@@ -3,6 +3,7 @@
   "team": "South Africa",
   "season": "1998",
   "kind": "home",
+  "catalogue": { "maker": "Kappa", "sponsor": null, "colors": ["white", "black", "gold"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

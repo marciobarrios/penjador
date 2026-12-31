@@ -3,6 +3,7 @@
   "team": "Netherlands",
   "season": "1990-91",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": null, "colors": ["orange"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

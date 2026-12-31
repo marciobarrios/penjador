@@ -3,6 +3,7 @@
   "team": "Beşiktaş J.K.",
   "season": "2002-03",
   "kind": "home",
+  "catalogue": { "maker": "Puma", "sponsor": "Beko", "colors": ["white", "black"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

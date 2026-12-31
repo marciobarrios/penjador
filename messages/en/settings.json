@@ -31,6 +31,8 @@
     "size": "Size",
     "condition": "Condition",
     "version": "Version",
+    "signed": "Signed",
+    "limited": "Limited edition",
     "longSleeves": "Long sleeves",
     "labelCode": "Label code",
     "notes": "Notes",

@@ -3,6 +3,7 @@
   "team": "Schalke 04",
   "season": "1996-97",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Kärcher", "colors": ["blue", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

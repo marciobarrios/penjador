@@ -3,6 +3,7 @@
   "team": "Paris Saint-Germain FC",
   "season": "1994-95",
   "kind": "away",
+  "catalogue": { "maker": "Nike", "sponsor": "Seat / Tourtel", "colors": ["white", "red", "blue"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

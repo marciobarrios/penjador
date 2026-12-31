@@ -3,6 +3,7 @@
   "team": "Liverpool",
   "season": "1993-95",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Carlsberg", "colors": ["red", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "looseSleeves": true,

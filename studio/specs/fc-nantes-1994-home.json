@@ -1,5 +1,6 @@
 {
   "id": "fc-nantes-1994-home",
+  "catalogue": { "maker": "Diadora", "sponsor": "Eurest", "colors": ["yellow", "green"], "pattern": "stripes" },
   "status": "approved",
   "team": "FC Nantes",
   "season": "1994-95",

@@ -3,6 +3,7 @@
   "team": "Leicester City",
   "season": "2002-03",
   "kind": "home",
+  "catalogue": { "maker": "Le Coq Sportif", "sponsor": "LG", "colors": ["blue", "navy"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

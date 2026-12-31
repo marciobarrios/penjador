@@ -3,6 +3,7 @@
   "team": "Olympique de Marseille",
   "season": "1990-91",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Panasonic", "colors": ["white", "skyblue"], "pattern": "pinstripes" },
   "status": "approved",
   "cut": "v",
   "body": [

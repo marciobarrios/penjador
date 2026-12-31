@@ -3,6 +3,7 @@
   "team": "Argentina",
   "season": "1990",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": null, "colors": ["white", "skyblue"], "pattern": "stripes" },
   "status": "approved",
   "cut": "v",
   "body": [

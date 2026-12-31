@@ -3,6 +3,7 @@
   "team": "Valencia",
   "season": "2002-03",
   "kind": "home",
+  "catalogue": { "maker": "Nike", "sponsor": "Terra Mítica", "colors": ["white", "black"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

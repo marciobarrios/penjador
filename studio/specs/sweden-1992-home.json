@@ -3,6 +3,7 @@
   "team": "Sweden",
   "season": "1992-94",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": null, "colors": ["yellow", "blue"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

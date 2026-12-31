@@ -2,6 +2,7 @@
   "id": "leeds-united-2000-home",
   "team": "Leeds United",
   "kind": "home",
+  "catalogue": { "maker": "Nike", "sponsor": "Strongbow", "colors": ["white"], "pattern": "solid" },
   "status": "approved",
   "season": "2000-02",
   "cut": "v",

@@ -3,6 +3,7 @@
   "team": "West Germany",
   "season": "1990",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": null, "colors": ["white", "black"], "pattern": "solid" },
   "status": "approved",
   "cut": "crew",
   "body": [

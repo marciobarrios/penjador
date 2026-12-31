@@ -3,6 +3,7 @@
   "team": "Sporting CP",
   "season": "1999-00",
   "kind": "home",
+  "catalogue": { "maker": "Reebok", "sponsor": "PT", "colors": ["green", "white"], "pattern": "hoops" },
   "status": "approved",
   "cut": "polo",
   "body": [

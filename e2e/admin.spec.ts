@@ -590,6 +590,32 @@ test("what the studio approved by itself says so, and a person can take it back"
   ).toEqual([{ status: "pending", is_automatic: false, automatic_version: "0123456789abcdef" }]);
 });
 
+test("an approved picture makes its shirts part of the catalogue, and changes nothing people said", async () => {
+  const club = await addClub(`Drawn ${unique()}`);
+  const [has, goes] = await Promise.all([addKit(club.id, 1991), addKit(club.id, 1992)]);
+  await sql("update kits set maker = 'Kelme' where id = $1", [has]);
+  await sql("update kits set status = 'merged', merged_into = $2 where id = $1", [goes, has]);
+  const { id } = await addDrawing();
+  const kits = () =>
+    sql(
+      `select season_start as start, season_end as "end", maker, sponsor, colors, pattern, status from kits
+       where club_id = $1 and status <> 'merged' order by season_start`,
+      [club.id],
+    );
+  await sql(
+    `update drawings set club_id = $2, season = '1990-93', first_year = 1990, last_year = 1992, maker = 'Puma',
+       sponsor = 'Acme', colors = '{red,white}', pattern = 'stripes' where id = $1`,
+    [id, club.id],
+  );
+  expect(await kits()).toHaveLength(1);
+  await sql("update drawings set status = 'approved', decided_at = now() where id = $1", [id]);
+  const drawn = { sponsor: "Acme", colors: ["red", "white"], pattern: "stripes" };
+  expect(await kits()).toEqual([
+    { start: 1990, end: 1991, maker: "Puma", ...drawn, status: "approved" },
+    { start: 1991, end: 1992, maker: "Kelme", ...drawn, status: "pending" },
+  ]);
+});
+
 test("a shirt nobody has drawn is asked for in the queue, and its owner hears when it is ready", async ({
   page,
   browser,

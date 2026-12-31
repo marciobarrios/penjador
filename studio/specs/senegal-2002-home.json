@@ -3,6 +3,7 @@
   "team": "Senegal",
   "season": "2002",
   "kind": "home",
+  "catalogue": { "maker": "Le Coq Sportif", "sponsor": null, "colors": ["white", "red", "green"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "looseSleeves": true,

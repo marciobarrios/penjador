@@ -3,6 +3,7 @@
   "team": "Borussia Dortmund",
   "season": "1994-95",
   "kind": "home",
+  "catalogue": { "maker": "Nike", "sponsor": "Die Continentale", "colors": ["yellow", "black"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

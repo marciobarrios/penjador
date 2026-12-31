@@ -3,6 +3,7 @@
   "team": "Arsenal",
   "season": "1991-93",
   "kind": "away",
+  "catalogue": { "maker": "Adidas", "sponsor": "JVC", "colors": ["yellow", "navy"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

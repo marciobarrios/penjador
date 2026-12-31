@@ -3,6 +3,7 @@
   "team": "AC Milan",
   "season": "1995-96",
   "kind": "away",
+  "catalogue": { "maker": "Lotto", "sponsor": "Opel", "colors": ["white", "black", "red"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

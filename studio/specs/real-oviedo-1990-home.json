@@ -3,6 +3,12 @@
   "team": "Real Oviedo",
   "season": "1990-91",
   "kind": "home",
+  "catalogue": {
+    "maker": "Kelme",
+    "sponsor": "Central Lechera Asturiana",
+    "colors": ["blue", "white"],
+    "pattern": "solid"
+  },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

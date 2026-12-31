@@ -113,16 +113,19 @@ export async function push(ids: ReadonlyArray<string>, log: (line: string) => vo
         [normalize(spec.team), clubKey(spec.team)],
       );
       const [club] = clubs.rows;
+      const { maker, sponsor, colors, pattern } = spec.catalogue;
       const { first, last } = yearsOf(spec.season);
       if (club === undefined) {
         log(`${id}: the catalogue has no ${spec.team}, so its shirts will not show this picture`);
       }
       await client.query(
         `insert into drawings (id, team, season, kind, version, photos, notes, sources, status, decided_at, club_id,
-           first_year, last_year)
-         values ($1, $2, $3, $4, $5, $6, $7, $8, $9, case when $9 = 'approved' then now() end, $11, $12, $13)
+           first_year, last_year, maker, sponsor, colors, pattern)
+         values ($1, $2, $3, $4, $5, $6, $7, $8, $9, case when $9 = 'approved' then now() end, $11, $12, $13,
+           $14, $15, $16, $17)
          on conflict (id) do update set team = $2, season = $3, kind = $4, version = $5, photos = $6, notes = $7,
-           sources = $8, club_id = $11, first_year = $12, last_year = $13, updated_at = now(),
+           sources = $8, club_id = $11, first_year = $12, last_year = $13, maker = $14, sponsor = $15,
+           colors = $16, pattern = $17, updated_at = now(),
            automatic_version = case when $10 and drawings.automatic_version = drawings.version then $5
              else drawings.automatic_version end,
            is_automatic = $10 and drawings.is_automatic,
@@ -143,6 +146,10 @@ export async function push(ids: ReadonlyArray<string>, log: (line: string) => vo
           club?.id ?? null,
           first,
           last,
+          maker,
+          sponsor,
+          colors,
+          pattern,
         ],
       );
       // Only now that nothing points to them.

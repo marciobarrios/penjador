@@ -3,6 +3,7 @@
   "team": "Everton",
   "season": "1986-87",
   "kind": "home",
+  "catalogue": { "maker": "Umbro", "sponsor": "NEC", "colors": ["blue"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

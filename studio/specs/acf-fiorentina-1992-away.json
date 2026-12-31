@@ -3,6 +3,7 @@
   "team": "ACF Fiorentina",
   "season": "1992-93",
   "kind": "away",
+  "catalogue": { "maker": "Lotto", "sponsor": "7UP", "colors": ["white", "purple"], "pattern": "solid" },
   "status": "draft",
   "cut": "polo",
   "body": [

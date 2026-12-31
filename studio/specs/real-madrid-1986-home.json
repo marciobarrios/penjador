@@ -3,6 +3,7 @@
   "team": "Real Madrid",
   "season": "1986-87",
   "kind": "home",
+  "catalogue": { "maker": "Hummel", "sponsor": "Parmalat", "colors": ["white", "purple"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

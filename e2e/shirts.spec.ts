@@ -131,6 +131,61 @@ test("a shirt without a photo needs a team and hangs as a drawing", async ({ pag
   await expect(page.getByRole("link", { name: new RegExp(club.name) })).toBeVisible();
 });
 
+test("a shirt is added by searching for it, and one we lack asks for a photo", async ({ page }) => {
+  const member = await signInAsMember(page);
+  const club = await addClub(`Juventud ${member.username}`);
+  await sql(
+    `insert into kits (slug, club_id, season_start, season_end, kind, maker, status)
+     values ($1 || '-1998-home', $2, 1998, 1999, 'home', 'Kelme', 'approved'),
+       ($1 || '-1998-away', $2, 1998, 1999, 'away', 'Kelme', 'approved')`,
+    [club.slug, club.id],
+  );
+  const search = async (text: string) => {
+    await page.goto("/add");
+    await page.getByRole("searchbox").fill(text);
+    await page.getByRole("searchbox").press("Enter");
+    await page.waitForURL("**/add?q=*");
+  };
+  const results = page.getByRole("main").getByRole("link", { name: club.name });
+
+  await search(`${club.name} 2005`);
+  await expect(page.getByText(`We don't have “${club.name} 2005” yet`)).toBeVisible();
+  await expect(page.locator('input[type="file"]')).toBeAttached();
+  await expect(results).toHaveCount(2);
+  // Without a photo, what was searched for is already filled in.
+  await page.getByRole("button", { name: /without/i }).click();
+  await expect(page.locator('input[name="season"]')).toHaveValue("2005");
+  await expect(page.getByRole("combobox", { name: "Team" })).toHaveValue(club.name);
+
+  await search(`${club.name} 1999`);
+  await expect(results).toHaveCount(2);
+  await search(`${club.name} 98/99 away`);
+  await expect(results).toHaveCount(1);
+  await results.click();
+  await expect(page.locator('input[name="season"]')).toHaveValue("1998");
+  await page.getByRole("combobox", { name: "Condition" }).click();
+  await page.getByRole("option", { name: "New with tags" }).click();
+  await page.getByRole("switch", { name: "Signed" }).click();
+  await page.getByRole("switch", { name: "Limited edition" }).click();
+  await page.locator('form button[type="submit"]').last().click();
+  await page.waitForURL("**/shirt/*");
+  await expect(page.getByText("New with tags")).toBeVisible();
+  await expect(page.getByText("Signed", { exact: true })).toBeVisible();
+  await expect(page.getByText("Limited edition")).toBeVisible();
+  await page.goto(`${page.url()}/edit`);
+  await expect(page.getByRole("switch", { name: "Signed" })).toBeChecked();
+  await page.getByRole("switch", { name: "Signed" }).click();
+  await page.locator('form button[type="submit"]').click();
+  await expect(page.getByText("Changes saved")).toBeVisible();
+  expect(
+    await sql(
+      `select s.condition, s.is_signed, s.is_limited, k.kind from shirts s join kits k on k.id = s.kit_id
+       where s.owner_id = $1`,
+      [member.id],
+    ),
+  ).toEqual([{ condition: "new", is_signed: false, is_limited: true, kind: "away" }]);
+});
+
 test("a session due for renewal is renewed without an error", async ({ page, context }) => {
   const member = await signInAsMember(page);
   await sql(

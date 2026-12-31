@@ -3,6 +3,7 @@
   "team": "Morocco",
   "season": "1998",
   "kind": "home",
+  "catalogue": { "maker": "Puma", "sponsor": null, "colors": ["green", "red"], "pattern": "band" },
   "status": "approved",
   "cut": "polo",
   "body": [

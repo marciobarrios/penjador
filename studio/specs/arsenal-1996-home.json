@@ -3,6 +3,7 @@
   "team": "Arsenal",
   "season": "1996-98",
   "kind": "home",
+  "catalogue": { "maker": "Nike", "sponsor": "JVC", "colors": ["red", "white"], "pattern": "sleeves" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

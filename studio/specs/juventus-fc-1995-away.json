@@ -3,6 +3,7 @@
   "team": "Juventus FC",
   "season": "1995-96",
   "kind": "away",
+  "catalogue": { "maker": "Kappa", "sponsor": "Sony", "colors": ["blue", "yellow"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

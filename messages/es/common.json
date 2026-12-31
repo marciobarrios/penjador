@@ -74,9 +74,9 @@
     "special": "Especial"
   },
   "condition": {
-    "new": "Nueva con etiquetas",
-    "excellent": "Excelente",
-    "good": "Buena",
+    "new": "Nueva con etiqueta",
+    "excellent": "Como nueva",
+    "good": "En buen estado",
     "fair": "Usada",
     "poor": "Muy gastada"
   },

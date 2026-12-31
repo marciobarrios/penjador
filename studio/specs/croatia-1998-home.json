@@ -3,6 +3,7 @@
   "team": "Croatia",
   "season": "1998-99",
   "kind": "home",
+  "catalogue": { "maker": "Lotto", "sponsor": null, "colors": ["white", "red"], "pattern": "checks" },
   "status": "approved",
   "cut": "polo",
   "body": [

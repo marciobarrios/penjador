@@ -3,6 +3,7 @@
   "team": "Atlético Madrid",
   "season": "2000-01",
   "kind": "home",
+  "catalogue": { "maker": "Reebok", "sponsor": "Idea", "colors": ["red", "white"], "pattern": "stripes" },
   "status": "draft",
   "cut": "polo",
   "body": [

@@ -3,6 +3,7 @@
   "team": "Aston Villa",
   "season": "1990-92",
   "kind": "home",
+  "catalogue": { "maker": "Umbro", "sponsor": "Mita Copiers", "colors": ["maroon", "skyblue"], "pattern": "sleeves" },
   "status": "approved",
   "cut": "polo",
   "body": [

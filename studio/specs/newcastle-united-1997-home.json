@@ -3,6 +3,12 @@
   "team": "Newcastle United",
   "season": "1997-99",
   "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "Newcastle Brown Ale",
+    "colors": ["black", "white"],
+    "pattern": "stripes"
+  },
   "status": "approved",
   "cut": "crew",
   "body": [

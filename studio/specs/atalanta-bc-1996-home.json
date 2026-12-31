@@ -3,6 +3,7 @@
   "team": "Atalanta BC",
   "season": "1996-97",
   "kind": "home",
+  "catalogue": { "maker": "Asics", "sponsor": "Somet", "colors": ["blue", "black"], "pattern": "stripes" },
   "status": "draft",
   "cut": "polo",
   "body": [

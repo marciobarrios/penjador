@@ -3,6 +3,7 @@
   "team": "S.L. Benfica",
   "season": "1987-88",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "FNAC", "colors": ["red"], "pattern": "solid" },
   "status": "draft",
   "cut": "v",
   "body": [

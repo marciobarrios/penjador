@@ -3,6 +3,7 @@
   "team": "Stoke City",
   "season": "1987-88",
   "kind": "home",
+  "catalogue": { "maker": "Admiral", "sponsor": "Cristal Tiles", "colors": ["red", "white"], "pattern": "stripes" },
   "status": "draft",
   "cut": "v",
   "body": [

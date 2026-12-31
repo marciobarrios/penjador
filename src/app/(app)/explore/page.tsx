@@ -12,9 +12,10 @@ import { PeopleList } from "@/components/social/people-list";
 import { Button } from "@/components/ui/button";
 import { decodeCursor } from "@/lib/cursor";
 import { exploreHref, first, isFiltered, parseFilters } from "@/lib/explore";
+import { readSearch } from "@/lib/search";
 import { searchKits } from "@/server/catalog";
 import { searchClubs } from "@/server/clubs";
-import { filterOptions, recentShirts, searchPeople, searchWords } from "@/server/feed";
+import { filterOptions, recentShirts, searchPeople } from "@/server/feed";
 import { getViewer } from "@/server/session";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -33,7 +34,7 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explore"
     getTranslations("explore"),
     filterOptions(),
     recentShirts(viewerId, filters, cursor),
-    isSearch ? searchClubs(searchWords(filters.q).words.join(" "), 6) : [],
+    isSearch ? searchClubs(readSearch(filters.q).words.join(" "), 6) : [],
     isSearch ? searchPeople(filters.q, viewerId) : [],
     isSearch ? searchKits(filters, viewerId) : [],
   ]);

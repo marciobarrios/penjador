@@ -249,6 +249,7 @@
     "The page dates the shirt 1995-1996: it is the one of Euro 96, and there is no other home shirt of 1996 there.",
     "The badges of Euro 96, the names, the numbers and the words of the match with the Netherlands are left out: only some of the shirts have them."
   ],
+  "catalogue": { "maker": "Umbro", "sponsor": null, "colors": ["white", "navy"], "pattern": "solid" },
   "status": "approved",
   "differences": []
 }

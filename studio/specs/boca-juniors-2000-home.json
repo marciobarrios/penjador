@@ -3,6 +3,7 @@
   "team": "Boca Juniors",
   "season": "2000",
   "kind": "home",
+  "catalogue": { "maker": "Nike", "sponsor": "Quilmes", "colors": ["blue", "yellow"], "pattern": "band" },
   "status": "approved",
   "cut": "crew",
   "body": [

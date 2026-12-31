@@ -3,6 +3,7 @@
   "team": "River Plate",
   "season": "1996-97",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Quilmes", "colors": ["white", "red"], "pattern": "sash" },
   "status": "approved",
   "cut": "polo",
   "body": [

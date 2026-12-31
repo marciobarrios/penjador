@@ -3,6 +3,7 @@
   "team": "Chelsea",
   "season": "1994-96",
   "kind": "away",
+  "catalogue": { "maker": "Umbro", "sponsor": "Coors", "colors": ["grey", "orange"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

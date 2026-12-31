@@ -3,6 +3,7 @@
   "team": "Torino",
   "season": "1991-92",
   "kind": "home",
+  "catalogue": { "maker": "ABM", "sponsor": "Beretta", "colors": ["maroon"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

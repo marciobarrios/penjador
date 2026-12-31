@@ -1,5 +1,6 @@
 {
   "id": "s-l-benfica-1993-home",
+  "catalogue": { "maker": "Hummel", "sponsor": "Casino Estoril", "colors": ["red"], "pattern": "solid" },
   "status": "approved",
   "team": "S.L. Benfica",
   "season": "1993-94",

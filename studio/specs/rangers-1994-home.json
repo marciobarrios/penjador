@@ -3,6 +3,7 @@
   "team": "Rangers",
   "season": "1994-95",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "McEwan's Lager", "colors": ["blue", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "crew",
   "body": [

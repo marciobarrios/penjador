@@ -3,6 +3,7 @@
   "team": "Atlético Madrid",
   "season": "1995-96",
   "kind": "home",
+  "catalogue": { "maker": "Puma", "sponsor": "Marbella", "colors": ["red", "white"], "pattern": "stripes" },
   "status": "draft",
   "cut": "polo",
   "body": [

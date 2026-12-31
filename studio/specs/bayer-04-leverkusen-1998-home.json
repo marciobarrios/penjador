@@ -3,6 +3,7 @@
   "team": "Bayer 04 Leverkusen",
   "season": "1998-99",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Aspirin", "colors": ["red", "black"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [
