@@ -123,12 +123,13 @@
   "neck": {
     "photo": [
       {
-        "on": ["body", "collar"],
-        "layers": [
+        "on": ["body", "collar", "stand", "inside"],
+        "pieces": [
           {
-            "type": "shape",
-            "color": "#eab711",
-            "path": "M347.0 30.0L361.0 108.0L363.6 114.9L366.1 121.8L368.7 128.7L371.3 135.5L374.0 142.0L376.7 148.2L379.3 154.1L382.1 160.0L385.3 165.9L389.0 172.0L393.4 178.5L398.4 185.4L403.7 192.2L409.3 198.9L415.0 205.0L420.9 210.5L427.0 215.6L440.0 237.0L500.0 225.0L561.0 237.0L574.0 215.6L580.1 210.5L586.0 205.0L591.7 198.9L597.3 192.2L602.6 185.4L607.6 178.5L612.0 172.0L615.7 165.9L618.9 160.0L621.7 154.1L624.3 148.2L627.0 142.0L629.7 135.5L632.3 128.7L634.9 121.8L637.4 114.9L640.0 108.0L654.0 30.0Z"
+            "piece": "makers/adidas-1992-sweden-collar-photo",
+            "x": 500,
+            "y": 500.0,
+            "width": 1000
           }
         ]
       },
@@ -152,11 +153,6 @@
       {
         "on": ["body", "collar", "inside"],
         "layers": [
-          {
-            "type": "shape",
-            "color": "#f6dc50",
-            "path": "M440.0 237.0L450.1 233.2L460.2 230.0L470.2 227.6L480.3 225.8L490.4 224.8L500.5 224.4L510.6 224.8L520.7 225.8L530.8 227.6L540.8 230.0L550.9 233.2L561.0 237.0L528.0 295.0L473.0 295.0Z"
-          },
           {
             "type": "line",
             "color": "#c9a21a",
@@ -194,12 +190,13 @@
     ],
     "3d": [
       {
-        "on": ["body", "collar"],
-        "layers": [
+        "on": ["body", "collar", "stand", "inside"],
+        "pieces": [
           {
-            "type": "shape",
-            "color": "#eab711",
-            "path": "M351.0 30.0L365.0 95.0L367.8 101.0L370.5 107.0L373.2 113.0L376.0 119.0L379.0 125.0L382.1 131.0L385.2 137.1L388.6 143.1L392.1 149.1L396.0 155.0L400.3 160.9L404.9 166.7L409.8 172.5L414.8 177.9L420.0 183.0L425.3 187.5L430.9 191.6L440.0 207.0L500.0 195.0L561.0 207.0L570.1 191.6L575.7 187.5L581.0 183.0L586.2 177.9L591.2 172.5L596.1 166.7L600.7 160.9L605.0 155.0L608.9 149.1L612.4 143.1L615.8 137.1L618.9 131.0L622.0 125.0L625.0 119.0L627.8 113.0L630.5 107.0L633.2 101.0L636.0 95.0L650.0 30.0Z"
+            "piece": "makers/adidas-1992-sweden-collar-3d",
+            "x": 500,
+            "y": 420.0,
+            "width": 1000
           }
         ]
       },
@@ -223,11 +220,6 @@
       {
         "on": ["body", "collar", "inside"],
         "layers": [
-          {
-            "type": "shape",
-            "color": "#f6dc50",
-            "path": "M440.0 207.0L450.1 203.2L460.2 200.0L470.2 197.6L480.3 195.8L490.4 194.8L500.5 194.4L510.6 194.8L520.7 195.8L530.8 197.6L540.8 200.0L550.9 203.2L561.0 207.0L528.0 262.0L473.0 262.0Z"
-          },
           {
             "type": "line",
             "color": "#c9a21a",
@@ -285,6 +277,6 @@
     "The seller of the main photo dates it 1991-93 and others of the same design 1992-94: it is the shirt of Euro 92.",
     "The width of the stripes against the body goes from 0.105 on the two shirts laid flat to 0.15 on the main one, which hangs and is narrower. It is drawn at 0.12, with a gap of 0.4 of a stripe. The blocks are only on the shoulder at the left of the picture, as in every photo.",
     "The printed sponsors of local clubs on two of the shirts are left out.",
-    "The V of the template goes a little below the panel with the maker, so its shading is faintly seen on it. The cloth is shiny satin and the templates are matt."
+    "The cloth is shiny satin and the templates are matt."
   ]
 }
