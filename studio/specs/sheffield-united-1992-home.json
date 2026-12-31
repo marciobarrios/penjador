@@ -43,26 +43,60 @@
       ]
     },
     {
-      "type": "shape",
-      "color": "#cf1b31",
-      "path": "M150 306L196 312Q258.1 330 258.1 440V800H150Z"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#cf1b31",
+          "path": "M150 205L240 205L250.5 262Q258.1 318 258.1 430V800H150Z"
+        },
+        {
+          "type": "line",
+          "color": "#211e29",
+          "width": 6.5,
+          "path": "M240 205L250.5 262Q258.1 318 258.1 430V800"
+        },
+        {
+          "type": "shape",
+          "color": "#cf1b31",
+          "path": "M830 205L747 205L737 262Q721.9 326 721.9 430V800H830Z"
+        },
+        {
+          "type": "line",
+          "color": "#211e29",
+          "width": 6.5,
+          "path": "M747 205L737 262Q721.9 326 721.9 430V800"
+        }
+      ]
     },
     {
-      "type": "line",
-      "color": "#211e29",
-      "width": 6.5,
-      "path": "M192 311Q258.1 330 258.1 440V800"
-    },
-    {
-      "type": "shape",
-      "color": "#cf1b31",
-      "path": "M830 306L784 312Q721.9 330 721.9 440V800H830Z"
-    },
-    {
-      "type": "line",
-      "color": "#211e29",
-      "width": 6.5,
-      "path": "M788 311Q721.9 330 721.9 440V800"
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#cf1b31",
+          "path": "M150 205L187 205L205 258Q258.1 372 258.1 450V800H150Z"
+        },
+        {
+          "type": "line",
+          "color": "#211e29",
+          "width": 6.5,
+          "path": "M187 205L205 258Q258.1 372 258.1 450V800"
+        },
+        {
+          "type": "shape",
+          "color": "#cf1b31",
+          "path": "M830 205L787 205L769.5 258Q721.9 372 721.9 450V800H830Z"
+        },
+        {
+          "type": "line",
+          "color": "#211e29",
+          "width": 6.5,
+          "path": "M787 205L769.5 258Q721.9 372 721.9 450V800"
+        }
+      ]
     }
   ],
   "sleeves": [
@@ -132,8 +166,8 @@
     {
       "type": "shoulder-lines",
       "color": "#cf1b31",
-      "at": [223.5],
-      "width": 104
+      "at": [243.5],
+      "width": 144
     },
     {
       "type": "cuff-lines",
@@ -180,7 +214,8 @@
     "The shirt of the main photo hangs from a hanger and its sides are folded back, so the number of stripes follows its hem: three red stripes, four white ones and a red one at each side, of which about 0.6 to 0.8 of a stripe shows. The widths of the stripes were measured there; the lettering, the crest, the maker and the laces against the stripes in the flat close-up of the second photo. In the main photo folds hide part of the stripes, so those pieces look larger there against the chest.",
     "The neck of the real shirt is wider than those of the templates. The laced opening is drawn over a round neck.",
     "The cloth has a woven zigzag of slabs that shows on the white stripes and hardly at all on the red ones; it is drawn on the white. Its mesh is too small to be drawn.",
-    "The badges and the back are not in these photos."
+    "The badges and the back are not in these photos.",
+    "The dark edge of the red stripe at each side leans out under the arm and meets the sleeve seam at about 0.6 of the armhole, as in the main photo (0.67 at the left, 0.51 at the right). Each picture has its own path because their armholes are cut at different places."
   ],
   "neck": {
     "photo": [
