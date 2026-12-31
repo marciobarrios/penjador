@@ -95,6 +95,10 @@
       "picture": "photo",
       "layers": [
         {
+          "type": "pattern",
+          "piece": "patterns/bukta-1990-crystal-palace-armhole-photo"
+        },
+        {
           "type": "bars",
           "direction": "horizontal",
           "color": "#1f2f8c",
@@ -153,7 +157,7 @@
           {
             "type": "line",
             "color": "#111a5c",
-            "width": 1.0,
+            "width": 1,
             "path": "M491.8 317.3H529.0"
           },
           {
@@ -187,7 +191,7 @@
             "piece": "makers/bukta-1991-label",
             "x": 503.2,
             "y": 130,
-            "width": 31.0,
+            "width": 31,
             "rotate": -3
           }
         ]
@@ -252,6 +256,34 @@
       }
     ]
   },
+  "smoothed": {
+    "photo": [
+      [739.26, 181.64, 11.23, 5.86],
+      [737.79, 185.55, 12.21, 5.86],
+      [736.82, 189.45, 12.21, 5.86],
+      [735.84, 193.36, 11.72, 5.86],
+      [734.86, 197.27, 12.21, 5.86],
+      [733.4, 201.17, 12.21, 5.86],
+      [731.93, 205.08, 12.7, 5.86],
+      [730.47, 208.98, 12.21, 5.86],
+      [729.49, 212.89, 11.72, 5.86],
+      [728.03, 216.8, 12.21, 5.86],
+      [727.05, 220.7, 11.72, 5.86],
+      [725.59, 224.61, 12.21, 5.86],
+      [725.1, 228.52, 11.23, 5.86],
+      [724.12, 232.42, 11.23, 5.86],
+      [723.14, 236.33, 11.72, 5.86],
+      [722.66, 240.23, 11.23, 5.86],
+      [721.68, 244.14, 11.23, 5.86],
+      [721.19, 248.05, 11.23, 5.86],
+      [720.7, 251.95, 11.23, 5.86],
+      [720.21, 255.86, 10.74, 5.86],
+      [719.73, 259.77, 10.74, 5.86],
+      [719.24, 263.67, 10.74, 5.86],
+      [719.24, 267.58, 10.74, 5.86]
+    ],
+    "3d": []
+  },
   "inside": "#b4c3cb",
   "pieces": [
     {
@@ -286,6 +318,6 @@
     "The third photo is the same shirt on a dummy, with the maker embroidered larger; the drawing follows the main photo.",
     "The fourth photo is a variant with another sponsor and was only used to look at the sleeves. The fifth is a match shirt with sleeve badges, which the drawn shirt does not have.",
     "The small print of the neck label cannot be read in any photo.",
-    "The armhole of the photo template curves inwards more than the straight one of the real shirt, so it eats part of the blue side stripes. Their inner edge is a straight line, as in the main photo (where it leans 0.05 of the chest inwards from the hem to the shoulder), and leans a little more here so that enough blue is left beside the armhole."
+    "The armhole of the photo template curves inwards, and that of the real shirt is almost straight. So the photo picture carries the blue side stripes over that seam on to the sleeves, up to a straight edge with its own seam line, and the light of the old seam is smoothed where it showed. The stripes are 0.08 to 0.09 of the chest wide, as in the main photo. Their inner edge leans 0.033 of the chest inwards from the hem to the shoulder: the main photo gives 0.02 at one side and 0.07 at the other, where the shoulder is folded back."
   ]
 }
