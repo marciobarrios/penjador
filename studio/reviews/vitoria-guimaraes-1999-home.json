@@ -1,0 +1,92 @@
+[
+  {
+    "reviewer": "next292-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e7ce0c491b682f4d",
+    "photo": "44952e938625054d",
+    "shirt": "Vitória S.C. 1999-00 home",
+    "found": [
+      "Sponsor spacing (photo and 3d): on the real shirt there is a clear gap between the bottom of the Bayer circle and the top of 'Milraz' (about 0.05 of the circle diameter after correcting the photo's 0.83 vertical flattening); in ours the letters almost touch the circle (about 0.02). Move 'Milraz' down, or the circle up, by about 0.035 of the circle diameter (about 5 px in the 1400 px photo)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next293-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "119b8eb20af05024",
+    "photo": "44952e938625054d",
+    "shirt": "Vitória S.C. 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next294-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "119b8eb20af05024",
+    "photo": "44952e938625054d",
+    "shirt": "Vitória S.C. 1999-00 home",
+    "found": [
+      "Neck opening (photo and 3d): a thin dark line runs straight across the white cloth seen inside the neck, above the V. The real shirt has plain white there, with no line (main photo); remove it."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next297-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "119b8eb20af05024",
+    "photo": "44952e938625054d",
+    "shirt": "Vitória S.C. 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next300-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "119b8eb20af05024",
+    "photo": "44952e938625054d",
+    "shirt": "Vitória S.C. 1999-00 home",
+    "found": [
+      "Collar stripes: on the real shirt the two dark lines on each leaf are a very dark navy that reads almost black (like the sponsor print, about #0A0E1C); ours are a visibly bright navy blue (about #1D3055), in both photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next301-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8a97af3b78b32bd1",
+    "photo": "44952e938625054d",
+    "shirt": "Vitória S.C. 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next304-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8a97af3b78b32bd1",
+    "photo": "44952e938625054d",
+    "shirt": "Vitória S.C. 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
