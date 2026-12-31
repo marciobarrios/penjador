@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "second188-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "33a3b9420ac99789",
+    "photo": "3d1fcd88f7d0628d",
+    "shirt": "Club Brugge KV 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth190-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "33a3b9420ac99789",
+    "photo": "3d1fcd88f7d0628d",
+    "shirt": "Club Brugge KV 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
