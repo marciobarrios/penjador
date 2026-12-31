@@ -145,9 +145,7 @@
     {
       "type": "cuff-lines",
       "color": "#c9c7c1",
-      "at": [
-        17
-      ],
+      "at": [17],
       "width": 1
     }
   ],
@@ -161,9 +159,7 @@
   "neck": {
     "photo": [
       {
-        "on": [
-          "inside"
-        ],
+        "on": ["inside"],
         "pieces": [
           {
             "piece": "makers/adidas-1990-label",
@@ -174,9 +170,7 @@
         ]
       },
       {
-        "on": [
-          "collar"
-        ],
+        "on": ["collar"],
         "layers": [
           {
             "type": "line",
@@ -230,9 +224,7 @@
     ],
     "3d": [
       {
-        "on": [
-          "inside"
-        ],
+        "on": ["inside"],
         "pieces": [
           {
             "piece": "makers/adidas-1990-label",
@@ -243,9 +235,7 @@
         ]
       },
       {
-        "on": [
-          "collar"
-        ],
+        "on": ["collar"],
         "layers": [
           {
             "type": "line",
