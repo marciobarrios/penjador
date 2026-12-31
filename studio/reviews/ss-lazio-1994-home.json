@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "p4c-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e633ffc1d2d26cad",
+    "photo": "02ad44293bf14992",
+    "shirt": "SS Lazio 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second6-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e633ffc1d2d26cad",
+    "photo": "02ad44293bf14992",
+    "shirt": "SS Lazio 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
