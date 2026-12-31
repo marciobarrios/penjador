@@ -1,0 +1,383 @@
+{
+  "id": "belgium-1984-home",
+  "team": "Belgium",
+  "season": "1984",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c4122a"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#f3f0ee",
+      "bars": [[227, 130]]
+    },
+    {
+      "type": "shape",
+      "color": "#a81830",
+      "path": "M160 233L215 292L160 351L105 292Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M160 233L215 292L160 351L105 292Z"
+    },
+    {
+      "type": "shape",
+      "color": "#a81830",
+      "path": "M380 233L435 292L380 351L325 292Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M380 233L435 292L380 351L325 292Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M352.5 262.5L407.5 321.5M407.5 262.5L352.5 321.5"
+    },
+    {
+      "type": "shape",
+      "color": "#a81830",
+      "path": "M600 233L655 292L600 351L545 292Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M600 233L655 292L600 351L545 292Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M572.5 262.5L627.5 321.5M627.5 262.5L572.5 321.5"
+    },
+    {
+      "type": "shape",
+      "color": "#a81830",
+      "path": "M820 233L875 292L820 351L765 292Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M820 233L875 292L820 351L765 292Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f39c1f",
+      "path": "M215 233.0L242.5 262.5L215 292.0L187.5 262.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M215 233.0L242.5 262.5L215 292.0L187.5 262.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f39c1f",
+      "path": "M215 292.0L242.5 321.5L215 351.0L187.5 321.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M215 292.0L242.5 321.5L215 351.0L187.5 321.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f39c1f",
+      "path": "M325 233.0L352.5 262.5L325 292.0L297.5 262.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M325 233.0L352.5 262.5L325 292.0L297.5 262.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f39c1f",
+      "path": "M325 292.0L352.5 321.5L325 351.0L297.5 321.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M325 292.0L352.5 321.5L325 351.0L297.5 321.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f39c1f",
+      "path": "M435 233.0L462.5 262.5L435 292.0L407.5 262.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M435 233.0L462.5 262.5L435 292.0L407.5 262.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f39c1f",
+      "path": "M435 292.0L462.5 321.5L435 351.0L407.5 321.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M435 292.0L462.5 321.5L435 351.0L407.5 321.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f39c1f",
+      "path": "M545 233.0L572.5 262.5L545 292.0L517.5 262.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M545 233.0L572.5 262.5L545 292.0L517.5 262.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f39c1f",
+      "path": "M545 292.0L572.5 321.5L545 351.0L517.5 321.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M545 292.0L572.5 321.5L545 351.0L517.5 321.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f39c1f",
+      "path": "M655 233.0L682.5 262.5L655 292.0L627.5 262.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M655 233.0L682.5 262.5L655 292.0L627.5 262.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f39c1f",
+      "path": "M655 292.0L682.5 321.5L655 351.0L627.5 321.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M655 292.0L682.5 321.5L655 351.0L627.5 321.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f39c1f",
+      "path": "M765 233.0L792.5 262.5L765 292.0L737.5 262.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M765 233.0L792.5 262.5L765 292.0L737.5 262.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f39c1f",
+      "path": "M765 292.0L792.5 321.5L765 351.0L737.5 321.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a14",
+      "width": 1.5,
+      "path": "M765 292.0L792.5 321.5L765 351.0L737.5 321.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#15120f",
+      "path": "M270 233L325 292L270 351L215 292Z"
+    },
+    {
+      "type": "shape",
+      "color": "#15120f",
+      "path": "M490 233L545 292L490 351L435 292Z"
+    },
+    {
+      "type": "shape",
+      "color": "#15120f",
+      "path": "M710 233L765 292L710 351L655 292Z"
+    },
+    {
+      "type": "line",
+      "color": "#9b0e20",
+      "width": 0.9,
+      "path": "M200 767H780"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c4122a"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#9b0e20",
+      "at": [17],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#c4122a",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c4122a",
+            "path": "M434 212H574L530 321H466Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9142d",
+            "path": "M440 218Q470.0 267.5 500 311Q534.0 267.5 568 218L556 204L452 204Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b01026",
+            "path": "M444 201L448 206Q478.0 247.0 497 266Q500 269 503 266Q526.0 247.0 560 206L564 201Z"
+          },
+          {
+            "type": "line",
+            "color": "#7d0b1b",
+            "width": 0.9,
+            "path": "M440 218Q470.0 267.5 500 311Q534.0 267.5 568 218"
+          },
+          {
+            "type": "line",
+            "color": "#7d0b1b",
+            "width": 0.8,
+            "path": "M500 268V311"
+          },
+          {
+            "type": "line",
+            "color": "#860d1e",
+            "width": 1,
+            "path": "M448 206Q478.0 247.0 497 266Q500 269 503 266Q526.0 247.0 560 206"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1984-label",
+            "x": 503,
+            "y": 164,
+            "width": 30,
+            "height": 30
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c4122a",
+            "path": "M437 152H562L530 247H466Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9142d",
+            "path": "M443 158Q471.5 200.5 500 237Q528.0 200.5 556 158L551 144L448 144Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b01026",
+            "path": "M440 141L444 146Q476.0 189.5 497 211Q500 214 503 211Q523.5 189.5 555 146L559 141Z"
+          },
+          {
+            "type": "line",
+            "color": "#7d0b1b",
+            "width": 0.9,
+            "path": "M443 158Q471.5 200.5 500 237Q528.0 200.5 556 158"
+          },
+          {
+            "type": "line",
+            "color": "#7d0b1b",
+            "width": 0.8,
+            "path": "M500 213V237"
+          },
+          {
+            "type": "line",
+            "color": "#860d1e",
+            "width": 1,
+            "path": "M444 146Q476.0 189.5 497 211Q500 214 503 211Q523.5 189.5 555 146"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1984-label",
+            "x": 500,
+            "y": 120,
+            "width": 27,
+            "height": 27
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#b01026",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-1984",
+      "x": 600,
+      "y": 205,
+      "width": 39,
+      "color": "#eea51f"
+    },
+    {
+      "piece": "crests/belgium-1984",
+      "x": 490,
+      "y": 292,
+      "width": 65
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/b/belgium/old-belgium-football-shirt-s41068.html"],
+  "differences": [],
+  "notes": [
+    "The label inside the neck is only hinted at: its small print is not legible in the photos.",
+    "The second shirt of the page is slimmer, so its diamonds take more of the width. The widths are those of the main photo."
+  ]
+}
