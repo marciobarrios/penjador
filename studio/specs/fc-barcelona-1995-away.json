@@ -521,9 +521,9 @@
         "pieces": [
           {
             "piece": "crests/barcelona-1995-script",
-            "x": 500.5,
-            "y": 231,
-            "width": 30
+            "x": 503,
+            "y": 229,
+            "width": 42
           }
         ]
       },
@@ -715,9 +715,9 @@
         "pieces": [
           {
             "piece": "crests/barcelona-1995-script",
-            "x": 498.5,
-            "y": 173,
-            "width": 28
+            "x": 501,
+            "y": 172,
+            "width": 38
           }
         ]
       },

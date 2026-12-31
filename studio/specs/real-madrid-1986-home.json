@@ -39,16 +39,16 @@
       "type": "shoulder-lines",
       "color": "#fbfbfb",
       "at": [2],
-      "width": 54
+      "width": 42
     },
     {
       "type": "shoulder-repeat",
-      "piece": "patterns/hummel-chevron-1989",
+      "piece": "patterns/real-madrid-1986-tape-bar",
       "color": "#6350b0",
-      "at": 7.5,
-      "width": 54,
-      "every": 32,
-      "starts": [20, -13]
+      "at": 3.5,
+      "width": 44,
+      "every": 34,
+      "starts": [38, 16.7]
     }
   ],
   "sleeves": [
@@ -85,16 +85,16 @@
       "type": "shoulder-lines",
       "color": "#fbfbfb",
       "at": [2],
-      "width": 54
+      "width": 42
     },
     {
       "type": "shoulder-repeat",
-      "piece": "patterns/hummel-chevron-1989",
+      "piece": "patterns/real-madrid-1986-tape-bar",
       "color": "#6350b0",
-      "at": 7.5,
-      "width": 54,
-      "every": 32,
-      "starts": [20, -13]
+      "at": 3.5,
+      "width": 44,
+      "every": 34,
+      "starts": [38, 16.7]
     },
     {
       "type": "cuff-lines",
@@ -137,7 +137,8 @@
     "The label inside the neck cannot be read in any photo, so it is the Hummel label of 1986 of the library.",
     "The chevrons of the cloth are woven, so on the real shirt they shine or fade with the light. Here they are always slightly grey.",
     "The shirts of the photos have no elastic in the sleeves. The V is sewn with no button.",
-    "The tape of the shoulders is folded along the points of its chevrons. With the sleeves laid flat, as here and in photos of the page, only the front half of each chevron is seen; the whole chevrons of the main photo are seen because its sleeves are folded forward."
+    "The tape of the shoulders is folded along the points of its chevrons. With the sleeves laid flat, as here and in photos of the page, only the front half of each chevron is seen; the whole chevrons of the main photo are seen because its sleeves are folded forward.",
+    "The tape was measured on the photos with the sleeves flat: 2.6 to 4% of the width of the body, with a chevron every 6%. The 3D template enlarges the sleeves and shrinks the shoulders, so there it goes from some 3% beside the neck to 5% on the sleeve."
   ],
   "neck": {
     "photo": [

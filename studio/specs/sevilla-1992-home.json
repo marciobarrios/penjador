@@ -50,12 +50,12 @@
         {
           "type": "shape",
           "color": "#c5172f",
-          "path": "M281.7 33.7L368.2 150.1Q354.6 163.5 340.1 178.9L223.7 42.8Z"
+          "path": "M262.6 33L348.4 170.2Q336.2 183.0 323.3 196.9L227.1 43Z"
         },
         {
           "type": "shape",
           "color": "#c5172f",
-          "path": "M193.8 45.9L310.0 211.6Q294.5 228.9 278.6 247.9L144.1 48.0Z"
+          "path": "M191.0 45L301.3 221.5Q289.1 235.6 277.2 249.6L151.1 48Z"
         },
         {
           "type": "line",
@@ -73,12 +73,12 @@
         {
           "type": "shape",
           "color": "#c5172f",
-          "path": "M281.7 33.7L368.2 150.1Q354.6 163.5 340.1 178.9L223.7 42.8Z"
+          "path": "M262.6 33L348.4 170.2Q336.2 183.0 323.3 196.9L227.1 43Z"
         },
         {
           "type": "shape",
           "color": "#c5172f",
-          "path": "M193.8 45.9L310.0 211.6Q294.5 228.9 278.6 247.9L144.1 48.0Z"
+          "path": "M191.0 45L301.3 221.5Q289.1 235.6 277.2 249.6L151.1 48Z"
         },
         {
           "type": "line",
@@ -106,12 +106,12 @@
         {
           "type": "shape",
           "color": "#c5172f",
-          "path": "M281.7 33.7L368.2 150.1Q354.6 163.5 340.1 178.9L223.7 42.8Z"
+          "path": "M262.6 33L348.4 170.2Q336.2 183.0 323.3 196.9L227.1 43Z"
         },
         {
           "type": "shape",
           "color": "#c5172f",
-          "path": "M193.8 45.9L310.0 211.6Q294.5 228.9 278.6 247.9L144.1 48.0Z"
+          "path": "M191.0 45L301.3 221.5Q289.1 235.6 277.2 249.6L151.1 48Z"
         }
       ]
     },
@@ -123,12 +123,12 @@
         {
           "type": "shape",
           "color": "#c5172f",
-          "path": "M281.7 33.7L368.2 150.1Q354.6 163.5 340.1 178.9L223.7 42.8Z"
+          "path": "M262.6 33L348.4 170.2Q336.2 183.0 323.3 196.9L227.1 43Z"
         },
         {
           "type": "shape",
           "color": "#c5172f",
-          "path": "M193.8 45.9L310.0 211.6Q294.5 228.9 278.6 247.9L144.1 48.0Z"
+          "path": "M191.0 45L301.3 221.5Q289.1 235.6 277.2 249.6L151.1 48Z"
         }
       ]
     },
@@ -252,8 +252,8 @@
         "layers": [
           {
             "type": "line",
-            "color": "#c5172f",
-            "width": 3,
+            "color": "#d5d3d8",
+            "width": 1.1,
             "path": "M440 206L458 214Q478 225 500 225.5Q530 225 552 212L572 200"
           }
         ]
@@ -356,8 +356,8 @@
         "layers": [
           {
             "type": "line",
-            "color": "#c5172f",
-            "width": 3,
+            "color": "#d5d3d8",
+            "width": 1.1,
             "path": "M430 150L446 152Q474 163.500 502 163.500Q528 163.500 550 150L570 146"
           }
         ]
@@ -390,6 +390,7 @@
     "Two shirts were worn that season. This is the one made by Front Runner, with a red collar and two bars on each sleeve. Another page (s15533) has the plain one made by Bukta, with which it began.",
     "The crests of the cloth are woven, so on the real shirt they shine or fade with the light. Here they are always slightly grey.",
     "The real sleeves reach the elbow. The template has shorter ones, so there is less white below the bars.",
-    "The small lines of the label inside the neck cannot be read in the photos, so they are only hinted at."
+    "The small lines of the label inside the neck cannot be read in the photos, so they are only hinted at.",
+    "The leaves of the real collar almost meet at the top of the placket. Those of the templates stay apart, so more of the white edge of the neck is seen between them."
   ]
 }
