@@ -171,7 +171,8 @@
       "x": 489,
       "y": 419,
       "width": 292,
-      "color": "#f1e9e6"
+      "color": "#f1e9e6",
+      "height": 140
     },
     {
       "piece": "crests/fc-st-pauli-1997",
