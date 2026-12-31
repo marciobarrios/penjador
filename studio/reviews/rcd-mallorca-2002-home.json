@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "fifth191-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5852b42d79d93374",
+    "photo": "735420e0370d7c42",
+    "shirt": "RCD Mallorca 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second193-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5852b42d79d93374",
+    "photo": "735420e0370d7c42",
+    "shirt": "RCD Mallorca 2002-03 home",
+    "found": [
+      "collar (photo and 3d): the real neck has, outside the black edge, a red ribbed band with stitched seam lines that is clearly visible all round the front (main photo); ours has the black ring directly on the plain body cloth, with no rib band or seam"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "seventh198-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "32e4a182d78b27b2",
+    "photo": "735420e0370d7c42",
+    "shirt": "RCD Mallorca 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "ninth200-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "32e4a182d78b27b2",
+    "photo": "735420e0370d7c42",
+    "shirt": "RCD Mallorca 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "fifth191-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "94579cec3e684b07",
+    "photo": "8afa5516eb22eaa5",
+    "shirt": "Real Oviedo 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second193-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "94579cec3e684b07",
+    "photo": "8afa5516eb22eaa5",
+    "shirt": "Real Oviedo 1990-91 home",
+    "found": [
+      "crest, crown (photo and 3d): the real crown has three gold fleurons standing along its base inside the red, under the arches; ours shows only the arches and pearls above a plain gold band"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "seventh198-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5d1dc7a2b07c125d",
+    "photo": "8afa5516eb22eaa5",
+    "shirt": "Real Oviedo 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "ninth200-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5d1dc7a2b07c125d",
+    "photo": "8afa5516eb22eaa5",
+    "shirt": "Real Oviedo 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
