@@ -105,6 +105,16 @@
           "bars": [[366, 60]]
         }
       ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/bukta-1990-crystal-palace-armhole-3d"
+        }
+      ]
     }
   ],
   "collar": {
@@ -319,6 +329,7 @@
     "The third photo is the same shirt on a dummy, with the maker embroidered larger; the drawing follows the main photo.",
     "The fourth photo is a variant with another sponsor and was only used to look at the sleeves. The fifth is a match shirt with sleeve badges, which the drawn shirt does not have.",
     "The small print of the neck label cannot be read in any photo.",
-    "The armhole of the photo template curves inwards, and that of the real shirt is almost straight. So the photo picture carries the blue side stripes over that seam on to the sleeves, up to a straight edge with its own seam line, and the light of the old seam is smoothed where it showed. The stripes are 0.08 to 0.09 of the chest wide, as in the main photo. Their inner edge leans 0.033 of the chest inwards from the hem to the shoulder: the main photo gives 0.02 at one side and 0.07 at the other, where the shoulder is folded back."
+    "The armhole of the photo template curves inwards, and that of the real shirt is almost straight. So the photo picture carries the blue side stripes over that seam on to the sleeves, up to a straight edge with its own seam line, and the light of the old seam is smoothed where it showed. The stripes are 0.08 to 0.09 of the chest wide, as in the main photo. Their inner edge leans 0.033 of the chest inwards from the hem to the shoulder: the main photo gives 0.02 at one side and 0.07 at the other, where the shoulder is folded back.",
+    "The body and the sleeves of the 3D template meet in a wavy line, and the real seam is straight. So in the 3D picture too the blue side stripes go over that line on to the sleeves, up to an even edge with its own seam line. Both are about 0.09 of the chest wide there; the main photo gives 0.08 to 0.09."
   ]
 }

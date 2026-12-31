@@ -38,46 +38,124 @@
       ]
     },
     {
-      "type": "shape",
-      "color": "#1f1f27",
-      "path": "M378 16L368 38Q262 98 206 212L190 290L120 60L200 10Z"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1f1f27",
+          "path": "M361.6 16.1L357.9 20.5L350.7 28.4L344.8 34.4L337.5 41.6L329.7 49.2L322.2 56.4L315.3 62.8L308.6 69L302 75.1L295.8 81.5L289.8 88L284 94.7L278.7 101.4L273.8 107.9L268.3 116.7L263.5 125.5L259.3 133.8L255.9 141.4L253.1 148.5L250.6 155.9L248.4 164.2L246.5 172.7L245 180.2L243.2 189L242.2 194.9L120 214.9L120 0L361.6 0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f1ef",
+          "path": "M319.2 32.3L314.9 37.2L307.6 45.2L302.3 49.8L296 55L289.4 60.7L283.2 66.5L277.4 72.2L271.7 78.1L266.3 84L261.3 89.7L255.4 96.8L250.1 103.7L245.2 110.8L240.5 118.2L236.3 125.9L232.6 132.9L228.1 143.2L225.3 150.6L120 170.6L120 0L319.2 0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1f1f27",
+          "path": "M268.6 55.1L263.8 58.1L256.8 63.2L251 67.5L244.4 72.6L238.2 78.1L232.5 84.4L227.1 91.2L222.5 97.7L216.7 107.2L212.8 114.2L120 134.2L120 0L268.6 0Z"
+        },
+        {
+          "type": "line",
+          "color": "#f0581c",
+          "width": 2.4,
+          "path": "M319.2 32.3L314.9 37.2L307.6 45.2L302.3 49.8L296 55L289.4 60.7L283.2 66.5L277.4 72.2L271.7 78.1L266.3 84L261.3 89.7L255.4 96.8L250.1 103.7L245.2 110.8L240.5 118.2L236.3 125.9L232.6 132.9L228.1 143.2L225.3 150.6"
+        },
+        {
+          "type": "line",
+          "color": "#c8323a",
+          "width": 2.8,
+          "path": "M268.6 55.1L263.8 58.1L256.8 63.2L251 67.5L244.4 72.6L238.2 78.1L232.5 84.4L227.1 91.2L222.5 97.7L216.7 107.2L212.8 114.2"
+        },
+        {
+          "type": "shape",
+          "color": "#1f1f27",
+          "path": "M626.3 16.2L629.9 20.6L637.1 28.4L643 34.3L650.3 41.3L658.2 48.9L665.7 56L672.6 62.5L679.4 68.9L685.9 75.2L692.2 81.6L698.2 88.1L703.9 94.7L709.3 101.2L714.1 107.7L719.8 116.4L724.8 125.2L729.2 133.6L732.9 141.2L735.9 148.4L738.5 155.8L741 164.2L743.1 172.7L744.8 180.2L746.7 189.1L747.9 195L855 215L855 0L626.3 0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f1ef",
+          "path": "M668.5 33.4L672.1 41.3L680.2 45.5L685.8 49.3L692.2 54.5L698.8 60.3L705 66.2L710.8 72L716.5 78L721.9 83.9L726.9 89.6L732.8 96.7L738.3 103.6L743.4 110.7L748.4 118.3L752.8 126L756.6 133.1L761.4 143.4L764.6 150.9L855 170.9L855 0L668.5 0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1f1f27",
+          "path": "M719.3 55.6L724.2 58L731.3 63.1L737.2 67.3L743.8 72.3L750.1 77.9L755.9 84.3L761.3 91.3L766.1 97.9L771.9 107.6L776.1 114.6L855 134.6L855 0L719.3 0Z"
+        },
+        {
+          "type": "line",
+          "color": "#f0581c",
+          "width": 2.4,
+          "path": "M668.5 33.4L672.1 41.3L680.2 45.5L685.8 49.3L692.2 54.5L698.8 60.3L705 66.2L710.8 72L716.5 78L721.9 83.9L726.9 89.6L732.8 96.7L738.3 103.6L743.4 110.7L748.4 118.3L752.8 126L756.6 133.1L761.4 143.4L764.6 150.9"
+        },
+        {
+          "type": "line",
+          "color": "#c8323a",
+          "width": 2.8,
+          "path": "M719.3 55.6L724.2 58L731.3 63.1L737.2 67.3L743.8 72.3L750.1 77.9L755.9 84.3L761.3 91.3L766.1 97.9L771.9 107.6L776.1 114.6"
+        }
+      ]
     },
     {
-      "type": "shape",
-      "color": "#f3f1ef",
-      "path": "M308 36L296 57Q238 92 208 146L180 210L150 60L240 40Z"
-    },
-    {
-      "type": "line",
-      "color": "#c8323a",
-      "width": 2.6,
-      "path": "M249 64Q225 84 210 108L190 144"
-    },
-    {
-      "type": "shape",
-      "color": "#1f1f27",
-      "path": "M258 48L247 66Q223 85 209 108L180 154L150 60Z"
-    },
-    {
-      "type": "shape",
-      "color": "#1f1f27",
-      "path": "M597 16L607 38Q713 98 769 212L785 290L855 60L775 10Z"
-    },
-    {
-      "type": "shape",
-      "color": "#f3f1ef",
-      "path": "M667 36L679 57Q737 92 767 146L795 210L825 60L735 40Z"
-    },
-    {
-      "type": "line",
-      "color": "#c8323a",
-      "width": 2.6,
-      "path": "M726 64Q750 84 765 108L785 144"
-    },
-    {
-      "type": "shape",
-      "color": "#1f1f27",
-      "path": "M717 48L728 66Q752 85 766 108L795 154L825 60Z"
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1f1f27",
+          "path": "M362.5 35.5L358 39.8L349.6 47.1L342.8 52.5L334.4 59.3L325.6 66.8L317.3 74.5L309.7 81.2L302.1 87.2L294.5 92.9L286.3 99.3L277.8 106.8L270.2 114.5L263.4 121.8L257 128.9L251 135.9L245.3 143L239.9 149.9L235 156.4L229 164.1L223.8 171.1L218.7 178.1L213.8 185.2L209.4 192.3L205.5 198.6L200.8 207L200.1 213.2L120 233.2L120 0L362.5 0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f1ef",
+          "path": "M318 44.4L312.9 47.7L305.1 55.5L299.5 60.9L292.9 67.1L285.8 73.1L278.6 78.5L270.9 83.3L262.8 88.2L255.1 94L248.3 100.8L240.9 109.9L234.3 118L227.3 125.7L219.7 134.1L212.5 142.5L206.8 150L199.7 159.5L195.9 165.9L120 185.9L120 0L318 0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1f1f27",
+          "path": "M259.3 60.3L253.6 61.9L244.8 65.7L237.5 70.7L230.1 77.9L224.1 85.2L215.9 95L207.8 104.5L200.1 113.8L194.2 119.3L120 139.3L120 0L259.3 0Z"
+        },
+        {
+          "type": "line",
+          "color": "#f0581c",
+          "width": 2.4,
+          "path": "M318 44.4L312.9 47.7L305.1 55.5L299.5 60.9L292.9 67.1L285.8 73.1L278.6 78.5L270.9 83.3L262.8 88.2L255.1 94L248.3 100.8L240.9 109.9L234.3 118L227.3 125.7L219.7 134.1L212.5 142.5L206.8 150L199.7 159.5L195.9 165.9"
+        },
+        {
+          "type": "line",
+          "color": "#c8323a",
+          "width": 2.8,
+          "path": "M259.3 60.3L253.6 61.9L244.8 65.7L237.5 70.7L230.1 77.9L224.1 85.2L215.9 95L207.8 104.5L200.1 113.8L194.2 119.3"
+        },
+        {
+          "type": "shape",
+          "color": "#1f1f27",
+          "path": "M615.1 36.3L619.2 40.4L627.5 47.7L634.2 53.3L642.5 60.2L651.3 68L659.4 75.8L667 82.5L674.5 88.5L682.1 94.4L690.4 101L698.9 108.7L706.4 116.4L713.2 123.8L719.5 131L725.4 138.1L730.9 145.2L735.9 152.1L740.6 158.7L746.4 166.5L751.6 173.7L756.5 180.8L761.2 188L765.5 195.2L769.5 201.6L774.2 210L776.3 215.6L855 235.6L855 0L615.1 0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f1ef",
+          "path": "M659.6 45.8L664.2 49.6L672 57.1L677.6 62.5L684.2 68.5L691.4 74.5L698.7 79.9L706.5 84.7L714.6 89.9L722.1 96.2L728.6 103.3L735.8 112.4L742.5 120.3L749.4 128.1L756.9 136.5L763.7 145.1L769.4 152.9L776.3 162.5L780 169.2L855 189.2L855 0L659.6 0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1f1f27",
+          "path": "M719.7 60.3L725.3 62.7L733.7 67.7L740.6 73.3L747.4 80.8L753.2 88L761.7 97.9L769.5 107.3L777.2 116.4L783.3 121.7L855 141.7L855 0L719.7 0Z"
+        },
+        {
+          "type": "line",
+          "color": "#f0581c",
+          "width": 2.4,
+          "path": "M659.6 45.8L664.2 49.6L672 57.1L677.6 62.5L684.2 68.5L691.4 74.5L698.7 79.9L706.5 84.7L714.6 89.9L722.1 96.2L728.6 103.3L735.8 112.4L742.5 120.3L749.4 128.1L756.9 136.5L763.7 145.1L769.4 152.9L776.3 162.5L780 169.2"
+        },
+        {
+          "type": "line",
+          "color": "#c8323a",
+          "width": 2.8,
+          "path": "M719.7 60.3L725.3 62.7L733.7 67.7L740.6 73.3L747.4 80.8L753.2 88L761.7 97.9L769.5 107.3L777.2 116.4L783.3 121.7"
+        }
+      ]
     },
     {
       "type": "line",
@@ -94,6 +172,66 @@
     {
       "type": "pattern",
       "piece": "patterns/asics-1989-dundee-united-sleeves"
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1f1f27",
+          "path": "M222.6 180.8L218.5 184.5L214.6 189.4L210.2 193.1L207.3 195.9L207.5 192L207.8 187.1L208 182L208.2 177L208.4 172.8L208.5 168.3L208.6 163.5L208.7 158.7L208.9 153.8L209.1 148.8L209.2 143.8L209.3 138.8L209.5 134.1L209.7 129.5L209.8 124.9L210 120L210.2 114.9L210.4 109.5L210.3 103.7L209.8 97.7L209 91.9L208 86.6L207.1 81.9L206.7 78.1L205.6 69L204.8 63.7L204.1 60.4L223.5 75Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f1ef",
+          "path": "M224.6 135.7L218.4 139L213 143.3L209.1 146.6L209.2 143.8L209.3 138.8L209.5 134.1L209.7 129.5L209.8 124.9L210 120L210.2 114.9L210.4 109.5L210.3 103.7L209.8 97.7L209 91.9L208 86.6L207.1 81.9L206.7 78.1L205.6 69L204.8 63.7L204.1 60.4L223.5 75Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1f1f27",
+          "path": "M224.3 96.4L215.6 98.6L210.2 101.2L209.8 97.7L209 91.9L208 86.6L207.1 81.9L206.7 78.1L205.6 69L204.8 63.7L204.1 60.4L223.5 75Z"
+        },
+        {
+          "type": "line",
+          "color": "#f0581c",
+          "width": 2.4,
+          "path": "M224.6 135.7L218.4 139L213 143.3L209.1 146.6"
+        },
+        {
+          "type": "line",
+          "color": "#c8323a",
+          "width": 2.8,
+          "path": "M224.3 96.4L215.6 98.6L210.2 101.2"
+        },
+        {
+          "type": "shape",
+          "color": "#1f1f27",
+          "path": "M752.4 183.8L756.3 188.1L760.5 192.1L764.8 196L768.6 199.7L768.7 200L768.7 199L768.5 194.2L768.3 189.2L768.1 184.1L767.9 179L767.8 174.8L767.6 170.3L767.5 165.6L767.4 160.8L767.2 155.8L767 150.8L766.9 145.7L766.8 140.7L766.6 135.8L766.5 131.1L766.3 126.4L766.1 121.5L765.9 116.5L765.8 111.1L765.7 105.5L766 99.7L766.6 93.9L767.5 88.6L768.3 83.9L769 79.9L768.8 71.5L769.5 66.1L771.1 62.2L751.8 76.8Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f1ef",
+          "path": "M751.7 136.3L757.6 140.3L763 145.2L767.1 148.7L766.9 145.7L766.8 140.7L766.6 135.8L766.5 131.1L766.3 126.4L766.1 121.5L765.9 116.5L765.8 111.1L765.7 105.5L766 99.7L766.6 93.9L767.5 88.6L768.3 83.9L769 79.9L768.8 71.5L769.5 66.1L771.1 62.2L751.8 76.8Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1f1f27",
+          "path": "M751.1 93.5L740.5 101.7L762 99.2L765.8 101.7L766 99.7L766.6 93.9L767.5 88.6L768.3 83.9L769 79.9L768.8 71.5L769.5 66.1L771.1 62.2L751.8 76.8Z"
+        },
+        {
+          "type": "line",
+          "color": "#f0581c",
+          "width": 2.4,
+          "path": "M751.7 136.3L757.6 140.3L763 145.2L767.1 148.7"
+        },
+        {
+          "type": "line",
+          "color": "#c8323a",
+          "width": 2.8,
+          "path": "M751.1 93.5L740.5 101.7L762 99.2L765.8 101.7"
+        }
+      ]
     },
     {
       "type": "cuff-lines",
@@ -157,7 +295,9 @@
     "Worn in 1989-91. The main photo is the plain short-sleeved shirt. The shirt of photos 2 and 3 also says SCOTTISH CUP FINAL 1991 above the crest, which was only for that match and is not drawn; the crest, the cloth and the collar were traced from its close-up.",
     "The cloth has a tonal print: pairs of diagonal bands, short pairs of lines and small Asics marks. It is drawn from the enhanced photos, with the grain along the sleeves; the exact position of the print on the sleeves cannot be read.",
     "No photo shows the inside of the neck: no label is drawn, and the back of the collar is drawn with the bands of the front.",
-    "The collar is drawn a little wider than that of the template, over the cloth beside it, to keep the width of the real one."
+    "The collar is drawn a little wider than that of the template, over the cloth beside it, to keep the width of the real one.",
+    "Shoulder panels, measured on the main photo and photo 4 from the collar (0) to the sleeve seam (1): orange to 0.20, black band to 0.50, white to 0.78, then the black outer strip; down the sleeve seam the white takes about 0.22 of that length and the black band 0.21 to 0.31. The photo picture follows those shares; in the 3D one, whose shoulder falls away more, the band and the white start 0.05 nearer to the collar so that the white keeps its size. The shoulder of both templates is shorter beside the sponsor (0.36 of its width) than that of the shirt on the dummy (0.52), so measured against the sponsor the panels come out smaller than in the photos (white 0.19 to 0.21 across, not 0.26): wider ones would reach the collar. Photo 2 is seen from lower down and shows less of the white, and photo 3 only shows the black band.",
+    "A thin orange edge separates the black band from the white, and a red one the white from the outer strip, as in the main photo and photo 4."
   ],
   "neck": {
     "photo": [
