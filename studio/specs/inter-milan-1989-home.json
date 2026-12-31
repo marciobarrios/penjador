@@ -1,0 +1,303 @@
+{
+  "id": "inter-milan-1989-home",
+  "team": "Inter Milan",
+  "season": "1989-90",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#1a1a1d"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#2f6cbc",
+      "bars": [
+        [267.2, 64.5],
+        [396.2, 64.5],
+        [525.2, 64.5],
+        [654.2, 64.5]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1a1a1d"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#2f6cbc",
+      "at": [54, 182],
+      "width": 64
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#17171b",
+      "at": [11],
+      "width": 44
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#060607",
+      "at": [33.5],
+      "width": 1.4
+    }
+  ],
+  "collar": {
+    "color": "#2f6cbc",
+    "placket": "#1a1a1d",
+    "stand": {
+      "color": "#2f6cbc"
+    },
+    "trims": [
+      {
+        "from": 0.4,
+        "to": 1.01,
+        "color": "#1a1a1d"
+      }
+    ]
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2f6cbc",
+            "path": "M400 190H467.4V330H400ZM530.6 190H600V330H530.6Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a1a1d",
+            "path": "M441.9 191.9L459.5 211.4L477.1 234.4L494.1 258.8L504.5 271.5L516.6 259.3L545.9 220.7L557.1 203.6L564 189.5L573.2 158.7L592 165L590 195L583 212L566 239L545 266L525 286L504.5 301L480 283L459 256L441 230L424 205Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d3d1cd",
+            "path": "M400 100H472V330H400ZM541 100H600V330H541Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/uhlsport-1989-label",
+            "x": 501,
+            "y": 175,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1d1d20",
+            "width": 8,
+            "path": "M420 148.5L452 147.5L500 149L540 148L584 145.5"
+          },
+          {
+            "type": "line",
+            "color": "#8d8a84",
+            "width": 0.8,
+            "path": "M420.0 146.5L421.5 150.5M423.2 146.4L424.7 150.4M426.4 146.3L427.9 150.3M429.6 146.2L431.1 150.2M432.8 146.1L434.3 150.1M436.0 146.0L437.5 150.0M439.2 145.9L440.7 149.9M442.4 145.8L443.9 149.8M445.6 145.7L447.1 149.7M448.8 145.6L450.3 149.6M452.0 145.5L453.5 149.5M455.0 145.6L456.5 149.6M458.0 145.7L459.5 149.7M461.0 145.8L462.5 149.8M464.0 145.9L465.5 149.9M467.0 146.0L468.5 150.0M470.0 146.1L471.5 150.1M473.0 146.2L474.5 150.2M476.0 146.2L477.5 150.2M479.0 146.3L480.5 150.3M482.0 146.4L483.5 150.4M485.0 146.5L486.5 150.5M488.0 146.6L489.5 150.6M491.0 146.7L492.5 150.7M494.0 146.8L495.5 150.8M497.0 146.9L498.5 150.9M500.0 147.0L501.5 151.0M503.1 146.9L504.6 150.9M506.2 146.8L507.7 150.8M509.2 146.8L510.7 150.8M512.3 146.7L513.8 150.7M515.4 146.6L516.9 150.6M518.5 146.5L520.0 150.5M521.5 146.5L523.0 150.5M524.6 146.4L526.1 150.4M527.7 146.3L529.2 150.3M530.8 146.2L532.3 150.2M533.8 146.2L535.3 150.2M536.9 146.1L538.4 150.1M540.0 146.0L541.5 150.0M543.1 145.8L544.6 149.8M546.3 145.6L547.8 149.6M549.4 145.5L550.9 149.5M552.6 145.3L554.1 149.3M555.7 145.1L557.2 149.1M558.9 144.9L560.4 148.9M562.0 144.8L563.5 148.8M565.1 144.6L566.6 148.6M568.3 144.4L569.8 148.4M571.4 144.2L572.9 148.2M574.6 144.0L576.1 148.0M577.7 143.9L579.2 147.9M580.9 143.7L582.4 147.7"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1a1a1d",
+            "width": 9,
+            "path": "M432 197L450 218L467 241L484 266L504.500 281L524 264L552 228L567 203"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#050506",
+            "width": 1.1,
+            "path": "M504.500 271.500L493 293M441 230L459 256L480 283L504.500 301L525 286L545 266L566 239"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2f6cbc",
+            "path": "M409 96H430V125L414 140L409 166L406.500 158L406 130Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2f6cbc",
+            "path": "M569 93H592L598 118L600 150L593.500 172H585L570 113Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2f6cbc",
+            "path": "M560 88H590V125H560ZM418 88H436V125H418Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2f6cbc",
+            "path": "M400 130H467.8V260H400ZM533.2 130H600V260H533.2Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a1a1d",
+            "path": "M415 100L428.7 95.3L436.7 118L448.7 138.7L472 174L501.2 214.3L517.3 196L524.7 184L528 175.3L551.3 130L556.7 111.7L561 94L580 97L576 125L570 146L549 188L543 199L524 222L501.2 241L484 226L460 191L436 154L418 124Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d3d1cd",
+            "path": "M400 40H468V260H400ZM539 40H600V260H539Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/uhlsport-1989-label",
+            "x": 498,
+            "y": 131,
+            "width": 39
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1d1d20",
+            "width": 6.5,
+            "path": "M427 97L446 105L470 109L500 110.5L526 109L548 104L561 97"
+          },
+          {
+            "type": "line",
+            "color": "#8d8a84",
+            "width": 0.8,
+            "path": "M427.0 95.0L428.5 99.0M430.2 96.3L431.7 100.3M433.3 97.7L434.8 101.7M436.5 99.0L438.0 103.0M439.7 100.3L441.2 104.3M442.8 101.7L444.3 105.7M446.0 103.0L447.5 107.0M449.0 103.5L450.5 107.5M452.0 104.0L453.5 108.0M455.0 104.5L456.5 108.5M458.0 105.0L459.5 109.0M461.0 105.5L462.5 109.5M464.0 106.0L465.5 110.0M467.0 106.5L468.5 110.5M470.0 107.0L471.5 111.0M473.0 107.2L474.5 111.2M476.0 107.3L477.5 111.3M479.0 107.5L480.5 111.5M482.0 107.6L483.5 111.6M485.0 107.8L486.5 111.8M488.0 107.9L489.5 111.9M491.0 108.0L492.5 112.0M494.0 108.2L495.5 112.2M497.0 108.3L498.5 112.3M500.0 108.5L501.5 112.5M503.2 108.3L504.8 112.3M506.5 108.1L508.0 112.1M509.8 107.9L511.2 111.9M513.0 107.8L514.5 111.8M516.2 107.6L517.8 111.6M519.5 107.4L521.0 111.4M522.8 107.2L524.2 111.2M526.0 107.0L527.5 111.0M529.1 106.3L530.6 110.3M532.3 105.6L533.8 109.6M535.4 104.9L536.9 108.9M538.6 104.1L540.1 108.1M541.7 103.4L543.2 107.4M544.9 102.7L546.4 106.7M548.0 102.0L549.5 106.0M551.2 100.2L552.8 104.2M554.5 98.5L556.0 102.5M557.8 96.8L559.2 100.8"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1a1a1d",
+            "width": 9,
+            "path": "M443 158L450 169L490 225M552 158L543 182L519 217"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#050506",
+            "width": 1.1,
+            "path": "M501.200 214.300L491 233M436 154L460 191L484 226L501.200 241L524 222L543 199L549 188"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2f6cbc",
+            "path": "M419 64H427V86H419ZM561 60H569V80H561Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#eeedea",
+  "pieces": [
+    {
+      "piece": "makers/uhlsport-1989",
+      "x": 364,
+      "y": 219,
+      "width": 43
+    },
+    {
+      "piece": "crests/scudetto-1989",
+      "x": 622,
+      "y": 209,
+      "width": 55
+    },
+    {
+      "piece": "crests/gold-star-1984",
+      "x": 622,
+      "y": 150,
+      "width": 42
+    },
+    {
+      "piece": "sponsors/misura-1989",
+      "x": 490,
+      "y": 325,
+      "width": 340
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/inter-1989-sleeve",
+      "x": 135,
+      "y": 106,
+      "width": 54,
+      "rotate": 79
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/i/internazionale/old-internazionale-football-shirt-s75420.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the four photos of one page, which are of two shirts: a match-worn one and a replica.",
+    "The blue is darker in the photos of the first shirt than in those of the second. It is drawn between them.",
+    "The round badge is sewn on the black stripe along the fold of the right sleeve. Laid flat, part of it goes behind, as in the photo of the whole second shirt, so it is cut by the edge."
+  ]
+}

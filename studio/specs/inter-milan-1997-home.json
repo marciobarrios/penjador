@@ -1,0 +1,305 @@
+{
+  "id": "inter-milan-1997-home",
+  "team": "Inter Milan",
+  "season": "1997-98",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#2450cc"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1997-inter"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#1b1b1e",
+      "bars": [
+        [261.25, 51.5],
+        [364.25, 51.5],
+        [467.25, 51.5],
+        [570.25, 51.5],
+        [673.25, 51.5]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1997-inter-script"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#2450cc"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1b1b1e",
+      "at": [12],
+      "width": 30
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1b1b1e",
+      "at": [106, 214],
+      "width": 54
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1997-inter-script-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#0b1433",
+      "at": [15],
+      "width": 1.1,
+      "opacity": 0.6
+    }
+  ],
+  "collar": {
+    "color": "#151517",
+    "placket": "#1b1b1e",
+    "stand": {
+      "color": "#151517"
+    },
+    "trims": [
+      {
+        "from": 0.8,
+        "to": 0.9,
+        "color": "#3f7fd2"
+      },
+      {
+        "from": 0.9,
+        "to": 1.01,
+        "color": "#f4f6f7"
+      }
+    ]
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2450cc",
+            "path": "M400 190H474V330H400ZM524 190H600V330H524Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#bdbcc0",
+            "path": "M482 100H532V330H482Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1997-label",
+            "x": 508,
+            "y": 163,
+            "width": 43
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#151517",
+            "width": 7,
+            "path": "M420 148.500L452 147.500L500 149L540 148L584 145.500"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#151517",
+            "width": 7,
+            "path": "M438 208L452 224L470 247L487 271L504.500 291L524 272L551 236L566 212"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#151517",
+            "path": "M441.9 191.9L459.5 211.4L477.1 234.4L494.1 258.8L504.5 271.5L516.6 259.3L545.9 220.7L557.1 203.6L564 189.5L573.2 158.7L592 165L590 195L583 212L566 239L545 268L525 289L504.5 305L480 285L459 258L441 231L424 205Z"
+          },
+          {
+            "type": "line",
+            "color": "#3f7fd2",
+            "width": 22,
+            "path": "M441.9 191.9L459.5 211.4L477.1 234.4L494.1 258.8L504.5 271.5L516.6 259.3L545.9 220.7L557.1 203.6L564 189.5L573.2 158.7"
+          },
+          {
+            "type": "line",
+            "color": "#2a62b4",
+            "width": 1,
+            "path": "M504.500 271V282"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#000000",
+            "width": 1,
+            "path": "M504.500 282V305"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2450cc",
+            "path": "M400 130H474.5V260H400ZM526.5 130H600V260H526.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#bdbcc0",
+            "path": "M478 40H528V260H478Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1997-label",
+            "x": 503,
+            "y": 126,
+            "width": 40
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#151517",
+            "width": 5,
+            "path": "M427 97L446 105L470 109L500 110.500L526 109L548 104L561 97"
+          },
+          {
+            "type": "line",
+            "color": "#151517",
+            "width": 7,
+            "path": "M518 108L548 101L564 92"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#151517",
+            "width": 7.5,
+            "path": "M443 158L450 169L490 225M552 158L543 182L519 217"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#151517",
+            "path": "M415 100L428.7 95.3L436.7 118L448.7 138.7L472 174L501.2 214.3L517.3 196L524.7 184L528 175.3L551.3 130L556.7 111.7L561 94L580 97L576 125L570 146L549 188L543 199L524 224L501.2 245L483 228L459 193L435 156L418 124Z"
+          },
+          {
+            "type": "line",
+            "color": "#3f7fd2",
+            "width": 20,
+            "path": "M428.7 95.3L436.7 118L448.7 138.7L472 174L501.2 214.3L517.3 196L524.7 184L528 175.3L551.3 130L556.7 111.7L561 94"
+          },
+          {
+            "type": "line",
+            "color": "#2a62b4",
+            "width": 1,
+            "path": "M501.200 214V224"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#000000",
+            "width": 1,
+            "path": "M501.200 224V245"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#a9cdee",
+  "pieces": [
+    {
+      "piece": "makers/umbro-word-1997",
+      "x": 401,
+      "y": 253,
+      "width": 103,
+      "color": "#f6f6f4"
+    },
+    {
+      "piece": "crests/gold-star-1997",
+      "x": 493,
+      "y": 253,
+      "width": 32
+    },
+    {
+      "piece": "crests/inter-1997",
+      "x": 493,
+      "y": 296,
+      "width": 49
+    },
+    {
+      "piece": "sponsors/pirelli-1997",
+      "x": 493,
+      "y": 378,
+      "width": 280,
+      "color": "#f6f6f4"
+    },
+    {
+      "piece": "crests/inter-1997-hem",
+      "x": 492,
+      "y": 737,
+      "width": 40
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/i/internazionale/old-internazionale-football-shirt-s14843.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the 16 photos of one page.",
+    "The words along the black stripes are a copperplate script that no free font has. They are drawn with a similar one: F. C. Internazionale.",
+    "The blue has a very faint weave of small wavy lines, only seen from very near. It is left out.",
+    "The badge of the league on the sleeve of the first photo is left out, as in the other shirts."
+  ]
+}
