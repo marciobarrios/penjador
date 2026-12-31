@@ -1,0 +1,55 @@
+[
+  {
+    "reviewer": "fix8-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a6a638f3393c94ab",
+    "photo": "f9bae977d0ee820b",
+    "shirt": "Juventus FC 1996-97 third",
+    "found": [
+      "Yellow shoulder/sleeve band (photo and 3d): on the real shirt a broad solid yellow band with a white edge runs from the collar over the shoulder, fills the top of the star, and continues unbroken down the whole sleeve to the cuff (juventus-fc-1996-third.jpg, .2, .3). Generated: only thin yellow slivers at the collar end and near the sleeve end, broken where the star is, so the shoulder reads almost all blue. Make it wide and continuous.",
+      "White star outline on shoulders/sleeves (photo and 3d): the real line is a thick white band (juventus-fc-1996-third.2). Generated: a hairline, clearly thinner."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix17-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "750c7624accdba68",
+    "photo": "f9bae977d0ee820b",
+    "shirt": "Juventus FC 1996-97 third",
+    "found": [
+      "Stars: on the real shirt the two gold stars are clearly bigger (each about 0.09-0.11 of the SONY width, about 0.45 of the Kappa logo width; photos 1, 2 and 3); in the photo and 3d pictures they are only about 0.07 of the SONY width and 0.35 of the logo width. Enlarge each star by about 30% (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix24-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4859002b134999c9",
+    "photo": "f9bae977d0ee820b",
+    "shirt": "Juventus FC 1996-97 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second32-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4859002b134999c9",
+    "photo": "f9bae977d0ee820b",
+    "shirt": "Juventus FC 1996-97 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

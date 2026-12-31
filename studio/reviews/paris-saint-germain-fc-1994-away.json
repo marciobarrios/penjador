@@ -8,7 +8,10 @@
     "shirt": "Paris Saint-Germain FC 1994-95 away",
     "found": [],
     "isRightShirt": true,
-    "guessed": ["shadow print exact lettering/star layout", "hem tag lettering"],
+    "guessed": [
+      "shadow print exact lettering/star layout",
+      "hem tag lettering"
+    ],
     "isRequestDone": null
   },
   {
@@ -21,6 +24,44 @@
     "found": [
       "Sleeve sponsor (photo and 3d): the real Liptonic sits on a clearly visible off-white/cream rectangular patch (photo .2), like the SEAT and TOURTEL panels; in the generated pictures the lettering sits straight on the white sleeve with no visible rectangle."
     ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix15-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8574d6a46229f2d8",
+    "photo": "f7827010571bcbe5",
+    "shirt": "Paris Saint-Germain FC 1994-95 away",
+    "found": [
+      "Collar and sleeve cuffs, colour (photo and 3d): real is a dark navy-violet, the same tone as the two body pinstripes and close to the badge; generated collar (about #3748A9) and cuffs are a clearly brighter royal blue next to the much darker generated pinstripes (about #22224F). Darken the collar and cuff blue to match the stripes."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix26-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dfb91dc33e06125b",
+    "photo": "f7827010571bcbe5",
+    "shirt": "Paris Saint-Germain FC 1994-95 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second32-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dfb91dc33e06125b",
+    "photo": "f7827010571bcbe5",
+    "shirt": "Paris Saint-Germain FC 1994-95 away",
+    "found": [],
     "isRightShirt": true,
     "guessed": [],
     "isRequestDone": null
