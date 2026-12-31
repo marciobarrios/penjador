@@ -60,7 +60,7 @@
         },
         {
           "type": "pattern",
-          "piece": "patterns/reebok-1999-sporting-photo",
+          "piece": "patterns/reebok-1999-sporting-script-photo",
           "opacity": 0.3
         }
       ]
@@ -101,7 +101,7 @@
         },
         {
           "type": "pattern",
-          "piece": "patterns/reebok-1999-sporting-3d",
+          "piece": "patterns/reebok-1999-sporting-script-3d",
           "opacity": 0.3
         }
       ]
@@ -131,7 +131,7 @@
     },
     {
       "type": "pattern",
-      "piece": "patterns/reebok-1999-sporting-sleeves",
+      "piece": "patterns/reebok-1999-sporting-script-sleeves",
       "opacity": 0.3
     },
     {
