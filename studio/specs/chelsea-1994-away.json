@@ -15,6 +15,11 @@
       "piece": "patterns/umbro-1994-chelsea-speckle"
     },
     {
+      "type": "pattern",
+      "piece": "patterns/umbro-1994-chelsea-shine",
+      "opacity": 0.25
+    },
+    {
       "type": "group",
       "clip": {
         "x": 322,
@@ -39,8 +44,8 @@
     },
     {
       "type": "pattern",
-      "piece": "patterns/umbro-1994-chelsea-shine",
-      "opacity": 0.27
+      "piece": "patterns/umbro-1994-chelsea-shine-orange",
+      "opacity": 0.1
     },
     {
       "type": "line",
@@ -61,13 +66,37 @@
     {
       "type": "pattern",
       "piece": "patterns/umbro-1994-chelsea-shine",
-      "opacity": 0.27
+      "opacity": 0.25
     },
     {
-      "type": "cuff-lines",
-      "color": "#f1efec",
-      "at": [29],
-      "width": 6
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#f1efec",
+          "width": 7,
+          "path": "M47.1 82L55.2 106L58.9 118L63.3 130L67.3 142L71.0 154L74.3 166L77.5 178L80.5 190L83.3 202L86.0 214L88.2 226L90.4 238L92.5 250L94.4 262L96.3 274L98.1 286L100.0 298L101.9 310L103.4 322L107.4 350"
+        },
+        {
+          "type": "line",
+          "color": "#f1efec",
+          "width": 7,
+          "path": "M930.0 82L922.6 106L919.2 118L915.2 130L911.4 142L908.0 154L904.6 166L901.6 178L898.6 190L895.9 202L893.6 214L891.4 226L889.6 238L887.7 250L885.9 262L884.1 274L882.4 286L880.6 298L878.6 310L877.0 322L873.0 350"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f1efec",
+          "at": [29],
+          "width": 6
+        }
+      ]
     }
   ],
   "collar": {
@@ -383,13 +412,13 @@
       "piece": "sponsors/coors-1994",
       "x": 494,
       "y": 368,
-      "width": 196
+      "width": 188
     }
   ],
   "sources": ["https://www.oldfootballshirts.com/en/teams/c/chelsea/old-chelsea-football-shirt-s2140.html"],
   "differences": [],
   "notes": [
-    "The strokes woven in the cloth, which only shine in some light, are drawn as faint slanted lines: no photo lets read what they are.",
+    "The motif woven in the cloth is an outline of crossed letters that only shines in some light: it is drawn very faint, as in the photos where it can be seen.",
     "The badges of the league on the sleeves are left out.",
     "The label with a bar code that one photo has under the neck is a tag of the shop, not of the shirt."
   ]
