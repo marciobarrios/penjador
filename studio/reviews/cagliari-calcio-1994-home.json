@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "p1a-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7d02325ddf7eec21",
+    "photo": "3f4005f46acf3797",
+    "shirt": "Cagliari Calcio 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second1-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7d02325ddf7eec21",
+    "photo": "3f4005f46acf3797",
+    "shirt": "Cagliari Calcio 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

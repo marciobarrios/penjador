@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "p1a-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4dcf0caf69b04f32",
+    "photo": "f174667ead5ccdf6",
+    "shirt": "Leicester City 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second1-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4dcf0caf69b04f32",
+    "photo": "f174667ead5ccdf6",
+    "shirt": "Leicester City 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
