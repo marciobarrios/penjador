@@ -1,0 +1,146 @@
+{
+  "id": "leeds-united-1995-home",
+  "team": "Leeds United",
+  "kind": "home",
+  "status": "draft",
+  "season": "1995-96",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f6f6f3"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/asics-1994-blackburn-mesh",
+      "color": "#b9bcc4",
+      "opacity": 0.22
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f6f6f3"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/asics-1994-blackburn-mesh",
+      "color": "#b9bcc4",
+      "opacity": 0.22
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfd0d2",
+      "at": [17],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f6f6f2",
+    "trims": [
+      {
+        "from": -0.1,
+        "to": 0.05,
+        "color": "#d9d9d6"
+      }
+    ],
+    "stand": {
+      "color": "#efefea"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/asics",
+            "x": 496,
+            "y": 166,
+            "width": 30,
+            "color": "#4f9bd0"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#dcdcd9",
+            "width": 1,
+            "path": "M389 133Q392 180 416 212Q448 252 500 254Q554 252 586 212Q607 180 610 133"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#dcdcd9",
+            "width": 1,
+            "path": "M409 113Q425 138 447 154Q472 170 500 171Q534 169 556 150Q582 126 592 92"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#efefec",
+  "pieces": [
+    {
+      "piece": "crests/leeds-united-1995",
+      "x": 389,
+      "y": 201,
+      "width": 43
+    },
+    {
+      "piece": "makers/asics",
+      "x": 383,
+      "y": 249,
+      "width": 84,
+      "color": "#26407f"
+    },
+    {
+      "piece": "crests/leeds-united-1995-script",
+      "x": 602,
+      "y": 222,
+      "width": 78
+    },
+    {
+      "piece": "sponsors/thistle-hotels-1995",
+      "x": 490,
+      "y": 352,
+      "width": 290
+    },
+    {
+      "piece": "crests/leeds-united-1995-side-tag",
+      "x": 765,
+      "y": 458,
+      "width": 18
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/leeds-united-1995-sleeve-label",
+      "x": 50,
+      "y": 152,
+      "width": 42,
+      "rotate": 79.7
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/l/leeds-united/old-leeds-united-football-shirt-s77534.html",
+    "https://www.oldfootballshirts.com/en/teams/l/leeds-united/old-leeds-united-football-shirt-s1203.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The page calls one group of photos 1995-96 and the other 1996: it is the same shirt, worn in 1995-96.",
+    "The real collar is a high round one that stands. The templates only have a low one, so the opening of the neck is wider than in the photos.",
+    "The tag of the side seam sticks out of the real shirt. The template has nothing outside the cloth, so it is drawn on the edge.",
+    "The label at the end of one sleeve is at the left of the picture, as in photo 19.",
+    "League badges, the embroidery of the 1996 cup final, names and numbers are left out."
+  ]
+}
