@@ -89,6 +89,18 @@
       "at": [24],
       "width": 0.9,
       "opacity": 0.8
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#1f2f8c",
+          "bars": [[366, 60]]
+        }
+      ]
     }
   ],
   "collar": {
@@ -273,6 +285,7 @@
     "The herringbone in the cloth (light and dark slanted tiles in columns, along the body and along the sleeves) only shines in parts of the photos: its sizes were measured on the main photo and its exact positions are approximate.",
     "The third photo is the same shirt on a dummy, with the maker embroidered larger; the drawing follows the main photo.",
     "The fourth photo is a variant with another sponsor and was only used to look at the sleeves. The fifth is a match shirt with sleeve badges, which the drawn shirt does not have.",
-    "The small print of the neck label cannot be read in any photo."
+    "The small print of the neck label cannot be read in any photo.",
+    "The armhole of the photo template curves inwards more than the straight one of the real shirt, so the blue side stripes, whose inner edge is straight, look narrower at chest height and wider under the arm there."
   ]
 }

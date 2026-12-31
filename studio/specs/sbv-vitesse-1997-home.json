@@ -203,7 +203,7 @@
           {
             "type": "shape",
             "color": "#efe6b4",
-            "path": "M426 151H566V212Q496 229 426 212Z"
+            "path": "M426 151H566V232H426Z"
           },
           {
             "type": "line",
@@ -219,7 +219,25 @@
           {
             "type": "shape",
             "color": "#efca38",
-            "path": "M435 207L455 211Q496 229 549 211L565 217L518 288H474Z"
+            "path": "M435 203L455 206Q476 212 501 227Q526 212 549 206L565 212L518 288H474Z"
+          },
+          {
+            "type": "line",
+            "color": "#d9b52c",
+            "width": 4.5,
+            "path": "M501 227Q483 236 463 256"
+          },
+          {
+            "type": "line",
+            "color": "#a98f22",
+            "width": 1.5,
+            "path": "M501 227Q483 236 463 256"
+          },
+          {
+            "type": "line",
+            "color": "#b89b2a",
+            "width": 0.9,
+            "path": "M455 206Q476 212 501 227Q526 212 549 206"
           },
           {
             "type": "shape",
@@ -291,7 +309,7 @@
           {
             "type": "shape",
             "color": "#efe6b4",
-            "path": "M433 92H573V153Q503 168 433 153Z"
+            "path": "M433 92H573V172H433Z"
           }
         ]
       },
@@ -301,7 +319,25 @@
           {
             "type": "shape",
             "color": "#efca38",
-            "path": "M432 148L452 152Q503 168 547 152L563 158L525 220H481Z"
+            "path": "M432 143L452 146Q476 151 502 166Q526 151 547 146L563 152L525 220H481Z"
+          },
+          {
+            "type": "line",
+            "color": "#d9b52c",
+            "width": 4.5,
+            "path": "M502 166Q485 173 467 190"
+          },
+          {
+            "type": "line",
+            "color": "#a98f22",
+            "width": 1.5,
+            "path": "M502 166Q485 173 467 190"
+          },
+          {
+            "type": "line",
+            "color": "#b89b2a",
+            "width": 0.9,
+            "path": "M452 146Q476 151 502 166Q526 151 547 146"
           },
           {
             "type": "shape",
@@ -336,6 +372,22 @@
             "path": "M475.5 224H530.5"
           }
         ]
+      },
+      {
+        "on": ["body", "placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1d24",
+            "path": "M485 220.3H495V228H485Z"
+          },
+          {
+            "type": "line",
+            "color": "#3a3b44",
+            "width": 0.8,
+            "path": "M485 224H495"
+          }
+        ]
       }
     ]
   },
@@ -368,7 +420,7 @@
   "differences": [],
   "notes": [
     "The main photo says 1997 to 1999 and the second one, a signed shirt, 1998-99: it is the same shirt. The first season is used. The second photo is flat and gives the sizes; the signatures are left out.",
-    "The collar folds over a black band with a yellow ribbed edge, and a piece of yellow cloth closes the neck, which ends in a straight line. The template has an open V there, so it is drawn over it.",
+    "The collar folds over a black band with a yellow ribbed edge, and two flaps of yellow cloth that cross close the neck: their upper edge makes a shallow V, with the seam of the overlap going down to the left. The template has an open V there, so it is drawn over it.",
     "The woven pattern is redrawn from both photos: circles with VITESSE, turned over in every second row, stripes, and columns between the circles whose tiny lettering cannot be read in the photos. They are drawn as VITESSE and stars.",
     "The crest is the one of Wikipedia with the colours and the black edge of the shirt. The label of the neck is the Lotto one of those years, already in the library: in the photo it is only 20 pixels wide."
   ],
