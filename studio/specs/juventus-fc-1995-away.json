@@ -1,0 +1,542 @@
+{
+  "id": "juventus-fc-1995-away",
+  "team": "Juventus FC",
+  "season": "1995-96",
+  "kind": "away",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#1b3cb0"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f7bd22",
+          "path": "M366 5V38.400L247 99L257.500 213L188 132L100 164L146 88L140 40Z"
+        },
+        {
+          "type": "line",
+          "color": "#f3f2ee",
+          "width": 3.2,
+          "path": "M371 36L247 99L257.500 213L188 132L100 164L150 84"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f7bd22",
+          "path": "M366 5V38.400L247 99L257.500 213L188 132L100 164L146 88L140 40Z"
+        },
+        {
+          "type": "line",
+          "color": "#f3f2ee",
+          "width": 3.2,
+          "path": "M371 36L247 99L257.500 213L188 132L100 164L150 84"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#142c85",
+          "width": 1.2,
+          "path": "M400 118Q335 178 292 240Q250 300 206 350"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#142c85",
+          "width": 1.2,
+          "path": "M400 118Q335 178 292 240Q250 300 206 350"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1b3cb0"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f7bd22",
+              "path": "M366 5V38.400L247 99L257.500 213L188 132L100 164L146 88L140 40Z"
+            },
+            {
+              "type": "line",
+              "color": "#f3f2ee",
+              "width": 3.2,
+              "path": "M371 36L247 99L257.500 213L188 132L100 164L150 84"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f7bd22",
+              "path": "M366 5V38.400L247 99L257.500 213L188 132L100 164L146 88L140 40Z"
+            },
+            {
+              "type": "line",
+              "color": "#f3f2ee",
+              "width": 3.2,
+              "path": "M371 36L247 99L257.500 213L188 132L100 164L150 84"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f7bd22",
+              "path": "M366 5V38.400L247 99L257.500 213L212 158.800L201.800 140L100 164L175 44L200 0Z"
+            },
+            {
+              "type": "line",
+              "color": "#f3f2ee",
+              "width": 3.2,
+              "path": "M371 36L247 99L257.500 213L212 158.800L201.800 140L100 164L175 44"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f7bd22",
+              "path": "M366 5V38.400L247 99L257.500 213L212 158.800L201.800 140L100 164L175 44L200 0Z"
+            },
+            {
+              "type": "line",
+              "color": "#f3f2ee",
+              "width": 3.2,
+              "path": "M371 36L247 99L257.500 213L212 158.800L201.800 140L100 164L175 44"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1c3a9e",
+      "at": [20],
+      "width": 12
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f7bd22",
+      "at": [7],
+      "width": 15
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#142c85",
+      "at": [27],
+      "width": 1
+    }
+  ],
+  "pieces": [
+    {
+      "piece": "makers/kappa-1994",
+      "x": 392,
+      "y": 219,
+      "width": 54,
+      "color": "#f4f4f4",
+      "outline": {
+        "color": "#9aa3b5",
+        "width": 1.1
+      }
+    },
+    {
+      "piece": "crests/coccarda-italia",
+      "x": 391,
+      "y": 272,
+      "width": 50
+    },
+    {
+      "piece": "crests/gold-star-black-1995",
+      "x": 573,
+      "y": 222,
+      "width": 28
+    },
+    {
+      "piece": "crests/gold-star-black-1995",
+      "x": 612,
+      "y": 222,
+      "width": 28
+    },
+    {
+      "piece": "crests/scudetto-1995",
+      "x": 592.5,
+      "y": 275,
+      "width": 51
+    },
+    {
+      "piece": "sponsors/sony-1995",
+      "x": 491,
+      "y": 339,
+      "width": 340,
+      "color": "#f6f6f5"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/j/juventus/old-juventus-football-shirt-s6383.html",
+    "https://commons.wikimedia.org/wiki/File:Sony_logo.svg"
+  ],
+  "notes": [
+    "Drawn from the 15 photos of the page, which dates it 1995 to 1997. The front with short sleeves is photo 1; the crests, the neck and the label come from photos 12 and 14.",
+    "The cup roundel and the championship shield are drawn because all the shirts but that of photo 15 have them.",
+    "The badge of the Champions League on one sleeve of some of the shirts is left out.",
+    "The blue goes from a darker one to a brighter one depending on the light of each photo; it is drawn like photos 1 and 14."
+  ],
+  "collar": {
+    "color": "#1b3cb0",
+    "trims": [
+      {
+        "from": 0.7,
+        "to": 1.01,
+        "color": "#f7bd22"
+      }
+    ],
+    "stand": {
+      "color": "#1b3cb0"
+    },
+    "placket": "#1b3cb0"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b3cb0",
+            "path": "M380 60H640V450H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a8c4ea",
+            "path": "M380 60H640V450H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1995-gara-label",
+            "x": 499,
+            "y": 180.5,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f2f2f1",
+            "path": "M420 135H582V159.500Q540 163.500 500 163.500Q460 163.500 420 158Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 465,
+            "y": 154.5,
+            "width": 21,
+            "rotate": 2,
+            "color": "#1c2f6e"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 500,
+            "y": 157.5,
+            "width": 21,
+            "rotate": 0,
+            "color": "#1c2f6e"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 536,
+            "y": 154.5,
+            "width": 21,
+            "rotate": -3,
+            "color": "#1c2f6e"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b3cb0",
+            "path": "M433 208Q503 211 573 208L573 420H433Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c3a9e",
+            "path": "M446.3 213.0L489.0 292.0L472.0 292.0L429.3 213.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7bd22",
+            "path": "M460.3 213.0L503.0 292.0L489.0 292.0L446.3 213.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#142c85",
+            "width": 1.1,
+            "path": "M425.0 205L472.0 292V295"
+          },
+          {
+            "type": "shape",
+            "color": "#1c3a9e",
+            "path": "M577.0 205.0L517.0 292.0L534.0 292.0L594.0 205.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7bd22",
+            "path": "M563.0 205.0L503.0 292.0L517.0 292.0L577.0 205.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#142c85",
+            "width": 1.1,
+            "path": "M594.0 205L534.0 292V295"
+          },
+          {
+            "type": "line",
+            "color": "#142c85",
+            "width": 1.1,
+            "path": "M472.0 295H534.0"
+          },
+          {
+            "type": "line",
+            "color": "#b98a10",
+            "width": 0.9,
+            "path": "M503 292L563.0 205"
+          },
+          {
+            "type": "line",
+            "color": "#142c85",
+            "width": 1.2,
+            "path": "M472.0 292.8H534.0"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/juventus-1995-neck",
+            "x": 500.5,
+            "y": 242,
+            "width": 17.5
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b3cb0",
+            "path": "M380 60H640V450H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a8c4ea",
+            "path": "M380 60H640V450H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1995-gara-label",
+            "x": 498,
+            "y": 136,
+            "width": 43
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f2f2f1",
+            "path": "M415 85H575V113Q540 119.500 499 119.500Q460 119.500 415 112Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 465,
+            "y": 111,
+            "width": 21,
+            "rotate": 5,
+            "color": "#1c2f6e"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 499,
+            "y": 113.5,
+            "width": 21,
+            "rotate": 0,
+            "color": "#1c2f6e"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 533,
+            "y": 111,
+            "width": 21,
+            "rotate": -5,
+            "color": "#1c2f6e"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b3cb0",
+            "path": "M431 155Q501 158 571 155L571 420H431Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c3a9e",
+            "path": "M446.1 160.0L487.7 226.0L471.6 226.0L430.0 160.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7bd22",
+            "path": "M459.4 160.0L501.0 226.0L487.7 226.0L446.1 160.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#142c85",
+            "width": 1.1,
+            "path": "M423.0 149L471.6 226V229"
+          },
+          {
+            "type": "shape",
+            "color": "#1c3a9e",
+            "path": "M560.5 149.0L514.3 226.0L530.5 226.0L576.6 149.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7bd22",
+            "path": "M547.2 149.0L501.0 226.0L514.3 226.0L560.5 149.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#142c85",
+            "width": 1.1,
+            "path": "M576.6 149L530.5 226V229"
+          },
+          {
+            "type": "line",
+            "color": "#142c85",
+            "width": 1.1,
+            "path": "M471.6 229H530.5"
+          },
+          {
+            "type": "line",
+            "color": "#b98a10",
+            "width": 0.9,
+            "path": "M501 226L547.2 149"
+          },
+          {
+            "type": "line",
+            "color": "#142c85",
+            "width": 1.2,
+            "path": "M471.6 226.8H530.5"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/juventus-1995-neck",
+            "x": 498.5,
+            "y": 179,
+            "width": 16.5
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#a8c4ea",
+  "differences": []
+}

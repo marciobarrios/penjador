@@ -88,7 +88,28 @@
       "type": "line",
       "color": "#a9a9ac",
       "width": 0.8,
-      "path": "M311 764H664"
+      "path": "M200 722H790"
+    },
+    {
+      "type": "shape",
+      "color": "#c5c9d2",
+      "path": "M311 732H664V800H311Z"
+    },
+    {
+      "type": "shape",
+      "color": "#5d6470",
+      "path": "M382.5 732H453.5V800H382.5ZM526.5 732H597.5V800H526.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#111114",
+      "path": "M200 752H790V800H200Z"
+    },
+    {
+      "type": "line",
+      "color": "#77777c",
+      "width": 1.6,
+      "path": "M200 732.500H790"
     }
   ],
   "sleeves": [
@@ -274,28 +295,29 @@
           {
             "type": "shape",
             "color": "#161618",
-            "path": "M478 226H532L506 304H504Z"
+            "path": "M491 222H519V303H491Z"
           },
           {
             "type": "shape",
             "color": "#f7f6f3",
-            "path": "M420 176L437 176Q470 205 491 234Q500 252 504 303V313H460V222L420 222Z"
+            "path": "M420 176H437C475.4 204.0 499 222 499 244L502 300Q502 303 505 303V313H460V222L420 222Z"
           },
           {
             "type": "shape",
             "color": "#f7f6f3",
-            "path": "M590 176L573 176Q540 205 519 234Q510 252 506 303V313H532V240L566 222H590Z"
-          },
-          {
-            "type": "shape",
-            "color": "#f7f6f3",
-            "path": "M500 303H510V313H500Z"
+            "path": "M590 176H573C534.6 204.0 511 222 511 244L508 300Q508 303 505 303V313H532V240L566 222H590Z"
           },
           {
             "type": "line",
-            "color": "#c4c3c1",
-            "width": 1,
-            "path": "M437 176Q470 205 491 234Q500 252 505 303Q510 252 519 234Q540 205 573 176"
+            "color": "#d3d2d0",
+            "width": 0.8,
+            "path": "M437 176C475.4 204.0 499 222 499 244L502 300Q502 303 505 303"
+          },
+          {
+            "type": "line",
+            "color": "#d3d2d0",
+            "width": 0.8,
+            "path": "M573 176C534.6 204.0 511 222 511 244L508 300Q508 303 505 303"
           }
         ]
       }
@@ -402,28 +424,29 @@
           {
             "type": "shape",
             "color": "#161618",
-            "path": "M476 170H526L502 237H500Z"
+            "path": "M487.5 165H514.5V237H487.5Z"
           },
           {
             "type": "shape",
             "color": "#f7f6f3",
-            "path": "M420 138L438 139Q466 162 488 184Q497 200 500 236V250H469V180L450 156H420Z"
+            "path": "M420 139H438C473.6 160.5 495.5 172 495.5 194L498.3 234.3Q498.3 237 501 237V250H469V180L450 156H420Z"
           },
           {
             "type": "shape",
             "color": "#f7f6f3",
-            "path": "M585 138L564 139Q536 162 514 184Q505 200 502 236V250H537.5V180L548 156H585Z"
-          },
-          {
-            "type": "shape",
-            "color": "#f7f6f3",
-            "path": "M496 236H506V250H496Z"
+            "path": "M590 139H564C528.4 160.5 506.5 172 506.5 194L503.7 234.3Q503.7 237 501 237V250H537.5V180L548 156H590Z"
           },
           {
             "type": "line",
-            "color": "#c4c3c1",
-            "width": 1,
-            "path": "M438 139Q466 162 488 184Q497 200 501 236Q505 200 514 184Q536 162 564 139"
+            "color": "#d3d2d0",
+            "width": 0.8,
+            "path": "M438 139C473.6 160.5 495.5 172 495.5 194L498.3 234.3Q498.3 237 501 237"
+          },
+          {
+            "type": "line",
+            "color": "#d3d2d0",
+            "width": 0.8,
+            "path": "M564 139C528.4 160.5 506.5 172 506.5 194L503.7 234.3Q503.7 237 501 237"
           }
         ]
       }
@@ -461,6 +484,104 @@
       "y": 371,
       "width": 166,
       "color": "#1f2d6b"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 228,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 270,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 312,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 354,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 396,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 438,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 480,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 522,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 564,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 606,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 648,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 690,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 732,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 774,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
     }
   ],
   "sleevePieces": [
@@ -483,6 +604,6 @@
     "The championship shield is on most of the shirts; those of photos 2, 6 and 8 do not have it.",
     "The crest is on the left sleeve of the wearer. On the real shirt it is over the top of the sleeve and part of it is behind when the shirt lies flat; here all of it is seen.",
     "The badge of the Lega Calcio on the other sleeve of some of the shirts is left out.",
-    "The real shirt has a longer back that ends in a black tape with the word Kappa. The template has front and back of the same length and cannot show it."
+    "The real shirt has a longer back that ends in a black tape with the word Kappa. The template has front and back of the same length, so the end of the back is drawn on the last part of the front, straight and not curved."
   ]
 }
