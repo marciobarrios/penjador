@@ -1,0 +1,67 @@
+[
+  {
+    "reviewer": "next241-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2c94570794567cb3",
+    "photo": "c19acfa785aa019e",
+    "shirt": "Heart of Midlothian 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next243-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2c94570794567cb3",
+    "photo": "c19acfa785aa019e",
+    "shirt": "Heart of Midlothian 1991-92 home",
+    "found": [
+      "Collar leaf trim (both, photo and 3d): real maroon strip repeats grey block, 3 short white dashes, grey block, 3 dashes, grey block, then a dash and the white snap (3 grey blocks seen on each leaf, hearts-1991-home.2.jpg). Generated strip has only 2 grey blocks, with 4 dashes above the upper one and 5 dashes between the two. Should be 3 grey blocks with 3 dashes between them."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next246-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "da3c2f1345010113",
+    "photo": "c19acfa785aa019e",
+    "shirt": "Heart of Midlothian 1991-92 home",
+    "found": [
+      "Collar tape (photo and 3d): on the real collar each group between two grey blocks has three white dashes on both leaves; the pictures have four. Draw three, longer spaced, keeping the grey blocks.",
+      "Placket (photo and 3d): the real opening under the collar is a narrow white placket, its left strip running straight down and the right side overlapping it to a point; the pictures show a symmetrical slanted V with white edges, in 3d only thin rolled piping. Draw the flat white placket strip if the template allows. Small."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next248-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "da3c2f1345010113",
+    "photo": "c19acfa785aa019e",
+    "shirt": "Heart of Midlothian 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next250-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "da3c2f1345010113",
+    "photo": "c19acfa785aa019e",
+    "shirt": "Heart of Midlothian 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

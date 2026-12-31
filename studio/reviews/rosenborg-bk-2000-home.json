@@ -1,0 +1,79 @@
+[
+  {
+    "reviewer": "next239-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e804184b1a06c6aa",
+    "photo": "569922c813914da7",
+    "shirt": "Rosenborg BK 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next241-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e804184b1a06c6aa",
+    "photo": "569922c813914da7",
+    "shirt": "Rosenborg BK 2000-01 home",
+    "found": [
+      "Collar, both pictures: the real V collar has a thin white piping along its inner (neck-side) edge, clear on photos .2, .3 and .5 all around the V; ours is plain black up to the neck opening.",
+      "Cloth, both pictures: the woven RBK letters of the real shirt are clearly larger (on photo .3 the word RBK is about as wide as the adidas logo, inside angular chevron/hexagon shapes); ours are small letters about 0.6 of the logo width in plain vertical dashes."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next243-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "88b3887355b9ef29",
+    "photo": "569922c813914da7",
+    "shirt": "Rosenborg BK 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next246-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "88b3887355b9ef29",
+    "photo": "569922c813914da7",
+    "shirt": "Rosenborg BK 2000-01 home",
+    "found": [
+      "Crest (photo and 3d): on the real shirt the star is whole, its two lower points ending just above the top apex of the diamond; in the pictures the diamond covers the tips of the lower points, so the star is tucked behind it. Raise the star a little so that all five points are seen. Small."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next248-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8d8c378b3d22fe73",
+    "photo": "569922c813914da7",
+    "shirt": "Rosenborg BK 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next250-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8d8c378b3d22fe73",
+    "photo": "569922c813914da7",
+    "shirt": "Rosenborg BK 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
