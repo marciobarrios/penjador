@@ -1,0 +1,286 @@
+{
+  "id": "olympique-de-marseille-1990-home",
+  "team": "Olympique de Marseille",
+  "season": "1990-91",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7f6f3"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#e0ded9",
+      "start": -447.0,
+      "every": 20.6,
+      "width": 9.4,
+      "opacity": 1
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#f7f6f3"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#e0ded9",
+          "start": 8.0,
+          "every": 20.6,
+          "width": 9.4,
+          "opacity": 1
+        },
+        {
+          "type": "shape",
+          "color": "#1b86cf",
+          "path": "M171 70L171 88L178 150L190 230L205 350L320 350L320 60Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1b86cf",
+          "path": "M91 90L91 103L103 170L117 250L131 340L170 345L157 250L143 170L131 95L131 80Z"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#ffffff",
+          "start": 8.0,
+          "every": 20.6,
+          "width": 9.4,
+          "opacity": 0.13
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#f7f6f3"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#e0ded9",
+          "start": 8.0,
+          "every": 20.6,
+          "width": 9.4,
+          "opacity": 1
+        },
+        {
+          "type": "shape",
+          "color": "#1b86cf",
+          "path": "M171 70L171 88L178 150L190 230L205 350L320 350L320 60Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1b86cf",
+          "path": "M91 90L91 103L103 170L117 250L131 340L170 345L157 250L143 170L131 95L131 80Z"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "sleeve",
+          "color": "#ffffff",
+          "start": 8.0,
+          "every": 20.6,
+          "width": 9.4,
+          "opacity": 0.13
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9c7c1",
+      "at": [17],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f1eadb",
+    "stand": {
+      "color": "#f1eadb"
+    }
+  },
+  "inside": "#e9e8ea",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1990-label",
+            "x": 499,
+            "y": 150,
+            "width": 37
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#fbfaf6",
+            "width": 6.24,
+            "path": "M403.0 86.0C403.6 89.8 404.8 100.7 406.5 109.0C408.2 117.3 410.0 127.4 413.5 136.0C417.0 144.6 422.0 152.4 427.5 160.5C433.0 168.6 439.7 177.0 446.5 184.5C453.3 192.0 461.0 198.8 468.5 205.5C476.0 212.2 487.7 221.8 491.5 225.0"
+          },
+          {
+            "type": "line",
+            "color": "#34558f",
+            "width": 2.6,
+            "path": "M400 88C400.5 91.7 401.3 101.7 403 110C404.7 118.3 406.5 129.2 410 138C413.5 146.8 418.5 154.8 424 163C429.5 171.2 436.2 179.5 443 187C449.8 194.5 457.3 201.2 465 208C472.7 214.8 485.0 224.7 489 228"
+          },
+          {
+            "type": "line",
+            "color": "#c2503a",
+            "width": 2.6,
+            "path": "M406 84C406.7 88.0 408.2 99.7 410 108C411.8 116.3 413.5 125.7 417 134C420.5 142.3 425.5 150.0 431 158C436.5 166.0 443.2 174.5 450 182C456.8 189.5 464.7 196.3 472 203C479.3 209.7 490.3 218.8 494 222"
+          },
+          {
+            "type": "shape",
+            "color": "#f1eadb",
+            "path": "M500 221L476 243L502 262L528 240L515 208Z"
+          },
+          {
+            "type": "line",
+            "color": "#fbfaf6",
+            "width": 6.24,
+            "path": "M596.5 89.0C596.0 92.7 595.2 102.8 593.5 111.0C591.8 119.2 590.0 129.4 586.5 138.0C583.0 146.6 578.0 154.6 572.5 162.5C567.0 170.4 560.3 178.1 553.5 185.5C546.7 192.9 539.0 200.3 531.5 207.0C524.0 213.7 516.6 219.1 508.5 225.5C500.4 231.9 487.2 242.2 483.0 245.5"
+          },
+          {
+            "type": "line",
+            "color": "#34558f",
+            "width": 2.6,
+            "path": "M600 92C599.5 95.3 598.7 104.0 597 112C595.3 120.0 593.5 131.2 590 140C586.5 148.8 581.5 157.0 576 165C570.5 173.0 563.8 180.5 557 188C550.2 195.5 542.5 203.2 535 210C527.5 216.8 520.0 222.3 512 229C504.0 235.7 491.2 246.5 487 250"
+          },
+          {
+            "type": "line",
+            "color": "#c2503a",
+            "width": 2.6,
+            "path": "M593 86C592.5 90.0 591.7 101.7 590 110C588.3 118.3 586.5 127.7 583 136C579.5 144.3 574.5 152.2 569 160C563.5 167.8 556.8 175.7 550 183C543.2 190.3 535.5 197.5 528 204C520.5 210.5 513.2 215.8 505 222C496.8 228.2 483.3 237.8 479 241"
+          },
+          {
+            "type": "line",
+            "color": "#bdb6a7",
+            "width": 0.9,
+            "path": "M500 221L476 243"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1990-label",
+            "x": 500,
+            "y": 136,
+            "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#fbfaf6",
+            "width": 4.8,
+            "path": "M423.5 88.0C427.2 95.2 439.3 119.2 446.0 131.5C452.7 143.8 458.1 153.0 463.5 161.5C468.9 170.0 473.2 175.5 478.5 182.5C483.8 189.5 492.2 200.0 495.0 203.5"
+          },
+          {
+            "type": "line",
+            "color": "#34558f",
+            "width": 2,
+            "path": "M420 88C423.8 95.3 436.2 119.5 443 132C449.8 144.5 455.5 154.2 461 163C466.5 171.8 470.7 177.7 476 185C481.3 192.3 490.2 203.3 493 207"
+          },
+          {
+            "type": "line",
+            "color": "#c2503a",
+            "width": 2,
+            "path": "M427 88C430.7 95.2 442.5 119.0 449 131C455.5 143.0 460.7 151.8 466 160C471.3 168.2 475.8 173.3 481 180C486.2 186.7 494.3 196.7 497 200"
+          },
+          {
+            "type": "shape",
+            "color": "#f1eadb",
+            "path": "M500 188L478 208L500 228L522 202L512 176Z"
+          },
+          {
+            "type": "line",
+            "color": "#fbfaf6",
+            "width": 4.8,
+            "path": "M576.5 88.0C572.8 95.2 560.7 119.2 554.0 131.5C547.3 143.8 542.1 153.0 536.5 161.5C530.9 170.0 526.0 175.5 520.5 182.5C515.0 189.5 509.1 197.7 503.5 203.5C497.9 209.3 489.8 215.2 487.0 217.5"
+          },
+          {
+            "type": "line",
+            "color": "#34558f",
+            "width": 2,
+            "path": "M580 88C576.2 95.3 563.8 119.5 557 132C550.2 144.5 544.7 154.2 539 163C533.3 171.8 528.5 177.7 523 185C517.5 192.3 511.5 201.0 506 207C500.5 213.0 492.7 218.7 490 221"
+          },
+          {
+            "type": "line",
+            "color": "#c2503a",
+            "width": 2,
+            "path": "M573 88C569.3 95.2 557.5 119.0 551 131C544.5 143.0 539.5 151.8 534 160C528.5 168.2 523.5 173.3 518 180C512.5 186.7 506.7 194.3 501 200C495.3 205.7 486.8 211.7 484 214"
+          },
+          {
+            "type": "line",
+            "color": "#bdb6a7",
+            "width": 0.9,
+            "path": "M500 188L478 208"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil",
+      "x": 338,
+      "y": 222,
+      "width": 58,
+      "color": "#176fa6"
+    },
+    {
+      "piece": "makers/registered-mark",
+      "x": 369,
+      "y": 206,
+      "width": 7,
+      "color": "#176fa6"
+    },
+    {
+      "piece": "crests/olympique-de-marseille-1990",
+      "x": 634,
+      "y": 224,
+      "width": 66
+    },
+    {
+      "piece": "sponsors/panasonic-1990",
+      "x": 493,
+      "y": 330,
+      "width": 376,
+      "height": 76,
+      "color": "#176fa6"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/o/olympique-marseille/old-olympique-marseille-football-shirt-s23442.html",
+    "https://commons.wikimedia.org/wiki/File:Panasonic_logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "The shirts of the photos have long sleeves with knitted cuffs; it is drawn with short sleeves, whose three bands are the same.",
+    "Drawn from the main photo: light blue sponsor and trefoil without the word. The shirt of photos 3 and 4 has the sponsor in navy and the word adidas under the trefoil."
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "id": "feyenoord-1993-home",
+  "team": "Feyenoord",
+  "season": "1993-94",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#d51f2b"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 943
+      },
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#fafafa",
+          "bars": [[302, 192]]
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#fafafa",
+      "bars": [[493, 900]]
+    },
+    {
+      "type": "line",
+      "color": "#e3a9ae",
+      "width": 1,
+      "path": "M493 752H900"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#fafafa"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#d51f2b",
+          "at": [3, 26, 49],
+          "width": 12
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#777a80",
+          "at": [17],
+          "width": 1,
+          "opacity": 0.3
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#d51f2b"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#fafafa",
+          "at": [3, 26, 49],
+          "width": 12
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#a3131e",
+          "at": [17],
+          "width": 1
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/stad-rotterdam-1993-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/stad-rotterdam-1993-sleeves-3d"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#c91b28",
+    "stand": {
+      "color": "#bb1a27"
+    },
+    "placket": "#d51f2b",
+    "buttoned": true
+  },
+  "inside": "#f0f0f2",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9a0aa",
+            "path": "M400 120H500V330H400Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1990-label",
+            "x": 500,
+            "y": 171,
+            "width": 43
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9a0aa",
+            "path": "M443.5 209.7L500.0 209.7L500.0 284.0L490.9 293.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f0f0f2",
+            "path": "M500.0 209.7L565.5 209.7L565.5 237.6L500.0 284.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M505.6 316.4L498.9 311.8L513.5 256.1L572.3 209.7L585.9 219.0L545.2 316.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M442.4 216.7L448.5 216.7L504.5 265.4L513.5 284.0L490.9 295.1L440.8 229.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d51f2b",
+            "path": "M451.2 224.8L501.1 271.4L494.6 281.2L451.6 232.9Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c9cd",
+            "width": 0.8,
+            "path": "M446.9 216.7L504.0 265.4"
+          },
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M552.4 209.7L566.0 209.7L568.9 228.3L505.6 316.4L490.9 295.1L502.2 270.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d51f2b",
+            "path": "M559.2 213.2L566.0 219.0L498.9 305.3L491.2 295.1Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3c3c9",
+            "width": 0.8,
+            "path": "M553.8 209.7L503.1 267.7"
+          },
+          {
+            "type": "line",
+            "color": "#c9c9ce",
+            "width": 0.9,
+            "path": "M569.1 228.7L505.6 316.4L498.6 305.3"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9a0aa",
+            "path": "M400 80H500V260H400Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1990-label",
+            "x": 500,
+            "y": 131,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9a0aa",
+            "path": "M449.2 148.4L496.7 148.4L496.7 217.2L489.1 225.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f0f0f2",
+            "path": "M496.7 148.4L551.8 148.4L551.8 174.2L496.7 217.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M501.4 247.3L495.8 243.0L508.1 191.4L557.5 148.4L568.9 157.0L534.7 247.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M448.2 154.8L453.4 154.8L500.5 200.0L508.1 217.2L489.1 227.5L446.9 166.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d51f2b",
+            "path": "M455.7 162.4L497.6 205.6L492.1 214.6L456.0 169.9Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c9cd",
+            "width": 0.7200000000000001,
+            "path": "M452.1 154.8L500.1 200.0"
+          },
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M540.8 148.4L552.2 148.4L554.6 165.6L501.4 247.3L489.1 227.5L498.6 204.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d51f2b",
+            "path": "M546.5 151.6L552.2 157.0L495.8 237.0L489.3 227.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3c3c9",
+            "width": 0.7200000000000001,
+            "path": "M541.9 148.4L499.4 202.2"
+          },
+          {
+            "type": "line",
+            "color": "#c9c9ce",
+            "width": 0.81,
+            "path": "M554.8 166.0L501.4 247.3L495.6 237.0"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word",
+      "x": 363,
+      "y": 226,
+      "width": 66,
+      "color": "#fafafa"
+    },
+    {
+      "piece": "crests/feyenoord-1993",
+      "x": 609,
+      "y": 228,
+      "width": 78
+    },
+    {
+      "piece": "sponsors/stad-rotterdam-1993",
+      "x": 492,
+      "y": 398,
+      "width": 442
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/f/feyenoord/old-feyenoord-football-shirt-s2877.html"],
+  "differences": [],
+  "notes": [
+    "The three stripes and the badge of the sleeves lie on top of the arm. They are drawn whole, as photos 2 and 3 show them; in the main photo most of them is behind the edge.",
+    "The size of the letters of the sponsor changes a little from shirt to shirt; it follows the main photo."
+  ]
+}
