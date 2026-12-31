@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "first202-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "44b8a42b947b0be3",
+    "photo": "0a979a34e38f9907",
+    "shirt": "AS Roma 1999-00 home",
+    "found": [
+      "collar (photo and 3d): too wide. In photo 1 the outer width of the collar is about 0.35 of the chest and about the same as the width of 'Assitalia' (photo 2 confirms 1.0); generated it is about 0.42-0.46 of the chest, 1.2 (3d) to 1.26 (photo) times 'Assitalia', and the collar leaves are correspondingly heavier. It should be about 20% narrower."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next209-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "44b8a42b947b0be3",
+    "photo": "0a979a34e38f9907",
+    "shirt": "AS Roma 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next213-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "44b8a42b947b0be3",
+    "photo": "0a979a34e38f9907",
+    "shirt": "AS Roma 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
