@@ -28,7 +28,7 @@
     {
       "type": "shoulder-lines",
       "color": "#b31422",
-      "at": [56.5, 60, 63.5, 67, 70.5, 74, 77.5],
+      "at": [60.5, 64, 67.5, 71, 74.5, 78],
       "width": 1
     },
     {
@@ -40,45 +40,45 @@
     {
       "type": "shoulder-lines",
       "color": "#cf1a29",
-      "at": [7.5],
-      "width": 8.5
+      "at": [8.2],
+      "width": 9.6
     },
     {
       "type": "shoulder-lines",
       "color": "#f5f4f1",
-      "at": [13.4],
+      "at": [14.6],
       "width": 3.4
     },
     {
       "type": "shoulder-lines",
       "color": "#17161c",
-      "at": [26.5],
-      "width": 23
+      "at": [29.2],
+      "width": 26.6
     },
     {
       "type": "shoulder-lines",
       "color": "#f5f4f1",
-      "at": [39.6],
+      "at": [44],
       "width": 3.4
     },
     {
       "type": "shoulder-lines",
       "color": "#cf1a29",
-      "at": [45],
-      "width": 7.6
+      "at": [49.7],
+      "width": 8.4
     },
     {
       "type": "shoulder-lines",
       "color": "#f5f4f1",
-      "at": [50.4],
+      "at": [55.4],
       "width": 3.2
     },
     {
       "type": "shoulder-repeat",
-      "piece": "makers/umbro-1998-tape-diamond",
+      "piece": "makers/umbro-1998-tape-diamond-wide",
       "color": "#f5f4f1",
-      "at": 26.5,
-      "width": 52,
+      "at": 29.2,
+      "width": 51.5,
       "every": 54,
       "starts": [36, 26.7]
     },
@@ -118,7 +118,7 @@
     {
       "type": "shoulder-lines",
       "color": "#b31422",
-      "at": [56.5, 60, 63.5, 67, 70.5, 74, 77.5],
+      "at": [60.5, 64, 67.5, 71, 74.5, 78],
       "width": 1
     },
     {
@@ -130,45 +130,45 @@
     {
       "type": "shoulder-lines",
       "color": "#cf1a29",
-      "at": [7.5],
-      "width": 8.5
+      "at": [8.2],
+      "width": 9.6
     },
     {
       "type": "shoulder-lines",
       "color": "#f5f4f1",
-      "at": [13.4],
+      "at": [14.6],
       "width": 3.4
     },
     {
       "type": "shoulder-lines",
       "color": "#17161c",
-      "at": [26.5],
-      "width": 23
+      "at": [29.2],
+      "width": 26.6
     },
     {
       "type": "shoulder-lines",
       "color": "#f5f4f1",
-      "at": [39.6],
+      "at": [44],
       "width": 3.4
     },
     {
       "type": "shoulder-lines",
       "color": "#cf1a29",
-      "at": [45],
-      "width": 7.6
+      "at": [49.7],
+      "width": 8.4
     },
     {
       "type": "shoulder-lines",
       "color": "#f5f4f1",
-      "at": [50.4],
+      "at": [55.4],
       "width": 3.2
     },
     {
       "type": "shoulder-repeat",
-      "piece": "makers/umbro-1998-tape-diamond",
+      "piece": "makers/umbro-1998-tape-diamond-wide",
       "color": "#f5f4f1",
-      "at": 26.5,
-      "width": 52,
+      "at": 29.2,
+      "width": 51.5,
       "every": 54,
       "starts": [36, 26.7]
     },
@@ -187,19 +187,19 @@
     {
       "type": "cuff-lines",
       "color": "#f5f4f1",
-      "at": [17],
-      "width": 38
+      "at": [18.5],
+      "width": 40
     },
     {
       "type": "cuff-lines",
       "color": "#17161c",
-      "at": [4.5],
-      "width": 15
+      "at": [5.5],
+      "width": 19
     },
     {
       "type": "cuff-lines",
       "color": "#d02433",
-      "at": [19],
+      "at": [22],
       "width": 4.6
     }
   ],
@@ -226,23 +226,23 @@
   "inside": "#c01826",
   "pieces": [
     {
-      "piece": "makers/umbro-1998-diamond-word",
-      "x": 359,
+      "piece": "makers/umbro-1999-united",
+      "x": 356,
       "y": 240,
-      "width": 128,
+      "width": 134,
       "color": "#f5f4f1"
     },
     {
-      "piece": "crests/manchester-united-1998",
-      "x": 618,
+      "piece": "crests/manchester-united-1999",
+      "x": 622,
       "y": 240,
-      "width": 72
+      "width": 77
     },
     {
       "piece": "sponsors/sharp",
       "x": 490,
       "y": 330,
-      "width": 284,
+      "width": 289,
       "color": "#f5f4f1",
       "outline": {
         "color": "#1b1c3c",
@@ -250,10 +250,10 @@
       }
     },
     {
-      "piece": "makers/umbro-1999-vapa-tech",
-      "x": 770,
+      "piece": "makers/umbro-1998-vapa-tech",
+      "x": 768,
       "y": 616,
-      "width": 9
+      "width": 12
     }
   ],
   "sources": [
@@ -261,11 +261,11 @@
   ],
   "differences": [],
   "notes": [
-    "The zip is drawn closed, as in photos 2 and 4; the main photo shows it half open.",
+    "The zip is drawn closed, as in photos 2 and 5; the main photo shows it half open.",
     "The Vapa Tech tag hangs outside the side seam; the template cannot draw outside the shirt, so it sits just inside the edge.",
-    "The neck label is the blue Umbro one of photo 3; the main photo shows a label with flags that is too small to read.",
+    "The neck label is the blue Umbro one of photos 3, 4 and 10; the main photo shows a washing label over it.",
     "Match embroidery and sleeve patches of some photos are left out: they are not part of the plain shirt.",
-    "The ship and the devil of the crest are simplified: no photo shows them larger."
+    "The crest is traced on a larger photo of the same shirt, the one of manchester-united-1999-home."
   ],
   "neck": {
     "photo": [
@@ -273,16 +273,17 @@
         "on": ["inside"],
         "layers": [
           {
-            "type": "line",
-            "color": "#17161c",
-            "width": 12,
-            "path": "M420.0 145.0L445.0 148.5L470.0 149.5L500.0 150.0L530.0 149.5L555.0 148.0L582.0 144.0"
-          },
+            "type": "shape",
+            "color": "#1d43ad",
+            "path": "M469.0 158.5H533.0V203.1H469.0Z"
+          }
+        ],
+        "pieces": [
           {
-            "type": "line",
-            "color": "#e6e6ea",
-            "width": 2,
-            "path": "M420.0 145.0L445.0 148.5L470.0 149.5L500.0 150.0L530.0 149.5L555.0 148.0L582.0 144.0"
+            "piece": "makers/umbro-1998-united-label",
+            "x": 501,
+            "y": 180.8,
+            "width": 64
           }
         ]
       },
@@ -290,17 +291,22 @@
         "on": ["inside"],
         "layers": [
           {
-            "type": "shape",
-            "color": "#1d43ad",
-            "path": "M478.0 161.0H524.0V199.0H478.0Z"
-          }
-        ],
-        "pieces": [
+            "type": "line",
+            "color": "#17161c",
+            "width": 13,
+            "path": "M420.0 144.0L445.0 147.0L470.0 148.0L500.0 148.5L530.0 148.0L555.0 146.5L582.0 143.0"
+          },
           {
-            "piece": "makers/umbro-1997-label",
-            "x": 501,
-            "y": 180,
-            "width": 46
+            "type": "line",
+            "color": "#17161c",
+            "width": 12,
+            "path": "M420.0 149.0L445.0 152.5L470.0 153.5L500.0 154.0L530.0 153.5L555.0 152.0L582.0 148.0"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6ea",
+            "width": 2.8,
+            "path": "M420.0 149.0L445.0 152.5L470.0 153.5L500.0 154.0L530.0 153.5L555.0 152.0L582.0 148.0"
           }
         ]
       },
@@ -823,16 +829,17 @@
         "on": ["inside"],
         "layers": [
           {
-            "type": "line",
-            "color": "#17161c",
-            "width": 12,
-            "path": "M425.0 95.0L446.0 106.0L470.0 110.0L503.0 111.5L537.0 107.0L565.0 97.0"
-          },
+            "type": "shape",
+            "color": "#1d43ad",
+            "path": "M476.0 115.5H522.0V147.6H476.0Z"
+          }
+        ],
+        "pieces": [
           {
-            "type": "line",
-            "color": "#e6e6ea",
-            "width": 2,
-            "path": "M425.0 95.0L446.0 106.0L470.0 110.0L503.0 111.5L537.0 107.0L565.0 97.0"
+            "piece": "makers/umbro-1998-united-label",
+            "x": 499,
+            "y": 131.6,
+            "width": 46
           }
         ]
       },
@@ -840,17 +847,16 @@
         "on": ["inside"],
         "layers": [
           {
-            "type": "shape",
-            "color": "#1d43ad",
-            "path": "M481.0 116.13043478260869H517.0V145.8695652173913H481.0Z"
-          }
-        ],
-        "pieces": [
+            "type": "line",
+            "color": "#17161c",
+            "width": 12,
+            "path": "M425.0 96.5L446.0 107.5L470.0 111.5L503.0 113.0L537.0 108.5L565.0 98.5"
+          },
           {
-            "piece": "makers/umbro-1997-label",
-            "x": 499,
-            "y": 131,
-            "width": 36
+            "type": "line",
+            "color": "#e6e6ea",
+            "width": 2.8,
+            "path": "M425.0 96.5L446.0 107.5L470.0 111.5L503.0 113.0L537.0 108.5L565.0 98.5"
           }
         ]
       },
