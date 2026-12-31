@@ -70,8 +70,8 @@
     {
       "type": "shoulder-lines",
       "color": "#f6f6f4",
-      "at": [18],
-      "width": 52
+      "at": [24.5],
+      "width": 65
     },
     {
       "type": "shoulder-lines",
@@ -82,7 +82,7 @@
     {
       "type": "shoulder-lines",
       "color": "#d3d4da",
-      "at": [43.5],
+      "at": [56.5],
       "width": 1
     },
     {
@@ -100,8 +100,8 @@
     {
       "type": "shoulder-lines",
       "color": "#f6f6f4",
-      "at": [18],
-      "width": 54
+      "at": [24.5],
+      "width": 67
     },
     {
       "type": "shoulder-lines",
