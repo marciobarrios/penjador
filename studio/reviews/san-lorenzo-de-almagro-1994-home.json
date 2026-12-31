@@ -1,0 +1,69 @@
+[
+  {
+    "reviewer": "first192-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a3e463b49e80ede1",
+    "photo": "148120b1240338e8",
+    "shirt": "San Lorenzo de Almagro 1994 home",
+    "found": [
+      "Collar (3d): the real shirt has two overlapping finely striped red/navy flaps at the bottom of the V neck; the 3d shows only a plain red V rim. The photo picture has them."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth195-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "137421b2dcc77b15",
+    "photo": "148120b1240338e8",
+    "shirt": "San Lorenzo de Almagro 1994 home",
+    "found": [
+      "Placket bottom: the real bar stitch under the V is dark navy thread, barely visible on the navy stripe (close view in .2.jpg); ours is a bright white dashed line under the placket, in both photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fifth196-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5099c3fd58b7a06a",
+    "photo": "148120b1240338e8",
+    "shirt": "San Lorenzo de Almagro 1994 home",
+    "found": [
+      "Collar placket (photo and 3d): the real one (photos 1 and 2) has a closed overlapped tab under the collar: a left piece with VERTICAL thin navy stripes and a straight vertical left edge, and a right flap going diagonally down-left over it, meeting in an off-square point. The generated ones show a symmetric open V, two narrow arms of equal slant with stripes running diagonally along them, showing more of the lining.",
+      "Crest monogram (photo and 3d): the real circle reads ASLdeA with a clearly legible small 'de' between the L and the final A (photo 2); in the generated ones the 'de' is only a faint unreadable speck, so it reads ASLA."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "sixth197-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "73f7b1e524ba1849",
+    "photo": "148120b1240338e8",
+    "shirt": "San Lorenzo de Almagro 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "eighth199-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "73f7b1e524ba1849",
+    "photo": "148120b1240338e8",
+    "shirt": "San Lorenzo de Almagro 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
