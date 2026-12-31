@@ -43,9 +43,9 @@
   "cuffs": "#d12126",
   "pieces": [
     {
-      "piece": "makers/kappa-1986",
+      "piece": "makers/kappa-1986-ajax",
       "x": 378,
-      "y": 220,
+      "y": 208,
       "width": 94,
       "color": "#f7f5f0"
     },
