@@ -92,20 +92,20 @@
         "layers": [
           {
             "type": "line",
-            "color": "#a9acae",
-            "width": 1.4,
+            "color": "#c3c7c9",
+            "width": 0.9,
             "path": "M486.3 223.9L486.3 248.6M486.3 282.7L486.3 292.5"
           },
           {
             "type": "line",
-            "color": "#8e0d17",
-            "width": 1.4,
+            "color": "#a3111d",
+            "width": 0.9,
             "path": "M486.3 248.6L486.3 282.7"
           },
           {
             "type": "line",
-            "color": "#d2d4d5",
-            "width": 1.1,
+            "color": "#dfe1e2",
+            "width": 0.9,
             "path": "M486.3 292.5L511.4 292.5"
           }
         ]
@@ -120,9 +120,9 @@
           },
           {
             "type": "line",
-            "color": "#b4b8ba",
-            "width": 1.1,
-            "path": "M486 212L486 249M510.5 212L511 247"
+            "color": "#c3c7c9",
+            "width": 0.9,
+            "path": "M486 212L486 249"
           },
           {
             "type": "shape",
@@ -136,20 +136,20 @@
           },
           {
             "type": "line",
-            "color": "#aeb3b6",
-            "width": 0.9,
+            "color": "#c9cdcf",
+            "width": 0.8,
             "path": "M430 160C434 171 440 184 447 191C453 197 462 201 470 203L500 209"
           },
           {
             "type": "line",
-            "color": "#aeb3b6",
-            "width": 0.9,
+            "color": "#c9cdcf",
+            "width": 0.8,
             "path": "M579.5 158C573 176 563 187 553 194C546 200 538 203 530 204L498 210"
           },
           {
             "type": "line",
-            "color": "#8f9497",
-            "width": 1.4,
+            "color": "#cfd2d4",
+            "width": 1,
             "path": "M499 209.5L456 224M498 210L568 225"
           }
         ]
@@ -197,20 +197,20 @@
         "layers": [
           {
             "type": "line",
-            "color": "#a9acae",
-            "width": 1.4,
+            "color": "#c3c7c9",
+            "width": 0.9,
             "path": "M489.9 159.9L490.8 183.3M492.0 215.7L492.4 225.0"
           },
           {
             "type": "line",
-            "color": "#8e0d17",
-            "width": 1.4,
+            "color": "#a3111d",
+            "width": 0.9,
             "path": "M490.8 183.3L492.0 215.7"
           },
           {
             "type": "line",
-            "color": "#d2d4d5",
-            "width": 1.1,
+            "color": "#dfe1e2",
+            "width": 0.9,
             "path": "M492.4 225.0L516.1 224.5"
           }
         ]
@@ -225,9 +225,9 @@
           },
           {
             "type": "line",
-            "color": "#b4b8ba",
-            "width": 1.1,
-            "path": "M486 156L486 193M510.5 156L511 191"
+            "color": "#c3c7c9",
+            "width": 0.9,
+            "path": "M486 156L486 193"
           },
           {
             "type": "shape",
@@ -241,20 +241,20 @@
           },
           {
             "type": "line",
-            "color": "#aeb3b6",
-            "width": 0.9,
+            "color": "#c9cdcf",
+            "width": 0.8,
             "path": "M436 117C440 126 445 133 451 138C456 142 463 146 470 147.500L500 153"
           },
           {
             "type": "line",
-            "color": "#aeb3b6",
-            "width": 0.9,
+            "color": "#c9cdcf",
+            "width": 0.8,
             "path": "M562 108C556 120 547 130 539 137C534 142 527 146 520 148L498 154"
           },
           {
             "type": "line",
-            "color": "#8f9497",
-            "width": 1.4,
+            "color": "#cfd2d4",
+            "width": 1,
             "path": "M499 153.5L450 161M498 154L547 163"
           }
         ]
@@ -290,6 +290,7 @@
     "The second photo is of the back. It shows the pattern going on over the top of the sleeves in pointed red checks, which do not reach the front: laid flat, only a speck of red is seen at one shoulder.",
     "In the photos the sleeves are folded over the edge of the yoke. The outer checks that they hide follow the same rows as the ones that are seen.",
     "No button can be seen on the front in the photo, so none is drawn.",
-    "The real collar is smaller, with shorter leaves that meet over the placket. The template of folded collars has one size and its leaves end apart, so the rest of each leaf, down to where they meet, and the white top of the placket under them are drawn over it. The collar covers a little more of the first rows of checks."
+    "The real collar is smaller, with shorter leaves that meet over the placket. The template of folded collars has one size and its leaves end apart, so the rest of each leaf, down to where they meet, and the white top of the placket under them are drawn over it. The collar covers a little more of the first rows of checks.",
+    "The front edge of the placket is a real sewn line in the photo, from the collar down to its short seam: it is drawn thin on purpose."
   ]
 }
