@@ -123,15 +123,16 @@ function sample(from: Pixels, x: number, y: number, into: Float32Array): void {
 }
 
 /** The light of the template, without the seams inside the given areas. */
-function smooth(
+export function smooth(
   shade: Uint8Array,
-  { width, height }: Template,
+  { width, height }: Pick<Template, "width" | "height">,
   areas: Array<[number, number, number, number]>,
 ): Uint8Array {
   if (areas.length === 0) {
     return shade;
   }
-  const out = shade.slice();
+  // Not `slice`: on a Buffer it shares the memory, and the next shirts would be made with this light.
+  const out = Uint8Array.from(shade);
   const scale = width / 1000;
   for (const area of areas) {
     const [left = 0, top = 0, wide = 1, tall = 1] = area.map((one) => Math.round(one * scale));

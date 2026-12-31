@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test";
 import { drawArtwork, drawOnNeck } from "../../studio/artwork.ts";
 import { changedShare } from "../../studio/baseline.ts";
-import { compose, join } from "../../studio/compose.ts";
+import { compose, join, smooth } from "../../studio/compose.ts";
 import type { Pixels } from "../../studio/compose.ts";
 import {
   pieceFile,
@@ -254,4 +254,12 @@ test("the two halves of a 3D chest can be joined where the template repeats a sl
   expect(Math.min(...steps)).toBeGreaterThan(5);
   expect(joined[0]).toBe(u[0] ?? -1);
   expect(joined[width - 1]).toBe(u[width - 1] ?? -1);
+});
+
+test("smoothing the light of a shirt leaves the template as it was", () => {
+  const shade = Buffer.from(Array.from({ length: 1000 * 20 }, (_, index) => (index * 7) % 256));
+  const before = Buffer.from(shade);
+  const smoothed = smooth(shade, { width: 1000, height: 20 }, [[100, 2, 50, 10]]);
+  expect(smoothed).not.toEqual(Uint8Array.from(before));
+  expect(shade.equals(before)).toBe(true);
 });
