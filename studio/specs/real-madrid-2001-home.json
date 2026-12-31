@@ -1,0 +1,379 @@
+{
+  "id": "real-madrid-2001-home",
+  "team": "Real Madrid",
+  "season": "2001-02",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-2000-mesh",
+      "opacity": 0.1
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M298 206Q303 420 311 800H490V-10H150V340H215Q256 286 270 250Q282 226 298 206Z"
+        },
+        {
+          "type": "line",
+          "color": "#d9dadf",
+          "width": 1.3,
+          "path": "M424 118C360 126 300 180 270 250Q254 296 211 338"
+        },
+        {
+          "type": "line",
+          "color": "#d9dadf",
+          "width": 1.3,
+          "path": "M298 206Q303 420 311 800"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M298 206Q303 420 311 800H490V-10H150V340H215Q256 286 270 250Q282 226 298 206Z"
+        },
+        {
+          "type": "line",
+          "color": "#d9dadf",
+          "width": 1.3,
+          "path": "M424 118C360 126 300 180 270 250Q254 296 211 338"
+        },
+        {
+          "type": "line",
+          "color": "#d9dadf",
+          "width": 1.3,
+          "path": "M298 206Q303 420 311 800"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#30467c",
+      "at": [7, 31, 55],
+      "width": 12.4
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#30467c",
+      "at": [7, 31, 55],
+      "width": 12.4
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbfbfb",
+      "at": [12],
+      "width": 27
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfd0d7",
+      "at": [25.5],
+      "width": 1.2
+    }
+  ],
+  "collar": {
+    "color": "#fbfbfb",
+    "buttoned": true,
+    "placket": "#ececee",
+    "stand": {
+      "color": "#f4f4f3"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#e6e7e9",
+            "width": 6,
+            "path": "M563 196L541 233"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-2001-real-madrid-neck-label",
+            "x": 505,
+            "y": 184,
+            "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M440 213H460L486 256Q502 290 507 330Q512 290 530 258L562 219L590 213V380H440Z"
+          }
+        ],
+        "pieces": []
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e4e4e6",
+            "path": "M484 253Q505 249 532 254Q512 290 507 330Q502 290 484 253Z"
+          },
+          {
+            "type": "line",
+            "color": "#c5c7ce",
+            "width": 1,
+            "path": "M484 253Q505 249 532 254"
+          },
+          {
+            "type": "line",
+            "color": "#b9bbc4",
+            "width": 1.4,
+            "path": "M458 212L486 256Q502 290 507 330V355M507 330Q512 290 530 258L564 217"
+          },
+          {
+            "type": "line",
+            "color": "#d5d6dc",
+            "width": 1,
+            "path": "M480 262Q490 290 491 346L507 362L523 346Q524 290 536 262"
+          }
+        ],
+        "pieces": []
+      },
+      {
+        "on": ["stand"],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-2001-mesh-white",
+            "x": 501,
+            "y": 128,
+            "width": 180
+          }
+        ]
+      },
+      {
+        "on": ["stand", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f7f6f2",
+            "width": 12,
+            "path": "M424 152Q450 150.500 505 152Q550 151.500 580 148"
+          },
+          {
+            "type": "line",
+            "color": "#d9d3c4",
+            "width": 0.8,
+            "path": "M424 158Q450 156.500 505 158Q550 157.500 580 154"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 446,
+            "y": 151,
+            "width": 12,
+            "color": "#30467c"
+          },
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 476,
+            "y": 151,
+            "width": 12,
+            "color": "#30467c"
+          },
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 534,
+            "y": 151,
+            "width": 12,
+            "color": "#30467c"
+          },
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 563,
+            "y": 151,
+            "width": 12,
+            "color": "#30467c"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": []
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-2001-real-madrid-neck-label",
+            "x": 500,
+            "y": 137,
+            "width": 27
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M434.1 155.1H452.1L475.5 195.1Q489.9 226.8 494.4 263.9Q498.9 226.8 515.1 197.0L543.9 160.7L569.1 155.1V310.5H434.1Z"
+          }
+        ],
+        "pieces": []
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e4e4e6",
+            "path": "M473.7 192.3Q492.6 188.6 516.9 193.3Q498.9 226.8 494.4 263.9Q489.9 226.8 473.7 192.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#c5c7ce",
+            "width": 1,
+            "path": "M473.7 192.3Q492.6 188.6 516.9 193.3"
+          },
+          {
+            "type": "line",
+            "color": "#b9bbc4",
+            "width": 1.4,
+            "path": "M450.3 154.2L475.5 195.1Q489.9 226.8 494.4 263.9V287.2M494.4 263.9Q498.9 226.8 515.1 197.0L545.7 158.9"
+          },
+          {
+            "type": "line",
+            "color": "#d5d6dc",
+            "width": 1,
+            "path": "M470.1 200.7Q479.1 226.8 480.0 278.8L494.4 293.7L508.8 278.8Q509.7 226.8 520.5 200.7"
+          }
+        ],
+        "pieces": []
+      },
+      {
+        "on": ["stand"],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-2001-mesh-white",
+            "x": 500,
+            "y": 85,
+            "width": 170
+          }
+        ]
+      },
+      {
+        "on": ["stand", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f7f6f2",
+            "width": 11,
+            "path": "M425 100Q455 112 502 112.500Q545 111 568 97"
+          },
+          {
+            "type": "line",
+            "color": "#d9d3c4",
+            "width": 0.8,
+            "path": "M425 105.500Q455 117.500 502 118Q545 116.500 568 102.500"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 449,
+            "y": 107.5,
+            "width": 10.5,
+            "color": "#30467c"
+          },
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 475,
+            "y": 111,
+            "width": 10.5,
+            "color": "#30467c"
+          },
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 526,
+            "y": 111,
+            "width": 10.5,
+            "color": "#30467c"
+          },
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 551,
+            "y": 106.5,
+            "width": 10.5,
+            "color": "#30467c"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#f0f0f1",
+  "pieces": [
+    {
+      "piece": "makers/adidas-bars",
+      "x": 381,
+      "y": 262,
+      "width": 61,
+      "color": "#30467c"
+    },
+    {
+      "piece": "crests/real-madrid-2000",
+      "x": 592,
+      "y": 262,
+      "width": 58
+    },
+    {
+      "piece": "sponsors/realmadrid-com-2001",
+      "x": 488,
+      "y": 376,
+      "width": 240,
+      "color": "#22283f"
+    },
+    {
+      "piece": "makers/adidas-2000-real-madrid-label",
+      "x": 300,
+      "y": 674,
+      "width": 102
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/r/real-madrid/old-real-madrid-football-shirt-s7288.html"],
+  "differences": [],
+  "notes": [
+    "The league and cup badges that some photos show on the sleeve are left out.",
+    "The blue of the stripes goes from denim to navy from one photo to another. A tone between the two is used.",
+    "Another page has the version without a sponsor and with another collar, worn in the Champions League. This is the one of the league, with Realmadrid.com."
+  ]
+}
