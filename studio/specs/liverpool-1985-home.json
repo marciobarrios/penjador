@@ -1,0 +1,271 @@
+{
+  "id": "liverpool-1985-home",
+  "team": "Liverpool",
+  "season": "1985-86",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#cb1220"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1985-liverpool-photo",
+          "color": "#ff5a3c",
+          "opacity": 0.27
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1985-liverpool",
+          "color": "#ff5a3c",
+          "opacity": 0.27
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#cb1220",
+      "at": [4],
+      "width": 14
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#e3a32c",
+      "at": [17.5, 48],
+      "width": 21.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f8f6f4",
+      "at": [17.5, 48],
+      "width": 18
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#cb1220"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 940
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1985-liverpool",
+          "color": "#ff5a3c",
+          "opacity": 0.2,
+          "moved": {
+            "from": [410, 300],
+            "to": [121, 200],
+            "rotate": 79.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1985-liverpool",
+          "color": "#ff5a3c",
+          "opacity": 0.2,
+          "moved": {
+            "from": [410, 300],
+            "to": [854, 200],
+            "rotate": -79.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#b50f1c",
+      "at": [17],
+      "width": 38
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f8f6f4",
+      "at": [3],
+      "width": 9
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#e3a32c",
+      "at": [18],
+      "width": 2
+    }
+  ],
+  "collar": {
+    "color": "#b50f1c",
+    "trims": [
+      {
+        "from": 0.58,
+        "to": 0.63,
+        "color": "#e3a32c"
+      },
+      {
+        "from": 0.83,
+        "to": 1,
+        "color": "#f8f6f4"
+      }
+    ],
+    "stand": {
+      "color": "#b50f1c",
+      "trims": [
+        {
+          "from": 0.85,
+          "to": 1,
+          "color": "#f8f6f4"
+        }
+      ]
+    }
+  },
+  "inside": "#c21420",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word",
+      "x": 375,
+      "y": 258,
+      "width": 74,
+      "color": "#f8f6f4"
+    },
+    {
+      "piece": "crests/liverpool-1985",
+      "x": 603,
+      "y": 250,
+      "width": 64
+    },
+    {
+      "piece": "sponsors/crown-paints-1985",
+      "x": 487,
+      "y": 406,
+      "width": 258,
+      "color": "#f8f6f4"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/l/liverpool/old-liverpool-football-shirt-s48066.html",
+    "https://www.oldfootballshirts.com/en/teams/l/liverpool/old-liverpool-football-shirt-s3607.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the short-sleeved shirts with the sponsor in two lines. Other shirts of the season (photos 5 and 6) have it in one line, and photo 6 has the embroidery of the cup and league winners around the maker's logo.",
+    "The shadow stripes, with Liver birds in the shiny ones and trefoils in the matt ones, are measured on the main photo."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b50f1c",
+            "path": "M409.5 90H428V108L419 118H411Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b50f1c",
+            "path": "M591.5 90H573V108L582 118H590Z"
+          },
+          {
+            "type": "line",
+            "color": "#e3a32c",
+            "width": 1.7,
+            "path": "M413.6 125C411.8 112 408.6 96 409.8 78"
+          },
+          {
+            "type": "line",
+            "color": "#e3a32c",
+            "width": 1.7,
+            "path": "M588 125C589.8 112 592.6 96 591.2 78"
+          },
+          {
+            "type": "line",
+            "color": "#f8f6f4",
+            "width": 4.6,
+            "path": "M426 83L416.5 82C416 96 418 110 422 120L428 131"
+          },
+          {
+            "type": "line",
+            "color": "#f8f6f4",
+            "width": 4.6,
+            "path": "M575 82L584 81C585 96 583 110 579 120L573 131"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1989-label",
+            "x": 497,
+            "y": 160,
+            "width": 42
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b50f1c",
+            "path": "M438 99H446V108H441Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b50f1c",
+            "path": "M561 99H553V108H558Z"
+          },
+          {
+            "type": "line",
+            "color": "#f8f6f4",
+            "width": 3.6,
+            "path": "M445 93L432.5 94.5L446 116"
+          },
+          {
+            "type": "line",
+            "color": "#f8f6f4",
+            "width": 3.6,
+            "path": "M554 92.5L564.5 94L552 115"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1989-label",
+            "x": 501,
+            "y": 126,
+            "width": 24
+          }
+        ]
+      }
+    ]
+  }
+}

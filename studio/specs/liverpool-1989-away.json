@@ -1,0 +1,337 @@
+{
+  "id": "liverpool-1989-away",
+  "team": "Liverpool",
+  "season": "1989-91",
+  "kind": "away",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#b9bdc2"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1989-liverpool-away-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1989-liverpool-away"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c0142b",
+      "at": [0],
+      "width": 94
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f1ece6",
+      "at": [-17, 22],
+      "width": 20
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#8b8f91",
+      "at": [-17, 22],
+      "width": 14.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f1ece6",
+      "at": [47.5],
+      "width": 2.6
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#b9bdc2"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 940
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1989-liverpool-away",
+          "moved": {
+            "from": [410, 300],
+            "to": [121, 200],
+            "rotate": 79.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1989-liverpool-away",
+          "moved": {
+            "from": [410, 300],
+            "to": [854, 200],
+            "rotate": -79.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c0142b",
+      "at": [0],
+      "width": 94
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f1ece6",
+      "at": [-17, 22],
+      "width": 20
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#8b8f91",
+      "at": [-17, 22],
+      "width": 14.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f1ece6",
+      "at": [47.5],
+      "width": 2.6
+    }
+  ],
+  "collar": {
+    "color": "#c0142b",
+    "stand": {
+      "color": "#c0142b",
+      "trims": [
+        {
+          "from": 0.84,
+          "to": 1,
+          "color": "#8b8f91"
+        }
+      ]
+    }
+  },
+  "inside": "#eceeee",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word",
+      "x": 366,
+      "y": 258,
+      "width": 69,
+      "color": "#c0142b"
+    },
+    {
+      "piece": "crests/liverpool-1987-red",
+      "x": 604,
+      "y": 253,
+      "width": 75
+    },
+    {
+      "piece": "sponsors/candy-1989",
+      "x": 490,
+      "y": 381,
+      "width": 425,
+      "color": "#c0142b"
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/l/liverpool/old-liverpool-football-shirt-s3605.html"],
+  "differences": [],
+  "notes": [
+    "The sponsor is as large as on the main photo, a small size; on larger sizes it takes less of the chest.",
+    "The print moves with the cut of the cloth from one shirt to another; it is laid as on the main photo.",
+    "In the 3D picture the neck is shallower and lower on one side: that is the shape of the template of the round neck."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c0142b",
+            "path": "M418 164H582V250H418Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e4e7e8",
+            "path": "M426 156C428 172 436 186 450 199C464 213 483 226 500 238C517 226 536 213 550 199C564 186 572 172 574 156C560 153 530 157 500 157C470 157 440 153 426 156Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d2d6d8",
+            "path": "M426 156C428 172 436 186 450 199C464 213 483 226 500 238C517 226 536 213 550 199C564 186 572 172 574 156C560 153 530 157 500 157C470 157 440 153 426 156Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f1ece6",
+            "width": 8.6,
+            "path": "M426 156C428 172 436 186 450 199C464 213 483 226 500 238C517 226 536 213 550 199C564 186 572 172 574 156"
+          },
+          {
+            "type": "line",
+            "color": "#8b8f91",
+            "width": 6,
+            "path": "M426 156C428 172 436 186 450 199C464 213 483 226 500 238C517 226 536 213 550 199C564 186 572 172 574 156"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f1ece6",
+            "width": 8.6,
+            "path": "M438 116.5L431 117.5C424.5 124 422.5 136 424 147L426 156"
+          },
+          {
+            "type": "line",
+            "color": "#f1ece6",
+            "width": 8.6,
+            "path": "M562 116.5L569 117.5C575.5 124 577.5 136 576 147L574 156"
+          },
+          {
+            "type": "line",
+            "color": "#8b8f91",
+            "width": 6,
+            "path": "M438 116.5L431 117.5C424.5 124 422.5 136 424 147L426 156"
+          },
+          {
+            "type": "line",
+            "color": "#8b8f91",
+            "width": 6,
+            "path": "M562 116.5L569 117.5C575.5 124 577.5 136 576 147L574 156"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1989-label",
+            "x": 496.5,
+            "y": 177,
+            "width": 42
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c0142b",
+            "path": "M430 121L552 113L590 100V170H430Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e4e7e8",
+            "path": "M449 118C458 129 478 147 500 158C522 147 544 128 552 113C530 118 515 120 500 120C480 120 465 120 449 118Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d2d6d8",
+            "path": "M449 118C458 129 478 147 500 158C522 147 544 128 552 113C530 118 515 120 500 120C480 120 465 120 449 118Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f1ece6",
+            "width": 5.676,
+            "path": "M449 118C458 129 478 147 500 158C522 147 544 128 552 113"
+          },
+          {
+            "type": "line",
+            "color": "#8b8f91",
+            "width": 3.96,
+            "path": "M449 118C458 129 478 147 500 158C522 147 544 128 552 113"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f1ece6",
+            "width": 5.676,
+            "path": "M452 99.6L433.5 100.6L449 118"
+          },
+          {
+            "type": "line",
+            "color": "#f1ece6",
+            "width": 5.676,
+            "path": "M547 93L571.5 85.5L552 113"
+          },
+          {
+            "type": "line",
+            "color": "#8b8f91",
+            "width": 3.96,
+            "path": "M452 99.6L433.5 100.6L449 118"
+          },
+          {
+            "type": "line",
+            "color": "#8b8f91",
+            "width": 3.96,
+            "path": "M547 93L571.5 85.5L552 113"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1989-label",
+            "x": 501,
+            "y": 130.5,
+            "width": 20
+          }
+        ]
+      }
+    ]
+  }
+}
