@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="98 44 538 492"><defs><clipPath id="b"><ellipse cx="366" cy="281" rx="111" ry="122"/></clipPath></defs>
+<g fill="#1c1216" stroke="#1c1216" stroke-width="66" stroke-linejoin="round"><path d="M131 340L597 66L600 213L134 497Z"/><ellipse cx="366" cy="281" rx="119" ry="197"/></g>
+<ellipse cx="366" cy="281" rx="119" ry="197" fill="#0f6e4e" stroke="#b9bdb6" stroke-width="7"/>
+<g clip-path="url(#b)"><path d="M240 150H500V410H240Z" fill="#f3efe9"/><path d="M330 150L372 160L380 200L340 214L305 192ZM262 236L300 226L318 262L286 292L250 280ZM420 180L456 200L470 246L430 250L404 216ZM420 330L462 318L470 372L432 392L404 366ZM330 372L372 362L392 398L352 420L318 402Z" fill="#cfcac8"/></g>
+<ellipse cx="366" cy="281" rx="111" ry="122" fill="none" stroke="#8d9c92" stroke-width="5"/>
+<path d="M131 340L597 66L600 213L134 497Z" fill="#0f6e4e" stroke="#b9bdb6" stroke-width="7"/>
+<path d="M133 436L598 163L600 213L134 497Z" fill="#f3efe9"/><path d="M133 432L598 159" stroke="#1c1216" stroke-width="7"/>
+<g font-family="C059" text-anchor="middle"><text transform="translate(369 287) rotate(-30.4)" font-size="98" textLength="385" lengthAdjust="spacingAndGlyphs" stroke="#d19a35" stroke-width="2" fill="#d19a35">Hibernian</text>
+<text x="362" y="146" font-size="46" font-weight="bold" fill="#d19a35">1875</text>
+<text transform="translate(366 446)" font-size="33" font-weight="bold" fill="#d19a35" textLength="136" lengthAdjust="spacingAndGlyphs">Edinburgh</text></g>
+<text transform="translate(383 330) rotate(-30.4)" font-family="Liberation Sans" font-weight="bold" font-size="35" text-anchor="middle" textLength="390" fill="#1c1216">FOOTBALL CLUB</text>
+</svg>

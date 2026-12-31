@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-338 -338 676 676"><defs><pattern id="h" width="20" height="17" patternUnits="userSpaceOnUse"><path d="M0 0H20V17H0Z" fill="#4b93cc"/><path d="M0 14H20" stroke="#a9cbe6" stroke-width="4"/></pattern><clipPath id="d"><circle r="296"/></clipPath>
+<path id="t" d="M-146.2 -194.1A243 243 0 0 1 168.8 174.8"/><path id="f" d="M-271.4 93.4A287 287 0 0 0 -10.0 286.8"/></defs>
+<circle r="337" fill="#f6f4ef"/><circle r="299" fill="url(#h)" stroke="#2f6fb0" stroke-width="7"/>
+<g transform="translate(-367 -344)">
+<path d="M330 268C308 240 290 170 322 134C420 88 530 170 570 290C590 370 566 430 540 462C566 390 548 310 500 250C440 190 372 205 330 268Z" fill="#f6f4ef"/>
+<path d="M342 290C390 252 470 270 512 340C548 402 520 480 450 508C400 520 350 505 330 470C300 420 306 330 342 290Z" fill="#f6f4ef"/>
+<path d="M290 288C230 250 160 255 156 330C150 460 260 590 400 560C450 548 480 520 505 490C430 535 330 530 290 460C250 400 250 340 290 288Z" fill="#f6f4ef"/>
+<path d="M330 292C240 320 215 410 285 485C330 530 400 530 445 518C380 520 325 495 303 440C284 390 296 330 330 292Z" fill="#d01f2b"/>
+</g><g clip-path="url(#d)"><g transform="translate(-367 -344)">
+<path d="M165 118L240 205C262 238 280 262 294 286C262 276 236 258 204 254C172 254 158 280 155 322L70 238Z" fill="#d01f2b"/>
+<path d="M362 560C420 560 460 530 484 498L570 590L400 660Z" fill="#d01f2b"/></g></g>
+<g transform="translate(-367 -344)"><path d="M350 296C342 350 332 410 330 468L396 482V414H372C370 380 360 330 350 296Z" fill="#221d57"/>
+<g fill="none" stroke="#221d57" stroke-width="19" stroke-linecap="butt"><path d="M384 412V294H420C466 294 466 352 420 352H400L448 404C480 452 536 430 512 392C500 376 462 378 474 350C482 334 506 338 516 350"/><path d="M462 418C420 396 398 440 412 466C424 488 446 486 460 480"/></g></g>
+<g font-family="Nimbus Sans Narrow" font-weight="bold" fill="#f6f4ef" font-size="57"><text ><textPath href="#t" textLength="722">RACING CLUB STRASBOURG</textPath></text><text><textPath href="#f" textLength="335">FOOTBALL</textPath></text></g></svg>

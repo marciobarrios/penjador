@@ -1,0 +1,314 @@
+{
+  "id": "hibernian-1998-home",
+  "team": "Hibernian",
+  "season": "1998-00",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Le Coq Sportif",
+    "sponsor": "Carlsberg",
+    "colors": ["green", "white"],
+    "pattern": "sleeves"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#137a3e"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f7f5f0",
+          "path": "M424 118C360 128 306 190 276 243C254 284 232 312 205 332L-450 332V-60H424Z"
+        },
+        {
+          "type": "line",
+          "color": "#0b5a2c",
+          "width": 1.4,
+          "path": "M424 118C360 128 306 190 276 243C254 284 232 312 205 332"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f7f5f0",
+          "path": "M424 118C360 128 306 190 276 243C254 284 232 312 205 332L-450 332V-60H424Z"
+        },
+        {
+          "type": "line",
+          "color": "#0b5a2c",
+          "width": 1.4,
+          "path": "M424 118C360 128 306 190 276 243C254 284 232 312 205 332"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#e4e0d8",
+      "at": [22],
+      "width": 36
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#241a1b",
+      "at": [5, 39],
+      "width": 2.2
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#3a4a3c",
+      "at": [8.6, 35.4],
+      "width": 1.1
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "makers/le-coq-sportif-1998-hibernian-tape",
+      "color": "#175c3a",
+      "at": 22,
+      "width": 57,
+      "every": 57,
+      "starts": [28, 30.7]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7f5f0"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfcbc2",
+      "at": [17],
+      "width": 1
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#e4e0d8",
+      "at": [22],
+      "width": 36
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#241a1b",
+      "at": [5, 39],
+      "width": 2.2
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#3a4a3c",
+      "at": [8.6, 35.4],
+      "width": 1.1
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "makers/le-coq-sportif-1998-hibernian-tape",
+      "color": "#175c3a",
+      "at": 22,
+      "width": 57,
+      "every": 57,
+      "starts": [28, 30.7]
+    }
+  ],
+  "collar": {
+    "color": "#0e7449",
+    "trims": [
+      {
+        "from": 0.76,
+        "to": 0.93,
+        "color": "#f7f5f0"
+      }
+    ],
+    "placket": "#0e7449",
+    "stand": {
+      "color": "#0e7449"
+    },
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/le-coq-sportif-1998-hibernian-label",
+            "x": 505,
+            "y": 167,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0e7449",
+            "path": "M420 226H600V330H420Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0e7449",
+            "path": "M410 205L455 205L463 219L507 291L551 224L566 200H620L542 308H473Z"
+          },
+          {
+            "type": "line",
+            "color": "#07502f",
+            "width": 1.5,
+            "path": "M463 219L507 291L551 224"
+          },
+          {
+            "type": "line",
+            "color": "#07502f",
+            "width": 1.2,
+            "path": "M507 291L514 308M473 308H542"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#07502f",
+            "width": 1.6,
+            "path": "M470 228Q507 222 546 228"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8a8a35",
+            "width": 5,
+            "path": "M424 152Q450 150.5 505 152Q550 151.5 580 148"
+          },
+          {
+            "type": "line",
+            "color": "#1d4a26",
+            "width": 1.4,
+            "path": "M424 152Q450 150.5 505 152Q550 151.5 580 148"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/le-coq-sportif-1998-hibernian-label",
+            "x": 498,
+            "y": 125,
+            "width": 37
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0e7449",
+            "path": "M416 167H578V264H416Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0e7449",
+            "path": "M407.1 147.7L447.6 147.7L454.8 160.7L494.4 227.7L534.0 165.4L547.5 143.1H596.1L525 240H464.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#07502f",
+            "width": 1.5,
+            "path": "M454.8 160.7L494.4 227.7L534 165.4"
+          },
+          {
+            "type": "line",
+            "color": "#07502f",
+            "width": 1.2,
+            "path": "M494.4 227.7L501 240M464.5 240H525"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#07502f",
+            "width": 1.6,
+            "path": "M461 169Q494 163 530 169"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8a8a35",
+            "width": 5,
+            "path": "M425 100Q455 112 502 112.5Q545 111 568 97"
+          },
+          {
+            "type": "line",
+            "color": "#1d4a26",
+            "width": 1.4,
+            "path": "M425 100Q455 112 502 112.5Q545 111 568 97"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#0f6632",
+  "pieces": [
+    {
+      "piece": "makers/le-coq-sportif-1998-hibernian-triangle",
+      "x": 387.8,
+      "y": 239.5,
+      "width": 65
+    },
+    {
+      "piece": "crests/hibernian-1998",
+      "x": 597.2,
+      "y": 236.2,
+      "width": 96
+    },
+    {
+      "piece": "sponsors/carlsberg-1995",
+      "x": 491.0,
+      "y": 361.0,
+      "width": 262,
+      "color": "#f7f5f0"
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/h/hibernian/old-hibernian-football-shirt-s9171.html"],
+  "differences": [],
+  "notes": [
+    "The photo cuts the shirt a little above the hem, so what may be at the hem is not drawn.",
+    "The small print of the neck label cannot be read in the photo.",
+    "The tape of the sleeves is folded over the top of the shoulder in the photo; its width comes from the photo of the back."
+  ]
+}
