@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g19-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dad982df3d3f3701",
+    "photo": "e8915b485f5cc9c2",
+    "shirt": "Chelsea 1995-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second68-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dad982df3d3f3701",
+    "photo": "e8915b485f5cc9c2",
+    "shirt": "Chelsea 1995-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
