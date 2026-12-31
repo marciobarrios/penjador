@@ -63,6 +63,22 @@
       "path": "M160 90L152 45H192L198 83C203 150 213 230 236 306L255 369V430H190L172 292C169 220 166 150 160 90ZM815 90L823 45H783L777 83C772 150 762 230 739 306L720 369V430H785L803 292C806 220 809 150 815 90Z"
     },
     {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M198 83C201 110 202 140 202 170C202 205 199 235 196 263C193 285 190 310 187 335L180 430H300V83ZM777 83C774 110 773 140 773 170C773 205 776 235 780 266C783 285 787 310 790 335L797 430H675V83Z"
+        },
+        {
+          "type": "shape",
+          "color": "#171717",
+          "path": "M160 90L152 45H192L198 83C201 110 202 140 202 170C202 205 199 235 196 263C193 285 190 310 187 335L180 430H160L166 292C166 220 166 150 160 90ZM815 90L823 45H783L777 83C774 110 773 140 773 170C773 205 776 235 780 266C783 285 787 310 790 335L797 430H815L809 292C809 220 809 150 815 90Z"
+        }
+      ]
+    },
+    {
       "type": "cuff-lines",
       "color": "#c8202f",
       "at": [20],
@@ -109,7 +125,7 @@
   "pieces": [
     {
       "piece": "crests/southampton-1985",
-      "x": 493.9,
+      "x": 493,
       "y": 273,
       "width": 112
     },
@@ -145,7 +161,8 @@
     "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
     "On the real shirt the white of the shoulders is one piece with the sleeves. The templates have a seam at the armhole, so the white is drawn on both sides of it.",
     "On the real shirt the Patrick logos are on the outside of the sleeves and only half of each is seen from the front; here they are a little further forward so that they can be seen.",
-    "The 3D template repeats a strip one pixel wide down the middle of the chest. The gap between the N and the A of CENTENARY is placed on it, so it looks slightly wider there than on the real patch."
+    "The 3D template repeats a strip one pixel wide down the middle of the chest, which spoilt the lettering of the crest. In that picture the crest is drawn again on top, in the same place, by `neck`: move both together.",
+    "In the 3D picture the stripes of the cuffs bend at the upper edge of the sleeve. It is the shape of the template there; on the real shirt they go straight to the edge."
   ],
   "neck": {
     "photo": [
@@ -166,12 +183,12 @@
           {
             "type": "shape",
             "color": "#fbfbfb",
-            "path": "M301 194C286 211 274 244 268.500 300C266 325 258 356 246 388L250 356L257 328L264 290L264 270L263 243L260 205L292 184Z"
+            "path": "M301 194C286 211 274 244 268.500 300C266 325 258 356 246 388L250 356L257 328L258 290L256 270L255 243L255 205L292 184Z"
           },
           {
             "type": "shape",
             "color": "#fbfbfb",
-            "path": "M702 210C719 233 731 270 736 310C739 325 746 356 757 388L746 356L740 330L736 290L735.500 268L738 212L708 194Z"
+            "path": "M702 210C719 233 731 270 736 310C739 325 746 356 757 388L746 356L740 330L742 290L744 268L745 212L708 194Z"
           }
         ]
       },
@@ -277,6 +294,18 @@
             "color": "#a51a28",
             "width": 1.1,
             "path": "M428.9 47.1L429.2 50.9L429.6 56.1L430.1 62.0L430.6 67.9L431.1 73.1L431.6 76.7L432.0 78.9L432.3 80.5L432.7 81.6L433.1 83.1L433.9 85.3L435.0 88.2L436.1 91.4L437.2 94.4L438.4 97.5L439.7 100.6L441.1 103.8L442.6 106.9L444.2 110.2L445.9 113.6L447.8 117.1L449.7 120.6L451.8 124.3L454.1 128.1L456.5 132.1L458.9 136.1L461.4 140.0L463.8 143.7L466.2 147.3L468.8 150.8L471.7 154.4L474.6 158.0L477.6 161.5L480.9 165.1L484.4 168.9L488.4 172.9L493.4 177.6L499.7 183.3L500.0 183.6L500.0 183.6L500.3 183.3L506.6 177.6L511.6 172.9L515.6 168.9L519.1 165.1L522.4 161.5L525.4 158.0L528.3 154.4L531.2 150.8L533.8 147.3L536.2 143.7L538.6 140.0L541.1 136.1L543.5 132.1L545.9 128.1L548.2 124.3L550.3 120.6L552.2 117.1L554.1 113.6L555.8 110.2L557.4 106.9L558.9 103.8L560.3 100.6L561.6 97.5L562.8 94.4L563.9 91.4L565.0 88.2L566.1 85.3L566.9 83.1L567.3 81.6L567.7 80.5L568.0 78.9L568.4 76.7L568.9 73.1L569.4 67.9L569.9 62.0L570.4 56.1L570.8 50.9L571.1 47.1"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "pieces": [
+          {
+            "piece": "crests/southampton-1985",
+            "x": 506.5,
+            "y": 298.6,
+            "width": 105.6,
+            "rotate": -0.6
           }
         ]
       }
