@@ -1,0 +1,287 @@
+{
+  "id": "sporting-de-gijon-1991-home",
+  "team": "Sporting de Gijón",
+  "season": "1991-92",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Lotto",
+    "sponsor": "Cajastur",
+    "colors": ["red", "white"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f6f4f3"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#e0161f",
+      "bars": [
+        [198.8, 64.7],
+        [328.2, 64.7],
+        [457.6, 64.7],
+        [587, 64.7],
+        [716.4, 64.7]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1991-sporting-gijon"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1991-sporting-gijon-yoke"
+    },
+    {
+      "type": "line",
+      "color": "#cfa9aa",
+      "width": 0.9,
+      "path": "M200 760H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/lotto-1991-sporting-gijon-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/lotto-1991-sporting-gijon-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfa0a2",
+      "at": [23],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#e0161f",
+    "stand": {
+      "color": "#f6f4f3"
+    },
+    "placket": "#e0161f",
+    "trims": [
+      {
+        "from": 0,
+        "to": 0.4,
+        "color": "#f6f4f3"
+      }
+    ]
+  },
+  "inside": "#e9e4e3",
+  "pieces": [
+    {
+      "piece": "makers/lotto-1992",
+      "x": 399,
+      "y": 255,
+      "width": 72,
+      "color": "#e0161f",
+      "outline": {
+        "color": "#f3e6e2",
+        "width": 2
+      }
+    },
+    {
+      "piece": "sponsors/cajastur-1991",
+      "x": 490,
+      "y": 385,
+      "width": 324
+    },
+    {
+      "piece": "crests/sporting-de-gijon-1991",
+      "x": 590,
+      "y": 243,
+      "width": 76
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/s/sporting-gijon/old-sporting-gijon-football-shirt-s67153.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The season is the one the page of the shirt gives (1991 - 1992).",
+    "The red marks of Lotto and the black patch (Asturias, Paraíso Natural) lie over the fold of the shoulder: only the part in front of it is drawn. The words of the patch that go to the back are not legible in the photo.",
+    "The collar leaves belong to the template and are a little larger than the real ones. The woven marks are fainter on the real cloth in some lights.",
+    "Other shirts of the page of the club with this design have a white facing in the neck and a line under the name of the maker; the main photo has neither, and it is the one followed."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f4f3",
+            "path": "M400 80H600V180H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e0161f",
+            "path": "M400 131Q500 134 600 129V200H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dd9298",
+            "path": "M473 140H530L526 285H469Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e0161f",
+            "path": "M415 130H590V151Q560 157.500 500 159Q450 158.500 415 151Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfaf8",
+            "path": "M484 151H511V166.500H484Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfc8c4",
+            "width": 0.8,
+            "path": "M484 166.500H511"
+          },
+          {
+            "type": "line",
+            "color": "#e0161f",
+            "width": 4,
+            "path": "M462 220L503 268"
+          },
+          {
+            "type": "shape",
+            "color": "#e0161f",
+            "path": "M490 254L507 271H490Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e0161f",
+            "path": "M526 250L507 271H526Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f4f3",
+            "path": "M416 90H432V152H409L411 134L415 118Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f4f3",
+            "path": "M570 90H583L588 112L595 135L596 152H570Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e0161f",
+            "path": "M505 267L562 188H572L570 230L547 256L528 280L488 312Z"
+          },
+          {
+            "type": "line",
+            "color": "#a50f17",
+            "width": 1,
+            "path": "M513 269L486 309"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f4f3",
+            "path": "M400 30H600V130H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e0161f",
+            "path": "M400 70L425 76Q450 84.500 495 84.500Q540 83.500 566 74L600 68V140H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dd9298",
+            "path": "M470 107H527L525 230H473Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfaf8",
+            "path": "M485 100H511V116H485Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfc8c4",
+            "width": 0.8,
+            "path": "M485 116H511"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f4f3",
+            "path": "M416 50H432V100L410 100L405 78Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f4f3",
+            "path": "M560 40H575L584 62L582 97H560Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cf141c",
+            "width": 5,
+            "path": "M448 164L490 223"
+          },
+          {
+            "type": "line",
+            "color": "#a50f17",
+            "width": 1,
+            "path": "M501 217L491 232"
+          }
+        ]
+      }
+    ]
+  }
+}
