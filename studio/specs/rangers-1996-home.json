@@ -1,0 +1,371 @@
+{
+  "id": "rangers-1996-home",
+  "team": "Rangers",
+  "season": "1996-97",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#1f389e"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 303.5,
+        "width": 367.5
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1996-rangers"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#fafafa",
+      "bars": [
+        [150, 153.5],
+        [671.5, 250]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#1f3f9f",
+      "bars": [
+        [275.5, 15],
+        [684.5, 15]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#d2202e",
+      "bars": [
+        [251.5, 12.5],
+        [711.0, 12.5]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#1f3f9f",
+      "bars": [
+        [228.5, 12],
+        [734.5, 12]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#cdd3e2",
+      "bars": [
+        [291.1, 0.8],
+        [683.1, 0.8]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#2140a8",
+      "path": "M150 40H157L222 250L304 505V800H150Z"
+    },
+    {
+      "type": "line",
+      "color": "#182b80",
+      "width": 1.3,
+      "path": "M163 60L222 250L304 505V800"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#2140a8",
+          "path": "M150 40H157L222 250L304 505V800H150Z"
+        },
+        {
+          "type": "line",
+          "color": "#182b80",
+          "width": 1.3,
+          "path": "M163 60L222 250L304 505V800"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1f389e"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 940
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1996-rangers-sleeves",
+          "moved": {
+            "from": [487, 400],
+            "to": [110, 150],
+            "rotate": -79.7
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1996-rangers-sleeves",
+          "moved": {
+            "from": [487, 400],
+            "to": [865, 150],
+            "rotate": 79.7
+          }
+        }
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#2140a8",
+      "path": "M20 214L240 176V420H20Z"
+    },
+    {
+      "type": "line",
+      "color": "#182b80",
+      "width": 1.2,
+      "path": "M20 214L240 176"
+    },
+    {
+      "type": "shape",
+      "color": "#fafafa",
+      "path": "M157 40L222 250L304 505V40Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1f3f9f",
+      "path": "M228.500 40V270.200L240.500 307.500V40Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d2202e",
+      "path": "M251.500 40V341.700L264 380.600V40Z"
+    },
+    {
+      "type": "line",
+      "color": "#182b80",
+      "width": 1.3,
+      "path": "M157 40L222 250L304 505"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#2140a8",
+          "path": "M20 214L240 176V420H20Z"
+        },
+        {
+          "type": "line",
+          "color": "#182b80",
+          "width": 1.2,
+          "path": "M20 214L240 176"
+        },
+        {
+          "type": "shape",
+          "color": "#fafafa",
+          "path": "M157 40L222 250L304 505V40Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1f3f9f",
+          "path": "M228.500 40V270.200L240.500 307.500V40Z"
+        },
+        {
+          "type": "shape",
+          "color": "#d2202e",
+          "path": "M251.500 40V341.700L264 380.600V40Z"
+        },
+        {
+          "type": "line",
+          "color": "#182b80",
+          "width": 1.3,
+          "path": "M157 40L222 250L304 505"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#182b80",
+      "at": [15],
+      "width": 1.1
+    }
+  ],
+  "collar": {
+    "color": "#f7f7f5",
+    "placket": "#1f389e",
+    "buttoned": true,
+    "stand": {
+      "color": "#f4f4f2"
+    },
+    "trims": [
+      {
+        "from": 0.665,
+        "to": 0.72,
+        "color": "#2a4aa6"
+      },
+      {
+        "from": 0.765,
+        "to": 0.845,
+        "color": "#d2202e"
+      },
+      {
+        "from": 0.895,
+        "to": 1.02,
+        "color": "#1f3f9f"
+      }
+    ]
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-rangers-ribs-photo",
+            "x": 500,
+            "y": 150,
+            "width": 280
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-rangers-ribs-back-photo",
+            "x": 500,
+            "y": 150,
+            "width": 280
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-rangers-neck-photo",
+            "x": 500.0,
+            "y": 190.0,
+            "width": 200,
+            "height": 220
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-rangers-ribs-3d",
+            "x": 500,
+            "y": 150,
+            "width": 280
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-rangers-ribs-back-3d",
+            "x": 500,
+            "y": 150,
+            "width": 280
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-rangers-neck-3d",
+            "x": 500.0,
+            "y": 190.0,
+            "width": 200,
+            "height": 220
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#1a2f8b",
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 381,
+      "y": 226,
+      "width": 93,
+      "color": "#fafafa"
+    },
+    {
+      "piece": "makers/registered-mark",
+      "x": 426,
+      "y": 212,
+      "width": 6,
+      "color": "#fafafa"
+    },
+    {
+      "piece": "crests/rangers-monogram",
+      "x": 594,
+      "y": 226,
+      "width": 77
+    },
+    {
+      "piece": "sponsors/mcewans-lager",
+      "x": 489,
+      "y": 333,
+      "width": 262,
+      "height": 90,
+      "color": "#fafafa",
+      "outline": {
+        "color": "#fafafa",
+        "width": 0.7
+      }
+    },
+    {
+      "piece": "crests/rangers-1996-label",
+      "x": 317,
+      "y": 655,
+      "width": 78
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/rangers/old-rangers-football-shirt-s1829.html",
+    "https://www.oldfootballshirts.com/en/teams/r/rangers/old-rangers-football-shirt-s95233.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of two pages. The hem label is drawn from a close photo of it (photo 3).",
+    "The blue goes from violet to bright blue with the light of each photo; it is drawn between them.",
+    "The print woven in the cloth looks lighter or darker than its ground with the angle of the light. It is drawn as in the main photo.",
+    "The embroidery of the cup finals of 1996 on two of the shirts is left out."
+  ]
+}

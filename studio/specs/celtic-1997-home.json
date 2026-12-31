@@ -1,0 +1,146 @@
+{
+  "id": "celtic-1997-home",
+  "team": "Celtic",
+  "season": "1997-99",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fafaf9"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1997-celtic"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fafaf9"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 937.5
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1997-celtic-sleeves",
+          "moved": {
+            "from": [487, 400],
+            "to": [48, 213],
+            "rotate": -100.3
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 487.5,
+        "width": 937.5
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1997-celtic-sleeves",
+          "moved": {
+            "from": [487, 400],
+            "to": [927, 213],
+            "rotate": 100.3
+          }
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#f7f8f8",
+    "placket": "#fafaf9",
+    "buttoned": true,
+    "stand": {
+      "color": "#f4f5f5"
+    },
+    "trims": [
+      {
+        "from": 0.7,
+        "to": 0.795,
+        "color": "#1c8745"
+      },
+      {
+        "from": 0.875,
+        "to": 1.02,
+        "color": "#1c8745"
+      }
+    ]
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1997-celtic-neck-photo",
+            "x": 500.0,
+            "y": 210.0,
+            "width": 200,
+            "height": 260
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1997-celtic-neck-3d",
+            "x": 500.0,
+            "y": 190.0,
+            "width": 200,
+            "height": 220
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#dbe8d8",
+  "pieces": [
+    {
+      "piece": "makers/umbro-1997-celtic-word",
+      "x": 488,
+      "y": 229,
+      "width": 101
+    },
+    {
+      "piece": "crests/celtic-1997",
+      "x": 488,
+      "y": 279,
+      "width": 78
+    },
+    {
+      "piece": "sponsors/umbro-1997-celtic",
+      "x": 488,
+      "y": 385,
+      "width": 205
+    },
+    {
+      "piece": "crests/celtic-1997-label",
+      "x": 314,
+      "y": 694,
+      "width": 68
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/c/celtic/old-celtic-football-shirt-s1673.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of one page. The main photo gives the hoops down to the white hem, with the club label on the last hoop; bigger sizes (photo 3) have one more hoop at the hem and the label on the white. The big crest in the hoops, the words of the maker and the sponsor are drawn from a close photo of the front (photo 2).",
+    "The printed crest is seen only inside the hoops, as on the shirt.",
+    "The tape of the sleeves is a chain of diamonds, the same in both directions, so it has no side to face.",
+    "The size on the neck label changes with each shirt; it is drawn as in photo 2.",
+    "The embroidery of the Coca-Cola Cup final and of the 1997-98 champions, and the league patches of some of the shirts, are left out."
+  ]
+}
