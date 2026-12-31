@@ -360,6 +360,47 @@
         "layers": [
           {
             "type": "line",
+            "color": "#3b030c",
+            "width": 2.6,
+            "path": "M472.4 353.1L480 354"
+          },
+          {
+            "type": "line",
+            "color": "#3b030c",
+            "width": 2.6,
+            "path": "M530.7 353.1L523 355"
+          },
+          {
+            "type": "line",
+            "color": "#3b030c",
+            "width": 2.6,
+            "path": "M461 307.5L469 305"
+          },
+          {
+            "type": "line",
+            "color": "#3b030c",
+            "width": 2.6,
+            "path": "M541.6 308L534 305.5"
+          },
+          {
+            "type": "line",
+            "color": "#3b030c",
+            "width": 2.6,
+            "path": "M455.6 260.7L467 257.5"
+          },
+          {
+            "type": "line",
+            "color": "#3b030c",
+            "width": 2.6,
+            "path": "M544.4 259.3L536 262"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
             "color": "#4d0510",
             "width": 7,
             "path": "M503.0 325.4L503.3 328.3L504.0 331.3L504.9 334.1L505.0 334.3"
@@ -788,6 +829,47 @@
         "layers": [
           {
             "type": "line",
+            "color": "#3b030c",
+            "width": 2.6,
+            "path": "M469 285L476 286"
+          },
+          {
+            "type": "line",
+            "color": "#3b030c",
+            "width": 2.6,
+            "path": "M526.2 285L519 286.5"
+          },
+          {
+            "type": "line",
+            "color": "#3b030c",
+            "width": 2.6,
+            "path": "M458 246.8L466 244.5"
+          },
+          {
+            "type": "line",
+            "color": "#3b030c",
+            "width": 2.6,
+            "path": "M536.8 247.3L529 245"
+          },
+          {
+            "type": "line",
+            "color": "#3b030c",
+            "width": 2.6,
+            "path": "M452.6 207.5L464 204"
+          },
+          {
+            "type": "line",
+            "color": "#3b030c",
+            "width": 2.6,
+            "path": "M539.6 206.3L532 209"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
             "color": "#4d0510",
             "width": 7,
             "path": "M499.1 261.8L499.5 264.7L500.3 267.6L501.0 269.2"
@@ -986,7 +1068,7 @@
     "Drawn from photo 1 of these references (the crest, the sponsor, the laces and the woven pattern are traced or measured on it), with the shoulders of photo 3, where they lie flat.",
     "The woven pattern is a net with footballs, and between them the words of Asics and the wolf of the club, every second one upside down. On the body it is placed as on photo 1. On the sleeves the photos only show parts of the net: there it follows the length of the sleeve, and where each ball falls is approximate.",
     "The ribbon of the collar starts at a different point on each shirt; it is as on photo 1. In photo 2 the ribbon of the shoulder seems to go on over the sleeve; photos 1 and 3 have plain sleeves, which are drawn.",
-    "The laces are tied as on photo 1. In photos 2 and 3 they are looser, and an orange tab with the sign of Asics shows under them.",
+    "The laces are tied as on photo 1, where most of the cord between an eyelet and the visible end is hidden and dark. In photos 2 and 3 they are looser, and an orange tab with the sign of Asics shows under them.",
     "The red goes from scarlet on photo 1 to crimson on photos 2 and 3: a red in between is drawn.",
     "The small print of the label inside the neck cannot be read; it is drawn as lines."
   ]
