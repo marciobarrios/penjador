@@ -553,18 +553,18 @@
         "pieces": [
           {
             "piece": "sponsors/faber-1997-bochum-ball",
-            "x": 450.6,
-            "y": 113.6,
-            "width": 16,
-            "height": 16,
+            "x": 448.2,
+            "y": 111.4,
+            "width": 19,
+            "height": 19,
             "rotate": 43
           },
           {
             "piece": "sponsors/faber-1997-bochum-collar",
-            "x": 474,
-            "y": 135.4,
-            "width": 46,
-            "height": 14.8,
+            "x": 476.7,
+            "y": 138,
+            "width": 55,
+            "height": 17.7,
             "rotate": 43
           }
         ]
