@@ -279,22 +279,23 @@
   "pieces": [
     {
       "piece": "makers/nike-word",
-      "x": 407,
+      "x": 414,
       "y": 256,
-      "width": 70,
+      "width": 60,
+      "height": 36,
       "color": "#1f1d21"
     },
     {
       "piece": "sponsors/die-continentale-1992",
       "x": 481,
-      "y": 336,
-      "width": 362,
-      "height": 138,
+      "y": 341,
+      "width": 330,
+      "height": 150,
       "color": "#2b282c"
     },
     {
       "piece": "crests/borussia-dortmund-1989",
-      "x": 606,
+      "x": 595,
       "y": 256,
       "width": 60
     }
@@ -306,7 +307,7 @@
   "notes": [
     "Drawn from the photos of oldfootballshirts.com. The main one is laid flat, with short sleeves; two of the others have long ones.",
     "The print of the sleeves and sides was traced dot by dot over the main photo, each side on its own, because they are not alike. The template is longer and its sleeves hang more, so it is stretched a little.",
-    "The leaves of the collar are those of the template: the real ones are smaller, with round corners. The match shirt of the last photos has no sponsor nor crest.",
+    "The size of the folded collar is a limit of the template: the real leaves are smaller, with round corners, and end just above the point of the V. The match shirt of the last photos has no sponsor nor crest.",
     "The faint weave of lozenges is only drawn on the front: on the yellow parts of the sleeves the photo hardly shows it.",
     "The small print of the label inside the neck cannot be read on any photo."
   ]

@@ -48,6 +48,11 @@
       "picture": "photo",
       "layers": [
         {
+          "type": "shape",
+          "color": "#f4f2f2",
+          "path": "M344.5 354H633.3V507H344.5Z"
+        },
+        {
           "type": "pattern",
           "piece": "patterns/umbro-2000-olympiacos-front-photo"
         }
@@ -57,6 +62,11 @@
       "type": "only",
       "picture": "3d",
       "layers": [
+        {
+          "type": "shape",
+          "color": "#f4f2f2",
+          "path": "M344.5 354H633.3V517.2H344.5Z"
+        },
         {
           "type": "pattern",
           "piece": "patterns/umbro-2000-olympiacos-front-3d"
@@ -311,9 +321,7 @@
       "piece": "crests/olympiacos-2000-75-years",
       "x": 830,
       "y": 161,
-      "width": 108,
-      "height": 63,
-      "rotate": -79
+      "width": 95
     }
   ],
   "sources": [
@@ -324,7 +332,7 @@
   "notes": [
     "Drawn from the photos of oldfootballshirts.com: five fronts and four backs of the shirt of the 75 years of the club. The page has other seasons apart.",
     "The big faint badge of the 75 years, over the lower half, was drawn from its shadow in the main photo. In the 3D picture it is a little smaller, because that template is shorter.",
-    "The badge is on the middle stripe of the left sleeve, as on the main photo; laid flat, that stripe is at the very top of the sleeve.",
+    "The badge is on the middle stripe of the left sleeve, as on the main photo; laid flat, that stripe is at the very top of the sleeve. The template squashes it there, so the drawing of the library is slanted to look round on the shirt.",
     "The hem of the real shirt is longer and round in the middle; the templates have a straight one.",
     "The small print of the label inside the neck cannot be read on any photo."
   ]
