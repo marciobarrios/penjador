@@ -26,32 +26,32 @@
   "sleevePieces": [
     {
       "piece": "patterns/kelme-1997-triangle",
-      "x": 86.8,
-      "y": 168.8,
+      "x": 96.6,
+      "y": 167,
       "width": 130,
-      "height": 112,
+      "height": 132,
       "rotate": 79.7
     },
     {
       "piece": "makers/kelme-paw-1997",
-      "x": 86.8,
-      "y": 168.8,
-      "width": 41,
+      "x": 96.6,
+      "y": 167,
+      "width": 56,
       "rotate": 79.7
     },
     {
       "piece": "patterns/kelme-1997-triangle",
-      "x": 888.2,
-      "y": 168.8,
+      "x": 878.4,
+      "y": 167,
       "width": 130,
-      "height": 112,
+      "height": 132,
       "rotate": -79.7
     },
     {
       "piece": "makers/kelme-paw-1997",
-      "x": 888.2,
-      "y": 168.8,
-      "width": 41,
+      "x": 878.4,
+      "y": 167,
+      "width": 56,
       "rotate": -79.7
     }
   ],
@@ -305,7 +305,7 @@
   ],
   "differences": [],
   "notes": [
-    "The side panels are plain glossy satin. The bands that the photos show on them are ripples of the cloth, different in each photo, so they are not drawn.",
+    "The side panels are plain glossy satin. The bands that the photos show on them are ripples of the cloth, different in each photo: its sheen is drawn with a few soft irregular folds.",
     "The league and cup badges that some photos show on the sleeve are left out.",
     "The violet of the prints goes from purple to nearly navy from one photo to another. The one of the main photo is used.",
     "The words Real Madrid CF are embroidered on the outside of the back of the collar, which is not seen from the front.",

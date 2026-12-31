@@ -36,6 +36,26 @@
     {
       "type": "fill",
       "color": "#2058cc"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1b4db6",
+      "at": [5.0],
+      "width": 50
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#123a90",
+      "at": [5.0],
+      "width": 50,
+      "opacity": 0.35,
+      "dash": [1.2, 2.4]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#10327e",
+      "at": [30],
+      "width": 1.4
     }
   ],
   "collar": {
@@ -43,7 +63,6 @@
     "buttoned": true
   },
   "inside": "#d3dfec",
-  "cuffs": "#2058cc",
   "pieces": [
     {
       "piece": "crests/sampdoria-shield",
@@ -71,7 +90,8 @@
   ],
   "differences": [],
   "notes": [
-    "Drawn with short sleeves, as the shirt of photo 4 and the drawing of photo 10. The other photos show the same shirt with long ones, whose template has a collar with much longer points than the real one.",
+    "Drawn with short sleeves, as Mancini's shirt in the photos and the drawing. The other photos show the same shirt with long ones, whose template has a collar with much longer points than the real one.",
+    "The real short sleeves end in a separate cuff that gathers them a little. It is drawn as deep as in the photo, with its seam, but flat: the sleeves are always drawn open.",
     "The badge on the sleeve carries no words in the photos of the shirts; the drawing of the crest pasted on two of them does (\"u.c. sampdoria\").",
     "One shirt of the same player has the maker's logo inside a box and a crossed neck. The plain logo, seen on all the others, is drawn.",
     "The number on the back and the patches of the players' shirts are left out."
