@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next260-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "45c81b73e21b378a",
+    "photo": "8681b048118df1cc",
+    "shirt": "AEK Athens 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next263-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "45c81b73e21b378a",
+    "photo": "8681b048118df1cc",
+    "shirt": "AEK Athens 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
