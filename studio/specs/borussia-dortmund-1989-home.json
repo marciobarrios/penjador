@@ -1,0 +1,143 @@
+{
+  "id": "borussia-dortmund-1989-home",
+  "team": "Borussia Dortmund",
+  "season": "1989-90",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f2bb1e"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#fbe9a6",
+      "start": -455.7,
+      "every": 35,
+      "width": 1.5,
+      "opacity": 0.45
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#16151a",
+      "at": [-21, 0, 21],
+      "width": 11.5
+    },
+    {
+      "type": "line",
+      "color": "#f8dd84",
+      "width": 1.1,
+      "path": "M200 762H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f2bb1e"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#fbe9a6",
+      "start": 50,
+      "every": 35,
+      "width": 1.5,
+      "opacity": 0.45
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#16151a",
+      "at": [-21, 0, 21],
+      "width": 11.5
+    }
+  ],
+  "collar": {
+    "color": "#16151a",
+    "stand": {
+      "color": "#16151a"
+    }
+  },
+  "inside": "#dca426",
+  "cuffs": "#16151a",
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dca426",
+            "path": "M452 194L500 217L548 194L540 186H460Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1985-label",
+            "x": 500,
+            "y": 176,
+            "width": 29
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dca426",
+            "path": "M466 128L499 145L532 128L528 122H470Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1985-label",
+            "x": 500,
+            "y": 124.5,
+            "width": 18
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word-1987",
+      "x": 387,
+      "y": 250,
+      "width": 34,
+      "color": "#16151a"
+    },
+    {
+      "piece": "crests/borussia-dortmund-1989",
+      "x": 576,
+      "y": 203,
+      "width": 63
+    },
+    {
+      "piece": "sponsors/die-continentale-1989",
+      "x": 493,
+      "y": 331,
+      "width": 318
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/b/borussia-dortmund/old-borussia-dortmund-football-shirt-s14722.html",
+    "https://www.oldfootballshirts.com/en/teams/b/borussia-dortmund/old-borussia-dortmund-football-shirt-s21581.html"
+  ],
+  "differences": [],
+  "notes": [
+    "All the photos show long sleeves. The short sleeves carry the same stripes, pinstripes and black cuffs.",
+    "The crest has one thin ring, as on the main photo. Another shirt has a larger crest with two rings.",
+    "The light pinstripes are clearer on one shirt than on the other; they are drawn between the two."
+  ]
+}

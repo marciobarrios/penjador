@@ -1,0 +1,379 @@
+{
+  "id": "fc-bayern-munich-1999-home",
+  "team": "FC Bayern Munich",
+  "season": "1999-01",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#cf1a30"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#a51224",
+          "width": 1.1,
+          "path": "M268 236C256 276 238 306 205 332"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#a51224",
+          "width": 1.1,
+          "path": "M268 236C256 276 238 306 205 332"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1a1f4b",
+          "path": "M430 132C385 158 352 190 322 209C292 227 262 240 215 246C160 251 105 245 20 234L-60 234V-200H430Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1a1f4b",
+          "path": "M430 132C385 158 352 190 322 209C292 227 262 240 215 246C160 251 105 245 20 234L-60 234V-200H430Z"
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1999-bayern-mesh",
+      "opacity": 0.05
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#a8283f",
+      "at": [5, 25],
+      "width": 12.6
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f5f2",
+      "at": [-15, 5, 25],
+      "width": 10.4
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#f6f5f2",
+          "width": 3,
+          "path": "M430 132C385 158 352 190 322 209C292 227 262 240 215 246C160 251 105 245 20 234"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#f6f5f2",
+          "width": 3,
+          "path": "M430 132C385 158 352 190 322 209C292 227 262 240 215 246C160 251 105 245 20 234"
+        }
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#8f1021",
+      "path": "M190 722H210C222 742 236 760 272 762H708C744 760 757 742 770 722H800V830H190Z"
+    },
+    {
+      "type": "line",
+      "color": "#141a42",
+      "width": 9,
+      "path": "M200 774H790"
+    },
+    {
+      "type": "line",
+      "color": "#1a1f4b",
+      "width": 8.5,
+      "path": "M196 716L210 722C222 742 236 760 272 762H708C744 760 757 742 770 722L790 716"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#cf1a30"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1a1f4b",
+          "path": "M430 132C385 158 352 190 322 209C292 227 262 240 215 246C160 251 105 245 20 234L-60 234V-200H430Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1a1f4b",
+          "path": "M430 132C385 158 352 190 322 209C292 227 262 240 215 246C160 251 105 245 20 234L-60 234V-200H430Z"
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1999-bayern-mesh",
+      "opacity": 0.05
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#a8283f",
+      "at": [5, 25],
+      "width": 12.6
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f5f2",
+      "at": [-15, 5, 25],
+      "width": 10.4
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#f6f5f2",
+          "width": 3,
+          "path": "M430 132C385 158 352 190 322 209C292 227 262 240 215 246C160 251 105 245 20 234"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#f6f5f2",
+          "width": 3,
+          "path": "M430 132C385 158 352 190 322 209C292 227 262 240 215 246C160 251 105 245 20 234"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1a1f4b",
+      "at": [12],
+      "width": 36
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#0e1233",
+      "at": [30],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#1a1f4b",
+    "buttoned": true,
+    "placket": "#1a1f4b",
+    "stand": {
+      "color": "#1a1f4b"
+    }
+  },
+  "inside": "#b01528",
+  "cuffs": "#1a1f4b",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a1f4b",
+            "path": "M412.0 207.0L470.0 274.0L495.0 307.0L520.0 308.0L541.0 274.0L591.0 202.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1a30",
+            "path": "M447.0 308.0H567V327H447Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b01528",
+            "path": "M449.0 203.0L487.0 253.0L507.0 281.0L536.0 251.0L571.0 203.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1999-bayern-label",
+            "x": 503,
+            "y": 180,
+            "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f6f5f2",
+            "width": 3,
+            "path": "M449.0 203.0L487.0 253.0L507.0 281.0"
+          },
+          {
+            "type": "line",
+            "color": "#f6f5f2",
+            "width": 3,
+            "path": "M571.0 203.0L536.0 251.0C519.0 266.0 507.0 277.0 496.0 307.0"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a1f4b",
+            "path": "M406.0 149.6L460.0 211.9L483.2 242.6L506.5 243.5L526.0 211.9L572.5 144.9Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1a30",
+            "path": "M438.6 243.5H554.4V262.6H434.4Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b01528",
+            "path": "M440.5 145.9L475.8 192.4L494.4 218.4L521.4 190.5L553.9 145.9Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1999-bayern-label",
+            "x": 499,
+            "y": 138,
+            "width": 29
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f6f5f2",
+            "width": 2.8,
+            "path": "M440.5 145.9L475.8 192.4L494.4 218.4"
+          },
+          {
+            "type": "line",
+            "color": "#f6f5f2",
+            "width": 2.8,
+            "path": "M553.9 145.9L521.4 190.5C505.6 204.5 494.4 214.7 484.2 242.6"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/adidas-bars",
+      "x": 389,
+      "y": 256,
+      "width": 55,
+      "color": "#f6f5f2"
+    },
+    {
+      "piece": "crests/bayern-munich-1997",
+      "x": 608,
+      "y": 254,
+      "width": 83
+    },
+    {
+      "piece": "sponsors/opel-1995-emblem",
+      "x": 490,
+      "y": 341,
+      "width": 98,
+      "color": "#f6f5f2"
+    },
+    {
+      "piece": "sponsors/opel-1995",
+      "x": 490,
+      "y": 427,
+      "width": 296,
+      "height": 61,
+      "color": "#f6f5f2"
+    },
+    {
+      "piece": "crests/bayern-munich-1999-label",
+      "x": 272,
+      "y": 694,
+      "width": 47
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/b/bayern-munich/old-bayern-munich-football-shirt-s5210.html"],
+  "differences": [],
+  "notes": [
+    "The small tag sewn into the right side seam is left out: it sticks out of the outline of the shirt, where the templates cannot draw.",
+    "The rounded hem with its navy binding is drawn inside the straight outline of the templates, so the red of the longer back shows at both corners.",
+    "The league and Champions League badges of some shirts are left out: the main photo has none."
+  ]
+}
