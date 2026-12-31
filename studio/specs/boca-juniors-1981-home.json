@@ -1,0 +1,117 @@
+{
+  "id": "boca-juniors-1981-home",
+  "team": "Boca Juniors",
+  "season": "1981-82",
+  "kind": "home",
+  "status": "draft",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#183f7c"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#f6c42b",
+      "bars": [[275, 155]]
+    },
+    {
+      "type": "line",
+      "color": "#133468",
+      "width": 1.2,
+      "path": "M200 275H790M200 430H790"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6c42b",
+      "at": [-19, 3, 25],
+      "width": 12.5
+    },
+    {
+      "type": "line",
+      "color": "#133468",
+      "width": 1,
+      "path": "M200 758H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#183f7c"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6c42b",
+      "at": [-19, 3, 25],
+      "width": 12.5
+    }
+  ],
+  "collar": {
+    "color": "#183f7c",
+    "stand": {
+      "color": "#183f7c"
+    }
+  },
+  "cuffs": "#1a4488",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2b5596",
+            "path": "M400 130H600V230H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e9e6dc",
+            "path": "M479 160H521V182H479Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2b5596",
+            "path": "M400 60H600V170H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e9e6dc",
+            "path": "M484 118H514V131H484Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#2b5596",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil",
+      "x": 370,
+      "y": 223,
+      "width": 41,
+      "color": "#f6c42b"
+    },
+    {
+      "piece": "crests/boca-juniors-1981",
+      "x": 638,
+      "y": 233,
+      "width": 140
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/b/boca-juniors/old-boca-juniors-football-shirt-s8100.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of four shirts of one page. The main one has long sleeves and a neck stretched by the years; the closed round neck and the short sleeves come from another shirt.",
+    "The shirt of the main photo has no sponsor nor any other crest than the four stars with C, A, B and J.",
+    "The sleeves have three stripes. Two are seen because the third is behind the ridge of the shoulder when the shirt lies flat, as on the shoulders of the main photo.",
+    "The words over two of the photos are the mark of who took them."
+  ]
+}

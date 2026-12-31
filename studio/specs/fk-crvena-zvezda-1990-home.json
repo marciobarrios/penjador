@@ -1,0 +1,238 @@
+{
+  "id": "fk-crvena-zvezda-1990-home",
+  "team": "FK Crvena zvezda",
+  "season": "1990-91",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f8f5f4"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#cd2235",
+      "bars": [
+        [326, 110],
+        [545, 110]
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#e2b9bd",
+      "width": 1,
+      "path": "M200 758H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f8f5f4"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#cd2235",
+          "path": "M260 100L210 106L184 134L197 322L260 322Z"
+        },
+        {
+          "type": "shape",
+          "color": "#cd2235",
+          "path": "M132 60L130 90L46 236L20 262L-60 262V60Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#cd2235",
+          "path": "M260 100L210 106L184 134L197 322L260 322Z"
+        },
+        {
+          "type": "shape",
+          "color": "#cd2235",
+          "path": "M132 60L130 90L46 236L20 262L-60 262V60Z"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#f8f5f4",
+    "placket": "#f8f5f4",
+    "buttoned": true,
+    "stand": {
+      "color": "#f3efee"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cd2235",
+            "path": "M400 220H610V330H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f5f4",
+            "path": "M442 220H549V330H442Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b81f30",
+            "path": "M400 130H610V330H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b81f30",
+            "path": "M429 185H581V206L505 294L429 206Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b81f30",
+            "path": "M490 255H520L505 283Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f5f4",
+            "path": "M417 206L443 206L505 280L567 206L593 206L505 308Z"
+          },
+          {
+            "type": "line",
+            "color": "#d8cfd0",
+            "width": 1,
+            "path": "M417 206L505 308L593 206"
+          },
+          {
+            "type": "line",
+            "color": "#cfc3c5",
+            "width": 0.9,
+            "path": "M443 206L505 280L567 206"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3eeee",
+            "path": "M489 160H511V177H489Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b81f30",
+            "path": "M400 60H600V270H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b81f30",
+            "path": "M430 140L499 215L568 140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f5f4",
+            "path": "M411 140L437 140L499 213L561 140L587 140L499 240Z"
+          },
+          {
+            "type": "line",
+            "color": "#d8cfd0",
+            "width": 1,
+            "path": "M411 140L499 240L587 140"
+          },
+          {
+            "type": "line",
+            "color": "#cfc3c5",
+            "width": 0.9,
+            "path": "M437 140L499 213L561 140"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3eeee",
+            "path": "M487 114H508V130H487Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#b81f30",
+  "pieces": [
+    {
+      "piece": "makers/puma-1990-crvena-zvezda",
+      "x": 381,
+      "y": 320,
+      "width": 66,
+      "color": "#fbf4f3"
+    },
+    {
+      "piece": "crests/crvena-zvezda-1990",
+      "x": 600,
+      "y": 308,
+      "width": 81
+    },
+    {
+      "piece": "sponsors/dexim-1990",
+      "x": 491,
+      "y": 434,
+      "width": 255
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/red-star-belgrade/old-red-star-belgrade-football-shirt-s14731.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of four shirts of one page, all with Dexim as sponsor. The main one has short sleeves; the other three have long ones.",
+    "The main shirt hangs with its sides folded back, so its stripes lean. Their widths come from the shirt photographed flat.",
+    "Other shirts of these years carry Classic or no sponsor and have their own pages.",
+    "The label inside the neck is blank in the photos."
+  ]
+}

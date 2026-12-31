@@ -1,0 +1,287 @@
+{
+  "id": "galatasaray-1999-home",
+  "team": "Galatasaray",
+  "season": "1999-00",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f3c81e"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#d3241c",
+      "bars": [
+        [285, 84],
+        [447, 86],
+        [611, 84]
+      ]
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#6a1a08",
+      "start": 200,
+      "every": 3.6,
+      "width": 1,
+      "opacity": 0.13
+    },
+    {
+      "type": "line",
+      "color": "#a9820f",
+      "width": 1,
+      "path": "M200 758H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f3c81e"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#d3241c",
+          "path": "M260 178L215 179L45 198L-20 205V420H260Z"
+        },
+        {
+          "type": "line",
+          "color": "#8e1712",
+          "width": 1,
+          "path": "M260 178L215 179L45 198L-20 205"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#d3241c",
+          "path": "M260 178L215 179L45 198L-20 205V420H260Z"
+        },
+        {
+          "type": "line",
+          "color": "#8e1712",
+          "width": 1,
+          "path": "M260 178L215 179L45 198L-20 205"
+        }
+      ]
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#6a1a08",
+      "start": 0,
+      "every": 3.6,
+      "width": 1,
+      "opacity": 0.13
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#23252e",
+      "at": [-13, 5, 23],
+      "width": 9.5
+    }
+  ],
+  "collar": {
+    "color": "#23252e",
+    "placket": "#d3241c",
+    "buttoned": true,
+    "stand": {
+      "color": "#23252e"
+    },
+    "trims": [
+      {
+        "from": 0.82,
+        "to": 1.02,
+        "color": "#f3c81e"
+      }
+    ]
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3c81e",
+            "path": "M400 220H610V330H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d3241c",
+            "path": "M453 220H537.500V330H453Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e8d9a4",
+            "path": "M400 130H610V330H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d99a97",
+            "path": "M453 130H537.500V330H453Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e8d9a4",
+            "path": "M432 185H578V208L505 284L432 208Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d99a97",
+            "path": "M453 185H537.500V250L505 284L453 230Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d99a97",
+            "path": "M490 255H520L505 271Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#23252e",
+            "path": "M412 206L446 206L505 268L564 206L598 206L505 304Z"
+          },
+          {
+            "type": "line",
+            "color": "#0b0c10",
+            "width": 1.1,
+            "path": "M505 268L488 287"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1999-label",
+            "x": 500,
+            "y": 174,
+            "width": 33
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e8d9a4",
+            "path": "M400 60H600V270H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d99a97",
+            "path": "M454 60H537V270H454Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e8d9a4",
+            "path": "M430 160L499 216L570 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d99a97",
+            "path": "M454 150H537V186L499 216L454 180Z"
+          },
+          {
+            "type": "shape",
+            "color": "#23252e",
+            "path": "M404 140L438 140L499 203L560 140L594 140L499 238Z"
+          },
+          {
+            "type": "line",
+            "color": "#0b0c10",
+            "width": 1.1,
+            "path": "M499 203L482 222"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1999-label",
+            "x": 497,
+            "y": 130,
+            "width": 30
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e8d9a4",
+  "pieces": [
+    {
+      "piece": "makers/adidas-bars",
+      "x": 380,
+      "y": 252,
+      "width": 47,
+      "color": "#262833"
+    },
+    {
+      "piece": "crests/galatasaray-1999",
+      "x": 597,
+      "y": 248,
+      "width": 57
+    },
+    {
+      "piece": "sponsors/marshall-boya-1999",
+      "x": 490,
+      "y": 362,
+      "width": 215
+    },
+    {
+      "piece": "crests/galatasaray-1999-label",
+      "x": 330,
+      "y": 708,
+      "width": 37
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/g/galatasaray/old-galatasaray-football-shirt-s6175.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of seven shirts of one page. The stripes follow the ones photographed flat; on a mannequin the yellow sides turn to the back.",
+    "Some shirts have a Turkish flag, the maker's mark in the middle or signatures: they are for other matches or later additions, and are left out.",
+    "The back of the shirt is longer than the front and shows its inside under the hem. The template has a straight hem.",
+    "The black tag sewn on the side seam near the hem sticks out of the shirt and is not drawn.",
+    "The cloth is satin. The templates have the light of a matt one, so its shine is not drawn."
+  ]
+}
