@@ -24,20 +24,20 @@
     {
       "type": "cuff-lines",
       "color": "#f7f6f3",
-      "at": [19],
-      "width": 38
+      "at": [14.75],
+      "width": 29.5
     },
     {
       "type": "cuff-lines",
       "color": "#dfe0e0",
-      "at": [19],
-      "width": 38,
+      "at": [14.75],
+      "width": 29.5,
       "dash": [0.9, 2.7]
     },
     {
       "type": "cuff-lines",
       "color": "#c9cacb",
-      "at": [38],
+      "at": [29.5],
       "width": 1
     }
   ],
