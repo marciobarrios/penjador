@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next239-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "34968a54e8b1e464",
+    "photo": "945cc5bc9f3fe7bf",
+    "shirt": "FCSB 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next241-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "34968a54e8b1e464",
+    "photo": "945cc5bc9f3fe7bf",
+    "shirt": "FCSB 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
