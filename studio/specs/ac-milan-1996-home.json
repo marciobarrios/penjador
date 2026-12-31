@@ -107,10 +107,10 @@
   "sleevePieces": [
     {
       "piece": "crests/ac-milan-1996-sleeve",
-      "x": 857,
-      "y": 128,
-      "width": 50,
-      "height": 49,
+      "x": 864,
+      "y": 130,
+      "width": 66,
+      "height": 65,
       "rotate": -79.4
     }
   ],
