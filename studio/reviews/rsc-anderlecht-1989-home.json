@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "fourth180-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8d8cc43bec2b6f2b",
+    "photo": "447c5a1bb3e0e34e",
+    "shirt": "RSC Anderlecht 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first182-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8d8cc43bec2b6f2b",
+    "photo": "447c5a1bb3e0e34e",
+    "shirt": "RSC Anderlecht 1989-90 home",
+    "found": [
+      "Sponsor G (both): the real G is as wide as it is tall (main photo, photos 2 and 4); the generated one has the right width (0.35 of body) but is about 10% too tall (width/height about 0.90)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth185-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "72e946c761b85fda",
+    "photo": "447c5a1bb3e0e34e",
+    "shirt": "RSC Anderlecht 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fifth186-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "72e946c761b85fda",
+    "photo": "447c5a1bb3e0e34e",
+    "shirt": "RSC Anderlecht 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

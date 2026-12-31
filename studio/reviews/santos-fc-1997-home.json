@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "fourth180-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0ca421d753aed862",
+    "photo": "fbe6c29544e3fc58",
+    "shirt": "Santos FC 1997 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first182-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0ca421d753aed862",
+    "photo": "fbe6c29544e3fc58",
+    "shirt": "Santos FC 1997 home",
+    "found": [
+      "Placket (both): the real black placket strip is nearly upright with a square, level lower end (main photo and photo 3); the generated one slants about 30 degrees from upper right to lower left into an open V, with a jagged step where it goes under the collar."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth185-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2119229ae245b0a9",
+    "photo": "fbe6c29544e3fc58",
+    "shirt": "Santos FC 1997 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fifth186-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2119229ae245b0a9",
+    "photo": "fbe6c29544e3fc58",
+    "shirt": "Santos FC 1997 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

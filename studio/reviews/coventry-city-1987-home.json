@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "fifth181-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "90c479a6a0f4230c",
+    "photo": "1192d7553810753e",
+    "shirt": "Coventry City 1987-88 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second183-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "90c479a6a0f4230c",
+    "photo": "1192d7553810753e",
+    "shirt": "Coventry City 1987-88 home",
+    "found": [
+      "Body pinstripes (photo and 3d): they are too wide and too few. The real shirt has about 23 stripe periods across the width of GRANADA and about 55-60 across the body; ours has about 18 and 45. Make the stripe period about 0.77-0.8 of the present one."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third184-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3ec28a418eb71f4f",
+    "photo": "1192d7553810753e",
+    "shirt": "Coventry City 1987-88 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fifth186-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3ec28a418eb71f4f",
+    "photo": "1192d7553810753e",
+    "shirt": "Coventry City 1987-88 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
