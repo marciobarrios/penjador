@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first166-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "50cc4163f6f7aadd",
+    "photo": "3d3f9c22a0c5df06",
+    "shirt": "AC Milan 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third169-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "50cc4163f6f7aadd",
+    "photo": "3d3f9c22a0c5df06",
+    "shirt": "AC Milan 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

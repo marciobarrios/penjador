@@ -1,0 +1,53 @@
+[
+  {
+    "reviewer": "first159-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "884efaae1c2d1c32",
+    "photo": "837f65ea826b1de0",
+    "shirt": "Arsenal 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second162-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "884efaae1c2d1c32",
+    "photo": "837f65ea826b1de0",
+    "shirt": "Arsenal 1996-98 home",
+    "found": [
+      "Woven chest print, photo and 3d: the real print has a large spoked cannon wheel centred under the JVC, with the gun carriage around it (clear with raised contrast in .18); ours has no wheel, only scattered dark fragments there.",
+      "Woven chest print, photo and 3d: the real print is very faint tone on tone (hardly visible in the main photo, soft in .18, .12, .23); ours is a strong dark-red graphic with the Gunners letters and dark blotches standing out at first glance."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first166-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "30ce63ba11883372",
+    "photo": "837f65ea826b1de0",
+    "shirt": "Arsenal 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third169-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "30ce63ba11883372",
+    "photo": "837f65ea826b1de0",
+    "shirt": "Arsenal 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
