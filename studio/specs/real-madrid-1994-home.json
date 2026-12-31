@@ -114,43 +114,43 @@
             "type": "line",
             "color": "#2b1f7e",
             "width": 3.4,
-            "path": "M386.4 131.1L393.7 190.9"
+            "path": "M386.4 131.1L391.8 175.2"
           },
           {
             "type": "line",
             "color": "#2b1f7e",
             "width": 3.4,
-            "path": "M397.1 218.3L399.4 236.9"
+            "path": "M397.3 220.3L399.4 236.9"
           },
           {
             "type": "line",
             "color": "#2b1f7e",
             "width": 3.4,
-            "path": "M623.3 135.4L619.6 191.5"
+            "path": "M623.3 135.4L620.6 176.8"
           },
           {
             "type": "line",
             "color": "#2b1f7e",
             "width": 3.4,
-            "path": "M618.0 217.3L616.8 234.8"
+            "path": "M617.8 219.1L616.8 234.8"
           }
         ],
         "pieces": [
           {
-            "piece": "makers/kelme-paw-1994",
-            "x": 396.4,
-            "y": 204.6,
-            "width": 13,
+            "piece": "makers/kelme-paw-1994-real-madrid-knit",
+            "x": 397.1,
+            "y": 197.7,
+            "width": 29,
             "color": "#2b1f7e",
-            "rotate": -8
+            "rotate": 74.0
           },
           {
-            "piece": "makers/kelme-paw-1994",
-            "x": 617.8,
-            "y": 204.4,
-            "width": 13,
+            "piece": "makers/kelme-paw-1994-real-madrid-knit",
+            "x": 616.7,
+            "y": 198.0,
+            "width": 29,
             "color": "#2b1f7e",
-            "rotate": 5
+            "rotate": -77.3
           }
         ]
       }
@@ -210,43 +210,43 @@
             "type": "line",
             "color": "#2b1f7e",
             "width": 3.4,
-            "path": "M395.1 81.7L406.1 134.2"
+            "path": "M395.1 81.7L403.2 120.4"
           },
           {
             "type": "line",
             "color": "#2b1f7e",
             "width": 3.4,
-            "path": "M411.1 158.2L414.5 174.6"
+            "path": "M411.5 160.0L414.5 174.6"
           },
           {
             "type": "line",
             "color": "#2b1f7e",
             "width": 3.4,
-            "path": "M597.5 75.7L592.0 128.2"
+            "path": "M597.5 75.7L593.4 114.4"
           },
           {
             "type": "line",
             "color": "#2b1f7e",
             "width": 3.4,
-            "path": "M589.4 152.2L587.7 168.6"
+            "path": "M589.3 154.0L587.7 168.6"
           }
         ],
         "pieces": [
           {
-            "piece": "makers/kelme-paw-1994",
-            "x": 409.6,
-            "y": 146.2,
-            "width": 12,
+            "piece": "makers/kelme-paw-1994-real-madrid-knit",
+            "x": 409.8,
+            "y": 140.2,
+            "width": 26,
             "color": "#2b1f7e",
-            "rotate": -8
+            "rotate": 69.2
           },
           {
-            "piece": "makers/kelme-paw-1994",
-            "x": 589.7,
-            "y": 140.2,
-            "width": 12,
+            "piece": "makers/kelme-paw-1994-real-madrid-knit",
+            "x": 588.8,
+            "y": 134.2,
+            "width": 26,
             "color": "#2b1f7e",
-            "rotate": 5
+            "rotate": -75.0
           }
         ]
       }
