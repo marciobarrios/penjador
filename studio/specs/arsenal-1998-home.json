@@ -255,9 +255,9 @@
   "pieces": [
     {
       "piece": "makers/nike",
-      "x": 386,
-      "y": 244,
-      "width": 58,
+      "x": 382,
+      "y": 253,
+      "width": 60,
       "color": "#f7f7f9",
       "outline": {
         "color": "#1f2a63",
@@ -266,15 +266,15 @@
     },
     {
       "piece": "crests/arsenal-1998",
-      "x": 594,
-      "y": 249,
-      "width": 60
+      "x": 598,
+      "y": 254,
+      "width": 65
     },
     {
       "piece": "sponsors/jvc",
       "x": 488,
-      "y": 362,
-      "width": 180,
+      "y": 364,
+      "width": 190,
       "color": "#f7f7f9",
       "outline": {
         "color": "#a81426",
@@ -285,13 +285,13 @@
       "piece": "makers/nike-fit-1998",
       "x": 302,
       "y": 686,
-      "width": 52
+      "width": 53
     },
     {
       "piece": "makers/nike-team-tag-1998-large",
-      "x": 650,
+      "x": 648,
       "y": 680,
-      "width": 76
+      "width": 80
     }
   ],
   "sources": [
