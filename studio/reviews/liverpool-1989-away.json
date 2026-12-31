@@ -22,5 +22,55 @@
     "isRightShirt": true,
     "guessed": [],
     "isRequestDone": null
+  },
+  {
+    "reviewer": "second113-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a64499198d39c48b",
+    "photo": "94cf0b97c5691dcc",
+    "shirt": "Liverpool 1989-91 away",
+    "found": [
+      "collar (3d): the real shirt has a deep V neck, its point well down the chest; the 3d picture has a shallow, wide, nearly round neckline with only a short V, clearly less deep than in the photo render."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix112-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a64499198d39c48b",
+    "photo": "94cf0b97c5691dcc",
+    "shirt": "Liverpool 1989-91 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first119-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a64499198d39c48b",
+    "photo": "94cf0b97c5691dcc",
+    "shirt": "Liverpool 1989-91 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second120-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a64499198d39c48b",
+    "photo": "94cf0b97c5691dcc",
+    "shirt": "Liverpool 1989-91 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
   }
 ]
