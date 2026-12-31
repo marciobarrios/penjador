@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next245-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a7a8d790d317ed45",
+    "photo": "3f76cd07f145d9f5",
+    "shirt": "Hibernian 1998-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next247-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a7a8d790d317ed45",
+    "photo": "3f76cd07f145d9f5",
+    "shirt": "Hibernian 1998-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
