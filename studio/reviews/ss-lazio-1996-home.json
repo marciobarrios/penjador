@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "third174-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "243df1fa324250b2",
+    "photo": "dbaead1f2bd441b0",
+    "shirt": "SS Lazio 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth175-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "243df1fa324250b2",
+    "photo": "dbaead1f2bd441b0",
+    "shirt": "SS Lazio 1996-97 home",
+    "found": [
+      "Back of collar: the real shirt shows plain navy inside the back of the neck, with only one thin light line along its top edge; the generated one has a white and a sky blue stripe running across the middle of the back band (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first177-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "243df1fa324250b2",
+    "photo": "dbaead1f2bd441b0",
+    "shirt": "SS Lazio 1996-97 home",
+    "found": [
+      "Crest (photo and 3d): the two blue vertical stripes of the inner shield are a pale sky blue, almost the same lightness as the shirt. On the real crest they are a clearly darker medium slate blue (about half way between the cloth and navy), with the white stripe between them standing out strongly."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second178-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0a4c8818fc393348",
+    "photo": "dbaead1f2bd441b0",
+    "shirt": "SS Lazio 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth180-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0a4c8818fc393348",
+    "photo": "dbaead1f2bd441b0",
+    "shirt": "SS Lazio 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
