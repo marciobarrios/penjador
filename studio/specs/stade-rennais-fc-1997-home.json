@@ -1,0 +1,539 @@
+{
+  "id": "stade-rennais-fc-1997-home",
+  "team": "Stade Rennais FC",
+  "season": "1997-98",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Erima",
+    "sponsor": "Pinault",
+    "colors": ["red", "black", "white"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#d91a26"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#8f1a22",
+      "at": [40],
+      "width": 61
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c6cfe2",
+      "at": [40],
+      "width": 50
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "makers/erima-1997-rennes-tape",
+      "color": "#1c1b22",
+      "at": 40,
+      "width": 38,
+      "every": 38,
+      "starts": [20, 9999]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f1eff4",
+      "at": [15.7, 64.3],
+      "width": 2.6
+    },
+    {
+      "type": "line",
+      "color": "#a8101c",
+      "width": 1.1,
+      "path": "M392 106C362 150 332 200 312 268"
+    },
+    {
+      "type": "line",
+      "color": "#a8101c",
+      "width": 1.1,
+      "path": "M583.0 106C613.0 150 643.0 200 663.0 268"
+    },
+    {
+      "type": "shape",
+      "color": "#1b1b20",
+      "path": "M309 800C303 650 292 540 289 440C287 340 263 276 217 228C197 206 183 180 170 148L158 88L150 40L-450 40L-450 800Z"
+    },
+    {
+      "type": "shape",
+      "color": "#eceaf0",
+      "path": "M341 800C337 650 326 540 317 440C311 340 296 262 238 206C214 184 190 168 170 148L170 148C182 180 196 206 216 228C262 276 286 340 288 440C291 540 302 650 308 800Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1b1b20",
+      "path": "M666.0 800C672.0 650 683.0 540 686.0 440C688.0 340 712.0 276 758.0 228C778.0 206 792.0 180 805.0 148L817.0 88L825.0 40L1425.0 40L1425.0 800Z"
+    },
+    {
+      "type": "shape",
+      "color": "#eceaf0",
+      "path": "M634.0 800C638.0 650 649.0 540 658.0 440C664.0 340 679.0 262 737.0 206C761.0 184 785.0 168 805.0 148L805.0 148C793.0 180 779.0 206 759.0 228C713.0 276 689.0 340 687.0 440C684.0 540 673.0 650 667.0 800Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#d91a26"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#8f1a22",
+          "at": [40],
+          "width": 61
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#c6cfe2",
+          "at": [40],
+          "width": 50
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/erima-1997-rennes-tape",
+          "color": "#1c1b22",
+          "at": 40,
+          "width": 38,
+          "every": 38,
+          "starts": [9999, -18.3]
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f1eff4",
+          "at": [15.7, 64.3],
+          "width": 2.6
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#8f1a22",
+          "at": [40],
+          "width": 61
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#c6cfe2",
+          "at": [40],
+          "width": 50
+        },
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/erima-1997-rennes-tape",
+          "color": "#1c1b22",
+          "at": 40,
+          "width": 38,
+          "every": 38,
+          "starts": [9999, -21.8]
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f1eff4",
+          "at": [15.7, 64.3],
+          "width": 2.6
+        }
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#1b1b20",
+      "path": "M309 800C303 650 292 540 289 440C287 340 263 276 217 228C197 206 183 180 170 148L158 88L150 40L-450 40L-450 800Z"
+    },
+    {
+      "type": "shape",
+      "color": "#eceaf0",
+      "path": "M341 800C337 650 326 540 317 440C311 340 296 262 238 206C214 184 190 168 170 148L170 148C182 180 196 206 216 228C262 276 286 340 288 440C291 540 302 650 308 800Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1b1b20",
+      "path": "M666.0 800C672.0 650 683.0 540 686.0 440C688.0 340 712.0 276 758.0 228C778.0 206 792.0 180 805.0 148L817.0 88L825.0 40L1425.0 40L1425.0 800Z"
+    },
+    {
+      "type": "shape",
+      "color": "#eceaf0",
+      "path": "M634.0 800C638.0 650 649.0 540 658.0 440C664.0 340 679.0 262 737.0 206C761.0 184 785.0 168 805.0 148L805.0 148C793.0 180 779.0 206 759.0 228C713.0 276 689.0 340 687.0 440C684.0 540 673.0 650 667.0 800Z"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#000000",
+      "at": [13, 16.5],
+      "width": 0.9,
+      "opacity": 0.5
+    }
+  ],
+  "collar": {
+    "color": "#f3f1f5",
+    "trims": [
+      {
+        "from": 0.57,
+        "to": 0.71,
+        "color": "#cf1a28"
+      },
+      {
+        "from": 0.85,
+        "to": 1.03,
+        "color": "#1a191e"
+      }
+    ],
+    "stand": {
+      "color": "#f3f1f5"
+    },
+    "placket": "#d91a26",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8c0c16",
+            "width": 1.5,
+            "path": "M417 152.0Q497 159.0 577 152.0"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/erima-1997-label",
+            "x": 489,
+            "y": 174,
+            "width": 26,
+            "rotate": -8
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d91a26",
+            "path": "M407 160H587V382H407Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c5121d",
+            "path": "M437 160H557V210L497 250L437 210Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/erima-1997-label",
+            "x": 489,
+            "y": 174,
+            "width": 26,
+            "rotate": -8
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b20f1a",
+            "path": "M421 231L497 250L594 229L594 231.5L497 254L421 234Z"
+          },
+          {
+            "type": "line",
+            "color": "#8c0c16",
+            "width": 1.7,
+            "path": "M486 252L487 352"
+          },
+          {
+            "type": "line",
+            "color": "#a8101c",
+            "width": 1.1,
+            "path": "M487 352L508.0 339.0Q515.0 332.0 514.0 318.0"
+          },
+          {
+            "type": "line",
+            "color": "#a8101c",
+            "width": 1,
+            "path": "M503.3 263L510.3 261"
+          },
+          {
+            "type": "shape",
+            "color": "#7d0a14",
+            "path": "M491.3 265.0A7.3 7.3 0 1 0 505.9 265.0A7.3 7.3 0 1 0 491.3 265.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b1a1f",
+            "path": "M491.7 264.0A6.3 6.3 0 1 0 504.3 264.0A6.3 6.3 0 1 0 491.7 264.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#3f3d46",
+            "width": 1,
+            "path": "M494.1 264.0A3.9 3.9 0 1 0 501.9 264.0A3.9 3.9 0 1 0 494.1 264.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d6a75",
+            "path": "M495.5 262.3A0.8 0.8 0 1 0 497.1 262.3A0.8 0.8 0 1 0 495.5 262.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d6a75",
+            "path": "M495.5 265.7A0.8 0.8 0 1 0 497.1 265.7A0.8 0.8 0 1 0 495.5 265.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d6a75",
+            "path": "M498.9 262.3A0.8 0.8 0 1 0 500.5 262.3A0.8 0.8 0 1 0 498.9 262.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d6a75",
+            "path": "M498.9 265.7A0.8 0.8 0 1 0 500.5 265.7A0.8 0.8 0 1 0 498.9 265.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f1f5",
+            "path": "M432 190L444 190Q473.5 221.0 495.5 250L421 231Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f1f5",
+            "path": "M584 166L572 166Q531.5 209.0 498.5 250L594 229Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c6d0",
+            "width": 0.9,
+            "path": "M421 231L495.5 250M594 229L498.5 250"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8c0c16",
+            "width": 1.5,
+            "path": "M424 105.1Q504 111.8 584 105.1"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/erima-1997-label",
+            "x": 493,
+            "y": 126,
+            "width": 24.7,
+            "rotate": -8
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d91a26",
+            "path": "M414 96H594V308H414Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c5121d",
+            "path": "M444 88H564V138L504 186L444 138Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/erima-1997-label",
+            "x": 493,
+            "y": 126,
+            "width": 24.7,
+            "rotate": -8
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b20f1a",
+            "path": "M426 174L504 186L572 170L572 172.5L504 190L426 177Z"
+          },
+          {
+            "type": "line",
+            "color": "#8c0c16",
+            "width": 1.7,
+            "path": "M493.55 188L494.55 278"
+          },
+          {
+            "type": "line",
+            "color": "#a8101c",
+            "width": 1.1,
+            "path": "M494.55 278L514.5 265.6Q521.1 259.0 520.1 245.7"
+          },
+          {
+            "type": "line",
+            "color": "#a8101c",
+            "width": 1,
+            "path": "M509.985 198.3L516.6850000000001 196.3"
+          },
+          {
+            "type": "shape",
+            "color": "#7d0a14",
+            "path": "M498.6 200.3A7.0 7.0 0 1 0 512.6 200.3A7.0 7.0 0 1 0 498.6 200.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b1a1f",
+            "path": "M499.0 199.3A6.0 6.0 0 1 0 511.0 199.3A6.0 6.0 0 1 0 499.0 199.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#3f3d46",
+            "width": 1,
+            "path": "M501.3 199.3A3.7 3.7 0 1 0 508.7 199.3A3.7 3.7 0 1 0 501.3 199.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d6a75",
+            "path": "M502.5 197.6A0.8 0.8 0 1 0 504.1 197.6A0.8 0.8 0 1 0 502.5 197.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d6a75",
+            "path": "M502.5 201.0A0.8 0.8 0 1 0 504.1 201.0A0.8 0.8 0 1 0 502.5 201.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d6a75",
+            "path": "M505.9 197.6A0.8 0.8 0 1 0 507.5 197.6A0.8 0.8 0 1 0 505.9 197.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d6a75",
+            "path": "M505.9 201.0A0.8 0.8 0 1 0 507.5 201.0A0.8 0.8 0 1 0 505.9 201.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f1f5",
+            "path": "M425 118L437 118Q473.5 153.0 502.5 186L426 174Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f1f5",
+            "path": "M564 130L552 130Q525.0 159.0 505.5 186L572 170Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c6d0",
+            "width": 0.9,
+            "path": "M426 174L502.5 186M572 170L505.5 186"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f1f5",
+            "path": "M418 74H431V88H424Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f1f5",
+            "path": "M561 68H570V82H561Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#c5121d",
+  "pieces": [
+    {
+      "piece": "makers/erima-1997",
+      "x": 492,
+      "y": 276,
+      "width": 89,
+      "color": "#f3d9dc"
+    },
+    {
+      "piece": "crests/stade-rennais-1997",
+      "x": 604,
+      "y": 246,
+      "width": 74
+    },
+    {
+      "piece": "sponsors/pinault-1997-rennes",
+      "x": 489,
+      "y": 389,
+      "width": 328,
+      "height": 150
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/lnf-1997-rennes-sleeve",
+      "x": 93,
+      "y": 146,
+      "width": 68,
+      "height": 60,
+      "rotate": 79.4
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/rennes/old-rennes-football-shirt-s82309.html",
+    "https://en.wikipedia.org/wiki/Stade_Rennais_FC"
+  ],
+  "differences": [],
+  "notes": [
+    "The only shirt of the season in the page is a match shirt on a hanger. The number and the name of the player are on the back and are left out. The hem is out of the picture, so the white bands go on down to it as they come.",
+    "The front of the photo turns away at both sides, and the last letter of the sponsor is half hidden by a fold; the T is drawn whole.",
+    "The sleeves of the real shirt hang and are longer than those of the templates. The change from red to black and the badge keep their place between the shoulder and the cuff, and the badge is a little smaller so that it fits on the black.",
+    "The tape of the shoulders lies on the fold in the real shirt. It is moved down so that it is seen whole, with a little red cloth above it.",
+    "The crest is the woven patch of the shirt, with the octagon of the crest of Wikipedia. The small print of the label of the neck cannot be read and is drawn as marks."
+  ],
+  "smoothed": {
+    "photo": [
+      [460, 204, 89, 16],
+      [452, 214, 114, 9],
+      [441, 219, 142, 9],
+      [429, 224, 172, 9],
+      [378, 229, 242, 36]
+    ],
+    "3d": [
+      [461, 148, 91, 12],
+      [449, 155, 114, 9],
+      [436, 160, 139, 9],
+      [424, 165, 163, 9],
+      [384, 170, 240, 40]
+    ]
+  }
+}
