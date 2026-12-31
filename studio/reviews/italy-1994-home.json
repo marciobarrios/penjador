@@ -54,5 +54,43 @@
     "isRightShirt": true,
     "guessed": [],
     "isRequestDone": null
+  },
+  {
+    "reviewer": "first127-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b37fea533786b90a",
+    "photo": "819517dc0efb1c81",
+    "shirt": "Italy 1994 home",
+    "found": [
+      "crest (photo and 3d): the real patch has a clear white ring between the gold edge and the blue disc at the top (photos main, 3 and 4). Generated: the blue disc runs almost straight into the gold edge, with little or no white around its upper half."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second132-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "53025abdb391eed4",
+    "photo": "819517dc0efb1c81",
+    "shirt": "Italy 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second134-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "53025abdb391eed4",
+    "photo": "819517dc0efb1c81",
+    "shirt": "Italy 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
   }
 ]
