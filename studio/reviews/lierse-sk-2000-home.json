@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "next285-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c945b33a913fc410",
+    "photo": "1cde809e232c7310",
+    "shirt": "Lierse SK 2000-01 home",
+    "found": [
+      "Crest crown (photo and 3d): both real photos show a solid yellow-gold crown, filled, with several points, arches and jewels; ours is only a thin outline of three round lobes under the cross, which reads as a different, much lighter crown."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next288-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "40ec32dbcdc486a4",
+    "photo": "1cde809e232c7310",
+    "shirt": "Lierse SK 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next290-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "40ec32dbcdc486a4",
+    "photo": "1cde809e232c7310",
+    "shirt": "Lierse SK 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

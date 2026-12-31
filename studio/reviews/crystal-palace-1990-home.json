@@ -1,0 +1,186 @@
+[
+  {
+    "reviewer": "next256-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f6fe3deb68a01ead",
+    "photo": "ca08fedf446ee22f",
+    "shirt": "Crystal Palace 1990-91 home",
+    "found": [
+      "Blue side stripes at both sides (photo): on the real shirt each runs nearly straight from the shoulder down to the hem, in the photo picture it makes a pronounced S bend, bulging towards the body at chest height and swinging out again at the armpit (strongest beside the sleeve seam). The 3d is straight and fine."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next259-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3f041f178df5e91f",
+    "photo": "ca08fedf446ee22f",
+    "shirt": "Crystal Palace 1990-91 home",
+    "found": [
+      "Side stripes (photo): the real blue side stripes are about 0.07-0.08 of the chest wide (main photo, mid body to hem) with red stripes about 0.31 each; in the photo picture the blue is about 0.11-0.12 and the reds about 0.27 (the centre blue, 0.22, is right). The 3d is right (0.07-0.08 and 0.31). The inner edge of the side stripes should sit further out."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next264-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "08dc7bfe4a3a8da3",
+    "photo": "ca08fedf446ee22f",
+    "shirt": "Crystal Palace 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next266-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "08dc7bfe4a3a8da3",
+    "photo": "ca08fedf446ee22f",
+    "shirt": "Crystal Palace 1990-91 home",
+    "found": [
+      "Blue side stripes, photo picture: the real ones run almost vertically, parallel to the centre stripe (red gap between them about 0.30 of the chest from shoulder to hem, stripe about 0.06-0.07 wide). In the photo picture they slant inwards going up, following the curved armhole: the red gap is about 0.31 at the hem but only about 0.23-0.25 at the upper chest, and the blue band is up to about 0.10 wide near the shoulder. Keep the inner edge straight and parallel to the centre stripe as in 3D."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next269-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7ecb82bdd7a4d7cb",
+    "photo": "ca08fedf446ee22f",
+    "shirt": "Crystal Palace 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next271-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7ecb82bdd7a4d7cb",
+    "photo": "ca08fedf446ee22f",
+    "shirt": "Crystal Palace 1990-91 home",
+    "found": [
+      "Side blue stripes (photo): on the real shirt each blue side stripe is broad and nearly straight up to the shoulder (about .09 of the chest wide at armpit height, as on the hem); in the photo picture the curved armhole cuts into it, leaving a pinched curved sliver of about .03-.04 at mid armhole on both sides. Widen the stripe inwards there or straighten the armhole edge (the notes blame the template)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next273-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3684d2cb9fca7b36",
+    "photo": "ca08fedf446ee22f",
+    "shirt": "Crystal Palace 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next275-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3684d2cb9fca7b36",
+    "photo": "ca08fedf446ee22f",
+    "shirt": "Crystal Palace 1990-91 home",
+    "found": [
+      "Crest (photo and 3d): the eagle's inner feather strokes (and the ball's light lines) are a slate blue-grey in the real patch (main photo and close-up photo 2); in ours they are a greyish green (sage). Give them the blue-grey."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next277-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "750d5de650827367",
+    "photo": "ca08fedf446ee22f",
+    "shirt": "Crystal Palace 1990-91 home",
+    "found": [
+      "Side blue stripes (photo): on the real shirt each side stripe is straight and keeps the same width (about 0.08 of the chest) from shoulder to hem. In the photo picture the curved armhole bites into it: its outer edge bows in and the stripe narrows to about 0.055 of the chest beside the armpit, on both sides, then widens again. The spec notes call this a template limit, but it is not one of the limits the brief excuses and it is visible; 3d is close to straight."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next280-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "029a76d62106e524",
+    "photo": "ca08fedf446ee22f",
+    "shirt": "Crystal Palace 1990-91 home",
+    "found": [
+      "Crest: the real badge is taller for its width (height about 1.2-1.3 times the width, 0.12-0.13 of the chest on the main photo); ours is about 1.08 times and 0.108 of the chest, so the eagle and towers look squashed (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next282-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6109878946ca29ef",
+    "photo": "ca08fedf446ee22f",
+    "shirt": "Crystal Palace 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next284-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6109878946ca29ef",
+    "photo": "ca08fedf446ee22f",
+    "shirt": "Crystal Palace 1990-91 home",
+    "found": [
+      "Side blue stripes, 3d: the outer edge of each blue stripe against the red sleeve (both sides, from shoulder to armpit) is jagged and wavy; on the real shirt it is a straight clean seam, as it is in the photo picture."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next288-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b7d9e61cc300ad11",
+    "photo": "ca08fedf446ee22f",
+    "shirt": "Crystal Palace 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next290-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b7d9e61cc300ad11",
+    "photo": "ca08fedf446ee22f",
+    "shirt": "Crystal Palace 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
