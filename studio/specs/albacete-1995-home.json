@@ -1,0 +1,308 @@
+{
+  "id": "albacete-1995-home",
+  "team": "Albacete Balompié",
+  "season": "1995-96",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Luanvi",
+    "sponsor": "CCM",
+    "colors": ["white"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f3f2f6"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/luanvi-1995-albacete"
+    },
+    {
+      "type": "line",
+      "color": "#cccad5",
+      "width": 1,
+      "path": "M200 757H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f3f2f6"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#dddbe4",
+      "start": 4,
+      "every": 8,
+      "width": 2.4
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cccad5",
+      "at": [17],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f2eee5",
+    "stand": {
+      "color": "#ede8dd"
+    },
+    "placket": "#f3f2f6",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/luanvi-1995-label",
+            "x": 503,
+            "y": 170,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f2f6",
+            "path": "M380 228.500H430C440 226.500 456 224 501 220C536 222.500 556 225.500 580 230.500H640V340H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#dddbe4",
+            "path": "M425.7 219h2.3V311h-2.3ZM433.5 219h2.3V311h-2.3ZM441.4 219h2.3V311h-2.3ZM449.2 219h2.3V311h-2.3ZM457.0 219h2.3V311h-2.3ZM464.8 219h2.3V311h-2.3ZM472.6 219h2.3V311h-2.3ZM480.4 219h2.3V311h-2.3ZM488.3 219h2.3V311h-2.3ZM496.1 219h2.3V311h-2.3ZM503.9 219h2.3V311h-2.3ZM511.7 219h2.3V311h-2.3ZM519.5 219h2.3V311h-2.3ZM527.3 219h2.3V311h-2.3ZM535.1 219h2.3V311h-2.3ZM543.0 219h2.3V311h-2.3ZM550.8 219h2.3V311h-2.3ZM558.6 219h2.3V311h-2.3ZM566.4 219h2.3V311h-2.3ZM574.2 219h2.3V311h-2.3ZM582.0 219h2.3V311h-2.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c3c1cc",
+            "width": 1.1,
+            "path": "M490 221V280H532V221"
+          },
+          {
+            "type": "line",
+            "color": "#cfcdd6",
+            "width": 0.8,
+            "path": "M490 274H532"
+          },
+          {
+            "type": "shape",
+            "color": "#8f1f3c",
+            "path": "M487.4 220L491.2 220Q489.5 243 491 273Q488 246 487.4 220Z"
+          },
+          {
+            "type": "line",
+            "color": "#c6c7d1",
+            "width": 2.2,
+            "path": "M430 229C440 227 456 224.500 501 220.500C536 223 556 226 580 231"
+          },
+          {
+            "type": "shape",
+            "color": "#f2eee5",
+            "path": "M425 140C425 140 428 153.8 430 160C432 166.2 434.2 171.8 437 177C439.8 182.2 442.8 186.7 447 191C451.2 195.3 455.6 199.4 462 203C468.8 206.8 502 217 502 217L501 220.5C493 221 456.7 224 447 225.5C440.4 226.5 430 229 430 229L425 140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f2eee5",
+            "path": "M577 140C577 140 573.2 155.3 571 162C568.8 168.7 567 174.7 564 180C561 185.3 558 189.8 553 194C548 198.2 541.8 202.1 534 205.5C526.2 208.9 498 217 498 217L499 220.5C501 221 536.5 223.500 546 225C552.5 226 557.3 226.5 563 227.500C568.7 228.5 580 231 580 231L577 140Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c3b6",
+            "width": 1.2,
+            "path": "M499 220L510 213"
+          },
+          {
+            "type": "shape",
+            "color": "#26262b",
+            "path": "M502.2 234A4.8 4.8 0 1 0 511.8 234A4.8 4.8 0 1 0 502.2 234Z"
+          },
+          {
+            "type": "shape",
+            "color": "#77787f",
+            "path": "M503.6 233.4A3 3 0 1 0 509.6 233.4A3 3 0 1 0 503.6 233.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d5d6da",
+            "path": "M504.5 232.4A1.1 1.1 0 1 0 506.70000000000005 232.4A1.1 1.1 0 1 0 504.5 232.4Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#7d2a3e",
+            "path": "M385.5 144.1L387.8 143.7L388.5 147.9L386.2 148.3ZM389.2 164.6L391.6 164.2L392.3 168.4L389.9 168.8ZM393.0 185.1L395.3 184.7L396.0 188.9L393.7 189.3ZM396.7 205.6L399.1 205.2L399.8 209.4L397.4 209.8ZM400.5 226.1L402.8 225.7L403.5 229.9L401.2 230.3ZM620.1 145.7L622.5 146.1L621.9 150.3L619.5 149.9ZM617.1 165.7L619.5 166.1L618.9 170.3L616.5 169.9ZM614.1 185.7L616.5 186.1L615.9 190.3L613.5 189.9ZM611.1 205.7L613.5 206.1L612.9 210.3L610.5 209.9ZM608.1 225.7L610.5 226.1L609.9 230.3L607.5 229.9Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#7d2a3e",
+            "path": "M438.1 105.8L438.1 108.2L433.9 108.2L433.9 105.8ZM456.3 108.2L456.3 110.6L452.1 110.6L452.1 108.2ZM474.3 109.9L474.3 112.3L470.1 112.3L470.1 109.9ZM492.2 110.7L492.2 113.1L488.0 113.1L488.0 110.7ZM509.9 110.7L509.9 113.1L505.7 113.1L505.7 110.7ZM527.5 109.9L527.5 112.3L523.3 112.3L523.3 109.9ZM544.9 108.2L544.9 110.6L540.7 110.6L540.7 108.2ZM562.1 105.8L562.1 108.2L557.9 108.2L557.9 105.8Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/luanvi-1995-label",
+            "x": 503,
+            "y": 125,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f2f6",
+            "path": "M400 164H440C452 160 470 159.500 502 159.500C530 157.500 545 158 556 162.500H600V260H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#dddbe4",
+            "path": "M426.0 158h2.3V250h-2.3ZM433.6 158h2.3V250h-2.3ZM441.1 158h2.3V250h-2.3ZM448.7 158h2.3V250h-2.3ZM456.2 158h2.3V250h-2.3ZM463.8 158h2.3V250h-2.3ZM471.3 158h2.3V250h-2.3ZM478.8 158h2.3V250h-2.3ZM486.4 158h2.3V250h-2.3ZM493.9 158h2.3V250h-2.3ZM501.5 158h2.3V250h-2.3ZM509.0 158h2.3V250h-2.3ZM516.5 158h2.3V250h-2.3ZM524.1 158h2.3V250h-2.3ZM531.6 158h2.3V250h-2.3ZM539.2 158h2.3V250h-2.3ZM546.7 158h2.3V250h-2.3ZM554.3 158h2.3V250h-2.3ZM561.8 158h2.3V250h-2.3ZM569.3 158h2.3V250h-2.3ZM576.9 158h2.3V250h-2.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c3c1cc",
+            "width": 1.1,
+            "path": "M490 160V214H532V160"
+          },
+          {
+            "type": "line",
+            "color": "#cfcdd6",
+            "width": 0.8,
+            "path": "M490 208H532"
+          },
+          {
+            "type": "shape",
+            "color": "#8f1f3c",
+            "path": "M487.4 159L491.2 159Q489.5 182 491 207Q488 185 487.4 159Z"
+          },
+          {
+            "type": "line",
+            "color": "#c6c7d1",
+            "width": 2.2,
+            "path": "M440 164.500C452 160.500 470 160 502 160C530 158 545 158.500 556 163"
+          },
+          {
+            "type": "shape",
+            "color": "#f2eee5",
+            "path": "M424 92C424 92 432.5 110.3 436 117C439.1 123 441.3 127.7 445 132C448.7 136.3 452.1 140.1 458 143C465.5 146.7 503 157 503 157L502 160C495 160 460.8 159.500 452.5 160.500C447.4 161 440 164.500 440 164.500L424 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f2eee5",
+            "path": "M566 90C566 90 559.2 105.7 556 112C552.8 118.3 550.8 123 547 128C543.2 133 539.4 137.8 533 142C526.4 146.3 499 157 499 157L500 160C503 160 534.4 158 542.5 158.500C548 159 556 163 556 163L566 90Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c3b6",
+            "width": 1.2,
+            "path": "M499 159L510 152"
+          },
+          {
+            "type": "shape",
+            "color": "#26262b",
+            "path": "M502.2 173A4.8 4.8 0 1 0 511.8 173A4.8 4.8 0 1 0 502.2 173Z"
+          },
+          {
+            "type": "shape",
+            "color": "#77787f",
+            "path": "M503.6 172.4A3 3 0 1 0 509.6 172.4A3 3 0 1 0 503.6 172.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d5d6da",
+            "path": "M504.5 171.4A1.1 1.1 0 1 0 506.70000000000005 171.4A1.1 1.1 0 1 0 504.5 171.4Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#7d2a3e",
+            "path": "M389.3 86.3L391.7 85.7L392.7 89.7L390.3 90.3ZM394.8 107.3L397.2 106.7L398.2 110.7L395.8 111.3ZM400.3 128.3L402.7 127.7L403.7 131.7L401.3 132.3ZM405.8 149.3L408.2 148.7L409.2 152.7L406.8 153.3ZM411.3 170.3L413.7 169.7L414.7 173.7L412.3 174.3ZM597.2 83.7L599.5 84.1L598.8 88.3L596.5 87.9ZM593.4 104.2L595.8 104.6L595.1 108.8L592.7 108.4ZM589.7 124.7L592.0 125.1L591.3 129.3L589.0 128.9ZM585.9 145.2L588.3 145.6L587.6 149.8L585.2 149.4ZM582.2 165.7L584.5 166.1L583.8 170.3L581.5 169.9Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#7d2a3e",
+            "path": "M434.1 56.8L434.1 59.2L429.9 59.2L429.9 56.8ZM453.3 56.7L453.3 59.1L449.1 59.1L449.1 56.7ZM472.1 56.5L472.1 58.9L467.9 58.9L467.9 56.5ZM490.5 56.1L490.5 58.5L486.3 58.5L486.3 56.1ZM508.5 55.5L508.5 57.9L504.3 57.9L504.3 55.5ZM526.1 54.8L526.1 57.2L521.9 57.2L521.9 54.8ZM543.3 53.9L543.3 56.3L539.1 56.3L539.1 53.9ZM560.1 52.8L560.1 55.2L555.9 55.2L555.9 52.8Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e6e5ee",
+  "pieces": [
+    {
+      "piece": "makers/luanvi-1995",
+      "x": 388,
+      "y": 184,
+      "width": 46
+    },
+    {
+      "piece": "crests/albacete-1995",
+      "x": 603,
+      "y": 196,
+      "width": 54
+    },
+    {
+      "piece": "sponsors/ccm-1995-albacete",
+      "x": 496,
+      "y": 332,
+      "width": 215,
+      "color": "#6e1f39"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/a/albacete-balompie/old-albacete-balompie-football-shirt-s43935.html",
+    "https://www.oldfootballshirts.com/en/teams/a/albacete-balompie/old-albacete-balompie-football-shirt-s22413.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Worn in 1995-96. Two photos of one shirt laid flat, 1500 pixels wide: the whole front, and the chest from closer. Photo 3 is another home shirt of that season by the same maker, without a sponsor and with another collar; only its crest and marks were compared.",
+    "In both photos the leaf at the right of the collar is turned up, and shows a red checked band that stays hidden when it is folded. Both leaves are drawn folded, like the one at the left, with the small red marks that are seen on it and at the back.",
+    "The prints of the cloth are woven in the same white and shine or darken with the light: the crest, the tree of Luanvi, three slanted bars and the thin stripes. They are drawn a little darker than the cloth. The part of the crest under the sponsor is assumed from the small crest.",
+    "The camera was not straight above the shirt, so the sizes are the average of the two photos."
+  ]
+}

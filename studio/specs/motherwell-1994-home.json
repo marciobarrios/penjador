@@ -1,0 +1,352 @@
+{
+  "id": "motherwell-1994-home",
+  "team": "Motherwell",
+  "season": "1994-95",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Pony",
+    "sponsor": "Motorola",
+    "colors": ["gold", "maroon"],
+    "pattern": "band"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#eda43c"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#6d1a3a",
+      "bars": [
+        [311, 11.5],
+        [334.5, 78],
+        [424.5, 11.5]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/pony-1994-motherwell"
+    },
+    {
+      "type": "line",
+      "color": "#c07a22",
+      "width": 1,
+      "path": "M200 757H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#eda43c"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/pony-1994-motherwell-sleeves"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#6d1a3a",
+          "at": [9.75],
+          "width": 39.5
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#4d0f28",
+          "at": [29.5],
+          "width": 1
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/pony-1994-motherwell-cuffs-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#6d1a3a",
+          "at": [6.5],
+          "width": 33
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#4d0f28",
+          "at": [23],
+          "width": 1
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/pony-1994-motherwell-cuffs-3d"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#6d1a3a",
+    "trims": [
+      {
+        "from": 0.8,
+        "to": 0.88,
+        "color": "#e8982f"
+      }
+    ],
+    "stand": {
+      "color": "#6d1a3a"
+    },
+    "placket": "#eda43c",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/pony-1994-motherwell-label",
+            "x": 503,
+            "y": 176,
+            "width": 56
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eda43c",
+            "path": "M380 228.500H430C440 226.500 456 224 501 220C536 222.500 556 225.500 580 230.500H640V340H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "pieces": [
+          {
+            "piece": "patterns/pony-1994-motherwell",
+            "x": 494.3,
+            "y": 495.0,
+            "width": 1832.2,
+            "height": 781.8
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a9631a",
+            "width": 1.6,
+            "path": "M490 221V342H526"
+          },
+          {
+            "type": "line",
+            "color": "#c98a2c",
+            "width": 0.8,
+            "path": "M492.2 221V340"
+          },
+          {
+            "type": "line",
+            "color": "#b87620",
+            "width": 2.2,
+            "path": "M430 229C440 227 456 224.500 501 220.500C536 223 556 226 580 231"
+          },
+          {
+            "type": "shape",
+            "color": "#8f5a7a",
+            "path": "M498 230.8A5 5 0 1 0 508 230.8A5 5 0 1 0 498 230.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf93b4",
+            "path": "M498.5 230A4.5 4.5 0 1 0 507.5 230A4.5 4.5 0 1 0 498.5 230Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e6bcd2",
+            "path": "M500.4 228.8A1.8 1.8 0 1 0 504 228.8A1.8 1.8 0 1 0 500.4 228.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8f5a7a",
+            "path": "M498 284.8A5 5 0 1 0 508 284.8A5 5 0 1 0 498 284.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf93b4",
+            "path": "M498.5 284A4.5 4.5 0 1 0 507.5 284A4.5 4.5 0 1 0 498.5 284Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e6bcd2",
+            "path": "M500.4 282.8A1.8 1.8 0 1 0 504 282.8A1.8 1.8 0 1 0 500.4 282.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d1a3a",
+            "path": "M425 140C425 140 428 153.8 430 160C432 166.2 434.2 171.8 437 177C439.8 182.2 442.8 186.7 447 191C451.2 195.3 455.6 199.4 462 203C468.8 206.8 502 217 502 217L501 220.5C493 221 456.7 224 447 225.5C440.4 226.5 430 229 430 229L425 140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d1a3a",
+            "path": "M577 140C577 140 573.2 155.3 571 162C568.8 168.7 567 174.7 564 180C561 185.3 558 189.8 553 194C548 198.2 541.8 202.1 534 205.5C526.2 208.9 498 217 498 217L499 220.5C501 221 536.5 223.500 546 225C552.5 226 557.3 226.5 563 227.500C568.7 228.5 580 231 580 231L577 140Z"
+          },
+          {
+            "type": "line",
+            "color": "#4d0f28",
+            "width": 1.2,
+            "path": "M499 220L510 213"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/pony-1994-motherwell-label",
+            "x": 503,
+            "y": 123,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eda43c",
+            "path": "M400 164H440C452 160 470 159.500 502 159.500C530 157.500 545 158 556 162.500H600V260H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "pieces": [
+          {
+            "piece": "patterns/pony-1994-motherwell",
+            "x": 505.5,
+            "y": 419.0,
+            "width": 1767.0,
+            "height": 752.3,
+            "rotate": -0.8
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a9631a",
+            "width": 1.6,
+            "path": "M490 160V276H526"
+          },
+          {
+            "type": "line",
+            "color": "#c98a2c",
+            "width": 0.8,
+            "path": "M492.2 160V274"
+          },
+          {
+            "type": "line",
+            "color": "#b87620",
+            "width": 2.2,
+            "path": "M440 164.500C452 160.500 470 160 502 160C530 158 545 158.500 556 163"
+          },
+          {
+            "type": "shape",
+            "color": "#8f5a7a",
+            "path": "M498 169.8A5 5 0 1 0 508 169.8A5 5 0 1 0 498 169.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf93b4",
+            "path": "M498.5 169A4.5 4.5 0 1 0 507.5 169A4.5 4.5 0 1 0 498.5 169Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e6bcd2",
+            "path": "M500.4 167.8A1.8 1.8 0 1 0 504 167.8A1.8 1.8 0 1 0 500.4 167.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8f5a7a",
+            "path": "M498 223.8A5 5 0 1 0 508 223.8A5 5 0 1 0 498 223.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf93b4",
+            "path": "M498.5 223A4.5 4.5 0 1 0 507.5 223A4.5 4.5 0 1 0 498.5 223Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e6bcd2",
+            "path": "M500.4 221.8A1.8 1.8 0 1 0 504 221.8A1.8 1.8 0 1 0 500.4 221.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d1a3a",
+            "path": "M424 92C424 92 432.5 110.3 436 117C439.1 123 441.3 127.7 445 132C448.7 136.3 452.1 140.1 458 143C465.5 146.7 503 157 503 157L502 160C495 160 460.8 159.500 452.5 160.500C447.4 161 440 164.500 440 164.500L424 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d1a3a",
+            "path": "M566 90C566 90 559.2 105.7 556 112C552.8 118.3 550.8 123 547 128C543.2 133 539.4 137.8 533 142C526.4 146.3 499 157 499 157L500 160C503 160 534.4 158 542.5 158.500C548 159 556 163 556 163L566 90Z"
+          },
+          {
+            "type": "line",
+            "color": "#4d0f28",
+            "width": 1.2,
+            "path": "M499 159L510 152"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e4e8ee",
+  "pieces": [
+    {
+      "piece": "makers/pony-1994-motherwell",
+      "x": 365,
+      "y": 221,
+      "width": 97
+    },
+    {
+      "piece": "crests/motherwell-1994",
+      "x": 628,
+      "y": 226,
+      "width": 82
+    },
+    {
+      "piece": "sponsors/motorola-1994-motherwell",
+      "x": 488,
+      "y": 373.5,
+      "width": 339,
+      "color": "#f1edf3"
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/m/motherwell/old-motherwell-football-shirt-s1912.html"],
+  "differences": [],
+  "notes": [
+    "Worn in 1994-96. Six photos: the front of one shirt laid flat, 1124 pixels wide, with its crest from close up; the front and the back of a shirt with badges, laid flat; and two small ones of a whole shirt.",
+    "The badges of the league on the sleeves of photo 3 were added to that shirt; the others do not have them, so they are not drawn.",
+    "The maroon of the main photo turns to purple in the light, and its gold changes from yellow to orange from one photo to another: both colours are in between.",
+    "The zigzag of the cloth is tonal. Its size was measured in photos 1 and 2; how strongly it shows depends on the light.",
+    "The top button is hidden by a fold of the main photo; photo 2 shows it. The end of the shirt is only seen whole in photos 2 and 5."
+  ]
+}

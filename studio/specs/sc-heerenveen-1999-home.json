@@ -1,0 +1,463 @@
+{
+  "id": "sc-heerenveen-1999-home",
+  "team": "SC Heerenveen",
+  "season": "1999-00",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Fila",
+    "sponsor": "UPC",
+    "colors": ["blue", "white"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f4f5f6"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#2449a4",
+      "bars": [
+        [210.5, 51],
+        [716.5, 51]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#2449a4",
+      "path": "M311.5 0H362.5V265H311.5ZM311.5 301H362.5V343H311.5ZM412.5 0H463.5V343H412.5ZM514.5 0H565.5V343H514.5ZM615.5 0H666.5V268H615.5ZM311.5 476H362.5V810H311.5ZM412.5 476H463.5V810H412.5ZM514.5 476H565.5V810H514.5ZM615.5 476H666.5V810H615.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f4f5f6",
+      "path": "M440.0 10.0L400.0 60.0L390.0 88.0L363.0 111.0L311.5 182.0L261.5 262.0L204.0 356.0L120.0 370.0L-140.0 370.0L-140.0 -10.0L440.0 -10.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2449a4",
+      "path": "M372.0 55.0Q203.2 102.4 34.3 137.8L-120.0 170.1L-120.0 -10.0L440.0 -10.0L436.0 40.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2449a4",
+      "path": "M363.0 111.0Q203.0 166.1 43.0 185.3L-120.0 204.8L-120.0 269.7L52.0 234.8Q181.7 208.4 311.5 182.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2449a4",
+      "path": "M261.5 262.0Q161.1 272.1 60.6 282.3L-120.0 300.5L-120.0 252.7L66.0 312.0Q135.0 334.0 204.0 356.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f4f5f6",
+      "path": "M538.0 10.0L578.0 60.0L588.0 88.0L615.0 111.0L666.5 182.0L716.5 262.0L774.0 356.0L858.0 370.0L1118.0 370.0L1118.0 -10.0L538.0 -10.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2449a4",
+      "path": "M606.0 55.0Q774.8 102.4 943.7 137.8L1098.0 170.1L1098.0 -10.0L538.0 -10.0L542.0 40.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2449a4",
+      "path": "M615.0 111.0Q775.0 166.1 935.0 185.3L1098.0 204.8L1098.0 269.7L926.0 234.8Q796.3 208.4 666.5 182.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2449a4",
+      "path": "M716.5 262.0Q817.0 272.1 917.4 282.3L1098.0 300.5L1098.0 252.7L912.0 312.0Q843.0 334.0 774.0 356.0Z"
+    },
+    {
+      "type": "line",
+      "color": "#b9c4da",
+      "width": 0.9,
+      "path": "M390.0 88.0L363.0 111.0L311.5 182.0L261.5 262.0L212.0 338.0"
+    },
+    {
+      "type": "line",
+      "color": "#b9c4da",
+      "width": 0.9,
+      "path": "M588.0 88.0L615.0 111.0L666.5 182.0L716.5 262.0L766.0 338.0"
+    },
+    {
+      "type": "line",
+      "color": "#8fa3cf",
+      "width": 0.9,
+      "path": "M200 766H790"
+    },
+    {
+      "type": "line",
+      "color": "#8fa3cf",
+      "width": 0.9,
+      "path": "M200 760H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f4f5f6"
+    },
+    {
+      "type": "shape",
+      "color": "#f4f5f6",
+      "path": "M440.0 10.0L400.0 60.0L390.0 88.0L363.0 111.0L311.5 182.0L261.5 262.0L204.0 356.0L120.0 370.0L-140.0 370.0L-140.0 -10.0L440.0 -10.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2449a4",
+      "path": "M372.0 55.0Q203.2 102.4 34.3 137.8L-120.0 170.1L-120.0 -10.0L440.0 -10.0L436.0 40.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2449a4",
+      "path": "M363.0 111.0Q203.0 166.1 43.0 185.3L-120.0 204.8L-120.0 269.7L52.0 234.8Q181.7 208.4 311.5 182.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2449a4",
+      "path": "M261.5 262.0Q161.1 272.1 60.6 282.3L-120.0 300.5L-120.0 252.7L66.0 312.0Q135.0 334.0 204.0 356.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f4f5f6",
+      "path": "M538.0 10.0L578.0 60.0L588.0 88.0L615.0 111.0L666.5 182.0L716.5 262.0L774.0 356.0L858.0 370.0L1118.0 370.0L1118.0 -10.0L538.0 -10.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2449a4",
+      "path": "M606.0 55.0Q774.8 102.4 943.7 137.8L1098.0 170.1L1098.0 -10.0L538.0 -10.0L542.0 40.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2449a4",
+      "path": "M615.0 111.0Q775.0 166.1 935.0 185.3L1098.0 204.8L1098.0 269.7L926.0 234.8Q796.3 208.4 666.5 182.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2449a4",
+      "path": "M716.5 262.0Q817.0 272.1 917.4 282.3L1098.0 300.5L1098.0 252.7L912.0 312.0Q843.0 334.0 774.0 356.0Z"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#9fb2da",
+      "at": [13, 17],
+      "width": 0.9,
+      "opacity": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#203f97",
+    "buttoned": true,
+    "placket": "#f4f5f6",
+    "trims": [
+      {
+        "from": 0.84,
+        "to": 1.02,
+        "color": "#f5f6f7"
+      }
+    ],
+    "stand": {
+      "color": "#203f97"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a5bbdc",
+            "path": "M380 90H620V228H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e3dfe4",
+            "path": "M480 90H528V228H480Z"
+          },
+          {
+            "type": "line",
+            "color": "#f4f5f6",
+            "width": 8,
+            "path": "M415 149.5H585"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/fila-1998-label",
+            "x": 504,
+            "y": 168,
+            "width": 50
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f5f6",
+            "path": "M380 200H620V360H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2449a4",
+            "path": "M420 200H470V360H420Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2449a4",
+            "path": "M520 200H570V360H520Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c9ccd2",
+            "width": 1.2,
+            "path": "M471.0 226.0L539.0 226.0"
+          },
+          {
+            "type": "shape",
+            "color": "#2449a4",
+            "path": "M446 236L476 292.5H521.5L560 236Z"
+          },
+          {
+            "type": "shape",
+            "color": "#203f97",
+            "path": "M432.6 162.0L500.0 277.0L499.0 292.0L478.0 292.0L403.1 162.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f5f6f7",
+            "path": "M468.9 226.0L541.1 226.0L505.0 281.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#203f97",
+            "path": "M577.5 162.0L500.0 277.0L494.0 292.0L519.0 292.0L606.9 162.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#132a78",
+            "width": 1.2,
+            "path": "M500.0 277.0L499.0 292.0"
+          },
+          {
+            "type": "line",
+            "color": "#c4c8cf",
+            "width": 1.1,
+            "path": "M448.2 240.0L475.0 296.0L522.0 296.0L561.8 240.0"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a5bbdc",
+            "path": "M380 90H620V170H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e3dfe4",
+            "path": "M480 90H528V170H480Z"
+          },
+          {
+            "type": "line",
+            "color": "#f4f5f6",
+            "width": 8,
+            "path": "M420 98Q496 118 572 95"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/fila-1998-label",
+            "x": 498,
+            "y": 124,
+            "width": 50
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f5f6",
+            "path": "M380 200H620V360H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2449a4",
+            "path": "M431.5 200H479V360H431.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2449a4",
+            "path": "M526 200H574V360H526Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c9ccd2",
+            "width": 1.2,
+            "path": "M465.0 167.8L533.0 167.8"
+          },
+          {
+            "type": "shape",
+            "color": "#2449a4",
+            "path": "M438 176L475 222.5H523L560 176Z"
+          },
+          {
+            "type": "shape",
+            "color": "#203f97",
+            "path": "M426.6 115.3L499.0 209.6L499.0 221.9L479.0 221.9L397.1 115.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f5f6f7",
+            "path": "M462.9 167.8L535.1 167.8L499.0 212.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#203f97",
+            "path": "M571.5 115.3L499.0 209.6L494.0 221.9L519.0 221.9L600.9 115.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#132a78",
+            "width": 1.2,
+            "path": "M499.0 209.6L493.0 221.9"
+          },
+          {
+            "type": "line",
+            "color": "#c4c8cf",
+            "width": 1.1,
+            "path": "M442.2 179.3L476.0 225.2L522.0 225.2L555.8 179.3"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#a5bbdc",
+  "pieces": [
+    {
+      "piece": "patterns/sc-heerenveen-1999-heart",
+      "x": 489,
+      "y": 240,
+      "width": 38,
+      "height": 37
+    },
+    {
+      "piece": "patterns/sc-heerenveen-1999-heart",
+      "x": 388,
+      "y": 321,
+      "width": 38,
+      "height": 37
+    },
+    {
+      "piece": "patterns/sc-heerenveen-1999-heart",
+      "x": 588,
+      "y": 321,
+      "width": 38,
+      "height": 37
+    },
+    {
+      "piece": "patterns/sc-heerenveen-1999-heart",
+      "x": 385,
+      "y": 499,
+      "width": 38,
+      "height": 37
+    },
+    {
+      "piece": "patterns/sc-heerenveen-1999-heart",
+      "x": 590,
+      "y": 499,
+      "width": 38,
+      "height": 37
+    },
+    {
+      "piece": "patterns/sc-heerenveen-1999-heart",
+      "x": 487,
+      "y": 602,
+      "width": 38,
+      "height": 37
+    },
+    {
+      "piece": "makers/fila",
+      "x": 337,
+      "y": 282,
+      "width": 71,
+      "color": "#1b1c22"
+    },
+    {
+      "piece": "crests/sc-heerenveen-1999",
+      "x": 641,
+      "y": 308,
+      "width": 76
+    },
+    {
+      "piece": "sponsors/upc-1999-heerenveen",
+      "x": 488,
+      "y": 408,
+      "width": 219
+    },
+    {
+      "piece": "crests/sc-heerenveen-1999-hem-label",
+      "x": 284,
+      "y": 687,
+      "width": 44
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "sponsors/upc-1999-heerenveen",
+      "x": 74.5,
+      "y": 205,
+      "width": 36,
+      "rotate": 79.7,
+      "color": "#c3cfe3"
+    },
+    {
+      "piece": "sponsors/upc-1999-heerenveen",
+      "x": 900.5,
+      "y": 205,
+      "width": 36,
+      "rotate": -79.7,
+      "color": "#c3cfe3"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/s/sc-heerenveen/old-sc-heerenveen-football-shirt-s24202.html",
+    "https://www.oldfootballshirts.com/en/teams/s/sc-heerenveen/old-sc-heerenveen-football-shirt-s33854.html",
+    "https://www.oldfootballshirts.com/en/teams/s/sc-heerenveen/old-sc-heerenveen-football-shirt-s4451.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Worn in 1999-00. The main photo, 1024 pixels wide, is the front of a shirt laid flat; the second is its back. Photos 3 and 4 are the home shirts of the seasons before and after, only used to read the crest.",
+    "In the photo the cloth lets the stripes and hearts of the back be seen through the white, very pale. They are not part of the front and are not drawn.",
+    "The real shirt has rounded tails and its back is longer, so the end of the back is seen under the front. The templates have a straight hem.",
+    "The words of the pink strip of the hem label cannot be read and are drawn as dashes."
+  ]
+}
