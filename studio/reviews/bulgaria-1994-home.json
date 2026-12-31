@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first129-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "687c7a3807cbf379",
+    "photo": "219bbe7e106e220d",
+    "shirt": "Bulgaria 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second130-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "687c7a3807cbf379",
+    "photo": "219bbe7e106e220d",
+    "shirt": "Bulgaria 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

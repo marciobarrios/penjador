@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first129-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "501e222e1474559b",
+    "photo": "f49125b640d34585",
+    "shirt": "Romania 1994-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second130-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "501e222e1474559b",
+    "photo": "f49125b640d34585",
+    "shirt": "Romania 1994-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

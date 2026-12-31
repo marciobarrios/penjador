@@ -40,5 +40,71 @@
     "isRightShirt": true,
     "guessed": [],
     "isRequestDone": null
+  },
+  {
+    "reviewer": "fix107-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "50f148154b840d18",
+    "photo": "6d3833414e6d1e41",
+    "shirt": "Olympique de Marseille 1990-91 home",
+    "found": [
+      "Sleeve design: real has two blue bands around each upper arm, separated by white, both running from the armhole panel; generated has only one band per sleeve, forming a Y with the panel (photo and 3d, both sleeves)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first117-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "50f148154b840d18",
+    "photo": "6d3833414e6d1e41",
+    "shirt": "Olympique de Marseille 1990-91 home",
+    "found": [
+      "Sleeves, blue panel along the armhole: on the real shirt the tonal stripes inside this panel run level, crosswise to the stripes of the body and of the blue band (main photo); on ours the panel has the same slanted stripes as the sleeve and band, so panel and band read as one Y-shaped patch (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second118-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "50f148154b840d18",
+    "photo": "6d3833414e6d1e41",
+    "shirt": "Olympique de Marseille 1990-91 home",
+    "found": [
+      "Sleeve/shoulder blue design (photo and 3d, both sides): real has, besides the blue panel along the armhole, two parallel blue bands of equal, constant width crossing the sleeve from its outer edge into the panel, with a parallel white gap between them (clear in .2, .3 and .4, lower band also in the main photo). Generated forms a Y: a wide lower arm and an upper arm that merges with the armhole panel, leaving a wedge-shaped V notch of white instead of a parallel strip. Draw two parallel bands across the sleeve."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first127-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "71fbb5a980bcd0e0",
+    "photo": "6d3833414e6d1e41",
+    "shirt": "Olympique de Marseille 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second130-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "71fbb5a980bcd0e0",
+    "photo": "6d3833414e6d1e41",
+    "shirt": "Olympique de Marseille 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
   }
 ]
