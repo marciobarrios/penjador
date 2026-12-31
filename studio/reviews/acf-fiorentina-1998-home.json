@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "g8-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cf150eae687ef880",
+    "photo": "aa1a963fc0b0a59b",
+    "shirt": "ACF Fiorentina 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second25-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cf150eae687ef880",
+    "photo": "aa1a963fc0b0a59b",
+    "shirt": "ACF Fiorentina 1998-99 home",
+    "found": [
+      "Shoulder fleur-de-lis (both sleeves): on the real shirt (main photo, left shoulder) the whole red fleur sits inside the white shoulder panel with white around it; in both photo and 3d it sits on the top edge of the shoulder and about a third to a half is cut off by the outline. Move it down, fully inside the white panel."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second37-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cf150eae687ef880",
+    "photo": "aa1a963fc0b0a59b",
+    "shirt": "ACF Fiorentina 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix44-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cf150eae687ef880",
+    "photo": "aa1a963fc0b0a59b",
+    "shirt": "ACF Fiorentina 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
