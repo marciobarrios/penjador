@@ -1,0 +1,370 @@
+{
+  "id": "ipswich-town-1995-home",
+  "team": "Ipswich Town",
+  "season": "1995-96",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Core",
+    "sponsor": "Greene King",
+    "colors": ["blue", "white"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#2648a8"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/core-1995-ipswich-body"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#d5202c",
+          "width": 4.5,
+          "path": "M236.6 74.5L238.7 85.6L242.6 97.6L245.8 109.5L249.7 121.4L253.3 133.4L255.9 145.4L257.4 157.4L259.0 169.4L260.1 181.4L261.2 193.4L260.8 205.4L259.3 217.3L257.2 229.2L254.7 241.2L252.1 253.3L249.2 265.4L244.8 277.4L240.6 289.6L235.9 301.7L230.3 313.9L225.8 326.1L222.1 337.4L222.1 337.4M757.3 81.6L755.4 92.2L751.2 104.1L746.9 115.8L742.9 127.2L739.4 138.5L737.1 149.9L735.2 161.4L734.3 173.0L732.9 184.5L732.4 196.0L733.3 207.3L734.2 218.7L736.0 230.1L738.0 241.6L740.5 253.1L742.9 264.5L746.5 275.9L750.5 287.3L755.0 298.7L759.7 310.6L764.5 323.2L768.2 335.4L767.7 335.9"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#d5202c",
+          "width": 4.5,
+          "path": "M213.0 83.7L214.0 96.0L214.7 108.2L214.4 119.3L213.8 130.1L214.2 140.8L215.3 151.9L214.9 163.1L214.1 173.8L213.3 184.1L212.6 194.7L212.1 205.6L210.9 216.7L209.8 228.4L209.2 239.6L208.4 249.9L206.4 260.5L204.3 271.3L203.5 282.3L201.5 293.0L200.3 303.4L198.0 314.1L195.4 325.0L194.1 330.2M763.0 87.9L761.2 103.3L761.0 115.5L760.0 126.5L760.2 137.0L761.2 147.8L761.9 158.6L762.5 169.6L763.5 180.4L763.3 191.0L763.6 201.6L764.1 212.1L765.0 222.9L766.6 233.4L767.8 244.4L769.1 255.8L770.9 267.0L772.4 278.0L774.0 288.6L774.9 298.9L777.0 309.9L778.9 320.7L782.0 330.4"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#2648a8"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/core-1995-ipswich-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfcec9",
+      "at": [14],
+      "width": 1,
+      "opacity": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#17204a",
+    "trims": [
+      {
+        "from": 0.685,
+        "to": 0.8,
+        "color": "#d5202c"
+      },
+      {
+        "from": 0.865,
+        "to": 1,
+        "color": "#d5202c"
+      }
+    ],
+    "placket": "#2648a8",
+    "stand": {
+      "color": "#17204a"
+    },
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2648a8",
+            "path": "M400 60H640V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9e8e4",
+            "path": "M420 140L582 140L560 195L507 217L489 217L440 195Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/core-1995-ipswich-label",
+            "x": 499,
+            "y": 175,
+            "width": 50
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17204a",
+            "path": "M420 140L582 140L580 148C580 148 563.3 151.7 555 153C546.7 154.3 539.2 155.3 530 156C520.8 156.7 510 157 500 157C490 157 479.2 156.6 470 156C460.8 155.4 452.5 154.5 445 153.5C437.5 152.5 425 150 425 150Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f3ee",
+            "path": "M487.5 215L495.5 215L496.2 228L496.5 245L495.8 265L493.5 288L490.5 312L489.500 312L488.500 280L487.800 245Z"
+          },
+          {
+            "type": "line",
+            "color": "#1b3683",
+            "width": 1.2,
+            "path": "M496 221L496.500 245L495.800 265L493.500 288L490.500 312"
+          },
+          {
+            "type": "line",
+            "color": "#1b3683",
+            "width": 1.3,
+            "path": "M490 312.500L524 311"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17204a",
+            "path": "M425 140C425 140 428 153.8 430 160C432 166.2 434.2 171.8 437 177C439.8 182.2 442.8 186.7 447 191C451.2 195.3 455.6 199.4 462 203C468.8 206.8 494 215 494 215L493 218.500C493 218.500 456.7 222.3 447 224C440.4 225 430 227.500 430 227.500L425 140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17204a",
+            "path": "M577 140C577 140 573.2 155.3 571 162C568.8 168.7 567 174.7 564 180C561 185.3 558 189.8 553 194C548 198.2 541.8 202.1 534 205.5C526.2 208.9 500 215 500 215L501 218.500C501 218.500 536.5 222.4 546 224C552.5 225.1 557.3 225.5 563 226.5C568.7 227.5 580 230 580 230L577 140Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17204a",
+            "path": "M494.500 214.800L500 214.600L507 212.500V219L494.500 218Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8f949f",
+            "path": "M500.6 225A4.6 4.6 0 1 1 491.4 225A4.6 4.6 0 1 1 500.6 225Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ecece8",
+            "path": "M499.7 225A3.7 3.7 0 1 1 492.3 225A3.7 3.7 0 1 1 499.7 225Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8f949f",
+            "path": "M495.6 225A0.55 0.55 0 1 1 494.4 225A0.55 0.55 0 1 1 495.6 225Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8f949f",
+            "path": "M497.6 225A0.55 0.55 0 1 1 496.4 225A0.55 0.55 0 1 1 497.6 225Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2648a8",
+            "path": "M400 60H640V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9e8e4",
+            "path": "M420 80L582 80L556 140L508 157L491 157L440 140Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/core-1995-ipswich-label",
+            "x": 499,
+            "y": 128,
+            "width": 47
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17204a",
+            "path": "M429 93L446 98V104.5L438 99.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17204a",
+            "path": "M446.6 101.5A3.6 3.6 0 1 1 439.4 101.5A3.6 3.6 0 1 1 446.6 101.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f3ee",
+            "path": "M490.5 155L498.500 155L499.300 168L499.600 184L499 203L497.300 224L494.800 246L493.800 246L492.500 216L491.300 184Z"
+          },
+          {
+            "type": "line",
+            "color": "#1b3683",
+            "width": 1.2,
+            "path": "M499 160L499.600 184L499 203L497.300 224L494.800 246"
+          },
+          {
+            "type": "line",
+            "color": "#1b3683",
+            "width": 1.3,
+            "path": "M494 246.500L527 246"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17204a",
+            "path": "M424 92C424 92 432.5 110.3 436 117C439.1 123 441.3 127.7 445 132C448.7 136.3 452.1 140.1 458 143C465.5 146.7 496 155 496 155L495 158C495 158 460.8 158 452.5 159C447.4 159.5 440 163 440 163L424 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17204a",
+            "path": "M566 90C566 90 559.2 105.7 556 112C552.8 118.3 550.8 123 547 128C543.2 133 539.4 137.8 533 142C526.4 146.3 502 155 502 155L503 158C503 158 534.4 156.2 542.5 157C548 157.4 556 161.500 556 161.500L566 90Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17204a",
+            "path": "M497.500 154.800L502 154.600L508 152.500V158L497.500 158Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17204a",
+            "path": "M414 82H440V108H432L414 92ZM548 80H572L566 100H548Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8f949f",
+            "path": "M502.9 164.6A4.37 4.37 0 1 1 494.2 164.6A4.37 4.37 0 1 1 502.9 164.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ecece8",
+            "path": "M502 164.6A3.47 3.47 0 1 1 495.1 164.6A3.47 3.47 0 1 1 502 164.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8f949f",
+            "path": "M498.1 164.6A0.55 0.55 0 1 1 497 164.6A0.55 0.55 0 1 1 498.1 164.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8f949f",
+            "path": "M500.1 164.6A0.55 0.55 0 1 1 499 164.6A0.55 0.55 0 1 1 500.1 164.6Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e9e8e4",
+  "pieces": [
+    {
+      "piece": "makers/core-1995",
+      "x": 357,
+      "y": 204,
+      "width": 98
+    },
+    {
+      "piece": "crests/ipswich-town-1995",
+      "x": 646,
+      "y": 212,
+      "width": 66
+    },
+    {
+      "piece": "sponsors/greene-king-1995",
+      "x": 490,
+      "y": 314,
+      "width": 239,
+      "height": 124
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/i/ipswich-town/old-ipswich-town-football-shirt-s1111.html"],
+  "differences": [],
+  "notes": [
+    "The photos are of the shirt of 1995-97, which was the same both seasons. The sponsor of all of them is Greene King.",
+    "Photo 5 shows a shirt with a label of the official merchandise of the club instead of the one drawn, which is that of photos 1 and 2. The first word of that label is hard to read: Pitman.",
+    "The shirts with long sleeves (photos 2 and 3) have patches of the Football League on the sleeves and photos 1, 4, 5 and 6 do not, so they are left out.",
+    "The embroidered name of the maker has a tiny registered mark that is only seen in photo 2, and it is left out.",
+    "The specks of the fade are random and have the size and density of photo 1, not its exact drawing.",
+    "The sleeves of the templates are shorter and lie more level than the real ones, so the fade is placed by its share of the length of the sleeve."
+  ]
+}
