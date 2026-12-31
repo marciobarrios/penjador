@@ -15,16 +15,6 @@
       "piece": "patterns/hummel-1985-tottenham"
     },
     {
-      "type": "shape",
-      "color": "#f9f9f7",
-      "path": "M299 246L309 232H410L419 246V262L410 274H308Z"
-    },
-    {
-      "type": "shape",
-      "color": "#f9f9f7",
-      "path": "M588 200H636L644 246L660 258V284L632 296H586L556 290V250L574 240Z"
-    },
-    {
       "type": "only",
       "picture": "photo",
       "layers": [
@@ -163,7 +153,7 @@
       "at": 0.5,
       "width": 50,
       "every": 54,
-      "starts": [40, 31]
+      "starts": [40, 38]
     },
     {
       "type": "only",
@@ -198,16 +188,21 @@
     },
     {
       "type": "cuff-lines",
-      "color": "#f9f9f7",
-      "at": [12],
-      "width": 24
+      "color": "#ecebe6",
+      "at": [8],
+      "width": 36
     },
     {
       "type": "cuff-lines",
-      "color": "#c9c9cc",
-      "at": [24],
-      "width": 1.2,
-      "opacity": 0.8
+      "color": "#8f9096",
+      "at": [26.6],
+      "width": 1.5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d2d2d0",
+      "at": [23],
+      "width": 1
     }
   ],
   "collar": {
@@ -248,16 +243,24 @@
   "pieces": [
     {
       "piece": "makers/hummel-1985-tottenham",
-      "x": 359,
-      "y": 253,
-      "width": 108,
-      "color": "#1d1f45"
+      "x": 367,
+      "y": 246,
+      "width": 139,
+      "color": "#1d1f45",
+      "outline": {
+        "color": "#f9f9f7",
+        "width": 6
+      }
     },
     {
       "piece": "crests/tottenham-hotspur-1985",
-      "x": 611,
-      "y": 250,
-      "width": 62
+      "x": 622,
+      "y": 243,
+      "width": 60,
+      "outline": {
+        "color": "#f9f9f7",
+        "width": 6
+      }
     },
     {
       "piece": "sponsors/holsten-1985",

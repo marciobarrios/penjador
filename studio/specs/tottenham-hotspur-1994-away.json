@@ -13,7 +13,7 @@
     {
       "type": "pattern",
       "piece": "patterns/umbro-1994-tottenham",
-      "color": "#532489"
+      "color": "#3a2074"
     },
     {
       "type": "only",
@@ -55,7 +55,7 @@
         {
           "type": "pattern",
           "piece": "patterns/umbro-1994-tottenham-sleeve",
-          "color": "#532489"
+          "color": "#3a2074"
         }
       ]
     }
@@ -214,8 +214,9 @@
   ],
   "differences": [],
   "notes": [
-    "The print is cut from the cloth at a different place on each shirt. It is drawn as in the main photo; its lower right, too dark there, comes from photo 5.",
+    "The print is cut from the cloth at a different place on each shirt. It is drawn as in the main photo, stripe by stripe, with the help of photos 2 and 5; the smallest teeth are approximate.",
     "The sleeve of the print is drawn after the photo of the shirt lying flat (photo 2), where it is seen whole.",
-    "Photo 7 has the badges of the Premier League on the sleeves. They are left out: the other shirts have none."
+    "Photo 7 has the badges of the Premier League on the sleeves. They are left out: the other shirts have none.",
+    "How bright the purple looks depends on the light. It is drawn dark, as in the main photo and photo 2; photo 3 shows it brighter."
   ]
 }
