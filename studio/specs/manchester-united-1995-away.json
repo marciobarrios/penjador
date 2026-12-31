@@ -1,0 +1,426 @@
+{
+  "id": "manchester-united-1995-away",
+  "team": "Manchester United",
+  "season": "1995-96",
+  "kind": "away",
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f3f3f2"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1995-united-away-weave",
+      "color": "#23262d"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#c1202f",
+      "bars": [
+        [262, 28],
+        [375, 28]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#1d2229",
+      "bars": [
+        [267.2, 17.6],
+        [380.2, 17.6]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#4d5964",
+      "path": "M150 403H830V800H150Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1995-united-away-tonal",
+      "color": "#8496a2",
+      "opacity": 0.17
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M211.65 403H212.75V800H211.65Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M233.25 403H234.35V800H233.25Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M254.85 403H255.95V800H254.85Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M276.45 403H277.55V800H276.45Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M298.05 403H299.15V800H298.05Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M319.65 403H320.75V800H319.65Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M341.25 403H342.35V800H341.25Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M362.85 403H363.95V800H362.85Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M384.45 403H385.55V800H384.45Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M406.05 403H407.15V800H406.05Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M427.65 403H428.75V800H427.65Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M449.25 403H450.35V800H449.25Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M470.85 403H471.95V800H470.85Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M492.45 403H493.55V800H492.45Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M514.05 403H515.15V800H514.05Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M535.65 403H536.75V800H535.65Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M557.25 403H558.35V800H557.25Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M578.85 403H579.95V800H578.85Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M600.45 403H601.55V800H600.45Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M622.05 403H623.15V800H622.05Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M643.65 403H644.75V800H643.65Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M665.25 403H666.35V800H665.25Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M686.85 403H687.95V800H686.85Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M708.45 403H709.55V800H708.45Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M730.05 403H731.15V800H730.05Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M751.65 403H752.75V800H751.65Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20252c",
+      "path": "M773.25 403H774.35V800H773.25Z"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#333d47",
+      "bars": [[757, 0.9]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f3f3f2"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1995-united-away-weave-sleeves",
+      "color": "#23262d"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#5a5e66",
+      "at": [19],
+      "width": 1,
+      "opacity": 0.7
+    }
+  ],
+  "collar": {
+    "color": "#252d36",
+    "trims": [
+      {
+        "from": 0.76,
+        "to": 0.835,
+        "color": "#f2f2f0"
+      },
+      {
+        "from": 0.835,
+        "to": 1.01,
+        "color": "#c1202f"
+      }
+    ],
+    "stand": {
+      "color": "#252d36"
+    },
+    "placket": "#f3f3f2"
+  },
+  "inside": "#efeff0",
+  "pieces": [
+    {
+      "piece": "makers/umbro-1994",
+      "x": 364,
+      "y": 193,
+      "width": 54,
+      "color": "#c1202f",
+      "outline": {
+        "color": "#f3f3f2",
+        "width": 1.6
+      }
+    },
+    {
+      "piece": "crests/manchester-united-1995-away",
+      "x": 616,
+      "y": 197,
+      "width": 90
+    },
+    {
+      "piece": "sponsors/sharp-viewcam-1995",
+      "x": 490,
+      "y": 332,
+      "width": 252
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1995-united-away-inside",
+            "x": 500,
+            "y": 205,
+            "width": 150
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c4db0",
+            "path": "M475.0 146H523.0V186.3H475.0Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994",
+            "x": 499,
+            "y": 166.16,
+            "width": 38.400000000000006,
+            "color": "#e6ecf6"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1995-united-away-weave",
+            "x": 493.3,
+            "y": 495.6,
+            "width": 1837,
+            "color": "#23262d"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#efeff0",
+            "path": "M430 150L464 218L506.7 279L557 216L600 150Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c1202f",
+            "path": "M475.8 250.5L488.8 248.5L506.7 274.0L530.8 247.2L543.8 249.2L516.2 292.0L497.2 292.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b2027",
+            "path": "M482.6 248.5L488.8 248.5L506.7 274.0L530.8 247.2L537.0 247.2L507.9 287.1L505.5 287.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3d4a55",
+            "path": "M450.8 202.0L465.8 208.0L482.5 239.3L498.0 261.9L480.9 256.6L462.0 250.0L449.0 236.0L440.0 214.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3d4a55",
+            "path": "M574.8 199.5L559.8 201.5L556.8 215.5L534.2 240.9L506.8 277.1L529.8 264.2L540.0 252.0L560.0 240.0L585.0 212.0Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1995-united-away-inside",
+            "x": 500,
+            "y": 155,
+            "width": 150
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c4db0",
+            "path": "M476.5 108H521.5V145.8H476.5Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994",
+            "x": 499,
+            "y": 126.9,
+            "width": 36.0,
+            "color": "#e6ecf6"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1995-united-away-weave",
+            "x": 501.7,
+            "y": 416.5,
+            "width": 1750,
+            "color": "#23262d"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#efeff0",
+            "path": "M420 90L453 158L502 221L542 158L585 90Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c1202f",
+            "path": "M467.7 191.8L480.3 189.8L502.0 216.7L519.5 189.8L532.1 191.8L511.1 234.2L492.9 234.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b2027",
+            "path": "M474.2 189.8L480.3 189.8L502.0 216.7L519.5 189.8L525.6 189.8L503.2 229.4L500.8 229.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3d4a55",
+            "path": "M439.2 142.0L453.6 148.0L472.9 180.3L491.2 203.9L473.6 198.2L451.0 190.0L438.0 174.0L430.0 152.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3d4a55",
+            "path": "M556.4 142.0L542.0 144.0L539.0 158.0L521.6 183.5L501.7 219.8L521.2 206.9L530.0 196.0L549.0 180.0L566.0 152.0Z"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/m/manchester-united/old-manchester-united-football-shirt-s1285.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The main photo is laid flat and shows the shirt whole, but turns its greys to blue: the colours follow photos 2 and 4.",
+    "The marks of the cloth were traced from photo 2, where they repeat with every pinstripe and every eleven rows. The lens shapes and waves woven in the plain grey cloth were measured on an enlarged piece of the same photo and drawn with clean edges: on the shirt they are made of small loops, too small for the pictures.",
+    "The pinstripes, the bands and the sponsor have the same size in all the shirts, so the larger ones have more pinstripes and look emptier: the size of photo 2, an M, is between the main photo and it.",
+    "The neck is drawn open, as in the main photo. Buttoned up it shows a straight placket with red edges (photo 4).",
+    "The badges of the league on the sleeves, names and numbers are left out: only some shirts have them.",
+    "The small letters of the neck label are left out: they are the size, which changes, and cannot be read in the pictures.",
+    "The small button and the buttonhole on the turned facings of the neck are left out: they are two or three pixels wide in the pictures and are half hidden by the collar."
+  ]
+}
