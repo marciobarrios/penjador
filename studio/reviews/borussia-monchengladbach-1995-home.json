@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "g27-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c2bd7103dc4f3dfd",
+    "photo": "4a8a4698ec04503d",
+    "shirt": "Borussia Mönchengladbach 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second90-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c2bd7103dc4f3dfd",
+    "photo": "4a8a4698ec04503d",
+    "shirt": "Borussia Mönchengladbach 1995-96 home",
+    "found": [
+      "Collar tape motif: real is a row of spiky eight-pointed cross-stitch stars in green, touching point to point, their tips reaching the two thin white lines; photo and 3d show round dots/octagons alternating with small chequered rectangles. Draw the star on both collar points (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second92-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b0ba4ec65d039f03",
+    "photo": "4a8a4698ec04503d",
+    "shirt": "Borussia Mönchengladbach 1995-96 home",
+    "found": [
+      "collar tape motif: real is a stepped knitted diamond/8-point star repeated in one green between the white lines; generated is a solid round disc with flat two-tone triangles (bowtie links) on both sides, photo and 3d"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix99-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "252393b932ada1eb",
+    "photo": "4a8a4698ec04503d",
+    "shirt": "Borussia Mönchengladbach 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second102-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "252393b932ada1eb",
+    "photo": "4a8a4698ec04503d",
+    "shirt": "Borussia Mönchengladbach 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
