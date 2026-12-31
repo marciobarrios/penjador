@@ -1,0 +1,420 @@
+{
+  "id": "kilmarnock-1998-home",
+  "team": "Kilmarnock",
+  "season": "1998-99",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Puma",
+    "sponsor": "Sports Division",
+    "colors": ["blue", "white"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#eeeeea"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#27429a",
+          "bars": [
+            [461, 64],
+            [333, 64],
+            [589, 64],
+            [140, 129],
+            [717, 90]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#27429a",
+          "bars": [
+            [455, 64],
+            [327, 64],
+            [583, 64],
+            [140, 123],
+            [711, 90]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1998-kilmarnock-diamonds",
+      "opacity": 0.2
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#eeeeea"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#27429a",
+          "path": "M309.3 0.8L-310.7 116.6L-294.1 208.1L325.9 92.3Z"
+        },
+        {
+          "type": "shape",
+          "color": "#27429a",
+          "path": "M337.4 155.3L-282.6 271.1L-271.2 334.1L348.8 218.2Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#27429a",
+          "path": "M309.3 0.8L-310.7 116.6L-294.1 208.1L325.9 92.3Z"
+        },
+        {
+          "type": "shape",
+          "color": "#27429a",
+          "path": "M337.4 155.3L-282.6 271.1L-271.2 334.1L348.8 218.2Z"
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1998-kilmarnock-diamonds",
+      "opacity": 0.2
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#eeeeea",
+              "width": 24,
+              "path": "M31.2 93.3L36.6 123.0L43.6 142.2L49.8 161.5L55.0 181.0L59.0 200.8L62.2 220.6L64.6 240.7L66.1 260.9L67.6 281.0L69.4 301.2L74.8 330.9"
+            },
+            {
+              "type": "line",
+              "color": "#27429a",
+              "width": 13,
+              "path": "M49.4 90.0L54.8 119.7L61.8 138.9L68.0 158.2L73.2 177.7L77.2 197.5L80.4 217.3L82.8 237.4L84.3 257.5L85.8 277.7L87.6 297.8L93.0 327.5"
+            },
+            {
+              "type": "line",
+              "color": "#c9ccd6",
+              "width": 1.0,
+              "path": "M43.0 91.2L48.4 120.9L55.4 140.1L61.6 159.4L66.8 178.9L70.8 198.6L74.0 218.5L76.4 238.5L77.9 258.7L79.4 278.9L81.2 299.0L86.6 328.7"
+            },
+            {
+              "type": "line",
+              "color": "#1c3278",
+              "width": 1.0,
+              "path": "M55.8 88.9L61.2 118.6L68.2 137.7L74.4 157.1L79.6 176.6L83.6 196.3L86.8 216.2L89.2 236.2L90.6 256.4L92.2 276.6L94.0 296.7L99.4 326.4"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "line",
+              "color": "#eeeeea",
+              "width": 24,
+              "path": "M32.8 93.0L38.2 122.7L43.3 142.3L48.7 161.7L54.0 181.2L58.3 200.9L61.3 220.8L63.3 240.9L64.9 261.1L66.8 281.2L69.2 301.2L74.6 330.9"
+            },
+            {
+              "type": "line",
+              "color": "#27429a",
+              "width": 13,
+              "path": "M51.0 89.7L56.4 119.4L61.5 139.0L66.9 158.4L72.2 177.9L76.5 197.6L79.5 217.5L81.5 237.6L83.1 257.7L85.0 277.9L87.4 297.9L92.8 327.6"
+            },
+            {
+              "type": "line",
+              "color": "#c9ccd6",
+              "width": 1.0,
+              "path": "M44.6 90.9L50.0 120.6L55.1 140.1L60.5 159.6L65.8 179.1L70.1 198.8L73.2 218.7L75.1 238.7L76.7 258.9L78.6 279.0L81.0 299.0L86.4 328.7"
+            },
+            {
+              "type": "line",
+              "color": "#1c3278",
+              "width": 1.0,
+              "path": "M57.4 88.6L62.8 118.3L67.9 137.8L73.3 157.3L78.6 176.8L82.9 196.4L85.9 216.3L87.9 236.4L89.5 256.6L91.4 276.7L93.8 296.7L99.2 326.4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#eeeeea",
+              "width": 24,
+              "path": "M33.2 93.0L38.6 122.7L41.2 142.7L44.2 162.5L47.9 182.3L51.7 202.1L55.4 221.9L58.9 241.7L62.5 261.5L66.2 281.3L69.7 301.1L75.1 330.8"
+            },
+            {
+              "type": "line",
+              "color": "#27429a",
+              "width": 13,
+              "path": "M51.4 89.7L56.8 119.4L59.4 139.3L62.4 159.2L66.1 179.0L69.9 198.8L73.6 218.6L77.1 238.4L80.7 258.2L84.4 278.0L87.9 297.8L93.3 327.5"
+            },
+            {
+              "type": "line",
+              "color": "#c9ccd6",
+              "width": 1.0,
+              "path": "M45.0 90.8L50.4 120.5L53.0 140.5L56.1 160.4L59.7 180.2L63.5 199.9L67.2 219.7L70.7 239.5L74.3 259.3L78.0 279.1L81.5 299.0L86.9 328.7"
+            },
+            {
+              "type": "line",
+              "color": "#1c3278",
+              "width": 1.0,
+              "path": "M57.8 88.5L63.2 118.2L65.8 138.2L68.8 158.1L72.5 177.9L76.3 197.6L80.0 217.4L83.5 237.2L87.1 257.0L90.8 276.8L94.3 296.6L99.7 326.3"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "line",
+              "color": "#eeeeea",
+              "width": 24,
+              "path": "M32.8 93.0L38.2 122.7L40.4 142.8L43.0 162.8L46.1 182.7L49.7 202.5L53.9 222.2L57.9 241.9L61.5 261.7L64.7 281.6L68.0 301.4L73.4 331.1"
+            },
+            {
+              "type": "line",
+              "color": "#27429a",
+              "width": 13,
+              "path": "M51.0 89.7L56.4 119.4L58.6 139.5L61.2 159.5L64.3 179.4L67.9 199.1L72.1 218.9L76.1 238.6L79.7 258.4L82.9 278.2L86.2 298.1L91.6 327.8"
+            },
+            {
+              "type": "line",
+              "color": "#c9ccd6",
+              "width": 1.0,
+              "path": "M44.6 90.9L50.0 120.6L52.2 140.7L54.8 160.6L57.9 180.5L61.5 200.3L65.7 220.0L69.7 239.7L73.3 259.5L76.5 279.4L79.8 299.3L85.2 329.0"
+            },
+            {
+              "type": "line",
+              "color": "#1c3278",
+              "width": 1.0,
+              "path": "M57.4 88.6L62.8 118.3L64.9 138.3L67.6 158.3L70.7 178.2L74.3 198.0L78.5 217.7L82.5 237.4L86.1 257.2L89.3 277.1L92.6 296.9L98.0 326.6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#27429a",
+    "buttoned": true,
+    "placket": "#eeeeea",
+    "stand": {
+      "color": "#223a86"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#ecece8",
+            "width": 9.6,
+            "path": "M380.3 65.6L412.9 264.7"
+          },
+          {
+            "type": "line",
+            "color": "#ecece8",
+            "width": 9.6,
+            "path": "M621.7 70.1L609.5 266.5"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eeeeea",
+            "path": "M398 130L608 130L608 335L398 335Z"
+          },
+          {
+            "type": "shape",
+            "color": "#27429a",
+            "path": "M467.2 190H529.8V335H467.2Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfe1e6",
+            "path": "M416 150L590 150L590 194L503 283L416 194Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfe1e6",
+            "path": "M398 130L608 130L608 176L503 283L398 176Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0f0ec",
+            "path": "M415 216L441 216L503 277L565 216L591 216L503 303Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3c6c9",
+            "width": 1,
+            "path": "M503 277L484.5 284.5"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#ecece8",
+            "width": 9.6,
+            "path": "M381.1 22.3L425.5 206.8"
+          },
+          {
+            "type": "line",
+            "color": "#ecece8",
+            "width": 9.6,
+            "path": "M605.3 20.0L574.7 201.7"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eeeeea",
+            "path": "M400.2 71.9L601.8 71.9L601.8 268.7L400.2 268.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#27429a",
+            "path": "M470 190H532V335H470Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfe1e6",
+            "path": "M417.5 91.1L584.5 91.1L584.5 133.4L501.0 218.8L417.5 133.4Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfe1e6",
+            "path": "M400.2 71.9L601.8 71.9L601.8 116.1L501.0 218.8L400.2 116.1Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0f0ec",
+            "path": "M416.5 154.5L441.5 154.5L501.0 213.0L560.5 154.5L585.5 154.5L501.0 238.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3c6c9",
+            "width": 1,
+            "path": "M501.0 213.0L483.2 220.2"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#dfe1e6",
+  "pieces": [
+    {
+      "piece": "makers/puma-1998-kilmarnock",
+      "x": 364,
+      "y": 280,
+      "width": 55,
+      "color": "#e3cb2e"
+    },
+    {
+      "piece": "crests/kilmarnock-1998",
+      "x": 618,
+      "y": 272,
+      "width": 63
+    },
+    {
+      "piece": "sponsors/sports-division-1998-kilmarnock",
+      "x": 490,
+      "y": 394,
+      "width": 195
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/k/kilmarnock/old-kilmarnock-football-shirt-s15445.html"],
+  "differences": [],
+  "notes": [
+    "The photos show the shirt on mannequins, so sizes come from the width of the stripes: the sponsor is three stripes wide and the crest is one.",
+    "The sleeves hang in every photo: their stripes were read from the first two photos and laid along the open sleeve.",
+    "No photo shows the inside of the neck or its label, so the inside is plain and has no label.",
+    "The diamonds of the shiny weave are drawn faintly; the photos show them only up close."
+  ]
+}

@@ -1,0 +1,619 @@
+{
+  "id": "fc-hansa-rostock-1999-home",
+  "team": "FC Hansa Rostock",
+  "season": "1999-00",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "Kia",
+    "colors": ["white", "blue"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f1f1ef"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#1e469b",
+          "bars": [[415, 157]]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#1e469b",
+          "bars": [[410, 158.5]]
+        }
+      ]
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#55607a",
+      "start": 294,
+      "every": 3.6,
+      "width": 1.1,
+      "opacity": 0.12
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f3f3f1",
+          "path": "M196 200H294V800H196Z"
+        },
+        {
+          "type": "line",
+          "color": "#c3c6cb",
+          "width": 1.2,
+          "path": "M294 220V800"
+        },
+        {
+          "type": "shape",
+          "color": "#1e469b",
+          "path": "M416 140C409.3 141.5 389.0 144.3 376 149C363.0 153.7 348.7 161.0 338 168C327.3 175.0 319.3 183.3 312 191C304.7 198.7 297.0 210.2 294 214L50 226L-450 218V-10H416Z"
+        },
+        {
+          "type": "line",
+          "color": "#17387f",
+          "width": 1,
+          "path": "M294 214L50 226"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f3f3f1",
+          "path": "M196 200H294V800H196Z"
+        },
+        {
+          "type": "line",
+          "color": "#c3c6cb",
+          "width": 1.2,
+          "path": "M294 220V800"
+        },
+        {
+          "type": "shape",
+          "color": "#1e469b",
+          "path": "M406 141.500C409.3 141.5 389.0 144.3 376 149C363.0 153.7 348.7 161.0 338 168C327.3 175.0 319.3 183.3 312 191C304.7 198.7 297.0 210.2 294 214L50 226L-450 218V-10H416Z"
+        },
+        {
+          "type": "line",
+          "color": "#17387f",
+          "width": 1,
+          "path": "M294 214L50 226"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#17387f",
+          "width": 1,
+          "path": "M415 141V800M572 141V800"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#17387f",
+          "width": 1,
+          "path": "M410 141V800M568.5 141V800"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#a8385c",
+          "at": [11.5, 27.5, 43.5],
+          "width": 9.6
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f3f3f1",
+          "at": [11.5, 27.5, 43.5],
+          "width": 7.8
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#a8385c",
+          "at": [18.5, 34.5, 50.5],
+          "width": 9.6
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f3f3f1",
+          "at": [18.5, 34.5, 50.5],
+          "width": 7.8
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#c2324a",
+          "width": 3,
+          "path": "M416 140C409.3 141.5 389.0 144.3 376 149C363.0 153.7 348.7 161.0 338 168C327.3 175.0 319.3 183.3 312 191C304.7 198.7 300.3 205.0 294 214C287.7 223.0 280.8 234.2 274 245C267.2 255.8 261.0 268.5 253 279C245.0 289.5 235.5 299.0 226 308C216.5 317.0 201.0 328.8 196 333"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#c2324a",
+          "width": 3,
+          "path": "M406 141.500C409.3 141.5 389.0 144.3 376 149C363.0 153.7 348.7 161.0 338 168C327.3 175.0 319.3 183.3 312 191C304.7 198.7 300.3 205.0 294 214C287.7 223.0 280.8 234.2 274 245C267.2 255.8 261.0 268.5 253 279C245.0 289.5 235.5 299.0 226 308C216.5 317.0 201.0 328.8 196 333"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f3f3f1"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1e469b",
+          "path": "M416 140C409.3 141.5 389.0 144.3 376 149C363.0 153.7 348.7 161.0 338 168C327.3 175.0 319.3 183.3 312 191C304.7 198.7 297.0 210.2 294 214L50 226L-450 218V-10H416Z"
+        },
+        {
+          "type": "line",
+          "color": "#17387f",
+          "width": 1,
+          "path": "M294 214L50 226"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1e469b",
+          "path": "M406 141.500C409.3 141.5 389.0 144.3 376 149C363.0 153.7 348.7 161.0 338 168C327.3 175.0 319.3 183.3 312 191C304.7 198.7 297.0 210.2 294 214L50 226L-450 218V-10H416Z"
+        },
+        {
+          "type": "line",
+          "color": "#17387f",
+          "width": 1,
+          "path": "M294 214L50 226"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#a8385c",
+          "at": [11.5, 27.5, 43.5],
+          "width": 9.6
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f3f3f1",
+          "at": [11.5, 27.5, 43.5],
+          "width": 7.8
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#c2324a",
+              "width": 3,
+              "path": "M417 141C410.3 142.5 390.0 145.3 377 150C364.0 154.7 349.7 162.0 339 169C328.3 176.0 320.3 184.3 313 192C305.7 199.7 301.3 206.0 295 215C288.7 224.0 281.8 235.2 275 246C268.2 256.8 262.0 269.5 254 280C246.0 290.5 236.5 300.0 227 309C217.5 318.0 202.0 329.8 197 334"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "line",
+              "color": "#c2324a",
+              "width": 3,
+              "path": "M416.8 140.8C410.1 142.3 389.8 145.1 376.8 149.8C363.8 154.5 349.5 161.8 338.8 168.8C328.1 175.8 320.1 184.1 312.8 191.8C305.5 199.5 301.1 205.8 294.8 214.8C288.5 223.8 281.6 235.0 274.8 245.8C268.0 256.6 261.8 269.3 253.8 279.8C245.8 290.3 236.3 299.8 226.8 308.8C217.3 317.8 201.8 329.6 196.8 333.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#a8385c",
+          "at": [18.5, 34.5, 50.5],
+          "width": 9.6
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f3f3f1",
+          "at": [18.5, 34.5, 50.5],
+          "width": 7.8
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#c2324a",
+              "width": 3,
+              "path": "M416 140C409.3 141.5 389.0 144.3 376 149C363.0 153.7 348.7 161.0 338 168C327.3 175.0 319.3 183.3 312 191C304.7 198.7 300.3 205.0 294 214C287.7 223.0 280.8 234.2 274 245C267.2 255.8 261.0 268.5 253 279C245.0 289.5 235.5 299.0 226 308C216.5 317.0 201.0 328.8 196 333"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "line",
+              "color": "#c2324a",
+              "width": 3,
+              "path": "M416 140C409.3 141.5 389.0 144.3 376 149C363.0 153.7 348.7 161.0 338 168C327.3 175.0 319.3 183.3 312 191C304.7 198.7 300.3 205.0 294 214C287.7 223.0 280.8 234.2 274 245C267.2 255.8 261.0 268.5 253 279C245.0 289.5 235.5 299.0 226 308C216.5 317.0 201.0 328.8 196 333"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#aeb9d6",
+      "at": [13],
+      "width": 1,
+      "opacity": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#f2f1ec",
+    "buttoned": true,
+    "placket": "#1e469b",
+    "stand": {
+      "color": "#efeee9"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#27479b",
+            "width": 5,
+            "path": "M372.4 66.9L405.0 266.0"
+          },
+          {
+            "type": "line",
+            "color": "#bf2f45",
+            "width": 6.8,
+            "path": "M380.7 65.6L413.2 264.7"
+          },
+          {
+            "type": "line",
+            "color": "#27479b",
+            "width": 5,
+            "path": "M389.0 64.2L421.5 263.3"
+          },
+          {
+            "type": "line",
+            "color": "#27479b",
+            "width": 5,
+            "path": "M629.7 70.6L617.5 267.0"
+          },
+          {
+            "type": "line",
+            "color": "#bf2f45",
+            "width": 6.8,
+            "path": "M621.3 70.0L609.1 266.4"
+          },
+          {
+            "type": "line",
+            "color": "#27479b",
+            "width": 5,
+            "path": "M612.9 69.5L600.7 265.9"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1e469b",
+            "path": "M398 130L608 130L608 335L398 335Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e4e6",
+            "path": "M416 150L590 150L590 194L503 281L416 194Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e4e6",
+            "path": "M398 130L608 130L608 174L503 281L398 174Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8ba6d8",
+            "path": "M398 130L608 130L608 199L398 204Z"
+          },
+          {
+            "type": "line",
+            "color": "#d58a9d",
+            "width": 1.8,
+            "path": "M398 204L608 199"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f2f1ec",
+            "path": "M409 212L435 212L503 272L571 212L597 212L503 303Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c5c2",
+            "width": 1.1,
+            "path": "M503 272L478 282.5"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1999-hansa-rostock-neck-label",
+            "x": 500,
+            "y": 180,
+            "width": 33
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#27479b",
+            "width": 5,
+            "path": "M373.4 24.2L417.7 208.7"
+          },
+          {
+            "type": "line",
+            "color": "#bf2f45",
+            "width": 6.8,
+            "path": "M381.5 22.2L425.9 206.8"
+          },
+          {
+            "type": "line",
+            "color": "#27479b",
+            "width": 5,
+            "path": "M389.7 20.3L434.1 204.8"
+          },
+          {
+            "type": "line",
+            "color": "#27479b",
+            "width": 5,
+            "path": "M613.2 21.3L582.6 203.1"
+          },
+          {
+            "type": "line",
+            "color": "#bf2f45",
+            "width": 6.8,
+            "path": "M604.9 19.9L574.3 201.7"
+          },
+          {
+            "type": "line",
+            "color": "#27479b",
+            "width": 5,
+            "path": "M596.6 18.6L566.0 200.3"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1e469b",
+            "path": "M398.2 71.9L599.8 71.9L599.8 268.7L398.2 268.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e4e6",
+            "path": "M415.5 91.1L582.5 91.1L582.5 133.4L499.0 216.9L415.5 133.4Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e4e6",
+            "path": "M398.2 71.9L599.8 71.9L599.8 114.2L499.0 216.9L398.2 114.2Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8ba6d8",
+            "path": "M398.2 71.9L599.8 71.9L599.8 138.2L398.2 143.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#d58a9d",
+            "width": 1.8,
+            "path": "M398.2 143.0L599.8 138.2"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f2f1ec",
+            "path": "M408.8 150.6L433.7 150.6L499.0 208.2L564.3 150.6L589.2 150.6L499.0 238.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c5c2",
+            "width": 1.1,
+            "path": "M499.0 208.2L475.0 218.3"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1999-hansa-rostock-neck-label",
+            "x": 497,
+            "y": 133,
+            "width": 30
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e6e4e6",
+  "pieces": [
+    {
+      "piece": "makers/adidas-bars",
+      "x": 362,
+      "y": 262,
+      "width": 46,
+      "color": "#234692"
+    },
+    {
+      "piece": "crests/hansa-rostock-1999",
+      "x": 619,
+      "y": 266,
+      "width": 70
+    },
+    {
+      "piece": "sponsors/kia-1999-hansa-rostock",
+      "x": 489,
+      "y": 336,
+      "width": 111
+    },
+    {
+      "piece": "sponsors/kia-motors-1999-hansa-rostock",
+      "x": 489,
+      "y": 396,
+      "width": 186
+    },
+    {
+      "piece": "makers/adidas-1999-hansa-rostock-tag",
+      "x": 246,
+      "y": 655,
+      "width": 40
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/h/hansa-rostock/old-hansa-rostock-football-shirt-s13176.html",
+    "https://www.oldfootballshirts.com/en/teams/h/hansa-rostock/old-hansa-rostock-football-shirt-s5403.html",
+    "https://commons.wikimedia.org/wiki/File:F.C._Hansa_Rostock_Logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "The main photo is of 1999-2000, laid flat. The page has no close photo of this season, so the collar, the piping and the sleeves were also checked on the shirt of 1998-99, which is the same with another sponsor (photos 3 and 4). Photo 4 is a child's size, whose crest and sponsor look larger: sizes follow photo 1.",
+    "The badge of the Bundesliga on the sleeve, the signature and the name and number of the back belong to the player's shirt and are left out, as in the other shirts.",
+    "The small words of the label near the hem, under adidas and at its foot, cannot be read in the photos: they are drawn as lines.",
+    "The leaves of the collar of the template are wider than the real ones, so there is more white beside the three stripes, whose own widths were measured.",
+    "The front and the shoulders are of a shiny ribbed satin. The ribs are drawn, but the templates have the light of a matt cloth."
+  ]
+}
