@@ -60,8 +60,8 @@
         {
           "type": "shoulder-lines",
           "color": "#19191b",
-          "at": [-4.0],
-          "width": 16
+          "at": [-24.0],
+          "width": 56
         },
         {
           "type": "shoulder-lines",
@@ -85,14 +85,46 @@
         {
           "type": "shoulder-lines",
           "color": "#19191b",
-          "at": [17.0],
-          "width": 58
+          "at": [-3.0],
+          "width": 98
         },
         {
           "type": "shoulder-lines",
           "color": "#19191b",
           "at": [131.5],
           "width": 57
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#19191b",
+          "path": "M200 60L204.5 94L208.2 106L209.8 118L209.2 137L210 158L209.3 178L207.4 208L204.4 239L201.6 260L196.6 290L192 320L188 340V360H300V60Z"
+        },
+        {
+          "type": "shape",
+          "color": "#19191b",
+          "path": "M768.5 60L767.2 95L766 118L765.6 137L767.2 160L768.4 190L769.8 225L774 255L778.4 286L783.4 316L787 335V360H680V60Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M240 116L247 137L251.4 164L254.2 191L254.4 205L252 232L248.6 254L242.4 275L234.4 297L228 312L226 322H270V116Z"
+        },
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M752.5 104L750.5 116L747.8 131L741.4 159L738 186L737.2 199L738.6 219L742.4 247L748 272L754 290L757 299H720V104Z"
         }
       ]
     },

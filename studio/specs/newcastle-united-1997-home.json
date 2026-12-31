@@ -191,6 +191,16 @@
     ],
     "3d": [
       {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19181a",
+            "path": "M578 74H588.4V98L584.5 93H578Z"
+          }
+        ]
+      },
+      {
         "on": ["inside"],
         "layers": [
           {
@@ -280,6 +290,7 @@
   "notes": [
     "The back is longer than the front and shows under the hem, with the words \"Newcastle United\" on a scroll. Only the front is drawn.",
     "The cloth has a pattern in its own colour, columns of chevrons with the crest between them; its scale comes from the photos where it shines.",
+    "In the 3D picture the outline dips two or three pixels where the left end of the collar meets the shoulder. That outline belongs to the template of the round neck, shared with other shirts.",
     "League badges, cup words, name and number are left out."
   ]
 }

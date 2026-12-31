@@ -44,6 +44,32 @@
       "color": "#15162a",
       "at": [8, 24, 40],
       "width": 7.6
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#e9e8e2",
+          "at": [24, 31],
+          "width": 1,
+          "dash": [3, 1.1]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#e9e8e2",
+          "at": [18, 25],
+          "width": 1,
+          "dash": [3, 1.1]
+        }
+      ]
     }
   ],
   "collar": {
@@ -68,9 +94,9 @@
     },
     {
       "piece": "makers/registered-mark",
-      "x": 382.45,
-      "y": 216.3,
-      "width": 3.6,
+      "x": 376.3,
+      "y": 215.9,
+      "width": 4.4,
       "color": "#c9c9cc"
     },
     {
