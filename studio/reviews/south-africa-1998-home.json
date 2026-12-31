@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "fifth176-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "16783e3f15d4152e",
+    "photo": "4bc3aa496eb32c36",
+    "shirt": "South Africa 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third179-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "16783e3f15d4152e",
+    "photo": "4bc3aa496eb32c36",
+    "shirt": "South Africa 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
