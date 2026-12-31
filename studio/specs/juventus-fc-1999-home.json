@@ -1,0 +1,454 @@
+{
+  "id": "juventus-fc-1999-home",
+  "team": "Juventus FC",
+  "season": "1999-00",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Kappa",
+    "sponsor": "D+",
+    "colors": ["black", "white"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f6f5f3"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#141316",
+      "bars": [
+        [223, 46],
+        [320.5, 47],
+        [417, 47],
+        [516, 47],
+        [612.5, 47],
+        [711, 46]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#141316",
+      "path": "M100 0H269V400L223.500 385L196 296H100Z"
+    },
+    {
+      "type": "shape",
+      "color": "#141316",
+      "path": "M880 0H711V400L757 385L782 296H880Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6f5f3",
+      "path": "M398 258H584V384H398Z"
+    },
+    {
+      "type": "line",
+      "color": "#a5a3a4",
+      "width": 0.8,
+      "path": "M200 712H790"
+    },
+    {
+      "type": "shape",
+      "color": "#d3d2d3",
+      "path": "M200 737H790V746H200Z"
+    },
+    {
+      "type": "shape",
+      "color": "#55545a",
+      "path": "M223 737H269V746H223Z"
+    },
+    {
+      "type": "shape",
+      "color": "#55545a",
+      "path": "M320.5 737H367.5V746H320.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#55545a",
+      "path": "M417 737H464V746H417Z"
+    },
+    {
+      "type": "shape",
+      "color": "#55545a",
+      "path": "M516 737H563V746H516Z"
+    },
+    {
+      "type": "shape",
+      "color": "#55545a",
+      "path": "M612.5 737H659.5V746H612.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#55545a",
+      "path": "M711 737H757V746H711Z"
+    },
+    {
+      "type": "line",
+      "color": "#8b8a8d",
+      "width": 1.4,
+      "path": "M200 737H790"
+    },
+    {
+      "type": "shape",
+      "color": "#0d0d0f",
+      "path": "M200 745H790V762H200Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#141316"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f6f5f3",
+          "path": "M209 122L37.7 156.1L-412.7 234.1L-405.4 276.3L45.5 198.3L214 163Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f6f5f3",
+          "path": "M217 208L53.0 239.4L-398.2 317.4L-391.4 356.6L60.2 278.6L226 246Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f6f5f3",
+          "path": "M209 122L37.7 156.1L-412.7 234.1L-405.4 276.3L45.5 198.3L214 163Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f6f5f3",
+          "path": "M217 208L53.0 239.4L-398.2 317.4L-391.4 356.6L60.2 278.6L226 246Z"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "makers/kappa-omini-side",
+      "color": "#f6f5f3",
+      "at": 5,
+      "width": 31,
+      "every": 52,
+      "starts": [900, 32]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#141316",
+      "at": [12],
+      "width": 26
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f6f5f3",
+      "at": [3],
+      "width": 17
+    },
+    {
+      "type": "shape",
+      "color": "#c8202c",
+      "path": "M917 117L925 118.500L923 128L915 126.500Z"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#b9b7b5",
+      "at": [11.5],
+      "width": 0.7
+    }
+  ],
+  "collar": {
+    "color": "#f6f5f3",
+    "stand": {
+      "color": "#131215",
+      "trims": [
+        {
+          "from": 0.78,
+          "to": 1,
+          "color": "#f6f5f3"
+        }
+      ]
+    },
+    "placket": "#f6f5f3"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17161a",
+            "path": "M440 222Q505 246 570 222V320H440Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a1a1e",
+            "path": "M420 135H582V159.500Q540 163.500 500 163.500Q460 163.500 420 158Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 447,
+            "y": 153,
+            "width": 21,
+            "rotate": 5,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 482,
+            "y": 157,
+            "width": 21,
+            "rotate": 2,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 519,
+            "y": 157,
+            "width": 21,
+            "rotate": -2,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 555,
+            "y": 153,
+            "width": 21,
+            "rotate": -5,
+            "color": "#e6e5e3"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1995-gara-label",
+            "x": 499,
+            "y": 181,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17161a",
+            "path": "M497 262H514L505 275.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f5f3",
+            "path": "M556 214H584L587 222.500L512 311L503 303Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c7c5",
+            "width": 0.9,
+            "path": "M587 224L512 311"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17161a",
+            "path": "M462 184Q494 202 526 184L501 221Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a1a1e",
+            "path": "M415 85H575V113Q540 119.500 499 119.500Q460 119.500 415 112Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 455,
+            "y": 109,
+            "width": 21,
+            "rotate": 6,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 485,
+            "y": 113,
+            "width": 21,
+            "rotate": 2,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 515,
+            "y": 113,
+            "width": 21,
+            "rotate": -2,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 544,
+            "y": 109,
+            "width": 21,
+            "rotate": -6,
+            "color": "#e6e5e3"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1995-gara-label",
+            "x": 498,
+            "y": 136,
+            "width": 43
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#ecebea",
+  "pieces": [
+    {
+      "piece": "makers/kappa-omini-1997",
+      "x": 403,
+      "y": 213,
+      "width": 62,
+      "color": "#131215",
+      "outline": {
+        "color": "#f6f5f3",
+        "width": 1.3
+      }
+    },
+    {
+      "piece": "crests/juventus-1999-chest",
+      "x": 587,
+      "y": 212,
+      "width": 43
+    },
+    {
+      "piece": "sponsors/d-plus-1999-juventus",
+      "x": 491,
+      "y": 321,
+      "width": 172
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 236,
+      "y": 753.5,
+      "width": 24,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 282,
+      "y": 753.5,
+      "width": 24,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 328,
+      "y": 753.5,
+      "width": 24,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 374,
+      "y": 753.5,
+      "width": 24,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 420,
+      "y": 753.5,
+      "width": 24,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 466,
+      "y": 753.5,
+      "width": 24,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 512,
+      "y": 753.5,
+      "width": 24,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 558,
+      "y": 753.5,
+      "width": 24,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 604,
+      "y": 753.5,
+      "width": 24,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 650,
+      "y": 753.5,
+      "width": 24,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 696,
+      "y": 753.5,
+      "width": 24,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 742,
+      "y": 753.5,
+      "width": 24,
+      "color": "#e6e5e3"
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/j/juventus/old-juventus-football-shirt-s3046.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from photo 1 (a short-sleeved shirt laid flat), checked with the photos of the other shirts of the same page, some with long sleeves.",
+    "The sponsor of the shirt is the digital television D+, with its line LIBERTÀ DIGITALE.",
+    "The Kappa figures of the band run along the very top of the sleeve, so half of each pair is behind when the shirt lies flat. Here a little more of the second figure is seen.",
+    "The badge of the Lega Calcio on the sleeve of some of the shirts was added for matches and is left out.",
+    "The small red tag near the end of the left sleeve of the wearer is on photo 1 only.",
+    "The real shirt has a longer back that ends in a black tape with the word Kappa. The template has front and back of the same length, so the end of the back is drawn on the last part of the front, straight and not curved.",
+    "The shoulders of the template are wider than those of the real shirt, so the outer black stripe is wider above the armpit."
+  ]
+}
