@@ -37,5 +37,55 @@
     "isRightShirt": true,
     "guessed": [],
     "isRequestDone": null
+  },
+  {
+    "reviewer": "fix81-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4b3704e26bec3220",
+    "photo": "71c26abafd2e9a4b",
+    "shirt": "Newcastle United 1995-97 home",
+    "found": [
+      "Sleeve ends (photo and 3d): the real sleeves end in two rows of white contrast stitching, clear across the black bands (main photo and laid-flat photo); ours have no stitching at the sleeve ends, although the body hem has it."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix84-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "347f553faaac50a3",
+    "photo": "71c26abafd2e9a4b",
+    "shirt": "Newcastle United 1995-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second92-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "236b9c6f00588934",
+    "photo": "71c26abafd2e9a4b",
+    "shirt": "Newcastle United 1995-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second94-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "236b9c6f00588934",
+    "photo": "71c26abafd2e9a4b",
+    "shirt": "Newcastle United 1995-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
   }
 ]
