@@ -1,0 +1,123 @@
+[
+  {
+    "reviewer": "next241-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ba2139a179c35442",
+    "photo": "5d9152050fb0f69a",
+    "shirt": "AJ Auxerre 1999-00 home",
+    "found": [
+      "Sponsor height, both pictures: PlayStation sits too high under the crest and maker. In the real shirt the gap from the bottom tip of the crest to the top of the 'o' of 'tion' is about 0.68 of the crest height (and the adidas-to-'ay' gap about 2.3 logo heights); in ours it is about 0.32 (1.8). Keep crest and adidas and move the sponsor down by about 0.35 of the crest height (about 55 px of the 1400 px photo picture)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next243-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "57bcd93b812ef418",
+    "photo": "5d9152050fb0f69a",
+    "shirt": "AJ Auxerre 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next246-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "57bcd93b812ef418",
+    "photo": "5d9152050fb0f69a",
+    "shirt": "AJ Auxerre 1999-00 home",
+    "found": [
+      "Blue (photo and 3d): the real blue of collar, crest, sponsor and stripes is a navy royal blue (sampled about 41,47,98 on the collar and 52,61,116 on the sponsor, under a white of about 190,192,200, so green is above red); the pictures use a brighter violet blue (about 54,50,139, red above green). Make it a little darker and less violet. Small."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next248-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b04ded2e4583448d",
+    "photo": "5d9152050fb0f69a",
+    "shirt": "AJ Auxerre 1999-00 home",
+    "found": [
+      "Cloth pinstripes (photo and 3d): in the real shirt each group is five or six thin lines at one even spacing, about 0.09 of the chest wide, with a plain gap between groups. The generated groups are three tight pairs of dotted lines with wider gaps between the pairs, so they read as double lines. Draw each group as evenly spaced single lines; the group width and repeat are about right."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next251-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f143491f4aa18b1d",
+    "photo": "5d9152050fb0f69a",
+    "shirt": "AJ Auxerre 1999-00 home",
+    "found": [
+      "Cloth pinstripes (photo and 3d): the real groups of about 6 fine lines repeat every ~72 px of the 810 px photo (0.80 of the adidas logo width, ~0.12 of the chest) with lines ~8 px apart; ours repeat every 1.07 logo widths (0.16 of the chest) with lines 0.020 of the chest apart, so they are about a third too coarse, with wider groups and wider plain gaps."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next254-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c262eddb6b994584",
+    "photo": "5d9152050fb0f69a",
+    "shirt": "AJ Auxerre 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next255-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c262eddb6b994584",
+    "photo": "5d9152050fb0f69a",
+    "shirt": "AJ Auxerre 1999-00 home",
+    "found": [
+      "Sponsor (photo and 3d): PlayStation is about 10% small against the maker and crest. Real S-to-n width is about 3.5 adidas-logo widths and the S is about 1.0 logo width tall; photo and 3d give about 3.2 and 0.9. Enlarge the word about 10%.",
+      "Raglan piping (photo and 3d): the real blue pipings run down to about the level of the sponsor's top, well below the bottom of the crest. Generated ones stop level with the bottom of the crest; lengthen them to the sponsor's top."
+    ],
+    "isRightShirt": true,
+    "guessed": [
+      "inside of the collar is hidden by the dummy's neck"
+    ],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next258-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b1fc994729ed8516",
+    "photo": "5d9152050fb0f69a",
+    "shirt": "AJ Auxerre 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next261-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b1fc994729ed8516",
+    "photo": "5d9152050fb0f69a",
+    "shirt": "AJ Auxerre 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

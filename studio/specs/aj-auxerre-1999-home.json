@@ -9,7 +9,7 @@
     "colors": ["white", "blue"],
     "pattern": "solid"
   },
-  "status": "draft",
+  "status": "approved",
   "cut": "v",
   "looseSleeves": true,
   "body": [
