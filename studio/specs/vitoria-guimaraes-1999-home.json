@@ -1,0 +1,307 @@
+{
+  "id": "vitoria-guimaraes-1999-home",
+  "team": "Vitória S.C.",
+  "season": "1999-00",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "Bayer Milraz",
+    "colors": ["white", "black"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5f5f6"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1999-guimaraes-mesh",
+      "opacity": 0.16
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#121216",
+          "at": [26, 44, 62],
+          "width": 9
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#121216",
+          "at": [26, 44, 62],
+          "width": 9
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#121216",
+      "width": 2,
+      "path": "M396 130C362 138 333 160 298 209C262 258 240 310 190 345"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 597,
+        "width": 421
+      },
+      "layers": [
+        {
+          "type": "line",
+          "color": "#121216",
+          "width": 2,
+          "path": "M579 130C613 138 642 160 677 209C713 258 735 310 785 345"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5f5f6"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1999-guimaraes-mesh",
+      "opacity": 0.16
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#121216",
+          "at": [26, 44, 62],
+          "width": 9
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/liga-1999-guimaraes-sleeve-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#121216",
+          "at": [26, 44, 62],
+          "width": 9
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/liga-1999-guimaraes-sleeve-3d"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#121216",
+          "width": 2,
+          "path": "M396 132.3C362 140.3 333 162.3 298 211.3C262 260.3 240 312.3 190 347.3"
+        },
+        {
+          "type": "line",
+          "color": "#121216",
+          "width": 2,
+          "path": "M579 130C613 138 642 160 677 209C713 258 735 310 785 345"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#121216",
+    "trims": [
+      {
+        "from": 0.6,
+        "to": 1,
+        "color": "#f5f5f6"
+      },
+      {
+        "from": 0.82,
+        "to": 0.88,
+        "color": "#16294a"
+      },
+      {
+        "from": 0.68,
+        "to": 0.74,
+        "color": "#16294a"
+      }
+    ],
+    "stand": {
+      "color": "#121216"
+    },
+    "placket": "#f5f5f6",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f5f6",
+            "path": "M400 190H610V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#33343a",
+            "width": 1.1,
+            "path": "M432 209Q502 207 572 210"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#121216",
+            "path": "M416 158L436 178L462 205L483 232L500.8 266Q490 266.5 478 271L456 232L422 176Z"
+          },
+          {
+            "type": "shape",
+            "color": "#121216",
+            "path": "M592 158L572 178L546 205L528 228L515 243L503.4 266Q514 267 526 273L548 228L592 166Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9cbd0",
+            "width": 1,
+            "path": "M478 271.6Q490 267 502 266.6Q514 267.6 526 273.6"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#121216",
+            "path": "M441 214H453V227H441Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f5f6",
+            "path": "M400 100H610V270H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#33343a",
+            "width": 1.1,
+            "path": "M431 149Q501 147 571 150"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#121216",
+            "path": "M415 98L435 118L461 145L482 172L499.8 206Q489 206.5 477 211L455 172L421 116Z"
+          },
+          {
+            "type": "shape",
+            "color": "#121216",
+            "path": "M591 98L571 118L545 145L527 168L514 183L502.4 206Q513 207 525 213L547 168L591 106Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9cbd0",
+            "width": 1,
+            "path": "M477 211.6Q489 207 501 206.6Q513 207.6 525 213.6"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#121216",
+            "path": "M418 72H431V88H418ZM559 67H572V83H559Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#ececee",
+  "pieces": [
+    {
+      "piece": "makers/adidas-1999-guimaraes",
+      "x": 387,
+      "y": 240,
+      "width": 47
+    },
+    {
+      "piece": "crests/vitoria-guimaraes-1999",
+      "x": 593,
+      "y": 242,
+      "width": 49
+    },
+    {
+      "piece": "sponsors/bayer-1999-guimaraes",
+      "x": 503,
+      "y": 306,
+      "width": 122
+    },
+    {
+      "piece": "sponsors/milraz-1999",
+      "x": 498,
+      "y": 402,
+      "width": 251
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/v/vitoria-guimaraes/old-vitoria-guimaraes-football-shirt-s41137.html",
+    "https://en.wikipedia.org/wiki/File:Vit%C3%B3ria_Guimar%C3%A3es.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the two photos of its page: the main one, 1500 pixels wide, shows the front from the collar to under the sponsor, and the other one the back. The front below the sponsor and the ends of the sleeves are drawn plain, as the back is.",
+    "The main photo was taken from below, which flattens what is on it to about 0.83 of its height: the circle of Bayer gives the measure, and everything is drawn with its height corrected.",
+    "The photo is dark and makes the white look grey. The shirt is drawn white.",
+    "The crest is the one of the club embroidered in gold and brown. Its outline and the figure of the king come from the crest on Wikipedia, and its colours from the photo. In the photo its upper edge is bent by a fold of the cloth.",
+    "The label inside the neck is cut off by the edge of the photo, so it is left out.",
+    "The league patch hides its letter L in the photo: it comes from the same patch on the 2000-01 shirt of the club. The template stretches it differently in each picture, so each has its own."
+  ]
+}

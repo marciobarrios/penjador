@@ -44,12 +44,12 @@
         {
           "type": "shape",
           "color": "#1f1f27",
-          "path": "M361.6 16.1L357.9 20.5L350.7 28.4L344.8 34.4L337.5 41.6L329.7 49.2L322.2 56.4L315.3 62.8L308.6 69L302 75.1L295.8 81.5L289.8 88L284 94.7L278.7 101.4L273.8 107.9L268.3 116.7L263.5 125.5L259.3 133.8L255.9 141.4L253.1 148.5L250.6 155.9L248.4 164.2L246.5 172.7L245 180.2L243.2 189L242.2 194.9L120 214.9L120 0L361.6 0Z"
+          "path": "M361.6 16.1L357.9 20.9L350.7 29.4L344.8 36.1L337.5 44.1L329.7 52.5L322.2 60.6L315.3 68L308.6 75.1L302 82.3L295.8 89.7L289.8 97.3L284 105.1L278.7 112.9L273.8 120.6L268.3 130.6L263.5 140.6L259.3 150.2L255.9 159L253.1 167.4L250.6 176.1L248.4 185.7L246.5 195.6L245 204.4L243.2 214.6L242.2 221.9L120 241.9L120 0L361.6 0Z"
         },
         {
           "type": "shape",
           "color": "#f3f1ef",
-          "path": "M319.2 32.3L314.9 37.2L307.6 45.2L302.3 49.8L296 55L289.4 60.7L283.2 66.5L277.4 72.2L271.7 78.1L266.3 84L261.3 89.7L255.4 96.8L250.1 103.7L245.2 110.8L240.5 118.2L236.3 125.9L232.6 132.9L228.1 143.2L225.3 150.6L120 170.6L120 0L319.2 0Z"
+          "path": "M319.2 32.3L314.9 37.8L307.6 46.6L302.3 52.1L296 58.4L289.4 65.2L283.2 72.3L277.4 79.2L271.7 86.5L266.3 93.7L261.3 100.9L255.4 109.5L250.1 117.9L245.2 126.5L240.5 135.5L236.3 144.8L232.6 153.5L228.1 165.5L225.3 174.6L120 194.6L120 0L319.2 0Z"
         },
         {
           "type": "shape",
@@ -60,7 +60,7 @@
           "type": "line",
           "color": "#f0581c",
           "width": 2.4,
-          "path": "M319.2 32.3L314.9 37.2L307.6 45.2L302.3 49.8L296 55L289.4 60.7L283.2 66.5L277.4 72.2L271.7 78.1L266.3 84L261.3 89.7L255.4 96.8L250.1 103.7L245.2 110.8L240.5 118.2L236.3 125.9L232.6 132.9L228.1 143.2L225.3 150.6"
+          "path": "M319.2 32.3L314.9 37.8L307.6 46.6L302.3 52.1L296 58.4L289.4 65.2L283.2 72.3L277.4 79.2L271.7 86.5L266.3 93.7L261.3 100.9L255.4 109.5L250.1 117.9L245.2 126.5L240.5 135.5L236.3 144.8L232.6 153.5L228.1 165.5L225.3 174.6"
         },
         {
           "type": "line",
@@ -71,12 +71,12 @@
         {
           "type": "shape",
           "color": "#1f1f27",
-          "path": "M626.3 16.2L629.9 20.6L637.1 28.4L643 34.3L650.3 41.3L658.2 48.9L665.7 56L672.6 62.5L679.4 68.9L685.9 75.2L692.2 81.6L698.2 88.1L703.9 94.7L709.3 101.2L714.1 107.7L719.8 116.4L724.8 125.2L729.2 133.6L732.9 141.2L735.9 148.4L738.5 155.8L741 164.2L743.1 172.7L744.8 180.2L746.7 189.1L747.9 195L855 215L855 0L626.3 0Z"
+          "path": "M626.3 16.2L629.9 21L637.1 29.4L643 36L650.3 43.8L658.2 52.2L665.7 60.2L672.6 67.7L679.4 75L685.9 82.4L692.2 89.8L698.2 97.4L703.9 105.1L709.3 112.7L714.1 120.4L719.8 130.3L724.8 140.3L729.2 150L732.9 158.8L735.9 167.3L738.5 176L741 185.7L743.1 195.6L744.8 204.4L746.7 214.7L747.9 222L855 242L855 0L626.3 0Z"
         },
         {
           "type": "shape",
           "color": "#f3f1ef",
-          "path": "M668.5 33.4L672.1 41.3L680.2 45.5L685.8 49.3L692.2 54.5L698.8 60.3L705 66.2L710.8 72L716.5 78L721.9 83.9L726.9 89.6L732.8 96.7L738.3 103.6L743.4 110.7L748.4 118.3L752.8 126L756.6 133.1L761.4 143.4L764.6 150.9L855 170.9L855 0L668.5 0Z"
+          "path": "M668.5 33.4L672.1 41.9L680.2 46.9L685.8 51.6L692.2 57.9L698.8 64.8L705 72L710.8 79L716.5 86.4L721.9 93.6L726.9 100.8L732.8 109.4L738.3 117.8L743.4 126.4L748.4 135.6L752.8 144.9L756.6 153.7L761.4 165.7L764.6 174.9L855 194.9L855 0L668.5 0Z"
         },
         {
           "type": "shape",
@@ -87,7 +87,7 @@
           "type": "line",
           "color": "#f0581c",
           "width": 2.4,
-          "path": "M668.5 33.4L672.1 41.3L680.2 45.5L685.8 49.3L692.2 54.5L698.8 60.3L705 66.2L710.8 72L716.5 78L721.9 83.9L726.9 89.6L732.8 96.7L738.3 103.6L743.4 110.7L748.4 118.3L752.8 126L756.6 133.1L761.4 143.4L764.6 150.9"
+          "path": "M668.5 33.4L672.1 41.9L680.2 46.9L685.8 51.6L692.2 57.9L698.8 64.8L705 72L710.8 79L716.5 86.4L721.9 93.6L726.9 100.8L732.8 109.4L738.3 117.8L743.4 126.4L748.4 135.6L752.8 144.9L756.6 153.7L761.4 165.7L764.6 174.9"
         },
         {
           "type": "line",
@@ -296,7 +296,7 @@
     "The cloth has a tonal print: pairs of diagonal bands, short pairs of lines and small Asics marks. It is drawn from the enhanced photos, with the grain along the sleeves; the exact position of the print on the sleeves cannot be read.",
     "No photo shows the inside of the neck: no label is drawn, and the back of the collar is drawn with the bands of the front.",
     "The collar is drawn a little wider than that of the template, over the cloth beside it, to keep the width of the real one.",
-    "Shoulder panels, measured on the main photo and photo 4 from the collar (0) to the sleeve seam (1): orange to 0.20, black band to 0.50, white to 0.78, then the black outer strip; down the sleeve seam the white takes about 0.22 of that length and the black band 0.21 to 0.31. The photo picture follows those shares; in the 3D one, whose shoulder falls away more, the band and the white start 0.05 nearer to the collar so that the white keeps its size. The shoulder of both templates is shorter beside the sponsor (0.36 of its width) than that of the shirt on the dummy (0.52), so measured against the sponsor the panels come out smaller than in the photos (white 0.19 to 0.21 across, not 0.26): wider ones would reach the collar. Photo 2 is seen from lower down and shows less of the white, and photo 3 only shows the black band.",
+    "Shoulder panels, measured on the main photo and photo 4 from the collar (0) to the sleeve seam (1): orange to 0.20, black band to 0.50, white to 0.78, then the black outer strip; down the sleeve seam the white takes about 0.22 of that length and the black band 0.21 to 0.31. The photo picture follows those shares at the shoulder, and its white and black reach a little further down the seam, to keep the long shape of the panel; in the 3D one, whose shoulder falls away more, the band and the white start 0.05 nearer to the collar so that the white keeps its size. The shoulder of both templates is shorter beside the sponsor (0.36 of its width) than that of the shirt on the dummy (0.52), so measured against the sponsor the panels come out smaller than in the photos (white 0.19 to 0.21 across, not 0.26): wider ones would reach the collar. Photo 2 is seen from lower down and shows less of the white, and photo 3 only shows the black band. Two reviews measured the panel against the sponsor and the crest and found it short: that is the same limit.",
     "A thin orange edge separates the black band from the white, and a red one the white from the outer strip, as in the main photo and photo 4."
   ],
   "neck": {

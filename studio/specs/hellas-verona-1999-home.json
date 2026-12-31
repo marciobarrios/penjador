@@ -1,0 +1,329 @@
+{
+  "id": "hellas-verona-1999-home",
+  "team": "Hellas Verona",
+  "season": "1999-00",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Errea",
+    "sponsor": "Salumi Marsilli",
+    "colors": ["blue", "yellow", "navy"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#1674c8"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#191c33",
+          "at": [26, 71.5],
+          "width": 8.2
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f4bd62",
+          "at": [48.75],
+          "width": 11.5
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#191c33",
+          "at": [26, 71.5],
+          "width": 8.2
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f4bd62",
+          "at": [48.75],
+          "width": 11.5
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#0c4f98",
+      "width": 1.6
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1674c8"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#191c33",
+          "at": [26, 71.5],
+          "width": 8.2
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f4bd62",
+          "at": [48.75],
+          "width": 11.5
+        },
+        {
+          "type": "shape",
+          "color": "#f4bd62",
+          "path": "M40.1 41.0L66.7 36.2L127.5 370.7L100.9 375.5Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f4bd62",
+          "path": "M934.9 41.0L908.3 36.2L847.5 370.7L874.1 375.5Z"
+        },
+        {
+          "type": "shape",
+          "color": "#6f9fd8",
+          "path": "M40.1 41.0L42.1 40.7L102.9 375.2L100.9 375.5Z"
+        },
+        {
+          "type": "shape",
+          "color": "#6f9fd8",
+          "path": "M934.9 41.0L932.9 40.7L872.1 375.2L874.1 375.5Z"
+        },
+        {
+          "type": "shape",
+          "color": "#191c33",
+          "path": "M-41.6 55.9L40.1 41.0L100.9 375.5L19.3 390.4Z"
+        },
+        {
+          "type": "shape",
+          "color": "#191c33",
+          "path": "M1016.6 55.9L934.9 41.0L874.1 375.5L955.7 390.4Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#191c33",
+          "at": [26, 71.5],
+          "width": 8.2
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f4bd62",
+          "at": [48.75],
+          "width": 11.5
+        },
+        {
+          "type": "shape",
+          "color": "#f4bd62",
+          "path": "M35.2 41.9L55.8 38.2L116.7 372.7L96.0 376.4Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f4bd62",
+          "path": "M939.8 41.9L919.2 38.2L858.3 372.7L879.0 376.4Z"
+        },
+        {
+          "type": "shape",
+          "color": "#6f9fd8",
+          "path": "M35.2 41.9L37.2 41.6L98.0 376.1L96.0 376.4Z"
+        },
+        {
+          "type": "shape",
+          "color": "#6f9fd8",
+          "path": "M939.8 41.9L937.8 41.6L877.0 376.1L879.0 376.4Z"
+        },
+        {
+          "type": "shape",
+          "color": "#191c33",
+          "path": "M-41.6 55.9L35.2 41.9L96.0 376.4L19.3 390.4Z"
+        },
+        {
+          "type": "shape",
+          "color": "#191c33",
+          "path": "M1016.6 55.9L939.8 41.9L879.0 376.4L955.7 390.4Z"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#f4bd62",
+    "trims": [
+      {
+        "from": 0.65,
+        "to": 1,
+        "color": "#191c33"
+      },
+      {
+        "from": 0.62,
+        "to": 0.65,
+        "color": "#6f9fd8"
+      }
+    ],
+    "stand": {
+      "color": "#f4bd62"
+    },
+    "placket": "#1674c8",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1674c8",
+            "path": "M400 190H610V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/errea-1999-verona-neck-label",
+            "x": 497,
+            "y": 168,
+            "width": 80
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4bd62",
+            "path": "M407 191L450 268.5L468 306L485 320L519 320L538.5 301L562 256L602 186L566 194L502 278L438 194Z"
+          },
+          {
+            "type": "shape",
+            "color": "#191c33",
+            "path": "M422 191L440 224L458 248L480 286L485 302L486.5 319L502 329.5L516 319L517 296L531 256L556 210L578 178L570 180L539 218L502 266L465 218L436 180Z"
+          },
+          {
+            "type": "line",
+            "color": "#6f9fd8",
+            "width": 1.6,
+            "path": "M422 191L440 224L458 248L480 286L485 302L486.5 319"
+          },
+          {
+            "type": "line",
+            "color": "#6f9fd8",
+            "width": 1.6,
+            "path": "M516 319L517 296L531 256L556 210L572 186"
+          },
+          {
+            "type": "line",
+            "color": "#0d0f20",
+            "width": 0.9,
+            "path": "M505 263L493 323"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1674c8",
+            "path": "M400 100H610V270H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/errea-1999-verona-neck-label",
+            "x": 497,
+            "y": 124,
+            "width": 78
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4bd62",
+            "path": "M406 131L449 208.5L467 246L484 260L518 260L537.5 241L561 196L601 126L565 134L501 218L437 134Z"
+          },
+          {
+            "type": "shape",
+            "color": "#191c33",
+            "path": "M421 131L439 164L457 188L479 226L484 242L485.5 259L501 269.5L515 259L516 236L530 196L555 150L577 118L569 120L538 158L501 206L464 158L435 120Z"
+          },
+          {
+            "type": "line",
+            "color": "#6f9fd8",
+            "width": 1.6,
+            "path": "M421 131L439 164L457 188L479 226L484 242L485.5 259"
+          },
+          {
+            "type": "line",
+            "color": "#6f9fd8",
+            "width": 1.6,
+            "path": "M515 259L516 236L530 196L555 150L571 126"
+          },
+          {
+            "type": "line",
+            "color": "#0d0f20",
+            "width": 0.9,
+            "path": "M504 203L492 263"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#1674c8",
+  "pieces": [
+    {
+      "piece": "makers/errea-1999-verona",
+      "x": 371,
+      "y": 266,
+      "width": 135
+    },
+    {
+      "piece": "crests/hellas-verona-1999",
+      "x": 597,
+      "y": 260,
+      "width": 80
+    },
+    {
+      "piece": "sponsors/marsilli-1999",
+      "x": 487,
+      "y": 398,
+      "width": 347
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/h/hellas-verona-f.c./old-hellas-verona-f.c.-football-shirt-s40115.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the only photo of its page, 1024 pixels wide, of a shirt on a hanger taken with a soft camera. Its light turns the yellow of the collar, cuffs and maker's logo into a peachy tone: they are drawn yellow.",
+    "The dark blot under the sponsor in the photo is a mark on that shirt or on the lens, not part of the design: it is left out.",
+    "The gold drawing of the neck label is blurred in the photo: its shapes are drawn as they can be made out.",
+    "In the photo the stripes of the shoulder start at the very edge, because the shirt hangs. They are drawn whole, with a little cloth above the first."
+  ]
+}
