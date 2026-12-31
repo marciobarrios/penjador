@@ -208,7 +208,7 @@
             {
               "type": "pinstripes",
               "direction": "sleeve",
-              "color": "#3b3c44",
+              "color": "#33343b",
               "start": 1.0,
               "every": 28.1,
               "width": 2.6,
@@ -217,7 +217,7 @@
             {
               "type": "pinstripes",
               "direction": "sleeve",
-              "color": "#3b3c44",
+              "color": "#33343b",
               "start": 6.4,
               "every": 28.1,
               "width": 2.6,
@@ -226,7 +226,7 @@
             {
               "type": "pinstripes",
               "direction": "sleeve",
-              "color": "#3b3c44",
+              "color": "#33343b",
               "start": 11.8,
               "every": 28.1,
               "width": 2.6,
@@ -290,7 +290,7 @@
             {
               "type": "pinstripes",
               "direction": "sleeve",
-              "color": "#3b3c44",
+              "color": "#33343b",
               "start": 1.0,
               "every": 32.6,
               "width": 3.0,
@@ -299,7 +299,7 @@
             {
               "type": "pinstripes",
               "direction": "sleeve",
-              "color": "#3b3c44",
+              "color": "#33343b",
               "start": 7.2,
               "every": 32.6,
               "width": 3.0,
@@ -308,7 +308,7 @@
             {
               "type": "pinstripes",
               "direction": "sleeve",
-              "color": "#3b3c44",
+              "color": "#33343b",
               "start": 13.5,
               "every": 32.6,
               "width": 3.0,
