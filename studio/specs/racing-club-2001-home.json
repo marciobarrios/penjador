@@ -222,86 +222,40 @@
   "neck": {
     "photo": [
       {
-        "on": ["stand", "collar"],
-        "layers": [
-          {
-            "type": "line",
-            "color": "#3f86cf",
-            "width": 8,
-            "path": "M420.5 113L419.5 100L421.5 82M581.5 112L580.5 98L579.5 80"
-          },
-          {
-            "type": "line",
-            "color": "#f3f3f2",
-            "width": 5,
-            "path": "M427 124L426 100L427.5 83M576 121L575 98L574 80"
-          }
-        ]
-      },
-      {
-        "on": ["stand"],
-        "layers": [
-          {
-            "type": "line",
-            "color": "#c9cad6",
-            "width": 1.5,
-            "path": "M426.8 111.9L428.4 107.9M431.0 112.1L432.6 108.1M435.2 112.3L436.8 108.3M439.4 112.4L441.0 108.4M459.8 113.0L461.4 109.0M464.0 113.1L465.6 109.1M468.2 113.2L469.8 109.2M472.4 113.3L474.0 109.3M492.8 113.5L494.4 109.5M497.0 113.5L498.6 109.5M501.2 113.5L502.8 109.5M505.4 113.5L507.0 109.5M525.8 113.3L527.4 109.3M530.0 113.2L531.6 109.2M534.2 113.1L535.8 109.1M538.4 113.0L540.0 109.0M558.8 112.4L560.4 108.4M563.0 112.3L564.6 108.3M567.2 112.1L568.8 108.1M571.4 111.9L573.0 107.9"
-          },
-          {
-            "type": "shape",
-            "color": "#c9cad6",
-            "path": "M444.5 108.7H456.5L449.5 111.3L446.5 113.7L449.0 110.5ZM477.5 109.4H489.5L482.5 112.0L479.5 114.4L482.0 111.2ZM510.5 109.4H522.5L515.5 112.0L512.5 114.4L515.0 111.2ZM543.5 108.7H555.5L548.5 111.3L545.5 113.7L548.0 110.5ZM576.5 107.4H588.5L581.5 110.0L578.5 112.4L581.0 109.2Z"
-          }
-        ]
-      },
-      {
-        "on": ["inside"],
+        "on": ["inside", "stand", "collar"],
         "pieces": [
           {
-            "piece": "makers/topper-2001-label",
-            "x": 500,
-            "y": 134,
-            "width": 36
+            "piece": "makers/topper-2001-racing-neck-photo",
+            "x": 501,
+            "y": 116,
+            "width": 210,
+            "height": 104
           }
         ]
       }
     ],
     "3d": [
       {
-        "on": ["stand", "collar"],
-        "layers": [
-          {
-            "type": "line",
-            "color": "#f3f3f2",
-            "width": 5,
-            "path": "M437 95L446 94M553 94L568 93"
-          }
-        ]
-      },
-      {
-        "on": ["stand"],
-        "layers": [
-          {
-            "type": "line",
-            "color": "#c9cad6",
-            "width": 1.5,
-            "path": "M426.8 108.4L428.4 104.4M431.0 108.6L432.6 104.6M435.2 108.7L436.8 104.7M439.4 108.8L441.0 104.8M459.8 109.2L461.4 105.2M464.0 109.2L465.6 105.2M468.2 109.3L469.8 105.3M472.4 109.4L474.0 105.4M492.8 109.5L494.4 105.5M497.0 109.5L498.6 105.5M501.2 109.5L502.8 105.5M505.4 109.5L507.0 105.5M525.8 109.4L527.4 105.4M530.0 109.3L531.6 105.3M534.2 109.2L535.8 105.2M538.4 109.2L540.0 105.2M558.8 108.8L560.4 104.8M563.0 108.7L564.6 104.7M567.2 108.6L568.8 104.6M571.4 108.4L573.0 104.4"
-          },
-          {
-            "type": "shape",
-            "color": "#c9cad6",
-            "path": "M444.5 105.0H456.5L449.5 107.6L446.5 110.0L449.0 106.8ZM477.5 105.4H489.5L482.5 108.0L479.5 110.4L482.0 107.2ZM510.5 105.4H522.5L515.5 108.0L512.5 110.4L515.0 107.2ZM543.5 105.0H555.5L548.5 107.6L545.5 110.0L548.0 106.8ZM576.5 104.1H588.5L581.5 106.7L578.5 109.1L581.0 105.9Z"
-          }
-        ]
-      },
-      {
-        "on": ["inside"],
+        "on": ["inside", "stand", "collar"],
         "pieces": [
           {
-            "piece": "makers/topper-2001-label",
-            "x": 500,
-            "y": 129,
-            "width": 34
+            "piece": "makers/topper-2001-racing-neck-3d",
+            "x": 496,
+            "y": 108,
+            "width": 184,
+            "height": 72
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "pieces": [
+          {
+            "piece": "makers/topper-2001",
+            "x": 503,
+            "y": 257,
+            "width": 91,
+            "color": "#1f2347"
           }
         ]
       }
@@ -309,13 +263,6 @@
   },
   "inside": "#c6cce2",
   "pieces": [
-    {
-      "piece": "makers/topper-2001",
-      "x": 490,
-      "y": 229,
-      "width": 98,
-      "color": "#1f2347"
-    },
     {
       "piece": "sponsors/racing-club-2001-word",
       "x": 490,
@@ -392,6 +339,7 @@
     "The V of the template is deeper than the real one, so maker, name, crest and sponsor are a little closer together than on the shirt. Their widths are the measured ones.",
     "The real hem is rounded, with side vents and a longer back that shows under the front. The template has a straight hem.",
     "SKY and TOPPER on the shoulders go over the edge: the front only shows part of each, as on the photo.",
-    "The small print of the neck label cannot be read on any photo; only the maker and a size letter are drawn. The inside is light grey-blue on the photo."
+    "The small print of the neck label cannot be read on any photo; only the maker and a size letter are drawn. The inside is light grey-blue on the photo.",
+    "The maker on the chest is drawn over the 3D picture and not on the flat artwork: the two halves of that template overlap a little in the middle and repeated a sliver of the first P."
   ]
 }
