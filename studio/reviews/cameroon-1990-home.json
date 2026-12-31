@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first131-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "aae03ac490943ec1",
+    "photo": "03a122a72a34e3aa",
+    "shirt": "Cameroon 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second132-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "aae03ac490943ec1",
+    "photo": "03a122a72a34e3aa",
+    "shirt": "Cameroon 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

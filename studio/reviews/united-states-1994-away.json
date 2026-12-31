@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first131-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "63f0d6c8961d38de",
+    "photo": "d3b89135253a9b86",
+    "shirt": "United States 1994 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second132-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "63f0d6c8961d38de",
+    "photo": "d3b89135253a9b86",
+    "shirt": "United States 1994 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
