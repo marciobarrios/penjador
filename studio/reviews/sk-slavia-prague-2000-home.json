@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "next227-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "992211245a0d4aa8",
+    "photo": "dd1a6b0ada2ebc2e",
+    "shirt": "SK Slavia Prague 2000-01 home",
+    "found": [
+      "Star (photo and 3d): too small, above all in height. On the main photo it measures 260 px top to bottom against a 481 px 'Carrefour' word (0.54); ours is about 0.45, and it reaches less high above the 'adidas' and less low towards the sponsor. Enlarge it by about 15%, mostly vertically (the real one is also taller than wide, about 0.85; ours about 0.93)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next228-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7e7f6794e2b4d11e",
+    "photo": "dd1a6b0ada2ebc2e",
+    "shirt": "SK Slavia Prague 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next230-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7e7f6794e2b4d11e",
+    "photo": "dd1a6b0ada2ebc2e",
+    "shirt": "SK Slavia Prague 2000-01 home",
+    "found": [
+      "Sponsor height (photo and 3d): the whole Carrefour block (emblem + word) sits too high. Measured as shares of the word's width, from the middle of 'adidas' to the top of the emblem is .33 on the real shirt and .17 in ours; to the foot of the word .81 real and .62 ours. Move the block down by about .18 of its width (about .12 of the chest width); adidas, star and the block's size are right."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next233-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3e03af9ce34dba24",
+    "photo": "dd1a6b0ada2ebc2e",
+    "shirt": "SK Slavia Prague 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next235-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3e03af9ce34dba24",
+    "photo": "dd1a6b0ada2ebc2e",
+    "shirt": "SK Slavia Prague 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

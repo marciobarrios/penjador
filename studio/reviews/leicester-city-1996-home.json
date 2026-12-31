@@ -1,0 +1,81 @@
+[
+  {
+    "reviewer": "first220-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5564d410368d5793",
+    "photo": "dfba730911efa672",
+    "shirt": "Leicester City 1996-98 home",
+    "found": [
+      "Collar, photo and 3d: the V band is too narrow. Real is about 0.17 of the sponsor width (three ribbed bands white, blue, white of about equal width); generated is about 0.11-0.12, with the inner white thinner than the outer. Make the band about 1.5x wider with three equal bands.",
+      "Sleeve stripes, photo and 3d: the real white-blue-white stripes are parallel and of constant width, about 0.23-0.25 of the sponsor width for the block; generated stripes fan out, about 0.25 at the underarm side growing to about 0.40 at the upper edge of the sleeve, on both sleeves. Make them parallel at the real width."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next226-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b18ed25d40894b7c",
+    "photo": "dfba730911efa672",
+    "shirt": "Leicester City 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next229-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b18ed25d40894b7c",
+    "photo": "dfba730911efa672",
+    "shirt": "Leicester City 1996-98 home",
+    "found": [
+      "Crest, outer ring (photo and 3d): the real crest has a thick, bright orange-yellow ring around the white lettered ring (about 0.06 of the ring's diameter, clear in photos 1 and 2); ours is a thin line of dull tan-gold, about half as wide. Make it wider and in the same orange-yellow as the fox."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next231-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9f5a03ac2c707d54",
+    "photo": "dfba730911efa672",
+    "shirt": "Leicester City 1996-98 home",
+    "found": [
+      "cloth, both: the badges woven in the cloth are clearly wider than tall on the real shirt (photo 1: outer shield outline about 0.75 x 0.52 of the sponsor width, width/height 1.35-1.45, with oval rings; photo 2 shows the same wide ovals behind the crest), ours are about as tall as wide or taller (about 0.73 x 0.70, rings circular). Squash each woven badge vertically to about 0.72 of its height, keeping width and spacing. Inside them the real one has a rose of rounded petals around the fox, ours a straight-edged polygon."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next233-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9eda10bb04923786",
+    "photo": "dfba730911efa672",
+    "shirt": "Leicester City 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next235-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9eda10bb04923786",
+    "photo": "dfba730911efa672",
+    "shirt": "Leicester City 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
