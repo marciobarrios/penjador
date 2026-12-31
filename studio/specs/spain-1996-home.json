@@ -1,0 +1,470 @@
+{
+  "id": "spain-1996-home",
+  "team": "Spain",
+  "season": "1996-98",
+  "kind": "home",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#cb1c34"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1996-spain-stripes",
+      "color": "#7d0a1c",
+      "opacity": 0.3
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1996-spain-ball"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 605,
+        "width": 820
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#1f2549"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1996-spain-stripes",
+          "color": "#0b0e26",
+          "opacity": 0.45
+        },
+        {
+          "type": "line",
+          "color": "#11142f",
+          "width": 1.4,
+          "path": "M605 0V800"
+        },
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#cf2036",
+          "bars": [
+            [637.1999999999999, 10.4],
+            [656.8, 10.4],
+            [676.4, 10.4]
+          ]
+        },
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#f4bd22",
+          "bars": [
+            [639.9, 5],
+            [659.5, 5],
+            [679.1, 5]
+          ]
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#cb1c34"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#ae152b",
+      "at": [
+        7.0, 12.2, 17.4, 33.0, 38.2, 43.4, 59.0, 64.2, 69.4, 85.0, 90.2, 95.4, 111.0, 116.2, 121.4, 137.0, 142.2, 147.4,
+        163.0, 168.2, 173.4, 189.0, 194.2, 199.4, 215.0, 220.2, 225.4
+      ],
+      "width": 3.1
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#1f2549"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#171b3a",
+          "at": [
+            7.0, 12.2, 17.4, 33.0, 38.2, 43.4, 59.0, 64.2, 69.4, 85.0, 90.2, 95.4, 111.0, 116.2, 121.4, 137.0, 142.2,
+            147.4, 163.0, 168.2, 173.4, 189.0, 194.2, 199.4, 215.0, 220.2, 225.4
+          ],
+          "width": 3.1
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8c1224",
+      "at": [15, 18.5],
+      "width": 0.8,
+      "opacity": 0.8,
+      "dash": [4, 1.5]
+    }
+  ],
+  "collar": {
+    "color": "#1f2549",
+    "stand": {
+      "color": "#1f2549"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1999-label",
+            "x": 499,
+            "y": 184,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#141936",
+            "path": "M483.5 241.5L491.0 242L486.5 322L484.0 322Z"
+          },
+          {
+            "type": "line",
+            "color": "#8c1224",
+            "width": 0.9,
+            "path": "M491.0 243L486.5 322"
+          },
+          {
+            "type": "line",
+            "color": "#8c1224",
+            "width": 1,
+            "path": "M484.5 322H517.5"
+          },
+          {
+            "type": "line",
+            "color": "#9a1528",
+            "width": 0.8,
+            "path": "M486.5 317H516.5"
+          },
+          {
+            "type": "line",
+            "color": "#0f1330",
+            "width": 1.2,
+            "path": "M489.5 213L491.0 242"
+          },
+          {
+            "type": "shape",
+            "color": "#0d1024",
+            "path": "M496.70 229.6A4.8 4.8 0 1 0 506.30 229.6A4.8 4.8 0 1 0 496.70 229.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#343a63",
+            "path": "M497.42 229A4.08 4.08 0 1 0 505.58 229A4.08 4.08 0 1 0 497.42 229Z"
+          },
+          {
+            "type": "line",
+            "color": "#0d1024",
+            "width": 0.7,
+            "path": "M499.10 229A2.4 2.4 0 1 0 503.90 229A2.4 2.4 0 1 0 499.10 229Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M499.35 227.6A0.75 0.75 0 1 0 500.85 227.6A0.75 0.75 0 1 0 499.35 227.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M499.35 230.4A0.75 0.75 0 1 0 500.85 230.4A0.75 0.75 0 1 0 499.35 230.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M502.15 227.6A0.75 0.75 0 1 0 503.65 227.6A0.75 0.75 0 1 0 502.15 227.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M502.15 230.4A0.75 0.75 0 1 0 503.65 230.4A0.75 0.75 0 1 0 502.15 230.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0d1024",
+            "path": "M498.10 273.6A5.4 5.4 0 1 0 508.90 273.6A5.4 5.4 0 1 0 498.10 273.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#343a63",
+            "path": "M498.91 273.0A4.59 4.59 0 1 0 508.09 273.0A4.59 4.59 0 1 0 498.91 273.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#0d1024",
+            "width": 0.7,
+            "path": "M500.80 273.0A2.7 2.7 0 1 0 506.20 273.0A2.7 2.7 0 1 0 500.80 273.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M501.35 271.6A0.75 0.75 0 1 0 502.85 271.6A0.75 0.75 0 1 0 501.35 271.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M501.35 274.4A0.75 0.75 0 1 0 502.85 274.4A0.75 0.75 0 1 0 501.35 274.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M504.15 271.6A0.75 0.75 0 1 0 505.65 271.6A0.75 0.75 0 1 0 504.15 271.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M504.15 274.4A0.75 0.75 0 1 0 505.65 274.4A0.75 0.75 0 1 0 504.15 274.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0d1024",
+            "path": "M498.10 309.20000000000005A5.4 5.4 0 1 0 508.90 309.20000000000005A5.4 5.4 0 1 0 498.10 309.20000000000005Z"
+          },
+          {
+            "type": "shape",
+            "color": "#343a63",
+            "path": "M498.91 308.6A4.59 4.59 0 1 0 508.09 308.6A4.59 4.59 0 1 0 498.91 308.6Z"
+          },
+          {
+            "type": "line",
+            "color": "#0d1024",
+            "width": 0.7,
+            "path": "M500.80 308.6A2.7 2.7 0 1 0 506.20 308.6A2.7 2.7 0 1 0 500.80 308.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M501.35 307.20000000000005A0.75 0.75 0 1 0 502.85 307.20000000000005A0.75 0.75 0 1 0 501.35 307.20000000000005Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M501.35 310.0A0.75 0.75 0 1 0 502.85 310.0A0.75 0.75 0 1 0 501.35 310.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M504.15 307.20000000000005A0.75 0.75 0 1 0 505.65 307.20000000000005A0.75 0.75 0 1 0 504.15 307.20000000000005Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M504.15 310.0A0.75 0.75 0 1 0 505.65 310.0A0.75 0.75 0 1 0 504.15 310.0Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1999-label",
+            "x": 500,
+            "y": 140,
+            "width": 28
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#141936",
+            "path": "M485 161.5L492.5 162L488 262L485.5 262Z"
+          },
+          {
+            "type": "line",
+            "color": "#8c1224",
+            "width": 0.9,
+            "path": "M492.5 163L488 262"
+          },
+          {
+            "type": "line",
+            "color": "#8c1224",
+            "width": 1,
+            "path": "M486 262H519"
+          },
+          {
+            "type": "line",
+            "color": "#9a1528",
+            "width": 0.8,
+            "path": "M488 257H518"
+          },
+          {
+            "type": "line",
+            "color": "#0f1330",
+            "width": 1.2,
+            "path": "M491 141L492.5 162"
+          },
+          {
+            "type": "shape",
+            "color": "#0d1024",
+            "path": "M498.20 153.1A4.8 4.8 0 1 0 507.80 153.1A4.8 4.8 0 1 0 498.20 153.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#343a63",
+            "path": "M498.92 152.5A4.08 4.08 0 1 0 507.08 152.5A4.08 4.08 0 1 0 498.92 152.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#0d1024",
+            "width": 0.7,
+            "path": "M500.60 152.5A2.4 2.4 0 1 0 505.40 152.5A2.4 2.4 0 1 0 500.60 152.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M500.85 151.1A0.75 0.75 0 1 0 502.35 151.1A0.75 0.75 0 1 0 500.85 151.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M500.85 153.9A0.75 0.75 0 1 0 502.35 153.9A0.75 0.75 0 1 0 500.85 153.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M503.65 151.1A0.75 0.75 0 1 0 505.15 151.1A0.75 0.75 0 1 0 503.65 151.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M503.65 153.9A0.75 0.75 0 1 0 505.15 153.9A0.75 0.75 0 1 0 503.65 153.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0d1024",
+            "path": "M499.60 201.2A5.4 5.4 0 1 0 510.40 201.2A5.4 5.4 0 1 0 499.60 201.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#343a63",
+            "path": "M500.41 200.6A4.59 4.59 0 1 0 509.59 200.6A4.59 4.59 0 1 0 500.41 200.6Z"
+          },
+          {
+            "type": "line",
+            "color": "#0d1024",
+            "width": 0.7,
+            "path": "M502.30 200.6A2.7 2.7 0 1 0 507.70 200.6A2.7 2.7 0 1 0 502.30 200.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M502.85 199.2A0.75 0.75 0 1 0 504.35 199.2A0.75 0.75 0 1 0 502.85 199.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M502.85 202.0A0.75 0.75 0 1 0 504.35 202.0A0.75 0.75 0 1 0 502.85 202.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M505.65 199.2A0.75 0.75 0 1 0 507.15 199.2A0.75 0.75 0 1 0 505.65 199.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M505.65 202.0A0.75 0.75 0 1 0 507.15 202.0A0.75 0.75 0 1 0 505.65 202.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0d1024",
+            "path": "M499.60 245.79999999999998A5.4 5.4 0 1 0 510.40 245.79999999999998A5.4 5.4 0 1 0 499.60 245.79999999999998Z"
+          },
+          {
+            "type": "shape",
+            "color": "#343a63",
+            "path": "M500.41 245.2A4.59 4.59 0 1 0 509.59 245.2A4.59 4.59 0 1 0 500.41 245.2Z"
+          },
+          {
+            "type": "line",
+            "color": "#0d1024",
+            "width": 0.7,
+            "path": "M502.30 245.2A2.7 2.7 0 1 0 507.70 245.2A2.7 2.7 0 1 0 502.30 245.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M502.85 243.79999999999998A0.75 0.75 0 1 0 504.35 243.79999999999998A0.75 0.75 0 1 0 502.85 243.79999999999998Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M502.85 246.6A0.75 0.75 0 1 0 504.35 246.6A0.75 0.75 0 1 0 502.85 246.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M505.65 243.79999999999998A0.75 0.75 0 1 0 507.15 243.79999999999998A0.75 0.75 0 1 0 505.65 243.79999999999998Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0a0c1c",
+            "path": "M505.65 246.6A0.75 0.75 0 1 0 507.15 246.6A0.75 0.75 0 1 0 505.65 246.6Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#b81a30",
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 490,
+      "y": 280,
+      "width": 94,
+      "color": "#f3ce2a"
+    },
+    {
+      "piece": "crests/spain-1996",
+      "x": 662,
+      "y": 294,
+      "width": 84
+    },
+    {
+      "piece": "crests/spain-1996-label",
+      "x": 322,
+      "y": 672,
+      "width": 70
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/spain-1996-sleeve-flag",
+      "x": 897,
+      "y": 166,
+      "width": 56,
+      "rotate": -80
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/s/spain/old-spain-football-shirt-s4139.html"],
+  "notes": [
+    "The ball and the words woven into the cloth are read from the biggest photo; the upper half of the words is under folds there, so the words REAL FEDERACION follow from the rest of the name.",
+    "The word in the frame at the top of the hem label cannot be read in any photo: only its shape is suggested.",
+    "The badges of Euro 96 and the numbers are left out: only some of the shirts have them.",
+    "The real collar band is smooth and stands a little; the round neck of the template has fine ribs and lies flat. The cut with a placket was tried and left: its moulded third button cannot be hidden in the 3D picture.",
+    "The placket is drawn buttoned; in most photos it is open. The slit, the buttons and the seams are drawn flat on the cloth."
+  ],
+  "status": "draft",
+  "differences": []
+}
