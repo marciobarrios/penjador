@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "first166-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "678f864979b91249",
+    "photo": "1eb3fffaa5320d95",
+    "shirt": "Paris Saint-Germain FC 1998-99 home",
+    "found": [
+      "Crest foot: real has a fleur-de-lis above a white cradle with a bumpy, raised-end shape; generated has a plain plus-shaped cross above a smooth boat shape. Photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth170-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "977163aa9abcac98",
+    "photo": "1eb3fffaa5320d95",
+    "shirt": "Paris Saint-Germain FC 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fifth171-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "977163aa9abcac98",
+    "photo": "1eb3fffaa5320d95",
+    "shirt": "Paris Saint-Germain FC 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
