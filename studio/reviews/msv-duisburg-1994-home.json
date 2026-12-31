@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "next287-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a345503a1b97f566",
+    "photo": "e706e40b3dfd05db",
+    "shirt": "MSV Duisburg 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next289-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a345503a1b97f566",
+    "photo": "e706e40b3dfd05db",
+    "shirt": "MSV Duisburg 1994-95 home",
+    "found": [
+      "Sleeve triangle band, both sleeves (photo and 3d): on the real shirt, at the shoulder end of the band, the WHITE triangles stand with the flat base toward the cuff and the point toward the shoulder (△), with blue ▽ between them (clear in the main and back photos, both sleeves). Ours has them the other way round: white triangles with the flat side on top and the point down (▽), blue △ between. Flip the lattice (the small white teeth half hidden lower on the inner edge of the real long sleeve do point down, but the large visible cluster does not)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next295-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "67dcd1dcf8508f42",
+    "photo": "e706e40b3dfd05db",
+    "shirt": "MSV Duisburg 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next298-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "67dcd1dcf8508f42",
+    "photo": "e706e40b3dfd05db",
+    "shirt": "MSV Duisburg 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
