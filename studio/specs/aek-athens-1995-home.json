@@ -1,0 +1,425 @@
+{
+  "id": "aek-athens-1995-home",
+  "team": "AEK Athens",
+  "season": "1995-96",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Basic",
+    "sponsor": "Phoenix Asfaleies",
+    "colors": ["yellow", "black"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f2b70e"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/aek-athens-1995-crest-body-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/aek-athens-1995-crest-body-3d"
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#c18f0b",
+      "width": 0.9,
+      "path": "M200 762H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f2b70e"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/aek-athens-1995-crest-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/aek-athens-1995-crest-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f2b70e",
+      "at": [-8, 4],
+      "width": 15
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#19181a",
+      "at": [21.5],
+      "width": 21
+    }
+  ],
+  "collar": {
+    "color": "#19181a",
+    "stand": {
+      "color": "#19181a",
+      "trims": [
+        {
+          "from": 0.68,
+          "to": 1.1,
+          "color": "#f2b70e"
+        }
+      ]
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f2b70e",
+            "path": "M250 40H750V330H250Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#26262c",
+            "path": "M603.7 149.2L594.7 166.6L543.1 174.7L567.1 156.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#26262c",
+            "path": "M541.0 178.3L559.6 178.3L559.6 214.3L541.0 232.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19181a",
+            "path": "M383.4 96.2L393.9 115.6L409.6 140.9L427.9 168.8L448.9 198.1L469.9 223.4L530.1 223.4L538.5 210.1L545.9 195.4L566.8 164.8L593.0 134.2L601.4 117.0L608.7 97.0L587.8 74.6L414.9 74.6Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f2b70e",
+            "width": 10,
+            "path": "M411.1 82.3L426.1 87.7L459.1 94.3L501.1 96.4L543.1 93.1L575.5 83.5L591.1 79.3"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e8e3de",
+            "path": "M468.6 174.7L477.7 155.5L485.6 138.0L509.2 138.0L517.0 158.7L534.1 173.3Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/basic-1995-aek-label",
+            "x": 500.8,
+            "y": 156.8,
+            "width": 31.4
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19181a",
+            "path": "M467.2 128.9L487.2 134.5L468.3 174.7L451.5 160.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19181a",
+            "path": "M506.0 149.7L517.0 128.9L551.1 136.9L534.1 173.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f2b70e",
+            "path": "M468.3 174.7L534.1 173.1L522.3 190.6L509.2 207.4L500.0 218.6L490.8 205.5L477.7 188.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#c8950a",
+            "width": 0.8,
+            "path": "M468.3 175.2L534.1 173.6"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/aek-1995-neck-print",
+            "x": 502.1,
+            "y": 182.1,
+            "width": 28.8
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#39373a",
+            "width": 1,
+            "path": "M401.8 90.6L412.2 99.7L426.6 124.9L448.9 150.2L468.3 174.7"
+          },
+          {
+            "type": "line",
+            "color": "#39373a",
+            "width": 1,
+            "path": "M588.3 95.4L577.3 115.6L556.3 142.2L534.1 173.3"
+          },
+          {
+            "type": "shape",
+            "color": "#f2b70e",
+            "path": "M424.3 80.4L431.1 84.2L438.4 88.6L446.3 93.4L454.1 99.7L457.3 111.6L459.4 123.6L463.3 132.9L480.4 144.9L487.2 134.5L477.7 127.9L469.9 120.9L465.9 110.3L463.3 99.7L461.2 94.6L457.3 91.4L451.5 87.8L445.8 84.6L441.1 81.0L433.7 76.2L421.4 76.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f2b70e",
+            "path": "M560.8 85.8L553.7 91.4L545.9 99.7L538.5 117.0L530.1 134.2L522.8 147.5L515.7 158.7L506.0 149.7L511.8 138.0L517.0 126.3L523.6 110.3L530.1 96.2L535.9 92.4L541.1 88.6L545.9 85.4L550.6 81.0L555.0 76.2L565.5 76.2Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c18f0b",
+            "width": 0.8,
+            "path": "M441.1 196.5L469.3 230.5L530.7 230.5"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f2b70e",
+            "path": "M250 40H750V330H250Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#26262c",
+            "path": "M599.6 119.8L591.8 135.4L566.0 139.3L587.0 118.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#26262c",
+            "path": "M548.6 139.3L564.8 139.3L564.8 184.3L548.6 184.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19181a",
+            "path": "M387.9 95.5L397.9 111.5L413.1 132.6L430.7 155.9L450.9 180.4L471.0 201.4L529.0 201.4L537.0 190.3L544.1 178.1L564.3 152.6L589.5 127.1L597.5 112.7L604.6 96.0L584.4 82.0L418.1 82.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f2b70e",
+            "width": 8,
+            "path": "M410.0 90.7L443.0 96.1L500.0 99.4L557.0 96.1L590.0 90.7"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e8e3de",
+            "path": "M469.8 160.8L478.6 144.8L486.1 130.2L508.8 130.2L516.4 147.5L532.8 159.7Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/basic-1995-aek-label",
+            "x": 500.8,
+            "y": 145.9,
+            "width": 30.2
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19181a",
+            "path": "M468.5 122.6L487.7 127.3L469.5 160.8L453.4 149.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19181a",
+            "path": "M505.8 140.0L516.4 122.6L549.1 129.3L532.8 159.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f2b70e",
+            "path": "M476.3 161.3L478.3 164.0L479.6 166.7L481.6 169.3L484.3 172.0L486.3 174.7L488.3 177.3L490.3 180.0L492.9 182.7L494.9 185.3L496.9 188.0L498.9 190.7L501.1 190.7L503.1 188.0L505.1 185.3L507.1 182.7L509.7 180.0L511.7 177.3L513.7 174.7L515.7 172.0L518.4 169.3L520.4 166.7L521.7 164.0L523.7 161.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#c8950a",
+            "width": 0.8,
+            "path": "M469.5 161.3L532.8 159.9"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/aek-1995-neck-print",
+            "x": 502.0,
+            "y": 167.0,
+            "width": 27.7
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#39373a",
+            "width": 1,
+            "path": "M405.5 92.0L415.6 98.2L429.4 119.3L450.9 140.4L469.5 160.8"
+          },
+          {
+            "type": "line",
+            "color": "#39373a",
+            "width": 1,
+            "path": "M584.9 95.0L574.3 111.5L554.2 133.7L532.8 159.7"
+          },
+          {
+            "type": "shape",
+            "color": "#f2b70e",
+            "path": "M427.2 85.6L433.7 88.0L440.8 90.8L448.3 93.8L455.9 98.2L458.9 108.2L460.9 118.2L464.7 126.0L481.1 136.0L487.7 127.3L478.6 121.8L471.0 116.0L467.2 107.1L464.7 98.2L462.7 94.5L458.9 92.5L453.4 90.2L447.8 88.2L443.3 86.0L436.2 83.0L424.4 83.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f2b70e",
+            "path": "M558.5 89.0L551.7 92.5L544.1 98.2L537.0 112.7L529.0 127.1L521.9 138.2L515.1 147.5L505.8 140.0L511.3 130.2L516.4 120.4L522.7 107.1L529.0 95.5L534.5 93.1L539.6 90.8L544.1 88.8L548.6 86.0L552.9 83.0L563.0 83.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c18f0b",
+            "width": 0.8,
+            "path": "M443.3 179.0L470.5 207.4L529.5 207.4"
+          }
+        ]
+      }
+    ]
+  },
+  "smoothed": {
+    "photo": [[455, 226, 90, 48]],
+    "3d": [[462, 198, 72, 35]]
+  },
+  "joined": true,
+  "inside": "#19181a",
+  "pieces": [
+    {
+      "piece": "makers/basic-1995-aek",
+      "x": 391.3,
+      "y": 213,
+      "width": 52
+    },
+    {
+      "piece": "crests/aek-athens-1995",
+      "x": 617.3,
+      "y": 224,
+      "width": 56
+    },
+    {
+      "piece": "sponsors/finix-asfaleies-1995-aek",
+      "x": 494.5,
+      "y": 340,
+      "width": 247
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/a/aek-athens/old-aek-athens-football-shirt-s4704.html",
+    "https://www.oldfootballshirts.com/en/teams/a/aek-athens/old-aek-athens-football-shirt-s42546.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The page has two photos of this shirt, front and back. The third is of the long-sleeved one of 1993-94, without sponsor: it shows the end of the lance that the sponsor covers. The fourth is its neck and maker, whose logo is in colours and not all in black.",
+    "The big crest is traced from the main photo and goes on over the left sleeve and round the side, as there. The two templates are longer and shorter than the shirt, so below the chest it is stretched 12% in one and pressed 13% in the other.",
+    "The sleeves of the templates hang more than in the photo, so the bar of the crest bends at the seam.",
+    "The collar is a high rib with its yellow edge folded inwards. The V-neck template has no such collar: it is drawn over it, and it does not stand as high as on the hanger.",
+    "The words of the neck label are half hidden by the collar in the photo; TORINO - ITALY is how the rest of the letters read.",
+    "The sponsor is written in Greek (ΦΟΙΝΙΞ ΑΣΦΑΛΕΙΕΣ); the catalogue has it in Latin letters."
+  ]
+}
