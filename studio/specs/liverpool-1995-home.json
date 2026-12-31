@@ -17,7 +17,7 @@
     {
       "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [1, 19.5],
+      "at": [5, 22.5, 40],
       "width": 10.5
     }
   ],
@@ -33,7 +33,7 @@
     {
       "type": "shoulder-lines",
       "color": "#fbfbfb",
-      "at": [1, 19.5],
+      "at": [5, 22.5, 40],
       "width": 10.5
     },
     {
@@ -225,7 +225,8 @@
   "differences": [],
   "notes": [
     "The small print of the neck and hem labels is approximate: no photo shows it readable.",
-    "Three stripes run along the shoulders: from the front two are seen whole and the third lies on the edge, more or less visible in each picture.",
-    "League badges on the sleeves of some photos are left out."
+    "League badges on the sleeves of some photos are left out.",
+    "All three stripes of the shoulder tape are drawn in front; on the main photo it lies further back and shows two and the edge of the third.",
+    "The light and dark bands of the sleeves are in the cloth, as photos 5 and 6 show close up; in the flash of others they are hardly seen."
   ]
 }

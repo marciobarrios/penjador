@@ -28,7 +28,7 @@
     {
       "type": "shape",
       "color": "#24849b",
-      "path": "M640.24 477.61L726.46 448.26L729.63 309.45L816.49 283.16L816.49 815.16L645.31 815.16Z"
+      "path": "M640.24 477.61L716.5 451.6L717.4 328L816.49 298L816.49 815.16L645.31 815.16Z"
     },
     {
       "type": "shape",
@@ -38,7 +38,7 @@
     {
       "type": "shape",
       "color": "#33278f",
-      "path": "M729.63 -21.15L816.49 -21.15L816.49 283.16L729.63 309.45Z"
+      "path": "M720 -21.15L816.49 -21.15L816.49 298L717.4 328Z"
     },
     {
       "type": "shape",
@@ -141,7 +141,7 @@
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M607.27 488.01L726.46 448.26L730.27 -21.15"
+      "path": "M607.27 488.01L716.5 451.6L720 -21.15"
     },
     {
       "type": "line",
@@ -153,7 +153,7 @@
       "type": "line",
       "color": "#13263c",
       "width": 2.3,
-      "path": "M729.63 309.45L816.49 283.16"
+      "path": "M717.4 328L816.49 298"
     },
     {
       "type": "line",
@@ -166,6 +166,11 @@
       "piece": "patterns/kappa-1995-barca-away",
       "color": "#d8fbff",
       "opacity": 0.3
+    },
+    {
+      "type": "shape",
+      "color": "#55b4bf",
+      "path": "M630 166H655V188H630Z"
     },
     {
       "type": "shape",
@@ -782,6 +787,7 @@
     "The page is of one shirt, worn in 1995-96 and 1996-97. Main photo: number 1. The width of the shapes of the front was measured in it, and their height in photo 8, which is flat too and longer.",
     "The colour goes from green to blue with the light of each photo: it follows photo 1.",
     "The red diagonal and the purple corner at the hem are from photos 8, 15 and 17. The shirt of photo 1 is a small size and is cut just above them.",
-    "The front is not symmetrical: only the sleeves and the tape are mirrored. The back, which shows a little below the hem in photo 1, does not fit in the template."
+    "The front is not symmetrical: only the sleeves and the tape are mirrored. The back, which shows a little below the hem in photo 1, does not fit in the template.",
+    "The sleeve seam of the template sits further in and slants more than the real one, so the purple wedge under the armpit on the right cannot be as tall and narrow as in photos 1 and 8. Its inner edge is moved in a little and its lower line down, to keep its real area."
   ]
 }

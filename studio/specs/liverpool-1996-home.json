@@ -65,26 +65,26 @@
     {
       "type": "cuff-lines",
       "color": "#fbfaf7",
-      "at": [13],
-      "width": 32
+      "at": [22],
+      "width": 54
     },
     {
       "type": "cuff-lines",
       "color": "#c01a27",
-      "at": [15.5],
-      "width": 7
+      "at": [23.5],
+      "width": 13
     },
     {
       "type": "cuff-lines",
       "color": "#d9d6cf",
-      "at": [3, 6, 9, 22, 25],
+      "at": [4, 8, 12, 34, 38, 42, 46],
       "width": 0.7,
       "opacity": 0.8
     },
     {
       "type": "cuff-lines",
       "color": "#7d0d17",
-      "at": [29.5],
+      "at": [49.5],
       "width": 0.9,
       "opacity": 0.6
     }
@@ -130,14 +130,14 @@
       "piece": "sponsors/carlsberg-1995",
       "x": 491,
       "y": 340,
-      "width": 250,
+      "width": 240,
       "color": "#fbfaf7"
     },
     {
       "piece": "crests/liverpool-1996-label",
-      "x": 688,
-      "y": 703,
-      "width": 71
+      "x": 686,
+      "y": 694,
+      "width": 84
     }
   ],
   "neck": {
