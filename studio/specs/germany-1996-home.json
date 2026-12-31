@@ -35,19 +35,13 @@
     {
       "type": "shoulder-lines",
       "color": "#f8f8f6",
-      "at": [
-        23
-      ],
+      "at": [23],
       "width": 84
     },
     {
       "type": "shoulder-lines",
       "color": "#17171c",
-      "at": [
-        14,
-        34.5,
-        55
-      ],
+      "at": [14, 34.5, 55],
       "width": 11.5
     }
   ],
@@ -64,64 +58,45 @@
     {
       "type": "shoulder-lines",
       "color": "#f8f8f6",
-      "at": [
-        23
-      ],
+      "at": [23],
       "width": 84
     },
     {
       "type": "shoulder-lines",
       "color": "#17171c",
-      "at": [
-        14,
-        34.5,
-        55
-      ],
+      "at": [14, 34.5, 55],
       "width": 11.5
     },
     {
       "type": "cuff-lines",
       "color": "#17171c",
-      "at": [
-        7
-      ],
+      "at": [7],
       "width": 52
     },
     {
       "type": "cuff-lines",
       "color": "#cf1b2a",
-      "at": [
-        20.5
-      ],
+      "at": [20.5],
       "width": 3.6
     },
     {
       "type": "cuff-lines",
       "color": "#f08a1c",
-      "at": [
-        17
-      ],
+      "at": [17],
       "width": 3.6
     },
     {
       "type": "cuff-lines",
       "color": "#a9771f",
-      "at": [
-        12.8
-      ],
+      "at": [12.8],
       "width": 5
     },
     {
       "type": "cuff-lines",
       "color": "#17171c",
-      "at": [
-        12.8
-      ],
+      "at": [12.8],
       "width": 5,
-      "dash": [
-        2.2,
-        2.2
-      ],
+      "dash": [2.2, 2.2],
       "opacity": 0.55
     }
   ],
@@ -153,11 +128,7 @@
   "neck": {
     "photo": [
       {
-        "on": [
-          "collar",
-          "stand",
-          "inside"
-        ],
+        "on": ["collar", "stand", "inside"],
         "layers": [
           {
             "type": "shape",
@@ -232,11 +203,7 @@
         ]
       },
       {
-        "on": [
-          "collar",
-          "stand",
-          "inside"
-        ],
+        "on": ["collar", "stand", "inside"],
         "layers": [],
         "pieces": [
           {
@@ -248,10 +215,7 @@
         ]
       },
       {
-        "on": [
-          "body",
-          "collar"
-        ],
+        "on": ["body", "collar"],
         "layers": [
           {
             "type": "shape",
@@ -360,11 +324,7 @@
     ],
     "3d": [
       {
-        "on": [
-          "collar",
-          "stand",
-          "inside"
-        ],
+        "on": ["collar", "stand", "inside"],
         "layers": [
           {
             "type": "shape",
@@ -439,11 +399,7 @@
         ]
       },
       {
-        "on": [
-          "collar",
-          "stand",
-          "inside"
-        ],
+        "on": ["collar", "stand", "inside"],
         "layers": [],
         "pieces": [
           {
@@ -455,10 +411,7 @@
         ]
       },
       {
-        "on": [
-          "body",
-          "collar"
-        ],
+        "on": ["body", "collar"],
         "layers": [
           {
             "type": "shape",
