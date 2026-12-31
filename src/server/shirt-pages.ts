@@ -40,5 +40,7 @@ export async function listedShirts(clubId: number): Promise<Array<ListedShirt>> 
 /** The small picture of a listed shirt, to compare with a photo. It belongs to who took it: it is not kept. */
 export async function listedPhoto(shirt: ListedShirt): Promise<Uint8Array | null> {
   const response = await get(shirt.photo);
-  return response === null ? null : new Uint8Array(await response.arrayBuffer());
+  // Anything else would spoil the comparison with all the others.
+  const isPicture = response?.headers.get("content-type")?.startsWith("image/jpeg") === true;
+  return response === null || !isPicture ? null : new Uint8Array(await response.arrayBuffer());
 }

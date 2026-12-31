@@ -25,8 +25,9 @@ test("compares with the shirts of those years, the nearest first", () => {
   const starts = (years: Parameters<typeof candidates>[1], limit = 10) =>
     candidates(shirts, years, limit).map(({ start }) => start);
   expect(starts({ season: 1992, range: null })).toEqual([1992, 1990, 1988]);
-  // The years of the brands add shirts the model did not think of, after its own.
-  expect(starts({ season: 1992, range: { start: 1997, end: 1999 } })).toEqual([1992, 1990, 1988, 1998]);
+  // The years of the brands are worth more than the season the model remembers, which only puts them in order.
+  expect(starts({ season: 1992, range: { start: 1988, end: 1996 } })).toEqual([1992, 1990, 1988]);
+  expect(starts({ season: 1992, range: { start: 1997, end: 1999 } })).toEqual([1998]);
   expect(starts({ season: 1992, range: null }, 1)).toEqual([1992]);
   expect(starts({ season: null, range: null })).toEqual([]);
   expect(candidates([{ start: 1985, end: 1999 }], { season: 1992, range: null }, 10)).toEqual([]);

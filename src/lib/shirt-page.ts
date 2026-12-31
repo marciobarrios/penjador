@@ -33,8 +33,10 @@ export function parseShirtPage(html: string): Array<ListedShirt> {
 
 type Years = { start: number; end: number };
 
-/** Further than this from the season the model read, or from the years of the brands, it is another shirt. */
+/** Further than this from the season the model read it is another shirt. */
 const MARGIN = 3;
+/** The years the catalogue has for the brands are much better, and only off by one. */
+const RANGE_MARGIN = 1;
 /** A photo of several years at once shows a whole collection. */
 const LONGEST = 5;
 
@@ -47,20 +49,14 @@ export function candidates<T extends Years>(
   limit: number,
 ): Array<T> {
   const read = season === null ? null : { start: season, end: season + 1 };
-  const windows = [read, range].filter((years) => years !== null);
-  if (windows.length === 0) {
+  const window = range ?? read;
+  if (window === null) {
     return [];
   }
+  const margin = range === null ? MARGIN : RANGE_MARGIN;
+  const far = (shirt: T) => (read === null ? 0 : distance(shirt, read));
   return shirts
-    .filter(({ start, end }) => end - start <= LONGEST)
-    .map((shirt) => ({
-      shirt,
-      // What the model remembers of a season is worth less than the years its brands leave.
-      far: read === null ? 0 : distance(shirt, read),
-      near: Math.min(...windows.map((years) => distance(shirt, years))),
-    }))
-    .filter(({ near }) => near <= MARGIN)
-    .toSorted((a, b) => a.far - b.far)
-    .slice(0, limit)
-    .map(({ shirt }) => shirt);
+    .filter((shirt) => shirt.end - shirt.start <= LONGEST && distance(shirt, window) <= margin)
+    .toSorted((a, b) => far(a) - far(b))
+    .slice(0, limit);
 }

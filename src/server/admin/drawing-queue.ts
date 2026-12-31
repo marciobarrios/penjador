@@ -38,8 +38,8 @@ export async function drawingQueue(show: DrawingRequest, limit = 100): Promise<A
     `select k.id, k.slug, c.name as "clubName", k.season_start as "seasonStart", k.season_end as "seasonEnd", k.kind,
        k.maker, k.sponsor, k.colors, k.pattern, count(distinct s.owner_id)::int as people,
        (select coalesce(jsonb_agg(jsonb_build_object('id', ph.id, 'ownerId', ph.owner_id) order by ph.created_at), '[]')
-        from photos ph join shirts lent on lent.id = ph.shirt_id
-        where lent.kit_id = k.id and lent.lends_photos) as lent
+        from photos ph join shirts lent on lent.id = ph.shirt_id join profiles p on p.user_id = lent.owner_id
+        where lent.kit_id = k.id and lent.lends_photos and lent.hidden_at is null and p.suspended_at is null) as lent
      ${QUEUE} and coalesce(r.decision, 'open') = $1
      group by k.id, c.name
      order by people desc, min(s.created_at), k.id

@@ -104,7 +104,7 @@
     "more": "Més detalls",
     "photos": "Fotos",
     "lendsPhotos": "Deixa que l'estudi miri aquestes fotos per dibuixar la samarreta",
-    "lendsPhotosHint": "Només les veu qui la dibuixa, no es publiquen mai i ho pots desfer quan vulguis.",
+    "lendsPhotosHint": "Només les veu qui la dibuixa, amb ajuda d'IA. No es publiquen mai i ho pots desfer quan vulguis.",
     "addPhoto": "Afegeix una foto",
     "removePhoto": "Treu la foto",
     "useCutout": "Retalla el fons",
@@ -128,8 +128,10 @@
     "photos": "Fotos"
   },
   "source": {
-    "catalogue": "Té el mateix disseny que una samarreta del nostre catàleg. Comprova-ho abans de desar.",
+    "catalogue": "Té el mateix disseny que una samarreta de {season} del nostre catàleg. Comprova-ho abans de desar.",
     "photos": "Té el mateix disseny que <link>aquesta samarreta de {season}</link>, en fotos d'altres col·leccionistes. Fes-hi una ullada per comprovar-ho.",
-    "web": "No hem trobat cap foto de la mateixa samarreta. La temporada i el tipus surten d'una cerca al web, així que comprova'ls:"
+    "web": "No l'hem pogut reconèixer comparant-la amb fotos. La temporada surt d'una cerca al web, així que comprova-la, i també el tipus:",
+    "lookalikes": "També s'assembla a aquestes. Si és una d'elles, tria-la:",
+    "photo": "Foto"
   }
 }

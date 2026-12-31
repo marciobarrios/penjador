@@ -11,7 +11,7 @@ const LENT = path.join(REFERENCES, "lent");
 
 export async function queue(log: (line: string) => void): Promise<void> {
   await rm(LENT, { recursive: true, force: true });
-  const kits = await drawingQueue("next");
+  const kits = await drawingQueue("next", 1000);
   for (const kit of kits) {
     const { slug, clubName, seasonStart, seasonEnd, kind, maker, sponsor, colors, pattern, people, lent } = kit;
     const facts = [maker, sponsor, colors.join(" and "), pattern].filter((fact) => fact !== null && fact !== "");

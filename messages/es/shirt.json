@@ -104,7 +104,7 @@
     "more": "Más detalles",
     "photos": "Fotos",
     "lendsPhotos": "Deja que el estudio mire estas fotos para dibujar la camiseta",
-    "lendsPhotosHint": "Solo las ve quien la dibuja, no se publican nunca y puedes deshacerlo cuando quieras.",
+    "lendsPhotosHint": "Solo las ve quien la dibuja, con ayuda de IA. No se publican nunca y puedes deshacerlo cuando quieras.",
     "addPhoto": "Añadir una foto",
     "removePhoto": "Quitar la foto",
     "useCutout": "Recortar el fondo",
@@ -128,8 +128,10 @@
     "photos": "Fotos"
   },
   "source": {
-    "catalogue": "Tiene el mismo diseño que una camiseta de nuestro catálogo. Compruébalo antes de guardar.",
+    "catalogue": "Tiene el mismo diseño que una camiseta de {season} de nuestro catálogo. Compruébalo antes de guardar.",
     "photos": "Tiene el mismo diseño que <link>esta camiseta de {season}</link>, en fotos de otros coleccionistas. Échale un vistazo para comprobarlo.",
-    "web": "No hemos encontrado ninguna foto de la misma camiseta. La temporada y el tipo salen de una búsqueda en la web, así que compruébalos:"
+    "web": "No la hemos podido reconocer comparándola con fotos. La temporada sale de una búsqueda en la web, así que compruébala, y también el tipo:",
+    "lookalikes": "También se parece a estas. Si es una de ellas, elígela:",
+    "photo": "Foto"
   }
 }

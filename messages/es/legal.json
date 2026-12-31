@@ -31,7 +31,7 @@
       "public": "Los perfiles, camisetas y listas públicos los puede ver cualquiera, con o sin cuenta. Los privados, solo tú.",
       "price": "Lo que pagaste y cuándo compraste una camiseta solo se te muestra a ti.",
       "team": "Quienes administran Penjador pueden acceder a los datos, incluidas las fotos privadas, para mantener el servicio y revisar denuncias.",
-      "studio": "Cuando, en el formulario de una camiseta, dejas que el estudio mire sus fotos, las ve quien dibuja las ilustraciones del catálogo. No se publican y puedes desactivarlo cuando quieras."
+      "studio": "Cuando, en el formulario de una camiseta, dejas que el estudio mire sus fotos, las ve quien dibuja las ilustraciones del catálogo, con ayuda de herramientas de IA. No se publican y puedes desactivarlo cuando quieras."
     },
     "whoTitle": "Quién lo trata por nosotros",
     "who": {

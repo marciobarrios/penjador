@@ -31,7 +31,7 @@ Next.js 16 differs from what you may remember: read the page you need in `node_m
 
 ## Rules
 
-- **Privacy.** A private shirt, photo, list or profile looks to everyone else as if it did not exist: 404, never "forbidden", and it counts nowhere. Queries for shirts use `VISIBLE_SHIRT` from `src/server/shirts.ts`. What someone paid is only for them. What an admin hides (`hidden_at`) stays private until an admin allows it.
+- **Privacy.** A private shirt, photo, list or profile looks to everyone else as if it did not exist: 404, never "forbidden", and it counts nowhere, except in what only admins see. Queries for shirts use `VISIBLE_SHIRT` from `src/server/shirts.ts`. What someone paid is only for them. What an admin hides (`hidden_at`) stays private until an admin allows it.
 - **Superadmin.** Above the admins. They decide on the pictures of the studio, and nobody can change their account from the web: `scripts/set-superadmin.ts` does. For an admin who is not one, `/admin/drawings` does not exist.
 - **Photos of real shirts in the studio** belong to other people. They stay in the private bucket and in `studio/.references/`, which git ignores, and only superadmins see them. Never commit or publish them. The photos that owners lend (`lends_photos`) are only looked at while drawing.
 - **SQL.** Parameters always, never text put together with values. Several writes that belong together go in `transaction`.

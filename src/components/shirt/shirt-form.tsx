@@ -23,7 +23,7 @@ import type { Photos } from "./use-photos";
 import { ClubPicker } from "./club-picker";
 import { ColorPicker } from "./color-picker";
 import { KitArt } from "./kit-art";
-import { MatchSource } from "./match-source";
+import { Lookalikes, MatchSource } from "./match-source";
 import { PhotoEditor } from "./photo-editor";
 import { Verdict } from "./verdict";
 
@@ -173,6 +173,14 @@ export function ShirtForm({
       </div>
       {suggestion !== undefined && suggestion.source !== null && isSameClub && isAsFound && (
         <MatchSource source={suggestion.source} />
+      )}
+      {suggestion !== undefined && suggestion.lookalikes.length > 0 && isSameClub && (
+        <Lookalikes
+          lookalikes={suggestion.lookalikes}
+          onChoose={({ club, season, kind }) =>
+            set({ club, season: String(season), kind, isSingleYear: club.kind === "national" })
+          }
+        />
       )}
       {range !== null && suggestion?.source?.from !== "photos" && (
         <p className="rounded-lg bg-muted px-3 py-2 text-sm">

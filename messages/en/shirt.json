@@ -104,7 +104,7 @@
     "more": "More details",
     "photos": "Photos",
     "lendsPhotos": "Let the studio look at these photos to draw the shirt",
-    "lendsPhotosHint": "Only whoever draws it sees them, they are never published, and you can undo this at any time.",
+    "lendsPhotosHint": "Only whoever draws it sees them, with the help of AI. They are never published, and you can undo this at any time.",
     "addPhoto": "Add a photo",
     "removePhoto": "Remove photo",
     "useCutout": "Remove background",
@@ -128,8 +128,10 @@
     "photos": "Photos"
   },
   "source": {
-    "catalogue": "It has the same design as a shirt in our catalogue. Check it before saving.",
+    "catalogue": "It has the same design as a shirt from {season} in our catalogue. Check it before saving.",
     "photos": "It has the same design as <link>this shirt from {season}</link>, in other collectors' photos. Take a look to check it.",
-    "web": "We found no photo of the same shirt. The season and the kind come from a web search, so check them:"
+    "web": "We could not recognise it by comparing it with photos. The season comes from a web search, so check it, and the kind too:",
+    "lookalikes": "It also looks like these. If it is one of them, choose it:",
+    "photo": "Photo"
   }
 }

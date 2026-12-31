@@ -53,6 +53,9 @@ test("a photo becomes a shirt that can be corrected and deleted", async ({ page,
             longSleeves: true,
             check: { maker: "confirmed", sponsor: "unknown", season: "unknown", range: { start: 1995, end: 1999 } },
             source: { from: "photos", url: "https://example.com/shirt", start: 1998, end: 1999 },
+            lookalikes: [
+              { club: { ...club, country: "ES", kind: "club" }, season: 1996, end: 1998, kind: "third", url: null },
+            ],
           },
         },
       },
@@ -67,7 +70,8 @@ test("a photo becomes a shirt that can be corrected and deleted", async ({ page,
   // It says where the season comes from until the person changes it.
   const source = page.locator('a[href="https://example.com/shirt"]');
   await expect(source).toBeVisible();
-  await page.locator('input[name="season"]').fill("1997");
+  await page.getByRole("button", { name: "1996-98 · Third" }).click();
+  await expect(page.locator('input[name="season"]')).toHaveValue("1996");
   await expect(source).toHaveCount(0);
   await page.locator('input[name="season"]').fill("1998");
   await page.getByRole("switch", { name: /Let the studio look/ }).click();

@@ -1,10 +1,10 @@
 /** Takes the pictures and the photos of the real shirts to the admin of the web, and brings back what was decided. */
 import pg from "pg";
 import sharp from "sharp";
+import { clubKey, normalize } from "../src/lib/normalize.ts";
 import { photoFile, pictureFile, yearsOf } from "../src/lib/drawing.ts";
 import type { DrawingPhoto, DrawingStatus } from "../src/lib/drawing.ts";
 import { deleteFile, getFile, putFile } from "../src/server/bucket.ts";
-import { searchClubs } from "../src/server/clubs.ts";
 import { lookTheSame } from "./baseline.ts";
 import { inBatches, picture } from "./build.ts";
 import { readSpec, specFile } from "./files.ts";
@@ -113,7 +113,13 @@ export async function push(ids: ReadonlyArray<string>, log: (line: string) => vo
       const notes = [...spec.differences, ...spec.notes].filter(
         (note) => !note.startsWith("Written from Wikipedia's kit drawing"),
       );
-      const [club] = await searchClubs(spec.team, 1);
+      // Only by its exact name or alias: a wrong club would show this shirt as its own.
+      const clubs = await client.query<{ id: number }>(
+        `select id from clubs where ' | ' || search || ' | ' like any(array['% | ' || $1 || ' | %', '% | ' || $2 || ' | %'])
+         order by (' | ' || search || ' | ' like '% | ' || $1 || ' | %') desc, fame desc limit 1`,
+        [normalize(spec.team), clubKey(spec.team)],
+      );
+      const [club] = clubs.rows;
       const { first, last } = yearsOf(spec.season);
       if (club === undefined) {
         log(`${id}: the catalogue has no ${spec.team}, so its shirts will not show this picture`);
