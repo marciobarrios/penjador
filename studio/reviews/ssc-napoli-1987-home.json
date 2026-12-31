@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g6-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "30aa5a48027ba53d",
+    "photo": "76e042bc92e69c23",
+    "shirt": "SSC Napoli 1987-88 home",
+    "found": [
+      "Sleeve badge (photo and 3d): on the real shirt (.3, .2) the roundel's N stands upright, with SOCIETA SPORTIVA arched over the top and CALCIO NAPOLI along the bottom. In both pictures the whole roundel is turned about 60 degrees clockwise, so the N reads as a Z, SOCIETA SPORTIVA sits upper right and CALCIO NAPOLI lower left. Turn it upright (only the small tilt of the sleeve)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix12-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9ad6990572f67be0",
+    "photo": "76e042bc92e69c23",
+    "shirt": "SSC Napoli 1987-88 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix16-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9ad6990572f67be0",
+    "photo": "76e042bc92e69c23",
+    "shirt": "SSC Napoli 1987-88 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

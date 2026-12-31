@@ -39,5 +39,29 @@
     "isRightShirt": true,
     "guessed": [],
     "isRequestDone": true
+  },
+  {
+    "reviewer": "second13-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b51a6b040c61ceb6",
+    "photo": "e928b49d50ddfa86",
+    "shirt": "Feyenoord 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "fix16-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b51a6b040c61ceb6",
+    "photo": "e928b49d50ddfa86",
+    "shirt": "Feyenoord 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
   }
 ]
