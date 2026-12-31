@@ -145,7 +145,9 @@
     {
       "type": "cuff-lines",
       "color": "#c9c7c1",
-      "at": [17],
+      "at": [
+        17
+      ],
       "width": 1
     }
   ],
@@ -159,7 +161,9 @@
   "neck": {
     "photo": [
       {
-        "on": ["inside"],
+        "on": [
+          "inside"
+        ],
         "pieces": [
           {
             "piece": "makers/adidas-1990-label",
@@ -170,7 +174,9 @@
         ]
       },
       {
-        "on": ["collar"],
+        "on": [
+          "collar"
+        ],
         "layers": [
           {
             "type": "line",
@@ -224,7 +230,9 @@
     ],
     "3d": [
       {
-        "on": ["inside"],
+        "on": [
+          "inside"
+        ],
         "pieces": [
           {
             "piece": "makers/adidas-1990-label",
@@ -235,7 +243,9 @@
         ]
       },
       {
-        "on": ["collar"],
+        "on": [
+          "collar"
+        ],
         "layers": [
           {
             "type": "line",
@@ -327,6 +337,7 @@
   "notes": [
     "The shirts of the photos have long sleeves with knitted cuffs; it is drawn with short sleeves. In the photos the sleeves hang and fold at the armhole, so the band meets the panel there at a right angle; on these open sleeves it is parallel to the cuff and meets it at a slant.",
     "The collar is as white as the body, as in photos 2 and 3; the light of the main photo is warm.",
-    "Drawn from the main photo: light blue sponsor and trefoil without the word. The shirt of photos 3 and 4 has the sponsor in navy and the word adidas under the trefoil."
+    "Drawn from the main photo: light blue sponsor and trefoil without the word. The shirt of photos 3 and 4 has the sponsor in navy and the word adidas under the trefoil.",
+    "Seen from the side (photos 2 and 3) the upper blue looks like a second band round the arm: it is the upper end of the panel along the armhole, as the main photo, laid flat, shows. There is one band and one panel per sleeve."
   ]
 }
