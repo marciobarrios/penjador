@@ -1,0 +1,55 @@
+[
+  {
+    "reviewer": "next257-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "da6da746b2742a33",
+    "photo": "ccf1ac516ca2853a",
+    "shirt": "Queens Park Rangers 1994-95 home",
+    "found": [
+      "Sleeve ends (photo and 3d): the main photo has a clear thin white edge along the bottom of both blue sleeve ends, below the two stitch lines (about 0.014 of chest). Ours end in plain blue with only the two stitch lines; no white edge is visible (the spec notes say it is drawn).",
+      "Hoops (photo and 3d): too short against the sponsor. White/blue hoop height divided by COMPAQ width is 0.37 on the flat shirt of photo 2, 0.40 on photo 1 and 0.45-0.49 on photos 3 and 4; ours is 0.29 (the COMPAQ hoop, about 154 px of 1400) to 0.34 (lower hoops). On the flat photo 2 a hoop is about 0.26-0.28 of the chest, ours 0.20-0.24, and COMPAQ fills 0.45 of its white hoop against 0.56 in ours. The number and order of hoops is right."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next260-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "68ba853e540f6a49",
+    "photo": "ccf1ac516ca2853a",
+    "shirt": "Queens Park Rangers 1994-95 home",
+    "found": [
+      "Sleeve hoops (photo and 3d): real hoops are the same height on sleeves as on the body (one cloth; photos 1-3 show several full-height hoops, two white ones on the short sleeve between shoulder and cuff). Generated sleeve white band is about 0.13 of the chest wide against 0.21 for the body hoops (blue end band about 0.08), with only one white hoop. Make the sleeve hoops as wide as the body ones."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next265-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "70e73a08aab42329",
+    "photo": "ccf1ac516ca2853a",
+    "shirt": "Queens Park Rangers 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next267-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "70e73a08aab42329",
+    "photo": "ccf1ac516ca2853a",
+    "shirt": "Queens Park Rangers 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
