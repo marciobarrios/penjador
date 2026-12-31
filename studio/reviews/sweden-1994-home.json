@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "first140-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c1bf16fdbfb33442",
+    "photo": "8f304c9252fb83fe",
+    "shirt": "Sweden 1994 home",
+    "found": [
+      "Right-hand sleeve (viewer's right), tonal diagonal stripes: on the real shirt the stripes of both sleeves meet the sleeve end at about 30 degrees, rising the same way as on the body (photo 1, photo 2); generated matches this on the left sleeve but on the right sleeve they fall steeply from upper left to lower right and meet the end at about 55-65 degrees. Turned with the sleeve they should be close to vertical, leaning slightly up to the right (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first142-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "08920cee719f8156",
+    "photo": "8f304c9252fb83fe",
+    "shirt": "Sweden 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second143-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "08920cee719f8156",
+    "photo": "8f304c9252fb83fe",
+    "shirt": "Sweden 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
