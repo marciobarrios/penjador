@@ -1,0 +1,211 @@
+{
+  "id": "liverpool-1991-home",
+  "team": "Liverpool",
+  "season": "1991-92",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c71f2d"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M248.2 -11.2L324.4 -24.6L423 186L363 221Z"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M139.2 1.8L222.9 -17.8L339 259L285 288Z"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M35.5 14L109.3 -2.1L270 330L211 365Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c71f2d"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M248.2 -11.2L324.4 -24.6L423 186L363 221Z"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M139.2 1.8L222.9 -17.8L339 259L285 288Z"
+    },
+    {
+      "type": "shape",
+      "color": "#fbfbfb",
+      "path": "M35.5 14L109.3 -2.1L270 330L211 365Z"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8f1420",
+      "at": [19],
+      "width": 0.8,
+      "opacity": 0.45
+    }
+  ],
+  "collar": {
+    "color": "#b01a27",
+    "stand": {
+      "color": "#b01a27"
+    }
+  },
+  "inside": "#efb9c0",
+  "pieces": [
+    {
+      "piece": "makers/adidas-equipment-1991",
+      "x": 300,
+      "y": 251,
+      "width": 44,
+      "rotate": -28,
+      "color": "#c71f2d"
+    },
+    {
+      "piece": "crests/liverpool-1991",
+      "x": 630,
+      "y": 231,
+      "width": 57,
+      "color": "#f7f1ea"
+    },
+    {
+      "piece": "sponsors/candy-1991",
+      "x": 487,
+      "y": 322,
+      "width": 325,
+      "color": "#fbfbfb"
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b01a27",
+            "path": "M361 94L361 108L374 142L389 172L415 205L446 237L500.5 229L555 237L586 205L612 172L627 142L640 108L640 94Z"
+          }
+        ]
+      },
+      {
+        "on": ["body", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c21d2b",
+            "path": "M446 237Q500.5 221 555 237L531 288L470 288Z"
+          },
+          {
+            "type": "line",
+            "color": "#8f1420",
+            "width": 1.1,
+            "path": "M361 108L374 142L389 172L415 205L446 237L470 288L531 288L555 237L586 205L612 172L627 142L640 108"
+          },
+          {
+            "type": "line",
+            "color": "#8f1420",
+            "width": 0.9,
+            "path": "M446 237Q500.5 221 555 237"
+          },
+          {
+            "type": "line",
+            "color": "#dc4a55",
+            "width": 0.6,
+            "path": "M359.7 108.6L372.7 142.6L387.7 172.6L413.7 205.6L444.7 237.6"
+          },
+          {
+            "type": "line",
+            "color": "#dc4a55",
+            "width": 0.6,
+            "path": "M641.3 108.6L628.3 142.6L613.3 172.6L587.3 205.6L556.3 237.6"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1989-label",
+            "x": 500,
+            "y": 138,
+            "width": 34
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b01a27",
+            "path": "M365 81L365 95L379 125L396 155L420 183L448 206L500.5 199L553 206L581 183L605 155L622 125L636 95L636 81Z"
+          }
+        ]
+      },
+      {
+        "on": ["body", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c21d2b",
+            "path": "M448 206Q500.5 192 553 206L529 250L472 250Z"
+          },
+          {
+            "type": "line",
+            "color": "#8f1420",
+            "width": 1.1,
+            "path": "M365 95L379 125L396 155L420 183L448 206L472 250L529 250L553 206L581 183L605 155L622 125L636 95"
+          },
+          {
+            "type": "line",
+            "color": "#8f1420",
+            "width": 0.9,
+            "path": "M448 206Q500.5 192 553 206"
+          },
+          {
+            "type": "line",
+            "color": "#dc4a55",
+            "width": 0.6,
+            "path": "M363.7 95.6L377.7 125.6L394.7 155.6L418.7 183.6L446.7 206.6"
+          },
+          {
+            "type": "line",
+            "color": "#dc4a55",
+            "width": 0.6,
+            "path": "M637.3 95.6L623.3 125.6L606.3 155.6L582.3 183.6L554.3 206.6"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1989-label",
+            "x": 500,
+            "y": 134,
+            "width": 32
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/l/liverpool/old-liverpool-football-shirt-s3620.html"],
+  "differences": [],
+  "notes": [
+    "The seam of the template's own V shows faintly through the plain panel under the neck.",
+    "In the photo picture the lowest stripe has a step of a pixel or two at the armhole: body and sleeve are separate pieces of the template.",
+    "The small print of the neck label is approximate: no photo shows it readable."
+  ]
+}
