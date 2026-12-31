@@ -136,7 +136,7 @@
   "pieces": [
     {
       "piece": "crests/southampton-1985",
-      "x": 493,
+      "x": 493.9,
       "y": 273,
       "width": 112
     },
@@ -171,7 +171,8 @@
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
     "On the real shirt the white of the shoulders is one piece with the sleeves. The templates have a seam at the armhole, so the white is drawn on both sides of it.",
-    "On the real shirt the Patrick logos are on the outside of the sleeves and only half of each is seen from the front; here they are a little further forward so that they can be seen."
+    "On the real shirt the Patrick logos are on the outside of the sleeves and only half of each is seen from the front; here they are a little further forward so that they can be seen.",
+    "The 3D template repeats a strip one pixel wide down the middle of the chest. The gap between the N and the A of CENTENARY is placed on it, so it looks slightly wider there than on the real patch."
   ],
   "neck": {
     "photo": [
