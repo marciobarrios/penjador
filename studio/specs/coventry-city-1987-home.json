@@ -15,9 +15,9 @@
       "type": "pinstripes",
       "direction": "vertical",
       "color": "#a9cbee",
-      "start": -455.0,
-      "every": 12.6,
-      "width": 6.3
+      "start": -450.5,
+      "every": 9.9,
+      "width": 4.95
     },
     {
       "type": "group",
@@ -31,9 +31,9 @@
           "type": "pinstripes",
           "direction": "vertical",
           "color": "#86b4e2",
-          "start": -455.0,
-          "every": 12.6,
-          "width": 6.3
+          "start": -450.5,
+          "every": 9.9,
+          "width": 4.95
         }
       ]
     },
@@ -50,8 +50,8 @@
           "direction": "sleeve",
           "color": "#a9cbee",
           "start": 32,
-          "every": 12.6,
-          "width": 6.3
+          "every": 9.9,
+          "width": 4.95
         },
         {
           "type": "shoulder-lines",
@@ -84,8 +84,8 @@
           "direction": "sleeve",
           "color": "#86b4e2",
           "start": 32,
-          "every": 12.6,
-          "width": 6.3
+          "every": 9.9,
+          "width": 4.95
         },
         {
           "type": "shoulder-lines",
@@ -130,8 +130,8 @@
           "direction": "sleeve",
           "color": "#a9cbee",
           "start": 32,
-          "every": 12.6,
-          "width": 6.3
+          "every": 9.9,
+          "width": 4.95
         },
         {
           "type": "shoulder-lines",
@@ -164,8 +164,8 @@
           "direction": "sleeve",
           "color": "#86b4e2",
           "start": 32,
-          "every": 12.6,
-          "width": 6.3
+          "every": 9.9,
+          "width": 4.95
         },
         {
           "type": "shoulder-lines",
@@ -199,9 +199,9 @@
           "type": "pinstripes",
           "direction": "vertical",
           "color": "#86b4e2",
-          "start": -455.0,
-          "every": 12.6,
-          "width": 6.3
+          "start": -450.5,
+          "every": 9.9,
+          "width": 4.95
         }
       ]
     },
@@ -220,9 +220,9 @@
           "type": "pinstripes",
           "direction": "vertical",
           "color": "#a9cbee",
-          "start": -455.0,
-          "every": 12.6,
-          "width": 6.3
+          "start": -450.5,
+          "every": 9.9,
+          "width": 4.95
         }
       ]
     },
@@ -239,8 +239,8 @@
           "direction": "sleeve",
           "color": "#a9cbee",
           "start": 32,
-          "every": 12.6,
-          "width": 6.3
+          "every": 9.9,
+          "width": 4.95
         },
         {
           "type": "shoulder-lines",
@@ -273,8 +273,8 @@
           "direction": "sleeve",
           "color": "#86b4e2",
           "start": 32,
-          "every": 12.6,
-          "width": 6.3
+          "every": 9.9,
+          "width": 4.95
         },
         {
           "type": "shoulder-lines",
