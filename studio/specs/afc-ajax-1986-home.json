@@ -3,6 +3,7 @@
   "team": "AFC Ajax",
   "season": "1986-87",
   "kind": "home",
+  "catalogue": { "maker": "Kappa", "sponsor": "TDK", "colors": ["red", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

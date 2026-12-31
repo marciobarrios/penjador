@@ -3,6 +3,7 @@
   "team": "Brazil",
   "season": "1998",
   "kind": "home",
+  "catalogue": { "maker": "Nike", "sponsor": null, "colors": ["yellow", "green"], "pattern": "solid" },
   "status": "approved",
   "cut": "crew",
   "body": [

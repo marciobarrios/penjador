@@ -3,6 +3,7 @@
   "team": "1. FC Kaiserslautern",
   "season": "1996-97",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Crunchips", "colors": ["red", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

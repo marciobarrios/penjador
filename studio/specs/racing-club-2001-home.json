@@ -3,6 +3,7 @@
   "team": "Racing Club",
   "season": "2001-02",
   "kind": "home",
+  "catalogue": { "maker": "Topper", "sponsor": "Sky", "colors": ["skyblue", "white", "navy"], "pattern": "stripes" },
   "status": "approved",
   "cut": "v",
   "looseSleeves": true,

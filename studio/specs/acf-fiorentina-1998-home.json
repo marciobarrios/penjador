@@ -552,5 +552,6 @@
     "The shirts of photos 7, 11 and 13, with a number on the back, have no label at the hem, and photo 11 shows no lily. The replica has both, and it is the one drawn.",
     "The badge of the league on the sleeve is left out. The cloth has a fine mesh, too small for these pictures."
   ],
+  "catalogue": { "maker": "Fila", "sponsor": "Nintendo", "colors": ["purple"], "pattern": "solid" },
   "status": "approved"
 }

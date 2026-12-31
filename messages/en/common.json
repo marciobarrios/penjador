@@ -75,9 +75,9 @@
   },
   "condition": {
     "new": "New with tags",
-    "excellent": "Excellent",
+    "excellent": "Like new",
     "good": "Good",
-    "fair": "Fair",
+    "fair": "Used",
     "poor": "Worn out"
   },
   "version": {

@@ -3,6 +3,7 @@
   "team": "FC Porto",
   "season": "1994-95",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Revigrés", "colors": ["blue", "white"], "pattern": "stripes" },
   "status": "draft",
   "cut": "v",
   "body": [

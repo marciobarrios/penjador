@@ -3,6 +3,7 @@
   "team": "SC Corinthians Paulista",
   "season": "1990",
   "kind": "home",
+  "catalogue": { "maker": "Finta", "sponsor": "Kalunga", "colors": ["white", "black"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

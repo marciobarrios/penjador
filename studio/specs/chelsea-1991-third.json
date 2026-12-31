@@ -3,6 +3,7 @@
   "team": "Chelsea",
   "season": "1991-93",
   "kind": "third",
+  "catalogue": { "maker": "Umbro", "sponsor": "Commodore", "colors": ["yellow", "blue"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

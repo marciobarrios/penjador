@@ -3,6 +3,7 @@
   "team": "RCD Mallorca",
   "season": "2002-03",
   "kind": "home",
+  "catalogue": { "maker": "John Smith", "sponsor": "Spanair", "colors": ["red", "black"], "pattern": "solid" },
   "status": "approved",
   "cut": "crew",
   "looseSleeves": true,

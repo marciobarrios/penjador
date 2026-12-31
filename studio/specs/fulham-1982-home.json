@@ -3,6 +3,7 @@
   "team": "Fulham",
   "season": "1982-83",
   "kind": "home",
+  "catalogue": { "maker": "Osca", "sponsor": null, "colors": ["white", "black"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

@@ -3,6 +3,7 @@
   "team": "ACF Fiorentina",
   "season": "1995-96",
   "kind": "home",
+  "catalogue": { "maker": "Reebok", "sponsor": "Sammontana", "colors": ["purple"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

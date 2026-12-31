@@ -3,6 +3,7 @@
   "team": "Bayer 04 Leverkusen",
   "season": "1993-94",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Talcid", "colors": ["red", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

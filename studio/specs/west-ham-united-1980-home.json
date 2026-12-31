@@ -3,6 +3,7 @@
   "team": "West Ham United",
   "season": "1980-83",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": null, "colors": ["maroon", "skyblue"], "pattern": "sleeves" },
   "status": "approved",
   "cut": "v",
   "body": [

@@ -3,6 +3,7 @@
   "team": "AS Roma",
   "season": "1997-98",
   "kind": "home",
+  "catalogue": { "maker": "Diadora", "sponsor": "INA Assitalia", "colors": ["maroon", "orange"], "pattern": "solid" },
   "status": "approved",
   "cut": "crew",
   "body": [

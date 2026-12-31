@@ -30,9 +30,9 @@ import { Verdict } from "./verdict";
 const NONE = "none";
 
 /** What is already filled in must be seen, above all when it was the AI. */
-const hasDetails = ({ player, number, size, labelCode, notes, price, condition, version, boughtOn }: ShirtValues) =>
+const hasDetails = ({ player, number, size, labelCode, notes, price, version, boughtOn }: ShirtValues) =>
   [player, number, size, labelCode, notes, price].some((text) => text !== "") ||
-  [condition, version, boughtOn].some((value) => value !== null);
+  [version, boughtOn].some((value) => value !== null);
 
 export function ShirtForm({
   initial,
@@ -236,6 +236,33 @@ export function ShirtForm({
         </Field>
       </div>
 
+      {values.state === "owned" && (
+        <div className="grid items-end gap-5 sm:grid-cols-2">
+          <Field>
+            <FieldLabel>{t("form.condition")}</FieldLabel>
+            <OptionSelect
+              label={t("form.condition")}
+              onChange={(next) => set({ condition: next === NONE ? null : next })}
+              options={[
+                { value: NONE, label: t("form.none") },
+                ...CONDITIONS.map((value) => ({ value, label: common(`condition.${value}`) })),
+              ]}
+              value={values.condition ?? NONE}
+            />
+          </Field>
+          <div className="flex flex-wrap gap-x-6 gap-y-3 sm:h-9 sm:items-center">
+            <Label className="font-normal">
+              <Switch checked={values.isSigned} onCheckedChange={(isSigned) => set({ isSigned })} />
+              {t("form.signed")}
+            </Label>
+            <Label className="font-normal">
+              <Switch checked={values.isLimited} onCheckedChange={(isLimited) => set({ isLimited })} />
+              {t("form.limited")}
+            </Label>
+          </div>
+        </div>
+      )}
+
       <Collapsible defaultOpen={hasDetails(initial)}>
         <CollapsibleTrigger className="group" render={<Button variant="ghost" />}>
           <ChevronDownIcon className="transition-transform group-data-panel-open:rotate-180" />
@@ -259,18 +286,6 @@ export function ShirtForm({
               <Field>
                 <FieldLabel>{t("form.labelCode")}</FieldLabel>
                 {text("labelCode", 40)}
-              </Field>
-              <Field>
-                <FieldLabel>{t("form.condition")}</FieldLabel>
-                <OptionSelect
-                  label={t("form.condition")}
-                  onChange={(next) => set({ condition: next === NONE ? null : next })}
-                  options={[
-                    { value: NONE, label: t("form.none") },
-                    ...CONDITIONS.map((value) => ({ value, label: common(`condition.${value}`) })),
-                  ]}
-                  value={values.condition ?? NONE}
-                />
               </Field>
               <Field>
                 <FieldLabel>{t("form.version")}</FieldLabel>

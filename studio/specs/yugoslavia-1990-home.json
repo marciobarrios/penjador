@@ -3,6 +3,7 @@
   "team": "Yugoslavia",
   "season": "1990-91",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": null, "colors": ["blue", "white", "red"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

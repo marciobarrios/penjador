@@ -3,6 +3,7 @@
   "team": "Liverpool",
   "season": "2000-02",
   "kind": "home",
+  "catalogue": { "maker": "Reebok", "sponsor": "Carlsberg", "colors": ["red"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

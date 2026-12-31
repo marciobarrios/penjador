@@ -3,6 +3,7 @@
   "team": "San Lorenzo de Almagro",
   "season": "1994",
   "kind": "home",
+  "catalogue": { "maker": "Penalty", "sponsor": "Medicorp", "colors": ["navy", "red"], "pattern": "stripes" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

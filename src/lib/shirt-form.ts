@@ -51,6 +51,8 @@ export const emptyShirt: ShirtValues = {
   size: "",
   condition: null,
   version: null,
+  isSigned: false,
+  isLimited: false,
   longSleeves: false,
   lendsPhotos: false,
   labelCode: "",
@@ -94,6 +96,8 @@ export function fromShirt(shirt: ShirtDetail): ShirtValues {
     size: shirt.size ?? "",
     condition: shirt.condition,
     version: shirt.version,
+    isSigned: shirt.isSigned,
+    isLimited: shirt.isLimited,
     longSleeves: shirt.longSleeves,
     lendsPhotos: shirt.lendsPhotos,
     labelCode: shirt.labelCode ?? "",
@@ -116,8 +120,13 @@ export function toInput(values: ShirtValues, photos: ReadonlyArray<FormPhoto>): 
     return null;
   }
   const seasonStart = Number(season);
+  const isOwned = values.state === "owned";
   return {
     ...rest,
+    // A shirt somebody is still looking for is in no condition yet.
+    condition: isOwned ? values.condition : null,
+    isSigned: isOwned && values.isSigned,
+    isLimited: isOwned && values.isLimited,
     clubId: club.id,
     seasonStart,
     seasonEnd: isSingleYear ? seasonStart : seasonStart + 1,

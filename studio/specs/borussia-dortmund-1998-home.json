@@ -3,6 +3,7 @@
   "team": "Borussia Dortmund",
   "season": "1998-99",
   "kind": "home",
+  "catalogue": { "maker": "Nike", "sponsor": "s.Oliver", "colors": ["yellow", "white", "black"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

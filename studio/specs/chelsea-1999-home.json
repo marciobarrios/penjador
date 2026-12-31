@@ -3,6 +3,7 @@
   "team": "Chelsea",
   "season": "1999-01",
   "kind": "home",
+  "catalogue": { "maker": "Umbro", "sponsor": "Autoglass", "colors": ["blue"], "pattern": "solid" },
   "status": "approved",
   "cut": "crew",
   "looseSleeves": true,

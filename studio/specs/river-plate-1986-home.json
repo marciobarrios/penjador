@@ -3,6 +3,7 @@
   "team": "River Plate",
   "season": "1986-87",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Fate", "colors": ["white", "red"], "pattern": "sash" },
   "status": "approved",
   "cut": "v",
   "body": [

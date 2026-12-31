@@ -36,3 +36,14 @@ it("leaves the cutout to the server while it is not ready", () => {
     { id: "b", useCutout: false },
   ]);
 });
+
+it("only keeps the condition of a shirt that is owned", () => {
+  const club = { id: 7, slug: "x", name: "X", country: null, kind: "club" as const };
+  const signed = { ...emptyShirt, club, season: "1998", condition: "new" as const, isSigned: true, isLimited: true };
+  expect(toInput(signed, [])).toMatchObject({ condition: "new", isSigned: true, isLimited: true });
+  expect(toInput({ ...signed, state: "wishlist" }, [])).toMatchObject({
+    condition: null,
+    isSigned: false,
+    isLimited: false,
+  });
+});

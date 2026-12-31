@@ -9,6 +9,8 @@ export type Filters = {
   color: Color | null;
 };
 
+export const noFilters: Filters = { q: "", decade: null, maker: null, country: null, color: null };
+
 export type SearchParams = Record<string, string | Array<string> | undefined>;
 
 export const first = (value: string | Array<string> | undefined): string =>

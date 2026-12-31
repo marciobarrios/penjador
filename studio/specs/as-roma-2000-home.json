@@ -3,6 +3,7 @@
   "team": "AS Roma",
   "season": "2000-01",
   "kind": "home",
+  "catalogue": { "maker": "Kappa", "sponsor": "INA Assitalia", "colors": ["maroon", "gold"], "pattern": "solid" },
   "status": "approved",
   "cut": "crew",
   "body": [

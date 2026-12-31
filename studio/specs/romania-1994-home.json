@@ -3,6 +3,7 @@
   "team": "Romania",
   "season": "1994-96",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": null, "colors": ["yellow", "blue", "red"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

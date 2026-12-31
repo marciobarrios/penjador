@@ -1,5 +1,6 @@
 /** What a shirt looks like, written down. One JSON file per shirt in studio/specs; everything else is drawn from it. */
 import { z } from "zod";
+import { COLOR_NAMES, PATTERNS } from "../src/lib/domain.ts";
 import { TECHNIQUES } from "./settings.ts";
 import type { Technique } from "./settings.ts";
 
@@ -149,6 +150,14 @@ export const specSchema = z.strictObject({
   team: z.string().min(1),
   season: z.string().regex(/^\d{4}(?:-\d{2})?$/),
   kind: z.enum(["home", "away", "third"]),
+  /** What its entry of the catalogue says. No maker or sponsor: it had none, or nobody knows. */
+  catalogue: z.strictObject({
+    maker: z.string().min(1).nullable(),
+    sponsor: z.string().min(1).nullable(),
+    /** The main one first. */
+    colors: z.array(z.enum(COLOR_NAMES)).min(1).max(3),
+    pattern: z.enum(PATTERNS),
+  }),
   /** Only a person who has looked at both pictures moves it to approved. */
   status: z.enum(["draft", "approved"]),
   cut: z.enum(CUTS),

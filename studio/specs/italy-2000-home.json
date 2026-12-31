@@ -3,6 +3,7 @@
   "team": "Italy",
   "season": "2000-02",
   "kind": "home",
+  "catalogue": { "maker": "Kappa", "sponsor": null, "colors": ["blue"], "pattern": "solid" },
   "status": "approved",
   "cut": "crew",
   "body": [

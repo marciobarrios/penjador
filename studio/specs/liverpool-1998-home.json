@@ -3,6 +3,7 @@
   "team": "Liverpool",
   "season": "1998-00",
   "kind": "home",
+  "catalogue": { "maker": "Reebok", "sponsor": "Carlsberg", "colors": ["red"], "pattern": "solid" },
   "status": "approved",
   "cut": "crew",
   "looseSleeves": true,

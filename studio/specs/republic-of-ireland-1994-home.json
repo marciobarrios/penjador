@@ -3,6 +3,7 @@
   "team": "Republic of Ireland",
   "season": "1994",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Opel", "colors": ["green"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "looseSleeves": true,

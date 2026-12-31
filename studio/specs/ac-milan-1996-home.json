@@ -3,6 +3,7 @@
   "team": "AC Milan",
   "season": "1996-97",
   "kind": "home",
+  "catalogue": { "maker": "Lotto", "sponsor": "Opel", "colors": ["black", "red"], "pattern": "stripes" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

@@ -3,6 +3,7 @@
   "team": "Manchester United",
   "season": "1992-94",
   "kind": "home",
+  "catalogue": { "maker": "Umbro", "sponsor": "Sharp", "colors": ["red", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

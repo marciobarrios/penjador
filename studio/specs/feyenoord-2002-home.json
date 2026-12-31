@@ -3,6 +3,12 @@
   "team": "Feyenoord",
   "season": "2002-03",
   "kind": "home",
+  "catalogue": {
+    "maker": "Kappa",
+    "sponsor": "Stad Rotterdam Verzekeringen",
+    "colors": ["white", "red"],
+    "pattern": "quarters"
+  },
   "status": "approved",
   "cut": "crew",
   "body": [

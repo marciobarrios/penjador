@@ -3,6 +3,12 @@
   "team": "Newcastle United",
   "season": "1995-96",
   "kind": "away",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "Newcastle Brown Ale",
+    "colors": ["maroon", "navy"],
+    "pattern": "hoops"
+  },
   "status": "approved",
   "cut": "grandad",
   "body": [

@@ -1,5 +1,6 @@
 {
   "id": "fc-porto-1986-home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Revigrés", "colors": ["white", "blue"], "pattern": "stripes" },
   "status": "draft",
   "team": "FC Porto",
   "season": "1986-87",

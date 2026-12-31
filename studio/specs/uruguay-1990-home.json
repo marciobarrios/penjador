@@ -3,6 +3,7 @@
   "team": "Uruguay",
   "season": "1990-91",
   "kind": "home",
+  "catalogue": { "maker": "Puma", "sponsor": null, "colors": ["skyblue", "white"], "pattern": "stripes" },
   "status": "approved",
   "cut": "v",
   "body": [

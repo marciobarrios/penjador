@@ -31,6 +31,8 @@
     "size": "Talla",
     "condition": "Estado",
     "version": "Versión",
+    "signed": "Firmada",
+    "limited": "Edición limitada",
     "longSleeves": "Manga larga",
     "labelCode": "Código de etiqueta",
     "notes": "Notas",

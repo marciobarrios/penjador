@@ -3,6 +3,7 @@
   "team": "AS Roma",
   "season": "1994-95",
   "kind": "home",
+  "catalogue": { "maker": "Asics", "sponsor": "Nuova Tirrena", "colors": ["maroon", "gold"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

@@ -3,6 +3,7 @@
   "team": "FC Barcelona",
   "season": "1997-98",
   "kind": "away",
+  "catalogue": { "maker": "Kappa", "sponsor": null, "colors": ["orange", "blue", "black"], "pattern": "stripes" },
   "status": "approved",
   "cut": "crew",
   "body": [

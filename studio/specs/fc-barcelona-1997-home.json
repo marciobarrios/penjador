@@ -3,6 +3,7 @@
   "team": "FC Barcelona",
   "season": "1997-98",
   "kind": "home",
+  "catalogue": { "maker": "Kappa", "sponsor": null, "colors": ["red", "blue"], "pattern": "stripes" },
   "status": "approved",
   "cut": "crew",
   "looseSleeves": true,

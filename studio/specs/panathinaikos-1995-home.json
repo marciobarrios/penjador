@@ -3,6 +3,7 @@
   "team": "Panathinaikos",
   "season": "1995-96",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Interamerican", "colors": ["green", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

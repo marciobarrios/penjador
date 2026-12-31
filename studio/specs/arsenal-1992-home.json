@@ -3,6 +3,7 @@
   "team": "Arsenal",
   "season": "1992-94",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "JVC", "colors": ["red", "white"], "pattern": "sleeves" },
   "status": "approved",
   "cut": "v",
   "body": [

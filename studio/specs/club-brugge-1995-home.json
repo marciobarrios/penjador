@@ -3,6 +3,7 @@
   "team": "Club Brugge KV",
   "season": "1995-96",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "VTM", "colors": ["blue", "black"], "pattern": "stripes" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

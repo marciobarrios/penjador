@@ -3,6 +3,12 @@
   "team": "São Paulo FC",
   "season": "1992",
   "kind": "home",
+  "catalogue": {
+    "maker": "Penalty",
+    "sponsor": "IBF Formulários",
+    "colors": ["white", "red", "black"],
+    "pattern": "band"
+  },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

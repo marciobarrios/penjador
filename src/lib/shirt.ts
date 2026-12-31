@@ -47,6 +47,8 @@ export type ShirtDetail = ShirtCard & {
   size: string | null;
   condition: Condition | null;
   version: Version | null;
+  isSigned: boolean;
+  isLimited: boolean;
   longSleeves: boolean;
   /** The owner lets the studio draw the shirt from its photos. Always false for anybody else. */
   lendsPhotos: boolean;

@@ -3,6 +3,7 @@
   "team": "Tottenham Hotspur",
   "season": "1985-86",
   "kind": "home",
+  "catalogue": { "maker": "Hummel", "sponsor": "Holsten", "colors": ["white", "navy"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

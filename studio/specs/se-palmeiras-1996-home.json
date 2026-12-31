@@ -3,6 +3,7 @@
   "team": "SE Palmeiras",
   "season": "1996",
   "kind": "home",
+  "catalogue": { "maker": "Reebok", "sponsor": "Parmalat", "colors": ["green", "white"], "pattern": "pinstripes" },
   "status": "draft",
   "cut": "polo",
   "body": [

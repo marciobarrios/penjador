@@ -3,6 +3,7 @@
   "team": "Bulgaria",
   "season": "1994",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": null, "colors": ["white", "green", "red"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

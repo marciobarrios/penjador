@@ -3,6 +3,7 @@ import type { Cursor } from "@/lib/cursor";
 import { encodeCursor } from "@/lib/cursor";
 import type { Filters } from "@/lib/explore";
 import { normalize } from "@/lib/normalize";
+import { readSearch } from "@/lib/search";
 import type { ShirtCard } from "@/lib/shirt";
 import type { Person } from "@/lib/social";
 import { query, queryOne } from "./db";
@@ -13,13 +14,6 @@ import { plain } from "./text";
 import { PUBLIC_SHIRT, publicProfile } from "./visibility";
 
 export const PAGE_SIZE = 24;
-
-/** A search such as "barça 1992 kappa": the words, and the season when one of them is a year. */
-export function searchWords(text: string): { words: Array<string>; year: number | null } {
-  const all = normalize(text).split(" ").filter(Boolean);
-  const year = all.find((word) => /^(19|20)\d\d$/.test(word));
-  return { words: all.filter((word) => word !== year).slice(0, 6), year: year === undefined ? null : Number(year) };
-}
 
 type Where = { sql: string; values: Array<unknown> };
 
@@ -40,16 +34,21 @@ export function kitConditions(filters: Filters, values: Array<unknown>, extra: R
   if (filters.color !== null) {
     parts.push(`${param(filters.color)} = any(k.colors)`);
   }
-  const { words, year } = searchWords(filters.q);
+  const { words, year, season, kind } = readSearch(filters.q);
   if (year !== null) {
-    const season = param(year);
-    parts.push(`${season}::int between k.season_start and k.season_end`);
+    parts.push(`${param(year)}::int between k.season_start and k.season_end`);
+  }
+  if (season !== null) {
+    parts.push(`k.season_start = ${param(season)}`);
+  }
+  if (kind !== null) {
+    parts.push(`k.kind = ${param(kind)}`);
   }
   if (words.length > 0) {
     const haystack = [plain("coalesce(k.maker, '')"), plain("coalesce(k.sponsor, '')"), "c.search", ...extra];
     parts.push(`not exists (select 1 from unnest(${param(words)}::text[]) w
       where position(w in concat_ws(' ', ${haystack.join(", ")})) = 0)`);
-  } else if (year === null && filters.q !== "") {
+  } else if (year === null && season === null && filters.q !== "") {
     parts.push("false");
   }
   return { sql: parts.map((part) => ` and ${part}`).join(""), values };

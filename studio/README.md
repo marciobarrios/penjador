@@ -52,6 +52,8 @@ decide. A decision is about the pictures that were seen: if they look different 
 
 Once approved, everybody sees the picture in the default technique, in every entry of the catalogue of that club and kind
 between the years of the spec. `push` prints it when the catalogue does not have the team.
+Approving it also adds those entries to the catalogue, with the `catalogue` of the spec (maker, sponsor, colours and
+pattern), so that people find the shirt before anybody has it.
 
 ### Approved without a person
 

@@ -3,6 +3,12 @@
   "team": "Southampton",
   "season": "1985-86",
   "kind": "home",
+  "catalogue": {
+    "maker": "Patrick",
+    "sponsor": "Draper Tools",
+    "colors": ["red", "white", "black"],
+    "pattern": "sleeves"
+  },
   "status": "approved",
   "cut": "v",
   "body": [

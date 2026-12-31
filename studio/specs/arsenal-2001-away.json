@@ -3,6 +3,7 @@
   "team": "Arsenal",
   "season": "2001-02",
   "kind": "away",
+  "catalogue": { "maker": "Nike", "sponsor": "Sega", "colors": ["gold", "navy"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

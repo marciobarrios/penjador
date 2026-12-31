@@ -3,6 +3,7 @@
   "team": "Costa Rica",
   "season": "1990",
   "kind": "home",
+  "catalogue": { "maker": "Lotto", "sponsor": null, "colors": ["red"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

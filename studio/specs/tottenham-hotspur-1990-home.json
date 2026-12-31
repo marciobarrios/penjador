@@ -3,6 +3,7 @@
   "team": "Tottenham Hotspur",
   "season": "1990-91",
   "kind": "home",
+  "catalogue": { "maker": "Hummel", "sponsor": "Holsten", "colors": ["white", "navy"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

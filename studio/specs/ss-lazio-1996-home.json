@@ -3,6 +3,7 @@
   "team": "SS Lazio",
   "season": "1996-97",
   "kind": "home",
+  "catalogue": { "maker": "Umbro", "sponsor": "Cirio", "colors": ["skyblue", "navy"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

@@ -3,6 +3,7 @@
   "team": "Borussia Mönchengladbach",
   "season": "1995-96",
   "kind": "home",
+  "catalogue": { "maker": "Reebok", "sponsor": "Diebels", "colors": ["white", "black"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

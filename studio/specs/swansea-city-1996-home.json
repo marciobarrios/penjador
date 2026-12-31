@@ -3,6 +3,12 @@
   "team": "Swansea City",
   "season": "1996-97",
   "kind": "home",
+  "catalogue": {
+    "maker": "Le Coq Sportif",
+    "sponsor": "Evening Post",
+    "colors": ["white", "black"],
+    "pattern": "solid"
+  },
   "status": "draft",
   "cut": "polo",
   "body": [

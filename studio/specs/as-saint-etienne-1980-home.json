@@ -3,6 +3,7 @@
   "team": "AS Saint-Étienne",
   "season": "1980-81",
   "kind": "home",
+  "catalogue": { "maker": "Le Coq Sportif", "sponsor": "Super Télé", "colors": ["green", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

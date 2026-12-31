@@ -3,6 +3,7 @@
   "team": "Inter Milan",
   "season": "1984-85",
   "kind": "home",
+  "catalogue": { "maker": "Mec Sport", "sponsor": "Misura", "colors": ["blue", "black"], "pattern": "stripes" },
   "status": "draft",
   "cut": "polo",
   "body": [

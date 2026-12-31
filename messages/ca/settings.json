@@ -31,6 +31,8 @@
     "size": "Talla",
     "condition": "Estat",
     "version": "Versió",
+    "signed": "Signada",
+    "limited": "Edició limitada",
     "longSleeves": "Màniga llarga",
     "labelCode": "Codi de l'etiqueta",
     "notes": "Notes",

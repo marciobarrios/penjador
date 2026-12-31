@@ -3,6 +3,7 @@
   "team": "Denmark",
   "season": "1986",
   "kind": "home",
+  "catalogue": { "maker": "Hummel", "sponsor": null, "colors": ["red", "white"], "pattern": "halves" },
   "status": "approved",
   "cut": "v",
   "body": [

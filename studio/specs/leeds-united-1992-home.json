@@ -2,6 +2,7 @@
   "id": "leeds-united-1992-home",
   "team": "Leeds United",
   "kind": "home",
+  "catalogue": { "maker": "Admiral", "sponsor": "Admiral Sportswear", "colors": ["white"], "pattern": "solid" },
   "status": "approved",
   "season": "1992-93",
   "cut": "v",

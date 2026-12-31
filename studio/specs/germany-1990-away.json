@@ -3,6 +3,7 @@
   "team": "Germany",
   "season": "1990",
   "kind": "away",
+  "catalogue": { "maker": "Adidas", "sponsor": null, "colors": ["green", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

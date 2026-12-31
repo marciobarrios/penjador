@@ -59,6 +59,8 @@ export default async function ShirtPage({ params }: PageProps<"/shirt/[id]">) {
     [t("form.size"), shirt.size],
     [t("form.condition"), shirt.condition === null ? null : common(`condition.${shirt.condition}`)],
     [t("form.version"), shirt.version === null ? null : common(`version.${shirt.version}`)],
+    [t("form.signed"), shirt.isSigned ? "✓" : null],
+    [t("form.limited"), shirt.isLimited ? "✓" : null],
     [t("form.longSleeves"), shirt.longSleeves ? "✓" : null],
     [t("form.labelCode"), shirt.labelCode],
   ];

@@ -3,6 +3,7 @@
   "team": "Olympique de Marseille",
   "season": "2001-02",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Khalifa Airways", "colors": ["white", "skyblue"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

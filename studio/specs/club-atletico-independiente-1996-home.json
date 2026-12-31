@@ -3,6 +3,7 @@
   "team": "Club Atlético Independiente",
   "season": "1996-97",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "AdeS", "colors": ["red", "white"], "pattern": "sleeves" },
   "status": "approved",
   "cut": "crew",
   "looseSleeves": true,

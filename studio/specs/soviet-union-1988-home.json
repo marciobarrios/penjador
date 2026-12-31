@@ -3,6 +3,7 @@
   "team": "Soviet Union",
   "season": "1988",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": null, "colors": ["red", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

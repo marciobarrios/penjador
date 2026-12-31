@@ -3,6 +3,7 @@
   "team": "Sevilla",
   "season": "1992-93",
   "kind": "home",
+  "catalogue": { "maker": "Front Runner", "sponsor": null, "colors": ["white", "red"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

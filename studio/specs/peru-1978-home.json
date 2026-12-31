@@ -3,6 +3,7 @@
   "team": "Peru",
   "season": "1978",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": null, "colors": ["white", "red"], "pattern": "sash" },
   "status": "draft",
   "cut": "long",
   "body": [

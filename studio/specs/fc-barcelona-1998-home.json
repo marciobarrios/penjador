@@ -3,6 +3,7 @@
   "team": "FC Barcelona",
   "season": "1998-99",
   "kind": "home",
+  "catalogue": { "maker": "Nike", "sponsor": null, "colors": ["red", "blue"], "pattern": "stripes" },
   "status": "approved",
   "cut": "v",
   "body": [

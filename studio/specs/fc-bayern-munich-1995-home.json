@@ -3,6 +3,7 @@
   "team": "FC Bayern Munich",
   "season": "1995-97",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Opel", "colors": ["red", "blue"], "pattern": "stripes" },
   "status": "approved",
   "cut": "polo",
   "body": [

@@ -3,6 +3,7 @@
   "team": "Olympique de Marseille",
   "season": "1992-93",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": "Panasonic", "colors": ["white", "skyblue"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

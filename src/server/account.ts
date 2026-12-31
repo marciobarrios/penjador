@@ -19,6 +19,8 @@ export type ExportRow = {
   size: string | null;
   condition: Condition | null;
   version: Version | null;
+  is_signed: boolean;
+  is_limited: boolean;
   long_sleeves: boolean;
   label_code: string | null;
   notes: string;
@@ -33,7 +35,7 @@ export type ExportRow = {
 export async function exportRows(ownerId: string): Promise<Array<ExportRow>> {
   return query<ExportRow>(
     `select s.id, s.state, c.name as club, c.country, k.season_start, k.season_end, k.kind, k.maker, k.sponsor, s.player,
-       s.number, s.size, s.condition, s.version, s.long_sleeves, s.label_code, s.notes, s.price_cents,
+       s.number, s.size, s.condition, s.version, s.is_signed, s.is_limited, s.long_sleeves, s.label_code, s.notes, s.price_cents,
        s.price_currency, s.bought_on::text, s.visibility, s.created_at
      from shirts s join kits k on k.id = s.kit_id join clubs c on c.id = k.club_id
      where s.owner_id = $1 order by s.created_at`,

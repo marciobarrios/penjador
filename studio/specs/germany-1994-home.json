@@ -3,6 +3,7 @@
   "team": "Germany",
   "season": "1994-96",
   "kind": "home",
+  "catalogue": { "maker": "Adidas", "sponsor": null, "colors": ["white", "black", "red"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

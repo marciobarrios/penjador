@@ -3,6 +3,7 @@
   "team": "1. FC Köln",
   "season": "1990-91",
   "kind": "home",
+  "catalogue": { "maker": "Puma", "sponsor": "Samsung", "colors": ["white", "red"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "looseSleeves": true,

@@ -3,6 +3,7 @@
   "team": "Coventry City",
   "season": "1987-88",
   "kind": "home",
+  "catalogue": { "maker": "Hummel", "sponsor": "Granada Bingo", "colors": ["skyblue", "white"], "pattern": "halves" },
   "status": "approved",
   "cut": "v",
   "looseSleeves": true,

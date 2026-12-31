@@ -3,6 +3,7 @@
   "team": "Denmark",
   "season": "1992-93",
   "kind": "home",
+  "catalogue": { "maker": "Hummel", "sponsor": null, "colors": ["red", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "polo",
   "body": [

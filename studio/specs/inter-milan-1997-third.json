@@ -3,6 +3,7 @@
   "team": "Inter Milan",
   "season": "1997-98",
   "kind": "third",
+  "catalogue": { "maker": "Umbro", "sponsor": "Pirelli", "colors": ["black", "grey"], "pattern": "hoops" },
   "status": "approved",
   "cut": "polo",
   "body": [

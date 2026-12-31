@@ -3,6 +3,7 @@
   "team": "Newcastle United",
   "season": "1987-88",
   "kind": "home",
+  "catalogue": { "maker": "Umbro", "sponsor": "Greenalls", "colors": ["black", "white"], "pattern": "stripes" },
   "status": "approved",
   "cut": "v",
   "body": [

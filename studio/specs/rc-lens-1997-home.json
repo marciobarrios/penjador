@@ -1,5 +1,6 @@
 {
   "id": "rc-lens-1997-home",
+  "catalogue": { "maker": "Umbro", "sponsor": "Shopi", "colors": ["red", "yellow"], "pattern": "hoops" },
   "status": "draft",
   "team": "RC Lens",
   "season": "1997-98",

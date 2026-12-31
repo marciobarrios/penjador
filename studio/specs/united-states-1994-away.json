@@ -3,6 +3,7 @@
   "team": "United States",
   "season": "1994",
   "kind": "away",
+  "catalogue": { "maker": "Adidas", "sponsor": null, "colors": ["blue", "white"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [

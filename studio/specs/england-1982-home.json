@@ -3,6 +3,7 @@
   "team": "England",
   "season": "1980-83",
   "kind": "home",
+  "catalogue": { "maker": "Admiral", "sponsor": null, "colors": ["white", "blue", "red"], "pattern": "solid" },
   "status": "approved",
   "cut": "v",
   "body": [
