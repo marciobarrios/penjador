@@ -1,0 +1,104 @@
+[
+  {
+    "reviewer": "g18-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d30c8bf53e50201f",
+    "photo": "d90c7a998c8e2b5f",
+    "shirt": "Arsenal 1998-99 home",
+    "found": [
+      "Crest cannon: on the real badge it is a solid gold cannon with a thick barrel and filled wheel; ours is a thin line drawing that nearly disappears into the red field (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix78-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1dbcca4a3780dd05",
+    "photo": "d90c7a998c8e2b5f",
+    "shirt": "Arsenal 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second80-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1dbcca4a3780dd05",
+    "photo": "d90c7a998c8e2b5f",
+    "shirt": "Arsenal 1998-99 home",
+    "found": [
+      "collar placket (both pictures): under the V the real shirt has a short, narrow overlapping red tab, straight-sided with a squared end and a stitched vertical edge (main photo, .4, .2); generated draws a wide tapering wedge outline that reads as a triangular inset."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix86-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "eb6508859337f41d",
+    "photo": "d90c7a998c8e2b5f",
+    "shirt": "Arsenal 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second92-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "eb6508859337f41d",
+    "photo": "d90c7a998c8e2b5f",
+    "shirt": "Arsenal 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first167-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f0bf504565d4c0ed",
+    "photo": "d90c7a998c8e2b5f",
+    "shirt": "Arsenal 1998-99 home",
+    "found": [
+      "Crest, lettering THE GUNNERS: white (white-silver thread) on the real shirt (arsenal-1998-home.jpg, .4.jpg), gold/tan in the generated crest (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second168-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "01172dbb8ed58691",
+    "photo": "d90c7a998c8e2b5f",
+    "shirt": "Arsenal 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth170-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "01172dbb8ed58691",
+    "photo": "d90c7a998c8e2b5f",
+    "shirt": "Arsenal 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

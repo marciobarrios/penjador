@@ -1,0 +1,65 @@
+[
+  {
+    "reviewer": "g34-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "15cf0d393676c733",
+    "photo": "e9410c59149359f9",
+    "shirt": "Spain 1994 third",
+    "found": [
+      "maker: real has a tiny registered mark tucked against the top right of the final s of adidas; photo and 3d draw a circled R that floats well above and to the right of the word (both)",
+      "collar: real collar leaves meet at the top button, closing into a V that shows only a small wedge of white lining; photo and 3d leave the collar wide open with a broad white U of lining and the leaves never meeting above the placket (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": ["inner neck label contents"],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix3-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ff5201b120784f1a",
+    "photo": "e9410c59149359f9",
+    "shirt": "Spain 1994 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second7-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ff5201b120784f1a",
+    "photo": "e9410c59149359f9",
+    "shirt": "Spain 1994 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first137-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "37a0d66d85617dfe",
+    "photo": "e9410c59149359f9",
+    "shirt": "Spain 1994 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second138-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "37a0d66d85617dfe",
+    "photo": "e9410c59149359f9",
+    "shirt": "Spain 1994 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

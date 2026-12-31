@@ -1,0 +1,408 @@
+{
+  "id": "norwich-city-1992-home",
+  "team": "Norwich City",
+  "season": "1992-93",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5d92a"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/ribero-1992-norwich-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/ribero-1992-norwich-3d"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#f5d92a"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/ribero-1992-norwich-sleeves"
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#c99a12",
+      "width": 1.3
+    },
+    {
+      "type": "line",
+      "color": "#fbe98a",
+      "width": 0.9,
+      "path": "M200 753H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5d92a"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/ribero-1992-norwich-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbe98a",
+      "at": [20],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#0c7a45",
+    "trims": [
+      {
+        "from": 0.86,
+        "to": 1.2,
+        "color": "#f2d024"
+      },
+      {
+        "from": 0.905,
+        "to": 0.932,
+        "color": "#0b5f36"
+      }
+    ],
+    "stand": {
+      "color": "#0b6f3f"
+    },
+    "placket": "#f5d92a",
+    "buttoned": true
+  },
+  "inside": "#ece4c6",
+  "pieces": [
+    {
+      "piece": "sponsors/norwich-and-peterborough-1992",
+      "x": 487,
+      "y": 309,
+      "width": 223
+    },
+    {
+      "piece": "makers/ribero-1992",
+      "x": 385,
+      "y": 224,
+      "width": 56
+    },
+    {
+      "piece": "crests/norwich-city-1992",
+      "x": 587,
+      "y": 216,
+      "width": 48
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/1992%E2%80%9393_Norwich_City_F.C._season"],
+  "differences": [],
+  "notes": [
+    "Main photo: extra 26400 of the page of the shirt, laid flat and with short sleeves. The shirt was worn in 1992-93 and 1993-94.",
+    "The print is traced from one whole repetition of it in the flat photo of page s52072, and its size and place on the body and on both sleeves were measured on the main photo, where it lies turned a quarter on the sleeves. It falls in another place on each shirt.",
+    "The logo of Ribero of the main photo is worn, so it is traced from the one of page s52072, and the crest from extra 13544.",
+    "The label is that of extra 13544 (logo, size and 100% polyester); another shirt has one with a British flag. It says size L, as its size cannot be read.",
+    "One photo of the page shows the shirt of the UEFA Cup of 1993-94, with an inscription round the crest, and another one long sleeves: neither is drawn.",
+    "The collar of the template is shorter than the real one; its leaves are brought together over the button as in the photos."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5d92a",
+            "path": "M400 130H600V330H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "pieces": [
+          {
+            "piece": "patterns/ribero-1992-norwich-photo",
+            "x": 493.8,
+            "y": 495,
+            "width": 1800,
+            "height": 784
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ece4c6",
+            "path": "M415 135H595V175L505 214L415 175Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d2dac0",
+            "path": "M452 182l7 -9l1 6l6 -7l-1 9l5 -4l-3 9l-9 3l-5 -2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d2dac0",
+            "path": "M536 176l7 -9l1 6l6 -7l-1 9l5 -4l-3 9l-9 3l-5 -2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d2dac0",
+            "path": "M548 166l7 -9l1 6l6 -7l-1 9l5 -4l-3 9l-9 3l-5 -2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d2dac0",
+            "path": "M470 196l7 -9l1 6l6 -7l-1 9l5 -4l-3 9l-9 3l-5 -2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d2dac0",
+            "path": "M521 199l7 -9l1 6l6 -7l-1 9l5 -4l-3 9l-9 3l-5 -2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0b6f3f",
+            "path": "M420 140H584V146L577 149.5L560 153L530 156.5L500 157.5L480 157L450 154.5L428 150Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/ribero-1992-label",
+            "x": 501,
+            "y": 174,
+            "width": 47
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a77f12",
+            "width": 1,
+            "path": "M495.500 219V291H523"
+          },
+          {
+            "type": "line",
+            "color": "#fae27a",
+            "width": 0.8,
+            "path": "M497 219V289.500"
+          },
+          {
+            "type": "shape",
+            "color": "#c9a21a",
+            "path": "M450 222L505 219L570 226L566 229L505 223L446 227Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0c7a45",
+            "path": "M432 160L420 170L446 224L505 218L505 212C482 203 455 184 432 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0b6c3d",
+            "path": "M573 160L590 180L572 226L505 218L505 212C530 203 553 184 573 160Z"
+          },
+          {
+            "type": "line",
+            "color": "#07522d",
+            "width": 0.9,
+            "path": "M432 160C455 184 482 203 505 212C530 203 553 184 573 160M505 212V218"
+          },
+          {
+            "type": "shape",
+            "color": "#b08c1c",
+            "path": "M499.20000000000005 227.7A6.4 6.4 0 0 1 512.0 227.7A6.4 6.4 0 0 1 499.20000000000005 227.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f1ead6",
+            "path": "M499 226.5A6 6 0 0 1 511 226.5A6 6 0 0 1 499 226.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#d3cab0",
+            "width": 0.7,
+            "path": "M500.6 226.5A4.4 4.4 0 0 1 509.4 226.5A4.4 4.4 0 0 1 500.6 226.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d6448",
+            "path": "M502.75 226.5A0.75 0.75 0 0 1 504.25 226.5A0.75 0.75 0 0 1 502.75 226.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d6448",
+            "path": "M505.75 226.5A0.75 0.75 0 0 1 507.25 226.5A0.75 0.75 0 0 1 505.75 226.5Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5d92a",
+            "path": "M400 80H600V300H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "pieces": [
+          {
+            "piece": "patterns/ribero-1992-norwich-3d",
+            "x": 503.4,
+            "y": 418.7,
+            "width": 1733,
+            "height": 747
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ece4c6",
+            "path": "M410 60H590V115L500 151L410 115Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d2dac0",
+            "path": "M455 128l7 -9l1 6l6 -7l-1 9l5 -4l-3 9l-9 3l-5 -2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d2dac0",
+            "path": "M532 124l7 -9l1 6l6 -7l-1 9l5 -4l-3 9l-9 3l-5 -2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d2dac0",
+            "path": "M545 114l7 -9l1 6l6 -7l-1 9l5 -4l-3 9l-9 3l-5 -2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d2dac0",
+            "path": "M520 142l7 -9l1 6l6 -7l-1 9l5 -4l-3 9l-9 3l-5 -2Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/ribero-1992-label",
+            "x": 499,
+            "y": 127,
+            "width": 45
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f5d92a",
+            "width": 2.6,
+            "path": "M445 156L494 226"
+          },
+          {
+            "type": "line",
+            "color": "#f5d92a",
+            "width": 2.6,
+            "path": "M558 156L540 184"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a77f12",
+            "width": 1,
+            "path": "M491 155V224H517"
+          },
+          {
+            "type": "line",
+            "color": "#fae27a",
+            "width": 0.8,
+            "path": "M492.500 155V222.500"
+          },
+          {
+            "type": "shape",
+            "color": "#c9a21a",
+            "path": "M446 161L500 156L557 161L554 164L500 160L442 166Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0c7a45",
+            "path": "M428 94L420 110L440 161L500 155L500 149C478 141 452 124 428 94Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0b7342",
+            "path": "M562 98L575 110L556 160L500 155L500 149C522 141 543 124 562 98Z"
+          },
+          {
+            "type": "line",
+            "color": "#07522d",
+            "width": 0.9,
+            "path": "M432 100C455 124 478 141 500 149C522 141 543 124 562 98M500 149V155"
+          },
+          {
+            "type": "shape",
+            "color": "#b08c1c",
+            "path": "M494.5 164.2A6.1000000000000005 6.1000000000000005 0 0 1 506.70000000000005 164.2A6.1000000000000005 6.1000000000000005 0 0 1 494.5 164.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f1ead6",
+            "path": "M494.3 163A5.7 5.7 0 0 1 505.7 163A5.7 5.7 0 0 1 494.3 163Z"
+          },
+          {
+            "type": "line",
+            "color": "#d3cab0",
+            "width": 0.7,
+            "path": "M495.9 163A4.1 4.1 0 0 1 504.1 163A4.1 4.1 0 0 1 495.9 163Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d6448",
+            "path": "M497.75 163A0.75 0.75 0 0 1 499.25 163A0.75 0.75 0 0 1 497.75 163Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d6448",
+            "path": "M500.75 163A0.75 0.75 0 0 1 502.25 163A0.75 0.75 0 0 1 500.75 163Z"
+          }
+        ]
+      }
+    ]
+  }
+}

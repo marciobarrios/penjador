@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g4-first",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f16f4a7f84e1a90e",
+    "photo": "8cae91ea2a8197ba",
+    "shirt": "Inter Milan 1989-90 home",
+    "found": [
+      "Sleeve club patch (round FCIM badge, wearer's right sleeve): real is upright, fully inside the sleeve near its middle, with the FCIM monogram reading upright (main photo); generated is pushed to the top edge of the sleeve and rotated about 45-60 degrees, so the monogram reads sideways. In photo the patch is visibly cut off by the sleeve outline; in 3d it is tilted and touching the edge (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "p4a-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e5b3bf179f6c738e",
+    "photo": "8cae91ea2a8197ba",
+    "shirt": "Inter Milan 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second5-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e5b3bf179f6c738e",
+    "photo": "8cae91ea2a8197ba",
+    "shirt": "Inter Milan 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

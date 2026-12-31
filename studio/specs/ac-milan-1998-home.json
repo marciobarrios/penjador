@@ -1,0 +1,494 @@
+{
+  "id": "ac-milan-1998-home",
+  "team": "AC Milan",
+  "season": "1998-99",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#19191d"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#cf1626",
+      "bars": [
+        [263, 96],
+        [447, 92],
+        [627, 96]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1998-milan-front"
+    },
+    {
+      "type": "shape",
+      "color": "#cf1626",
+      "path": "M424 117C330 128 256 190 228 278L190 340V-10H424Z"
+    },
+    {
+      "type": "shape",
+      "color": "#cf1626",
+      "path": "M 562 117 C 656 128 730 190 758 278 L 796 340 V -10 H 562 Z"
+    },
+    {
+      "type": "shape",
+      "color": "#19191d",
+      "path": "M263 216L-450 315V800H263Z"
+    },
+    {
+      "type": "shape",
+      "color": "#19191d",
+      "path": "M 723 216 L 1436 315 V 800 H 723 Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1998-milan-sleeves"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#19191d",
+      "at": [7, 32, 57],
+      "width": 12.8
+    },
+    {
+      "type": "line",
+      "color": "#2c2c32",
+      "width": 4.6,
+      "path": "M424 117C330 128 256 190 228 278Q216 312 209 350"
+    },
+    {
+      "type": "line",
+      "color": "#2c2c32",
+      "width": 4.6,
+      "path": "M 562 117 C 656 128 730 190 758 278 Q 770 312 777 350"
+    },
+    {
+      "type": "line",
+      "color": "#101013",
+      "width": 3.2,
+      "path": "M424 117C330 128 256 190 228 278Q216 312 209 350"
+    },
+    {
+      "type": "line",
+      "color": "#101013",
+      "width": 3.2,
+      "path": "M 562 117 C 656 128 730 190 758 278 Q 770 312 777 350"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#cf1626"
+    },
+    {
+      "type": "shape",
+      "color": "#19191d",
+      "path": "M263 216L-450 315V800H263Z"
+    },
+    {
+      "type": "shape",
+      "color": "#19191d",
+      "path": "M 723 216 L 1436 315 V 800 H 723 Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1998-milan-sleeves"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#19191d",
+      "at": [7, 32, 57],
+      "width": 12.8
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c01c2a",
+      "at": [36.8],
+      "width": 1.6
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#19191d",
+      "at": [12],
+      "width": 48
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#000000",
+      "at": [36],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#19191d",
+    "placket": "#cf1626",
+    "stand": {
+      "color": "#19191d"
+    },
+    "trims": [
+      {
+        "from": 0.84,
+        "to": 1.01,
+        "color": "#cf1626"
+      },
+      {
+        "from": 0.9,
+        "to": 0.915,
+        "color": "#8e0f1b"
+      }
+    ]
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19191d",
+            "path": "M400 190H453.900V330H400ZM544.100 190H600V330H544.100Z"
+          },
+          {
+            "type": "line",
+            "color": "#a8121f",
+            "width": 1.3,
+            "path": "M459.2 200V330M463.7 200V330M468.2 200V330M472.7 200V330M477.2 200V330M481.7 200V330M486.2 200V330M490.7 200V330M495.2 200V330M499.7 200V330M504.3 200V330M508.8 200V330M513.3 200V330M517.8 200V330M522.3 200V330M526.8 200V330M531.3 200V330M535.8 200V330M540.3 200V330"
+          },
+          {
+            "type": "line",
+            "color": "#2f2f34",
+            "width": 1.3,
+            "path": "M423.1 200V330M427.6 200V330M432.1 200V330M436.6 200V330M441.1 200V330M445.7 200V330M450.2 200V330"
+          },
+          {
+            "type": "line",
+            "color": "#2f2f34",
+            "width": 1.3,
+            "path": "M549.3 200V330M553.8 200V330M558.4 200V330M562.9 200V330M567.4 200V330M571.9 200V330M576.4 200V330M580.9 200V330M585.4 200V330M589.9 200V330"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19191d",
+            "path": "M446.4 222.3L463.4 247L478 269L484 280L525 280L532 270.5L562 232L575 212L582 195.7L589.5 163.6L573.2 158.7L564 189.5L557.1 203.6L545.9 220.7L516.6 259.3L504.5 271.5L494.1 258.8L477.1 234.4L459.5 211.4L441.9 191.9L429.3 203.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#000000",
+            "width": 1,
+            "path": "M504.5 271V280"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c5ced4",
+            "path": "M420 140H471V300H420ZM553 140H590V300H553Z"
+          },
+          {
+            "type": "line",
+            "color": "#d3b5ba",
+            "width": 1.3,
+            "path": "M472.7 140V300M477.2 140V300M481.7 140V300M486.2 140V300M490.7 140V300M495.2 140V300M499.7 140V300M504.3 140V300M508.8 140V300M513.3 140V300M517.8 140V300M522.3 140V300M526.8 140V300M531.3 140V300M535.8 140V300M540.3 140V300M544.8 140V300M549.3 140V300"
+          },
+          {
+            "type": "line",
+            "color": "#aeb9c0",
+            "width": 1.3,
+            "path": "M427.6 140V300M432.1 140V300M436.6 140V300M441.1 140V300M445.7 140V300M450.2 140V300M454.7 140V300M459.2 140V300M463.7 140V300M468.2 140V300"
+          },
+          {
+            "type": "line",
+            "color": "#aeb9c0",
+            "width": 1.3,
+            "path": "M558.4 140V300M562.9 140V300M567.4 140V300M571.9 140V300M576.4 140V300M580.9 140V300"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1999-label",
+            "x": 509,
+            "y": 175,
+            "width": 29
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1626",
+            "path": "M425 223Q470 214 506 213Q545 214 585 223V300H425Z"
+          },
+          {
+            "type": "line",
+            "color": "#a8121f",
+            "width": 1.3,
+            "path": "M450.2 219V300M454.7 219V300M459.2 219V300M463.7 219V300M468.2 219V300M472.7 219V300M477.2 219V300M481.7 219V300M486.2 219V300M490.7 219V300M495.2 219V300M499.7 219V300M504.3 219V300M508.8 219V300M513.3 219V300M517.8 219V300M522.3 219V300M526.8 219V300M531.3 219V300M535.8 219V300M540.3 219V300M544.8 219V300M549.3 219V300M553.8 219V300M558.4 219V300M562.9 219V300"
+          },
+          {
+            "type": "line",
+            "color": "#8e0f1b",
+            "width": 1.2,
+            "path": "M425 223Q470 214 506 213Q545 214 585 223"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c81d33",
+            "width": 12,
+            "path": "M420 150.500Q440 149.500 452 149.500Q500 151.500 540 150Q566 149.500 584 147.500"
+          },
+          {
+            "type": "line",
+            "color": "#7e1220",
+            "width": 3.4,
+            "path": "M420 150.500Q440 149.500 452 149.500Q500 151.500 540 150Q566 149.500 584 147.500"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/ac-milan-1998-tape",
+            "x": 456,
+            "y": 149.8,
+            "width": 15,
+            "rotate": 1
+          },
+          {
+            "piece": "crests/ac-milan-1998-tape",
+            "x": 494,
+            "y": 150.8,
+            "width": 15,
+            "rotate": 0
+          },
+          {
+            "piece": "crests/ac-milan-1998-tape",
+            "x": 533,
+            "y": 150.2,
+            "width": 15,
+            "rotate": -1
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19191d",
+            "path": "M400 130H453.900V260H400ZM547 130H600V260H547Z"
+          },
+          {
+            "type": "line",
+            "color": "#a8121f",
+            "width": 1.3,
+            "path": "M459.2 130V260M463.7 130V260M468.2 130V260M472.7 130V260M477.2 130V260M481.7 130V260M486.2 130V260M490.7 130V260M495.2 130V260M499.7 130V260M504.3 130V260M508.8 130V260M513.3 130V260M517.8 130V260M522.3 130V260M526.8 130V260M531.3 130V260M535.8 130V260M540.3 130V260M544.8 130V260"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19191d",
+            "path": "M418 121L432 148L454 182L477 214L484 224L518 224L533 208L543 192L547.5 181L571 137L577 115.3L574.6 97.3L561 94L556.7 111.7L551.3 130L528 175.3L524.7 184L517.3 196L501.2 214.3L472 174L448.7 138.7L436.7 118L428.7 95.3L415.5 100Z"
+          },
+          {
+            "type": "line",
+            "color": "#000000",
+            "width": 1,
+            "path": "M501.2 214V224"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c5ced4",
+            "path": "M425 90H472V230H425ZM544 90H580V230H544Z"
+          },
+          {
+            "type": "line",
+            "color": "#d3b5ba",
+            "width": 1.3,
+            "path": "M477.2 90V230M481.7 90V230M486.2 90V230M490.7 90V230M495.2 90V230M499.7 90V230M504.3 90V230M508.8 90V230M513.3 90V230M517.8 90V230M522.3 90V230M526.8 90V230M531.3 90V230M535.8 90V230M540.3 90V230"
+          },
+          {
+            "type": "line",
+            "color": "#aeb9c0",
+            "width": 1.3,
+            "path": "M427.6 90V230M432.1 90V230M436.6 90V230M441.1 90V230M445.7 90V230M450.2 90V230M454.7 90V230M459.2 90V230M463.7 90V230M468.2 90V230"
+          },
+          {
+            "type": "line",
+            "color": "#aeb9c0",
+            "width": 1.3,
+            "path": "M549.3 90V230M553.8 90V230M558.4 90V230M562.9 90V230M567.4 90V230M571.9 90V230M576.4 90V230"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1999-label",
+            "x": 505,
+            "y": 130,
+            "width": 27
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1626",
+            "path": "M430 167Q465 158 500 157Q535 158 570 167V240H430Z"
+          },
+          {
+            "type": "line",
+            "color": "#a8121f",
+            "width": 1.3,
+            "path": "M450.2 163V240M454.7 163V240M459.2 163V240M463.7 163V240M468.2 163V240M472.7 163V240M477.2 163V240M481.7 163V240M486.2 163V240M490.7 163V240M495.2 163V240M499.7 163V240M504.3 163V240M508.8 163V240M513.3 163V240M517.8 163V240M522.3 163V240M526.8 163V240M531.3 163V240M535.8 163V240M540.3 163V240M544.8 163V240M549.3 163V240M553.8 163V240M558.4 163V240M562.9 163V240"
+          },
+          {
+            "type": "line",
+            "color": "#8e0f1b",
+            "width": 1.2,
+            "path": "M430 167Q465 158 500 157Q535 158 570 167"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c81d33",
+            "width": 11,
+            "path": "M427 97Q446 105 470 109Q500 111.500 526 109Q548 105 561 97"
+          },
+          {
+            "type": "line",
+            "color": "#c81d33",
+            "width": 6,
+            "path": "M540 102L564 91"
+          },
+          {
+            "type": "line",
+            "color": "#7e1220",
+            "width": 3.2,
+            "path": "M427 97Q446 105 470 109Q500 111.500 526 109Q548 105 561 97"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/ac-milan-1998-tape",
+            "x": 461,
+            "y": 107.6,
+            "width": 14,
+            "rotate": 8
+          },
+          {
+            "piece": "crests/ac-milan-1998-tape",
+            "x": 494,
+            "y": 110.4,
+            "width": 14,
+            "rotate": 1
+          },
+          {
+            "piece": "crests/ac-milan-1998-tape",
+            "x": 528,
+            "y": 108.4,
+            "width": 14,
+            "rotate": -6
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#19191d",
+            "width": 7,
+            "path": "M443 158L450 169L490 225M552 158L543 182L519 217"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19191d",
+            "path": "M549.500 155H562V175H546ZM440 158H447.500L449 170H440Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#edc6cc",
+  "pieces": [
+    {
+      "piece": "makers/adidas-bars",
+      "x": 403,
+      "y": 226,
+      "width": 60,
+      "color": "#f8f7f4"
+    },
+    {
+      "piece": "crests/gold-star-1998",
+      "x": 583,
+      "y": 162,
+      "width": 26
+    },
+    {
+      "piece": "crests/ac-milan-1998",
+      "x": 583,
+      "y": 229,
+      "width": 60
+    },
+    {
+      "piece": "sponsors/opel-1998",
+      "x": 495,
+      "y": 373,
+      "width": 320,
+      "color": "#f8f7f3"
+    },
+    {
+      "piece": "makers/adidas-1998-milan-label",
+      "x": 318,
+      "y": 640,
+      "width": 46
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/a/ac-milan/old-ac-milan-football-shirt-s6317.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of one page: 20 of this shirt and one (number 8) of the next season's, with the scudetto instead of the crest, which was not followed.",
+    "The red goes from orange to crimson with the light of each photo; it is drawn between them.",
+    "Badges of leagues and cups on the sleeves of some photos are left out, as in the other shirts.",
+    "The long tail of the back and the small tag of the side seam are not drawn: the templates have a straight hem and no side seam.",
+    "In the photo picture, the folds of the open placket of the template still show as soft creases below the V. The shirt has none."
+  ]
+}

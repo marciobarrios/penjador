@@ -1,0 +1,306 @@
+{
+  "id": "hamburger-sv-1982-home",
+  "team": "Hamburger SV",
+  "season": "1982-83",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7f6f3"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#cf4656",
+      "start": -450.8,
+      "every": 47,
+      "width": 1.7
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f7f6f3",
+      "at": [24],
+      "width": 62
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c9202b",
+      "at": [4, 25, 46],
+      "width": 12
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7f6f3"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#cf4656",
+      "start": 72,
+      "every": 47,
+      "width": 1.7
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f7f6f3",
+      "at": [24],
+      "width": 62
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#c9202b",
+      "at": [4, 25, 46],
+      "width": 12
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9202b",
+      "at": [19],
+      "width": 48
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8f1720",
+      "at": [43],
+      "width": 1,
+      "opacity": 0.6
+    }
+  ],
+  "collar": {
+    "color": "#f7f6f3",
+    "stand": {
+      "color": "#efede6"
+    },
+    "placket": "#f7f6f3",
+    "buttoned": true
+  },
+  "inside": "#e9e7e1",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word-1985",
+      "x": 374,
+      "y": 176,
+      "width": 43,
+      "color": "#25272b"
+    },
+    {
+      "piece": "crests/hamburger-sv-1982",
+      "x": 634,
+      "y": 177,
+      "width": 84,
+      "rotate": -2
+    },
+    {
+      "piece": "sponsors/bp-1982",
+      "x": 490,
+      "y": 316,
+      "width": 152
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M430 190L570 190L570 331L430 331Z"
+          },
+          {
+            "type": "line",
+            "color": "#cf4656",
+            "width": 1.6,
+            "path": "M450.3 200L450.0 331M496.3 200L496.0 331M542.2 200L541.9 331"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9e7e1",
+            "path": "M430 130L570 130L551 224L500 306L449 224Z"
+          },
+          {
+            "type": "line",
+            "color": "#dc8f97",
+            "width": 1.4,
+            "path": "M450.6 100V300M496.6 100V300M542.5 100V300"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1982-hamburg-label",
+            "x": 497,
+            "y": 178,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9202b",
+            "path": "M449 224Q500 227 551 224L500 306Z"
+          },
+          {
+            "type": "line",
+            "color": "#8f1720",
+            "width": 1,
+            "path": "M449 224Q500 227 551 224"
+          },
+          {
+            "type": "line",
+            "color": "#d9d6cf",
+            "width": 1.6,
+            "path": "M449 224L500 306L551 224"
+          },
+          {
+            "type": "line",
+            "color": "#c9c6c0",
+            "width": 1.2,
+            "path": "M500 306L499 318"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cf6470",
+            "width": 1.4,
+            "path": "M450.6 0V152M496.6 0V152M542.5 0V152"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cf4656",
+            "width": 1.4,
+            "path": "M370 121L444 117M370 155L444 151M370 189L444 185M370 223L444 219M556 117L640 121M556 151L640 155M556 185L640 189M556 219L640 223"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M430 130L570 130L570 254L430 254Z"
+          },
+          {
+            "type": "line",
+            "color": "#cf4656",
+            "width": 1.6,
+            "path": "M459.5 140L459.1 254M504.3 140L503.4 254M549.1 140L547.3 254"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9e7e1",
+            "path": "M430 80L570 80L548 163L500 236L451 163Z"
+          },
+          {
+            "type": "line",
+            "color": "#dc8f97",
+            "width": 1.4,
+            "path": "M459.5 60V230M504.4 60V230M549.3 60V230"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1982-hamburg-label",
+            "x": 496,
+            "y": 134,
+            "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9202b",
+            "path": "M451 163Q500 166 548 163L500 236Z"
+          },
+          {
+            "type": "line",
+            "color": "#8f1720",
+            "width": 1,
+            "path": "M451 163Q500 166 548 163"
+          },
+          {
+            "type": "line",
+            "color": "#d9d6cf",
+            "width": 1.6,
+            "path": "M451 163L500 236L548 163"
+          },
+          {
+            "type": "line",
+            "color": "#c9c6c0",
+            "width": 1.2,
+            "path": "M500 236L499 247"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cf6470",
+            "width": 1.4,
+            "path": "M459.5 0V102M504.4 0V102M549.3 0V102"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cf4656",
+            "width": 1.4,
+            "path": "M376 75L452 71M376 107L452 103M376 139L452 135M376 169L452 165M546 71L620 75M546 103L620 107M546 135L620 139M546 165L620 169"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/h/hamburg/old-hamburg-football-shirt-s47775.html",
+    "https://www.oldfootballshirts.com/en/teams/h/hamburg/old-hamburg-football-shirt-s5223.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of two shirts worn from 1981 to 1983: one with the BP badge, the main photo, and one without a sponsor.",
+    "Only long-sleeved shirts are known: every photo shows long sleeves with solid red knitted cuffs. The sleeves are drawn short, as in all the shirts of the studio, and keep the red as a flat, straight band at the end, about half as deep as the long cuff.",
+    "The small letters beside the flags of the label cannot be read in the photos; they are drawn as lines."
+  ]
+}

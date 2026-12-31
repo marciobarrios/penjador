@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g3-first",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8fa2746bc366c36b",
+    "photo": "aaa06dea94c81714",
+    "shirt": "AC Milan 1993-94 home",
+    "found": [
+      "Sleeve cuffs: real black cuffs have a thin red tipping line along the whole end (main photo, .3, .9); in the photo picture the cuffs end in plain black with only a tiny red sliver at the outer corner (in the 3d picture the line shows on the right cuff but only partly on the left) (photo, partly 3d)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g34-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e81a94086b14f215",
+    "photo": "aaa06dea94c81714",
+    "shirt": "AC Milan 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second3-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e81a94086b14f215",
+    "photo": "aaa06dea94c81714",
+    "shirt": "AC Milan 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

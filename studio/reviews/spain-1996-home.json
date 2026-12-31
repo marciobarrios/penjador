@@ -1,0 +1,152 @@
+[
+  {
+    "reviewer": "first125-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "71d92da99212e294",
+    "photo": "e634d2207f081ab4",
+    "shirt": "Spain 1996-98 home",
+    "found": [
+      "Collar: real is a smooth stand-up navy band whose two ends meet at the front, closed by a button on top of the placket; generated is a round ribbed crew neck lying flat, with no front opening in the band (photo and 3d)",
+      "Buttons: real has three navy buttons (one on the collar band and two on the placket below); generated has only the two placket buttons, the one on the collar band is missing (photo and 3d)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second126-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "71d92da99212e294",
+    "photo": "e634d2207f081ab4",
+    "shirt": "Spain 1996-98 home",
+    "found": [
+      "Collar: the real one is a smooth woven stand-up (mandarin) collar open at the front above the buttons; generated is a flat ribbed closed crew neck (both).",
+      "Placket: the real placket is a clearly visible wide navy strip opening in a V at the neck; generated is only a thin slit (both).",
+      "Sleeve ends: a thin red stitched line runs along the sleeve hems, visible on the navy sleeve; the real navy sleeve end is plain (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second134-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "24b6d7510fde0870",
+    "photo": "e634d2207f081ab4",
+    "shirt": "Spain 1996-98 home",
+    "found": [
+      "Sleeve flag (photo and 3d): the real Spain flag patch is clearly a landscape rectangle, about 1.5 wide to 1 high (main photo, photos 4 and 13); ours is nearly square (about 1.1 to 1). Widen it along its stripes. Its turn on the sleeve is correct.",
+      "Woven chest emblem (photo and 3d): the real ball and ring of words are a faint tone-on-tone jacquard that almost disappears in most photos (main, 3, 4, 6); ours is a much darker, solid-looking disc and strokes that read at first glance like a print. Lower its contrast."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first135-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "50753a2d8c5a9c5a",
+    "photo": "e634d2207f081ab4",
+    "shirt": "Spain 1996-98 home",
+    "found": [
+      "crest (photo and 3d): the shield patch is about 15% too small. On the real shirt it is as wide as the 'adidas' wordmark or a little wider and about 1.75-1.85 times as wide as the three yellow stripes it covers (outer edge to outer edge, photos 1, 4 and 5); in ours it is about 0.85 of the wordmark and 1.55 times the stripe group. Scale the whole patch up by about 1.15."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second138-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b727cd05f2598673",
+    "photo": "e634d2207f081ab4",
+    "shirt": "Spain 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first139-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b727cd05f2598673",
+    "photo": "e634d2207f081ab4",
+    "shirt": "Spain 1996-98 home",
+    "found": [
+      "Sleeve flag patch (photo and 3d): on the real patch (.13, .4) the small blue emblem sits off centre in the yellow band, about two thirds of the way towards the right end of the upright flag (the outer end of the sleeve side). In the generated pictures it is in the middle of the patch. Move it towards the flag right end (upper right as turned on the sleeve)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first140-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a317720881c12749",
+    "photo": "e634d2207f081ab4",
+    "shirt": "Spain 1996-98 home",
+    "found": [
+      "Navy band and navy sleeve cloth: real has, besides the vertical stripes, a tonal woven motif of small interlaced geometric/star-like figures all over the navy (clear in photo 4 lower band and on the sleeve of photo 1); generated navy has only plain pinstripes, no motif, in both pictures (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first142-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a317720881c12749",
+    "photo": "e634d2207f081ab4",
+    "shirt": "Spain 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second143-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a317720881c12749",
+    "photo": "e634d2207f081ab4",
+    "shirt": "Spain 1996-98 home",
+    "found": [
+      "Navy cloth (panel, clearest in reference photo 4 below the flag sleeve and near the hem): the real one has a tonal jacquard of large figured shapes (crown/shield-like outlines and angular lines) woven among the fine stripes, like the red side has its emblem; the generated navy has only plain vertical stripes (photo and 3d). The spec note puts this down to folds and noise, but the shapes have regular woven edges that folds do not give."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second148-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6165030c7db09ff6",
+    "photo": "e634d2207f081ab4",
+    "shirt": "Spain 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second151-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6165030c7db09ff6",
+    "photo": "e634d2207f081ab4",
+    "shirt": "Spain 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

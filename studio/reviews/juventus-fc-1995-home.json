@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "p4c-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7a88d071df2efffb",
+    "photo": "e2560cc1398b2f2f",
+    "shirt": "Juventus FC 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second6-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7a88d071df2efffb",
+    "photo": "e2560cc1398b2f2f",
+    "shirt": "Juventus FC 1995-96 home",
+    "found": [
+      "Sleeve ends (both pictures): the real short sleeve ends in a thick solid black ribbed band, about as wide as the white band inside it, running the whole opening; the generated sleeves have only a thin black sliver that tapers away towards the top, so the end reads as mostly white."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix23-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d0a522342168af75",
+    "photo": "e2560cc1398b2f2f",
+    "shirt": "Juventus FC 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second33-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d0a522342168af75",
+    "photo": "e2560cc1398b2f2f",
+    "shirt": "Juventus FC 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

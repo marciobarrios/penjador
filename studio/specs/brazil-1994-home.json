@@ -1,0 +1,231 @@
+{
+  "id": "brazil-1994-home",
+  "team": "Brazil",
+  "season": "1994",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f8dd2c"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1994-brazil-crests",
+      "opacity": 1
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1994-brazil-twill",
+      "color": "#8f7a00",
+      "opacity": 0.17
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#c9ab14",
+          "bars": [[757, 1]]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#c9ab14",
+          "bars": [[760, 1]]
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f8dd2c"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1994-brazil-twill",
+      "color": "#8f7a00",
+      "opacity": 0.17
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#0f3029",
+      "at": [24],
+      "width": 4.6
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9ab14",
+      "at": [19.5],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#0f3029",
+    "trims": [
+      {
+        "from": 0.7,
+        "to": 0.87,
+        "color": "#f2c83a"
+      }
+    ],
+    "stand": {
+      "color": "#0f3029"
+    },
+    "placket": "#f8dd2c",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0f3029",
+            "path": "M418 191L440 190L502 268L508 274L522 306H484Z"
+          },
+          {
+            "type": "line",
+            "color": "#f2c83a",
+            "width": 1.6,
+            "path": "M440 190L502 268"
+          },
+          {
+            "type": "shape",
+            "color": "#0f3029",
+            "path": "M590 187L576 180L502 268L485.5 306H524Z"
+          },
+          {
+            "type": "line",
+            "color": "#f2c83a",
+            "width": 4,
+            "path": "M576 180L502 268L485.5 306"
+          },
+          {
+            "type": "line",
+            "color": "#d9bb1c",
+            "width": 1.2,
+            "path": "M418 191L484 306.5H524L590 187"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/brazil-1994-placket",
+            "x": 529,
+            "y": 262,
+            "width": 24.5,
+            "rotate": 31,
+            "height": 14
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-brazil-label",
+            "x": 498,
+            "y": 170,
+            "width": 46
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0f3029",
+            "path": "M424 129L434 133L502 208L508 214L522 243H484Z"
+          },
+          {
+            "type": "line",
+            "color": "#f2c83a",
+            "width": 1.6,
+            "path": "M434 133L502 208"
+          },
+          {
+            "type": "shape",
+            "color": "#0f3029",
+            "path": "M580 126L565 128L502 208L485.5 243H524Z"
+          },
+          {
+            "type": "line",
+            "color": "#f2c83a",
+            "width": 4,
+            "path": "M565 128L502 208L485.5 243"
+          },
+          {
+            "type": "line",
+            "color": "#d9bb1c",
+            "width": 1.2,
+            "path": "M424 129L484 243.5H524L580 126"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/brazil-1994-placket",
+            "x": 524.5,
+            "y": 205,
+            "width": 22.5,
+            "rotate": 29,
+            "height": 13
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-brazil-label",
+            "x": 499,
+            "y": 127,
+            "width": 42
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#f0d63a",
+  "pieces": [
+    {
+      "piece": "makers/umbro-word-1997",
+      "x": 378,
+      "y": 282,
+      "width": 121,
+      "height": 18.5,
+      "color": "#0f3029"
+    },
+    {
+      "piece": "crests/brazil-1994",
+      "x": 601,
+      "y": 252,
+      "width": 84
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/b/brazil/old-brazil-football-shirt-s8912.html",
+    "https://commons.wikimedia.org/wiki/File:Confedera%C3%A7%C3%A3o_Brasileira_de_Futebol_logo_(1991%E2%80%931994).svg"
+  ],
+  "differences": [],
+  "notes": [
+    "Main photo: the plain shirt without number, 965 pixels wide, on the page of 1993-94: three stars, so before the title of July 1994. The measures of the print, logo and crest are from it.",
+    "There are two versions with three stars in the photos: the one drawn, with the crests printed in orange, and one with the crests only woven in the cloth, the word UMBRO on the collar and a red Official label at the hem (photo 3). The shirts with four crests and four stars are of after the World Cup.",
+    "The numbers of photo 2 are left out.",
+    "The small print of the white label inside cannot be read in any photo: only the diamond and the word are drawn.",
+    "The body of the 3d template is shorter, so the print ends closer to the hem there."
+  ]
+}

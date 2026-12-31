@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "g18-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ab0de57530f119bb",
+    "photo": "a782a813c693c74b",
+    "shirt": "Arsenal 1994-96 home",
+    "found": [
+      "Crest cannon: on the real badge it is a solid, heavily filled gold cannon with a thick barrel and big wheel; ours is a thin line drawing that nearly disappears into the red field (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix78-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d739be37e8ed45cd",
+    "photo": "a782a813c693c74b",
+    "shirt": "Arsenal 1994-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second80-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d739be37e8ed45cd",
+    "photo": "a782a813c693c74b",
+    "shirt": "Arsenal 1994-96 home",
+    "found": [
+      "sleeve ends (both pictures): real cuff is a white stitched band ending in a clearly visible ribbed red trim about half as deep as the white band (photos .jpg, .6, .4); generated has only a hairline red piping, less than half that width. Widen the red trim."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix86-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "93aa3db40d0c5fec",
+    "photo": "a782a813c693c74b",
+    "shirt": "Arsenal 1994-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second92-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "93aa3db40d0c5fec",
+    "photo": "a782a813c693c74b",
+    "shirt": "Arsenal 1994-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

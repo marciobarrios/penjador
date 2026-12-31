@@ -1,0 +1,82 @@
+[
+  {
+    "reviewer": "first121-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9d5a574668557fee",
+    "photo": "f8d398b20000b8c4",
+    "shirt": "Germany 1994-96 home",
+    "found": [
+      "Cloth jacquard (photo and 3d): the real white fabric has a dense repeat of small DFB units (upright bars with two stacked triangles, about half the height of ours, see germany-1994-home.12.jpg and .3.jpg); ours has a sparse repeat about twice as large, thin strokes reading 'TL' plus a single triangle."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second122-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9d5a574668557fee",
+    "photo": "f8d398b20000b8c4",
+    "shirt": "Germany 1994-96 home",
+    "found": [
+      "Collar V, outer black band: real (.3, .4, .12, .18) knit collar has three full-length bands of similar width, yellow at the neck, red, then BLACK outside, from the shoulders down to the point. Generated: the upper part of both arms is only yellow + red (red is the outermost edge at the shoulders); black shows only as a wedge that starts about halfway down and widens toward the point. Both photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first127-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0c2124deadfc51a9",
+    "photo": "f8d398b20000b8c4",
+    "shirt": "Germany 1994-96 home",
+    "found": [
+      "collar (photo and 3d, clearest in photo): real V ends cut flat, only the inner yellow stripes meet in a point; the red and black stripes stop at the horizontal seam on each side of the central black diamond. Generated: the red (and black) stripes carry on round the bottom and cross in a continuous pointed V under the yellow one."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second132-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d109be045f5caa69",
+    "photo": "f8d398b20000b8c4",
+    "shirt": "Germany 1994-96 home",
+    "found": [
+      "yoke print, shoulder at the viewer's left near the sleeve seam: the real print is clean unbroken diamonds; in the photo picture a small jagged black sliver/thorn sticks into the red diamond at the top of the shoulder, a visible break in the print (photo)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second134-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "00714cca9931d7ce",
+    "photo": "f8d398b20000b8c4",
+    "shirt": "Germany 1994-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first135-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "00714cca9931d7ce",
+    "photo": "f8d398b20000b8c4",
+    "shirt": "Germany 1994-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

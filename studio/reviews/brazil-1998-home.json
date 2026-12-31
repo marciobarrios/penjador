@@ -1,0 +1,92 @@
+[
+  {
+    "reviewer": "g35-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6673de6c61c98faf",
+    "photo": "7eae3c811f0ad366",
+    "shirt": "Brazil 1998 home",
+    "found": [
+      "Maker: the real swoosh is embroidered green with a thin blue edge all round (clear on photos 3 and 4, and it reads blue-green on the main photo); in photo and 3d it is flat green with no blue outline."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix114-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "06e17073d375a9bd",
+    "photo": "7eae3c811f0ad366",
+    "shirt": "Brazil 1998 home",
+    "found": [
+      "Lower side splits: the real shirt has a green split trim on BOTH sides (photo 1 shows it at both bottom corners; photo 4 shows a vertical green tab with yellow BRASIL low on the viewer's left side). The generated shirt has the green strip only on the viewer's right and nothing on the viewer's left, no BRASIL tab (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second115-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "06e17073d375a9bd",
+    "photo": "7eae3c811f0ad366",
+    "shirt": "Brazil 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first117-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "da5bf4af21897274",
+    "photo": "7eae3c811f0ad366",
+    "shirt": "Brazil 1998 home",
+    "found": [
+      "Neck print: the real shirt (photo 3, clear) has the white word NIKE over the orange swoosh inside the back of the neck; the generated one has only the swoosh, without the word (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second118-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "da5bf4af21897274",
+    "photo": "7eae3c811f0ad366",
+    "shirt": "Brazil 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first127-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d7e7deccb8e40e39",
+    "photo": "7eae3c811f0ad366",
+    "shirt": "Brazil 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second130-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d7e7deccb8e40e39",
+    "photo": "7eae3c811f0ad366",
+    "shirt": "Brazil 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

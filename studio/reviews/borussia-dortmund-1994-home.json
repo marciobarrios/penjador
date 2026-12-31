@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g26-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7cc4076aa0ae8790",
+    "photo": "c6d62119ddd79ad9",
+    "shirt": "Borussia Dortmund 1994-95 home",
+    "found": [
+      "Sleeve and shoulder pattern (photo and 3d, both sides): the real one is crisp lightning bolts with straight edges and sharp pointed zigzags (.jpg, .2.jpg); ours has wobbly, curving, uneven outlines with blunt rounded tips and hooked blobs (worst near the cuffs), reading as flames or a rough trace."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix95-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "98207d08808bdcc4",
+    "photo": "c6d62119ddd79ad9",
+    "shirt": "Borussia Dortmund 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second97-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "98207d08808bdcc4",
+    "photo": "c6d62119ddd79ad9",
+    "shirt": "Borussia Dortmund 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

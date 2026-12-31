@@ -1,0 +1,81 @@
+[
+  {
+    "reviewer": "g37-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "eff33e3b5dca761d",
+    "photo": "c0db2fafc74a5c88",
+    "shirt": "Italy 1982 home",
+    "found": [
+      "Collar trim (both pictures): on the real shirt the green-white-red trim is a thin line at the edge of each collar leaf, about half as wide as ours at the same scale (all three stripes together about 0.2 of the crest width); in photo and 3d the trim is about 0.3 of the crest width or more and takes a much bigger part of the leaf.",
+      "Cuff stripes (both pictures): on the real sleeve cuffs the three stripes are a narrow tape, about 0.2 of the crest width, with plain ribbed blue either side; in photo and 3d they are about 1.5 times broader and look bold."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first119-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "82cf32077d072161",
+    "photo": "c0db2fafc74a5c88",
+    "shirt": "Italy 1982 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second120-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "82cf32077d072161",
+    "photo": "c0db2fafc74a5c88",
+    "shirt": "Italy 1982 home",
+    "found": [
+      "collar tips at the shoulder (3d): real tape is three thin even lines all the way up; in 3d the top end of each collar tape, where it meets the shoulder, turns into a wider white/red square tab that sticks out of the collar edge (both sides, green lost)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first123-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "82cf32077d072161",
+    "photo": "c0db2fafc74a5c88",
+    "shirt": "Italy 1982 home",
+    "found": [
+      "Maker wordmark, photo and 3d: real 'le coq sportif' is a heavy italic with rounded letters (clear slant in photos .2 and main); generated is an upright, narrower sans-serif. Use the slanted lettering."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first133-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "267b5aeab9324ea4",
+    "photo": "c0db2fafc74a5c88",
+    "shirt": "Italy 1982 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second136-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "267b5aeab9324ea4",
+    "photo": "c0db2fafc74a5c88",
+    "shirt": "Italy 1982 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

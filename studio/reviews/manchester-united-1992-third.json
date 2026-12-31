@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "g15-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a39d6180771d09e7",
+    "photo": "149414ad3145d554",
+    "shirt": "Manchester United 1992-94 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second56-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a39d6180771d09e7",
+    "photo": "149414ad3145d554",
+    "shirt": "Manchester United 1992-94 third",
+    "found": [
+      "Lace (photo and 3d): under the collar the real lace makes a continuous cross whose ends run into the eyelets and under the collar; in the generated shirts the upper cross is broken, with a short stub starting in mid-fabric with no eyelet and a gap between the lace segments."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix64-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f8a62bc39262d141",
+    "photo": "149414ad3145d554",
+    "shirt": "Manchester United 1992-94 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second68-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f8a62bc39262d141",
+    "photo": "149414ad3145d554",
+    "shirt": "Manchester United 1992-94 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

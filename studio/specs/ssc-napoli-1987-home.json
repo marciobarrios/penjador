@@ -1,0 +1,203 @@
+{
+  "id": "ssc-napoli-1987-home",
+  "team": "SSC Napoli",
+  "season": "1987-88",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#2c72b2"
+    },
+    {
+      "type": "line",
+      "color": "#1b558d",
+      "width": 0.9,
+      "path": "M200 765H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#2c72b2"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#2d73b4",
+      "at": [10],
+      "width": 24
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1b558d",
+      "at": [22.5],
+      "width": 1.4
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1b558d",
+      "at": [19.5],
+      "width": 0.7,
+      "opacity": 0.5
+    }
+  ],
+  "collar": {
+    "color": "#2d73b4",
+    "buttoned": true
+  },
+  "inside": "#2c72b2",
+  "pieces": [
+    {
+      "piece": "makers/ennerre-1987",
+      "x": 387,
+      "y": 200,
+      "width": 52,
+      "rotate": -2
+    },
+    {
+      "piece": "crests/coccarda-italia-1991",
+      "x": 383,
+      "y": 248,
+      "width": 52
+    },
+    {
+      "piece": "crests/scudetto-1987",
+      "x": 599,
+      "y": 215,
+      "width": 60
+    },
+    {
+      "piece": "sponsors/buitoni-1987",
+      "x": 490,
+      "y": 329,
+      "width": 278,
+      "color": "#f4f5f6"
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/napoli-1987-printed",
+      "x": 143,
+      "y": 158,
+      "width": 54,
+      "rotate": 78
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2c72b2",
+            "path": "M430 200H590V320H430Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2d73b4",
+            "path": "M448 215L463 216.500L468 224L448 223Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2d73b4",
+            "path": "M452.5 205.8L505 267L557.5 205.8L572.7 218.8L505 297.7L437.3 218.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#1b558d",
+            "width": 1.1,
+            "path": "M505 267L505 297.7"
+          },
+          {
+            "type": "line",
+            "color": "#1b558d",
+            "width": 1,
+            "path": "M437.5 218.6L505 297.3L572.5 218.6"
+          },
+          {
+            "type": "line",
+            "color": "#1b558d",
+            "width": 0.7,
+            "path": "M451.6 206.5L505 268.8L558.4 206.5"
+          },
+          {
+            "type": "line",
+            "color": "#4788c4",
+            "width": 0.7,
+            "path": "M440.5 215.8L505 291.2L569.5 215.8"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2c72b2",
+            "path": "M440 172H580V260H440ZM519 138H547.500L545.500 156.500L519 192Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2d73b4",
+            "path": "M436.2 125.5L502.5 213L568.8 125.5L583.5 136.7L502.5 243.6L421.5 136.7Z"
+          },
+          {
+            "type": "line",
+            "color": "#1b558d",
+            "width": 1.1,
+            "path": "M502.5 213L502.5 243.6"
+          },
+          {
+            "type": "line",
+            "color": "#1b558d",
+            "width": 1,
+            "path": "M421.7 136.5L502.5 243.2L583.3 136.5"
+          },
+          {
+            "type": "line",
+            "color": "#1b558d",
+            "width": 0.7,
+            "path": "M435.3 126.2L502.5 215.0L569.7 126.2"
+          },
+          {
+            "type": "line",
+            "color": "#4788c4",
+            "width": 0.7,
+            "path": "M424.5 134.5L502.5 237.5L580.5 134.5"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/n/napoli/old-napoli-football-shirt-s8410.html",
+    "https://www.oldfootballshirts.com/en/teams/n/napoli/old-napoli-football-shirt-s7819.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the match shirt of photos 1 and 2, checked with photos of four more shirts. The page s42303, a copy with the crest where the cockade goes, was not used.",
+    "The blue goes from royal to turquoise with the light of each photo. The one drawn is between that of photos 1 and 3.",
+    "The crest on the wearer's right sleeve is printed in white, as in photos 1, 2 and 5. Photo 3 has a sewn one with black letters.",
+    "Photo 7 also shows a long-sleeved version in shiny cloth with stripes and white piping: it is another shirt of that season and is not the one drawn.",
+    "No photo shows a label inside the neck that can be read, so none is drawn."
+  ]
+}

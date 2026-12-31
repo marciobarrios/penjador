@@ -8,7 +8,7 @@ Python needs `numpy scipy opencv-python-headless onnxruntime`. Blender is versio
 ## Photo
 
 The photographed shirts are longer than the artwork, so what is below y = 480 comes out taller: 1.36 times in `v`, 1.21 in
-`crew`, 1.11 in `polo` and 1.26 in `grandad`. Where it shows, a spec draws the pattern of each picture apart, with a layer
+`crew` and `mock`, 1.11 in `polo` and 1.26 in `grandad`. Where it shows, a spec draws the pattern of each picture apart, with a layer
 of type `only`; the patterns ending in `-photo` are squeezed by that much.
 
 `sources/<cut>.jpg` is a photograph of a blank white shirt, made with an image model, so it belongs to nobody else.
@@ -78,4 +78,21 @@ once, after `mitre.py`, on the cuts that need it:
 python calm.py ../data/3d-v ../data/3d-crew ../data/3d-grandad
 ```
 
+`loosen.py` makes from each cut with short sleeves another template whose sleeves end wide open, for the specs with
+`looseSleeves`. Run it last, also after `closed.py` and `mock.py`, when one of these templates changes:
+
+```sh
+for cut in v crew grandad polo mock; do python loosen.py ../data/3d-$cut ../data/3d-$cut-loose; done
+```
+
 The simulations in use: `crew` 2 -.02 .9, `v` 2 -.016 .7, `polo` 2 -.02 .8 and `long` 2 -.02 .6, all with 5 and 18 at the end.
+
+## The high round neck
+
+`mock` is `crew` with a collar that stands up, in both techniques. `mock.py` draws only the neck, from the measures in its
+table `NECKS`, and needs no other source. Run it again when `crew` changes:
+
+```sh
+python mock.py ../data/photo-crew ../data/photo-mock
+python mock.py ../data/3d-crew ../data/3d-mock
+```

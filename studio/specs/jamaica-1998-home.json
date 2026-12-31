@@ -1,0 +1,403 @@
+{
+  "id": "jamaica-1998-home",
+  "team": "Jamaica",
+  "season": "1998",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fcc91c"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1998-jamaica-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1998-jamaica-3d"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fcc91c"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1998-jamaica-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1998-jamaica-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#1c1b1f",
+      "width": 60,
+      "path": "M25.3 43.7L89.8 397.9M949.7 43.7L885.2 397.9"
+    }
+  ],
+  "collar": {
+    "color": "#1c1b1f",
+    "stand": {
+      "color": "#1c1b1f"
+    },
+    "placket": "#fcc91c",
+    "buttoned": true
+  },
+  "inside": "#efe9cf",
+  "pieces": [
+    {
+      "piece": "crests/jamaica-1998",
+      "x": 594,
+      "y": 228,
+      "width": 77
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/j/jamaica/old-jamaica-football-shirt-s19636.html"],
+  "differences": [],
+  "notes": [
+    "The print was traced on the photo of the shirt on a carpet (main photo, 1121 pixels wide): one width of body in the photo is one width of body in the pictures.",
+    "The leaves of the collar of the template hang lower than the real ones, so the end of the print on the other shoulder is drawn a little lower, to be seen under them. How many of its bands show under the collar changes with the size of the shirt: they are as in the photo of the shirt on a blue hanger.",
+    "The back is longer than the front in the photos and shows below the hem with a tape that says Kappa: the template has no such tail.",
+    "The numbers and the words of the 1998 World Cup under the crest were printed for the players and are left out.",
+    "The template has a sewn-in sleeve: a faint seam of its own is seen beside the green piping of the raglan sleeve."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fcc91c",
+            "path": "M430 130H575V330H430Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d1c20",
+            "path": "M471.5 283.0L470.8 282.5L467.8 282.8L464.2 283.5L462.0 284.8L455.8 291.0L450.0 297.5L449.5 298.5L449.8 299.5L450.5 299.8L470.5 299.8L471.2 299.5L471.8 298.5L471.8 283.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d1c20",
+            "path": "M455.0 205.0L454.0 205.5L453.5 206.8L451.2 220.2L452.5 227.8L452.5 231.5L452.2 231.8L452.5 237.5L451.2 248.0L452.2 254.8L452.2 262.0L452.5 262.2L452.8 268.8L453.5 270.5L454.5 271.2L456.8 271.0L460.5 269.0L461.8 269.0L469.0 270.8L471.0 270.8L471.8 269.8L471.8 206.2L471.5 205.5L470.5 205.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d1c20",
+            "path": "M446.5 205.2L445.8 205.0L439.2 205.0L438.2 205.5L438.0 206.2L438.0 223.2L438.5 224.8L443.5 217.2L445.0 211.2L446.8 206.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0f6c48",
+            "path": "M454.2 229.8L453.0 230.2L452.2 231.8L452.5 237.5L451.2 246.8L451.2 249.0L452.5 259.2L452.8 268.2L453.5 270.2L454.5 271.2L456.0 271.2L460.5 268.8L461.5 267.8L462.8 265.2L463.8 264.5L465.5 264.0L470.5 263.8L471.5 262.8L470.5 261.8L468.8 261.5L464.5 259.8L462.8 258.0L462.5 253.5L463.5 249.8L462.0 245.5L461.0 236.5L459.0 232.8L457.0 230.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d1c20",
+            "path": "M565.8 254.8L565.2 254.0L564.2 253.8L560.2 255.5L558.5 255.5L557.0 254.2L555.5 253.8L542.5 257.2L535.0 258.8L530.8 259.2L530.0 260.2L530.0 270.0L530.8 271.0L532.8 271.0L534.2 270.5L537.5 270.2L543.8 268.5L547.0 268.0L549.5 267.0L555.5 265.5L557.0 266.0L558.5 267.2L560.2 267.2L564.8 265.2L565.8 264.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d1c20",
+            "path": "M565.5 217.0L564.2 216.5L560.2 218.2L558.5 218.2L556.0 216.5L554.8 216.5L537.5 220.5L530.8 221.2L530.0 222.2L530.0 246.0L530.8 247.0L535.0 246.8L546.0 244.5L554.8 242.0L556.0 242.0L558.5 243.8L560.2 243.8L565.0 241.8L565.8 240.5L565.8 217.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0f6c48",
+            "path": "M565.8 229.2L565.2 228.5L564.2 228.2L560.2 230.0L558.5 230.0L556.0 228.2L554.8 228.2L547.2 230.2L544.0 230.8L541.2 231.8L530.8 233.2L530.0 234.2L530.0 246.0L530.8 247.0L533.5 247.0L546.0 244.5L554.8 242.0L556.0 242.0L558.5 243.8L560.2 243.8L564.5 242.0L565.5 241.2L565.8 240.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1b1f",
+            "path": "M440 195H563V226L544 230L537 356H467L461 226H440Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efe9cf",
+            "path": "M425 140V205H578V140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fcc91c",
+            "path": "M425 200Q500 197 578 200L562 208L545 218L516 238C510 252 506 270 503 283C499 270 496 252 490 238L463 218L443 200Z"
+          },
+          {
+            "type": "line",
+            "color": "#c79a14",
+            "width": 0.8,
+            "path": "M445 200.500Q500 198 556 200.500"
+          },
+          {
+            "type": "line",
+            "color": "#3b3a40",
+            "width": 0.7,
+            "path": "M465 221L488 240C494 254 497 272 503 286C509 272 512 254 518 240L545 221"
+          },
+          {
+            "type": "line",
+            "color": "#3b3a40",
+            "width": 0.7,
+            "path": "M469.500 353.500H534.500"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1998-jamaica-label",
+            "x": 501,
+            "y": 182,
+            "width": 51
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b1c24",
+            "path": "M420 140H580V161Q500 164 420 161Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 449,
+            "y": 155.5,
+            "width": 23,
+            "color": "#d5d5da",
+            "rotate": 2
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 483,
+            "y": 156.5,
+            "width": 23,
+            "color": "#d5d5da",
+            "rotate": 0
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 519,
+            "y": 156.5,
+            "width": 23,
+            "color": "#d5d5da",
+            "rotate": 0
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 553,
+            "y": 155.5,
+            "width": 23,
+            "color": "#d5d5da",
+            "rotate": -2
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1984",
+            "x": 503,
+            "y": 326,
+            "width": 64,
+            "color": "#f1f1f3"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fcc91c",
+            "path": "M430 130H575V330H430Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d1c20",
+            "path": "M471.2 270.8L470.5 270.5L460.8 270.5L458.8 271.2L455.8 274.2L453.5 278.8L452.5 283.0L450.5 285.2L449.2 287.5L449.0 288.5L449.0 296.2L448.8 296.5L448.8 298.5L449.2 299.5L452.8 299.8L453.8 299.2L454.5 286.5L455.2 284.5L457.0 282.8L461.5 280.8L470.5 280.8L471.5 280.2L471.8 279.5L471.8 271.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d1c20",
+            "path": "M471.2 217.2L468.8 217.0L468.5 217.2L461.5 217.8L457.8 218.5L456.0 219.2L453.0 222.2L445.0 232.8L443.5 237.0L440.5 243.0L438.8 245.2L438.0 247.0L438.0 277.2L438.2 278.0L438.8 278.0L439.8 277.0L441.0 274.2L446.2 267.0L451.5 261.8L454.2 258.2L457.5 255.2L458.8 254.5L470.5 254.5L471.5 254.0L471.8 253.2L471.8 218.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d1c20",
+            "path": "M444.5 145.0L443.5 145.8L441.8 157.0L443.0 163.2L443.2 175.2L443.0 175.5L442.8 183.8L443.8 188.2L445.0 202.5L445.5 204.8L446.5 206.2L447.8 206.8L450.2 205.8L452.0 204.5L453.5 204.2L455.5 205.0L459.2 205.8L470.8 207.0L471.8 206.0L471.8 146.2L471.5 145.5L470.5 145.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0f6c48",
+            "path": "M471.2 240.2L469.0 239.8L459.5 239.5L455.5 238.2L454.0 238.8L452.8 240.0L448.2 249.8L443.8 254.2L439.8 257.0L438.2 258.8L438.0 259.5L438.0 277.0L438.5 277.8L440.2 276.2L442.2 272.8L446.2 267.0L451.8 261.5L453.2 259.2L457.8 255.0L459.8 254.2L470.5 254.2L471.5 253.8L471.8 253.0L471.8 241.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0f6c48",
+            "path": "M444.2 165.2L443.2 166.2L443.0 167.0L443.2 175.2L443.0 175.5L442.8 184.8L443.5 188.0L443.8 191.5L444.8 195.5L444.8 199.8L445.2 203.8L446.0 205.5L447.0 206.5L448.5 206.5L450.8 205.2L453.0 203.2L453.8 201.0L455.0 199.8L456.5 199.2L462.5 198.8L464.0 198.2L464.2 197.5L462.2 196.8L458.0 196.2L455.2 194.8L454.0 193.5L453.2 191.0L453.2 187.5L453.8 186.0L453.8 184.8L452.2 181.2L450.2 170.5L448.2 167.2L447.0 166.0L445.8 165.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d1c20",
+            "path": "M565.0 184.2L563.5 184.5L550.8 190.2L549.2 190.2L547.8 189.0L546.2 188.5L536.0 191.8L528.8 193.5L528.0 194.5L528.0 204.0L528.8 205.0L530.2 205.0L534.0 204.2L541.0 202.2L545.5 200.5L547.2 200.5L549.2 202.0L551.0 202.0L560.5 197.5L565.0 195.8L565.8 194.5L565.8 185.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d1c20",
+            "path": "M565.0 147.2L564.2 147.2L561.8 148.0L557.2 150.2L551.0 152.8L549.2 152.8L547.8 151.5L546.2 151.0L541.0 152.8L528.8 155.5L528.0 156.5L528.0 180.2L528.8 181.2L531.5 181.0L534.5 180.0L538.5 179.2L546.2 176.8L547.5 177.0L549.2 178.2L551.0 178.2L565.0 172.2L565.8 171.0L565.8 148.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0f6c48",
+            "path": "M565.0 159.0L564.2 159.0L561.8 159.8L557.2 162.0L551.0 164.5L549.2 164.5L547.8 163.2L546.2 162.8L536.0 166.0L528.8 167.5L528.0 168.5L528.0 180.2L528.8 181.2L531.5 181.0L534.5 180.0L538.5 179.2L546.2 176.8L547.5 177.0L549.2 178.2L551.0 178.2L565.0 172.2L565.8 171.0L565.8 160.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1b1f",
+            "path": "M432 135H562V160L541 164L533 290H465L450 164Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efe9cf",
+            "path": "M425 80V152H575V80Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fcc91c",
+            "path": "M425 150Q500 146 575 150L543 158L512 178C507 192 503 209 499.500 221C496 209 492 192 486 178L452 158Z"
+          },
+          {
+            "type": "line",
+            "color": "#c79a14",
+            "width": 0.8,
+            "path": "M446 149.500Q500 146.500 548 149.500"
+          },
+          {
+            "type": "line",
+            "color": "#3b3a40",
+            "width": 0.7,
+            "path": "M454 162L484 180C490 194 493 212 499.500 224C506 212 509 194 514 180L541 162"
+          },
+          {
+            "type": "line",
+            "color": "#3b3a40",
+            "width": 0.7,
+            "path": "M468 287.500H530.500"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1998-jamaica-label",
+            "x": 498,
+            "y": 139,
+            "width": 45
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b1c24",
+            "path": "M418 90L432 108Q500 134 558 106L568 88V80H418Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 449,
+            "y": 109.5,
+            "width": 19,
+            "color": "#d5d5da",
+            "rotate": 14
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 481,
+            "y": 115.5,
+            "width": 19,
+            "color": "#d5d5da",
+            "rotate": 5
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 514,
+            "y": 115.8,
+            "width": 19,
+            "color": "#d5d5da",
+            "rotate": -4
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 545,
+            "y": 109.5,
+            "width": 19,
+            "color": "#d5d5da",
+            "rotate": -14
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1984",
+            "x": 499,
+            "y": 261,
+            "width": 60,
+            "color": "#f1f1f3"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "id": "netherlands-1990-home",
+  "team": "Netherlands",
+  "season": "1990-91",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#ee5f12"
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#cf500d",
+      "width": 1.6
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#ee5f12",
+      "at": [23],
+      "width": 84
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbf9f5",
+      "at": [14, 34.5, 55],
+      "width": 12
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#ee5f12"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#ee5f12",
+      "at": [23],
+      "width": 84
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbf9f5",
+      "at": [14, 34.5, 55],
+      "width": 12
+    }
+  ],
+  "collar": {
+    "color": "#fbf9f5",
+    "placket": "#ee5f12",
+    "buttoned": true,
+    "stand": {
+      "color": "#f6f2ee"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ee5f12",
+            "path": "M380 200 H620V400H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efcfc6",
+            "path": "M404.2 62.0L603.8 62.0L603.8 213.0L404.2 213.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#efcfc6",
+            "path": "M438.0 62.0L570.0 62.0L570.0 212.0L504.0 290.0L438.0 212.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d3a99e",
+            "width": 1,
+            "path": "M460 154L442 192M548 154L566 192"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1990-netherlands-label",
+            "x": 504,
+            "y": 178,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbf9f5",
+            "path": "M404.2 212.0L438.0 212.0L504.0 290.0L487.1 310.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee5f12",
+            "path": "M429.5 212.0L438.0 212.0L504.0 290.0L499.7 295.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbf9f5",
+            "path": "M603.8 212.0L570.0 212.0L487.1 310.0L504.0 330.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee5f12",
+            "path": "M578.5 212.0L570.0 212.0L487.1 310.0L491.3 315.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c3bd",
+            "width": 0.9,
+            "path": "M487.1 310.0L504.0 330.0L603.8 212.0"
+          },
+          {
+            "type": "line",
+            "color": "#b8480c",
+            "width": 1,
+            "path": "M487.1 310.0L570.0 212.0"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ee5f12",
+            "path": "M380 130 H620V400H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efcfc6",
+            "path": "M401.6 -12.0L596.4 -12.0L596.4 139.0L401.6 139.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#efcfc6",
+            "path": "M433.0 -12.0L565.0 -12.0L565.0 138.0L499.0 222.0L433.0 138.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d3a99e",
+            "width": 1,
+            "path": "M455 104L437 142M543 104L561 142"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1990-netherlands-label",
+            "x": 499,
+            "y": 128,
+            "width": 27
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbf9f5",
+            "path": "M401.6 138.0L433.0 138.0L499.0 222.0L483.3 242.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee5f12",
+            "path": "M424.7 138.0L433.0 138.0L499.0 222.0L494.9 227.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbf9f5",
+            "path": "M596.4 138.0L565.0 138.0L483.3 242.0L499.0 262.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee5f12",
+            "path": "M573.3 138.0L565.0 138.0L483.3 242.0L487.4 247.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c3bd",
+            "width": 0.9,
+            "path": "M483.3 242.0L499.0 262.0L596.4 138.0"
+          },
+          {
+            "type": "line",
+            "color": "#b8480c",
+            "width": 1,
+            "path": "M483.3 242.0L565.0 138.0"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#efcfc6",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word-1987",
+      "x": 386,
+      "y": 366,
+      "width": 38,
+      "color": "#fbf9f5"
+    },
+    {
+      "piece": "crests/netherlands-1990",
+      "x": 612,
+      "y": 345,
+      "width": 80
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/n/netherlands/old-netherlands-football-shirt-s1380.html"],
+  "differences": [],
+  "notes": [
+    "Drawn as the main photo: raglan seams and a small maker's mark below the level of the crest. Other photos of the page show it with set-in sleeves and a larger mark level with the crest. The lines of the lion come from the close-up of one of those.",
+    "Numbers on the back are not drawn: front only.",
+    "The small text of the neck label cannot be read on the photos and is only suggested.",
+    "The three stripes sit a little lower than on a shirt laid flat, so that all of them are seen whole from the collar to the cuff: the template shows less of the top of the shoulder."
+  ]
+}

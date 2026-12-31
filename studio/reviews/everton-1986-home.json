@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g20-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "00b833967a8608c1",
+    "photo": "a55849a4a1ca3c7f",
+    "shirt": "Everton 1986-87 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix74-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "00b833967a8608c1",
+    "photo": "a55849a4a1ca3c7f",
+    "shirt": "Everton 1986-87 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

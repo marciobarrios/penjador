@@ -1,0 +1,204 @@
+{
+  "id": "turkey-2002-home",
+  "team": "Türkiye",
+  "season": "2002-04",
+  "kind": "home",
+  "status": "approved",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#d81d2d"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-2002-turkey-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-2002-turkey-3d"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#d81d2d"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-2002-turkey-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-2002-turkey-sleeves-3d"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#d01a2a",
+    "stand": {
+      "color": "#d01a2a"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["stand", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#e0525f",
+            "width": 8,
+            "path": "M430 121Q500 126 572 119"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 447,
+            "y": 122,
+            "width": 10.0,
+            "color": "#fbf4f5"
+          },
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 474,
+            "y": 123.2,
+            "width": 10.0,
+            "color": "#fbf4f5"
+          },
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 527,
+            "y": 123,
+            "width": 10.0,
+            "color": "#fbf4f5"
+          },
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 554,
+            "y": 121,
+            "width": 10.0,
+            "color": "#fbf4f5"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-2001-real-madrid-neck-label",
+            "x": 501,
+            "y": 151,
+            "width": 30
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["stand", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#e0525f",
+            "width": 7,
+            "path": "M446 114.500Q500 120 556 114.500"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 458,
+            "y": 115.5,
+            "width": 8.75,
+            "color": "#fbf4f5"
+          },
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 479,
+            "y": 117,
+            "width": 8.75,
+            "color": "#fbf4f5"
+          },
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 523,
+            "y": 117,
+            "width": 8.75,
+            "color": "#fbf4f5"
+          },
+          {
+            "piece": "makers/adidas-three-bars",
+            "x": 544,
+            "y": 115.5,
+            "width": 8.75,
+            "color": "#fbf4f5"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-2001-real-madrid-neck-label",
+            "x": 500,
+            "y": 139,
+            "width": 26
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#cf1c2c",
+  "pieces": [
+    {
+      "piece": "makers/adidas-bars",
+      "x": 386,
+      "y": 262,
+      "width": 54,
+      "color": "#fafafa"
+    },
+    {
+      "piece": "crests/turkey-2002",
+      "x": 601,
+      "y": 262,
+      "width": 82
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/t/turkey/old-turkey-football-shirt-s2420.html"],
+  "differences": [],
+  "notes": [
+    "Main photo: the shirt laid flat, 800 pixels wide. The stripes, seams, badge, logo and label were placed after it; the others show the mesh and the badge closer.",
+    "The badge and the logo look flatter or taller from one photo to another because of the angle. The flag is drawn three wide by two high, which agrees with all of them once the logo beside it is put right.",
+    "The three white stripes start a little away from the collar and end at the seam of the lower part of the sleeve, as in the photos. The third one is behind the shoulder in the main photo; here all three are in sight.",
+    "The hem of the real one is curved and longer at the back. The template has a straight hem.",
+    "The template keeps the soft shade of its own armhole seam, although the real sleeves are raglan.",
+    "The number 6 and the drop printed inside the neck of another shirt of 2002, on another page, are not in these photos and are left out.",
+    "The size on the label inside the neck cannot be read. That label is the adidas one with flags of those years drawn for Real Madrid."
+  ]
+}

@@ -27,8 +27,9 @@ export function hashOf(...parts: ReadonlyArray<Uint8Array>): string {
   return hash.digest("hex").slice(0, 16);
 }
 
-/** The name of the template a shirt uses. */
-export const templateName = (technique: Technique, spec: Pick<Spec, "cut">): string => `${technique}-${spec.cut}`;
+/** The name of the template a shirt uses. The photos already have loose sleeves, and long ones end in a cuff. */
+export const templateName = (technique: Technique, { cut, looseSleeves }: Pick<Spec, "cut" | "looseSleeves">): string =>
+  `${technique}-${cut}${looseSleeves === true && technique === "3d" && cut !== "long" ? "-loose" : ""}`;
 export const templateFolder = (name: string): string => at("templates", "data", name);
 export const pictureName = (id: string, technique: Technique): string => `${id}.${technique}.webp`;
 

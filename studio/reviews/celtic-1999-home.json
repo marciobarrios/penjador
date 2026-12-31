@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "p2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5e30e87dffaa5a21",
+    "photo": "9032d6b91bf1ef3f",
+    "shirt": "Celtic 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second3-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5e30e87dffaa5a21",
+    "photo": "9032d6b91bf1ef3f",
+    "shirt": "Celtic 1999-00 home",
+    "found": [
+      "collar (3d): the real shirt has an open V neck, with the two white bands (green line) meeting in a point at the bottom and the neck label visible inside the V; the 3d draws a round ribbed green ring across the front of the opening, so it reads as a crew neck with a small V pattern under it, and the white V band is lost at the point (a thin grey arc shows below it). The photo render has the V right."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third10-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "82067fa84abc085e",
+    "photo": "9032d6b91bf1ef3f",
+    "shirt": "Celtic 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second18-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "82067fa84abc085e",
+    "photo": "9032d6b91bf1ef3f",
+    "shirt": "Celtic 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

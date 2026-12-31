@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g20-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "aacbe11746840a00",
+    "photo": "3d4ecfaa1c0b7174",
+    "shirt": "Tottenham Hotspur 1991-92 home",
+    "found": [
+      "Sleeve ends (photo and 3d): on the real shirt a narrow white rim runs below the navy SPURS panel at the end of each sleeve (clear in photos 2 and 3); generated sleeves end in navy with no white edge."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix79-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c0fa8b9f248d4eec",
+    "photo": "3d4ecfaa1c0b7174",
+    "shirt": "Tottenham Hotspur 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second82-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c0fa8b9f248d4eec",
+    "photo": "3d4ecfaa1c0b7174",
+    "shirt": "Tottenham Hotspur 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

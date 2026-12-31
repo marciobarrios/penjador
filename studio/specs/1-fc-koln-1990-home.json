@@ -1,0 +1,283 @@
+{
+  "id": "1-fc-koln-1990-home",
+  "team": "1. FC Köln",
+  "season": "1990-91",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f8f8f9"
+    },
+    {
+      "type": "shape",
+      "color": "#d6202e",
+      "path": "M262 0.0L282 62.0L293 95.0L301 120.0L313 165.0L323 210.0L333 244.5L329 205.0L328 165.0L328 90.0L326 52.0L325 0.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d6202e",
+      "path": "M379 0.0L370 45.0L361 105.0L347 160.0L341 195.0L338 235.6L336.5 280.2L341 257.9L348 222.0L358 185.0L370 148.0L384 118.0L410 60.0L432 0.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d6202e",
+      "path": "M470 20.0L413 112.0L400 132.0L385 170.0L365 215.0L356 233.3L350 247.9L345 265.7L333 297.0L320 331.6L337 292.5L347 270.2L355 256.8L366 232.2L385 197.0L405 160.0L425 122.0L480 20.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d6202e",
+      "path": "M480 60.0L429 140.0L400 190.0L385 215.0L373 235.6L364 256.8L356 274.7L340 308.2L325 333.8L339 331.0L352 304.8L365 274.7L374 256.8L382 238.9L392 220.0L411 189.0L433 147.0L490 60.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d6202e",
+      "path": "M428 166.0L408 205.0L397 230.0L387 249.0L374 275.8L362 304.8L349 333.8L361 339.4L373 308.2L383 278.0L391 245.6L401 228.0L412 205.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d6202e",
+      "path": "M405.5 243.4L400 265.7L395 283.6L380 337.7L394 339.4L400 288.1L403 272.4Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d6202e",
+      "path": "M409 266.8L410 308.2L411 342.8L423 343.9L417 308.2Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d6202e",
+      "path": "M424 305.9L437 345.0L443 345.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d6202e",
+      "path": "M319 346.2L303 384.5L290 426.8L205 557.8L205 587.6L276 464.0L305 409.2L320 366.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d6202e",
+      "path": "M321 390.7L311 409.2L303 443.5L290 468.6L262 519.7L205 621.1L205 705.6L266 575.5L290 529.0L310 482.6L320 450.0L333.5 413.5L327 407.3L323 399.3Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d6202e",
+      "path": "M356 422.8L342 464.0L322 524.4L306 575.5L226 785.0L306 785.0L360 547.6L374 473.3L383 424.9Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d6202e",
+      "path": "M411.7 425.9L410 556.9L396 785.0L479 785.0L459 575.5L437 427.7Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d6202e",
+      "path": "M462.5 428.6L563 785.0L646 785.0L482.5 429.1Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d6202e",
+      "path": "M495.5 429.6L697 785.0L748 785.0L502 430.0Z"
+    },
+    {
+      "type": "line",
+      "color": "#d9bfc2",
+      "width": 0.9,
+      "path": "M200 762H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f8f8f9"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d6202e",
+      "at": [18],
+      "width": 37
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#b01824",
+      "at": [36],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#d9202b",
+    "stand": {
+      "color": "#d9202b"
+    },
+    "placket": "#e6e5e6",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f8f9",
+            "path": "M419 129H588V373H419Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e5e6",
+            "path": "M419 129H588V187L498 307L419 189Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1990-koln-label",
+            "x": 499,
+            "y": 177,
+            "width": 33
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d9202b",
+            "path": "M407 167L419 189Q453 255 498 313L498 273Q477 235 445 189L435 167Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9202b",
+            "path": "M600 165L588 187Q554 253 498 313L475.6 277.8L498 273Q530 233 562 187L572 165Z"
+          },
+          {
+            "type": "line",
+            "color": "#a3141f",
+            "width": 1.1,
+            "path": "M475.6 277.8L498 273"
+          },
+          {
+            "type": "line",
+            "color": "#a3141f",
+            "width": 0.9,
+            "path": "M419 189Q453 255 498 313Q554 253 588 187"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f8f9",
+            "path": "M424 67H578V310H424Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e5e6",
+            "path": "M424 67H578V125L502 244L424 127Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1990-koln-label",
+            "x": 498,
+            "y": 129,
+            "width": 30
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d9202b",
+            "path": "M412 127L424 127Q458 193 502 250L502 214Q473 173 441 127L441 127Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9202b",
+            "path": "M590 103L578 125Q544 191 502 250L481.8 218.2L502 214Q520 171 552 125L562 103Z"
+          },
+          {
+            "type": "line",
+            "color": "#a3141f",
+            "width": 1.1,
+            "path": "M481.8 218.2L502 214"
+          },
+          {
+            "type": "line",
+            "color": "#a3141f",
+            "width": 0.9,
+            "path": "M424 127Q458 193 502 250Q544 191 578 125"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e6e5e6",
+  "pieces": [
+    {
+      "piece": "makers/puma-1990-koln",
+      "x": 376,
+      "y": 256,
+      "width": 60,
+      "color": "#17181c",
+      "outline": {
+        "color": "#f8f8f9",
+        "width": 3
+      }
+    },
+    {
+      "piece": "sponsors/samsung-1990-koln-stars",
+      "x": 475,
+      "y": 286,
+      "width": 81
+    },
+    {
+      "piece": "sponsors/samsung-1990-koln-word",
+      "x": 496,
+      "y": 382,
+      "width": 341
+    },
+    {
+      "piece": "crests/1-fc-koln-1990",
+      "x": 606,
+      "y": 228,
+      "width": 100
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/1/1.-fc-koln/old-1.-fc-koln-football-shirt-s5749.html",
+    "https://www.oldfootballshirts.com/en/teams/1/1.-fc-koln/old-1.-fc-koln-football-shirt-s20227.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The page dates it 1990-91. The next season's shirt has other places for the crest and the logo, and CITIBANK.",
+    "All the photos of this season have long sleeves with red ribbed cuffs. The short sleeves end in the same red band, as on the short-sleeved shirt of 1991-92 (last photo).",
+    "The rays were traced on the photo laid flat, which is seen from an angle: the heights of the logos were taken from the other two photos.",
+    "The size and the small print of the label inside the neck cannot be read on any photo.",
+    "The collar is that of the template: the real one is of satin and shines a little more."
+  ]
+}

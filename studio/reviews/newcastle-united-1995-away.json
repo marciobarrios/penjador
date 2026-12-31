@@ -1,0 +1,42 @@
+[
+  {
+    "reviewer": "g22-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1ebf46552a17dea0",
+    "photo": "dc7ea60d023c37ad",
+    "shirt": "Newcastle United 1995-96 away",
+    "found": [
+      "Collar (photo only): the real one is a stand-up grandad collar whose front edge is nearly level, with the top button just above the first shirt stripe and the four buttons evenly spread down a long placket. Ours dips in a deep V down to the top button, so the top button sits much too low, the placket is about a third shorter and the four buttons are crowded together (the adidas wordmark is level with the 4th button; on the real shirt it is between the 3rd and 4th). The 3d picture is right.",
+      "Maker wordmark: the real (R) sits right on top of the final s, almost touching it; ours floats higher and further right, detached from the word (photo and 3d).",
+      "Crest: the real supporters are two seahorses with clear horse heads in profile (long muzzle, open mouth), and the flag is held by a heraldic lion with mane and paws; ours have short round heads that read as cats or bears, and the flag holder is a smooth round-headed figure like a monkey (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix81-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2983c3caf57a4682",
+    "photo": "dc7ea60d023c37ad",
+    "shirt": "Newcastle United 1995-96 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second82-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2983c3caf57a4682",
+    "photo": "dc7ea60d023c37ad",
+    "shirt": "Newcastle United 1995-96 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 70"><defs><pattern id="p" width="4.200" height="3.600" patternUnits="userSpaceOnUse"><ellipse cx="1.050" cy=".9" rx=".75" ry=".6" fill="#bfc0c6"/><ellipse cx="3.150" cy="2.700" rx=".75" ry=".6" fill="#bfc0c6"/></pattern></defs><path d="M0 0H180V70H0Z" fill="#f4f4f3"/><path d="M0 0H180V70H0Z" fill="url(#p)"/></svg>

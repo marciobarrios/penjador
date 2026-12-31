@@ -1,0 +1,128 @@
+{
+  "id": "fc-bayern-munich-1989-home",
+  "team": "FC Bayern Munich",
+  "season": "1989-91",
+  "kind": "home",
+  "status": "approved",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#cc1f30"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#cc1f30",
+      "at": [24],
+      "width": 62
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbf7f8",
+      "at": [4.5, 26, 47.5],
+      "width": 13
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbf7f8",
+      "at": [-8],
+      "width": 14
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#cc1f30"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#a01728",
+      "at": [17],
+      "width": 1
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#cc1f30",
+      "at": [24],
+      "width": 62
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbf7f8",
+      "at": [4.5, 26, 47.5],
+      "width": 13
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbf7f8",
+      "at": [-8],
+      "width": 14
+    }
+  ],
+  "collar": {
+    "color": "#cc1f30"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1989-bayern-neck-photo",
+            "x": 500.0,
+            "y": 165.0,
+            "width": 240,
+            "height": 190
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1989-bayern-neck-3d",
+            "x": 500.0,
+            "y": 165.0,
+            "width": 240,
+            "height": 190
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#c43350",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word-1987",
+      "x": 373,
+      "y": 209,
+      "width": 43,
+      "color": "#f7eef0"
+    },
+    {
+      "piece": "crests/bayern-munich-1989",
+      "x": 594,
+      "y": 257,
+      "width": 80
+    },
+    {
+      "piece": "sponsors/opel-1998",
+      "x": 497,
+      "y": 352,
+      "width": 322,
+      "color": "#f7eef0"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/b/bayern-munich/old-bayern-munich-football-shirt-s15835.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of two shirts of players (numbers 5 and 9), with crest, in one page: the main photo is the first of them.",
+    "Both have long sleeves with cuffs; it is drawn with short sleeves and a plain hem, as all the others.",
+    "The shirts for sale of those years had no crest, and some had a white collar and diagonal shapes in the cloth, or the emblem of Opel beside the word: they were not followed.",
+    "The label inside the neck is folded in the main photo and cannot be read: it is drawn as the one of Adidas of 1989 of another shirt."
+  ]
+}

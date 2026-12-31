@@ -1,0 +1,284 @@
+{
+  "id": "rsc-anderlecht-1989-home",
+  "team": "RSC Anderlecht",
+  "season": "1989-90",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#341673"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#482595",
+      "bars": [
+        [188.9, 8.3],
+        [205.4, 8.3],
+        [221.9, 8.3],
+        [238.4, 8.3],
+        [254.9, 8.3],
+        [271.4, 8.3],
+        [287.9, 8.3],
+        [304.4, 8.3],
+        [320.9, 8.3],
+        [337.4, 8.3],
+        [353.9, 8.3],
+        [370.4, 8.3],
+        [386.9, 8.3],
+        [403.4, 8.3],
+        [419.9, 8.3],
+        [436.4, 8.3],
+        [452.9, 8.3],
+        [469.4, 8.3],
+        [485.9, 8.3],
+        [502.4, 8.3],
+        [518.9, 8.3],
+        [535.4, 8.3],
+        [551.9, 8.3],
+        [568.4, 8.3],
+        [584.9, 8.3],
+        [601.4, 8.3],
+        [617.9, 8.3],
+        [634.4, 8.3],
+        [650.9, 8.3],
+        [667.4, 8.3],
+        [683.9, 8.3],
+        [700.4, 8.3],
+        [716.9, 8.3],
+        [733.4, 8.3],
+        [749.9, 8.3],
+        [766.4, 8.3],
+        [782.9, 8.3],
+        [799.4, 8.3]
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f7fa",
+      "at": [20, 44.5, 69],
+      "width": 13
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f6f7fa"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#e9ebf1",
+          "path": "M-3.8 95.9L261.6 46.2L263.1 54.4L-2.3 104.1ZM-0.8 112.1L264.6 62.5L266.1 70.6L0.7 120.3ZM2.1 128.4L267.5 78.7L269.0 86.9L3.6 136.5ZM5.1 144.6L270.5 94.9L272.0 103.1L6.6 152.8ZM8.0 160.8L273.4 111.2L274.9 119.3L9.5 169.0ZM11.0 177.1L276.4 127.4L277.9 135.6L12.5 185.3ZM13.9 193.3L279.3 143.6L280.8 151.8L15.4 201.5ZM16.9 209.6L282.3 159.9L283.8 168.0L18.4 217.7ZM19.8 225.8L285.3 176.1L286.7 184.3L21.3 234.0ZM22.8 242.0L288.2 192.3L289.7 200.5L24.3 250.2ZM25.7 258.3L291.2 208.6L292.6 216.8L27.2 266.4ZM28.7 274.5L294.1 224.8L295.6 233.0L30.2 282.7ZM31.7 290.7L297.1 241.1L298.6 249.2L33.1 298.9ZM34.6 307.0L300.0 257.3L301.5 265.5L36.1 315.1ZM37.6 323.2L303.0 273.5L304.5 281.7L39.0 331.4ZM40.5 339.4L305.9 289.8L307.4 297.9L42.0 347.6ZM43.5 355.7L308.9 306.0L310.4 314.2L45.0 363.8Z"
+        },
+        {
+          "type": "shape",
+          "color": "#341673",
+          "path": "M-10.2 60.5L93.0 41.2L124.5 214.3L21.3 233.7ZM126.4 34.9L156.9 29.2L188.4 202.4L157.9 208.1Z"
+        },
+        {
+          "type": "shape",
+          "color": "#482595",
+          "path": "M-3.8 95.9L99.4 76.6L100.9 84.8L-2.3 104.1ZM-0.8 112.1L102.4 92.8L103.9 101.0L0.7 120.3ZM2.1 128.4L105.3 109.1L106.8 117.2L3.6 136.5ZM5.1 144.6L108.3 125.3L109.8 133.5L6.6 152.8ZM8.0 160.8L111.2 141.5L112.7 149.7L9.5 169.0ZM11.0 177.1L114.2 157.8L115.7 165.9L12.5 185.3ZM13.9 193.3L117.1 174.0L118.6 182.2L15.4 201.5ZM16.9 209.6L120.1 190.2L121.6 198.4L18.4 217.7ZM19.8 225.8L123.1 206.5L124.5 214.3L21.3 233.7ZM132.9 70.3L163.3 64.6L164.8 72.8L134.3 78.5ZM135.8 86.6L166.3 80.9L167.8 89.0L137.3 94.7ZM138.8 102.8L169.2 97.1L170.7 105.3L140.2 111.0ZM141.7 119.0L172.2 113.3L173.7 121.5L143.2 127.2ZM144.7 135.3L175.1 129.6L176.6 137.7L146.2 143.4ZM147.6 151.5L178.1 145.8L179.6 154.0L149.1 159.7ZM150.6 167.7L181.0 162.0L182.5 170.2L152.1 175.9ZM153.5 184.0L184.0 178.3L185.5 186.4L155.0 192.1ZM156.5 200.2L187.0 194.5L188.4 202.4L157.9 208.1Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#e9ebf1",
+          "path": "M-3.8 95.9L261.6 46.2L263.1 54.4L-2.3 104.1ZM-0.8 112.1L264.6 62.5L266.1 70.6L0.7 120.3ZM2.1 128.4L267.5 78.7L269.0 86.9L3.6 136.5ZM5.1 144.6L270.5 94.9L272.0 103.1L6.6 152.8ZM8.0 160.8L273.4 111.2L274.9 119.3L9.5 169.0ZM11.0 177.1L276.4 127.4L277.9 135.6L12.5 185.3ZM13.9 193.3L279.3 143.6L280.8 151.8L15.4 201.5ZM16.9 209.6L282.3 159.9L283.8 168.0L18.4 217.7ZM19.8 225.8L285.3 176.1L286.7 184.3L21.3 234.0ZM22.8 242.0L288.2 192.3L289.7 200.5L24.3 250.2ZM25.7 258.3L291.2 208.6L292.6 216.8L27.2 266.4ZM28.7 274.5L294.1 224.8L295.6 233.0L30.2 282.7ZM31.7 290.7L297.1 241.1L298.6 249.2L33.1 298.9ZM34.6 307.0L300.0 257.3L301.5 265.5L36.1 315.1ZM37.6 323.2L303.0 273.5L304.5 281.7L39.0 331.4ZM40.5 339.4L305.9 289.8L307.4 297.9L42.0 347.6ZM43.5 355.7L308.9 306.0L310.4 314.2L45.0 363.8Z"
+        },
+        {
+          "type": "shape",
+          "color": "#341673",
+          "path": "M-10.2 60.5L93.0 41.2L124.5 214.3L21.3 233.7ZM126.4 34.9L156.9 29.2L188.4 202.4L157.9 208.1Z"
+        },
+        {
+          "type": "shape",
+          "color": "#482595",
+          "path": "M-3.8 95.9L99.4 76.6L100.9 84.8L-2.3 104.1ZM-0.8 112.1L102.4 92.8L103.9 101.0L0.7 120.3ZM2.1 128.4L105.3 109.1L106.8 117.2L3.6 136.5ZM5.1 144.6L108.3 125.3L109.8 133.5L6.6 152.8ZM8.0 160.8L111.2 141.5L112.7 149.7L9.5 169.0ZM11.0 177.1L114.2 157.8L115.7 165.9L12.5 185.3ZM13.9 193.3L117.1 174.0L118.6 182.2L15.4 201.5ZM16.9 209.6L120.1 190.2L121.6 198.4L18.4 217.7ZM19.8 225.8L123.1 206.5L124.5 214.3L21.3 233.7ZM132.9 70.3L163.3 64.6L164.8 72.8L134.3 78.5ZM135.8 86.6L166.3 80.9L167.8 89.0L137.3 94.7ZM138.8 102.8L169.2 97.1L170.7 105.3L140.2 111.0ZM141.7 119.0L172.2 113.3L173.7 121.5L143.2 127.2ZM144.7 135.3L175.1 129.6L176.6 137.7L146.2 143.4ZM147.6 151.5L178.1 145.8L179.6 154.0L149.1 159.7ZM150.6 167.7L181.0 162.0L182.5 170.2L152.1 175.9ZM153.5 184.0L184.0 178.3L185.5 186.4L155.0 192.1ZM156.5 200.2L187.0 194.5L188.4 202.4L157.9 208.1Z"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#f6f7fa",
+    "stand": {
+      "color": "#f6f7fa"
+    },
+    "placket": "#341673",
+    "buttoned": true
+  },
+  "inside": "#2c125f",
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#482595",
+            "path": "M427.0 200H435.1V330H427.0ZM443.1 200H451.3V330H443.1ZM459.3 200H467.4V330H459.3ZM475.5 200H483.6V330H475.5ZM491.6 200H499.8V330H491.6ZM507.8 200H515.9V330H507.8ZM524.0 200H532.1V330H524.0ZM540.1 200H548.3V330H540.1ZM556.3 200H564.4V330H556.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f7fa",
+            "path": "M430 200L503 304L624 200Z"
+          },
+          {
+            "type": "line",
+            "color": "#cdd1dc",
+            "width": 1,
+            "path": "M503 268V304"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1989-label",
+            "x": 498,
+            "y": 173,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9ebf1",
+            "path": "M370 120.0H470V128.0H370ZM535 120.0H640V128.0H535ZM370 136.2H470V144.2H370ZM535 136.2H640V144.2H535ZM370 152.4H470V160.4H370ZM535 152.4H640V160.4H535ZM370 168.6H470V176.6H370ZM535 168.6H640V176.6H535ZM370 184.8H470V192.8H370ZM535 184.8H640V192.8H535ZM370 201.0H470V209.0H370ZM535 201.0H640V209.0H535ZM370 217.2H470V225.2H370ZM535 217.2H640V225.2H535ZM370 233.4H470V241.4H370ZM535 233.4H640V241.4H535Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#482595",
+            "path": "M437.8 100H445.5V260H437.8ZM453.1 100H460.8V260H453.1ZM468.5 100H476.2V260H468.5ZM483.8 100H491.5V260H483.8ZM499.1 100H506.9V260H499.1ZM514.5 100H522.2V260H514.5ZM529.8 100H537.5V260H529.8ZM545.2 100H552.9V260H545.2ZM560.5 100H568.2V260H560.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f7fa",
+            "path": "M430 130L502 246L575 130Z"
+          },
+          {
+            "type": "line",
+            "color": "#cdd1dc",
+            "width": 1,
+            "path": "M501 212V246"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#341673",
+            "width": 9,
+            "path": "M441 156L473 203"
+          },
+          {
+            "type": "line",
+            "color": "#f6f7fa",
+            "width": 7,
+            "path": "M476 207L489 226"
+          },
+          {
+            "type": "line",
+            "color": "#f6f7fa",
+            "width": 6,
+            "path": "M555 158L519 217"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1989-label",
+            "x": 497,
+            "y": 129,
+            "width": 33
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9ebf1",
+            "path": "M370 66.0H470V73.6H370ZM535 66.0H640V73.6H535ZM370 81.4H470V89.0H370ZM535 81.4H640V89.0H535ZM370 96.8H470V104.4H370ZM535 96.8H640V104.4H535ZM370 112.2H470V119.8H370ZM535 112.2H640V119.8H535ZM370 127.6H470V135.2H370ZM535 127.6H640V135.2H535ZM370 143.0H470V150.6H370ZM535 143.0H640V150.6H535ZM370 158.4H470V166.0H370ZM535 158.4H640V166.0H535ZM370 173.8H470V181.4H370ZM535 173.8H640V181.4H535Z"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "crests/rsc-anderlecht-1989",
+      "x": 378,
+      "y": 242,
+      "width": 75
+    },
+    {
+      "piece": "makers/adidas-trefoil-word",
+      "x": 601,
+      "y": 241,
+      "width": 54,
+      "color": "#f6f7fa"
+    },
+    {
+      "piece": "sponsors/generale-de-banque-1989",
+      "x": 490,
+      "y": 414,
+      "width": 195,
+      "color": "#f6f7fa",
+      "height": 201.2
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/a/anderlecht/old-anderlecht-football-shirt-s5177.html",
+    "https://www.oldfootballshirts.com/en/teams/a/anderlecht/old-anderlecht-football-shirt-s43094.html",
+    "https://en.wikipedia.org/wiki/File:Logo_Anderlecht_1979%E2%80%931989.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "Written from nine photos of the short-sleeved shirt and one of the long-sleeved shirt. The page dates it 1989 to 1992.",
+    "Laid flat, the front shows two of the three shoulder stripes and the back shows the third. All three are drawn in front, as in the other shirts of the catalogue.",
+    "The purple goes from blue to almost black in the photos. The colour drawn is between them.",
+    "The sleeve of the template is shorter than the real one, so its blocks are narrower in the same proportion.",
+    "On one of the photos (6) the crest and the trefoil are swapped. The other photos have the crest at the left, and so does the drawing.",
+    "The G is 1.04 times as high as it is wide: the middle value of six photos, each corrected with the ring of its crest, which is round. Its height is set in the spec because the template stretches it."
+  ]
+}

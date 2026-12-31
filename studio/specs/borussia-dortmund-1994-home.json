@@ -1,0 +1,480 @@
+{
+  "id": "borussia-dortmund-1994-home",
+  "team": "Borussia Dortmund",
+  "season": "1994-95",
+  "kind": "home",
+  "status": "approved",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#d0ec2a"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1994-dortmund-stars-photo",
+          "color": "#f3f98f",
+          "opacity": 0.5
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1994-dortmund-yoke"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1994-dortmund-stars-photo",
+          "color": "#a9a8b8",
+          "opacity": 0.07
+        },
+        {
+          "type": "shape",
+          "color": "#d0ec2a",
+          "path": "M150 340H213L234 352V440H150Z"
+        },
+        {
+          "type": "shape",
+          "color": "#d0ec2a",
+          "path": "M825 340H762L741 352V440H825Z"
+        },
+        {
+          "type": "pattern",
+          "piece": "makers/nike-1994-dortmund-hem-label-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1994-dortmund-stars",
+          "color": "#f3f98f",
+          "opacity": 0.5
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1994-dortmund-yoke"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1994-dortmund-stars",
+          "color": "#a9a8b8",
+          "opacity": 0.07
+        },
+        {
+          "type": "shape",
+          "color": "#d0ec2a",
+          "path": "M150 340H213L234 352V440H150Z"
+        },
+        {
+          "type": "shape",
+          "color": "#d0ec2a",
+          "path": "M825 340H762L741 352V440H825Z"
+        },
+        {
+          "type": "pattern",
+          "piece": "makers/nike-1994-dortmund-hem-label"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#d0ec2a"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1994-dortmund-yoke-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1994-dortmund-yoke-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-1994-dortmund-stars",
+      "color": "#a9a8b8",
+      "opacity": 0.07
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#19181b",
+      "at": [11],
+      "width": 26
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d9dce3",
+      "at": [3, 22],
+      "width": 3.6
+    }
+  ],
+  "collar": {
+    "color": "#19181b",
+    "stand": {
+      "color": "#19181b"
+    }
+  },
+  "inside": "#dbe88f",
+  "pieces": [
+    {
+      "piece": "crests/borussia-dortmund-1994",
+      "x": 602,
+      "y": 266,
+      "width": 62
+    },
+    {
+      "piece": "sponsors/die-continentale-1994",
+      "x": 490,
+      "y": 357,
+      "width": 353,
+      "color": "#19181b"
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d0ec2a",
+            "path": "M435.1 186.6L441.7 202.2L451.3 235.9L500.0 260.7L500.0 280.1L452.9 264.2L412.1 211.8L396.2 194.3L408.6 191.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d0ec2a",
+            "path": "M564.9 186.6L558.3 202.2L548.7 235.9L500.0 260.7L500.0 280.1L547.1 264.2L587.9 211.8L603.8 194.3L591.4 191.1Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19181b",
+            "path": "M388.7 98.1L407.0 141.0L427.9 178.4L438.1 202.2L448.5 235.3L500.0 260.7L475.4 246.4L467.9 208.6L457.4 184.7L444.1 156.1L429.5 124.3L418.6 100.5L415.0 78.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19181b",
+            "path": "M611.3 98.1L593.0 141.0L572.1 178.4L561.9 202.2L551.5 235.3L500.0 260.7L524.6 246.4L532.1 208.6L542.6 184.7L555.9 156.1L570.5 124.3L581.4 100.5L585.0 78.2Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dbe88f",
+            "path": "M425.9 116.4L429.5 124.3L444.1 156.1L457.4 184.7L542.6 184.7L555.9 156.1L570.5 124.3L574.1 116.4Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "pieces": [
+          {
+            "piece": "patterns/nike-1994-dortmund-neck-photo",
+            "x": 500.0,
+            "y": 188.463,
+            "width": 153.809,
+            "height": 148.926
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#211f2e",
+            "path": "M457.1 183.9L467.9 208.6L475.4 246.4L500.0 260.4L524.6 246.4L532.1 208.6L542.9 183.9Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "pieces": [
+          {
+            "piece": "makers/nike-1994-dortmund-label",
+            "x": 505.0,
+            "y": 137.0,
+            "width": 78
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d9dce3",
+            "width": 4.6,
+            "path": "M458.0 185.5L480.1 183.5L519.9 183.5L542.0 185.5"
+          },
+          {
+            "type": "line",
+            "color": "#d9dce3",
+            "width": 4,
+            "path": "M467.1 207.3L484.1 205.1L515.9 205.1L532.9 207.3"
+          },
+          {
+            "type": "shape",
+            "color": "#d9dce3",
+            "path": "M476.5 188.5L478.3 193.5L483.6 193.6L479.4 196.8L480.9 201.9L476.5 198.8L472.2 201.9L473.7 196.8L469.5 193.6L474.8 193.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9dce3",
+            "path": "M500.0 187.7L501.7 192.7L507.0 192.8L502.8 196.0L504.3 201.1L500.0 198.0L495.7 201.1L497.2 196.0L493.0 192.8L498.3 192.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9dce3",
+            "path": "M523.5 188.5L525.2 193.5L530.5 193.6L526.3 196.8L527.8 201.9L523.5 198.8L519.1 201.9L520.6 196.8L516.4 193.6L521.7 193.5Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/nike-word",
+            "x": 499.1,
+            "y": 227.7,
+            "width": 38,
+            "color": "#d9dce3"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d9dce3",
+            "width": 5.2,
+            "path": "M415.0 78.2L418.6 100.5L429.5 124.3L444.1 156.1L457.4 184.7L467.9 208.6L475.4 246.4"
+          },
+          {
+            "type": "line",
+            "color": "#d9dce3",
+            "width": 5.2,
+            "path": "M585.0 78.2L581.4 100.5L570.5 124.3L555.9 156.1L542.6 184.7L532.1 208.6L524.6 246.4"
+          },
+          {
+            "type": "line",
+            "color": "#d9dce3",
+            "width": 5.2,
+            "path": "M391.6 92.5L392.9 98.1L410.9 141.0L431.5 178.4L441.7 202.2L451.3 235.9L451.8 237.2"
+          },
+          {
+            "type": "line",
+            "color": "#d9dce3",
+            "width": 5.2,
+            "path": "M608.4 92.5L607.1 98.1L589.1 141.0L568.5 178.4L558.3 202.2L548.7 235.9L548.2 237.2"
+          },
+          {
+            "type": "line",
+            "color": "#d9dce3",
+            "width": 5.2,
+            "path": "M418.0 81.2L424.0 82.7L430.0 84.0L436.0 85.1L442.0 86.2L448.0 87.2L454.0 88.0L460.0 88.7L466.0 89.3L472.0 89.8L478.0 90.3L484.0 90.6L490.0 91.0L496.0 91.0L502.0 91.0L508.0 90.8L514.0 90.5L520.0 90.1L526.0 89.7L532.0 89.0L538.0 88.2L544.0 87.2L550.0 86.2L556.0 84.9L562.0 83.6L568.0 82.0L574.0 80.5L580.0 79.2"
+          },
+          {
+            "type": "line",
+            "color": "#8fa61c",
+            "width": 1,
+            "path": "M448.2 235.6L500.0 261.2L551.8 235.6"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d0ec2a",
+            "path": "M434.1 189.6L440.7 204.9L450.3 238.0L499.0 262.3L499.0 281.3L451.9 265.7L411.1 214.3L395.2 197.1L407.6 194.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d0ec2a",
+            "path": "M563.9 189.6L557.3 204.9L547.7 238.0L499.0 262.3L499.0 281.3L546.1 265.7L586.9 214.3L602.8 197.1L590.4 194.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19181b",
+            "path": "M387.7 102.7L406.0 144.8L426.9 181.5L437.1 204.9L447.5 237.3L499.0 262.3L474.4 248.3L466.9 211.1L456.4 187.7L443.1 159.7L428.5 128.5L417.6 105.1L414.0 83.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19181b",
+            "path": "M610.3 102.7L592.0 144.8L571.1 181.5L560.9 204.9L550.5 237.3L499.0 262.3L523.6 248.3L531.1 211.1L541.6 187.7L554.9 159.7L569.5 128.5L580.4 105.1L584.0 83.2Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dbe88f",
+            "path": "M423.5 117.5L428.5 128.5L443.1 159.7L456.4 187.7L541.6 187.7L554.9 159.7L569.5 128.5L574.5 117.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "patterns/nike-1994-dortmund-neck-3d",
+            "x": 499.0,
+            "y": 189.5,
+            "width": 156.0,
+            "height": 149.0
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#211f2e",
+            "path": "M456.1 187.0L466.9 211.1L474.4 248.3L499.0 262.0L523.6 248.3L531.1 211.1L541.9 187.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "pieces": [
+          {
+            "piece": "makers/nike-1994-dortmund-label",
+            "x": 504.0,
+            "y": 140.9,
+            "width": 78
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d9dce3",
+            "width": 4.6,
+            "path": "M457.0 188.5L479.1 186.5L518.9 186.5L541.0 188.5"
+          },
+          {
+            "type": "line",
+            "color": "#d9dce3",
+            "width": 4,
+            "path": "M466.1 209.9L483.1 207.7L514.9 207.7L531.9 209.9"
+          },
+          {
+            "type": "shape",
+            "color": "#d9dce3",
+            "path": "M475.5 191.3L477.3 196.3L482.6 196.4L478.4 199.6L479.9 204.6L475.5 201.6L471.2 204.6L472.7 199.6L468.5 196.4L473.8 196.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9dce3",
+            "path": "M499.0 190.5L500.7 195.5L506.0 195.6L501.8 198.8L503.3 203.9L499.0 200.8L494.7 203.9L496.2 198.8L492.0 195.6L497.3 195.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9dce3",
+            "path": "M522.5 191.3L524.2 196.3L529.5 196.4L525.3 199.6L526.8 204.6L522.5 201.6L518.1 204.6L519.6 199.6L515.4 196.4L520.7 196.3Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/nike-word",
+            "x": 498.1,
+            "y": 229.9,
+            "width": 38,
+            "color": "#d9dce3"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d9dce3",
+            "width": 5.2,
+            "path": "M414.0 83.2L417.6 105.1L428.5 128.5L443.1 159.7L456.4 187.7L466.9 211.1L474.4 248.3"
+          },
+          {
+            "type": "line",
+            "color": "#d9dce3",
+            "width": 5.2,
+            "path": "M584.0 83.2L580.4 105.1L569.5 128.5L554.9 159.7L541.6 187.7L531.1 211.1L523.6 248.3"
+          },
+          {
+            "type": "line",
+            "color": "#d9dce3",
+            "width": 5.2,
+            "path": "M383.9 83.2L391.9 102.7L409.9 144.8L430.5 181.5L440.7 204.9L450.3 238.0L450.8 239.2"
+          },
+          {
+            "type": "line",
+            "color": "#d9dce3",
+            "width": 5.2,
+            "path": "M614.0 83.2L606.1 102.7L588.1 144.8L567.5 181.5L557.3 204.9L547.7 238.0L547.2 239.2"
+          },
+          {
+            "type": "line",
+            "color": "#d9dce3",
+            "width": 5.2,
+            "path": "M417.0 85.6L423.0 86.7L429.0 88.0L435.0 89.6L441.0 90.9L447.0 92.3L453.0 93.4L459.0 94.0L465.0 94.7L471.0 95.2L477.0 95.6L483.0 95.6L489.0 95.8L495.0 96.0L501.0 96.3L507.0 96.3L513.0 96.0L519.0 95.8L525.0 95.4L531.0 94.9L537.0 94.3L543.0 93.6L549.0 92.7L555.0 91.6L561.0 90.0L567.0 88.5L573.0 86.9L579.0 85.6"
+          },
+          {
+            "type": "line",
+            "color": "#8fa61c",
+            "width": 1,
+            "path": "M447.2 237.7L499.0 262.8L550.8 237.7"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/b/borussia-dortmund/old-borussia-dortmund-football-shirt-s5145.html",
+    "https://commons.wikimedia.org/wiki/File:Borussia_Dortmund_logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of oldfootballshirts.com. The main one is of 1994-95, laid flat, with short sleeves; several of the others have long ones.",
+    "The black bolts of the shoulders and sleeves are drawn one by one over the left sleeve of the main photo, and mirrored: on the right one the photo differs by some millimetres.",
+    "The template of the photo is longer than the shirt, so there is more cloth under the sponsor than in the photo.",
+    "In the 3D picture a faint V of the template's own collar still shows inside the neck: the template has it in its light.",
+    "The badges that some players' shirts have on the sleeves are left out. The small label of the size, inside the neck, has lines instead of its words: no photo lets them be read."
+  ]
+}

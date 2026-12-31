@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g6-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "51dcf954647005c3",
+    "photo": "a8d7fd3f2e238869",
+    "shirt": "SSC Napoli 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second7-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "51dcf954647005c3",
+    "photo": "a8d7fd3f2e238869",
+    "shirt": "SSC Napoli 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

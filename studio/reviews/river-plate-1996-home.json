@@ -1,0 +1,96 @@
+[
+  {
+    "reviewer": "g34-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7b4804751a2b1bf1",
+    "photo": "df66fce2e3db0458",
+    "shirt": "River Plate 1996-97 home",
+    "found": [
+      "Sash (photo and 3d): real sash has straight edges from the lower left side to the right shoulder (main, .2, .6, .7); generated sash is curved, steep in the lower part (about 1.3-1.4 rise per run) and clearly flatter near the right shoulder (about 0.9).",
+      "Collar placket (photo): real V placket has no button; the photo picture shows a round white button at the bottom of the V (the 3d has none)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix114-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b4a7d56ffc48b8e3",
+    "photo": "df66fce2e3db0458",
+    "shirt": "River Plate 1996-97 home",
+    "found": [
+      "Small tag at the lower right side seam: the real shirt has a little white woven tag sticking out with the round CARP emblem and a red sash. The generated one is a garbled mark of black arcs and a red triangle printed on the body edge, not readable as the tag (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second115-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b4a7d56ffc48b8e3",
+    "photo": "df66fce2e3db0458",
+    "shirt": "River Plate 1996-97 home",
+    "found": [
+      "Tag at the side seam, viewer's right near the hem (photo and 3d): the real one is a small white rectangular tag with the round CARP monogram and a red lower corner. The generated mark has no white tag behind it, only a broken black arc with three short strokes beside a red triangle, which reads like a signal icon. Draw the white rectangle and the monogram.",
+      "Repeated print, circle of each grey shield (photo and 3d): the real circle holds the interlaced CARP monogram, a large C wrapping the letters ARP (close-up photo of the collar). The generated circle reads plain 'ARP' in separate upright letters, with the C missing. Draw the monogram with its C, in the upright and the upside-down copies."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first117-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2307266d2e5cd68d",
+    "photo": "df66fce2e3db0458",
+    "shirt": "River Plate 1996-97 home",
+    "found": [
+      "Print on the cloth, shield motif: on the real shirt the shield is drawn with a strong dark double outline, about as dark as the ribbon and the three stripes (main photo, photos 4 and 7), with a pale monogram inside a dark ring; on ours the outline is a very thin light dotted line that nearly disappears, and the inner CARP letters are the darkest part (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second118-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2307266d2e5cd68d",
+    "photo": "df66fce2e3db0458",
+    "shirt": "River Plate 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first127-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "59263cccf77cab52",
+    "photo": "df66fce2e3db0458",
+    "shirt": "River Plate 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second130-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "59263cccf77cab52",
+    "photo": "df66fce2e3db0458",
+    "shirt": "River Plate 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "g13-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "99b785d8ee0389f0",
+    "photo": "59d594bd32ebdd49",
+    "shirt": "Sevilla 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second53-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "99b785d8ee0389f0",
+    "photo": "59d594bd32ebdd49",
+    "shirt": "Sevilla 1992-93 home",
+    "found": [
+      "Neckline (photo and 3d): a red curved line runs across the front neckline under the collar, from one collar leaf to the other, joining the placket stripe. On the real shirt (.jpg, .7) the neckline there is white with no red trim; only the placket has the red edge. Remove the curve."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix63-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "124f4b458e954831",
+    "photo": "59d594bd32ebdd49",
+    "shirt": "Sevilla 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second67-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "124f4b458e954831",
+    "photo": "59d594bd32ebdd49",
+    "shirt": "Sevilla 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

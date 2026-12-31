@@ -3,12 +3,25 @@
   "team": "Beşiktaş J.K.",
   "season": "2002-03",
   "kind": "home",
-  "status": "draft",
+  "status": "approved",
   "cut": "v",
   "body": [
     {
       "type": "fill",
-      "color": "#fbfbfb"
+      "color": "#f0efeb"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 302,
+        "width": 375
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#fdfdfd"
+        }
+      ]
     },
     {
       "type": "bars",
@@ -23,7 +36,7 @@
   "sleeves": [
     {
       "type": "fill",
-      "color": "#fbfbfb"
+      "color": "#fdfdfd"
     },
     {
       "type": "cuff-lines",
@@ -33,7 +46,7 @@
     }
   ],
   "collar": {
-    "color": "#fbfbfb"
+    "color": "#f0efeb"
   },
   "inside": "#fbfbfb",
   "pieces": [
@@ -71,8 +84,8 @@
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
     "In the photo the ovals of Aria go over the fold of the sleeves, which hides half of each: the letters behind are the rest of the word.",
-    "The side panels are matte in the shirt and the middle is shiny: the pictures have one finish for all of it.",
-    "The label inside the neck is drawn without its size and small print."
+    "The middle and the sleeves are of plain glossy satin and the side panels are matte: the panels are drawn a little darker. In the photo the shine only follows the creases, with no pattern of its own, and the light of the templates is that of matte cloth, so it is not drawn.",
+    "The small print at the bottom of the label inside the neck cannot be read in the photo, so it is drawn as strokes."
   ],
   "sleevePieces": [
     {
@@ -97,45 +110,45 @@
         "layers": [
           {
             "type": "shape",
+            "color": "#33363a",
+            "path": "M474.00 140.00L524.00 140.00L524.00 170.00L474.00 170.00Z"
+          },
+          {
+            "type": "shape",
             "color": "#dfe0e0",
-            "path": "M476 141L522 141L522 169.52L476 169.52Z"
+            "path": "M475.06 141.06L508.12 141.06L508.12 163.53L475.06 163.53Z"
+          },
+          {
+            "type": "shape",
+            "color": "#dfe0e0",
+            "path": "M475.06 164.82L522.59 164.82L522.59 168.82L475.06 168.82Z"
+          },
+          {
+            "type": "shape",
+            "color": "#dfe0e0",
+            "path": "M513.41 154.47L513.41 148.82L514.82 148.82L516.47 151.41L518.12 148.82L519.53 148.82L519.53 154.47L518.24 154.47L518.24 151.18L516.47 153.65L514.71 151.18L514.71 154.47Z"
           },
           {
             "type": "line",
             "color": "#33363a",
-            "width": 1,
-            "path": "M476.5 141.5L521.5 141.5L521.5 169.02L476.5 169.02Z"
-          },
-          {
-            "type": "shape",
-            "color": "#33363a",
-            "path": "M507.28 141L522 141L522 163.82L507.28 163.82Z"
-          },
-          {
-            "type": "shape",
-            "color": "#33363a",
-            "path": "M476 163.82L522 163.82L522 169.52L476 169.52Z"
-          },
-          {
-            "type": "line",
-            "color": "#dfe0e0",
-            "width": 0.8,
-            "path": "M485.2 166.67L519.24 166.67"
+            "width": 1.53,
+            "path": "M476.94 166.82L485.18 166.82M486.59 166.82L501.41 166.82M502.82 166.82L511.29 166.82M512.71 166.82L521.18 166.82"
           }
         ],
         "pieces": [
           {
-            "piece": "makers/puma-cat",
-            "x": 496.2,
-            "y": 147.6,
-            "width": 11.5,
+            "piece": "makers/puma",
+            "x": 488.12,
+            "y": 157.06,
+            "width": 24.71,
+            "height": 7.76,
             "color": "#33363a"
           },
           {
-            "piece": "makers/puma",
-            "x": 491.2,
-            "y": 158.1,
-            "width": 23.0,
+            "piece": "makers/puma-cat",
+            "x": 498.24,
+            "y": 152.35,
+            "width": 17.65,
             "color": "#33363a"
           }
         ]
@@ -147,45 +160,45 @@
         "layers": [
           {
             "type": "shape",
+            "color": "#33363a",
+            "path": "M478.00 122.00L522.00 122.00L522.00 148.40L478.00 148.40Z"
+          },
+          {
+            "type": "shape",
             "color": "#dfe0e0",
-            "path": "M480 124L520 124L520 148.8L480 148.8Z"
+            "path": "M478.93 122.93L508.02 122.93L508.02 142.71L478.93 142.71Z"
+          },
+          {
+            "type": "shape",
+            "color": "#dfe0e0",
+            "path": "M478.93 143.84L520.76 143.84L520.76 147.36L478.93 147.36Z"
+          },
+          {
+            "type": "shape",
+            "color": "#dfe0e0",
+            "path": "M512.68 134.73L512.68 129.76L513.92 129.76L515.37 132.04L516.82 129.76L518.07 129.76L518.07 134.73L516.93 134.73L516.93 131.84L515.37 134.01L513.82 131.84L513.82 134.73Z"
           },
           {
             "type": "line",
             "color": "#33363a",
-            "width": 1,
-            "path": "M480.5 124.5L519.5 124.5L519.5 148.3L480.5 148.3Z"
-          },
-          {
-            "type": "shape",
-            "color": "#33363a",
-            "path": "M507.2 124L520 124L520 143.84L507.2 143.84Z"
-          },
-          {
-            "type": "shape",
-            "color": "#33363a",
-            "path": "M480 143.84L520 143.84L520 148.8L480 148.8Z"
-          },
-          {
-            "type": "line",
-            "color": "#dfe0e0",
-            "width": 0.8,
-            "path": "M488 146.32L517.6 146.32"
+            "width": 1.35,
+            "path": "M480.59 145.60L487.84 145.60M489.08 145.60L502.12 145.60M503.36 145.60L510.82 145.60M512.06 145.60L519.52 145.60"
           }
         ],
         "pieces": [
           {
-            "piece": "makers/puma-cat",
-            "x": 497.6,
-            "y": 129.7,
-            "width": 10.0,
+            "piece": "makers/puma",
+            "x": 490.42,
+            "y": 137.01,
+            "width": 21.74,
+            "height": 6.83,
             "color": "#33363a"
           },
           {
-            "piece": "makers/puma",
-            "x": 493.2,
-            "y": 138.9,
-            "width": 20.0,
+            "piece": "makers/puma-cat",
+            "x": 499.33,
+            "y": 132.87,
+            "width": 15.53,
             "color": "#33363a"
           }
         ]

@@ -1,0 +1,609 @@
+{
+  "id": "juventus-fc-1997-home",
+  "team": "Juventus FC",
+  "season": "1997-98",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7f6f3"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#161618",
+          "path": "M311 810V165Q290 230 245 272Q222 288 180 280L30 252V810Z"
+        },
+        {
+          "type": "shape",
+          "color": "#161618",
+          "path": "M210.0 80.0C218.9 103.4 225.5 124.6 224.3 160.7C221.9 173.2 211.0 168.5 198.2 180.1C175.2 191.6 159.1 193.9 132.1 206.8L88.6 218.6L69.0 225.5L23.9 105.3L37.6 25.6Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f7f6f3",
+          "path": "M154.5 84.9C169.7 106.7 169.8 137.3 152.9 148.4C133.7 158.5 107.1 144.1 94.1 138.4C85.8 138.0 81.7 153.3 65.5 154.9L44.1 162.8L2.9 71.8L72.3 -20.7Z"
+        },
+        {
+          "type": "line",
+          "color": "#161618",
+          "width": 2.6,
+          "path": "M402 60Q340 105 311 168"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#161618",
+          "path": "M311 810V165Q290 230 245 272Q222 288 180 280L30 252V810Z"
+        },
+        {
+          "type": "shape",
+          "color": "#161618",
+          "path": "M210.0 80.0C218.9 103.4 225.5 124.6 224.3 160.7C221.9 173.2 211.0 168.5 198.2 180.1C175.2 191.6 159.1 193.9 132.1 206.8L88.6 218.6L69.0 225.5L23.9 105.3L37.6 25.6Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f7f6f3",
+          "path": "M154.5 84.9C169.7 106.7 169.8 137.3 152.9 148.4C133.7 158.5 107.1 144.1 94.1 138.4C85.8 138.0 81.7 153.3 65.5 154.9L44.1 162.8L2.9 71.8L72.3 -20.7Z"
+        },
+        {
+          "type": "line",
+          "color": "#161618",
+          "width": 2.6,
+          "path": "M402 60Q340 105 311 168"
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kappa-1997-mesh",
+      "opacity": 0.8
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#161618",
+      "bars": [
+        [382.5, 71],
+        [526.5, 71]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#f7f6f3",
+      "path": "M370 274H610V396H370Z"
+    },
+    {
+      "type": "line",
+      "color": "#a9a9ac",
+      "width": 0.8,
+      "path": "M200 722H790"
+    },
+    {
+      "type": "shape",
+      "color": "#c5c9d2",
+      "path": "M311 732H664V800H311Z"
+    },
+    {
+      "type": "shape",
+      "color": "#5d6470",
+      "path": "M382.5 732H453.5V800H382.5ZM526.5 732H597.5V800H526.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#111114",
+      "path": "M200 752H790V800H200Z"
+    },
+    {
+      "type": "line",
+      "color": "#77777c",
+      "width": 1.6,
+      "path": "M200 732.500H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7f6f3"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#161618",
+          "path": "M311 810V165Q290 230 245 272Q222 288 180 280L30 252V810Z"
+        },
+        {
+          "type": "shape",
+          "color": "#161618",
+          "path": "M210.0 80.0C218.9 103.4 225.5 124.6 224.3 160.7C221.9 173.2 211.0 168.5 198.2 180.1C175.2 191.6 159.1 193.9 132.1 206.8L88.6 218.6L69.0 225.5L23.9 105.3L37.6 25.6Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f7f6f3",
+          "path": "M154.5 84.9C169.7 106.7 169.8 137.3 152.9 148.4C133.7 158.5 107.1 144.1 94.1 138.4C85.8 138.0 81.7 153.3 65.5 154.9L44.1 162.8L2.9 71.8L72.3 -20.7Z"
+        },
+        {
+          "type": "line",
+          "color": "#161618",
+          "width": 2.6,
+          "path": "M402 60Q340 105 311 168"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#161618",
+          "path": "M311 810V165Q290 230 245 272Q222 288 180 280L30 252V810Z"
+        },
+        {
+          "type": "shape",
+          "color": "#161618",
+          "path": "M210.0 80.0C218.9 103.4 225.5 124.6 224.3 160.7C221.9 173.2 211.0 168.5 198.2 180.1C175.2 191.6 159.1 193.9 132.1 206.8L88.6 218.6L69.0 225.5L23.9 105.3L37.6 25.6Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f7f6f3",
+          "path": "M154.5 84.9C169.7 106.7 169.8 137.3 152.9 148.4C133.7 158.5 107.1 144.1 94.1 138.4C85.8 138.0 81.7 153.3 65.5 154.9L44.1 162.8L2.9 71.8L72.3 -20.7Z"
+        },
+        {
+          "type": "line",
+          "color": "#161618",
+          "width": 2.6,
+          "path": "M402 60Q340 105 311 168"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#161618",
+      "at": [9],
+      "width": 30
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#3a3a40",
+      "at": [24],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#161618",
+    "stand": {
+      "color": "#161618"
+    },
+    "placket": "#f7f6f3"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f0ee",
+            "path": "M380 60H640V450H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#161618",
+            "path": "M420 196H582V400H420Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#161618",
+            "path": "M380 60H640V450H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1995-gara-label",
+            "x": 499,
+            "y": 180.5,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a1a1e",
+            "path": "M420 135H582V159.500Q540 163.500 500 163.500Q460 163.500 420 158Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 447,
+            "y": 153,
+            "width": 21,
+            "rotate": 5,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 482,
+            "y": 157,
+            "width": 21,
+            "rotate": 2,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 519,
+            "y": 157,
+            "width": 21,
+            "rotate": -2,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 555,
+            "y": 153,
+            "width": 21,
+            "rotate": -5,
+            "color": "#e6e5e3"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M360 180L452 190L490 300H360Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M640 178L560 190L530 300H640Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#161618",
+            "path": "M491 222H519V303H491Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M420 176H437C475.4 204.0 499 222 499 244L502 300Q502 303 505 303V313H460V222L420 222Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M590 176H573C534.6 204.0 511 222 511 244L508 300Q508 303 505 303V313H532V240L566 222H590Z"
+          },
+          {
+            "type": "line",
+            "color": "#d3d2d0",
+            "width": 0.8,
+            "path": "M437 176C475.4 204.0 499 222 499 244L502 300Q502 303 505 303"
+          },
+          {
+            "type": "line",
+            "color": "#d3d2d0",
+            "width": 0.8,
+            "path": "M573 176C534.6 204.0 511 222 511 244L508 300Q508 303 505 303"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f0ee",
+            "path": "M380 60H640V450H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#161618",
+            "path": "M420 150H582V400H420Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#161618",
+            "path": "M380 60H640V450H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1995-gara-label",
+            "x": 498,
+            "y": 136,
+            "width": 43
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a1a1e",
+            "path": "M415 85H575V113Q540 119.500 499 119.500Q460 119.500 415 112Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 455,
+            "y": 109,
+            "width": 21,
+            "rotate": 6,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 485,
+            "y": 113,
+            "width": 21,
+            "rotate": 2,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 515,
+            "y": 113,
+            "width": 21,
+            "rotate": -2,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 544,
+            "y": 109,
+            "width": 21,
+            "rotate": -6,
+            "color": "#e6e5e3"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M350 128L447 139L492 215L470 240H350Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M650 128L547 139L518 215L530 240H650Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#161618",
+            "path": "M487.5 165H514.5V237H487.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M420 139H438C473.6 160.5 495.5 172 495.5 194L498.3 234.3Q498.3 237 501 237V250H469V180L450 156H420Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M590 139H564C528.4 160.5 506.5 172 506.5 194L503.7 234.3Q503.7 237 501 237V250H537.5V180L548 156H590Z"
+          },
+          {
+            "type": "line",
+            "color": "#d3d2d0",
+            "width": 0.8,
+            "path": "M438 139C473.6 160.5 495.5 172 495.5 194L498.3 234.3Q498.3 237 501 237"
+          },
+          {
+            "type": "line",
+            "color": "#d3d2d0",
+            "width": 0.8,
+            "path": "M564 139C528.4 160.5 506.5 172 506.5 194L503.7 234.3Q503.7 237 501 237"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#f7f6f3",
+  "pieces": [
+    {
+      "piece": "makers/kappa-omini-1997",
+      "x": 419,
+      "y": 232,
+      "width": 64,
+      "color": "#f6f5f3",
+      "outline": {
+        "color": "#0d0d0f",
+        "width": 1.2
+      }
+    },
+    {
+      "piece": "crests/scudetto-1997",
+      "x": 561,
+      "y": 230,
+      "width": 45
+    },
+    {
+      "piece": "sponsors/sony-1995",
+      "x": 490,
+      "y": 312,
+      "width": 273,
+      "color": "#1f2d6b"
+    },
+    {
+      "piece": "sponsors/minidisc-1997",
+      "x": 490,
+      "y": 371,
+      "width": 166,
+      "color": "#1f2d6b"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 228,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 270,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 312,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 354,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 396,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 438,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 480,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 522,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 564,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 606,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 648,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 690,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 732,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 774,
+      "y": 759,
+      "width": 22,
+      "color": "#e6e5e3"
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/juventus-1997-sleeve",
+      "x": 850,
+      "y": 122,
+      "width": 40,
+      "rotate": -77
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/j/juventus/old-juventus-football-shirt-s34224.html",
+    "https://www.oldfootballshirts.com/en/teams/j/juventus/old-juventus-football-shirt-s8964.html",
+    "https://commons.wikimedia.org/wiki/File:Sony_logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of two pages of oldfootballshirts.com. The second one (s8964) calls it an away shirt of 1995 to 1998, but it is this same shirt, and has the best photo of the crest on the sleeve (17).",
+    "The championship shield is on most of the shirts; those of photos 2, 6 and 8 do not have it.",
+    "The crest is on the left sleeve of the wearer. On the real shirt it is over the top of the sleeve and part of it is behind when the shirt lies flat; here all of it is seen.",
+    "The badge of the Lega Calcio on the other sleeve of some of the shirts is left out.",
+    "The real shirt has a longer back that ends in a black tape with the word Kappa. The template has front and back of the same length, so the end of the back is drawn on the last part of the front, straight and not curved."
+  ]
+}

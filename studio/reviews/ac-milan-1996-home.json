@@ -1,0 +1,54 @@
+[
+  {
+    "reviewer": "first153-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1d6e2c8cbf3f8a2c",
+    "photo": "1988bf16293428a5",
+    "shirt": "AC Milan 1996-97 home",
+    "found": [
+      "Neck tape (minor): the real one has a black tape with the Lotto mark and word repeated in red, inside the back of the neck just above the white label (clear in photo 11; hidden by the collar or hanger in the others). The generated pictures have no tape: the label sits straight under the collar on the pink lining (both photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second154-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "00ce047cd9ce4f7e",
+    "photo": "1988bf16293428a5",
+    "shirt": "AC Milan 1996-97 home",
+    "found": [
+      "Sleeve club crest (MILAN 1899): on the real shirt it is large, its height about a quarter of the width of the word OPEL (photos 3, 5, 11), and sits just above the cuff; in both pictures it is only about a sixth of the OPEL width and sits farther up the sleeve (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third155-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5e2f6810eab797d1",
+    "photo": "1988bf16293428a5",
+    "shirt": "AC Milan 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth156-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5e2f6810eab797d1",
+    "photo": "1988bf16293428a5",
+    "shirt": "AC Milan 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

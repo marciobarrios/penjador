@@ -1,0 +1,262 @@
+{
+  "id": "brazil-2002-home",
+  "team": "Brazil",
+  "season": "2002",
+  "kind": "home",
+  "status": "approved",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f9dc12"
+    },
+    {
+      "type": "shape",
+      "color": "#1d8c3f",
+      "path": "M352 26L212 62L30 96L-420 174L-420 206L30 128L212 94L250 84L370 32Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1d8c3f",
+      "path": "M 623 26 L 763 62 L 945 96 L 1395 174 L 1395 206 L 945 128 L 763 94 L 725 84 L 605 32 Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6db36",
+      "path": "M190 612C240 627 300 650 364 667L376 800L190 800Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6db36",
+      "path": "M 785 612 C 735 627 675 650 611 667 L 599 800 L 785 800 Z"
+    },
+    {
+      "type": "line",
+      "color": "#cfae08",
+      "width": 1,
+      "path": "M400 106C362 128 338 146 317 168L256 271C240 297 222 318 197 336"
+    },
+    {
+      "type": "line",
+      "color": "#cfae08",
+      "width": 1,
+      "path": "M 575 106 C 613 128 637 146 658 168 L 719 271 C 735 297 753 318 778 336"
+    },
+    {
+      "type": "line",
+      "color": "#cfae08",
+      "width": 1,
+      "path": "M325 302C330 350 338 420 347 496C351 545 355 590 363 657L376 800"
+    },
+    {
+      "type": "line",
+      "color": "#cfae08",
+      "width": 1,
+      "path": "M 650 302 C 645 350 637 420 628 496 C 624 545 620 590 612 657 L 599 800"
+    },
+    {
+      "type": "shape",
+      "color": "#1d8c3f",
+      "path": "M317 168L256 271C264 318 272 348 280 382C296 440 326 545 363 657C355 590 351 545 347 496C338 420 330 350 325 302Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1d8c3f",
+      "path": "M 658 168 L 719 271 C 711 318 703 348 695 382 C 679 440 649 545 612 657 C 620 590 624 545 628 496 C 637 420 645 350 650 302 Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1d8c3f",
+      "path": "M196 602C240 616 300 640 363 657L364 667C300 650 240 627 196 613Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1d8c3f",
+      "path": "M 779 602 C 735 616 675 640 612 657 L 611 667 C 675 650 735 627 779 613 Z"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1d8c3f",
+          "path": "M452 92L400 106L348 141L424 131L464 121Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1d8c3f",
+          "path": "M452 92L400 106L348 141L424 131L462 118Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1d8c3f",
+          "path": "M 523 92 L 575 106 L 627 141 L 551 131 L 511 121 Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1d8c3f",
+          "path": "M523 92L575 106L627 141L551 131L513 118Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#cfae08",
+          "bars": [[757, 1]]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#cfae08",
+          "bars": [[760, 1]]
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f9dc12"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfae08",
+      "at": [17],
+      "width": 1
+    },
+    {
+      "type": "shape",
+      "color": "#1d8c3f",
+      "path": "M352 26L212 62L30 96L-420 174L-420 206L30 128L212 94L250 84L370 32Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1d8c3f",
+      "path": "M 623 26 L 763 62 L 945 96 L 1395 174 L 1395 206 L 945 128 L 763 94 L 725 84 L 605 32 Z"
+    }
+  ],
+  "collar": {
+    "color": "#f7d810",
+    "stand": {
+      "color": "#f3d210",
+      "trims": [
+        {
+          "from": 0,
+          "to": 0.3,
+          "color": "#c9c8bd"
+        }
+      ]
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["stand", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/nike-2002-brazil-collar-photo",
+            "x": 499.756,
+            "y": 149.902,
+            "width": 279.785
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-print-1998",
+            "x": 500,
+            "y": 177,
+            "width": 40,
+            "color": "#3b3a22"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["stand", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/nike-2002-brazil-collar-3d",
+            "x": 500,
+            "y": 150,
+            "width": 280
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-print-1998",
+            "x": 500,
+            "y": 136,
+            "width": 32,
+            "color": "#3b3a22"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#ecd01a",
+  "pieces": [
+    {
+      "piece": "makers/nike",
+      "x": 388,
+      "y": 227,
+      "width": 60,
+      "color": "#1d8c3f"
+    },
+    {
+      "piece": "crests/brazil-2002",
+      "x": 600,
+      "y": 226,
+      "width": 60
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/b/brazil/old-brazil-football-shirt-s1302.html",
+    "https://commons.wikimedia.org/wiki/File:Confedera%C3%A7%C3%A3o_Brasileira_de_Futebol_logo_(1999%E2%80%932002).svg"
+  ],
+  "differences": [],
+  "notes": [
+    "Main photo: laid flat, 1024 pixels wide. The panels, the logo and the crest were measured on it.",
+    "The ring of the template is about twice as wide as the real collar. `makers/nike-2002-brazil-collar-*` paints a band of half the width beside the opening, and cloth and green panels over the rest, with the light of the body. The opening and the back of the collar keep the size of the template.",
+    "The hem of the real shirt is curved. The template has a straight one.",
+    "The numbers, the World Cup badge of the sleeve and the small Dri-Fit print that some shirts have at the hem are left out: the main photo has none.",
+    "The print inside the neck cannot be read: its lines are approximate.",
+    "The template has a sewn-in sleeve; the raglan seam is drawn over it, so a faint second seam remains."
+  ]
+}

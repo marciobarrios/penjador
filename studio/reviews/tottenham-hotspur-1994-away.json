@@ -1,0 +1,94 @@
+[
+  {
+    "reviewer": "g20-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5565d57b93a9e27c",
+    "photo": "c544a81874e0912f",
+    "shirt": "Tottenham Hotspur 1994-95 away",
+    "found": [
+      "Body print (photo and 3d): the real purple print is crisp geometric art, straight parallel stripes, sharp triangles and columns of saw-tooth diamonds (photos 3 and 5); generated is a ragged, organic, brush-stroke or torn-noise texture with speckles, with the diamonds and straight edges lost. It also clashes with the sharp geometric print on the generated sleeve."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix79-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cb364c5ce9304f28",
+    "photo": "c544a81874e0912f",
+    "shirt": "Tottenham Hotspur 1994-95 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second82-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cb364c5ce9304f28",
+    "photo": "c544a81874e0912f",
+    "shirt": "Tottenham Hotspur 1994-95 away",
+    "found": [
+      "Body print (photo and 3d): the real purple print is made of fine, dense stripes with many small teeth and triangles (compare photos .3, .5 and the main photo). Ours uses bars about twice as wide and large solid slabs, so it reads as a coarse, blocky pattern rather than the fine shattered one, most clearly in the middle and lower part of the viewer's left side."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix93-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5245a0ca4d5b4daa",
+    "photo": "c544a81874e0912f",
+    "shirt": "Tottenham Hotspur 1994-95 away",
+    "found": [
+      "Body print (photo and 3d): the real purple graphic (photos 3, 1, 5) is a fine, dense geometric print whose centre is a lattice of small diamonds, chequers and zigzags running diagonally down from the viewer's left shoulder towards the hem, with thin stripes around it. The generated body has no diamond/chequer lattice; it shows large slanted blocks with broad bars, so it reads as a different, much coarser pattern (only the right sleeve keeps a small chequered patch). Redraw the body print after photo 3."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g30-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e1b922828bf36624",
+    "photo": "c544a81874e0912f",
+    "shirt": "Tottenham Hotspur 1994-95 away",
+    "found": [
+      "Crest lions (photo and 3d): the real lions are rampant with distinct head, mane, forelegs, hind legs and tail (photo 4); the generated ones are two solid, rounded yellow silhouettes with no tail and no inner detail, so they do not read as lions."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second103-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cd85fa152de5bf04",
+    "photo": "c544a81874e0912f",
+    "shirt": "Tottenham Hotspur 1994-95 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second104-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cd85fa152de5bf04",
+    "photo": "c544a81874e0912f",
+    "shirt": "Tottenham Hotspur 1994-95 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "first131-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1d2a91ac832dcf4d",
+    "photo": "aeba8e0364ae55e8",
+    "shirt": "Mexico 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second132-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1d2a91ac832dcf4d",
+    "photo": "aeba8e0364ae55e8",
+    "shirt": "Mexico 1998 home",
+    "found": [
+      "collar: on the closed neck the real shirt has the green placket meeting the collar, with the button centred just under the white; in the pictures the white inside shows as a deep V that reaches below the button, and the button sits off to its left, so the neck looks open and unbuttoned (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first135-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1d2a91ac832dcf4d",
+    "photo": "aeba8e0364ae55e8",
+    "shirt": "Mexico 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first137-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1d2a91ac832dcf4d",
+    "photo": "aeba8e0364ae55e8",
+    "shirt": "Mexico 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

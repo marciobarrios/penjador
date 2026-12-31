@@ -1,0 +1,283 @@
+{
+  "id": "real-madrid-1986-home",
+  "team": "Real Madrid",
+  "season": "1986-87",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "pattern",
+      "piece": "patterns/hummel-1986-chevrons"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#3f2b90",
+          "width": 4.2,
+          "path": "M402 118C350 165 275 245 203 345"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#3f2b90",
+          "width": 4.2,
+          "path": "M402 118C350 165 275 245 203 345"
+        }
+      ],
+      "mirrored": true
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [2],
+      "width": 42
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "patterns/real-madrid-1986-tape-bar",
+      "color": "#6350b0",
+      "at": 3.5,
+      "width": 44,
+      "every": 34,
+      "starts": [38, 16.7]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "pattern",
+      "piece": "patterns/hummel-1986-chevrons"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#3f2b90",
+          "width": 4.2,
+          "path": "M402 118C350 165 275 245 203 345"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#3f2b90",
+          "width": 4.2,
+          "path": "M402 118C350 165 275 245 203 345"
+        }
+      ],
+      "mirrored": true
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbfbfb",
+      "at": [2],
+      "width": 42
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "patterns/real-madrid-1986-tape-bar",
+      "color": "#6350b0",
+      "at": 3.5,
+      "width": 44,
+      "every": 34,
+      "starts": [38, 16.7]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9c9d0",
+      "at": [24],
+      "width": 1,
+      "opacity": 0.6
+    }
+  ],
+  "collar": {
+    "color": "#fbfbfb",
+    "placket": "#fbfbfb"
+  },
+  "inside": "#fbfbfb",
+  "pieces": [
+    {
+      "piece": "makers/hummel",
+      "x": 397,
+      "y": 262,
+      "width": 53,
+      "color": "#14182c"
+    },
+    {
+      "piece": "crests/real-madrid-1986",
+      "x": 593,
+      "y": 255,
+      "width": 68
+    },
+    {
+      "piece": "sponsors/parmalat-1986",
+      "x": 490,
+      "y": 378,
+      "width": 306,
+      "color": "#1a2359"
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/r/real-madrid/old-real-madrid-football-shirt-s4231.html"],
+  "differences": [],
+  "notes": [
+    "The label inside the neck cannot be read in any photo, so it is the Hummel label of 1986 of the library.",
+    "The chevrons of the cloth are woven, so on the real shirt they shine or fade with the light. Here they are always slightly grey.",
+    "The shirts of the photos have no elastic in the sleeves. The V is sewn with no button.",
+    "The tape of the shoulders is folded along the points of its chevrons. With the sleeves laid flat, as here and in photos of the page, only the front half of each chevron is seen; the whole chevrons of the main photo are seen because its sleeves are folded forward.",
+    "The tape was measured on the photos with the sleeves flat: 2.6 to 4% of the width of the body, with a chevron every 6%. The 3D template enlarges the sleeves and shrinks the shoulders, so there it goes from some 3% beside the neck to 5% on the sleeve."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/hummel-1986-label",
+            "x": 503,
+            "y": 172,
+            "width": 50
+          }
+        ],
+        "layers": []
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M462 212L436 226L435 240L453 261L467 279L481 300L500 322L521 311L540 284L556 258L566 236L564 214L560 200L504 276Z"
+          },
+          {
+            "type": "line",
+            "color": "#d4d4da",
+            "width": 1.1,
+            "path": "M435 240L453 261L467 279L481 300L500 322L521 311"
+          },
+          {
+            "type": "line",
+            "color": "#3f2b90",
+            "width": 14,
+            "path": "M444 220.5L449.4 227.5L467 248.5L480.4 267.2L490.4 284.2L497 297.5"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M504 275L487 308L500 322L521 311L540 284L556 258L566 236L564 214L560 200L522 243Z"
+          },
+          {
+            "type": "line",
+            "color": "#d4d4da",
+            "width": 1,
+            "path": "M504 276L487 308"
+          },
+          {
+            "type": "line",
+            "color": "#3f2b90",
+            "width": 14,
+            "path": "M571 210L561 226L549 243L533 262L518 281L505 299L493 315"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "pieces": [
+          {
+            "piece": "patterns/hummel-1986-chevrons-collar",
+            "x": 505,
+            "y": 165,
+            "width": 270
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/hummel-1986-label",
+            "x": 497,
+            "y": 124,
+            "width": 42
+          }
+        ],
+        "layers": []
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M440 150L430 172L455 205L480 238L502 262L535 232L560 200L572 168L560 140L502 214Z"
+          },
+          {
+            "type": "line",
+            "color": "#d4d4da",
+            "width": 1.1,
+            "path": "M430 172L455 205L480 238L502 262L535 232L560 200L572 168"
+          },
+          {
+            "type": "line",
+            "color": "#3f2b90",
+            "width": 12.5,
+            "path": "M430.5 161.5L437.5 170.5L452.5 192L468.5 211L485.5 231.5"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M502 214L488 246L502 262L535 232L560 200L572 168L560 140L545 157L530 190Z"
+          },
+          {
+            "type": "line",
+            "color": "#d4d4da",
+            "width": 1,
+            "path": "M502 215L489 245"
+          },
+          {
+            "type": "line",
+            "color": "#3f2b90",
+            "width": 12.5,
+            "path": "M561 148L557 160L549 180L537 201L517 224L495 253"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "pieces": [
+          {
+            "piece": "patterns/hummel-1986-chevrons-collar",
+            "x": 496,
+            "y": 112,
+            "width": 270
+          }
+        ]
+      }
+    ]
+  }
+}

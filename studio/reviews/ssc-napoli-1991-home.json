@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "p4b-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b795d8534a45b62b",
+    "photo": "2ad9fd434b1a0bf6",
+    "shirt": "SSC Napoli 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second4-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b795d8534a45b62b",
+    "photo": "2ad9fd434b1a0bf6",
+    "shirt": "SSC Napoli 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

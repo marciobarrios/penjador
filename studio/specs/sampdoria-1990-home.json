@@ -3,8 +3,8 @@
   "team": "UC Sampdoria",
   "season": "1990-91",
   "kind": "home",
-  "status": "draft",
-  "cut": "long",
+  "status": "approved",
+  "cut": "polo",
   "body": [
     {
       "type": "fill",
@@ -36,13 +36,33 @@
     {
       "type": "fill",
       "color": "#2058cc"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1b4db6",
+      "at": [5.0],
+      "width": 50
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#123a90",
+      "at": [5.0],
+      "width": 50,
+      "opacity": 0.35,
+      "dash": [1.2, 2.4]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#10327e",
+      "at": [30],
+      "width": 1.4
     }
   ],
   "collar": {
-    "color": "#2058cc"
+    "color": "#2058cc",
+    "buttoned": true
   },
   "inside": "#d3dfec",
-  "cuffs": "#2058cc",
   "pieces": [
     {
       "piece": "crests/sampdoria-shield",
@@ -64,120 +84,110 @@
       "width": 62
     }
   ],
-  "sleevePieces": [
-    {
-      "piece": "crests/sampdoria-baciccia-sleeve",
-      "x": 849.5,
-      "y": 136.8,
-      "width": 121.7
-    }
-  ],
   "sources": [
     "https://www.oldfootballshirts.com/en/teams/s/sampdoria/old-sampdoria-football-shirt-s25510.html",
     "https://museumofjerseys.com/2021/05/19/season-in-kits-sampdoria-1990-91/"
   ],
   "differences": [],
   "notes": [
-    "Drawn with long sleeves, as most of the shirts in the photos. The same shirt was also made with short ones.",
+    "Drawn with short sleeves, as Mancini's shirt in the photos and the drawing. The other photos show the same shirt with long ones, whose template has a collar with much longer points than the real one.",
+    "The real short sleeves end in a separate cuff that gathers them a little. It is drawn as deep as in the photo, with its seam, but flat: the sleeves are always drawn open.",
     "The badge on the sleeve carries no words in the photos of the shirts; the drawing of the crest pasted on two of them does (\"u.c. sampdoria\").",
     "One shirt of the same player has the maker's logo inside a box and a crossed neck. The plain logo, seen on all the others, is drawn.",
-    "Seen enlarged, the opening of the neck in the photo picture keeps a faint fold where the cut of the template ended; it was made deeper than the template.",
-    "The leaves of the collar are longer and more pointed in both templates than on the shirt.",
     "The number on the back and the patches of the players' shirts are left out."
   ],
   "neck": {
     "photo": [
       {
         "on": ["inside"],
-        "pieces": [
-          {
-            "piece": "makers/asics-1990-label",
-            "x": 498,
-            "y": 191.5,
-            "width": 46
-          }
-        ]
-      },
-      {
-        "on": ["inside"],
         "layers": [
           {
             "type": "shape",
             "color": "#2058cc",
-            "path": "M450 222L463 232L476 242L484 253L503 285L480 292L445 250Z"
-          },
-          {
-            "type": "shape",
-            "color": "#2058cc",
-            "path": "M560 200L545 226L531 246L519 263L503 285L525 290L565 240Z"
+            "path": "M0 205H1000V900H0Z"
           }
         ]
       },
       {
-        "on": ["inside"],
+        "on": ["inside", "body", "placket"],
         "layers": [
           {
             "type": "shape",
             "color": "#d3dfec",
-            "path": "M460.500 230Q478 258 490 288Q497 304 501.500 320Q506 303 514 286Q526 260 543 231L501 262Z"
+            "path": "M400 140H600V214L561 222Q541 243 522 263L504 283L486 263Q472 243 463 217L400 214Z"
           },
           {
             "type": "shape",
-            "color": "#dde7f1",
-            "path": "M478 238L485 243L508 276L503 285L478 246Z"
-          },
-          {
-            "type": "shape",
-            "color": "#edf3f9",
-            "path": "M480 245L484 247L506 280L503 284.500Z"
-          },
-          {
-            "type": "shape",
-            "color": "#b9c7d5",
-            "path": "M460.500 230L476 242L503 285.500L490 288Q478 258 460.500 230Z"
-          },
-          {
-            "type": "shape",
-            "color": "#b3c1cf",
-            "path": "M544 229L531 243L519 260L503 285L514 286Q526 260 543 231Z"
+            "color": "#c2cedb",
+            "path": "M463 217Q472 243 486 263L504 283L506 280.5L491 260Q478 241 470 219Z"
           }
         ]
       },
       {
-        "on": ["body", "placket", "collar"],
-        "layers": [
+        "on": ["inside", "body", "placket"],
+        "pieces": [
           {
-            "type": "shape",
-            "color": "#b9c6d3",
-            "path": "M460.500 230Q478 258 490 288Q497 304 501.500 320Q506 303 514 286Q526 260 543 231L501 262Z"
-          },
-          {
-            "type": "shape",
-            "color": "#cfdae5",
-            "path": "M528 254L521 262L510 278L513 287L521 273Z"
+            "piece": "makers/asics-1990-sampdoria-lining-photo",
+            "x": 548.095703125,
+            "y": 209.9609375,
+            "width": 48.33984375,
+            "height": 64.453125
           }
         ]
       },
       {
-        "on": ["inside", "body", "placket", "collar"],
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cbd7e4",
+            "path": "M464 215L472 222L466 224Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "body", "placket"],
         "layers": [
           {
             "type": "line",
-            "color": "#1b4aac",
-            "width": 1.5,
-            "path": "M460.500 230Q478 258 490 288Q497 304 501.500 320"
-          },
+            "color": "#1c4db4",
+            "width": 2.2,
+            "path": "M457 215Q470 243 485 264L504 284.5L523 264Q542 243 562 222"
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket"],
+        "layers": [
           {
             "type": "line",
-            "color": "#4b7fe6",
-            "width": 1.2,
-            "path": "M501.500 320Q506 303 514 286Q526 260 543 231"
+            "color": "#1a48a8",
+            "width": 0.8,
+            "path": "M450 221Q465 249 481 269L504 293.5L527 269Q547 248 568 226"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2058cc",
+            "path": "M420 140H585V151.500L545 154L500 155L460 154.500L424 152.500Z"
           },
           {
             "type": "line",
             "color": "#1a48a8",
-            "width": 0.9,
-            "path": "M464 246Q476 270 485 292Q493 312 502 328Q511 312 519 292Q528 270 545 243"
+            "width": 0.8,
+            "path": "M424 152.500L460 154.500L500 155L545 154L585 151.500"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/asics-1990-label",
+            "x": 505,
+            "y": 172.5,
+            "width": 44
           }
         ]
       }
@@ -185,30 +195,82 @@
     "3d": [
       {
         "on": ["inside"],
-        "pieces": [
+        "layers": [
           {
-            "piece": "makers/asics-1990-label",
-            "x": 513,
-            "y": 123.5,
-            "width": 45
+            "type": "shape",
+            "color": "#2058cc",
+            "path": "M0 150H1000V900H0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "body", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d3dfec",
+            "path": "M400 90H600V150L548 153Q533 174 518 194L501 213.5L484 194Q467 174 453 155L400 150Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c2cedb",
+            "path": "M453 155Q467 174 484 194L501 213.5L503 211L489 191Q473 172 460 155Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#bdc9d6",
+            "path": "M547 134L541 146L532 160L544 159L547.500 150Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "body", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1c4db4",
+            "width": 2.2,
+            "path": "M452 155Q466 174 483 195L501 215L519 195Q534 174 549 153"
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1a48a8",
+            "width": 0.8,
+            "path": "M446 158Q461 179 479 200L501 224L523 200Q540 179 555 156"
           }
         ]
       },
       {
         "on": ["inside"],
-        "layers": [
+        "layers": [],
+        "pieces": [
           {
-            "type": "shape",
-            "color": "#2058cc",
-            "path": "M455 152L481 146L495 172L519.500 196L545 160L557 144L580 150V230H455Z"
-          },
-          {
-            "type": "shape",
-            "color": "#2058cc",
-            "path": "M0 240H1000V900H0Z"
+            "piece": "makers/asics-1990-label",
+            "x": 501,
+            "y": 126,
+            "width": 42
           }
         ]
       }
     ]
-  }
+  },
+  "sleevePieces": [
+    {
+      "piece": "crests/sampdoria-baciccia",
+      "x": 852,
+      "y": 140,
+      "width": 64,
+      "rotate": -79
+    }
+  ]
 }

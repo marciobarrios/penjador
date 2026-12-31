@@ -1,0 +1,41 @@
+[
+  {
+    "reviewer": "g14-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "72a92154270f6126",
+    "photo": "f9fa955818624631",
+    "shirt": "Manchester United 1984-86 home",
+    "found": [
+      "Crest lettering (3d): the top ribbon reads 'MANCHES'TER UNITED', with a stray apostrophe-like mark between S and T. The real crest has none (photo render is fine).",
+      "White shoulder panel edges (3d): the real panels have smooth curved edges; in the 3d the outer (sleeve-side) edge is visibly ragged and stair-stepped, clearest on the viewer's left panel."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix62-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2b761b133370389f",
+    "photo": "f9fa955818624631",
+    "shirt": "Manchester United 1984-86 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second67-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2b761b133370389f",
+    "photo": "f9fa955818624631",
+    "shirt": "Manchester United 1984-86 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

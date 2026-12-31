@@ -1,0 +1,298 @@
+{
+  "id": "santos-fc-1997-home",
+  "team": "Santos FC",
+  "season": "1997",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fafafa"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#1d1a1d",
+          "width": 2.6,
+          "path": "M392 60C350 90 296 168 270 235C258 268 234 312 196 352"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#1d1a1d",
+          "width": 2.6,
+          "path": "M392 60C350 90 296 168 270 235C258 268 234 312 196 352"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f4f3f3"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1997-santos-mesh-sleeves"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#1d1a1d",
+          "width": 2.6,
+          "path": "M392 60C350 90 296 168 270 235C258 268 234 312 196 352"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#1d1a1d",
+          "width": 2.6,
+          "path": "M392 60C350 90 296 168 270 235C258 268 234 312 196 352"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#fafafa",
+    "trims": [
+      {
+        "from": 0.74,
+        "to": 1.01,
+        "color": "#141216"
+      }
+    ],
+    "stand": {
+      "color": "#f2f2f2"
+    },
+    "placket": "#fafafa",
+    "buttoned": true
+  },
+  "inside": "#ececec",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfe0e0",
+            "path": "M487 183H513V193H487Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f6f2",
+            "path": "M488 193H524V216H488Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1997-label",
+            "x": 500,
+            "y": 170,
+            "width": 33,
+            "height": 17
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d6d6d8",
+            "width": 6,
+            "path": "M463 217Q484 243 507 252L562 196"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M463 217Q484 243 507 252L562 196V330H440V217Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#26272a",
+            "path": "M562 196L507 252L498 309L530.5 310.5L538 252Q546 236 567 222L590 215V196Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#55565a",
+            "path": "M483 256A4 4 0 1 0 491 256A4 4 0 1 0 483 256Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141416",
+            "path": "M519 256A4 4 0 1 0 527 256A4 4 0 1 0 519 256Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfe0e0",
+            "path": "M486 137H512V147H486Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f6f2",
+            "path": "M487 147H523V170H487Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1997-label",
+            "x": 499,
+            "y": 125,
+            "width": 32,
+            "height": 16.5
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d6d6d8",
+            "width": 6,
+            "path": "M436 116L455 147Q476 176 504 187L552 130"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M436 116L455 147Q476 176 504 187L552 130V265H425V116Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#26272a",
+            "path": "M552 130L504 187L495 240L528 241.5L535.5 188Q543 171 560 158L580 150V130Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#55565a",
+            "path": "M479.2 191A3.8 3.8 0 1 0 486.8 191A3.8 3.8 0 1 0 479.2 191Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141416",
+            "path": "M515.2 191A3.8 3.8 0 1 0 522.8 191A3.8 3.8 0 1 0 515.2 191Z"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/umbro-1999",
+      "x": 369,
+      "y": 252,
+      "width": 71,
+      "color": "#1d1a1d"
+    },
+    {
+      "piece": "crests/santos-1997-patch",
+      "x": 594,
+      "y": 262,
+      "width": 81
+    },
+    {
+      "piece": "sponsors/santos-fc-words-1997",
+      "x": 488,
+      "y": 255,
+      "width": 44,
+      "color": "#1d1a1d"
+    },
+    {
+      "piece": "sponsors/saude-unicor-1997",
+      "x": 474,
+      "y": 345,
+      "width": 292,
+      "color": "#1d1a1d"
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "sponsors/saude-unicor-1997",
+      "x": 89,
+      "y": 103,
+      "width": 76,
+      "rotate": 79.7,
+      "color": "#1d1a1d"
+    },
+    {
+      "piece": "sponsors/saude-unicor-1997",
+      "x": 886,
+      "y": 103,
+      "width": 76,
+      "rotate": -79.7,
+      "color": "#1d1a1d"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/s/santos/old-santos-football-shirt-s60171.html",
+    "https://www.oldfootballshirts.com/en/teams/s/santos/old-santos-football-shirt-s9717.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Written from four photos of two shirts, front and back: one dated 1997 and the other 1998 by their pages.",
+    "The crest is traced from the photos of the shirt. The ball is blurred there, so its seams are simplified.",
+    "The sponsor is also on both sleeves, across the top fold, so only half of it is seen on each, as in the main photo.",
+    "The sponsor waves in the photos because of the folds. It is drawn straight, as its line is on the back.",
+    "The template has no raglan sleeves. The black piping is drawn where it goes on the shirt, and the seam of the template is still seen beside it.",
+    "The two white labels under the blue one cannot be read in the photo and are drawn without words. The number of the back shows through the cloth and is not drawn.",
+    "The points of the collar are further apart in the template than on the shirt, so the top of the dark strip leans to the right to reach the collar. Below the opening it hangs as in the photos."
+  ]
+}

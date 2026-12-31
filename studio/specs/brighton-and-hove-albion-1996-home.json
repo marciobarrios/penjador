@@ -3,7 +3,7 @@
   "team": "Brighton & Hove Albion",
   "season": "1996-97",
   "kind": "home",
-  "status": "draft",
+  "status": "approved",
   "cut": "polo",
   "body": [
     {
@@ -15,26 +15,41 @@
       "direction": "vertical",
       "color": "#2341b0",
       "bars": [
-        [262.5, 50],
-        [362.5, 50],
-        [462.5, 50],
-        [562.5, 50],
-        [662.5, 50]
+        [312.5, 70],
+        [452.5, 70],
+        [592.5, 70]
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#2341b0",
+          "path": "M172.5 285H242.5V800H172.5ZM732.5 285H802.5V800H732.5Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#2341b0",
+          "path": "M172.5 300H212Q236 340 242.5 420V800H172.5ZM802.5 300H763Q739 340 732.5 420V800H802.5Z"
+        }
       ]
     },
     {
       "type": "shape",
-      "color": "#2341b0",
-      "path": "M162.5 326H212.5V800H162.5ZM762.5 326H812.5V800H762.5Z"
-    },
-    {
-      "type": "shape",
       "color": "#fbfbfb",
-      "path": "M330 322H645V427H330Z"
+      "path": "M280 325H695V474H280Z"
     },
     {
       "type": "pattern",
-      "piece": "patterns/brighton-and-hove-albion-1994",
+      "piece": "patterns/brighton-and-hove-albion-1996",
       "color": "#8a93b0",
       "opacity": 0.25
     },
@@ -42,7 +57,7 @@
       "type": "line",
       "color": "#16297a",
       "width": 1.6,
-      "path": "M470 200V280H505V200"
+      "path": "M464 200V288H511V200"
     },
     {
       "type": "shape",
@@ -58,8 +73,14 @@
     {
       "type": "shoulder-lines",
       "color": "#2341b0",
-      "at": [58, 158],
-      "width": 50
+      "at": [75],
+      "width": 70
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#2341b0",
+      "at": [235],
+      "width": 110
     },
     {
       "type": "group",
@@ -70,7 +91,7 @@
       "layers": [
         {
           "type": "pattern",
-          "piece": "patterns/brighton-and-hove-albion-1994",
+          "piece": "patterns/brighton-and-hove-albion-1996",
           "color": "#8a93b0",
           "opacity": 0.25,
           "moved": {
@@ -90,7 +111,7 @@
       "layers": [
         {
           "type": "pattern",
-          "piece": "patterns/brighton-and-hove-albion-1994",
+          "piece": "patterns/brighton-and-hove-albion-1996",
           "color": "#8a93b0",
           "opacity": 0.25,
           "moved": {
@@ -113,29 +134,33 @@
   "pieces": [
     {
       "piece": "makers/admiral-1994",
-      "x": 387.5,
-      "y": 250,
-      "width": 43,
+      "x": 347.5,
+      "y": 246,
+      "width": 58,
       "color": "#fbfbfb"
     },
     {
       "piece": "crests/brighton-and-hove-albion-1994",
-      "x": 587.5,
-      "y": 257,
-      "width": 78
+      "x": 627.5,
+      "y": 251,
+      "width": 106
     },
     {
       "piece": "sponsors/sandtex",
       "x": 487.5,
-      "y": 374,
-      "width": 256
+      "y": 399.5,
+      "width": 352
     }
   ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1996%E2%80%9397_Brighton_%26_Hove_Albion_F.C._season&oldid=1388309340"
   ],
   "differences": [],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."],
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
+    "The stripes have the same width in all sizes. It is drawn as in the main photo, with three whole blue stripes and part of another at each side; the larger sizes of other photos show five.",
+    "The badges of the league, name and number are left out."
+  ],
   "neck": {
     "photo": [
       {
@@ -190,7 +215,7 @@
           {
             "type": "shape",
             "color": "#fbfbfb",
-            "path": "M518.2 264L545 245L560 245L540 320L518.2 320Z"
+            "path": "M527.5 257.4L545 245L560 245L545 320L527.5 320Z"
           }
         ]
       },

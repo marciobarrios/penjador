@@ -1,0 +1,357 @@
+{
+  "id": "valencia-1999-home",
+  "team": "Valencia",
+  "season": "1999-00",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#e2592b",
+          "width": 5,
+          "path": "M430 122C400 140 350 152 310 158C270 165 240 174 198 176"
+        },
+        {
+          "type": "line",
+          "color": "#141317",
+          "width": 3.6,
+          "path": "M430 118C400 136 350 148 310 154C270 161 240 170 198 172"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#e2592b",
+          "width": 5,
+          "path": "M430 122C400 140 350 152 310 158C270 165 240 174 198 176"
+        },
+        {
+          "type": "line",
+          "color": "#141317",
+          "width": 3.6,
+          "path": "M430 118C400 136 350 148 310 154C270 161 240 170 198 172"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#e2592b",
+          "width": 6,
+          "path": "M212 345L212 800"
+        },
+        {
+          "type": "line",
+          "color": "#e2592b",
+          "width": 5,
+          "path": "M765 345L765 800"
+        },
+        {
+          "type": "line",
+          "color": "#141317",
+          "width": 5,
+          "path": "M770 345L770 800"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#e2592b",
+          "width": 3,
+          "path": "M212 350L212 800"
+        },
+        {
+          "type": "line",
+          "color": "#e2592b",
+          "width": 4.5,
+          "path": "M764.5 350L764.5 800"
+        },
+        {
+          "type": "line",
+          "color": "#141317",
+          "width": 4.5,
+          "path": "M769 350L769 800"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#141317",
+      "at": [14],
+      "width": 40
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f7f7f7",
+      "at": [16.5],
+      "width": 4.2
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#e2592b",
+      "at": [23.5],
+      "width": 3.4
+    }
+  ],
+  "collar": {
+    "color": "#141317",
+    "trims": [
+      {
+        "from": 0.62,
+        "to": 0.72,
+        "color": "#e2592b"
+      },
+      {
+        "from": 0.78,
+        "to": 0.88,
+        "color": "#f7f7f7"
+      }
+    ],
+    "stand": {
+      "color": "#141317",
+      "trims": [
+        {
+          "from": 0.93,
+          "to": 1.01,
+          "color": "#e2592b"
+        }
+      ]
+    },
+    "placket": "#fbfbfb",
+    "buttoned": true
+  },
+  "inside": "#fbfbfb",
+  "pieces": [
+    {
+      "piece": "makers/luanvi-1999",
+      "x": 394,
+      "y": 258,
+      "width": 49
+    },
+    {
+      "piece": "crests/valencia-1999",
+      "x": 580,
+      "y": 258,
+      "width": 48
+    },
+    {
+      "piece": "sponsors/terra-mitica-1999",
+      "x": 484,
+      "y": 366,
+      "width": 300
+    },
+    {
+      "piece": "makers/luanvi-1999-hem-label",
+      "x": 282,
+      "y": 684,
+      "width": 57
+    },
+    {
+      "piece": "makers/luanvi-1999-side-tag",
+      "x": 757,
+      "y": 560,
+      "width": 10
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M380 60L640 60L640 450L380 450Z"
+          },
+          {
+            "type": "shape",
+            "color": "#33302f",
+            "path": "M420 130L590 130L590 162Q505 170 420 162Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/luanvi-1999-label",
+            "x": 504,
+            "y": 184,
+            "width": 48
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M440 200L570 200L570 330L440 330Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f6f6",
+            "path": "M440 196L570 196L505 300Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a9a9ad",
+            "width": 0.7,
+            "path": "M471 240L483 240L483 246L471 246ZM492 240L506 240L506 246L492 246ZM512 240L526 240L526 246L512 246Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ea5f1c",
+            "path": "M468 247Q505 251 542 247L505 300Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M424 206L448 206C452 226 482 262 505 300L505 316L470 300L420 240Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M586 206L562 206C558 226 528 262 505 300L505 316L540 300L590 240Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141317",
+            "path": "M400 226L437 214C446 240 466 262 480 284C452 272 420 254 400 236Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141317",
+            "path": "M610 226L573 214C564 240 544 262 530 284C558 272 590 254 610 236Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfd0d4",
+            "width": 1,
+            "path": "M448 206C452 226 482 262 505 300M562 206C558 226 528 262 505 300M480 284L505 308L530 284"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M393.5 12.7L617.1 12.7L617.1 363.7L393.5 363.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#33302f",
+            "path": "M427.9 75.7L574.1 75.7L574.1 104.5Q501 111.7 427.9 104.5Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/luanvi-1999-label",
+            "x": 500.1,
+            "y": 124.3,
+            "width": 42.2
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M445.1 138.7L556.9 138.7L556.9 255.7L445.1 255.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f6f6",
+            "path": "M445.1 135.1L556.9 135.1L501 228.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a9a9ad",
+            "width": 0.7,
+            "path": "M471.8 174.7L482.1 174.7L482.1 180.1L471.8 180.1ZM489.8 174.7L501.9 174.7L501.9 180.1L489.8 180.1ZM507 174.7L519.1 174.7L519.1 180.1L507 180.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ea5f1c",
+            "path": "M469.2 181Q501 184.6 532.8 181L501 228.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M431.3 144.1L452 144.1C455.4 162.1 481.2 194.5 501 228.7L501 243.1L470.9 228.7L427.9 174.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M570.7 144.1L550 144.1C546.6 162.1 520.8 194.5 501 228.7L501 243.1L531.1 228.7L574.1 174.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141317",
+            "path": "M410.7 162.1L442.5 151.3C450.3 174.7 467.5 194.5 479.5 214.3C455.4 203.5 427.9 187.3 410.7 171.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141317",
+            "path": "M591.3 162.1L559.5 151.3C551.7 174.7 534.5 194.5 522.5 214.3C546.6 203.5 574.1 187.3 591.3 171.1Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfd0d4",
+            "width": 1,
+            "path": "M452 144.1C455.4 162.1 481.2 194.5 501 228.7M550 144.1C546.6 162.1 520.8 194.5 501 228.7M479.5 214.3L501 235.9L522.5 214.3"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/v/valencia/old-valencia-football-shirt-s2999.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the four photos of one page of oldfootballshirts.com: a short-sleeved player issue shirt (1 and 2) and a long-sleeved one (3 and 4), both of 1999-2000.",
+    "The piping of the shoulders goes on along the sleeve. With short sleeves laid flat it is on the back, as photos 1 and 2 show, so it is not seen from the front.",
+    "The small words of the label near the hem cannot be read in any photo, so they are only hinted at with lines.",
+    "Left out: the badge of the league on the sleeve, which only the long-sleeved shirt has."
+  ]
+}

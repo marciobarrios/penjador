@@ -1,0 +1,92 @@
+[
+  {
+    "reviewer": "g33-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5b2357bbe702271b",
+    "photo": "2499e685f0815b1b",
+    "shirt": "FK Crvena zvezda 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second103-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5b2357bbe702271b",
+    "photo": "2499e685f0815b1b",
+    "shirt": "FK Crvena zvezda 1990-91 home",
+    "found": [
+      "Crest: on the main photo (the short-sleeve shirt) it is clearly larger: about 1.4 times the height of the DEXIM letters and 0.4 of the DEXIM width; generated is about 1.15 times the letter height and 0.31 of the width (photo and 3d). Enlarge it by about 20% keeping its place on the red stripe. The long-sleeve photos .2 to .4 show a smaller crest (0.27 to 0.33 of the width), so this holds for the main photo only."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix110-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c3fc7828cb2d2037",
+    "photo": "2499e685f0815b1b",
+    "shirt": "FK Crvena zvezda 1990-91 home",
+    "found": [
+      "Sleeve stripes: real stripes run lengthwise, continuous from the shoulder to the cuff (clearest on the flat photo 2; short sleeves of the main photo show them folded). Generated sleeves have hard-edged red shards: an inner polygon that starts below the shoulder and stops short (ends in points in the 3d), and an outer triangle that cuts obliquely across the sleeve, about 55-60 degrees to the sleeve end instead of 90, tapering to nothing on the top edge. It reads as patches, not stripes (both sleeves, photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second113-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a6c0c68605a18ba4",
+    "photo": "2499e685f0815b1b",
+    "shirt": "FK Crvena zvezda 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second111-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a6c0c68605a18ba4",
+    "photo": "2499e685f0815b1b",
+    "shirt": "FK Crvena zvezda 1990-91 home",
+    "found": [
+      "Sleeves (photo and 3d): the flat photo .2 shows each sleeve, from the outer/top edge to the underarm, as white | wide red | white (photos .3 and .4 also show a red stripe between two white ones); both pictures have the reverse, red | white | red, with red along the whole top edge from shoulder to cuff. The main short-sleeve photo hangs twisted (white on top at the shoulder, red at the outer corner of the cuff), so it does not show a red top edge either at the shoulder."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first119-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a6c0c68605a18ba4",
+    "photo": "2499e685f0815b1b",
+    "shirt": "FK Crvena zvezda 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second120-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a6c0c68605a18ba4",
+    "photo": "2499e685f0815b1b",
+    "shirt": "FK Crvena zvezda 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

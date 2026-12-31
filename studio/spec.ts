@@ -3,7 +3,8 @@ import { z } from "zod";
 import { TECHNIQUES } from "./settings.ts";
 import type { Technique } from "./settings.ts";
 
-export const CUTS = ["crew", "v", "polo", "grandad", "long"] as const;
+/** `mock` is a round neck whose collar is high and stands up. */
+export const CUTS = ["crew", "v", "polo", "grandad", "long", "mock"] as const;
 export type Cut = (typeof CUTS)[number];
 
 const color = z.string().regex(/^#[0-9a-f]{6}$/, "a colour such as #1d3a9b");
@@ -151,6 +152,11 @@ export const specSchema = z.strictObject({
   /** Only a person who has looked at both pictures moves it to approved. */
   status: z.enum(["draft", "approved"]),
   cut: z.enum(CUTS),
+  /**
+   * The short sleeves of the 3D picture end open. Every new shirt has it. The ones drawn before 2027 do not, because
+   * their pictures were already reviewed with the first templates, whose sleeves close a little at the end.
+   */
+  looseSleeves: z.literal(true).optional(),
   body: z.array(layer).min(1),
   sleeves: z.array(layer).min(1),
   collar: z.strictObject({

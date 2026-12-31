@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g8-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ea646418b89aefca",
+    "photo": "0f6cda7859c028fa",
+    "shirt": "UC Sampdoria 1991-92 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second25-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ea646418b89aefca",
+    "photo": "0f6cda7859c028fa",
+    "shirt": "UC Sampdoria 1991-92 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "id": "uruguay-1990-home",
+  "team": "Uruguay",
+  "season": "1990-91",
+  "kind": "home",
+  "status": "approved",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#80b8e6"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#a5cdea",
+      "bars": [
+        [53.5, 48.5],
+        [150.5, 48.5],
+        [247.5, 48.5],
+        [344.5, 48.5],
+        [441.5, 48.5],
+        [538.5, 48.5],
+        [635.5, 48.5],
+        [732.5, 48.5]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1990-uruguay-sheen",
+      "opacity": 0.55
+    },
+    {
+      "type": "line",
+      "color": "#6fa5d2",
+      "width": 1,
+      "path": "M200 757H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#80b8e6"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#a5cdea",
+      "at": [60, 157, 254],
+      "width": 48.5
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1990-uruguay-sheen",
+      "opacity": 0.55
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f4f2ef",
+      "at": [14],
+      "width": 32
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#6fa3cf",
+      "at": [30.5],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#f5f3f0",
+    "stand": {
+      "color": "#efedea"
+    }
+  },
+  "neck": {
+    "photo": [],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c9c6c4",
+            "width": 0.9,
+            "path": "M501 191L487 208"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#a9cbe6",
+  "cuffs": "#f4f2ef",
+  "pieces": [
+    {
+      "piece": "makers/puma-1990-uruguay",
+      "x": 300,
+      "y": 145,
+      "width": 62
+    },
+    {
+      "piece": "crests/uruguay-1990",
+      "x": 685,
+      "y": 163,
+      "width": 76,
+      "rotate": 3
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/u/uruguay/old-uruguay-football-shirt-s17222.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the two photos of one shirt of 1990-91, on a mannequin and with flash: the pink tint of the collar and cuffs is the light, and they are drawn white. The shiny stripes are drawn lighter than the matt ones; under the flash some look greyer.",
+    "The third photo of the page is a replica of another cut, all blue and with the crest under the maker, so it was not followed.",
+    "The inside of the neck cannot be seen in the photos, so no label is drawn."
+  ]
+}

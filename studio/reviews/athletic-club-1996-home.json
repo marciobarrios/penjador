@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "p4a-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9e9696201a5a8e8c",
+    "photo": "92453e2afce2dee5",
+    "shirt": "Athletic Club 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "second5-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9e9696201a5a8e8c",
+    "photo": "92453e2afce2dee5",
+    "shirt": "Athletic Club 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "reviewer": "p3-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a983ae2bfd183543",
+    "photo": "f0e1d5c6d4b86783",
+    "shirt": "Real Madrid 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": ["inside neck label of this short-sleeved shirt (only a small label in ref 3, a long-sleeved one)"],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a983ae2bfd183543",
+    "photo": "f0e1d5c6d4b86783",
+    "shirt": "Real Madrid 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third11-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a983ae2bfd183543",
+    "photo": "f0e1d5c6d4b86783",
+    "shirt": "Real Madrid 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "reviewer": "p2-first",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1c33cdc84ec20389",
+    "photo": "3fec8799cf2a2082",
+    "shirt": "Watford 1992-93 home",
+    "found": [
+      "Chest band slant (photo and 3d): the real navy and red bars lean clearly, about 13-18 degrees from vertical (.2, .3, main photo, top further left than bottom). Generated bars lean only about 9 degrees or less and look nearly upright.",
+      "Fabric pattern (photo and 3d): the real yellow has a very faint tonal jacquard that almost disappears at whole-shirt view (all photos). Generated shows a strong pale outline pattern of repeated badges, plainly visible over the whole shirt, including the band."
+    ],
+    "isRightShirt": true,
+    "guessed": ["motif of the tonal fabric pattern: no photo shows it well enough to check"],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e590d2af3775ba24",
+    "photo": "3fec8799cf2a2082",
+    "shirt": "Watford 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second9-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e590d2af3775ba24",
+    "photo": "3fec8799cf2a2082",
+    "shirt": "Watford 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

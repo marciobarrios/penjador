@@ -1,0 +1,271 @@
+{
+  "id": "sv-werder-bremen-1994-home",
+  "team": "SV Werder Bremen",
+  "season": "1994-95",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f3f4f6"
+    },
+    {
+      "type": "line",
+      "color": "#d9dde1",
+      "width": 1.1,
+      "path": "M361.8 80.0L353.6 103.7L344.4 127.8L334.0 152.6L321.4 176.8L307.2 201.1L292.3 226.1L276.8 251.4L260.9 276.7L244.9 301.5L229.1 324.9L214.0 345.0"
+    },
+    {
+      "type": "line",
+      "color": "#d9dde1",
+      "width": 1.1,
+      "path": "M613.2 80.0L621.4 103.7L630.6 127.8L641.0 152.6L653.6 176.8L667.8 201.1L682.7 226.1L698.2 251.4L714.1 276.7L730.1 301.5L745.9 324.9L761.0 345.0"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1994-werder"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f3f4f6"
+    },
+    {
+      "type": "line",
+      "color": "#d9dde1",
+      "width": 1.1,
+      "path": "M361.8 80.0L353.6 103.7L344.4 127.8L334.0 152.6L321.4 176.8L307.2 201.1L292.3 226.1L276.8 251.4L260.9 276.7L244.9 301.5L229.1 324.9L214.0 345.0"
+    },
+    {
+      "type": "line",
+      "color": "#d9dde1",
+      "width": 1.1,
+      "path": "M613.2 80.0L621.4 103.7L630.6 127.8L641.0 152.6L653.6 176.8L667.8 201.1L682.7 226.1L698.2 251.4L714.1 276.7L730.1 301.5L745.9 324.9L761.0 345.0"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1994-werder-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1994-werder-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfd4d2",
+      "at": [17],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#2b7c40",
+    "stand": {
+      "color": "#2b7c40"
+    },
+    "placket": "#f3f4f6",
+    "buttoned": true
+  },
+  "inside": "#edf0f3",
+  "pieces": [
+    {
+      "piece": "makers/puma-1998",
+      "x": 387,
+      "y": 203,
+      "width": 78,
+      "color": "#2f8445"
+    },
+    {
+      "piece": "crests/werder-bremen-1994",
+      "x": 558,
+      "y": 206.5,
+      "width": 63
+    },
+    {
+      "piece": "sponsors/dbv-1994",
+      "x": 476,
+      "y": 326,
+      "width": 284
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1994-werder-label",
+            "x": 522.3,
+            "y": 173.2,
+            "width": 37
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f4f6",
+            "path": "M427.7 176.7L441.0 176.7Q471.7 204.0 508.3 208.7Q545.0 204.0 575.7 175.0L589.0 175.0L589.0 314.0L427.7 314.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2b7c40",
+            "path": "M491.3 215.3L525.3 215.3L524.3 300.7L490.3 300.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2b7c40",
+            "path": "M427.7 176.7L441.0 176.7Q471.7 204.0 508.3 208.7Q545.0 204.0 575.7 175.0L589.0 175.0L569.3 223.3L508.3 220.0L460.3 220.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1c5a2d",
+            "width": 1,
+            "path": "M461.7 220.3L508.3 220.0L568.0 223.0"
+          },
+          {
+            "type": "line",
+            "color": "#1c5a2d",
+            "width": 0.9,
+            "path": "M508.3 208.7L509.3 220.0"
+          },
+          {
+            "type": "line",
+            "color": "#cfd3d8",
+            "width": 0.9,
+            "path": "M489.7 224.7L489.3 301.7"
+          },
+          {
+            "type": "line",
+            "color": "#1c5a2d",
+            "width": 0.7,
+            "path": "M490.7 300.7L524.7 300.7"
+          },
+          {
+            "type": "shape",
+            "color": "#e9ece8",
+            "path": "M506.3 226.7A2.7 2.7 0 1 1 511.7 226.7A2.7 2.7 0 1 1 506.3 226.7Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1994-werder-label",
+            "x": 517.0,
+            "y": 130.6,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f4f6",
+            "path": "M418.3 103.3L431.7 103.3Q468.3 145.3 503.0 150.7Q538.3 145.3 565.0 101.7L578.3 101.7L578.3 256.0L418.3 256.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2b7c40",
+            "path": "M486.0 156.7L520.0 156.7L519.0 242.7L485.0 242.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2b7c40",
+            "path": "M418.3 103.3L431.7 103.3Q468.3 145.3 503.0 150.7Q538.3 145.3 565.0 101.7L578.3 101.7L550.0 157.3L503.0 161.3L449.3 161.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1c5a2d",
+            "width": 1,
+            "path": "M450.7 161.0L503.0 161.3L548.7 157.0"
+          },
+          {
+            "type": "line",
+            "color": "#1c5a2d",
+            "width": 0.9,
+            "path": "M503.0 150.7L504.0 161.3"
+          },
+          {
+            "type": "line",
+            "color": "#cfd3d8",
+            "width": 0.9,
+            "path": "M484.3 166.0L484.0 243.7"
+          },
+          {
+            "type": "line",
+            "color": "#1c5a2d",
+            "width": 0.7,
+            "path": "M485.3 242.7L519.3 242.7"
+          },
+          {
+            "type": "shape",
+            "color": "#e9ece8",
+            "path": "M501.0 168.0A2.7 2.7 0 1 1 506.4 168.0A2.7 2.7 0 1 1 501.0 168.0Z"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/w/werder-bremen/old-werder-bremen-football-shirt-s5356.html",
+    "https://commons.wikimedia.org/wiki/File:SV-Werder-Bremen-Logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of oldfootballshirts.com. The main one is of 1994-95, laid flat, with short sleeves. It is taken from below, so the bars of the front are straightened.",
+    "The opening of the neck is less deep than in the photo: the collar of the template ends higher, and its two halves are joined by drawing.",
+    "The snap at the top of the placket is hidden by a fold in the main photo; two others show it.",
+    "The bars of the right sleeve are those of the left one, mirrored. The long-sleeved photo has one more bar at the left edge, which comes from the side of the shirt: in the short-sleeved ones it is not seen from the front."
+  ]
+}

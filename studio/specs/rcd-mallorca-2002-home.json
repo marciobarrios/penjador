@@ -1,0 +1,162 @@
+{
+  "id": "rcd-mallorca-2002-home",
+  "team": "RCD Mallorca",
+  "season": "2002-03",
+  "kind": "home",
+  "status": "approved",
+  "cut": "crew",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#d8161b"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#8f0d12",
+      "start": 180,
+      "every": 3.2,
+      "width": 1.1,
+      "opacity": 0.33
+    },
+    {
+      "type": "line",
+      "color": "#17151a",
+      "width": 6.5,
+      "path": "M200 131C250 118 318 106 352 101C374 98 400 93 440 84M775 131C725 118 657 106 623 101C601 98 575 93 535 84"
+    },
+    {
+      "type": "line",
+      "color": "#a50f16",
+      "width": 0.8,
+      "path": "M200 125C250 112 318 100 352 95C374 92 400 87 440 78M775 125C725 112 657 100 623 95C601 92 575 87 535 78"
+    },
+    {
+      "type": "line",
+      "color": "#a50f16",
+      "width": 0.9,
+      "path": "M190 758H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#d8161b"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#8f0d12",
+      "start": 2,
+      "every": 3.2,
+      "width": 1.1,
+      "opacity": 0.33
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#17151a",
+      "at": [-1],
+      "width": 24
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/john-smith-2002-mallorca-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/john-smith-2002-mallorca-sleeves-3d"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#d8161b",
+    "stand": {
+      "color": "#d8161b"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/john-smith-2002-mallorca-neck-photo",
+            "x": 498.78,
+            "y": 178.22,
+            "width": 279.79,
+            "height": 180.66
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/john-smith-2002-mallorca-neck-3d",
+            "x": 500.67,
+            "y": 140.0,
+            "width": 280.0,
+            "height": 172.0
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#f3dfe3",
+  "pieces": [
+    {
+      "piece": "makers/john-smith-2002",
+      "x": 377,
+      "y": 200,
+      "width": 92,
+      "rotate": -3
+    },
+    {
+      "piece": "crests/rcd-mallorca-2002",
+      "x": 598,
+      "y": 198,
+      "width": 50,
+      "height": 71
+    },
+    {
+      "piece": "sponsors/spanair-2002",
+      "x": 490,
+      "y": 338,
+      "width": 305,
+      "height": 157
+    },
+    {
+      "piece": "makers/john-smith-2002-hem-label",
+      "x": 303,
+      "y": 684,
+      "width": 52,
+      "rotate": -2
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/m/mallorca/old-mallorca-football-shirt-s14876.html",
+    "https://en.wikipedia.org/wiki/RCD_Mallorca"
+  ],
+  "differences": [],
+  "notes": [
+    "The neck of the real shirt is wider and lower than that of the template: it is drawn over it, and the top of the back follows the template.",
+    "The league badge, the flag of the Balearic Islands and the mark of the maker are printed on the sleeves in both shirts photographed. The league badge is worn in the photos and is drawn whole.",
+    "Photos 3 and 4 are of another shirt of the same season, in worse light: the red is that of the main photo.",
+    "The size on the label inside the neck is that of the shirt in the main photo.",
+    "The end of the shirt is not in any photo: the hem is drawn plain."
+  ]
+}

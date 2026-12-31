@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g31-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d3b1f0bcb2599c15",
+    "photo": "c8321bf52095d481",
+    "shirt": "AS Saint-Étienne 1980-81 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second111-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d3b1f0bcb2599c15",
+    "photo": "c8321bf52095d481",
+    "shirt": "AS Saint-Étienne 1980-81 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "reviewer": "p3-first",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "766aafa3586322f6",
+    "photo": "d7a99b1aeac00d10",
+    "shirt": "Aston Villa 1980-81 home",
+    "found": [
+      "Sleeve cuffs: the real cuff has three complete claret stripes on sky blue all round; in the photo render the outermost claret stripe shows only at the two corners of each sleeve end and vanishes along the middle, so both cuffs end in a light blue edge with two stripes (photo)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "fix1-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ceba3a7d15ae1874",
+    "photo": "d7a99b1aeac00d10",
+    "shirt": "Aston Villa 1980-81 home",
+    "found": [
+      "Sleeve cuffs: real has a deep ribbed cuff (height about 0.7 of the crest diameter, see photos .4 and .10, deeper still on the long sleeves in the main photo and .13) with broad, even claret and sky-blue bands; generated has a narrow cuff about 0.35-0.4 of the crest diameter with thin pinstripes (both photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "fix23-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3d2aacf62715b74c",
+    "photo": "d7a99b1aeac00d10",
+    "shirt": "Aston Villa 1980-81 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "second33-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3d2aacf62715b74c",
+    "photo": "d7a99b1aeac00d10",
+    "shirt": "Aston Villa 1980-81 home",
+    "found": [
+      "Neckline below the collar: the real one is a V neck edged with a ribbed claret V band (photos 7 and 13), with no placket. The photo picture draws a polo placket with overlapped flaps that continues below the V, and neither the photo nor the 3d shows the ribbed V band (the 3d is a bare V slit)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "fix45-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d54f211096eef22a",
+    "photo": "d7a99b1aeac00d10",
+    "shirt": "Aston Villa 1980-81 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "second50-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d54f211096eef22a",
+    "photo": "d7a99b1aeac00d10",
+    "shirt": "Aston Villa 1980-81 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  }
+]

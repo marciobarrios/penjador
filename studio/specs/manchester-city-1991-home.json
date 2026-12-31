@@ -3,7 +3,7 @@
   "team": "Manchester City",
   "season": "1991-92",
   "kind": "home",
-  "status": "draft",
+  "status": "approved",
   "cut": "polo",
   "body": [
     {
@@ -25,14 +25,36 @@
       "piece": "patterns/umbro-1991-brush-sleeves"
     },
     {
-      "type": "shape",
-      "color": "#1a1d3a",
-      "path": "M156.300 76.200L175.900 72.500L175 89L133.300 157.700L128.700 154.400L122.600 158.600L123.600 150.700L117.200 155.400L118.100 147.800L112.200 151.600L153 91Z"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1a1d3a",
+          "path": "M220.0 159.7L182.1 147.1L139.6 135.0L99.1 124.8L107.5 124.0L99.2 119.1L107.5 118.7L96.8 113.0L106.4 112.5L95.8 106.0L107.0 105.1L102.8 100.3L115.3 99.0L153.1 108.2L195.5 120.6L235.7 126.1Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1a1d3a",
+          "path": "M202.9 178.2L184.7 173.9L189.7 178.9L180.2 177.7L186.5 183.0L176.9 182.1L183.0 187.9L173.4 186.9L179.5 192.7L169.9 191.7L178.1 199.2L122.3 176.0L64.4 150.3L58.4 94.5L86.9 89.3L93.3 131.1L134.2 148.2Z"
+        }
+      ]
     },
     {
-      "type": "shape",
-      "color": "#1a1d3a",
-      "path": "M129.400 91.300L127.900 84.500L121.900 89L119.200 85L113.700 88.300L82.400 146.900L95.300 213.600L97.400 213.800L102 219L104.100 210.900L109.100 217.600L111.300 210.100L116.400 217.300L103.900 153L130.200 99.400Z"
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1a1d3a",
+          "path": "M192.3 164.4L161.0 150.5L125.3 137.2L90.5 125.6L98.9 125.4L91.1 120.0L99.3 120.2L89.1 113.6L98.7 113.9L88.7 106.6L99.8 106.6L96.0 101.4L108.6 101.1L139.9 111.2L175.5 124.8L210.1 131.3Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1a1d3a",
+          "path": "M186.1 183.6L168.3 177.7L172.9 183.1L163.5 181.1L169.3 187.0L159.8 185.2L165.4 191.5L155.9 189.6L161.5 195.9L152.0 194.1L159.6 202.3L111.4 177.2L61.0 150.1L56.1 94.9L84.6 89.7L92.2 132.1L125.7 150.6Z"
+        }
+      ]
     }
   ],
   "collar": {
@@ -492,8 +514,10 @@
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
     "The print falls at a different height on each shirt in the photos. The one drawn is that of the back in photo 5, which nothing covers.",
-    "The dark mark is only on the wearer's right sleeve in every photo.",
+    "The dark mark is only on the wearer's right sleeve in every photo. It goes round the sleeve, a band open downwards over another open upwards, so what shows depends on how the sleeve is turned: it is drawn as in photo 3, where the shirt hangs straight. In photos 1 and 4 the sleeve is turned and the other legs show, which lean the other way.",
+    "In photo 3 the dark mark is about 0.65 of the width of the word brother. The sleeves of both templates are shorter than the real ones, so the mark is as long as fits between the seam of the shoulder and the hem of the sleeve: its legs are shorter than on the real shirt, and in the 3d picture more so.",
     "The lettering is woven and only shines where the light hits it. In photos 3, 4 and 5 it is clear on the chest and hardly seen lower down, and in photo 1 it goes down to the hem, so it is drawn all over and fainter from the middle down.",
+    "The rows of letters are level, with upright letters: in photo 5 enlarged the small letters and the tips of the chevrons of neighbouring columns are at the same height within some 4 degrees. They look slanted because each word gets smaller from the M to the last C, between the arms of the chevrons.",
     "The neck is drawn buttoned up, as in photos 2, 3 and 4, so the striped cloth under the flap is a narrow wedge. Photo 1 has it open.",
     "The label inside the neck is that of the replicas, as in photos 3 and 4."
   ]

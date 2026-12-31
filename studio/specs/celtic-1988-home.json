@@ -1,0 +1,161 @@
+{
+  "id": "celtic-1988-home",
+  "team": "Celtic",
+  "season": "1988-89",
+  "kind": "home",
+  "status": "approved",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fafaf9"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#1f8443",
+      "bars": [
+        [90, 85],
+        [257, 82],
+        [421, 78.5],
+        [574, 74.5],
+        [723, 77]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1987-celtic-diamonds",
+      "color": "#000000",
+      "opacity": 0.06
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fafaf9"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1f8443",
+      "at": [53, 184],
+      "width": 62
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 940
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1987-celtic-diamonds",
+          "color": "#000000",
+          "opacity": 0.06,
+          "moved": {
+            "from": [490, 396],
+            "to": [120, 216],
+            "rotate": -79.7
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1987-celtic-diamonds",
+          "color": "#000000",
+          "opacity": 0.06,
+          "moved": {
+            "from": [490, 396],
+            "to": [855, 216],
+            "rotate": 79.7
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fafaf9",
+      "at": [10.5],
+      "width": 23
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9cfcb",
+      "at": [22],
+      "width": 1.2
+    }
+  ],
+  "collar": {
+    "color": "#fafaf9",
+    "stand": {
+      "color": "#fafaf9"
+    }
+  },
+  "inside": "#eef1ee",
+  "pieces": [
+    {
+      "piece": "makers/umbro-1987-celtic",
+      "x": 347,
+      "y": 217,
+      "width": 66
+    },
+    {
+      "piece": "crests/celtic-1988",
+      "x": 632,
+      "y": 215,
+      "width": 68
+    },
+    {
+      "piece": "sponsors/cr-smith",
+      "x": 489,
+      "y": 380,
+      "width": 262
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/c/celtic/old-celtic-football-shirt-s100.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of one page, of the shirt of the centenary, worn in 1987-88 and 1988-89: photo 2 is of the cup final of 1988-89, so the crest with the Celtic cross was still worn that season.",
+    "The number of hoops below the sponsor and the colour of the hem change with the size of the shirt; it is drawn as in the main photo, which ends in green.",
+    "The words of the two cup finals (photos 2 to 5), the badges and the signature are left out.",
+    "The label inside the neck cannot be read in any photo: it is drawn as a blank white one."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/celtic-1988-neck-photo",
+            "x": 500.0,
+            "y": 210.0,
+            "width": 240,
+            "height": 280
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "stand", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/celtic-1988-neck-3d",
+            "x": 500.0,
+            "y": 210.0,
+            "width": 240,
+            "height": 280
+          }
+        ]
+      }
+    ]
+  }
+}

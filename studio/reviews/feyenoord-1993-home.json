@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g29-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f3b96e23f9f31759",
+    "photo": "9948ca14be1b7bdf",
+    "shirt": "Feyenoord 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second92-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f3b96e23f9f31759",
+    "photo": "9948ca14be1b7bdf",
+    "shirt": "Feyenoord 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

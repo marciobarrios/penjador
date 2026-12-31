@@ -1,0 +1,342 @@
+{
+  "id": "real-madrid-1997-home",
+  "team": "Real Madrid",
+  "season": "1997-98",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "pattern",
+      "piece": "patterns/kelme-1997-real-madrid"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfc"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d3d4df",
+      "at": [21],
+      "width": 1.2
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "patterns/kelme-1997-triangle",
+      "x": 96.6,
+      "y": 167,
+      "width": 130,
+      "height": 132,
+      "rotate": 79.7
+    },
+    {
+      "piece": "makers/kelme-paw-1997",
+      "x": 96.6,
+      "y": 167,
+      "width": 56,
+      "rotate": 79.7
+    },
+    {
+      "piece": "patterns/kelme-1997-triangle",
+      "x": 878.4,
+      "y": 167,
+      "width": 130,
+      "height": 132,
+      "rotate": -79.7
+    },
+    {
+      "piece": "makers/kelme-paw-1997",
+      "x": 878.4,
+      "y": 167,
+      "width": 56,
+      "rotate": -79.7
+    }
+  ],
+  "collar": {
+    "color": "#8a70cb",
+    "buttoned": true,
+    "placket": "#ececee",
+    "stand": {
+      "color": "#4d2da6"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#e6e7e9",
+            "width": 6,
+            "path": "M563 196L541 233"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kelme-1996-label",
+            "x": 503,
+            "y": 178,
+            "width": 43
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M455 214Q474 222 494 229L532 224L569 212L600 230V330H420V230Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/kelme-1997-neck-mesh",
+            "x": 510,
+            "y": 270,
+            "width": 180,
+            "height": 140
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#4a2a9a",
+            "path": "M452 211Q468 220 487 227Q478 232 477 241L475 288Q473 246 463 232Q457 222 452 211Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fdfdfd",
+            "path": "M487 227Q510 229 532 225L529 226V288H475L477 241Q478 232 487 227Z"
+          },
+          {
+            "type": "line",
+            "color": "#c4c6d2",
+            "width": 1.2,
+            "path": "M566 213L532 225Q510 229 487 227Q478 232 477 241L475 288"
+          },
+          {
+            "type": "line",
+            "color": "#cfd0da",
+            "width": 1.1,
+            "path": "M475 288H529V227"
+          }
+        ],
+        "pieces": []
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#3d2282",
+            "path": "M482.3 248A7.2 7.2 0 1 0 496.7 248A7.2 7.2 0 1 0 482.3 248Z"
+          },
+          {
+            "type": "line",
+            "color": "#6a4fb4",
+            "width": 0.9,
+            "path": "M484.6 248A4.9 4.9 0 1 0 494.4 248A4.9 4.9 0 1 0 484.6 248Z"
+          },
+          {
+            "type": "line",
+            "color": "#8f7cc4",
+            "width": 1.1,
+            "path": "M487.5 248H488.7M490.3 248H491.5"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "patterns/kelme-1997-collar-photo",
+            "x": 505,
+            "y": 167.5,
+            "width": 300,
+            "height": 145
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8f7cc4",
+            "width": 1.1,
+            "path": "M382 145L381 165L397 233L456 213"
+          },
+          {
+            "type": "line",
+            "color": "#8f7cc4",
+            "width": 1.1,
+            "path": "M628 145L627 170L621 231L566 216"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": []
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kelme-1996-label",
+            "x": 498,
+            "y": 135,
+            "width": 39
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M447.6 156.1Q464.7 163.5 482.7 170.0L516.9 165.4L550.2 154.2L578.1 170.9V263.9H416.1V170.9Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/kelme-1997-neck-mesh",
+            "x": 497.1,
+            "y": 208.2,
+            "width": 162.0,
+            "height": 130.3
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#4a2a9a",
+            "path": "M444.9 153.3Q459.3 161.6 476.4 168.1Q468.3 172.8 467.4 181.2L465.6 224.9Q463.8 185.8 454.8 172.8Q449.4 163.5 444.9 153.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fdfdfd",
+            "path": "M476.4 168.1Q497.1 170.0 516.9 166.3L514.2 167.2V224.9H465.6L467.4 181.2Q468.3 172.8 476.4 168.1Z"
+          },
+          {
+            "type": "line",
+            "color": "#c4c6d2",
+            "width": 1.2,
+            "path": "M547.5 155.1L516.9 166.3Q497.1 170.0 476.4 168.1Q468.3 172.8 467.4 181.2L465.6 224.9"
+          },
+          {
+            "type": "line",
+            "color": "#cfd0da",
+            "width": 1.1,
+            "path": "M465.6 224.9H514.2V168.1"
+          }
+        ],
+        "pieces": []
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#3d2282",
+            "path": "M472.1 187.7A6.6 6.6 0 1 0 485.3 187.7A6.6 6.6 0 1 0 472.1 187.7Z"
+          },
+          {
+            "type": "line",
+            "color": "#6a4fb4",
+            "width": 0.9,
+            "path": "M474.2 187.7A4.5 4.5 0 1 0 483.2 187.7A4.5 4.5 0 1 0 474.2 187.7Z"
+          },
+          {
+            "type": "line",
+            "color": "#8f7cc4",
+            "width": 1.1,
+            "path": "M476.7 187.7H477.9M479.5 187.7H480.7"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "patterns/kelme-1997-collar-3d",
+            "x": 500,
+            "y": 114,
+            "width": 300,
+            "height": 140
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8f7cc4",
+            "width": 1,
+            "path": "M398 92L398 111L408 175L449 153"
+          },
+          {
+            "type": "line",
+            "color": "#8f7cc4",
+            "width": 1,
+            "path": "M604 92L604 111L592 169L547 153"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#f6f6f9",
+  "pieces": [
+    {
+      "piece": "makers/kelme-1996",
+      "x": 490,
+      "y": 223,
+      "width": 116,
+      "color": "#54329f"
+    },
+    {
+      "piece": "crests/real-madrid-1997",
+      "x": 491,
+      "y": 298,
+      "width": 73
+    },
+    {
+      "piece": "sponsors/teka-1994",
+      "x": 490,
+      "y": 392,
+      "width": 206,
+      "color": "#54329f"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/real-madrid/old-real-madrid-football-shirt-s5936.html",
+    "https://www.oldfootballshirts.com/en/teams/r/real-madrid/old-real-madrid-football-shirt-s31332.html",
+    "https://www.oldfootballshirts.com/en/teams/r/real-madrid/old-real-madrid-football-shirt-s13095.html",
+    "https://www.oldfootballshirts.com/en/teams/r/real-madrid/old-real-madrid-football-shirt-s34819.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The side panels are plain glossy satin. The bands that the photos show on them are ripples of the cloth, different in each photo: its sheen is drawn with a few soft irregular folds.",
+    "The league and cup badges that some photos show on the sleeve are left out.",
+    "The violet of the prints goes from purple to nearly navy from one photo to another. The one of the main photo is used.",
+    "The words Real Madrid CF are embroidered on the outside of the back of the collar, which is not seen from the front.",
+    "The photos of 1997-98 shirts with the word TAQUY, of the junior line, are not used."
+  ]
+}

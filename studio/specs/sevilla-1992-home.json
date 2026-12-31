@@ -1,0 +1,396 @@
+{
+  "id": "sevilla-1992-home",
+  "team": "Sevilla",
+  "season": "1992-93",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/sevilla-1992-crests",
+      "color": "#e6e8ec"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M402 118C350 165 275 245 203 345L-450 345L-450 -10L402 -10Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M402 118C350 165 275 245 203 345L-450 345L-450 -10L402 -10Z"
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/sevilla-1992-crests-sleeves",
+      "color": "#e6e8ec"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#c5172f",
+          "path": "M262.6 33L348.4 170.2Q336.2 183.0 323.3 196.9L227.1 43Z"
+        },
+        {
+          "type": "shape",
+          "color": "#c5172f",
+          "path": "M191.0 45L301.3 221.5Q289.1 235.6 277.2 249.6L151.1 48Z"
+        },
+        {
+          "type": "line",
+          "color": "#c5172f",
+          "width": 4,
+          "path": "M402 118C350 165 275 245 203 345"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#c5172f",
+          "path": "M262.6 33L348.4 170.2Q336.2 183.0 323.3 196.9L227.1 43Z"
+        },
+        {
+          "type": "shape",
+          "color": "#c5172f",
+          "path": "M191.0 45L301.3 221.5Q289.1 235.6 277.2 249.6L151.1 48Z"
+        },
+        {
+          "type": "line",
+          "color": "#c5172f",
+          "width": 4,
+          "path": "M402 118C350 165 275 245 203 345"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/sevilla-1992-crests-sleeves",
+      "color": "#e6e8ec"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#c5172f",
+          "path": "M262.6 33L348.4 170.2Q336.2 183.0 323.3 196.9L227.1 43Z"
+        },
+        {
+          "type": "shape",
+          "color": "#c5172f",
+          "path": "M191.0 45L301.3 221.5Q289.1 235.6 277.2 249.6L151.1 48Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#c5172f",
+          "path": "M262.6 33L348.4 170.2Q336.2 183.0 323.3 196.9L227.1 43Z"
+        },
+        {
+          "type": "shape",
+          "color": "#c5172f",
+          "path": "M191.0 45L301.3 221.5Q289.1 235.6 277.2 249.6L151.1 48Z"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfd1d6",
+      "at": [22],
+      "width": 1,
+      "opacity": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#c5172f",
+    "trims": [
+      {
+        "from": 0.7,
+        "to": 0.84,
+        "color": "#f7f4f0"
+      }
+    ],
+    "stand": {
+      "color": "#c5172f"
+    },
+    "placket": "#fbfbfb",
+    "buttoned": true
+  },
+  "inside": "#fbfbfb",
+  "pieces": [
+    {
+      "piece": "makers/front-r-1992",
+      "x": 388,
+      "y": 268,
+      "width": 100,
+      "rotate": -7
+    },
+    {
+      "piece": "crests/sevilla-1992",
+      "x": 612,
+      "y": 280,
+      "width": 84
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/front-runner-1992-label",
+            "x": 500,
+            "y": 184.5,
+            "width": 43
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M440 206L458 214Q478 225 500 225.5Q530 225 552 212L572 200L590 352L410 352Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/sevilla-1992-crest",
+            "x": 459,
+            "y": 257,
+            "width": 47,
+            "color": "#e6e8ec"
+          },
+          {
+            "piece": "patterns/sevilla-1992-crest",
+            "x": 505,
+            "y": 257,
+            "width": 47,
+            "color": "#e6e8ec"
+          },
+          {
+            "piece": "patterns/sevilla-1992-crest",
+            "x": 551,
+            "y": 257,
+            "width": 47,
+            "color": "#e6e8ec"
+          },
+          {
+            "piece": "patterns/sevilla-1992-crest",
+            "x": 482,
+            "y": 317,
+            "width": 47,
+            "color": "#e6e8ec"
+          },
+          {
+            "piece": "patterns/sevilla-1992-crest",
+            "x": 528,
+            "y": 317,
+            "width": 47,
+            "color": "#e6e8ec"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d5d3d8",
+            "width": 0.9,
+            "path": "M500 352L530 352L530 227.5"
+          },
+          {
+            "type": "shape",
+            "color": "#c5172f",
+            "path": "M495 225.5L503 225.5L501 352L499.4 352Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d5d3d8",
+            "width": 1.1,
+            "path": "M440 206L458 214Q478 225 500 225.5Q530 225 552 212L572 200"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cfcfd6",
+            "width": 1.1,
+            "path": "M508 238.5C508 232.5 517 232.5 517 238.5C517 244.5 508 244.5 508 238.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcfd6",
+            "width": 1.1,
+            "path": "M508 295.5C508 289.5 517 289.5 517 295.5C517 301.5 508 301.5 508 295.5Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/front-runner-1992-label",
+            "x": 502,
+            "y": 127.42,
+            "width": 37.84
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M430 150L446 152Q474 163.500 502 163.500Q528 163.500 550 150L570 146L592 276L412 276Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/sevilla-1992-crest",
+            "x": 460,
+            "y": 194,
+            "width": 41,
+            "color": "#e6e8ec"
+          },
+          {
+            "piece": "patterns/sevilla-1992-crest",
+            "x": 500.5,
+            "y": 194,
+            "width": 41,
+            "color": "#e6e8ec"
+          },
+          {
+            "piece": "patterns/sevilla-1992-crest",
+            "x": 541,
+            "y": 194,
+            "width": 41,
+            "color": "#e6e8ec"
+          },
+          {
+            "piece": "patterns/sevilla-1992-crest",
+            "x": 480,
+            "y": 250,
+            "width": 41,
+            "color": "#e6e8ec"
+          },
+          {
+            "piece": "patterns/sevilla-1992-crest",
+            "x": 520.5,
+            "y": 250,
+            "width": 41,
+            "color": "#e6e8ec"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d5d3d8",
+            "width": 0.9,
+            "path": "M502 276L528.4 276L528.4 165.5"
+          },
+          {
+            "type": "shape",
+            "color": "#c5172f",
+            "path": "M497 163.5L505 163.5L503 276L501.4 276Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d5d3d8",
+            "width": 1.1,
+            "path": "M430 150L446 152Q474 163.500 502 163.500Q528 163.500 550 150L570 146"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cfcfd6",
+            "width": 1.1,
+            "path": "M510 174.94C510 168.94 519 168.94 519 174.94C519 180.94 510 180.94 510 174.94Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcfd6",
+            "width": 1.1,
+            "path": "M510 225.1C510 219.1 519 219.1 519 225.1C519 231.1 510 231.1 510 225.1Z"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/s/sevilla/old-sevilla-football-shirt-s20406.html",
+    "https://www.oldfootballshirts.com/en/teams/s/sevilla/old-sevilla-football-shirt-s59045.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Two shirts were worn that season. This is the one made by Front Runner, with a red collar and two bars on each sleeve. Another page (s15533) has the plain one made by Bukta, with which it began.",
+    "The crests of the cloth are woven, so on the real shirt they shine or fade with the light. Here they are always slightly grey.",
+    "The real sleeves reach the elbow. The template has shorter ones, so there is less white below the bars.",
+    "The small lines of the label inside the neck cannot be read in the photos, so they are only hinted at.",
+    "The leaves of the real collar almost meet at the top of the placket. Those of the templates stay apart, so more of the white edge of the neck is seen between them."
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "id": "portugal-1996-home",
+  "team": "Portugal",
+  "season": "1996-97",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c02535"
+    },
+    {
+      "type": "shape",
+      "color": "#12936a",
+      "path": "M433 36L217 108L128 130C104 136 88 148 86 170L111 306L118 340L-450 340L-450 -10L433 -10Z"
+    },
+    {
+      "type": "shape",
+      "color": "#12936a",
+      "path": "M542 36L758 108L847 130C871 136 887 148 889 170L864 306L857 340L1425 340L1425 -10L542 -10Z"
+    },
+    {
+      "type": "line",
+      "color": "#1f1b4d",
+      "width": 3.6,
+      "path": "M433 36L217 108L128 130C104 136 88 148 86 170L111 306L118 340"
+    },
+    {
+      "type": "line",
+      "color": "#1f1b4d",
+      "width": 3.6,
+      "path": "M542 36L758 108L847 130C871 136 887 148 889 170L864 306L857 340"
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#8f1826",
+      "width": 1.4
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#94202c",
+      "bars": [[757, 1]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c02535"
+    },
+    {
+      "type": "shape",
+      "color": "#12936a",
+      "path": "M433 36L217 108L128 130C104 136 88 148 86 170L111 306L118 340L-450 340L-450 -10L433 -10Z"
+    },
+    {
+      "type": "shape",
+      "color": "#12936a",
+      "path": "M542 36L758 108L847 130C871 136 887 148 889 170L864 306L857 340L1425 340L1425 -10L542 -10Z"
+    },
+    {
+      "type": "line",
+      "color": "#1f1b4d",
+      "width": 3.6,
+      "path": "M433 36L217 108L128 130C104 136 88 148 86 170L111 306L118 340"
+    },
+    {
+      "type": "line",
+      "color": "#1f1b4d",
+      "width": 3.6,
+      "path": "M542 36L758 108L847 130C871 136 887 148 889 170L864 306L857 340"
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#8f1826",
+      "width": 1.4
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#0a6a4c",
+      "at": [16],
+      "width": 1,
+      "opacity": 0.7
+    }
+  ],
+  "collar": {
+    "color": "#12936a",
+    "stand": {
+      "color": "#0b6d50"
+    },
+    "trims": [
+      {
+        "from": 0.6,
+        "to": 0.635,
+        "color": "#1f1b4d"
+      },
+      {
+        "from": 0.635,
+        "to": 0.76,
+        "color": "#c3202e"
+      },
+      {
+        "from": 0.76,
+        "to": 0.795,
+        "color": "#1f1b4d"
+      }
+    ],
+    "placket": "#c02535",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c02535",
+            "path": "M425 166.0L505 262L585 166.0L595 342L415 342Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#12936a",
+            "path": "M390.0 170L505 308L505 262L428.3 170Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f1b4d",
+            "path": "M401.5 170L505 294.2L505 290.5L404.6 170Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c3202e",
+            "path": "M404.6 170L505 290.5L505 277.6L415.3 170Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f1b4d",
+            "path": "M415.3 170L505 277.6L505 274.0L418.4 170Z"
+          },
+          {
+            "type": "shape",
+            "color": "#12936a",
+            "path": "M620.0 170L505 308L505 262L581.7 170Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f1b4d",
+            "path": "M608.5 170L505 294.2L505 290.5L605.4 170Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c3202e",
+            "path": "M605.4 170L505 290.5L505 277.6L594.7 170Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f1b4d",
+            "path": "M594.7 170L505 277.6L505 274.0L591.6 170Z"
+          },
+          {
+            "type": "line",
+            "color": "#0a5f45",
+            "width": 1,
+            "path": "M428.3 170L505 262L581.7 170"
+          },
+          {
+            "type": "line",
+            "color": "#7d1420",
+            "width": 1,
+            "path": "M390.0 170L505 308.5L620.0 170"
+          },
+          {
+            "type": "shape",
+            "color": "#1f1b4d",
+            "path": "M505 259L542 271.6L505 316L468 271.6Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/portugal-1996-shield",
+            "x": 505,
+            "y": 282.32,
+            "width": 18
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a9adb9",
+            "width": 9,
+            "path": "M420 155L445 153.5L503 155L560 153.5L585 155"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/olympic-1996",
+            "x": 453,
+            "y": 153.90689655172412,
+            "width": 31,
+            "color": "#1f1b4d"
+          },
+          {
+            "piece": "makers/olympic-1996",
+            "x": 504,
+            "y": 155.17368421052632,
+            "width": 31,
+            "color": "#1f1b4d"
+          },
+          {
+            "piece": "makers/olympic-1996",
+            "x": 555,
+            "y": 153.8315789473684,
+            "width": 31,
+            "color": "#1f1b4d"
+          },
+          {
+            "piece": "makers/olympic-1996-portugal-label",
+            "x": 503,
+            "y": 185,
+            "width": 42
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c02535",
+            "path": "M423 107.0L503 207L583 107.0L593 287L413 287Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#12936a",
+            "path": "M396.6 116L503 249L503 207L430.2 116Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f1b4d",
+            "path": "M406.7 116L503 236.4L503 233.0L409.4 116Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c3202e",
+            "path": "M409.4 116L503 233.0L503 221.3L418.8 116Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f1b4d",
+            "path": "M418.8 116L503 221.3L503 217.9L421.5 116Z"
+          },
+          {
+            "type": "shape",
+            "color": "#12936a",
+            "path": "M609.4 116L503 249L503 207L575.8 116Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f1b4d",
+            "path": "M599.3 116L503 236.4L503 233.0L596.6 116Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c3202e",
+            "path": "M596.6 116L503 233.0L503 221.3L587.2 116Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f1b4d",
+            "path": "M587.2 116L503 221.3L503 217.9L584.5 116Z"
+          },
+          {
+            "type": "line",
+            "color": "#0a5f45",
+            "width": 1,
+            "path": "M430.2 116L503 207L575.8 116"
+          },
+          {
+            "type": "line",
+            "color": "#7d1420",
+            "width": 1,
+            "path": "M396.6 116L503 249.5L609.4 116"
+          },
+          {
+            "type": "shape",
+            "color": "#1f1b4d",
+            "path": "M503 204L536 215.8L503 257L470 215.8Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/portugal-1996-shield",
+            "x": 503,
+            "y": 225.64,
+            "width": 18
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a9adb9",
+            "width": 9,
+            "path": "M425 99L446 107.5L470 112L503 113.5L530 112L545 108L566 99"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/olympic-1996",
+            "x": 451,
+            "y": 108.6375,
+            "width": 31,
+            "color": "#1f1b4d"
+          },
+          {
+            "piece": "makers/olympic-1996",
+            "x": 502,
+            "y": 113.65454545454546,
+            "width": 31,
+            "color": "#1f1b4d"
+          },
+          {
+            "piece": "makers/olympic-1996",
+            "x": 553,
+            "y": 104.77142857142857,
+            "width": 31,
+            "color": "#1f1b4d"
+          },
+          {
+            "piece": "makers/olympic-1996-portugal-label",
+            "x": 501,
+            "y": 144,
+            "width": 42
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#a81f2d",
+  "pieces": [
+    {
+      "piece": "patterns/olympic-1996-portugal",
+      "x": 402,
+      "y": 396,
+      "width": 256,
+      "color": "#961b26"
+    },
+    {
+      "piece": "makers/olympic-1996",
+      "x": 381,
+      "y": 250,
+      "width": 82,
+      "color": "#f3eef0"
+    },
+    {
+      "piece": "crests/portugal-1996",
+      "x": 606,
+      "y": 248,
+      "width": 60
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/p/portugal/old-portugal-football-shirt-s4125.html"],
+  "differences": [],
+  "notes": [
+    "The shirt of the photos has no number in the main one; photo 2 is the shirt of a player, with number and the badges of Euro 96 on the sleeves: they are left out.",
+    "The small words of the tape and of the label inside the neck are read from photos 2 and 3; in the main photo the tape is seen paler."
+  ]
+}

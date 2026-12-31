@@ -1,0 +1,54 @@
+[
+  {
+    "reviewer": "g22-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "70444ba2cce45e8e",
+    "photo": "1a15e6720cc010a1",
+    "shirt": "Newcastle United 1997-99 home",
+    "found": [
+      "Crest: the real supporters are two seahorses with clear horse heads in profile (long muzzle, open mouth), and the flag is held by a heraldic lion with mane and paws; ours have short round heads that read as cats or bears, and the flag holder is a smooth round-headed figure like a monkey (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix81-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "133d9d1702ce42bb",
+    "photo": "1a15e6720cc010a1",
+    "shirt": "Newcastle United 1997-99 home",
+    "found": [
+      "Collar (3d): a thin vertical slit of background shows between the right-hand end of the collar and the shoulder (viewer right), with a matching small black bump at the left end; on the real shirt the collar is sewn flush to both shoulders. The photo picture is fine."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix84-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fd48413c77ef409a",
+    "photo": "1a15e6720cc010a1",
+    "shirt": "Newcastle United 1997-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second92-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fd48413c77ef409a",
+    "photo": "1a15e6720cc010a1",
+    "shirt": "Newcastle United 1997-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

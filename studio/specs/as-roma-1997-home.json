@@ -1,0 +1,381 @@
+{
+  "id": "as-roma-1997-home",
+  "team": "AS Roma",
+  "season": "1997-98",
+  "kind": "home",
+  "status": "approved",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#951a34"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/diadora-1997-roma"
+    },
+    {
+      "type": "line",
+      "color": "#6e0f28",
+      "width": 1,
+      "path": "M200 764H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#951a34"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/diadora-1997-roma-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#6e0f28",
+      "at": [13],
+      "width": 1,
+      "opacity": 0.7
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/roma-1997-wolf-sleeve-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/roma-1997-wolf-sleeve-3d"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#951a34",
+    "trims": [
+      {
+        "from": -0.1,
+        "to": 0.5,
+        "color": "#ef7f22"
+      }
+    ],
+    "stand": {
+      "color": "#951a34"
+    }
+  },
+  "inside": "#dcc6d0",
+  "pieces": [
+    {
+      "piece": "makers/diadora-1997",
+      "x": 490,
+      "y": 220,
+      "width": 127,
+      "color": "#f4eff1"
+    },
+    {
+      "piece": "crests/roma-1997",
+      "x": 490,
+      "y": 281,
+      "width": 67
+    },
+    {
+      "piece": "sponsors/ina-assitalia-1997",
+      "x": 490,
+      "y": 404,
+      "width": 180,
+      "color": "#f7f3f4"
+    },
+    {
+      "piece": "crests/roma-1997-word",
+      "x": 490,
+      "y": 715,
+      "width": 80,
+      "color": "#f4eff1"
+    },
+    {
+      "piece": "makers/diadora-1997-side-tag",
+      "x": 768,
+      "y": 500,
+      "width": 8.5
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6d5dd",
+            "path": "M412 158H592V232H412Z"
+          },
+          {
+            "type": "line",
+            "color": "#b48a9b",
+            "width": 0.5,
+            "path": "M442.0 158V232M445.4 158V232M448.8 158V232M452.2 158V232M455.6 158V232M459.0 158V232M462.4 158V232M465.8 158V232M469.2 158V232M472.6 158V232M476.0 158V232M479.4 158V232M482.8 158V232M486.2 158V232M489.6 158V232M493.0 158V232M496.4 158V232M499.8 158V232M503.2 158V232M506.6 158V232M510.0 158V232M513.4 158V232M516.8 158V232M520.2 158V232M523.6 158V232M527.0 158V232M530.4 158V232M533.8 158V232M537.2 158V232M540.6 158V232M544.0 158V232M547.4 158V232M550.8 158V232M554.2 158V232M557.6 158V232M561.0 158V232M442 158.0H562M442 161.4H562M442 164.8H562M442 168.2H562M442 171.6H562M442 175.0H562M442 178.4H562M442 181.8H562M442 185.2H562M442 188.6H562M442 192.0H562M442 195.4H562M442 198.8H562M442 202.2H562M442 205.6H562M442 209.0H562M442 212.4H562M442 215.8H562M442 219.2H562M442 222.6H562M442 226.0H562M442 229.4H562"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "crests/roma-1997-label",
+            "x": 499,
+            "y": 178,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/diadora-1997-tape",
+            "x": 506,
+            "y": 158,
+            "width": 148
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#951a34",
+            "width": 15,
+            "path": "M454.5 178C458.5 202.3 485.5 218 494.5 232L494.5 278M564.5 178C560.5 202.3 533.5 218 524.5 232L509.5 278"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#6e0f28",
+            "width": 1.6,
+            "path": "M447.0 178C451.0 202.3 478.0 218 487.0 232L502 278L517 232C526.0 218 553.0 202.3 557 178"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6d5dd",
+            "path": "M447.0 178C451.0 202.3 478.0 218 487.0 232L502 278L517 232C526.0 218 553.0 202.3 557 178Z"
+          },
+          {
+            "type": "line",
+            "color": "#b48a9b",
+            "width": 0.5,
+            "path": "M447.3 179.0H556.7M448.2 182.4H555.8M449.4 185.8H554.6M450.8 189.2H553.2M452.5 192.6H551.5M454.9 196.0H549.1M457.0 199.4H547.0M459.7 202.8H544.3M462.6 206.2H541.4M466.1 209.6H537.9M469.7 213.0H534.3M473.2 216.4H530.8M476.6 219.8H527.4M479.8 223.2H524.2M483.1 226.6H520.9M485.8 230.0H518.2M448.8 178V184M452.2 178V192M455.6 178V197M459.0 178V201M462.4 178V205M465.8 178V209M469.2 178V212M472.6 178V215M476.0 178V219M479.4 178V222M482.8 178V226M486.2 178V230M489.6 178V232M493.0 178V232M496.4 178V232M499.8 178V232M503.2 178V232M506.6 178V232M510.0 178V232M513.4 178V232M516.8 178V232M520.2 178V227M523.6 178V223M527.0 178V220M530.4 178V216M533.8 178V213M537.2 178V210M540.6 178V206M544.0 178V202M547.4 178V198M550.8 178V193M554.2 178V187"
+          }
+        ]
+      },
+      {
+        "on": ["body", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ee931f",
+            "path": "M487 232L502 278L517 232Z"
+          },
+          {
+            "type": "line",
+            "color": "#b8650c",
+            "width": 0.8,
+            "path": "M487 232H517"
+          },
+          {
+            "type": "line",
+            "color": "#6e0f28",
+            "width": 1.2,
+            "path": "M487 232L502 278L517 232"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#741029",
+            "width": 0.9,
+            "path": "M465 245C467 258 475 278 502 291C529 278 537 258 539 245"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#951a34",
+            "path": "M427 96H456V113H434L427 105ZM546 80H575L577 91L564 103H546Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#951a34",
+            "width": 5,
+            "path": "M573.0 89.6C572.1 91.5 569.8 97.2 567.6 101.2C565.4 105.2 562.4 109.7 559.6 113.7C556.8 117.7 554.7 121.0 550.7 125.3C546.7 129.6 540.4 135.7 535.5 139.6C530.6 143.5 523.8 147.3 521.5 148.8"
+          },
+          {
+            "type": "line",
+            "color": "#ef7f22",
+            "width": 5,
+            "path": "M577.0 92.6C576.1 94.5 573.8 100.2 571.6 104.2C569.4 108.2 566.4 112.7 563.6 116.7C560.8 120.7 558.7 124.0 554.7 128.3C550.7 132.6 544.4 138.7 539.5 142.6C534.6 146.5 527.8 150.3 525.5 151.8"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6d5dd",
+            "path": "M408 121.5H588V150H408Z"
+          },
+          {
+            "type": "line",
+            "color": "#b48a9b",
+            "width": 0.5,
+            "path": "M438.0 121.5V150M441.4 121.5V150M444.8 121.5V150M448.2 121.5V150M451.6 121.5V150M455.0 121.5V150M458.4 121.5V150M461.8 121.5V150M465.2 121.5V150M468.6 121.5V150M472.0 121.5V150M475.4 121.5V150M478.8 121.5V150M482.2 121.5V150M485.6 121.5V150M489.0 121.5V150M492.4 121.5V150M495.8 121.5V150M499.2 121.5V150M502.6 121.5V150M506.0 121.5V150M509.4 121.5V150M512.8 121.5V150M516.2 121.5V150M519.6 121.5V150M523.0 121.5V150M526.4 121.5V150M529.8 121.5V150M533.2 121.5V150M536.6 121.5V150M540.0 121.5V150M543.4 121.5V150M546.8 121.5V150M550.2 121.5V150M553.6 121.5V150M557.0 121.5V150M438 121.5H558M438 124.9H558M438 128.3H558M438 131.7H558M438 135.1H558M438 138.5H558M438 141.9H558M438 145.3H558M438 148.7H558"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "crests/roma-1997-label",
+            "x": 495,
+            "y": 136,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/diadora-1997-tape",
+            "x": 502,
+            "y": 121.5,
+            "width": 116
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#951a34",
+            "path": "M536 106H552V117.6H536Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#951a34",
+            "width": 12,
+            "path": "M460.0 124C464.0 135.7 483.0 136 492.0 150L492.0 190M548.0 124C544.0 135.7 525.0 136 516.0 150L504.0 190"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#6e0f28",
+            "width": 1.6,
+            "path": "M454.0 124C458.0 135.7 477.0 136 486.0 150L498 190L510 150C519.0 136 538.0 135.7 542 124"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6d5dd",
+            "path": "M454.0 124C458.0 135.7 477.0 136 486.0 150L498 190L510 150C519.0 136 538.0 135.7 542 124Z"
+          },
+          {
+            "type": "line",
+            "color": "#b48a9b",
+            "width": 0.5,
+            "path": "M454.4 125.0H541.6M456.7 128.4H539.3M460.7 131.8H535.3M466.6 135.2H529.4M473.2 138.6H522.8M478.5 142.0H517.5M482.4 145.4H513.6M485.4 148.8H510.6M455.0 124V125M458.4 124V130M461.8 124V132M465.2 124V134M468.6 124V136M472.0 124V137M475.4 124V139M478.8 124V142M482.2 124V145M485.6 124V149M489.0 124V150M492.4 124V150M495.8 124V150M499.2 124V150M502.6 124V150M506.0 124V150M509.4 124V150M512.8 124V146M516.2 124V143M519.6 124V140M523.0 124V138M526.4 124V136M529.8 124V134M533.2 124V133M536.6 124V130M540.0 124V127"
+          }
+        ]
+      },
+      {
+        "on": ["body", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ee931f",
+            "path": "M486 150L498 190L510 150Z"
+          },
+          {
+            "type": "line",
+            "color": "#b8650c",
+            "width": 0.8,
+            "path": "M486 150H510"
+          },
+          {
+            "type": "line",
+            "color": "#6e0f28",
+            "width": 1.2,
+            "path": "M486 150L498 190L510 150"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#741029",
+            "width": 0.9,
+            "path": "M464 165C466 178 474 190 498 203C522 190 530 178 532 165"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/r/roma/old-roma-football-shirt-s2851.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the shirt of photos 1 and 2, checked with photos of three more shirts.",
+    "The mark on the front is a view of the Colosseum in the same colour as the cloth: the high back wall behind the crest, the seats, and the front wall with two rows of arches below the sponsor. It was drawn from photos 1 and 3 with more contrast. The crest, the sponsor and the folds hide parts of it, and its smallest lines are simplified.",
+    "The wolf is only on the wearer's left sleeve. The league badge of photo 6 was added for matches and is left out.",
+    "The raglan sleeves are drawn on the body because the template joins the sleeves at the armhole.",
+    "The white Diadora tag sticks out of the side seam. The template cannot go past its outline, so it is drawn lying on the edge.",
+    "Photo 1 was taken from above, so what is high on the shirt looks larger in it and what is low looks smaller. Sizes follow photos 3 and 5, taken straight on: the word Diadora is 0.7 of the width of the INA oval there (0.8 in photo 1), and the words as roma 0.46 (0.33 in photo 1)."
+  ]
+}

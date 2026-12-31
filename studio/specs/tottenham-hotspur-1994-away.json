@@ -1,0 +1,222 @@
+{
+  "id": "tottenham-hotspur-1994-away",
+  "team": "Tottenham Hotspur",
+  "season": "1994-95",
+  "kind": "away",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#1c2042"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1994-tottenham",
+      "color": "#3a2074"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#0e1128",
+          "bars": [[757, 1]]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#0e1128",
+          "bars": [[760, 1]]
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1c2042"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1994-tottenham-sleeve",
+          "color": "#3a2074"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#1c2042",
+    "trims": [
+      {
+        "from": 0.55,
+        "to": 0.71,
+        "color": "#4b2a86"
+      },
+      {
+        "from": 0.8,
+        "to": 1.1,
+        "color": "#f3f4f4"
+      }
+    ],
+    "stand": {
+      "color": "#1c2042"
+    },
+    "placket": "#1c2042",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f4f4",
+            "path": "M430 214L452 205L502 268L508 274L524 306L484 306Z"
+          },
+          {
+            "type": "line",
+            "color": "#0e1128",
+            "width": 5.4,
+            "path": "M452 205L502 268"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f4f4",
+            "path": "M576 214L564 196L502 268L485.5 306L524 306Z"
+          },
+          {
+            "type": "line",
+            "color": "#0e1128",
+            "width": 5.4,
+            "path": "M564 196L502 268L485.5 306"
+          },
+          {
+            "type": "line",
+            "color": "#0e1128",
+            "width": 1.3,
+            "path": "M483 306.5H525"
+          },
+          {
+            "type": "line",
+            "color": "#c9cbd0",
+            "width": 0.8,
+            "path": "M430 214L484 306M576 214L524 306"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-ajax-label",
+            "x": 500,
+            "y": 168,
+            "width": 54
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f4f4",
+            "path": "M436 152L446 146L502 208L508 214L522 243L484 243Z"
+          },
+          {
+            "type": "line",
+            "color": "#0e1128",
+            "width": 5.4,
+            "path": "M446 146L502 208"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f4f4",
+            "path": "M568 150L553 143L502 208L485.5 243L522 243Z"
+          },
+          {
+            "type": "line",
+            "color": "#0e1128",
+            "width": 5.4,
+            "path": "M553 143L502 208L485.5 243"
+          },
+          {
+            "type": "line",
+            "color": "#0e1128",
+            "width": 1.3,
+            "path": "M483 243.5H523"
+          },
+          {
+            "type": "line",
+            "color": "#c9cbd0",
+            "width": 0.8,
+            "path": "M436 152L484 243M568 150L522 243"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-ajax-label",
+            "x": 499,
+            "y": 125,
+            "width": 49
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e3e5ea",
+  "pieces": [
+    {
+      "piece": "makers/umbro-1994",
+      "x": 375,
+      "y": 240,
+      "width": 62,
+      "color": "#f3f4f4"
+    },
+    {
+      "piece": "crests/tottenham-hotspur-1994",
+      "x": 636,
+      "y": 222,
+      "width": 101
+    },
+    {
+      "piece": "sponsors/holsten-1991",
+      "x": 490,
+      "y": 355,
+      "width": 312,
+      "color": "#f3f4f4"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/t/tottenham-hotspur/old-tottenham-hotspur-football-shirt-s3919.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The print is cut from the cloth at a different place on each shirt. The body is traced from photo 3, the sharpest one, so it does not fall in the same place as in the main photo. The part the sleeve covers there, by the armhole, follows the main photo; what lies under the watermark and the last stretch above the hem continue the stripes around them.",
+    "The sleeve of the print is drawn after the photo of the shirt lying flat (photo 2), where it is seen whole.",
+    "Photo 7 has the badges of the Premier League on the sleeves. They are left out: the other shirts have none.",
+    "How bright the purple looks depends on the light. It is drawn dark, as in the main photo and photo 2; photo 3 shows it brighter."
+  ]
+}

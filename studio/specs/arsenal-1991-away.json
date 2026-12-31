@@ -3,7 +3,7 @@
   "team": "Arsenal",
   "season": "1991-93",
   "kind": "away",
-  "status": "draft",
+  "status": "approved",
   "cut": "v",
   "body": [
     {
@@ -326,11 +326,29 @@
   "differences": [],
   "notes": [
     "The first picture is of a remake for sale today; the photos of old shirts were followed where they differ. The Premier League patches of one of them are left out.",
-    "The cloth has a shiny weave with AFC, blocks of stripes and plain wedges; the photos show the motifs but not the whole repeat, so their exact places are approximate.",
-    "The small print of the label inside the neck cannot be read in the photos; it is drawn as lines."
+    "The cloth has a shiny weave with the letters AFC (they can be guessed beside the trefoil and the crest in the close photos), blocks of stripes and plain wedges; the photos show the motifs but not the whole repeat, so their exact places are approximate and the letters are very faint.",
+    "The small print of the label inside the neck cannot be read in the photos; it is drawn as lines.",
+    "In the photo picture the red piping bends slightly where it meets the seam of the sleeve: the shirt photographed for the template has set-in sleeves, not raglan ones."
   ],
   "neck": {
     "photo": [
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cf2030",
+            "width": 3.9,
+            "path": "M264.500 244L266 264L268 288V304L266.500 316L263 337L259 357L254 373L250.500 384L243 403L235.500 424L233 432"
+          },
+          {
+            "type": "line",
+            "color": "#cf2030",
+            "width": 3.9,
+            "path": "M732.500 266L730.500 286V304L731.500 316L734.500 337L738.500 357L743 373L746.500 384L754.500 403L762 424L765 432"
+          }
+        ]
+      },
       {
         "on": ["collar", "stand"],
         "layers": [

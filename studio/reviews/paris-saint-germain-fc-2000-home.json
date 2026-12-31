@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g31-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "21482b530c95d94c",
+    "photo": "60b539b1b422f995",
+    "shirt": "Paris Saint-Germain FC 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second111-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "21482b530c95d94c",
+    "photo": "60b539b1b422f995",
+    "shirt": "Paris Saint-Germain FC 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

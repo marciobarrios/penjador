@@ -1,0 +1,70 @@
+[
+  {
+    "reviewer": "p1a-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8c40232064799888",
+    "photo": "776be47937a2b603",
+    "shirt": "Beşiktaş J.K. 2002-03 home",
+    "found": [
+      "Cloth: the real shirt has two fabrics: a very glossy satin centre panel (between the two black pipings) and sleeves, against clearly matte side panels outside the pipings. Generated shirt is one uniform matte white everywhere, so the panel contrast is lost (photo and 3d).",
+      "Neck label: real Puma tag has a large leaping cat over a wide lowercase-style 'puma' wordmark that fills the white box (cat above the right half). Generated tag has a small cat centred above a small condensed 'PUMA' (photo and 3d). Minor."
+    ],
+    "isRightShirt": true,
+    "guessed": [
+      "Exact shape of the neck label wordmark and its small bottom line (photo is low resolution)",
+      "The rest of the arla sleeve patch text, hidden over the shoulder"
+    ],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix1-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ea914c0182940ebd",
+    "photo": "776be47937a2b603",
+    "shirt": "Beşiktaş J.K. 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second8-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ea914c0182940ebd",
+    "photo": "776be47937a2b603",
+    "shirt": "Beşiktaş J.K. 2002-03 home",
+    "found": [
+      "Body cloth: real is plain glossy white with only creases; photo and 3d show a regular pattern of soft diagonal shadow bands across the body."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix21-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0ddde8260405d414",
+    "photo": "776be47937a2b603",
+    "shirt": "Beşiktaş J.K. 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third29-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0ddde8260405d414",
+    "photo": "776be47937a2b603",
+    "shirt": "Beşiktaş J.K. 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

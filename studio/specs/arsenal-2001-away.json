@@ -1,0 +1,384 @@
+{
+  "id": "arsenal-2001-away",
+  "team": "Arsenal",
+  "season": "2001-02",
+  "kind": "away",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c9ab79"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#8e7040",
+      "start": -448,
+      "every": 4.2,
+      "width": 1.3,
+      "opacity": 0.2
+    },
+    {
+      "type": "shape",
+      "color": "#1c2247",
+      "path": "M232 215C248 245 271 274 272 308C273 362 236 420 190 468L150 468L150 336L197 336C203 300 215 258 232 215Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1c2247",
+      "path": "M743 215C727 245 704 274 703 308C702 362 739 420 785 468L825 468L825 336L778 336C772 300 760 258 743 215Z"
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#c5303a",
+      "width": 4.2
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c9ab79"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#8e7040",
+      "start": 2,
+      "every": 4.2,
+      "width": 1.3,
+      "opacity": 0.2
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M232.5 216C253 244 273 274 274 308C275 362 238 420 192 468L152 468L152 336L199 336C205 300 215 258 232.5 216Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M740.5 215C724.5 245 701.5 274 700.5 308C699.5 362 736.5 420 782.5 468L822.5 468L822.5 336L775.5 336C769.5 300 757.5 258 740.5 215Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M230 215C246 245 269 274 270 308C271 362 234 420 188 468L148 468L148 336L195 336C201 300 213 258 230 215Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M744 215C728 245 705 274 704 308C703 362 740 420 786 468L826 468L826 336L779 336C773 300 761 258 744 215Z"
+        },
+        {
+          "type": "line",
+          "color": "#c5303a",
+          "width": 4.2,
+          "path": "M394 58C298 78 220 190 195 336"
+        },
+        {
+          "type": "line",
+          "color": "#c5303a",
+          "width": 4.2,
+          "path": "M579 58C675 78 753 190 778 336"
+        },
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M35.9 85L44.1 105L51.6 125L58.3 145L64.2 165L69.4 185L73.9 205L77.5 225L80.4 245L82.6 265L84.0 285L84.6 305L84.5 325L83.6 345L-60 345L-60 85Z"
+        },
+        {
+          "type": "line",
+          "color": "#a98c5a",
+          "width": 0.9,
+          "path": "M39.5 85L47.7 105L55.2 125L61.9 145L67.8 165L73.0 185L77.5 205L81.1 225L84.0 245L86.2 265L87.6 285L88.2 305L88.1 325L87.2 345"
+        },
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M943.0 85L934.1 105L926.2 125L919.1 145L912.9 165L907.6 185L903.2 205L899.6 225L896.9 245L895.1 265L894.2 285L894.1 305L894.9 325L896.6 345L1035 345L1035 85Z"
+        },
+        {
+          "type": "line",
+          "color": "#a98c5a",
+          "width": 0.9,
+          "path": "M939.4 85L930.5 105L922.6 125L915.5 145L909.3 165L904.0 185L899.6 205L896.0 225L893.3 245L891.5 265L890.6 285L890.5 305L891.3 325L893.0 345"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M232 215C248 245 271 274 272 308C273 362 236 420 190 468L150 468L150 336L197 336C203 300 215 258 232 215Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M743 215C727 245 704 274 703 308C702 362 739 420 785 468L825 468L825 336L778 336C772 300 760 258 743 215Z"
+        },
+        {
+          "type": "raglan-seam",
+          "color": "#c5303a",
+          "width": 4.2
+        },
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M41.0 85L44.8 105L48.7 125L52.7 145L56.8 165L60.9 185L65.0 205L69.3 225L73.6 245L78.0 265L82.4 285L87.0 305L91.6 325L96.2 345L-60 345L-60 85Z"
+        },
+        {
+          "type": "line",
+          "color": "#a98c5a",
+          "width": 0.9,
+          "path": "M44.6 85L48.4 105L52.3 125L56.3 145L60.4 165L64.5 185L68.6 205L72.9 225L77.2 245L81.6 265L86.0 285L90.6 305L95.2 325L99.8 345"
+        },
+        {
+          "type": "shape",
+          "color": "#1c2247",
+          "path": "M931.5 85L928.7 105L925.7 125L922.5 145L919.0 165L915.2 185L911.2 205L906.9 225L902.4 245L897.7 265L892.7 285L887.4 305L881.9 325L876.1 345L1035 345L1035 85Z"
+        },
+        {
+          "type": "line",
+          "color": "#a98c5a",
+          "width": 0.9,
+          "path": "M927.9 85L925.1 105L922.1 125L918.9 145L915.4 165L911.6 185L907.6 205L903.3 225L898.8 245L894.1 265L889.1 285L883.8 305L878.3 325L872.5 345"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "buttoned": true,
+    "color": "#1c2247",
+    "stand": {
+      "color": "#1c2247"
+    },
+    "placket": "#c9ab79"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9ab79",
+            "path": "M436 205L447 214C462 230 486 257 497.5 275C500.5 281 503 294 505 304C507 294 509.5 281 512.5 275C524 257 548 230 563 214L574 205L574 335L436 335Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a2044",
+            "path": "M472.9 243.0Q505 239 537.1 243.0C527.5 254.3 518.4 265.8 512.5 275.0C509.5 281 507 294 505 304C503 294 500.5 281 497.5 275C491.6 265.8 482.5 254.3 472.9 243.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#927446",
+            "width": 1.5,
+            "path": "M447 214C462 230 486 257 497.5 275C500.5 281 503 294 505 304M505 304C507 294 509.5 281 512.5 275C524 257 548 230 563 214"
+          },
+          {
+            "type": "line",
+            "color": "#a78a58",
+            "width": 1,
+            "path": "M428 240L505 342L582 240"
+          },
+          {
+            "type": "line",
+            "color": "#927446",
+            "width": 1.2,
+            "path": "M505 304L505 310"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#4a4a5a",
+            "width": 0.8,
+            "path": "M491 190L519 190L519 202L491 202ZM491 194L519 194M491 198L519 198M505 190L505 202"
+          },
+          {
+            "type": "line",
+            "color": "#4a4a5a",
+            "width": 1.1,
+            "path": "M492 205.5L518 205.5M495 210L515 210"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/nike",
+            "x": 505,
+            "y": 182,
+            "width": 14,
+            "color": "#3a3d55"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a98c5a",
+            "width": 1.6,
+            "path": "M431 156L450 155L500 157L545 155.5L572 154"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c2247",
+            "path": "M420 62H427.5V86H420ZM561 58H568V82H561Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9ab79",
+            "path": "M440.5 141.5L451.3 150.1C466.0 165.5 489.5 191.4 500.8 208.7C503.7 214.5 506.1 226.9 508.1 236.5C510.1 226.9 512.5 214.5 515.5 208.7C526.7 191.4 550.2 165.5 564.9 150.1L575.7 141.5L575.7 266.3L440.5 266.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a2044",
+            "path": "M476.6 178.0Q508.1 174.1 539.6 178.0C530.2 188.8 521.2 199.9 515.5 208.7C512.5 214.5 510.1 226.9 508.1 236.5C506.1 226.9 503.7 214.5 500.8 208.7C495.0 199.9 486.0 188.8 476.6 178.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#927446",
+            "width": 1.5,
+            "path": "M451.3 150.1C466.0 165.5 489.5 191.4 500.8 208.7C503.7 214.5 506.1 226.9 508.1 236.5M508.1 236.5C510.1 226.9 512.5 214.5 515.5 208.7C526.7 191.4 550.2 165.5 564.9 150.1"
+          },
+          {
+            "type": "line",
+            "color": "#a78a58",
+            "width": 1,
+            "path": "M432.6 175.1L508.1 273.0L583.6 175.1"
+          },
+          {
+            "type": "line",
+            "color": "#927446",
+            "width": 1.2,
+            "path": "M508.1 236.5L508.1 242.3"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#4a4a5a",
+            "width": 0.8,
+            "path": "M486 133L514 133L514 145L486 145ZM486 137L514 137M486 141L514 141M500 133L500 145"
+          },
+          {
+            "type": "line",
+            "color": "#4a4a5a",
+            "width": 1.1,
+            "path": "M487 148.5L513 148.5M490 153L510 153"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/nike",
+            "x": 500,
+            "y": 126,
+            "width": 14,
+            "color": "#3a3d55"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a98c5a",
+            "width": 1.6,
+            "path": "M431 101L450 108L476 112.5L502 113.5L528 111.5L545 107L560 99"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#bd9f6d",
+  "pieces": [
+    {
+      "piece": "makers/nike",
+      "x": 396,
+      "y": 244,
+      "width": 56,
+      "color": "#1c2247"
+    },
+    {
+      "piece": "crests/arsenal-2001-badge",
+      "x": 606,
+      "y": 234,
+      "width": 66
+    },
+    {
+      "piece": "sponsors/sega",
+      "x": 488,
+      "y": 378,
+      "width": 262,
+      "color": "#1c2247"
+    },
+    {
+      "piece": "makers/nike-dri-fit-2001",
+      "x": 693,
+      "y": 704,
+      "width": 31
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/a/arsenal/old-arsenal-football-shirt-s6660.html",
+    "https://commons.wikimedia.org/wiki/File:Arsenal_FC_logo_(2001-2002).svg",
+    "https://commons.wikimedia.org/wiki/File:SEGA_logo_(no_R_mark).svg"
+  ],
+  "differences": [],
+  "notes": [
+    "The gold goes from pale cream to tan in the photos, depending on the light: the drawing has a tone in between.",
+    "The badges of the league and the Champions League on the sleeves are left out.",
+    "The back is longer than the front in the photos and shows below the hem with two navy bands: the template has no such tail.",
+    "Of the print inside the neck only the logo, the box and the lines of text are drawn.",
+    "Measured as shares of the width of the body, laid flat (.2, .7, .9, .18, .21) and hung (main photo, .16, .4): SEGA 0.41-0.45 and 0.47-0.56; from the centre of the swoosh to the centre of the crest 0.32-0.34 and 0.40-0.50; the crest 0.09-0.10 and 0.14-0.16. Against the width of SEGA, laid flat: that distance 0.75-0.79, the crest 0.22-0.25, the swoosh 0.20. Hung shirts look narrower, so the drawing is in between: SEGA 0.46, distance 0.37, crest 0.12.",
+    "How far the neck opens changes the navy piece under the V: a thin spike when it is closed (.5, .21), wide at the top and pinched to a spike when it is open (main photo, .2, .18). It is drawn open, as in the main photo.",
+    "The navy end of the sleeve is 0.04 to 0.08 of the width of SEGA on .2, .7, .14 and .21: it is drawn at 0.06, on the cloth of the sleeve, because the cuff of the template is twice as wide."
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "id": "tottenham-hotspur-1991-home",
+  "team": "Tottenham Hotspur",
+  "season": "1991-92",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1991-tottenham"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#d3d3d7",
+          "bars": [[756, 1]]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#d3d3d7",
+          "bars": [[760, 1]]
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 940
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1991-tottenham",
+          "moved": {
+            "from": [121, 97],
+            "to": [121, 97],
+            "rotate": -10.6
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1991-tottenham",
+          "moved": {
+            "from": [854, 97],
+            "to": [854, 97],
+            "rotate": 10.6
+          }
+        }
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#1c1f45",
+      "path": "M20.7 54.6L43.9 50.4C58.9 88.4 76.7 136.0 71.6 169.5C68.0 188.5 58.6 204.4 50.1 216.2Z"
+    },
+    {
+      "type": "line",
+      "color": "#c6c6cb",
+      "width": 1.1,
+      "path": "M54.7 48.5C63.9 87.5 82.7 135.0 93.6 183.9C101.7 223.1 104.0 263.4 110.9 313.0"
+    },
+    {
+      "type": "shape",
+      "color": "#1c1f45",
+      "path": "M954.3 54.6L931.1 50.4C916.1 88.4 898.3 136.0 903.4 169.5C907.0 188.5 916.4 204.4 924.9 216.2Z"
+    },
+    {
+      "type": "line",
+      "color": "#c6c6cb",
+      "width": 1.1,
+      "path": "M920.3 48.5C911.1 87.5 892.4 135.0 881.4 183.9C873.3 223.1 871.0 263.4 864.1 313.0"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f4f4f3",
+      "at": [2],
+      "width": 18
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/tottenham-hotspur-1991-cuff-left",
+      "x": 54.5,
+      "y": 137.0,
+      "width": 44,
+      "height": 14,
+      "rotate": 79.7
+    },
+    {
+      "piece": "crests/tottenham-hotspur-1991-cuff-right",
+      "x": 920.5,
+      "y": 137.0,
+      "width": 44,
+      "height": 14,
+      "rotate": -79.7
+    }
+  ],
+  "collar": {
+    "color": "#1c1f45",
+    "trims": [
+      {
+        "from": 0.76,
+        "to": 0.9,
+        "color": "#f4f4f4"
+      }
+    ],
+    "stand": {
+      "color": "#1c1f45"
+    },
+    "placket": "#f8f8f7",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f8f7",
+            "path": "M400 60H640V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ececed",
+            "path": "M420 140L582 140L560 195L507 217L489 217L440 195Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1991-label",
+            "x": 500,
+            "y": 171,
+            "width": 54
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1f45",
+            "path": "M420 140L582 140L580 148C580 148 563.3 151.7 555 153C546.7 154.3 539.2 155.3 530 156C520.8 156.7 510 157 500 157C490 157 479.2 156.6 470 156C460.8 155.4 452.5 154.5 445 153.5C437.5 152.5 425 150 425 150Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1f45",
+            "path": "M487.0 215.0L549.0 215.0L550.0 313.0L488.0 313.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f2f2f0",
+            "path": "M487.0 215.0L515.5 215.0L515.7 234.6L515.9 254.2L516.1 268.9L515.3 273.8L513.5 278.7L510.6 283.6L506.8 288.5L502.2 293.4L496.8 298.3L491.9 302.2L487.9 305.2Z"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M489.3 215.0L490.2 302.5"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M491.7 215.0L492.5 300.8"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M494.0 215.0L494.8 298.9"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M496.3 215.0L497.1 297.0"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M498.6 215.0L499.4 295.0"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M500.9 215.0L501.7 292.9"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M503.3 215.0L504.0 290.6"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M505.6 215.0L506.3 288.1"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M507.9 215.0L508.6 285.3"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M510.2 215.0L510.9 282.1"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M512.6 215.0L513.2 278.2"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M514.9 215.0L515.5 272.2"
+          },
+          {
+            "type": "line",
+            "color": "#0f1130",
+            "width": 1,
+            "path": "M515.6 219.9L516.1 268.9"
+          },
+          {
+            "type": "line",
+            "color": "#0f1130",
+            "width": 0.9,
+            "path": "M488.0 313.0L550.0 313.0"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/tottenham-hotspur-1991-placket",
+            "x": 530,
+            "y": 301,
+            "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1f45",
+            "path": "M425 140C425 140 428 153.8 430 160C432 166.2 434.2 171.8 437 177C439.8 182.2 442.8 186.7 447 191C451.2 195.3 455.6 199.4 462 203C468.8 206.8 494 215 494 215L493 218.500C493 218.500 456.7 222.3 447 224C440.4 225 430 227.500 430 227.500L425 140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1c1f45",
+            "path": "M577 140C577 140 573.2 155.3 571 162C568.8 168.7 567 174.7 564 180C561 185.3 558 189.8 553 194C548 198.2 541.8 202.1 534 205.5C526.2 208.9 500 215 500 215L501 218.500C501 218.500 536.5 222.4 546 224C552.5 225.1 557.3 225.5 563 226.5C568.7 227.5 580 230 580 230L577 140Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#4a4e70",
+            "path": "M507.3 232A5.3 5.3 0 1 1 496.7 232A5.3 5.3 0 1 1 507.3 232Z"
+          },
+          {
+            "type": "shape",
+            "color": "#10122a",
+            "path": "M506.6 232A4.6 4.6 0 1 1 497.4 232A4.6 4.6 0 1 1 506.6 232Z"
+          },
+          {
+            "type": "shape",
+            "color": "#5a5e80",
+            "path": "M500.4 231.6h1v1h-1ZM502.8 231.6h1v1h-1Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f8f7",
+            "path": "M400 60H640V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ececed",
+            "path": "M420 80L582 80L556 140L508 157L491 157L440 140Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1991-label",
+            "x": 499,
+            "y": 125,
+            "width": 49
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1f45",
+            "path": "M429 93L446 98V104.5L438 99.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1f45",
+            "path": "M490.0 155.5L549.0 157.0L552.4 248.5L493.5 247.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f2f2f0",
+            "path": "M490.0 155.5L517.1 156.2L517.8 174.5L518.5 192.8L519.0 206.5L518.5 211.1L516.8 215.6L514.2 220.1L510.8 224.6L506.5 229.0L501.5 233.5L496.9 237.0L493.2 239.7Z"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M492.2 155.6L495.3 237.3"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M494.4 155.6L497.5 235.7"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M496.6 155.7L499.6 234.0"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M498.9 155.7L501.8 232.3"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M501.1 155.8L503.9 230.5"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M503.3 155.8L506.0 228.6"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M505.5 155.9L508.2 226.5"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M507.7 155.9L510.3 224.2"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M509.9 156.0L512.4 221.6"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M512.1 156.1L514.5 218.7"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M514.3 156.1L516.6 215.1"
+          },
+          {
+            "type": "line",
+            "color": "#23264c",
+            "width": 1.05,
+            "path": "M516.5 156.2L518.6 209.6"
+          },
+          {
+            "type": "line",
+            "color": "#0f1130",
+            "width": 1,
+            "path": "M517.3 160.8L519.0 206.5"
+          },
+          {
+            "type": "line",
+            "color": "#0f1130",
+            "width": 0.9,
+            "path": "M493.5 247.0L552.4 248.5"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/tottenham-hotspur-1991-placket",
+            "x": 533,
+            "y": 238,
+            "width": 30,
+            "rotate": 1.5
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1f45",
+            "path": "M424 92C424 92 432.5 110.3 436 117C439.1 123 441.3 127.7 445 132C448.7 136.3 452.1 140.1 458 143C465.5 146.7 496 155 496 155L495 158C495 158 460.8 158 452.5 159C447.4 159.5 440 163 440 163L424 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1c1f45",
+            "path": "M566 90C566 90 559.2 105.7 556 112C552.8 118.3 550.8 123 547 128C543.2 133 539.4 137.8 533 142C526.4 146.3 502 155 502 155L503 158C503 158 534.4 156.2 542.5 157C548 157.4 556 161.500 556 161.500L566 90Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#4a4e70",
+            "path": "M510.0 172A5.0 5.0 0 1 1 500.0 172A5.0 5.0 0 1 1 510.0 172Z"
+          },
+          {
+            "type": "shape",
+            "color": "#10122a",
+            "path": "M509.3 172A4.3 4.3 0 1 1 500.7 172A4.3 4.3 0 1 1 509.3 172Z"
+          },
+          {
+            "type": "shape",
+            "color": "#5a5e80",
+            "path": "M503.4 171.6h1v1h-1ZM505.8 171.6h1v1h-1Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1f45",
+            "path": "M446.6 101.5A3.6 3.6 0 1 1 439.4 101.5A3.6 3.6 0 1 1 446.6 101.5Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#ececed",
+  "pieces": [
+    {
+      "piece": "makers/umbro-1991",
+      "x": 377,
+      "y": 247,
+      "width": 52,
+      "color": "#1c1f45"
+    },
+    {
+      "piece": "crests/tottenham-hotspur-1991",
+      "x": 611,
+      "y": 240,
+      "width": 59
+    },
+    {
+      "piece": "sponsors/holsten-1991",
+      "x": 492,
+      "y": 351,
+      "width": 309,
+      "color": "#14172f"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/t/tottenham-hotspur/old-tottenham-hotspur-football-shirt-s20107.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Photo 7 shows the shirt with the words of the 1991 cup final under the crest. They are left out: the shirt of the season has none.",
+    "The weave is drawn with a little more contrast than most photos, which show it only where the light comes from the side.",
+    "The word SPURS goes round the fold of the sleeve, so only part of it is seen from the front, as in the main photo: its end on the left and its start on the right.",
+    "The button is dark navy, as in photos 2 and 3."
+  ]
+}

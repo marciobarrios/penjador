@@ -1,0 +1,486 @@
+{
+  "id": "s-l-benfica-1993-home",
+  "status": "approved",
+  "team": "S.L. Benfica",
+  "season": "1993-94",
+  "kind": "home",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#df1a22"
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#f6f3f2",
+          "width": 2.6,
+          "path": "M340 60C318 84 262 112 232 160C214 192 207 250 206 332"
+        },
+        {
+          "type": "line",
+          "color": "#f6f3f2",
+          "width": 2.6,
+          "path": "M635 60 C657 84 713 112 743 160 C761 192 768 250 769 332"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#f6f3f2",
+          "width": 2.6,
+          "path": "M340 60C318 84 288 104 268 134C261 150 263 175 262 192C260 232 242 290 230 330"
+        },
+        {
+          "type": "line",
+          "color": "#f6f3f2",
+          "width": 2.6,
+          "path": "M635 60 C657 84 687 104 707 134 C714 150 712 175 713 192 C715 232 733 290 745 330"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#b3121a",
+      "bars": [[767, 0.8]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#df1a22"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f7f6f7",
+      "at": [11],
+      "width": 26
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#ecc9d2",
+      "at": [11],
+      "width": 11,
+      "opacity": 0.7,
+      "dash": [1.6, 1.2]
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "patterns/benfica-1993-sleeve-chevron",
+      "x": 153.0,
+      "y": 101.4,
+      "width": 92,
+      "height": 50,
+      "rotate": 79.4
+    },
+    {
+      "piece": "patterns/benfica-1993-sleeve-chevron",
+      "x": 822.0,
+      "y": 101.4,
+      "width": 92,
+      "height": 50,
+      "rotate": -79.4
+    },
+    {
+      "piece": "patterns/benfica-1993-sleeve-chevron",
+      "x": 103.9,
+      "y": 110.6,
+      "width": 92,
+      "height": 50,
+      "rotate": 79.4
+    },
+    {
+      "piece": "patterns/benfica-1993-sleeve-chevron",
+      "x": 871.1,
+      "y": 110.6,
+      "width": 92,
+      "height": 50,
+      "rotate": -79.4
+    },
+    {
+      "piece": "patterns/benfica-1993-knit-chevrons",
+      "x": 53.3,
+      "y": 158.6,
+      "width": 13,
+      "rotate": 169.7
+    },
+    {
+      "piece": "patterns/benfica-1993-knit-chevrons",
+      "x": 921.7,
+      "y": 158.6,
+      "width": 13,
+      "rotate": -169.7
+    },
+    {
+      "piece": "patterns/benfica-1993-knit-chevrons",
+      "x": 71.6,
+      "y": 258.9,
+      "width": 13,
+      "rotate": 169.7
+    },
+    {
+      "piece": "patterns/benfica-1993-knit-chevrons",
+      "x": 903.4,
+      "y": 258.9,
+      "width": 13,
+      "rotate": -169.7
+    }
+  ],
+  "collar": {
+    "color": "#f7f6f7",
+    "trims": [
+      {
+        "from": 0.42,
+        "to": 0.8,
+        "color": "#f1e3ea"
+      }
+    ],
+    "stand": {
+      "color": "#f7f6f7"
+    },
+    "placket": "#df1a22",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#df1a22",
+            "path": "M400 60H640V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/hummel-1993-benfica-label",
+            "x": 492,
+            "y": 187,
+            "width": 48
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f6f5f6",
+            "width": 14,
+            "path": "M420 148L445 152L470 155L501 156L532 155L557 152L582 148"
+          },
+          {
+            "type": "line",
+            "color": "#f6f5f6",
+            "width": 12,
+            "path": "M420 143L445 146L470 148L501 149L532 148L557 146L582 142"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/benfica-1993-neck-word",
+            "x": 443,
+            "y": 152,
+            "width": 33
+          },
+          {
+            "piece": "patterns/benfica-1993-neck-word",
+            "x": 487,
+            "y": 155.5,
+            "width": 33
+          },
+          {
+            "piece": "patterns/benfica-1993-neck-word",
+            "x": 531,
+            "y": 155.5,
+            "width": 33
+          },
+          {
+            "piece": "patterns/benfica-1993-neck-word",
+            "x": 570,
+            "y": 150,
+            "width": 33
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1ebf0",
+            "path": "M412 214L412 220L500 306L588 220L588 214Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfafb",
+            "path": "M466 212H534L534 275.1L500 306L466 275.1Z"
+          },
+          {
+            "type": "line",
+            "color": "#df1a22",
+            "width": 3.4,
+            "path": "M464 212L464 273.3M536 212L536 273.3"
+          },
+          {
+            "type": "line",
+            "color": "#c9c3c8",
+            "width": 0.8,
+            "path": "M412 220L500 306L588 220"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f6f7",
+            "path": "M425 140C425 140 428 153.8 430 160C432 166.2 434.2 171.8 437 177C439.8 182.2 442.8 186.7 447 191C451.2 195.3 455.6 199.4 462 203C468.8 206.8 494 215 494 215L493 218.5C493 218.5 456.7 222.3 447 224C440.4 225 430 227.5 430 227.5L425 140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f6f7",
+            "path": "M577 140C577 140 573.2 155.3 571 162C568.8 168.7 567 174.7 564 180C561 185.3 558 189.8 553 194C548 198.2 541.8 202.1 534 205.5C526.2 208.9 500 215 500 215L501 218.5C501 218.5 536.5 222.4 546 224C552.5 225.1 557.3 225.5 563 226.5C568.7 227.5 580 230 580 230L577 140Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d8202a",
+            "path": "M502 231A5 5 0 1 1 492 231A5 5 0 1 1 502 231Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "patterns/benfica-1993-knit-chevrons",
+            "x": 398,
+            "y": 150,
+            "width": 17,
+            "rotate": 12
+          },
+          {
+            "piece": "patterns/benfica-1993-knit-chevrons",
+            "x": 420,
+            "y": 212,
+            "width": 17,
+            "rotate": -28
+          },
+          {
+            "piece": "patterns/benfica-1993-knit-chevrons",
+            "x": 604,
+            "y": 150,
+            "width": 17,
+            "rotate": -12
+          },
+          {
+            "piece": "patterns/benfica-1993-knit-chevrons",
+            "x": 588,
+            "y": 214,
+            "width": 17,
+            "rotate": 28
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#df1a22",
+            "path": "M400 60H640V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/hummel-1993-benfica-label",
+            "x": 493,
+            "y": 134,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f6f5f6",
+            "width": 13,
+            "path": "M425 97L446 107L470 112L501 113.5L532 112L556 107L577 97"
+          },
+          {
+            "type": "line",
+            "color": "#f6f5f6",
+            "width": 11,
+            "path": "M538 105L560 98L582 88"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/benfica-1993-neck-word",
+            "x": 455,
+            "y": 109.5,
+            "width": 29
+          },
+          {
+            "piece": "patterns/benfica-1993-neck-word",
+            "x": 491,
+            "y": 113,
+            "width": 29
+          },
+          {
+            "piece": "patterns/benfica-1993-neck-word",
+            "x": 527,
+            "y": 111.5,
+            "width": 29
+          },
+          {
+            "piece": "patterns/benfica-1993-neck-word",
+            "x": 558,
+            "y": 106,
+            "width": 29
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1ebf0",
+            "path": "M425 154L425 160L501 240L577 160L577 154Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfafb",
+            "path": "M472 152H530L530 211.8L501 240L472 211.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#df1a22",
+            "width": 3.4,
+            "path": "M470 152L470 209.8M532 152L532 209.8"
+          },
+          {
+            "type": "line",
+            "color": "#c9c3c8",
+            "width": 0.8,
+            "path": "M425 160L501 240L577 160"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f6f7",
+            "path": "M424 92C424 92 432.5 110.3 436 117C439.1 123 441.3 127.7 445 132C448.7 136.3 452.1 140.1 458 143C465.5 146.7 496 155 496 155L495 158C495 158 460.8 158 452.5 159C447.4 159.5 440 163 440 163L424 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f6f7",
+            "path": "M566 90C566 90 559.2 105.7 556 112C552.8 118.3 550.8 123 547 128C543.2 133 539.4 137.8 533 142C526.4 146.3 502 155 502 155L503 158C503 158 534.4 156.2 542.5 157C548 157.4 556 161.5 556 161.5L566 90Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d8202a",
+            "path": "M503 171A5 5 0 1 1 493 171A5 5 0 1 1 503 171Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "patterns/benfica-1993-knit-chevrons",
+            "x": 404,
+            "y": 110,
+            "width": 15,
+            "rotate": 10
+          },
+          {
+            "piece": "patterns/benfica-1993-knit-chevrons",
+            "x": 425,
+            "y": 160,
+            "width": 15,
+            "rotate": -28
+          },
+          {
+            "piece": "patterns/benfica-1993-knit-chevrons",
+            "x": 597,
+            "y": 108,
+            "width": 15,
+            "rotate": -10
+          },
+          {
+            "piece": "patterns/benfica-1993-knit-chevrons",
+            "x": 577,
+            "y": 160,
+            "width": 15,
+            "rotate": 28
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#df1a22",
+  "pieces": [
+    {
+      "piece": "makers/hummel-1990",
+      "x": 334,
+      "y": 262,
+      "width": 132,
+      "color": "#f6f3f2"
+    },
+    {
+      "piece": "crests/benfica-1993",
+      "x": 650,
+      "y": 262,
+      "width": 90
+    },
+    {
+      "piece": "sponsors/casino-estoril-1993",
+      "x": 487,
+      "y": 430,
+      "width": 245,
+      "color": "#f3efee"
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/b/benfica/old-benfica-football-shirt-s79108.html"],
+  "differences": [],
+  "notes": [
+    "There is one photo of an original. The shirt of 1992-93 has the same sponsor, but another collar and other trims: not followed.",
+    "The small print of the label inside the neck is taken from the photo as far as it can be read; a paper tag that hides part of the tape is left out."
+  ]
+}

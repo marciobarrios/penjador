@@ -1,0 +1,328 @@
+{
+  "id": "real-sociedad-1986-home",
+  "team": "Real Sociedad",
+  "season": "1986-87",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#faf9f5"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#2149b3",
+      "bars": [
+        [184, 68],
+        [320, 68],
+        [456, 68],
+        [592, 68],
+        [728, 68]
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#faf9f5",
+          "path": "M402 118C350 165 275 245 203 345L-450 345L-450 -10L402 -10Z"
+        },
+        {
+          "type": "line",
+          "color": "#cfcecb",
+          "width": 1.2,
+          "path": "M402 118C350 165 275 245 203 345"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#faf9f5",
+          "path": "M402 118C350 165 275 245 203 345L-450 345L-450 -10L402 -10Z"
+        },
+        {
+          "type": "line",
+          "color": "#cfcecb",
+          "width": 1.2,
+          "path": "M402 118C350 165 275 245 203 345"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#25409a",
+          "at": [11.5, 29, 46.5],
+          "width": 9.1
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#25409a",
+          "at": [18.5, 36, 53.5],
+          "width": 9.1
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#faf9f5"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#25409a",
+          "at": [11.5, 29, 46.5],
+          "width": 9.1
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#25409a",
+          "at": [18.5, 36, 53.5],
+          "width": 9.1
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9c8c6",
+      "at": [25],
+      "width": 1,
+      "opacity": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#faf9f5",
+    "stand": {
+      "color": "#faf9f5"
+    },
+    "placket": "#faf9f5",
+    "buttoned": true
+  },
+  "inside": "#faf9f5",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil",
+      "x": 422,
+      "y": 246,
+      "width": 54,
+      "color": "#23509f"
+    },
+    {
+      "piece": "makers/registered-mark",
+      "x": 446,
+      "y": 229,
+      "width": 6,
+      "color": "#23509f"
+    },
+    {
+      "piece": "crests/real-sociedad-1986",
+      "x": 626,
+      "y": 256,
+      "width": 58
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#faf9f5",
+            "path": "M380 60L640 60L640 450L380 450Z"
+          },
+          {
+            "type": "shape",
+            "color": "#93a0d4",
+            "path": "M471 120L538 120L538 330L471 330Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f2ec",
+            "path": "M420 140L590 140L590 160Q505 169 420 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e6e8e0",
+            "path": "M484 163L512 163L511 199L483 199Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-trefoil",
+            "x": 497.5,
+            "y": 181,
+            "width": 17,
+            "color": "#a9bdb0"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#faf9f5",
+            "path": "M380 180L640 180L640 400L380 400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2149b3",
+            "path": "M463 180L529.5 180L529.5 400L463 400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#faf9f5",
+            "path": "M446 200C452 230 484 262 505 284C526 262 558 230 564 200Z"
+          },
+          {
+            "type": "shape",
+            "color": "#93a0d4",
+            "path": "M471 199L538 199L538 249L505 284L471 249Z"
+          },
+          {
+            "type": "shape",
+            "color": "#faf9f5",
+            "path": "M424 206L446 206C452 230 484 262 505 284L505 301C478 282 440 252 424 222Z"
+          },
+          {
+            "type": "shape",
+            "color": "#faf9f5",
+            "path": "M586 206L564 206C558 230 526 262 505 284L505 301C532 282 570 252 586 222Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c8c6",
+            "width": 1,
+            "path": "M446 206C452 230 484 262 505 284C526 262 558 230 564 206M424 222C440 252 478 282 505 301C532 282 570 252 586 222M505 284L505 301"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#faf9f5",
+            "path": "M393.5 12.7L617.1 12.7L617.1 363.7L393.5 363.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#93a0d4",
+            "path": "M470 66.7L530.2 66.7L530.2 255.7L470 255.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f2ec",
+            "path": "M427.9 84.7L574.1 84.7L574.1 102.7Q501 110.8 427.9 102.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e6e8e0",
+            "path": "M482.9 105.4L507 105.4L506.2 137.8L482.1 137.8Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-trefoil",
+            "x": 494.6,
+            "y": 121.6,
+            "width": 15.0,
+            "color": "#a9bdb0"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#faf9f5",
+            "path": "M393.5 120.7L617.1 120.7L617.1 318.7L393.5 318.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2149b3",
+            "path": "M470.9 120.7L529 120.7L529 318.7L470.9 318.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#faf9f5",
+            "path": "M450.3 138.7C455.4 165.7 482.9 194.5 501 214.3C519.1 194.5 546.6 165.7 551.7 138.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#93a0d4",
+            "path": "M470 137.8L530.2 137.8L530.2 182.8L501 214.3L470 182.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#faf9f5",
+            "path": "M431.3 144.1L450.3 144.1C455.4 165.7 482.9 194.5 501 214.3L501 229.6C477.8 212.5 445.1 185.5 431.3 158.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#faf9f5",
+            "path": "M570.7 144.1L551.7 144.1C546.6 165.7 519.1 194.5 501 214.3L501 229.6C524.2 212.5 556.9 185.5 570.7 158.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c8c6",
+            "width": 1,
+            "path": "M450.3 144.1C455.4 165.7 482.9 194.5 501 214.3C519.1 194.5 546.6 165.7 551.7 144.1M431.3 158.5C445.1 185.5 477.8 212.5 501 229.6C524.2 212.5 556.9 185.5 570.7 158.5M501 214.3L501 229.6"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/real-sociedad/old-real-sociedad-football-shirt-s34649.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The page has two versions of 1986-87: most have white sleeves, and photos 6 to 9 have blue stripes along the sleeves. The one drawn has white sleeves, as the main photo.",
+    "The blue looks lilac, bright or navy from one photo to another. It follows the main photo.",
+    "The label inside the neck has faded in every photo, so only its shape and a pale trefoil are drawn."
+  ]
+}

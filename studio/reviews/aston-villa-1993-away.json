@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g23-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "957c72c2fa78c211",
+    "photo": "bf6c902228dd988e",
+    "shirt": "Aston Villa 1993-95 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second77-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "957c72c2fa78c211",
+    "photo": "bf6c902228dd988e",
+    "shirt": "Aston Villa 1993-95 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

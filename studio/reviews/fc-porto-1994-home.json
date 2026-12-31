@@ -1,0 +1,41 @@
+[
+  {
+    "reviewer": "p3-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8953381faff7a52b",
+    "photo": "6c190712a2fb8a7e",
+    "shirt": "FC Porto 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [
+      "inside neck label (the mannequin covers it, no photo shows it)",
+      "full layout of the sleeve stripes and of the second sleeve (only one is partly visible)"
+    ],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "second2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8953381faff7a52b",
+    "photo": "6c190712a2fb8a7e",
+    "shirt": "FC Porto 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "third11-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8953381faff7a52b",
+    "photo": "6c190712a2fb8a7e",
+    "shirt": "FC Porto 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

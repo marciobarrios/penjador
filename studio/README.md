@@ -94,6 +94,8 @@ not a difference to correct: it goes to `notes`, with the reason, and the person
 
 ## Necks and ends of sleeves
 
+- Every new shirt has `"looseSleeves": true`, which gives the 3D picture sleeves that end wide open. Do not add it to the
+  shirts drawn without it: their pictures were already reviewed.
 - Short sleeves end open and flat, in both pictures: hardly any of these shirts gathers them with elastic. `cuffs` is only
   the colour of the band at the end.
 - The trims of a folded collar follow its long outer edge, as they are knitted. `collar.stand` is the back of the

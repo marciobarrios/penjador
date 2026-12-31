@@ -3,7 +3,7 @@
   "team": "Newcastle United",
   "season": "1987-88",
   "kind": "home",
-  "status": "draft",
+  "status": "approved",
   "cut": "v",
   "body": [
     {
@@ -35,12 +35,58 @@
       "piece": "patterns/umbro-1987-chequer",
       "color": "#7d8492",
       "opacity": 0.04
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#d0d3d7",
+          "bars": [
+            [750, 0.9],
+            [754.5, 0.9]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#d0d3d7",
+          "bars": [
+            [757, 0.9],
+            [762.5, 0.9]
+          ]
+        }
+      ]
     }
   ],
   "sleeves": [
     {
       "type": "fill",
       "color": "#fbfbfb"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "fill",
+              "color": "#e8e8ea"
+            }
+          ]
+        }
+      ]
     },
     {
       "type": "group",
@@ -123,17 +169,13 @@
       },
       {
         "on": ["inside", "stand"],
-        "layers": [
+        "pieces": [
           {
-            "type": "shape",
-            "color": "#efe9d8",
-            "path": "M466 103L503 105L502 141L465 139Z"
-          },
-          {
-            "type": "line",
-            "color": "#d3ccb8",
-            "width": 0.8,
-            "path": "M465.600 122L502.500 124"
+            "piece": "makers/umbro-1987-newcastle-label",
+            "x": 484,
+            "y": 120.5,
+            "width": 39,
+            "rotate": 2
           }
         ]
       },
@@ -217,17 +259,13 @@
       },
       {
         "on": ["inside", "stand"],
-        "layers": [
+        "pieces": [
           {
-            "type": "shape",
-            "color": "#efe9d8",
-            "path": "M470 103L502 104L501 134L469 133Z"
-          },
-          {
-            "type": "line",
-            "color": "#d3ccb8",
-            "width": 0.8,
-            "path": "M469.500 118L501.500 119"
+            "piece": "makers/umbro-1987-newcastle-label",
+            "x": 485.5,
+            "y": 117,
+            "width": 33,
+            "rotate": 1.5
           }
         ]
       },
@@ -336,8 +374,9 @@
   ],
   "differences": [],
   "notes": [
+    "In the photo picture the light on the wearer's right sleeve is so strong that it turned the white cloth flat. That sleeve is drawn a little darker there, so that the weave shows as on the other one.",
     "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
-    "Drawn with the short sleeves and flat hems of the second photo, and with the sponsor of the first one, which has long sleeves.",
-    "The label inside the neck cannot be read in the photos, so it is drawn plain."
+    "Drawn with the short sleeves and flat hems of the second photo, and with the sponsor of the first one, which has long sleeves. The white ribbed cuffs with black lines are only of the long-sleeved shirt: the short sleeves in the second photo have none, and end in the stripes with two lines of stitches, as drawn.",
+    "The label inside the neck is folded in the photos: only a dark logo, some small marks and what looks like ENGLAND up its side can be made out. It is drawn flat, with Umbro's logo of those years."
   ]
 }

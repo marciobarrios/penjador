@@ -1,0 +1,468 @@
+{
+  "id": "rcd-espanyol-1987-home",
+  "team": "RCD Espanyol",
+  "season": "1987-89",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfa"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#24298f",
+      "bars": [
+        [259, 93],
+        [445, 93],
+        [631, 93]
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfa",
+          "path": "M396 96C374 119 354 136 336 152C300 185 262 222 205 274L150 274L150 0L396 0Z"
+        },
+        {
+          "type": "line",
+          "color": "#c3c6d6",
+          "width": 1.2,
+          "path": "M396 96C374 119 354 136 336 152C300 185 262 222 205 274"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfa",
+          "path": "M396 96C374 119 354 136 336 152C300 185 262 222 205 274L150 274L150 0L396 0Z"
+        },
+        {
+          "type": "line",
+          "color": "#c3c6d6",
+          "width": 1.2,
+          "path": "M396 96C374 119 354 136 336 152C300 185 262 222 205 274"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#24298f",
+      "at": [57],
+      "width": 28
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/massana-1987-sleeve",
+          "color": "#24298f",
+          "at": 13,
+          "width": 44,
+          "every": 70,
+          "starts": [96, 500]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/massana-1987-sleeve",
+          "color": "#24298f",
+          "at": 13,
+          "width": 44,
+          "every": 57,
+          "starts": [83, 500]
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfa"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#24298f",
+      "at": [57],
+      "width": 28
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/massana-1987-sleeve",
+          "color": "#24298f",
+          "at": 13,
+          "width": 44,
+          "every": 54,
+          "starts": [500, 10]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-repeat",
+          "piece": "makers/massana-1987-sleeve",
+          "color": "#24298f",
+          "at": 13,
+          "width": 44,
+          "every": 60,
+          "starts": [500, 28]
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#a9aeca",
+      "at": [14],
+      "width": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#fbfbfa",
+    "stand": {
+      "color": "#24298f"
+    },
+    "placket": "#24298f",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#24298f",
+            "path": "M418.5 95H427V150H428.5ZM581.5 94H575V150H573.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#24298f",
+            "path": "M446 226L470 264L500 311L534 264L562 226L537 226L503 266L500 268L497 266L463 226Z"
+          },
+          {
+            "type": "shape",
+            "color": "#7ba4cb",
+            "path": "M463 226L497 266L500 268L503 266L537 226Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#24298f",
+            "path": "M440 218Q470 267.5 500 311Q534 267.5 568 218L556 204L452 204Z"
+          },
+          {
+            "type": "shape",
+            "color": "#7ba4cb",
+            "path": "M444 201L448 206Q478 247 497 266Q500 269 503 266Q524 245 551 203L553 199Z"
+          },
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 0.9,
+            "path": "M440 218Q470 267.5 500 311Q534 267.5 568 218"
+          },
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 1,
+            "path": "M448 206Q478 247 497 266Q500 269 503 266Q524 245 551 203"
+          },
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 1,
+            "path": "M503 266L484 288"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eef0f2",
+            "path": "M400 60H452V250H400ZM552 60H620V250H552Z"
+          },
+          {
+            "type": "shape",
+            "color": "#7ba4cb",
+            "path": "M452 60H552V250H452Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#24298f",
+            "path": "M440 226L500 320L568 226L572 215L572 172L551 203Q524 245 503 266Q500 269 497 266Q478 247 448 206Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9ebee",
+            "path": "M424 151.2H430V158H424ZM571.8 151.2H577V158H571.8Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 0.9,
+            "path": "M440 218Q470 267.5 500 311Q534 267.5 568 218"
+          },
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 1,
+            "path": "M448 206Q478 247 497 266Q500 269 503 266Q524 245 551 203"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#24298f",
+            "path": "M429.5 136H572.5V149.8L540 151L500 152L445 150.5L429.5 150.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 1.6,
+            "path": "M424 151.5L445 151L500 152.5L540 151.5L580 149.5"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/massana-1987-label",
+            "x": 502,
+            "y": 167,
+            "width": 32
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#24298f",
+            "path": "M418 46H428V97H432ZM571 44H564V96H561.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand", "placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#24298f",
+            "path": "M446 163L471.5 200.5L500 237L528 200.5L553 163L543 163L503 211L500 213L497 211L457 163Z"
+          },
+          {
+            "type": "shape",
+            "color": "#7ba4cb",
+            "path": "M457 163L497 211L500 213L503 211L543 163Z"
+          },
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 0.9,
+            "path": "M446 163Q472 201 500 237Q528 200.5 553 163"
+          },
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 1,
+            "path": "M457 163L497 211Q500 214 503 211L543 163"
+          },
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 1,
+            "path": "M503 211L486 220"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#24298f",
+            "path": "M443 158Q471.5 200.5 500 237Q528 200.5 556 158L551 144L448 144Z"
+          },
+          {
+            "type": "shape",
+            "color": "#7ba4cb",
+            "path": "M440 141L444 146Q476 189.5 497 211Q500 214 503 211Q523.5 189.5 555 146L559 141Z"
+          },
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 0.9,
+            "path": "M443 158Q471.5 200.5 500 237Q528 200.5 556 158"
+          },
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 1,
+            "path": "M444 146Q476 189.5 497 211Q500 214 503 211Q523.5 189.5 555 146"
+          },
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 1,
+            "path": "M503 211L486 220"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eef0f2",
+            "path": "M400 60H452V250H400ZM552 60H620V250H552Z"
+          },
+          {
+            "type": "shape",
+            "color": "#7ba4cb",
+            "path": "M452 60H552V250H452Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#24298f",
+            "path": "M443 164L500 246L556 164L555 146Q523.5 189.5 503 211Q500 214 497 211Q476 189.5 444 146Z"
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e4e6e9",
+            "path": "M434 118H452V146H444ZM552 118H566V140L555 146H552Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 0.9,
+            "path": "M443 158Q471.5 200.5 500 237Q528 200.5 556 158"
+          },
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 1,
+            "path": "M444 146Q476 189.5 497 211Q500 214 503 211Q523.5 189.5 555 146"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#161a5e",
+            "width": 1.6,
+            "path": "M427 96.5L446 103.5L470 107.8L502 109L530 107L546 102.5L561 95.5"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/massana-1987-label",
+            "x": 500,
+            "y": 123,
+            "width": 29
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#7ba4cb",
+  "pieces": [
+    {
+      "piece": "makers/massana-1987",
+      "x": 398.5,
+      "y": 250,
+      "width": 46
+    },
+    {
+      "piece": "crests/espanyol-1987",
+      "x": 584.5,
+      "y": 222,
+      "width": 71
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/e/espanyol/old-espanyol-football-shirt-s2286.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the two photos of that page. The first is of a shirt with short sleeves; the other, with long ones and a flash, looks lighter.",
+    "The blue looks purple in the first photo and lighter in the second. The colour is between them, nearer to the first.",
+    "The real one hangs long and narrow. The template is wider, so its V is less deep.",
+    "The small print of the label inside cannot be read, and is drawn as bars.",
+    "The tape has six logos on each side, as in the photos. The sleeves of the template are shorter, so there they are a little closer together."
+  ]
+}

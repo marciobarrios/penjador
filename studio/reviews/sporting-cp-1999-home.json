@@ -1,0 +1,80 @@
+[
+  {
+    "reviewer": "g33-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9ae5ce8960e81bba",
+    "photo": "22b44428504bf12e",
+    "shirt": "Sporting CP 1999-00 home",
+    "found": [
+      "Woven lettering in the green hoops (and sleeves): the real word \"Sporting\" is in a thin, flowing handwritten script (calligraphic S, joined-looking letters), about as long as the Reebok vector beside it; generated uses a bold upright-serif italic typeface (printed book italic), larger and heavier. Both photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second103-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "35f6f304a1e83abe",
+    "photo": "22b44428504bf12e",
+    "shirt": "Sporting CP 1999-00 home",
+    "found": [
+      "Lower front: the real shirt has a small light HYDROMOVE label (grey lettering) near the hem on the viewer's right, on the white hoop between the lowest green hoops (.2 and .3); it is missing in both photo and 3d. Minor."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix110-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "af49ae198c2ac25a",
+    "photo": "22b44428504bf12e",
+    "shirt": "Sporting CP 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second111-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "af49ae198c2ac25a",
+    "photo": "22b44428504bf12e",
+    "shirt": "Sporting CP 1999-00 home",
+    "found": [
+      "Stripes and sponsor height (photo and 3d): the three full flat photos (.2, .3, and .4 from the back for the hoops) show 6 green hoops from shoulder to hem, with PT starting right under the Reebok line and the first hoop below Reebok running behind the upper squares; ours has 8 green hoops, with a full green hoop and a wide gap between Reebok and PT. Ours follows the close-up main photo, which does show that hoop between Reebok and PT (apparently a smaller size), so this is a choice between the main photo and the others."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first119-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "af49ae198c2ac25a",
+    "photo": "22b44428504bf12e",
+    "shirt": "Sporting CP 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second120-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "af49ae198c2ac25a",
+    "photo": "22b44428504bf12e",
+    "shirt": "Sporting CP 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

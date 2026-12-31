@@ -1,0 +1,328 @@
+{
+  "id": "paris-saint-germain-fc-1995-home",
+  "team": "Paris Saint-Germain FC",
+  "season": "1995-96",
+  "kind": "home",
+  "status": "approved",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#2438a6"
+    },
+    {
+      "type": "shape",
+      "color": "#e0202c",
+      "path": "M408.014 -40L573.986 -40L584.564 820L397.435 820Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-1995-psg",
+      "opacity": 0.105
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-1995-psg-lines",
+      "opacity": 0.12
+    },
+    {
+      "type": "shape",
+      "color": "#f4f5f1",
+      "path": "M408.014 -40L397.514 -40L386.935 820L397.435 820Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f4f5f1",
+      "path": "M573.986 -40L584.486 -40L595.064 820L584.564 820Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#2438a6"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-1995-psg",
+      "opacity": 0.105,
+      "moved": {
+        "from": [490, 398],
+        "to": [841, 203],
+        "rotate": 10.6
+      }
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-1995-psg-lines",
+      "opacity": 0.12,
+      "moved": {
+        "from": [490, 398],
+        "to": [841, 203],
+        "rotate": 10.6
+      }
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#2438a6"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1995-psg",
+          "opacity": 0.105,
+          "moved": {
+            "from": [490, 398],
+            "to": [139, 203],
+            "rotate": -10.6
+          }
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1995-psg-lines",
+          "opacity": 0.12,
+          "moved": {
+            "from": [490, 398],
+            "to": [139, 203],
+            "rotate": -10.6
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#2134a0",
+      "at": [11.5],
+      "width": 23
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#e0202c",
+      "at": [15],
+      "width": 6
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1a2b86",
+      "at": [23],
+      "width": 1
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1995-psg-patches-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1995-psg-patches-3d"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#2438a6",
+    "trims": [
+      {
+        "from": 0.67,
+        "to": 0.9,
+        "color": "#e0202c"
+      }
+    ],
+    "stand": {
+      "color": "#2438a6",
+      "trims": [
+        {
+          "from": 0.64,
+          "to": 0.86,
+          "color": "#e0202c"
+        }
+      ]
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-1995-psg-label",
+            "x": 507,
+            "y": 140,
+            "width": 62,
+            "rotate": -3
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e0202c",
+            "path": "M471.7 204L481 212L490.2 220L500 228.5L499 236L488.8 228L478.5 220L469.7 212L460.9 204Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2438a6",
+            "path": "M502.5 220L493.8 229L486.2 237.5L478.5 247L535 247L550 226L530 212L518 212Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e0202c",
+            "path": "M525.9 204L516.1 212L506 221L497.3 229.5L489.5 238L482 247L494 247L501.7 237L509.5 228.5L518 220L526.9 212L536.1 204Z"
+          },
+          {
+            "type": "line",
+            "color": "#172878",
+            "width": 1,
+            "path": "M502.5 220L493.8 229L486.2 237.5L478.5 247"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e0202c",
+            "path": "M460 246L540 246L540 280L460 280Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#e0202c",
+            "width": 6,
+            "path": "M419.500 116Q416 99 427 90"
+          },
+          {
+            "type": "line",
+            "color": "#e0202c",
+            "width": 6,
+            "path": "M581.500 116Q584 99 573 90"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-1995-psg-label",
+            "x": 505,
+            "y": 134,
+            "width": 54,
+            "rotate": -3
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e0202c",
+            "path": "M486.7 180L493.3 188L501 196.5L500 204.5L493 196L486.7 188L480 180Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2438a6",
+            "path": "M500 193.5L492.7 203.5L487 214L520 214L533 196L514 190L505 190Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e0202c",
+            "path": "M512.7 180L506.7 188L500.4 196L494.8 204.5L489.8 214L497 214L501.4 204.5L506.9 196L513.3 188L520 180Z"
+          },
+          {
+            "type": "line",
+            "color": "#172878",
+            "width": 1,
+            "path": "M500 193.5L492.7 203.5L487 214"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e0202c",
+            "path": "M460 213L540 213L540 280L460 280Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e9a9b4",
+  "pieces": [
+    {
+      "piece": "makers/nike-word",
+      "x": 341,
+      "y": 217,
+      "width": 53,
+      "color": "#f4f5f1"
+    },
+    {
+      "piece": "crests/paris-saint-germain-1995",
+      "x": 583,
+      "y": 190,
+      "width": 60.5
+    },
+    {
+      "piece": "sponsors/opel-1995-emblem",
+      "x": 490,
+      "y": 281,
+      "width": 114,
+      "color": "#f4f5f1",
+      "outline": {
+        "color": "#2438a6",
+        "width": 2
+      }
+    },
+    {
+      "piece": "sponsors/opel-1995",
+      "x": 491,
+      "y": 382,
+      "width": 338,
+      "color": "#f4f5f1",
+      "outline": {
+        "color": "#2438a6",
+        "width": 2
+      }
+    },
+    {
+      "piece": "makers/nike-1995-psg-hem-label",
+      "x": 303,
+      "y": 692,
+      "width": 69
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/p/paris-saint-germain/old-paris-saint-germain-football-shirt-s3926.html",
+    "https://www.oldfootballshirts.com/en/teams/p/paris-saint-germain/old-paris-saint-germain-football-shirt-s8625.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The neck of the template is wider than the real one, so the white stripes meet the collar a little lower than on the shirt.",
+    "The V of the template ends in a point and the real collar is cut flat, so the shading of that point is faintly seen on the red.",
+    "The ribbed cuffs are drawn flat and open.",
+    "The pattern woven in the cloth has stars with the crest inside and PARIS ST GERMAIN around them. Its scale is measured on the photos and its exact position is approximate.",
+    "The small print of the care label cannot be read, so it is drawn as lines."
+  ]
+}

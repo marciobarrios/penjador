@@ -1,0 +1,285 @@
+{
+  "id": "real-oviedo-1990-home",
+  "team": "Real Oviedo",
+  "season": "1990-91",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#16379a"
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#0e2570",
+      "width": 1.4
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kelme-1990-oviedo"
+    },
+    {
+      "type": "line",
+      "color": "#0e2570",
+      "width": 0.9,
+      "path": "M190 757H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#16379a"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kelme-1990-oviedo-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#33406f",
+      "at": [14, 17.5],
+      "width": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#1d46a6",
+    "stand": {
+      "color": "#1d46a6"
+    },
+    "placket": "#16379a",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#16379a",
+            "path": "M400 60H610V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a40a4",
+            "path": "M417 170V206L502 303L596 206V170Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1c44a0",
+            "path": "M425 143L432 173L446 204L502 262L567 204L570 173L577 143Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ecebee",
+            "path": "M424 146H452L432 174L424 172Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ecebee",
+            "path": "M548 146H580V176L566 186Z"
+          },
+          {
+            "type": "line",
+            "color": "#12307f",
+            "width": 1.6,
+            "path": "M466 150L446 178L441 190"
+          },
+          {
+            "type": "line",
+            "color": "#12307f",
+            "width": 1.6,
+            "path": "M536 150L560 192"
+          },
+          {
+            "type": "line",
+            "color": "#0c2467",
+            "width": 1.1,
+            "path": "M417 206L502 303L596 206"
+          },
+          {
+            "type": "line",
+            "color": "#0c2467",
+            "width": 1.3,
+            "path": "M446 204L502 262L567 204"
+          },
+          {
+            "type": "line",
+            "color": "#0c2467",
+            "width": 1,
+            "path": "M502 262L502 303"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kelme-1990-label",
+            "x": 494,
+            "y": 170,
+            "width": 39
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1d46a6",
+            "path": "M420 136L584 136L580 149L540 151L500 152L445 150.500L424 151Z"
+          },
+          {
+            "type": "line",
+            "color": "#dfe3ee",
+            "width": 1,
+            "path": "M424 151.500L445 151L500 152.500L540 151.500L580 149.500"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#16379a",
+            "path": "M400 60H610V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a40a4",
+            "path": "M423 118V153L501 246L572 153V118Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1c44a0",
+            "path": "M425 85L432 115L449 152L501 207L546 150L558 113L565 83Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ecebee",
+            "path": "M424 92H449L433 120L424 118Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ecebee",
+            "path": "M541 92H572V122L556 128Z"
+          },
+          {
+            "type": "line",
+            "color": "#12307f",
+            "width": 1.5,
+            "path": "M462 98L445 126L440 138"
+          },
+          {
+            "type": "line",
+            "color": "#12307f",
+            "width": 1.5,
+            "path": "M530 98L552 136"
+          },
+          {
+            "type": "line",
+            "color": "#0c2467",
+            "width": 1.1,
+            "path": "M423 153L501 246L572 153"
+          },
+          {
+            "type": "line",
+            "color": "#0c2467",
+            "width": 1.3,
+            "path": "M449 152L501 207L546 150"
+          },
+          {
+            "type": "line",
+            "color": "#0c2467",
+            "width": 1,
+            "path": "M501 207L501 246"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kelme-1990-label",
+            "x": 494,
+            "y": 124,
+            "width": 35
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1d46a6",
+            "path": "M420 62H427.500V86H420ZM561 58H568V82H561Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#dfe3ee",
+            "width": 1,
+            "path": "M427 96.500L446 103.500L470 107.800L502 109L530 107L546 102.500L561 95.500"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#1c44a0",
+  "pieces": [
+    {
+      "piece": "makers/kelme-1990",
+      "x": 368,
+      "y": 238,
+      "width": 46,
+      "color": "#f3f2f6"
+    },
+    {
+      "piece": "crests/real-oviedo-1990",
+      "x": 611,
+      "y": 232,
+      "width": 54,
+      "height": 104
+    },
+    {
+      "piece": "sponsors/central-lechera-asturiana-1990",
+      "x": 490,
+      "y": 358,
+      "width": 320,
+      "height": 87,
+      "color": "#f3f2f6"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/real-oviedo/old-real-oviedo-football-shirt-s36499.html",
+    "https://en.wikipedia.org/wiki/Real_Oviedo"
+  ],
+  "differences": [],
+  "notes": [
+    "The tape with the paws goes along the top of the shoulder and is folded there, so the paw nearest to the shoulder shows only in part, as in the main photo. The one at the end of the sleeve is cut by the hem.",
+    "The last A of the sponsor falls in a fold in both photos: its shape is that of the other A of the same word.",
+    "The small print of the label inside the neck (the word in the turquoise square) cannot be read and is only suggested.",
+    "The page of the photos dates the shirt 1990 - 1991. Wikipedia gives Kelme from 1990, and CLAS (Central Lechera Asturiana) until 1990-91."
+  ]
+}

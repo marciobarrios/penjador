@@ -1,0 +1,572 @@
+{
+  "id": "newcastle-united-1993-home",
+  "team": "Newcastle United",
+  "season": "1993-94",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#19191b",
+      "bars": [
+        [150, 76.3],
+        [284.9, 58.6],
+        [402.1, 58.6],
+        [519.3, 58.6],
+        [636.5, 58.6],
+        [753.7, 80]
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#c4c4c8",
+          "width": 0.9,
+          "path": "M200 762H790"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#c4c4c8",
+          "width": 0.9,
+          "path": "M200 760H790"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfb"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#19191b",
+          "at": [-24.0],
+          "width": 56
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#19191b",
+          "at": [95.0],
+          "width": 58
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#19191b",
+          "at": [240.5],
+          "width": 119
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#19191b",
+          "at": [-3.0],
+          "width": 98
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#19191b",
+          "at": [131.5],
+          "width": 57
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#19191b",
+          "path": "M200 60L204.5 94L208.2 106L209.8 118L209.2 137L210 158L209.3 178L207.4 208L204.4 239L201.6 260L196.6 290L192 320L188 340V360H300V60Z"
+        },
+        {
+          "type": "shape",
+          "color": "#19191b",
+          "path": "M768.5 60L767.2 95L766 118L765.6 137L767.2 160L768.4 190L769.8 225L774 255L778.4 286L783.4 316L787 335V360H680V60Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M240 116L247 137L251.4 164L254.2 191L254.4 205L252 232L248.6 254L242.4 275L234.4 297L228 312L226 322H270V116Z"
+        },
+        {
+          "type": "shape",
+          "color": "#fbfbfb",
+          "path": "M752.5 104L750.5 116L747.8 131L741.4 159L738 186L737.2 199L738.6 219L742.4 247L748 272L754 290L757 299H720V104Z"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#19191b",
+      "at": [-10, 10],
+      "width": 36
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#2448b4",
+      "at": [29.4],
+      "width": 2.8
+    }
+  ],
+  "collar": {
+    "color": "#141416",
+    "placket": "#fbfbfb",
+    "stand": {
+      "color": "#141416"
+    },
+    "buttoned": true
+  },
+  "inside": "#eeeef0",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M400 140H640V330H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19191b",
+            "path": "M400 140H467.2V330H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19191b",
+            "path": "M524.7 140H640V330H524.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eeeef0",
+            "path": "M420 140L582 140L560 195L507 217L489 217L440 195Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/asics-1993-newcastle-label",
+            "x": 500,
+            "y": 173,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#141416",
+            "path": "M420 140L582 140L580 148C580 148 563.3 151.7 555 153C546.7 154.3 539.2 155.3 530 156C520.8 156.7 510 157 500 157C490 157 479.2 156.6 470 156C460.8 155.4 452.5 154.5 445 153.5C437.5 152.5 425 150 425 150Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M483.9 213H515.0V322.9H483.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f3f9e",
+            "path": "M477.9 212L507.9 208L507.9 221L485.9 224L484.5 321.9L482.3 308.9L480.9 225Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f4f4",
+            "path": "M483.9 322.9V231Q484.9 223 492.9 221.5L515.0 220V322.9Z"
+          },
+          {
+            "type": "line",
+            "color": "#bfc0c4",
+            "width": 1,
+            "path": "M483.9 322.9V231Q484.9 223 492.9 221.5L507.9 220.6"
+          },
+          {
+            "type": "line",
+            "color": "#c9cacd",
+            "width": 1.1,
+            "path": "M483.9 322.9H515.0"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#141416",
+            "path": "M425 140C425 140 428 153.8 430 160C432 166.2 434.2 171.8 437 177C439.8 182.2 442.8 186.7 447 191C451.2 195.3 455.6 199.4 462 203C468.8 206.8 494 215 494 215L493 218.500C493 218.500 456.7 222.3 447 224C440.4 225 430 227.500 430 227.500L425 140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141416",
+            "path": "M577 140C577 140 573.2 155.3 571 162C568.8 168.7 567 174.7 564 180C561 185.3 558 189.8 553 194C548 198.2 541.8 202.1 534 205.5C526.2 208.9 500 215 500 215L501 218.500C501 218.500 536.5 222.4 546 224C552.5 225.1 557.3 225.5 563 226.5C568.7 227.5 580 230 580 230L577 140Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#3a3a3c",
+            "path": "M495.3 229.2A5.6 5.6 0 1 0 506.5 229.2A5.6 5.6 0 1 0 495.3 229.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141415",
+            "path": "M495.1 228A5 5 0 1 0 505.1 228A5 5 0 1 0 495.1 228Z"
+          },
+          {
+            "type": "line",
+            "color": "#3a3a3c",
+            "width": 0.8,
+            "path": "M496.6 228A3.5 3.5 0 1 0 503.6 228A3.5 3.5 0 1 0 496.6 228Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55565a",
+            "path": "M497.9 226.7A0.85 0.85 0 1 0 499.6 226.7A0.85 0.85 0 1 0 497.9 226.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55565a",
+            "path": "M500.5 226.7A0.85 0.85 0 1 0 502.2 226.7A0.85 0.85 0 1 0 500.5 226.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55565a",
+            "path": "M497.9 229.3A0.85 0.85 0 1 0 499.6 229.3A0.85 0.85 0 1 0 497.9 229.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55565a",
+            "path": "M500.5 229.3A0.85 0.85 0 1 0 502.2 229.3A0.85 0.85 0 1 0 500.5 229.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#4a4b4e",
+            "path": "M494.9 276.1A6.0 6.0 0 1 0 506.9 276.1A6.0 6.0 0 1 0 494.9 276.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a1b1c",
+            "path": "M494.7 274.9A5.4 5.4 0 1 0 505.5 274.9A5.4 5.4 0 1 0 494.7 274.9Z"
+          },
+          {
+            "type": "line",
+            "color": "#4a4b4e",
+            "width": 0.8,
+            "path": "M496.3 274.9A3.78 3.78 0 1 0 503.8 274.9A3.78 3.78 0 1 0 496.3 274.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6a6b70",
+            "path": "M497.7 273.5A0.92 0.92 0 1 0 499.6 273.5A0.92 0.92 0 1 0 497.7 273.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6a6b70",
+            "path": "M500.5 273.5A0.92 0.92 0 1 0 502.4 273.5A0.92 0.92 0 1 0 500.5 273.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6a6b70",
+            "path": "M497.7 276.3A0.92 0.92 0 1 0 499.6 276.3A0.92 0.92 0 1 0 497.7 276.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6a6b70",
+            "path": "M500.5 276.3A0.92 0.92 0 1 0 502.4 276.3A0.92 0.92 0 1 0 500.5 276.3Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M400 80H600V260H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19191b",
+            "path": "M400 80H477.3V260H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19191b",
+            "path": "M532.3 80H600V260H532.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eeeef0",
+            "path": "M420 80L582 80L556 140L508 157L491 157L440 140Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/asics-1993-newcastle-label",
+            "x": 499,
+            "y": 125,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#141416",
+            "path": "M429 93L446 98V104.500L438 99.500Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#141416",
+            "path": "M439.4 101.5A3.6 3.6 0 1 0 446.6 101.5A3.6 3.6 0 1 0 439.4 101.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19191b",
+            "path": "M463.3 160H477.3V257H463.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19191b",
+            "path": "M529.3 160H542.3V257H529.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M477.3 160H532.3L530.6 257H475.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M493.2 153H523.0V257.8H493.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f3f9e",
+            "path": "M487.2 152L517.2 148L517.2 161L495.2 164L493.8 256.8L491.6 243.8L490.2 165Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f4f4",
+            "path": "M493.2 257.8V171Q494.2 163 502.2 161.5L523.0 160V257.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#bfc0c4",
+            "width": 1,
+            "path": "M493.2 257.8V171Q494.2 163 502.2 161.5L517.2 160.6"
+          },
+          {
+            "type": "line",
+            "color": "#c9cacd",
+            "width": 1.1,
+            "path": "M493.2 257.8H523.0"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#141416",
+            "path": "M424 92C424 92 432.5 110.3 436 117C439.1 123 441.3 127.7 445 132C448.7 136.3 452.1 140.1 458 143C465.5 146.7 496 155 496 155L495 158C495 158 460.8 158 452.5 159C447.4 159.5 440 163 440 163L424 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141416",
+            "path": "M566 90C566 90 559.2 105.7 556 112C552.8 118.3 550.8 123 547 128C543.2 133 539.4 137.8 533 142C526.4 146.3 502 155 502 155L503 158C503 158 534.4 156.2 542.5 157C548 157.4 556 161.500 556 161.500L566 90Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#3a3a3c",
+            "path": "M503.9 169.2A5.6 5.6 0 1 0 515.1 169.2A5.6 5.6 0 1 0 503.9 169.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141415",
+            "path": "M503.7 168A5 5 0 1 0 513.7 168A5 5 0 1 0 503.7 168Z"
+          },
+          {
+            "type": "line",
+            "color": "#3a3a3c",
+            "width": 0.8,
+            "path": "M505.2 168A3.5 3.5 0 1 0 512.2 168A3.5 3.5 0 1 0 505.2 168Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55565a",
+            "path": "M506.5 166.7A0.85 0.85 0 1 0 508.2 166.7A0.85 0.85 0 1 0 506.5 166.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55565a",
+            "path": "M509.1 166.7A0.85 0.85 0 1 0 510.8 166.7A0.85 0.85 0 1 0 509.1 166.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55565a",
+            "path": "M506.5 169.3A0.85 0.85 0 1 0 508.2 169.3A0.85 0.85 0 1 0 506.5 169.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55565a",
+            "path": "M509.1 169.3A0.85 0.85 0 1 0 510.8 169.3A0.85 0.85 0 1 0 509.1 169.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#4a4b4e",
+            "path": "M503.5 213.2A6.0 6.0 0 1 0 515.5 213.2A6.0 6.0 0 1 0 503.5 213.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a1b1c",
+            "path": "M503.3 212.0A5.4 5.4 0 1 0 514.1 212.0A5.4 5.4 0 1 0 503.3 212.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#4a4b4e",
+            "width": 0.8,
+            "path": "M504.9 212.0A3.78 3.78 0 1 0 512.5 212.0A3.78 3.78 0 1 0 504.9 212.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6a6b70",
+            "path": "M506.4 210.6A0.92 0.92 0 1 0 508.2 210.6A0.92 0.92 0 1 0 506.4 210.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6a6b70",
+            "path": "M509.2 210.6A0.92 0.92 0 1 0 511.0 210.6A0.92 0.92 0 1 0 509.2 210.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6a6b70",
+            "path": "M506.4 213.5A0.92 0.92 0 1 0 508.2 213.5A0.92 0.92 0 1 0 506.4 213.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6a6b70",
+            "path": "M509.2 213.5A0.92 0.92 0 1 0 511.0 213.5A0.92 0.92 0 1 0 509.2 213.5Z"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/asics-1993-patch",
+      "x": 372.8,
+      "y": 236,
+      "width": 58
+    },
+    {
+      "piece": "crests/newcastle-united-1993",
+      "x": 607.5,
+      "y": 231,
+      "width": 82
+    },
+    {
+      "piece": "sponsors/newcastle-blue-star-1993",
+      "x": 490,
+      "y": 398,
+      "width": 237
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/n/newcastle/old-newcastle-football-shirt-s1454.html"],
+  "differences": [],
+  "notes": [
+    "The blue star of Newcastle Brown Ale is the sponsor of 1993-94; the same shirt had McEwan's Lager in the other version of its page.",
+    "The stripes are those of the main photo, a size XL: white in the middle, and black at both sides. The number of stripes that show at the sides changes with the size.",
+    "The stripes of the two sleeves are not mirrored in the main photo: the left one starts with white and the right one with a wide black stripe. Other shirts of the page have them cut in other places.",
+    "League badges, name and number are left out."
+  ]
+}

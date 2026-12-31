@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first147-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4bcb83bc5f5e7412",
+    "photo": "436c50e80f685497",
+    "shirt": "Jamaica 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second148-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4bcb83bc5f5e7412",
+    "photo": "436c50e80f685497",
+    "shirt": "Jamaica 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

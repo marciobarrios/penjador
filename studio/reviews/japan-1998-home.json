@@ -1,0 +1,94 @@
+[
+  {
+    "reviewer": "first131-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "aa0f04e21e21bd37",
+    "photo": "502efe84a779917d",
+    "shirt": "Japan 1998 home",
+    "found": [
+      "Body and sleeve jacquard (photo and 3d): the real tone-on-tone flames are asymmetric fire shapes whose lines taper into sharp pointed, hooked tips (clear on japan-1998-home.jpg lower body and on .5); ours are uniform-width, rounded symmetric loops with blunt open ends that read as ribbons or drops, not flames. The tips and the S-shaped flame tongues should be drawn pointed."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first137-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6765ae12fb4256cb",
+    "photo": "502efe84a779917d",
+    "shirt": "Japan 1998 home",
+    "found": [
+      "Crest, crow's feet: real has two separate clawed feet standing under the body (plus the leg holding the ball); generated has one merged leg ending in a flat horizontal bar (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second138-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f7e0ceb4c9068c62",
+    "photo": "502efe84a779917d",
+    "shirt": "Japan 1998 home",
+    "found": [
+      "Sleeve ends (photo and 3d): the real short sleeves end in a wide ribbed knit cuff, a clearly separate darker blue band without the flame print, that gathers the sleeve (all photos, clearest in .2, .5, .6). The generated sleeves have no cuff: the flame print runs to the edge with only a thin stitch line."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first139-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a379148d01a1be30",
+    "photo": "502efe84a779917d",
+    "shirt": "Japan 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first140-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a379148d01a1be30",
+    "photo": "502efe84a779917d",
+    "shirt": "Japan 1998 home",
+    "found": [
+      "Left white shoulder piping (viewer's left), where body meets sleeve near the armpit: real is one smooth curve; generated has a visible step/jog where the line breaks and shifts sideways (about x=375, y=375 of the 1400px photo) (photo)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first142-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a2d73b09a9f6b270",
+    "photo": "502efe84a779917d",
+    "shirt": "Japan 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second143-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a2d73b09a9f6b270",
+    "photo": "502efe84a779917d",
+    "shirt": "Japan 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

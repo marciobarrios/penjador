@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "g12-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "77c8d171ff48248f",
+    "photo": "a4d12d720df94355",
+    "shirt": "AFC Ajax 1990-91 away",
+    "found": [
+      "Cloth: the generated base has a clearly visible, regular lattice of concentric diamonds/chevrons all over body and sleeves; in the real photos (photo 2 hem and body enlarged) the base between the shards reads flat, at most a very faint irregular weave under flash. Tone the lattice down to barely visible (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": ["neck label print (Umbro logo not legible in any photo)"],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix6-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a4d12d720df94355",
+    "photo": "a4d12d720df94355",
+    "shirt": "AFC Ajax 1990-91 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second13-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "08cc40205c104ccd",
+    "photo": "a4d12d720df94355",
+    "shirt": "AFC Ajax 1990-91 away",
+    "found": [
+      "Cloth, both pictures: the real shirt has a shadow weave of large nested diamonds (concentric rhombi, very clear in the first photo) under the shards and thin lines; the generated cloth only has a faint fine diagonal zigzag, so the diamonds cannot be seen."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g8-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1391a375231d3e57",
+    "photo": "a4d12d720df94355",
+    "shirt": "AFC Ajax 1990-91 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second25-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1391a375231d3e57",
+    "photo": "a4d12d720df94355",
+    "shirt": "AFC Ajax 1990-91 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

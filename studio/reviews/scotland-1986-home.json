@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "first129-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dc98ca7d16497005",
+    "photo": "aa2daa7a0f532a75",
+    "shirt": "Scotland 1986 home",
+    "found": [
+      "Hem (photo and 3d): the real shirt is dark down to the bottom edge (scotland-1986-home.jpg, .6); ours has a thin lighter-blue strip along the whole bottom edge, under the last dark hoop, like the start of another hoop."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second130-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dc98ca7d16497005",
+    "photo": "aa2daa7a0f532a75",
+    "shirt": "Scotland 1986 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second134-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dc98ca7d16497005",
+    "photo": "aa2daa7a0f532a75",
+    "shirt": "Scotland 1986 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "p1b-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cddf6bd302beb2dd",
+    "photo": "5128820cebe42ac7",
+    "shirt": "Valencia 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second1-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cddf6bd302beb2dd",
+    "photo": "5128820cebe42ac7",
+    "shirt": "Valencia 2002-03 home",
+    "found": [
+      "Lower side panels (both, from the hip seam to the hem): the real ones are a textured mesh with a different sheen from the smooth front (photos 1, 5, 7); in the generated pictures they are the same smooth white, only outlined by thin grey lines (photo, 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix7-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "595b45eb8070f7ca",
+    "photo": "5128820cebe42ac7",
+    "shirt": "Valencia 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third10-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "595b45eb8070f7ca",
+    "photo": "5128820cebe42ac7",
+    "shirt": "Valencia 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

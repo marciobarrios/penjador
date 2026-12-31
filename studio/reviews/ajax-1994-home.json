@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "p4a-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2c76d7fdefb979b7",
+    "photo": "9bda8da4c19fce3e",
+    "shirt": "Ajax 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second5-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2c76d7fdefb979b7",
+    "photo": "9bda8da4c19fce3e",
+    "shirt": "Ajax 1994-95 home",
+    "found": [
+      "Hem mark (photo and 3d): the dark-red Umbro diamond mark low on the wearer's right is much too small. In .3 it spans about 15% of the body width at the hem; in the generated pictures only about 9%. Enlarge it by roughly 1.5x."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix15-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a525bea51839faf3",
+    "photo": "9bda8da4c19fce3e",
+    "shirt": "Ajax 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix21-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a525bea51839faf3",
+    "photo": "9bda8da4c19fce3e",
+    "shirt": "Ajax 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

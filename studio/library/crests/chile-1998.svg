@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="730 416 136 136"><g transform="rotate(-8 798 484)"><circle cx="798" cy="484" r="67.500" fill="#2a3490"/><circle cx="798" cy="484" r="60.500" fill="#cf2230"/><circle cx="798" cy="484" r="55" fill="#eeeeea"/>
+<clipPath id="s"><path d="M766 452L781 443C789 449 797 450 805 444C812 452 820 453 829 451L842 464L834 473C832 481 837 488 838 497C839 511 829 517 812 516.500C804 516 799 516 796 520C793 514 787 512 779 510C765 507 759 499 760.500 488C762 478 772 474 770 463Z"/></clipPath>
+<g clip-path="url(#s)"><path fill="#eeeeea" d="M750 430H850V530H750Z"/><path fill="#17358f" d="M750 460.500L850 474V499L750 485Z"/><path fill="#d4202a" d="M750 485L850 499V530H750Z"/></g>
+<path fill="none" stroke="#23242b" stroke-width="1" d="M770 463.200L834 471.900M761 486.500L838 497.300"/>
+<path fill="none" stroke="#23242b" stroke-width="1.700" stroke-linejoin="round" d="M766 452L781 443C789 449 797 450 805 444C812 452 820 453 829 451L842 464L834 473C832 481 837 488 838 497C839 511 829 517 812 516.500C804 516 799 516 796 520C793 514 787 512 779 510C765 507 759 499 760.500 488C762 478 772 474 770 463Z"/>
+<path fill="#eeeeea" stroke="#23242b" stroke-width=".800" d="M802 472L806 484L819.500 487.500L808 493.500L811 508L799 498.500L786 504.500L791 492L782 482.500L795.500 483.500Z"/>
+<text transform="translate(774.500 459) rotate(7.700)" font-family="Liberation Sans" font-weight="700" font-size="13.500" textLength="55" lengthAdjust="spacingAndGlyphs" fill="#23242b">CHILE</text></g></svg>

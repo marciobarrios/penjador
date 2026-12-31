@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "second126-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1554c5bf7b81bd80",
+    "photo": "fe92a9f80168f955",
+    "shirt": "Croatia 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first125-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1554c5bf7b81bd80",
+    "photo": "fe92a9f80168f955",
+    "shirt": "Croatia 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

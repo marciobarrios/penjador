@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g9-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0374a5df570c9756",
+    "photo": "222ad6d73fec47e7",
+    "shirt": "FC Barcelona 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second37-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0374a5df570c9756",
+    "photo": "222ad6d73fec47e7",
+    "shirt": "FC Barcelona 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

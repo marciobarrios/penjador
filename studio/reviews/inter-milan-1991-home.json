@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g12-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "74b13f6203a51176",
+    "photo": "bfd37f4704ae6547",
+    "shirt": "Inter Milan 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second5-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "74b13f6203a51176",
+    "photo": "bfd37f4704ae6547",
+    "shirt": "Inter Milan 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

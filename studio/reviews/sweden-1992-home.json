@@ -1,0 +1,67 @@
+[
+  {
+    "reviewer": "first145-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "12a1ff27cd4b86ce",
+    "photo": "16f4b945281e37e9",
+    "shirt": "Sweden 1992-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second146-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "12a1ff27cd4b86ce",
+    "photo": "16f4b945281e37e9",
+    "shirt": "Sweden 1992-94 home",
+    "found": [
+      "Collar / maker panel (photo and 3d, clearest in photo): the real collar arms end on the straight top edge of the trapezoid panel and the panel below is clean; the generated ones show the template's pointed V running down into the panel (crossing creases forming an X above 'adidas' in the photo, a V shadow in the 3d).",
+      "Crest ball (photo and 3d): the real ball above S.F.F. is a football with curved seams in groups going different ways; the generated ball has three or four straight vertical bars."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first149-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "50704c33167663c2",
+    "photo": "16f4b945281e37e9",
+    "shirt": "Sweden 1992-94 home",
+    "found": [
+      "maker (photo and 3d): under the adidas logo the real shirt reads EQUIPMENT; the generated lettering has a Q with no tail, so it reads EOUIPMENT at 3x enlargement."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second150-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0a9f8c9939294de8",
+    "photo": "16f4b945281e37e9",
+    "shirt": "Sweden 1992-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second152-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0a9f8c9939294de8",
+    "photo": "16f4b945281e37e9",
+    "shirt": "Sweden 1992-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

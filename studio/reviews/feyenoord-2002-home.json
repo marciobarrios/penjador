@@ -1,0 +1,67 @@
+[
+  {
+    "reviewer": "p4b-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e1457227fe1bf190",
+    "photo": "e928b49d50ddfa86",
+    "shirt": "Feyenoord 2002-03 home",
+    "found": [
+      "Sleeve Kappa logos (both sleeves, photo and 3d): on the real shirt the two seated figures sit side by side back to back with heads at the top, only slightly tilted (wider than tall). In the generated pictures the logo is rotated so far that the figures are stacked one over the other (most obvious on the red logo on the white left sleeve). Turn it back to near upright."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "fix4-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6e332659e0b28754",
+    "photo": "e928b49d50ddfa86",
+    "shirt": "Feyenoord 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "fix7-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6e332659e0b28754",
+    "photo": "e928b49d50ddfa86",
+    "shirt": "Feyenoord 2002-03 home",
+    "found": [
+      "Sleeve underarm stitching: the real one is a straight flatlock seam (ladder-like, nearly horizontal) joined to the underarm seam, red on the white sleeve and white on the red sleeve; the generated ones show a thin sloping zigzag (both photo and 3d).",
+      "Hem: the real red half has clearly visible white twin-needle stitching along the hem; the generated hem on the red half has only a tonal line, no white stitching (both photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "second13-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b51a6b040c61ceb6",
+    "photo": "e928b49d50ddfa86",
+    "shirt": "Feyenoord 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "fix16-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b51a6b040c61ceb6",
+    "photo": "e928b49d50ddfa86",
+    "shirt": "Feyenoord 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  }
+]

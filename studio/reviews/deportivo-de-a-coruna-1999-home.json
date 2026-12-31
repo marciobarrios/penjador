@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "g12-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "918f4e35222e23de",
+    "photo": "8042c332ca10b8bd",
+    "shirt": "Deportivo de A Coruña 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second47-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "918f4e35222e23de",
+    "photo": "8042c332ca10b8bd",
+    "shirt": "Deportivo de A Coruña 1999-00 home",
+    "found": [
+      "Crest position (photo and 3d): in all three real front photos the club crest straddles the edge between the white stripe and the blue stripe to its right, with the edge running through the round badge (about 40-60% of the badge on blue). In ours it sits almost wholly on the white stripe, with only the pennant tip and the rim over the blue. Move it toward the viewer's right (or the stripe edge toward the crest's centre)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g17-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0afdb07bb24a9e36",
+    "photo": "8042c332ca10b8bd",
+    "shirt": "Deportivo de A Coruña 1999-00 home",
+    "found": [
+      "Sleeve stripes (photo and 3d, both sleeves): the real shirt has three blue stripes along each shoulder/sleeve (ref 2; the flat main photo shows one in front and ref 4 two more at the back), the generated has only two."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix69-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3c673b7d5efa6e50",
+    "photo": "8042c332ca10b8bd",
+    "shirt": "Deportivo de A Coruña 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix86-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3c673b7d5efa6e50",
+    "photo": "8042c332ca10b8bd",
+    "shirt": "Deportivo de A Coruña 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

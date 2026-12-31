@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "g34-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "10d2960d1a8e4d21",
+    "photo": "4169322e8dd9e048",
+    "shirt": "AC Milan 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second3-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "10d2960d1a8e4d21",
+    "photo": "4169322e8dd9e048",
+    "shirt": "AC Milan 1998-99 home",
+    "found": [
+      "hem (both, minor): the real shirt has a curved hem, rounded down in the middle and rising to the sides (photos 1, 2, 3, 4, 15), with the inner back showing below; the photo render and 3d cut it straight across."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second7-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "10d2960d1a8e4d21",
+    "photo": "4169322e8dd9e048",
+    "shirt": "AC Milan 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third10-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "10d2960d1a8e4d21",
+    "photo": "4169322e8dd9e048",
+    "shirt": "AC Milan 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

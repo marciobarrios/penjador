@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "big30-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d9bcdd201866484d",
+    "photo": "b343eff523393fcb",
+    "shirt": "Borussia Dortmund 1998-99 home",
+    "found": [
+      "Black piping at both armpits (photo and 3d): the real line turns from the side of the body into the sleeve as one smooth rounded bend and runs on to the cuff; the generated one has a sharp notch/step where the body curve meets the sleeve line, at the armhole seam, so it looks broken and offset at that point. Join the two segments smoothly, with the same tangent."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "fix43-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f9944bc16aaf523c",
+    "photo": "b343eff523393fcb",
+    "shirt": "Borussia Dortmund 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "second52-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f9944bc16aaf523c",
+    "photo": "b343eff523393fcb",
+    "shirt": "Borussia Dortmund 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": true
+  }
+]

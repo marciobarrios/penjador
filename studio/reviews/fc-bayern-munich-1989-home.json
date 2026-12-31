@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g24-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d00099b8c90464f7",
+    "photo": "3f44079f2be1e97c",
+    "shirt": "FC Bayern Munich 1989-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g29-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d00099b8c90464f7",
+    "photo": "3f44079f2be1e97c",
+    "shirt": "FC Bayern Munich 1989-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

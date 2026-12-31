@@ -1,0 +1,68 @@
+[
+  {
+    "reviewer": "second2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "551134892bc8b3fa",
+    "photo": "58858e714ce6dadb",
+    "shirt": "Southampton 1985-86 home",
+    "found": [
+      "Crest: the real patch reads 'CENTENARY YEAR'; in the 3d render the N and A are smeared by an extra vertical stroke so it reads 'CENTENIARY YEAR' at 3x enlargement (3d only; the photo render is correct)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix15-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b7c85b2df5c6180f",
+    "photo": "58858e714ce6dadb",
+    "shirt": "Southampton 1985-86 home",
+    "found": [
+      "Collar width (photo and 3d, more in 3d): the real striped V band is thick, about 0.4-0.45 of the crest's diameter measured vertically at the point of the V; the generated one is about 0.35 in photo and 0.3 in 3d, and its arms look thin beside the real collar. Widen the band, keeping the stripe order."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix26-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fba64884377f8c83",
+    "photo": "58858e714ce6dadb",
+    "shirt": "Southampton 1985-86 home",
+    "found": [
+      "Crest lettering (3d only): the real badge reads 'CENTENARY YEAR' evenly spaced; in the 3d picture there is a visible gap inside the word, reading 'CENTEN ARY' (between N and A). The photo picture is fine."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second37-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8eea0973394a405d",
+    "photo": "58858e714ce6dadb",
+    "shirt": "Southampton 1985-86 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix44-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8eea0973394a405d",
+    "photo": "58858e714ce6dadb",
+    "shirt": "Southampton 1985-86 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

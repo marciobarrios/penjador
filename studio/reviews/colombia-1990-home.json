@@ -1,0 +1,41 @@
+[
+  {
+    "reviewer": "first131-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "828efb9f67872923",
+    "photo": "11687682221a0430",
+    "shirt": "Colombia 1990 home",
+    "found": [
+      "Collar trim (photo and 3d): the real rib is red with two thin, clearly separated lines, a blue one outside and a yellow one inside, with a red band between them and red on both sides (colombia-1990-home.jpg). Ours has broad yellow and blue bands, about twice as wide, running almost against each other, so the collar reads much more yellow and blue than the real one.",
+      "Collar, inside back (3d): the blue line of the back rib stops short at both sides, showing as a detached blue bar with red gaps before it reaches the front trim; it should run into the side trim as the yellow one does."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first137-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "82fe63c27d0be9c0",
+    "photo": "11687682221a0430",
+    "shirt": "Colombia 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second138-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "82fe63c27d0be9c0",
+    "photo": "11687682221a0430",
+    "shirt": "Colombia 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

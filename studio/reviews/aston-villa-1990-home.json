@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g23-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cf6e0b2a025be1e5",
+    "photo": "67a57cc976f612d9",
+    "shirt": "Aston Villa 1990-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second76-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cf6e0b2a025be1e5",
+    "photo": "67a57cc976f612d9",
+    "shirt": "Aston Villa 1990-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

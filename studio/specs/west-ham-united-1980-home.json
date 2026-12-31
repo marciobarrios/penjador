@@ -1,0 +1,140 @@
+{
+  "id": "west-ham-united-1980-home",
+  "team": "West Ham United",
+  "season": "1980-83",
+  "kind": "home",
+  "status": "approved",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#701730"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1980-west-ham-yoke-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1980-west-ham-yoke-3d"
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#4a1022",
+      "width": 2.2
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1980-west-ham-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1980-west-ham-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#7a1732",
+      "at": [14],
+      "width": 38
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#4f0e21",
+      "at": [14],
+      "width": 38,
+      "opacity": 0.45,
+      "dash": [1.3, 2.9]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#4a0d1f",
+      "at": [33.5],
+      "width": 1.2,
+      "opacity": 0.7
+    }
+  ],
+  "collar": {
+    "color": "#7a1732"
+  },
+  "inside": "#a3828b",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word-1987",
+      "x": 372,
+      "y": 262,
+      "width": 76.5,
+      "color": "#62aae4"
+    },
+    {
+      "piece": "crests/west-ham-united-1980",
+      "x": 604,
+      "y": 262,
+      "width": 73
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1980-west-ham-label",
+            "x": 500,
+            "y": 146,
+            "width": 56
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1980-west-ham-label",
+            "x": 500,
+            "y": 141,
+            "width": 48
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/w/west-ham-united/old-west-ham-united-football-shirt-s1455.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The size of the maker's logo and the crest against the body changes from one photo to another (13 to 15 % and 11 to 15 % of the width). The middle values are drawn: 14 and 13 %. The main photo is a youth shirt.",
+    "One shirt of the page has the crest and the logo swapped, and on another the crest has faded to white and green. The gold and blue one of the others is drawn.",
+    "The cuffs are elastic and gather the sleeve in some photos. They are drawn open and flat, with their rib and width.",
+    "The small print of the neck label cannot be read in full.",
+    "The three stripes turn at the tip of the shoulder because the sleeves of the templates hang lower than those of the photos, where the stripes run almost straight. The corner is rounded in both pictures."
+  ]
+}

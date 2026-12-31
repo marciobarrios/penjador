@@ -1,0 +1,491 @@
+{
+  "id": "inter-milan-1991-home",
+  "team": "Inter Milan",
+  "season": "1991-92",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#17161b"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#2f86d6",
+      "bars": [
+        [182.0, 56],
+        [294.0, 56],
+        [406.0, 56],
+        [518.0, 56],
+        [630.0, 56],
+        [742.0, 56]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#17161b",
+      "path": "M350.0 306H630.0V392H350.0Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1991-inter",
+      "opacity": 0.07
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 182.0,
+        "width": 56
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1991-inter",
+          "opacity": 0.07
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 294.0,
+        "width": 56
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1991-inter",
+          "opacity": 0.07
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 406.0,
+        "width": 56
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1991-inter",
+          "opacity": 0.07
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 518.0,
+        "width": 56
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1991-inter",
+          "opacity": 0.07
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 630.0,
+        "width": 56
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1991-inter",
+          "opacity": 0.07
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 742.0,
+        "width": 56
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1991-inter",
+          "opacity": 0.07
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#17161b"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#2f86d6",
+      "at": [58, 170],
+      "width": 56
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1991-inter",
+          "opacity": 0.07,
+          "moved": {
+            "from": [490, 400],
+            "to": [130, 200],
+            "rotate": 79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1991-inter",
+          "opacity": 0.07,
+          "moved": {
+            "from": [490, 400],
+            "to": [130, 200],
+            "rotate": 79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#0f1a2c",
+      "at": [15],
+      "width": 0.9,
+      "opacity": 0.7,
+      "dash": [3, 1.4]
+    }
+  ],
+  "collar": {
+    "color": "#17161b",
+    "trims": [
+      {
+        "from": 0.8,
+        "to": 0.93,
+        "color": "#3a8fd0"
+      }
+    ],
+    "stand": {
+      "color": "#17161b"
+    },
+    "placket": "#17161b",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2f86d6",
+            "path": "M380 100H640V420H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17161b",
+            "path": "M468.5 205H523.5V420H468.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a9cbe6",
+            "path": "M420 140L582 140L560 195L507 215.5L489 215.5L440 195Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1991-inter-label",
+            "x": 500,
+            "y": 176,
+            "width": 44
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17161b",
+            "path": "M420 140L582 140L580 148C580 148 563.3 151.7 555 153C546.7 154.3 539.2 155.3 530 156C520.8 156.7 510 157 500 157C490 157 479.2 156.6 470 156C460.8 155.4 452.5 154.5 445 153.5C437.5 152.5 425 150 425 150Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17161b",
+            "path": "M468.5 214H523.5V338H468.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#58aee0",
+            "path": "M468.5 214H501V293H468.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#14202c",
+            "width": 2.1,
+            "path": "M469.7 214L470.5 293"
+          },
+          {
+            "type": "line",
+            "color": "#14202c",
+            "width": 2.1,
+            "path": "M475.8 214L476.4 293"
+          },
+          {
+            "type": "line",
+            "color": "#14202c",
+            "width": 2.1,
+            "path": "M481.9 214L482.3 293"
+          },
+          {
+            "type": "line",
+            "color": "#14202c",
+            "width": 2.1,
+            "path": "M488 214L488.2 293"
+          },
+          {
+            "type": "line",
+            "color": "#14202c",
+            "width": 2.1,
+            "path": "M494.1 214L494.1 293"
+          },
+          {
+            "type": "shape",
+            "color": "#101014",
+            "path": "M523.5 215 L496 215 L496.5 245 L492 267 L483 283 L468.5 292 L468.5 294 L523.5 294Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1c1b21",
+            "path": "M523.5 215 L497.3 215 L497.8 245 L493.3 267 L484.3 283 L469.8 292 L469.8 294 L523.5 294Z"
+          },
+          {
+            "type": "line",
+            "color": "#050507",
+            "width": 1.2,
+            "path": "M466.5 293.5H523.5"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/inter-1991-placket",
+            "x": 510,
+            "y": 251,
+            "width": 7.2
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17161b",
+            "path": "M425 140C425 140 428 153.8 430 160C432 166.2 434.2 171.8 437 177C439.8 182.2 442.8 186.7 447 191C451.2 195.3 455.6 199.4 462 203C468.8 206.8 488 214 488 214L488 217C488 217 456.7 221.8 447 223.5C440.4 224.6 430 227 430 227L425 140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17161b",
+            "path": "M577 140C577 140 573.2 155.3 571 162C568.8 168.7 567 174.7 564 180C561 185.3 558 189.8 553 194C548 198.2 541.8 202.1 534 205.5C526.2 208.9 506 214.3 506 214.3L506 217.2C506 217.2 536.5 222.4 546 224C552.5 225.1 557.3 225.5 563 226.5C568.7 227.5 580 230 580 230L577 140Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2f86d6",
+            "path": "M380 60H640V400H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17161b",
+            "path": "M474.300 100H525.500L531 380H482Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a9cbe6",
+            "path": "M420 80L582 80L556 140L508 155.5L491 155.5L440 140Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1991-inter-label",
+            "x": 499,
+            "y": 126,
+            "width": 41
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17161b",
+            "path": "M426 92L447 92L458 106.5L446 104L429 97.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17161b",
+            "path": "M474.300 153H525.500L528.300 262H478Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2f86d6",
+            "path": "M466 190H475.500L476.800 230H466ZM526.500 190H538V219H527.500Z"
+          },
+          {
+            "type": "shape",
+            "color": "#58aee0",
+            "path": "M474.300 153H502V228H477Z"
+          },
+          {
+            "type": "line",
+            "color": "#14202c",
+            "width": 2.1,
+            "path": "M475.5 153L478.3 228"
+          },
+          {
+            "type": "line",
+            "color": "#14202c",
+            "width": 2.1,
+            "path": "M481.6 153L484.2 228"
+          },
+          {
+            "type": "line",
+            "color": "#14202c",
+            "width": 2.1,
+            "path": "M487.7 153L490.1 228"
+          },
+          {
+            "type": "line",
+            "color": "#14202c",
+            "width": 2.1,
+            "path": "M493.8 153L496 228"
+          },
+          {
+            "type": "line",
+            "color": "#14202c",
+            "width": 2.1,
+            "path": "M499.9 153L501.9 228"
+          },
+          {
+            "type": "shape",
+            "color": "#101014",
+            "path": "M525.5 154 L499 154 L500 182 L496 203 L487 218 L477.3 227 L477.3 229 L527.3 229Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1c1b21",
+            "path": "M525.5 154 L500.3 154 L501.3 182 L497.3 203 L488.3 218 L478.6 227 L478.6 229 L527.3 229Z"
+          },
+          {
+            "type": "line",
+            "color": "#050507",
+            "width": 1.2,
+            "path": "M472.3 228.5H525.5"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/inter-1991-placket",
+            "x": 513.5,
+            "y": 190,
+            "width": 7.2
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17161b",
+            "path": "M424 92C424 92 432.5 110.3 436 117C439.1 123 441.3 127.7 445 132C448.7 136.3 452.1 140.1 458 143C465.5 146.7 490 154 490 154L490 157C490 157 460.8 157.5 452.5 158.5C447.4 159.1 440 163 440 163L424 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17161b",
+            "path": "M566 90C566 90 559.2 105.7 556 112C552.8 118.3 550.8 123 547 128C543.2 133 539.4 137.8 533 142C526.4 146.3 507.5 154 507.5 154L507.5 157C507.5 157 534.4 155.8 542.5 156.5C548 156.9 556 161 556 161L566 90Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#a9cbe6",
+  "pieces": [
+    {
+      "piece": "makers/umbro-1991",
+      "x": 378,
+      "y": 208,
+      "width": 54,
+      "color": "#e39a2e"
+    },
+    {
+      "piece": "crests/gold-star-1991",
+      "x": 602.5,
+      "y": 194,
+      "width": 37
+    },
+    {
+      "piece": "crests/inter-1991",
+      "x": 602.5,
+      "y": 242,
+      "width": 55
+    },
+    {
+      "piece": "sponsors/fitgar",
+      "x": 490,
+      "y": 349,
+      "width": 274,
+      "color": "#f6f5f3"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/i/internazionale/old-internazionale-football-shirt-s568.html",
+    "https://www.oldfootballshirts.com/en/teams/i/internazionale/old-internazionale-football-shirt-s67588.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from seventeen photos of eight shirts on two pages of oldfootballshirts.com.",
+    "One of the shirts (photos 16 and 17) has a white yoke on the shoulders. The others have the stripes up to the neck, and those are drawn.",
+    "The word woven in the cloth, INTER in fans, is measured on photos 11 and 12. It shines lighter or darker than the cloth depending on the light: it is drawn lighter.",
+    "The small print of the neck label is drawn as far as photos .jpg and 11 let read it.",
+    "The match shirt of photos 4 and 5 has long sleeves: they are drawn short, as on the replicas."
+  ]
+}

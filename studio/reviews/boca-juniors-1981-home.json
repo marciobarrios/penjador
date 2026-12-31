@@ -1,0 +1,38 @@
+[
+  {
+    "reviewer": "g33-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "45bda14307a9c674",
+    "photo": "7fc679555d229c04",
+    "shirt": "Boca Juniors 1981-82 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second103-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "684b4b7b9a9c01d6",
+    "photo": "7fc679555d229c04",
+    "shirt": "Boca Juniors 1981-82 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix110-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "684b4b7b9a9c01d6",
+    "photo": "7fc679555d229c04",
+    "shirt": "Boca Juniors 1981-82 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,350 @@
+{
+  "id": "liverpool-1996-home",
+  "team": "Liverpool",
+  "season": "1996-98",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c81b28"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/reebok-1996-liverpool",
+      "color": "#a01019",
+      "opacity": 0.42
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c81b28"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 937
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/reebok-1996-liverpool",
+          "color": "#a01019",
+          "opacity": 0.42,
+          "moved": {
+            "from": [490, 300],
+            "to": [125, 205],
+            "rotate": 80
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 487,
+        "width": 938
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/reebok-1996-liverpool",
+          "color": "#a01019",
+          "opacity": 0.42,
+          "moved": {
+            "from": [490, 300],
+            "to": [850, 205],
+            "rotate": -80
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbfaf7",
+      "at": [22],
+      "width": 54
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c01a27",
+      "at": [23.5],
+      "width": 13
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d9d6cf",
+      "at": [4, 8, 12, 34, 38, 42, 46],
+      "width": 0.7,
+      "opacity": 0.8
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#7d0d17",
+      "at": [49.5],
+      "width": 0.9,
+      "opacity": 0.6
+    }
+  ],
+  "collar": {
+    "color": "#fbfaf7",
+    "trims": [
+      {
+        "from": 0.73,
+        "to": 0.87,
+        "color": "#bd1a27"
+      }
+    ],
+    "placket": "#c81b28",
+    "stand": {
+      "color": "#fbfaf7"
+    },
+    "buttoned": true
+  },
+  "inside": "#b81823",
+  "pieces": [
+    {
+      "piece": "makers/reebok-1995",
+      "x": 369,
+      "y": 222,
+      "width": 80,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "makers/registered-mark",
+      "x": 397,
+      "y": 201.5,
+      "width": 5.5,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "crests/liverpool-1996",
+      "x": 629,
+      "y": 222,
+      "width": 90
+    },
+    {
+      "piece": "sponsors/carlsberg-1995",
+      "x": 491,
+      "y": 340,
+      "width": 240,
+      "color": "#fbfaf7"
+    },
+    {
+      "piece": "crests/liverpool-1996-label",
+      "x": 686,
+      "y": 694,
+      "width": 84
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c81b28",
+            "path": "M430 224H590V300H430Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c81b28",
+            "path": "M430 214L505 292L580 214L584 222L505 301L426 222Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "crests/liverpool-1996-label",
+            "x": 503,
+            "y": 170,
+            "width": 50
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#7d0d17",
+            "width": 1.8,
+            "path": "M430 214.8L505 292.8L580 214.8"
+          },
+          {
+            "type": "shape",
+            "color": "#ab1521",
+            "path": "M430 214L505 292L505 253L450 196Z"
+          },
+          {
+            "type": "line",
+            "color": "#8d0f1a",
+            "width": 0.7,
+            "path": "M432.9 217L445.6 204.6M435.8 220L448 207.1M438.7 223L450.3 209.5M441.5 226L452.7 212M444.4 229L455.1 214.5M447.3 232L457.5 216.9M450.2 235L459.8 219.4M453.1 238L462.2 221.9M456 241L464.6 224.3M458.8 244L467 226.8M461.7 247L469.3 229.3M464.6 250L471.7 231.7M467.5 253L474.1 234.2M470.4 256L476.5 236.7M473.3 259L478.9 239.1M476.2 262L481.2 241.6M479 265L483.6 244.1M481.9 268L486 246.5M484.8 271L488.4 249M487.7 274L490.7 251.5M490.6 277L493.1 253.9M493.5 280L495.5 256.4M496.3 283L497.9 258.9M499.2 286L500.2 261.3M502.1 289L502.6 263.8"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfaf7",
+            "path": "M443.2 202.1L505 266.3L505 253L450 196Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfccc6",
+            "width": 0.7,
+            "path": "M446.8 198.9L505 259.2"
+          },
+          {
+            "type": "line",
+            "color": "#5f0a12",
+            "width": 1.4,
+            "path": "M559.2 195.6L485.4 272.1"
+          },
+          {
+            "type": "shape",
+            "color": "#ab1521",
+            "path": "M580 214L505 292L486.2 272.5L560 196Z"
+          },
+          {
+            "type": "line",
+            "color": "#8d0f1a",
+            "width": 0.7,
+            "path": "M577.1 217L563.9 205.1M574.2 220L561.1 208M571.3 223L558.2 211M568.5 226L555.4 214M565.6 229L552.5 216.9M562.7 232L549.7 219.9M559.8 235L546.8 222.8M556.9 238L544 225.8M554 241L541.1 228.8M551.2 244L538.3 231.7M548.3 247L535.4 234.7M545.4 250L532.6 237.7M542.5 253L529.7 240.6M539.6 256L526.8 243.6M536.7 259L524 246.5M533.8 262L521.1 249.5M531 265L518.3 252.5M528.1 268L515.4 255.4M525.2 271L512.6 258.4M522.3 274L509.7 261.3M519.4 277L506.9 264.3M516.5 280L504 267.3M513.7 283L501.2 270.2M510.8 286L498.3 273.2M507.9 289L495.5 276.1"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfaf7",
+            "path": "M566.8 202.1L492.6 279.1L486.2 272.5L560 196Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfccc6",
+            "width": 0.7,
+            "path": "M563.2 198.9L489.2 275.6"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c81b28",
+            "path": "M492 303H518V319H492Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c81b28",
+            "path": "M440 172H580V260H440ZM520 138H547.5L545.5 156.5L502 214H480Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c81b28",
+            "path": "M414 138L502.5 242L591 138L595 146L502.5 251L410 146Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "crests/liverpool-1996-label",
+            "x": 497,
+            "y": 131,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#7d0d17",
+            "width": 1.8,
+            "path": "M414 138.8L502.5 242.8L591 138.8"
+          },
+          {
+            "type": "shape",
+            "color": "#ab1521",
+            "path": "M414 138L502.5 242L502.5 202L434 122Z"
+          },
+          {
+            "type": "line",
+            "color": "#8d0f1a",
+            "width": 0.7,
+            "path": "M417.4 142L430.1 130.8M420.8 146L433 134.2M424.2 150L435.9 137.6M427.6 154L438.8 141M431 158L441.7 144.4M434.4 162L444.6 147.8M437.8 166L447.5 151.2M441.2 170L450.4 154.6M444.6 174L453.3 158M448 178L456.2 161.3M451.4 182L459.1 164.7M454.8 186L462 168.1M458.2 190L464.9 171.5M461.7 194L467.7 174.9M465.1 198L470.6 178.3M468.5 202L473.5 181.7M471.9 206L476.4 185.1M475.3 210L479.3 188.5M478.7 214L482.2 191.9M482.1 218L485.1 195.3M485.5 222L488 198.6M488.9 226L490.9 202M492.3 230L493.8 205.4M495.7 234L496.7 208.8M499.1 238L499.6 212.2"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfaf7",
+            "path": "M427.2 127.4L502.5 215.6L502.5 202L434 122Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfccc6",
+            "width": 0.7,
+            "path": "M430.8 124.6L502.5 208.4"
+          },
+          {
+            "type": "line",
+            "color": "#5f0a12",
+            "width": 1.4,
+            "path": "M570.2 121.6L484.6 221.5"
+          },
+          {
+            "type": "shape",
+            "color": "#ab1521",
+            "path": "M591 138L502.5 242L485.4 221.9L571 122Z"
+          },
+          {
+            "type": "line",
+            "color": "#8d0f1a",
+            "width": 0.7,
+            "path": "M587.6 142L574.5 131.3M584.2 146L571.1 135.2M580.8 150L567.8 139.1M577.4 154L564.5 143M574 158L561.2 146.9M570.6 162L557.8 150.8M567.2 166L554.5 154.7M563.8 170L551.2 158.6M560.4 174L547.8 162.5M557 178L544.5 166.4M553.6 182L541.2 170.3M550.2 186L537.8 174.2M546.8 190L534.5 178.1M543.3 194L531.2 182M539.9 198L527.9 185.9M536.5 202L524.5 189.8M533.1 206L521.2 193.7M529.7 210L517.9 197.6M526.3 214L514.5 201.5M522.9 218L511.2 205.4M519.5 222L507.9 209.3M516.1 226L504.6 213.2M512.7 230L501.2 217.1M509.3 234L497.9 221M505.9 238L494.6 224.9"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfaf7",
+            "path": "M577.8 127.4L491.2 228.8L485.4 221.9L571 122Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfccc6",
+            "width": 0.7,
+            "path": "M574.2 124.6L488.2 225.1"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/l/liverpool/old-liverpool-football-shirt-s74.html"],
+  "differences": [],
+  "notes": [
+    "The birds woven in the cloth are placed by the photos in rows, one upright and one upside down; their exact position changes from shirt to shirt. None is drawn right under the V, where the template covers the cloth.",
+    "The sleeve ends are drawn flat; in the photos their knitted band gathers the sleeve.",
+    "The small print of the labels is approximate."
+  ]
+}

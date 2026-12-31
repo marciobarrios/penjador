@@ -1,0 +1,38 @@
+[
+  {
+    "reviewer": "g17-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1373d06ebdfc1029",
+    "photo": "25fccfbc764d74a3",
+    "shirt": "Liverpool 2000-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second68-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fbf132dc84744700",
+    "photo": "25fccfbc764d74a3",
+    "shirt": "Liverpool 2000-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix74-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fbf132dc84744700",
+    "photo": "25fccfbc764d74a3",
+    "shirt": "Liverpool 2000-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

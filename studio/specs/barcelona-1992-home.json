@@ -3,7 +3,7 @@
   "team": "FC Barcelona",
   "season": "1992-95",
   "kind": "home",
-  "status": "draft",
+  "status": "approved",
   "cut": "polo",
   "body": [
     {
@@ -13,7 +13,7 @@
     {
       "type": "bars",
       "direction": "vertical",
-      "color": "#1f3c9c",
+      "color": "#202f8c",
       "bars": [
         [-20, 251.5],
         [359.5, 128],
@@ -31,7 +31,7 @@
           "type": "pattern",
           "piece": "patterns/kappa-1992-barca",
           "color": "#8c9cf2",
-          "opacity": 0.4
+          "opacity": 0.28
         },
         {
           "type": "bars",
@@ -52,7 +52,7 @@
           "type": "pattern",
           "piece": "patterns/kappa-1992-barca",
           "color": "#8c9cf2",
-          "opacity": 0.4
+          "opacity": 0.28
         },
         {
           "type": "bars",
@@ -73,7 +73,7 @@
           "type": "pattern",
           "piece": "patterns/kappa-1992-barca",
           "color": "#8c9cf2",
-          "opacity": 0.4
+          "opacity": 0.28
         },
         {
           "type": "bars",
@@ -94,7 +94,7 @@
           "type": "pattern",
           "piece": "patterns/kappa-1992-barca",
           "color": "#ff8d98",
-          "opacity": 0.4
+          "opacity": 0.2
         }
       ]
     },
@@ -109,7 +109,7 @@
           "type": "pattern",
           "piece": "patterns/kappa-1992-barca",
           "color": "#ff8d98",
-          "opacity": 0.4
+          "opacity": 0.2
         }
       ]
     },
@@ -124,7 +124,7 @@
           "type": "pattern",
           "piece": "patterns/kappa-1992-barca",
           "color": "#ff8d98",
-          "opacity": 0.4
+          "opacity": 0.2
         }
       ]
     },
@@ -154,7 +154,7 @@
     },
     {
       "type": "shoulder-lines",
-      "color": "#1c2f86",
+      "color": "#1f2a78",
       "at": [13],
       "width": 32
     },
@@ -167,7 +167,7 @@
     {
       "type": "shoulder-repeat",
       "piece": "makers/kappa-omini-side",
-      "color": "#1c2f86",
+      "color": "#1f2a78",
       "at": 12.5,
       "width": 13.4,
       "every": 31,
@@ -181,13 +181,13 @@
       "layers": [
         {
           "type": "fill",
-          "color": "#1f3c9c"
+          "color": "#202f8c"
         },
         {
           "type": "pattern",
           "piece": "patterns/kappa-1992-barca-column",
           "color": "#8c9cf2",
-          "opacity": 0.4,
+          "opacity": 0.28,
           "moved": {
             "from": [487.5, 366.35],
             "to": [90, 226],
@@ -205,13 +205,13 @@
       "layers": [
         {
           "type": "fill",
-          "color": "#1f3c9c"
+          "color": "#202f8c"
         },
         {
           "type": "pattern",
           "piece": "patterns/kappa-1992-barca-column",
           "color": "#8c9cf2",
-          "opacity": 0.4,
+          "opacity": 0.28,
           "moved": {
             "from": [487.5, 366.35],
             "to": [885, 226],
@@ -242,7 +242,7 @@
     },
     {
       "type": "shoulder-lines",
-      "color": "#1c2f86",
+      "color": "#1f2a78",
       "at": [13],
       "width": 32
     },
@@ -255,7 +255,7 @@
     {
       "type": "shoulder-repeat",
       "piece": "makers/kappa-omini-side",
-      "color": "#1c2f86",
+      "color": "#1f2a78",
       "at": 12.5,
       "width": 13.4,
       "every": 31,
@@ -263,7 +263,7 @@
     }
   ],
   "collar": {
-    "color": "#2a4a9f",
+    "color": "#25388f",
     "trims": [
       {
         "from": 0.93,
@@ -272,7 +272,7 @@
       }
     ],
     "stand": {
-      "color": "#2a4a9f"
+      "color": "#25388f"
     }
   },
   "inside": "#e58ea4",
@@ -297,7 +297,8 @@
   ],
   "differences": [],
   "notes": [
-    "The first picture is small; the photos of old shirts were followed. One of them is of the later version, with the word Kappa under the figures and a yellow edge on the crest: this one is the first version, without them."
+    "Drawn from photos of the real shirt, above all .11. One of them (.10) is of the later version, with the word Kappa under the figures and a yellow edge on the crest: this one is the first version, without them.",
+    "How dark the blue is and how much the print shows change with the light of each photo: the blue goes from royal to navy. A blue in between is drawn, and the print faint, as in photo .11."
   ],
   "neck": {
     "photo": [
@@ -306,7 +307,7 @@
         "layers": [
           {
             "type": "shape",
-            "color": "#1f3c9c",
+            "color": "#202f8c",
             "path": "M462 296H494.200V332H462Z"
           },
           {
@@ -359,7 +360,7 @@
         "layers": [
           {
             "type": "shape",
-            "color": "#22398f",
+            "color": "#1f2d84",
             "path": "M422 207Q496 209.5 496 209.5V307H422Z"
           },
           {
@@ -389,7 +390,7 @@
         "layers": [
           {
             "type": "shape",
-            "color": "#24307f",
+            "color": "#202b7a",
             "path": "M574 207L556 203Q523.5 248.0 496 285L496 307Q534.0 260.0 574 207Z"
           },
           {
@@ -443,7 +444,7 @@
         "layers": [
           {
             "type": "shape",
-            "color": "#22398f",
+            "color": "#1f2d84",
             "path": "M422 155Q501 157.5 501 157.5V238H422Z"
           },
           {
@@ -473,7 +474,7 @@
         "layers": [
           {
             "type": "shape",
-            "color": "#24307f",
+            "color": "#202b7a",
             "path": "M561 155L547 151Q521.5 187.5 501 216L501 238Q530.0 199.5 561 155Z"
           },
           {

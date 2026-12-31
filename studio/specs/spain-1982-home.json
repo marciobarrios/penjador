@@ -1,0 +1,234 @@
+{
+  "id": "spain-1982-home",
+  "team": "Spain",
+  "season": "1982-83",
+  "kind": "home",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c01a2f"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f2c417",
+      "at": [9, 33, 57],
+      "width": 14.5
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c01a2f"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f2c417",
+      "at": [9, 33, 57],
+      "width": 14.5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8c1222",
+      "at": [17],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#c01a2f",
+    "buttoned": true,
+    "stand": {
+      "color": "#c01a2f"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c01a2f",
+            "path": "M434 212H574L530 321H466Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c61e34",
+            "path": "M440 218Q470.0 267.5 500 311Q534.0 267.5 568 218L556 204L452 204Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e6c3c8",
+            "path": "M444 201L448 206Q478.0 247.0 497 266Q500 269 503 266Q526.0 247.0 560 206L564 201Z"
+          },
+          {
+            "type": "line",
+            "color": "#7c0d1c",
+            "width": 0.9,
+            "path": "M440 218Q470.0 267.5 500 311Q534.0 267.5 568 218"
+          },
+          {
+            "type": "line",
+            "color": "#7c0d1c",
+            "width": 0.8,
+            "path": "M500 268V311"
+          },
+          {
+            "type": "line",
+            "color": "#820f1f",
+            "width": 1,
+            "path": "M448 206Q478.0 247.0 497 266Q500 269 503 266Q526.0 247.0 560 206"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1984-label",
+            "x": 503,
+            "y": 164,
+            "width": 30,
+            "height": 30
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c7a9ad",
+            "width": 5,
+            "path": "M541 221.5L566 198"
+          },
+          {
+            "type": "line",
+            "color": "#c0a4a8",
+            "width": 5,
+            "path": "M459 213.5L467 222"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c01a2f",
+            "path": "M437 152H562L530 247H466Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c61e34",
+            "path": "M443 158Q471.5 200.5 500 237Q528.0 200.5 556 158L551 144L448 144Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e6c3c8",
+            "path": "M440 141L444 146Q476.0 189.5 497 211Q500 214 503 211Q523.5 189.5 555 146L559 141Z"
+          },
+          {
+            "type": "line",
+            "color": "#7c0d1c",
+            "width": 0.9,
+            "path": "M443 158Q471.5 200.5 500 237Q528.0 200.5 556 158"
+          },
+          {
+            "type": "line",
+            "color": "#7c0d1c",
+            "width": 0.8,
+            "path": "M500 213V237"
+          },
+          {
+            "type": "line",
+            "color": "#820f1f",
+            "width": 1,
+            "path": "M444 146Q476.0 189.5 497 211Q500 214 503 211Q523.5 189.5 555 146"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1984-label",
+            "x": 500,
+            "y": 120,
+            "width": 27,
+            "height": 27
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c1a6aa",
+            "width": 7,
+            "path": "M538.500 160L551 143"
+          },
+          {
+            "type": "line",
+            "color": "#c3a7ac",
+            "width": 7,
+            "path": "M455 156L443 140"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#bd1a2f",
+            "path": "M539.80 181A2.2 2.2 0 1 0 544.20 181A2.2 2.2 0 1 0 539.80 181Z"
+          },
+          {
+            "type": "shape",
+            "color": "#bd1a2f",
+            "path": "M518.80 213A2.2 2.2 0 1 0 523.20 213A2.2 2.2 0 1 0 518.80 213Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e6c3c8",
+  "pieces": [
+    {
+      "piece": "makers/adidas-trefoil-word-1982-spain",
+      "x": 345,
+      "y": 258,
+      "width": 50,
+      "color": "#f4f3f0"
+    },
+    {
+      "piece": "crests/spain-1982",
+      "x": 633,
+      "y": 256,
+      "width": 98
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/s/spain/old-spain-football-shirt-s3586.html"],
+  "notes": [
+    "The photos show three shirts of these seasons: the satin one with the crest on a patch, which is drawn, and two whose crest is sewn straight on the cloth.",
+    "The print of the label inside the neck cannot be read in the photos; it is drawn as lines.",
+    "The number on the back of one of the shirts is not seen from the front.",
+    "Beside the points of the collar, the edge of the opening shows a few slightly lighter pixels: the template has a piece of its moulded placket there."
+  ],
+  "status": "approved",
+  "differences": []
+}

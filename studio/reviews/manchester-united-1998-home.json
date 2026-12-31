@@ -1,0 +1,64 @@
+[
+  {
+    "reviewer": "g16-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "203f202bd03cb604",
+    "photo": "95e07cd10d2fac2e",
+    "shirt": "Manchester United 1998-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second60-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "203f202bd03cb604",
+    "photo": "95e07cd10d2fac2e",
+    "shirt": "Manchester United 1998-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix69-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8f7c73309432cf88",
+    "photo": "95e07cd10d2fac2e",
+    "shirt": "Manchester United 1998-00 home",
+    "found": [
+      "Sleeve and shoulder piping (black with white centre), both sides, photo and 3d: on the real shirt it runs clearly below the diamond tape; the plain red band between the tape's lowest stripe and the piping is about as wide as the black diamond band, and on flat-laid sleeves it widens towards the cuff. In both pictures it hugs the tape, the red band being about half that width, and it meets the cuff right next to the tape. Move the piping further down from the tape."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix93-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "22d2ef5559ce65f8",
+    "photo": "95e07cd10d2fac2e",
+    "shirt": "Manchester United 1998-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second94-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "22d2ef5559ce65f8",
+    "photo": "95e07cd10d2fac2e",
+    "shirt": "Manchester United 1998-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

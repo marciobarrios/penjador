@@ -1,0 +1,91 @@
+[
+  {
+    "reviewer": "g36-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "00e94c2c85d3cfab",
+    "photo": "89813b1691453e89",
+    "shirt": "Argentina 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second108-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c832dd9a119620ea",
+    "photo": "89813b1691453e89",
+    "shirt": "Argentina 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix107-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c832dd9a119620ea",
+    "photo": "89813b1691453e89",
+    "shirt": "Argentina 1994 home",
+    "found": [
+      "Cloth: real has a tonal jacquard of small 'AFA' monograms repeated in rows over the whole body and sleeves (clear in photos 3 and 4); generated cloth is completely plain (photo and 3d).",
+      "Crest laurel: real has slim pointed leaves forming two fine branches around the shield, crossing at the bottom; generated has a chain of blunt separate three-lobed blobs (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix114-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "614935a637b3471c",
+    "photo": "89813b1691453e89",
+    "shirt": "Argentina 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second115-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "614935a637b3471c",
+    "photo": "89813b1691453e89",
+    "shirt": "Argentina 1994 home",
+    "found": [
+      "Collar/placket (photo and 3d): in the real shirt the two white collar leaves come together at the top button and the sky blue centre stripe (placket) starts right there, unbroken (main photo, photos 2, 3, 6). The generated shirt has a flat white bar running from leaf to leaf below the open V, with grey seam lines; it cuts the blue centre stripe, leaves the button below the bar and keeps the leaves wide apart. It reads as a white yoke that the real shirt does not have. The leaves should meet at the button with blue between and below them."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first117-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "718cc77bcff4d8f8",
+    "photo": "89813b1691453e89",
+    "shirt": "Argentina 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second118-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "718cc77bcff4d8f8",
+    "photo": "89813b1691453e89",
+    "shirt": "Argentina 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "p4b-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "156fbd76bd8284b6",
+    "photo": "77dae90eb5f10af4",
+    "shirt": "Udinese Calcio 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": ["Crest lettering and fine detail: the only photo is 630 px wide and the ring text is unreadable."],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second4-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "156fbd76bd8284b6",
+    "photo": "77dae90eb5f10af4",
+    "shirt": "Udinese Calcio 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

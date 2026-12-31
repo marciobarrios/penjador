@@ -1,0 +1,57 @@
+[
+  {
+    "reviewer": "g18-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8c26c24112945dd0",
+    "photo": "3cab2f4f41e53983",
+    "shirt": "Arsenal 1990-92 home",
+    "found": [
+      "Collar lettering: the real navy script 'AFC' is large (about as long as the adidas logo is wide); ours is much smaller, about half to two thirds of that (photo and 3d).",
+      "Crest cannon: the real one has a large, complete, round spoked wheel that dominates the gun; ours shows only a small half wheel covered by the trail (photo and 3d).",
+      "Collar shape: the real neck is rounded with only a shallow crossover at the bottom; ours is a clearly deeper, straight-sided V (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix78-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c3ba4b01169f082d",
+    "photo": "3cab2f4f41e53983",
+    "shirt": "Arsenal 1990-92 home",
+    "found": [
+      "sleeves: the real white cloth has a clear large zigzag/chevron (angular arrow) shadow jacquard (photos 6 and 7); ours has faint irregular camo-like blotches with no chevrons (photo and 3d)",
+      "collar: real has plain red cloth below the round white band; ours has an extra darker V-shaped notch/seam in the red just under the collar (photo and 3d)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix86-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "94136fc649ea7fb4",
+    "photo": "3cab2f4f41e53983",
+    "shirt": "Arsenal 1990-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second90-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "94136fc649ea7fb4",
+    "photo": "3cab2f4f41e53983",
+    "shirt": "Arsenal 1990-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

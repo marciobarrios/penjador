@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g30-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "07998a344af9b75d",
+    "photo": "66b1290214d81883",
+    "shirt": "Olympique de Marseille 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second97-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "07998a344af9b75d",
+    "photo": "66b1290214d81883",
+    "shirt": "Olympique de Marseille 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "first141-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0c7d9f83db21a92a",
+    "photo": "507c1b0d06206cc2",
+    "shirt": "Uruguay 1990-91 home",
+    "found": [
+      "Body stripes (photo and 3d): ours are too wide. In the real photos .2 and main there are about 4 stripe pairs (matt + shiny) between the centre of the PUMA logo and the centre of the crest, four darker stripes; in ours there are about 3.3, three darker stripes. Narrow the stripes by about 18% (more of them across the chest), sleeves too."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second144-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8eb07d8a0c9a0925",
+    "photo": "507c1b0d06206cc2",
+    "shirt": "Uruguay 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first145-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8eb07d8a0c9a0925",
+    "photo": "507c1b0d06206cc2",
+    "shirt": "Uruguay 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first147-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dcb37b43e8d11242",
+    "photo": "02998c4ff48c3203",
+    "shirt": "South Korea 2002 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second148-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dcb37b43e8d11242",
+    "photo": "02998c4ff48c3203",
+    "shirt": "South Korea 2002 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

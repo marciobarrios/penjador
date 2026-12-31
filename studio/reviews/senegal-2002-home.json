@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "fifth176-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "18fce78892e0304a",
+    "photo": "be5e7ac314242e37",
+    "shirt": "Senegal 2002 home",
+    "found": [
+      "TRIATOM patch above the hem (viewer's left): the real one has slanted, stylised, wide lettering 'TRiaTOM' (italic, with a lowercase-shaped a); ours is upright plain bold capitals (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third179-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3aae73901c1c72d7",
+    "photo": "be5e7ac314242e37",
+    "shirt": "Senegal 2002 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fifth181-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3aae73901c1c72d7",
+    "photo": "be5e7ac314242e37",
+    "shirt": "Senegal 2002 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

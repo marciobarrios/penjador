@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g34-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fa5b150f5d08c979",
+    "photo": "86c6dcd5f1d04395",
+    "shirt": "River Plate 1986-87 home",
+    "found": [
+      "Sash (photo and 3d): real sash is a straight diagonal band with straight parallel edges; the generated one is visibly curved, arching from a steep lower part (slope about 1.1 rise per run) to a flat upper part (about 0.7) near the right shoulder. A straight line from its lower end to its top end falls well off the edge."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second115-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "64826b9c28b06873",
+    "photo": "86c6dcd5f1d04395",
+    "shirt": "River Plate 1986-87 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix114-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "64826b9c28b06873",
+    "photo": "86c6dcd5f1d04395",
+    "shirt": "River Plate 1986-87 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

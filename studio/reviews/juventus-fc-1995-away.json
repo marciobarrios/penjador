@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "fix8-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fbf3686a8a471212",
+    "photo": "426ae8cf28dd235d",
+    "shirt": "Juventus FC 1995-96 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second14-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fbf3686a8a471212",
+    "photo": "426ae8cf28dd235d",
+    "shirt": "Juventus FC 1995-96 away",
+    "found": [
+      "Juventus badge in the V of the collar: on the real shirt it is large, filling much of the V insert (about a fifth of the yellow V's width and half its depth in .8, .12, .14); in photo and 3d it is only about two thirds of that size and reads as a small dot. Enlarge it (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix24-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3595016e88df53a4",
+    "photo": "426ae8cf28dd235d",
+    "shirt": "Juventus FC 1995-96 away",
+    "found": [
+      "Sleeve/shoulder stars, photo and 3d: the white border around the yellow star shape is a hairline; on the real shirt (photos .8, .14, main) it is a clearly visible white band about two to three times as wide relative to the SONY letter strokes. Widen it on both sleeves."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix36-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4e97ebf30d17a784",
+    "photo": "426ae8cf28dd235d",
+    "shirt": "Juventus FC 1995-96 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second33-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4e97ebf30d17a784",
+    "photo": "426ae8cf28dd235d",
+    "shirt": "Juventus FC 1995-96 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

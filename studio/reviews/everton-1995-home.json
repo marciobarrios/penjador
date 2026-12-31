@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g21-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "15959d2e0146108c",
+    "photo": "bc1663334e710d08",
+    "shirt": "Everton 1995-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second77-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "15959d2e0146108c",
+    "photo": "bc1663334e710d08",
+    "shirt": "Everton 1995-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

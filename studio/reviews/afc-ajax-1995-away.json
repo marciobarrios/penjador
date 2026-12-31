@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g28-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "edba641341efe4b7",
+    "photo": "d5524dafa81a8968",
+    "shirt": "AFC Ajax 1995-96 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g26-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "edba641341efe4b7",
+    "photo": "d5524dafa81a8968",
+    "shirt": "AFC Ajax 1995-96 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

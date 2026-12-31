@@ -1,0 +1,270 @@
+{
+  "id": "republic-of-ireland-1994-home",
+  "team": "Republic of Ireland",
+  "season": "1994",
+  "kind": "home",
+  "status": "approved",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#189a5e"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-ireland-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-ireland-3d"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#189a5e"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-ireland-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-ireland-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#0f7a4a",
+      "at": [20],
+      "width": 1.2
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#3aae79",
+      "at": [21.2],
+      "width": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#0d7a3f",
+    "stand": {
+      "color": "#0d7a3f"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-1994-ireland-photo",
+            "x": 492.7,
+            "y": 459.3,
+            "width": 1816.9,
+            "height": 776.0
+          }
+        ]
+      },
+      {
+        "on": ["body", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e2481f",
+            "path": "M360.0 84.0L362.0 95.0L365.0 115.0L374.0 137.0L388.0 166.0L410.0 200.0L440.0 238.0L465.8 238.0L434.1 198.3L410.0 165.2L394.4 137.4L384.2 115.4L379.8 93.9L377.7 82.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e2481f",
+            "path": "M640.0 84.0L638.0 95.0L635.0 115.0L626.0 137.0L612.0 166.0L590.0 200.0L560.0 238.0L534.2 238.0L565.9 198.3L590.0 165.2L605.6 137.4L615.8 115.4L620.2 93.9L622.3 82.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f2f3f6",
+            "path": "M377.7 82.6L379.8 93.9L384.2 115.4L394.4 137.4L410.0 165.2L434.1 198.3L465.8 238.0L487.4 238.0L454.7 196.9L429.2 164.5L412.7 137.7L401.9 115.7L396.5 92.9L394.8 81.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f2f3f6",
+            "path": "M622.3 82.6L620.2 93.9L615.8 115.4L605.6 137.4L590.0 165.2L565.9 198.3L534.2 238.0L512.6 238.0L545.3 196.9L570.8 164.5L587.3 137.7L598.1 115.7L603.5 92.9L605.2 81.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0d7a3f",
+            "path": "M394.8 81.3L396.5 92.9L401.9 115.7L412.7 137.7L429.2 164.5L454.7 196.9L487.4 238.0L500.0 238.0L484.0 195.0L461.0 165.0L448.0 140.0L441.0 112.0L434.0 84.0L430.0 70.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0d7a3f",
+            "path": "M605.2 81.3L603.5 92.9L598.1 115.7L587.3 137.7L570.8 164.5L545.3 196.9L512.6 238.0L500.0 238.0L516.0 195.0L539.0 165.0L552.0 140.0L559.0 112.0L566.0 84.0L570.0 70.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#0b6b3e",
+            "width": 1.3,
+            "path": "M439 238.7H561"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#0a6635",
+            "width": 1.2,
+            "path": "M508 223L493 238"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1994-sweden-label",
+            "x": 500,
+            "y": 152,
+            "width": 29
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-1994-ireland-3d",
+            "x": 500.9,
+            "y": 415.5,
+            "width": 1749.4,
+            "height": 744.0
+          }
+        ]
+      },
+      {
+        "on": ["body", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e2481f",
+            "path": "M382.0 74.0L384.0 84.0L394.0 115.0L411.0 150.0L428.0 180.0L437.0 195.0L446.0 208.0L469.2 208.0L459.8 190.8L450.4 177.6L432.2 148.5L414.4 116.1L402.5 87.9L398.3 77.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e2481f",
+            "path": "M618.0 74.0L616.0 84.0L606.0 115.0L589.0 150.0L572.0 180.0L563.0 195.0L554.0 208.0L530.8 208.0L540.2 190.8L549.6 177.6L567.8 148.5L585.6 116.1L597.5 87.9L601.7 77.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f2f3f6",
+            "path": "M398.3 77.4L402.5 87.9L414.4 116.1L432.2 148.5L450.4 177.6L459.8 190.8L469.2 208.0L488.7 208.0L479.4 187.3L470.0 175.5L451.1 147.1L433.1 117.1L419.9 91.6L414.2 80.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f2f3f6",
+            "path": "M601.7 77.4L597.5 87.9L585.6 116.1L567.8 148.5L549.6 177.6L540.2 190.8L530.8 208.0L511.3 208.0L520.6 187.3L530.0 175.5L548.9 147.1L567.0 117.1L580.1 91.6L585.8 80.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0d7a3f",
+            "path": "M414.2 80.7L419.9 91.6L433.1 117.1L451.1 147.1L470.0 175.5L479.4 187.3L488.7 208.0L500.0 208.0L500.0 192.0L496.0 174.0L477.0 147.0L460.0 118.0L442.0 84.0L434.0 70.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0d7a3f",
+            "path": "M585.8 80.7L580.1 91.6L567.0 117.1L548.9 147.1L530.0 175.5L520.6 187.3L511.3 208.0L500.0 208.0L500.0 192.0L504.0 174.0L523.0 147.0L540.0 118.0L558.0 84.0L566.0 70.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#0b6b3e",
+            "width": 1.3,
+            "path": "M445 208.7H555"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#0a6635",
+            "width": 1.2,
+            "path": "M508 191L493 208"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1994-sweden-label",
+            "x": 500,
+            "y": 137,
+            "width": 25
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#1a9c60",
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 385,
+      "y": 264.152,
+      "width": 68,
+      "color": "#f4f5f7"
+    },
+    {
+      "piece": "crests/republic-of-ireland-1994",
+      "x": 600.6,
+      "y": 261.5,
+      "width": 56
+    },
+    {
+      "piece": "sponsors/opel-1994-ireland",
+      "x": 502,
+      "y": 366.0,
+      "width": 299
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/republic-of-ireland/old-republic-of-ireland-football-shirt-s995.html"
+  ],
+  "differences": [],
+  "notes": [
+    "This is the adidas shirt of the 1994 World Cup. The Umbro one that followed it the same year is another shirt.",
+    "The big FAI emblem in the cloth was traced on the main photo, and the small one and the stripes on the average of five repeats in the photo of the plain front (photo 2). They repeat every 14% of the width of the body, right way up and upside down in turn.",
+    "On the sleeves the cloth goes the way it hangs from the shoulder, so the pattern is on its side in the flat photo. Where it starts there was read on the main photo and is approximate.",
+    "In the photos the small emblems shine lighter or darker than the cloth depending on the light. They are drawn darker, as in the lower half of the main photo.",
+    "The flags are on the fold of the sleeves, near the end, so only a part is in sight, as in the main photo.",
+    "The label inside the neck changes: the main photo has one with three dark bars, and others the one with flags and blue bars that is drawn. Its small print cannot be read.",
+    "The collar ends in the straight seam of the real one, but the templates keep the soft shade of their own pointed collar just under it."
+  ]
+}

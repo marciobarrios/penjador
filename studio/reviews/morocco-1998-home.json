@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first141-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3cc90ae24ebbd419",
+    "photo": "2800e05aa3b83336",
+    "shirt": "Morocco 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second144-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3cc90ae24ebbd419",
+    "photo": "2800e05aa3b83336",
+    "shirt": "Morocco 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

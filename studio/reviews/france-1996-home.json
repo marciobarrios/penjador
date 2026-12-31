@@ -1,0 +1,53 @@
+[
+  {
+    "reviewer": "first123-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cb2480f0e42d65f3",
+    "photo": "b55badabed58aacb",
+    "shirt": "France 1996 home",
+    "found": [
+      "Sleeve flag patches (both sleeves), 3d: real is a landscape flag about 1.5:1 (wider than tall, see photos .2 and .3); generated is portrait, about 0.7:1, visibly squeezed across the three blue/white/red bands. Widen it to the real proportion (3d).",
+      "Sleeve flag patches (both sleeves), photo: real is clearly landscape, about 1.5:1; generated is nearly square, about 1.15:1. Widen it (photo)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second124-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cb2480f0e42d65f3",
+    "photo": "b55badabed58aacb",
+    "shirt": "France 1996 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first133-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "49f7984e50610efc",
+    "photo": "b55badabed58aacb",
+    "shirt": "France 1996 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second136-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "49f7984e50610efc",
+    "photo": "b55badabed58aacb",
+    "shirt": "France 1996 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

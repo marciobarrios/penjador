@@ -1,0 +1,67 @@
+[
+  {
+    "reviewer": "p1b-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "168ad03107c008ae",
+    "photo": "d4951131e4274dbf",
+    "shirt": "Olympique Lyonnais 1999-00 home",
+    "found": [
+      "crest lion: real is a shaggy-maned heraldic lion with jagged mane, paws and tail; generated is a smooth simplified lion silhouette with no mane detail (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "101927a5c1b59976",
+    "photo": "d4951131e4274dbf",
+    "shirt": "Olympique Lyonnais 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second9-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "101927a5c1b59976",
+    "photo": "d4951131e4274dbf",
+    "shirt": "Olympique Lyonnais 1999-00 home",
+    "found": [
+      "Hem patch (lower left): the real patch's OL shield has a red top panel with lettering (Olympique Lyonnais) above the blue OL part; the generated patch shows only the blue OL part with no red panel or lettering (photo and 3d).",
+      "Hem patch (lower left): the real patch carries the adidas wordmark under the three bars, clearly visible as dark lettering at the top; the generated patch shows only a tiny three-bar triangle without 'adidas' (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix31-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f0307d1ac7652f14",
+    "photo": "d4951131e4274dbf",
+    "shirt": "Olympique Lyonnais 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second40-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f0307d1ac7652f14",
+    "photo": "d4951131e4274dbf",
+    "shirt": "Olympique Lyonnais 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

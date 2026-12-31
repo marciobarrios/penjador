@@ -1,0 +1,318 @@
+{
+  "id": "norway-1998-home",
+  "team": "Norway",
+  "season": "1998",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#d8202d"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1998-norway",
+      "color": "#a81420",
+      "opacity": 0.62
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#d8202d"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#bd1823",
+          "at": [19, 95, 171],
+          "width": 38
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#d8202d"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#bd1823",
+          "at": [19, 95, 171],
+          "width": 38
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#9c101b",
+      "width": 1.6
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#d8202d"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#bd1823",
+      "at": [19, 95, 171],
+      "width": 38
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d8202d",
+      "at": [5],
+      "width": 18
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f8f8f7",
+      "at": [20],
+      "width": 12
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1a1d3c",
+      "at": [32],
+      "width": 12
+    },
+    {
+      "type": "shape",
+      "color": "#f8f8f7",
+      "path": "M12.8 86.6L27.1 165.3L76.3 156.4L62.0 77.7ZM962.2 86.6L947.9 165.3L898.7 156.4L913.0 77.7Z"
+    }
+  ],
+  "collar": {
+    "color": "#f8f8f7",
+    "trims": [
+      {
+        "from": 0.67,
+        "to": 0.76,
+        "color": "#cf2534"
+      },
+      {
+        "from": 0.82,
+        "to": 0.92,
+        "color": "#232a5a"
+      }
+    ],
+    "stand": {
+      "color": "#f8f8f7"
+    },
+    "placket": "#d8202d",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d8202d",
+            "path": "M440 202H556V303H440Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e58d9f",
+            "path": "M425 143L432 173L446 204L489 230L534 214L567 204L570 173L577 143Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a1d3c",
+            "path": "M489 230L533 214.5L524 323L488 323Z"
+          },
+          {
+            "type": "line",
+            "color": "#a3121d",
+            "width": 1.1,
+            "path": "M465 214L483 323L525 323.8"
+          },
+          {
+            "type": "line",
+            "color": "#33375c",
+            "width": 0.8,
+            "path": "M528 220.5L519.5 319H491"
+          },
+          {
+            "type": "shape",
+            "color": "#6c6c76",
+            "path": "M500 249.8A7 7 0 1 0 514 249.8A7 7 0 1 0 500 249.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f2ee",
+            "path": "M500.6 249A6.4 6.4 0 1 0 513.4 249A6.4 6.4 0 1 0 500.6 249Z"
+          },
+          {
+            "type": "line",
+            "color": "#a4a29f",
+            "width": 0.7,
+            "path": "M503.4 249A3.6 3.6 0 1 0 510.6 249A3.6 3.6 0 1 0 503.4 249Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1997-label",
+            "x": 500,
+            "y": 171,
+            "width": 45
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1998-norway-tape-photo",
+            "x": 502.0,
+            "y": 150.5,
+            "width": 164
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d8202d",
+            "path": "M440 146H556V246H440Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e58d9f",
+            "path": "M425 85L432 115L449 152L489 174L532 160L546 150L558 113L565 83Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a1d3c",
+            "path": "M489 174L531 160.5L522 266L486 266Z"
+          },
+          {
+            "type": "line",
+            "color": "#a3121d",
+            "width": 1.1,
+            "path": "M465 159L482 266L523 266.8"
+          },
+          {
+            "type": "line",
+            "color": "#33375c",
+            "width": 0.8,
+            "path": "M526 166.5L517.5 262H489"
+          },
+          {
+            "type": "shape",
+            "color": "#6c6c76",
+            "path": "M499 193.8A7 7 0 1 0 513 193.8A7 7 0 1 0 499 193.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f2ee",
+            "path": "M499.6 193A6.4 6.4 0 1 0 512.4 193A6.4 6.4 0 1 0 499.6 193Z"
+          },
+          {
+            "type": "line",
+            "color": "#a4a29f",
+            "width": 0.7,
+            "path": "M502.4 193A3.6 3.6 0 1 0 509.6 193A3.6 3.6 0 1 0 502.4 193Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1997-label",
+            "x": 500,
+            "y": 132,
+            "width": 41
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1998-norway-tape-3d",
+            "x": 494.0,
+            "y": 104.75,
+            "width": 144
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e58d9f",
+  "pieces": [
+    {
+      "piece": "makers/umbro-word-1997",
+      "x": 489,
+      "y": 255,
+      "width": 111,
+      "color": "#f8f8f7"
+    },
+    {
+      "piece": "crests/norway-1998",
+      "x": 372,
+      "y": 267,
+      "width": 45
+    },
+    {
+      "piece": "crests/norway-1998-flag",
+      "x": 599,
+      "y": 265,
+      "width": 80
+    },
+    {
+      "piece": "makers/umbro-1998-only-football",
+      "x": 283,
+      "y": 692,
+      "width": 71
+    },
+    {
+      "piece": "makers/umbro-1998-norway-side-tag",
+      "x": 770,
+      "y": 672,
+      "width": 10
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/norway-1998-norge",
+      "x": 49.1,
+      "y": 112.6,
+      "width": 76,
+      "rotate": 79.7
+    },
+    {
+      "piece": "crests/norway-1998-norge-start",
+      "x": 925.9,
+      "y": 112.6,
+      "width": 76,
+      "rotate": -79.7
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/n/norway/old-norway-football-shirt-s764.html"],
+  "differences": [],
+  "notes": [
+    "The number 20 and the words of the 1998 World Cup under the crest, on one of the shirts, were printed for the players and are left out.",
+    "NORGE goes over the fold at the top of the sleeve, so with the sleeve flat only its last letters are seen on one side and its first ones on the other, as in the photo of the shirt on a bed. The third letter of the right sleeve is left out: the template smears it at the fold.",
+    "The small line under Only Football cannot be read in any photo and is drawn as marks.",
+    "The photos go from orange to pink red. The colour is between them.",
+    "The tonal print was traced on a photo with its contrast raised: seven NFF badges, the outer six cut by the edges of the stripes."
+  ]
+}

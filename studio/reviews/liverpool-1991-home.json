@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g17-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "bcce127a28b3d7ab",
+    "photo": "72ef10ade04bb96d",
+    "shirt": "Liverpool 1991-92 home",
+    "found": [
+      "Collar (photo and 3d): on the real shirt the V bands stop on a level seam at the top of the trapezoid tab, with no point inside the tab; generated bands continue down to a sharp V tip inside the trapezoid, with the tab only a faint outline behind it."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix71-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ee7856c75ace5820",
+    "photo": "72ef10ade04bb96d",
+    "shirt": "Liverpool 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix78-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ee7856c75ace5820",
+    "photo": "72ef10ade04bb96d",
+    "shirt": "Liverpool 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

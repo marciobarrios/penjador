@@ -1,0 +1,666 @@
+{
+  "id": "fc-barcelona-1995-home",
+  "team": "FC Barcelona",
+  "season": "1995-97",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c51f35"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#2a3a9f",
+      "bars": [
+        [227.5, 105],
+        [437.5, 105],
+        [647.5, 105]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kappa-1995-barca",
+      "color": "#e6dcff",
+      "opacity": 0.2
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#15142e",
+      "bars": [
+        [226.7, 1.6],
+        [331.7, 1.6],
+        [436.7, 1.6],
+        [541.7, 1.6],
+        [646.7, 1.6],
+        [751.7, 1.6]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#c51f35",
+      "path": "M396 40C376 110 345 150 317 190C280 240 240 290 197 330L-450 330V-20H396Z"
+    },
+    {
+      "type": "shape",
+      "color": "#c51f35",
+      "path": "M579 40C599 110 630 150 658 190C695 240 735 290 778 330L1425 330V-20H579Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2a3a9f",
+      "path": "M317 197L212 204L46 204L-450 204V340H190L197 330C240 290 280 240 317 190Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2a3a9f",
+      "path": "M658 197L763 204L929 204L1425 204V340H785L778 330C735 290 695 240 658 190Z"
+    },
+    {
+      "type": "shape",
+      "color": "#c51f35",
+      "path": "M-450 284H60L214 311L227.5 322V345H-450Z"
+    },
+    {
+      "type": "shape",
+      "color": "#c51f35",
+      "path": "M1425 284H915L761 311L752.5 322V345H1425Z"
+    },
+    {
+      "type": "shape",
+      "color": "#c51f35",
+      "path": "M316 -20H334V196L316 197Z"
+    },
+    {
+      "type": "shape",
+      "color": "#c51f35",
+      "path": "M659 -20H641V196L659 197Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kappa-1995-barca-yoke",
+      "color": "#e6dcff",
+      "opacity": 0.2
+    },
+    {
+      "type": "line",
+      "color": "#15142e",
+      "width": 1.6,
+      "path": "M333 196L317 197L212 204L46 204"
+    },
+    {
+      "type": "line",
+      "color": "#15142e",
+      "width": 1.6,
+      "path": "M642 196L658 197L763 204L929 204"
+    },
+    {
+      "type": "line",
+      "color": "#15142e",
+      "width": 1.6,
+      "path": "M60 284L214 311L227.5 322"
+    },
+    {
+      "type": "line",
+      "color": "#15142e",
+      "width": 1.6,
+      "path": "M915 284L761 311L752.5 322"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f7f5f6",
+      "at": [24],
+      "width": 54
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#2b3a9c",
+      "at": [23],
+      "width": 46
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f7f5f6",
+      "at": [2],
+      "width": 52
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#17182c",
+      "at": [-4],
+      "width": 48
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kappa-1995-barca-tape"
+    },
+    {
+      "type": "line",
+      "color": "#5c2350",
+      "width": 1.4,
+      "path": "M396 40C376 110 345 150 317 190C280 240 240 290 197 330"
+    },
+    {
+      "type": "line",
+      "color": "#5c2350",
+      "width": 1.4,
+      "path": "M579 40C599 110 630 150 658 190C695 240 735 290 778 330"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#5b3a78",
+      "bars": [[762, 0.9]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c51f35"
+    },
+    {
+      "type": "shape",
+      "color": "#2a3a9f",
+      "path": "M330 197L212 204L46 204L-450 204V284H60L214 311L330 330Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2a3a9f",
+      "path": "M645 197L763 204L929 204L1425 204V284H915L761 311L645 330Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kappa-1995-barca-sleeves",
+      "color": "#e6dcff",
+      "opacity": 0.2
+    },
+    {
+      "type": "line",
+      "color": "#15142e",
+      "width": 1.6,
+      "path": "M330 196L212 204L46 204L-450 204"
+    },
+    {
+      "type": "line",
+      "color": "#15142e",
+      "width": 1.6,
+      "path": "M645 196L763 204L929 204L1425 204"
+    },
+    {
+      "type": "line",
+      "color": "#15142e",
+      "width": 1.6,
+      "path": "M-450 284H60L214 311"
+    },
+    {
+      "type": "line",
+      "color": "#15142e",
+      "width": 1.6,
+      "path": "M1425 284H915L761 311"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f7f5f6",
+      "at": [24],
+      "width": 54
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#2b3a9c",
+      "at": [23],
+      "width": 46
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f7f5f6",
+      "at": [2],
+      "width": 52
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#17182c",
+      "at": [-4],
+      "width": 48
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kappa-1995-barca-tape"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#2e3f9f",
+      "at": [8],
+      "width": 36
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c51f35",
+      "at": [3],
+      "width": 14
+    }
+  ],
+  "collar": {
+    "color": "#2e40a6",
+    "trims": [
+      {
+        "from": 0.52,
+        "to": 1.01,
+        "color": "#c81f33"
+      }
+    ],
+    "placket": "#2a3a9f",
+    "stand": {
+      "color": "#2e40a6"
+    },
+    "buttoned": true
+  },
+  "inside": "#8ea3da",
+  "pieces": [
+    {
+      "piece": "makers/kappa-1994",
+      "x": 366,
+      "y": 276,
+      "width": 52,
+      "color": "#fbfaf8",
+      "outline": {
+        "color": "#2b3a8c",
+        "width": 1
+      }
+    },
+    {
+      "piece": "crests/barcelona-1995",
+      "x": 590,
+      "y": 276,
+      "width": 57
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a3a9f",
+            "path": "M380 60H640V450H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8ea3da",
+            "path": "M380 60H640V450H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e58a98",
+            "path": "M440 150L478 150L440 196Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e58a98",
+            "path": "M560 150L524 150L560 196Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1992-barcelona-label",
+            "x": 499,
+            "y": 180.5,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#3c55ad",
+            "path": "M420 135H582V159.500Q540 163.500 500 163.500Q460 163.500 420 158Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#22306f",
+            "width": 0.9,
+            "path": "M420 158.500Q460 164 500 164Q540 164 582 160"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 465,
+            "y": 154.5,
+            "width": 15,
+            "rotate": 2,
+            "color": "#c43350"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 500,
+            "y": 157.5,
+            "width": 15,
+            "rotate": 0,
+            "color": "#c43350"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 536,
+            "y": 154.5,
+            "width": 15,
+            "rotate": -3,
+            "color": "#c43350"
+          },
+          {
+            "piece": "makers/kappa-omini",
+            "x": 482.5,
+            "y": 157.0,
+            "width": 8,
+            "color": "#c43350"
+          },
+          {
+            "piece": "makers/kappa-omini",
+            "x": 517.5,
+            "y": 157.0,
+            "width": 8,
+            "color": "#c43350"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a3a9f",
+            "path": "M433 208Q503 211 573 208L573 420H433Z"
+          },
+          {
+            "type": "line",
+            "color": "#1c2768",
+            "width": 0.9,
+            "path": "M433 208Q503 211 573 208"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2e40a6",
+            "path": "M446.3 213.0L489.0 292.0L472.0 292.0L429.3 213.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c81f33",
+            "path": "M460.3 213.0L503.0 292.0L489.0 292.0L446.3 213.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#1c2768",
+            "width": 1.1,
+            "path": "M425.0 205L472.0 292"
+          },
+          {
+            "type": "shape",
+            "color": "#2e40a6",
+            "path": "M577.0 205.0L517.0 292.0L534.0 292.0L594.0 205.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c81f33",
+            "path": "M563.0 205.0L503.0 292.0L517.0 292.0L577.0 205.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#1c2768",
+            "width": 1.1,
+            "path": "M594.0 205L534.0 292"
+          },
+          {
+            "type": "line",
+            "color": "#701428",
+            "width": 0.9,
+            "path": "M503 292L563.0 205"
+          },
+          {
+            "type": "line",
+            "color": "#1c2768",
+            "width": 1.2,
+            "path": "M472.0 292.8H534.0"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/barcelona-1995-script",
+            "x": 503,
+            "y": 229,
+            "width": 42
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a3a9f",
+            "path": "M380 60H640V450H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8ea3da",
+            "path": "M380 60H640V450H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e58a98",
+            "path": "M440 105L474 105L440 146Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e58a98",
+            "path": "M560 105L524 105L560 146Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1992-barcelona-label",
+            "x": 498,
+            "y": 136,
+            "width": 43
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#3c55ad",
+            "path": "M415 85H575V113Q540 119.500 499 119.500Q460 119.500 415 112Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#22306f",
+            "width": 0.9,
+            "path": "M415 112.500Q460 120 499 120Q540 120 575 113.500"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 465,
+            "y": 111,
+            "width": 15,
+            "rotate": 5,
+            "color": "#c43350"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 499,
+            "y": 113.5,
+            "width": 15,
+            "rotate": 0,
+            "color": "#c43350"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 533,
+            "y": 111,
+            "width": 15,
+            "rotate": -5,
+            "color": "#c43350"
+          },
+          {
+            "piece": "makers/kappa-omini",
+            "x": 481.5,
+            "y": 113.0,
+            "width": 8,
+            "color": "#c43350"
+          },
+          {
+            "piece": "makers/kappa-omini",
+            "x": 516.5,
+            "y": 113.0,
+            "width": 8,
+            "color": "#c43350"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a3a9f",
+            "path": "M431 155Q501 158 571 155L571 420H431Z"
+          },
+          {
+            "type": "line",
+            "color": "#1c2768",
+            "width": 0.9,
+            "path": "M431 155Q501 158 571 155"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2e40a6",
+            "path": "M446.1 160.0L487.7 226.0L471.6 226.0L430.0 160.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c81f33",
+            "path": "M459.4 160.0L501.0 226.0L487.7 226.0L446.1 160.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#1c2768",
+            "width": 1.1,
+            "path": "M423.0 149L471.6 226"
+          },
+          {
+            "type": "shape",
+            "color": "#2e40a6",
+            "path": "M560.5 149.0L514.3 226.0L530.5 226.0L576.6 149.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c81f33",
+            "path": "M547.2 149.0L501.0 226.0L514.3 226.0L560.5 149.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#1c2768",
+            "width": 1.1,
+            "path": "M576.6 149L530.5 226"
+          },
+          {
+            "type": "line",
+            "color": "#701428",
+            "width": 0.9,
+            "path": "M501 226L547.2 149"
+          },
+          {
+            "type": "line",
+            "color": "#1c2768",
+            "width": 1.2,
+            "path": "M471.6 226.8H530.5"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/barcelona-1995-script",
+            "x": 501,
+            "y": 172,
+            "width": 38
+          }
+        ]
+      },
+      {
+        "on": ["stand", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2e40a6",
+            "path": "M421 66H429V84H421Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2e40a6",
+            "path": "M562 62H570V80H562Z"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s10405.html"],
+  "differences": [],
+  "notes": [
+    "The page is of one shirt, worn in 1995-96 and 1996-97. Main photo: number 1, short sleeves. The print, the tape and the neck were also read in photos 2 and 22.",
+    "Small sizes and the long sleeves of photo 2 have no red at the sides; most of the short sleeved ones do, like photo 1.",
+    "The inside label is the one of Barcelona, as in photo 1. Photo 2 has the Kappa Gara label and a white tape.",
+    "The black edge of the crest goes from fine (photos 2 and 18) to thick (photo 23): it is drawn between them, like photos 1 and 22.",
+    "The badge of the league on one sleeve of some shirts is left out."
+  ]
+}

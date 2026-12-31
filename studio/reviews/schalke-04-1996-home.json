@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g27-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "11a1a581e0bd327e",
+    "photo": "8e126d1c62d5685f",
+    "shirt": "Schalke 04 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second90-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "11a1a581e0bd327e",
+    "photo": "8e126d1c62d5685f",
+    "shirt": "Schalke 04 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "p4b-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d4028ee94e9c446b",
+    "photo": "0f09dcbc8ebe719e",
+    "shirt": "Juventus FC 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second4-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d4028ee94e9c446b",
+    "photo": "0f09dcbc8ebe719e",
+    "shirt": "Juventus FC 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

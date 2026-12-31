@@ -1,0 +1,55 @@
+[
+  {
+    "reviewer": "g34-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "28d6e0374be1cabf",
+    "photo": "0c25bc6a38747f05",
+    "shirt": "AC Milan 1988-89 home",
+    "found": [
+      "sleeve ends: real has wide solid black ribbed cuffs on every front photo, the short-sleeve one (.9) included; photo and 3d run the red/black stripes to the sleeve end with only a stitch line, no black cuff (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix3-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e1e6913bfb78f415",
+    "photo": "0c25bc6a38747f05",
+    "shirt": "AC Milan 1988-89 home",
+    "found": [
+      "Sleeve ends: the real short-sleeved shirt (.9, .10) has a narrow black edging around both sleeve openings; both generated pictures end in a plain stitched hem with the stripes running straight to the edge and no black edging (photo and 3d).",
+      "Sleeve stripes: on the real short-sleeved shirt (.9, .10) the red and black bands cross the sleeve on a slant; in both generated pictures they run lengthwise along the sleeve toward the end, as on the long-sleeved version (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix8-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e84a618a9dd9e25c",
+    "photo": "0c25bc6a38747f05",
+    "shirt": "AC Milan 1988-89 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second14-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e84a618a9dd9e25c",
+    "photo": "0c25bc6a38747f05",
+    "shirt": "AC Milan 1988-89 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

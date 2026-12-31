@@ -1,0 +1,38 @@
+[
+  {
+    "reviewer": "p3-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "da438df247e5f480",
+    "photo": "d44890565f49727c",
+    "shirt": "Nottingham Forest 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": ["hem and the full sleeve ends (only one photo shows the body, cut above the hem)"],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "da438df247e5f480",
+    "photo": "d44890565f49727c",
+    "shirt": "Nottingham Forest 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third11-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "da438df247e5f480",
+    "photo": "d44890565f49727c",
+    "shirt": "Nottingham Forest 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,394 @@
+{
+  "id": "france-1996-home",
+  "team": "France",
+  "season": "1996",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#1a2d91"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1996-france-jacquard",
+      "color": "#3049b4",
+      "opacity": 0.75
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1996-france-stripes-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1996-france-stripes-3d"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#182a82",
+          "bars": [[757, 1]]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#182a82",
+          "bars": [[760, 1]]
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1a2d91"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1996-france-jacquard-sleeves",
+      "color": "#3049b4",
+      "opacity": 0.75
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#182a82",
+      "at": [21],
+      "width": 1.2
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [{ "type": "pattern", "piece": "patterns/adidas-1996-france-sleeve-badges-photo" }]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [{ "type": "pattern", "piece": "patterns/adidas-1996-france-sleeve-badges-3d" }]
+    }
+  ],
+  "collar": {
+    "color": "#f7f6f3",
+    "placket": "#243ea7",
+    "buttoned": true,
+    "stand": {
+      "color": "#f7f6f3"
+    },
+    "trims": [
+      {
+        "from": 0.6,
+        "to": 0.67,
+        "color": "#d42a3c"
+      },
+      {
+        "from": 0.755,
+        "to": 0.845,
+        "color": "#2b49ae"
+      },
+      {
+        "from": 0.93,
+        "to": 1.01,
+        "color": "#d42a3c"
+      }
+    ]
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a2d8e",
+            "path": "M 410.0 120.0 H 600 V 340 H 410 Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#182a82",
+            "width": 1,
+            "path": "M443.0 149.0H563.0"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1995-label",
+            "x": 503,
+            "y": 172,
+            "width": 30,
+            "height": 44
+          },
+          {
+            "piece": "makers/adidas-word",
+            "x": 503,
+            "y": 157.9,
+            "width": 21.6,
+            "color": "#2b3f8f"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M 462.0 238.0 L 548.0 234.0 L 503.0 300.0 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#243ea7",
+            "path": "M 425.0 200.0 L 462.0 221.0 L 501.0 268.0 L 501.6 345.0 L 469.0 345.0 L 425.0 300.0 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#243ea7",
+            "path": "M 581.0 200.0 L 548.0 221.0 L 506.0 268.0 L 504.6 345.0 L 537.0 345.0 L 581.0 300.0 Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#243ea7",
+            "path": "M 469.0 262.0 L 496.0 262.0 L 501.6 270.0 L 501.6 343.0 L 469.0 343.0 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#243ea7",
+            "path": "M 537.0 262.0 L 511.0 262.0 L 504.6 270.0 L 504.6 343.0 L 537.0 343.0 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eceaf0",
+            "path": "M 500.6 266.0 L 506.4 266.0 L 504.6 330.0 L 502.2 330.0 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#243ea7",
+            "path": "M 501.0 330.0 L 506.0 330.0 L 506.0 343.0 L 501.0 343.0 Z"
+          },
+          {
+            "type": "line",
+            "color": "#182a82",
+            "width": 1,
+            "path": "M 469.0 250.0 L 469.0 343.0 L 537.0 343.0 L 537.0 250.0 "
+          },
+          {
+            "type": "line",
+            "color": "#182a82",
+            "width": 1.1,
+            "path": "M 462.0 221.0 L 501.0 268.0 L 502.4 331.0 "
+          },
+          {
+            "type": "line",
+            "color": "#182a82",
+            "width": 1.1,
+            "path": "M 548.0 221.0 L 506.0 268.0 L 504.0 331.0 "
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-france-laces-photo",
+            "x": 500,
+            "y": 300,
+            "width": 200
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M419 66H429V90H419ZM560 62H571V88H560Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a2d8e",
+            "path": "M 412.6 59.6 H 600 V 340 H 410 Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#182a82",
+            "width": 1,
+            "path": "M436.0 112.0H556.0"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1995-label",
+            "x": 496,
+            "y": 133,
+            "width": 27,
+            "height": 40
+          },
+          {
+            "piece": "makers/adidas-word",
+            "x": 496,
+            "y": 120.2,
+            "width": 19.4,
+            "color": "#2b3f8f"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M 461.5 175.0 L 542.3 171.1 L 500.0 235.6 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#243ea7",
+            "path": "M 426.7 137.8 L 461.5 158.3 L 498.1 204.3 L 498.7 279.6 L 468.0 279.6 L 426.7 235.6 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#243ea7",
+            "path": "M 573.3 137.8 L 542.3 158.3 L 502.8 204.3 L 501.5 279.6 L 532.0 279.6 L 573.3 235.6 Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#243ea7",
+            "path": "M 468.0 198.4 L 493.4 198.4 L 498.7 206.3 L 498.7 277.7 L 468.0 277.7 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#243ea7",
+            "path": "M 532.0 198.4 L 507.5 198.4 L 501.5 206.3 L 501.5 277.7 L 532.0 277.7 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eceaf0",
+            "path": "M 497.7 202.3 L 503.2 202.3 L 501.5 264.9 L 499.2 264.9 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#243ea7",
+            "path": "M 498.1 264.9 L 502.8 264.9 L 502.8 277.7 L 498.1 277.7 Z"
+          },
+          {
+            "type": "line",
+            "color": "#182a82",
+            "width": 1,
+            "path": "M 468.0 186.7 L 468.0 277.7 L 532.0 277.7 L 532.0 186.7 "
+          },
+          {
+            "type": "line",
+            "color": "#182a82",
+            "width": 1.1,
+            "path": "M 461.5 158.3 L 498.1 204.3 L 499.4 265.9 "
+          },
+          {
+            "type": "line",
+            "color": "#182a82",
+            "width": 1.1,
+            "path": "M 542.3 158.3 L 502.8 204.3 L 500.9 265.9 "
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-france-laces-3d",
+            "x": 500,
+            "y": 300,
+            "width": 200
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#1a2d8e",
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 495,
+      "y": 287,
+      "width": 90,
+      "color": "#f7f6f3"
+    },
+    {
+      "piece": "makers/registered-mark",
+      "x": 543,
+      "y": 277.5,
+      "width": 5,
+      "color": "#f7f6f3"
+    },
+    {
+      "piece": "crests/france-1996",
+      "x": 577,
+      "y": 266,
+      "width": 42
+    },
+    {
+      "piece": "crests/france-1996-label",
+      "x": 332,
+      "y": 650,
+      "width": 76
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/f/france/old-france-football-shirt-s4118.html"],
+  "differences": [],
+  "notes": [
+    "The numbers and the Tournoi de France badge of some photos are left out: the main photo has none.",
+    "The laces hang loose as in the main photo, and the right one crosses the end of the adidas word there too. On other shirts they are tied or missing.",
+    "The jacquard is almost invisible in the main photo; it is traced from .2 and .4, and it changes a lot with the light.",
+    "The top line of the label at the hem cannot be read in any photo; it is drawn as a broken line.",
+    "The logo goes from 13 to 20 % of the body width depending on the size of the shirt and the photo; 16 % is drawn.",
+    "The satin shine is not drawn."
+  ]
+}

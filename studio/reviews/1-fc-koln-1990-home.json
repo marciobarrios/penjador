@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "second188-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a661568e7104174d",
+    "photo": "bfa1983c687d346d",
+    "shirt": "1. FC Köln 1990-91 home",
+    "found": [
+      "Sleeve ends (photo): the red band is about half as wide as on the real shirt (about 0.045 of body width against 0.075-0.085 on the flat long-sleeved photo and the short-sleeved last photo); widen it to at least what the 3d shows."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth190-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6b9541c34a0c76a7",
+    "photo": "bfa1983c687d346d",
+    "shirt": "1. FC Köln 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first192-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6b9541c34a0c76a7",
+    "photo": "bfa1983c687d346d",
+    "shirt": "1. FC Köln 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

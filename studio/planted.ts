@@ -163,7 +163,7 @@ export const PLANTED: ReadonlyArray<Planted> = [
     shirt: "france-1984-home",
     error: "no stripes on the shoulders",
     aspects: ["shoulders"],
-    change: (spec) => onBoth(spec, without("shoulder-lines")),
+    change: (spec) => onBoth(spec, without("only")),
   },
   {
     shirt: "manchester-united-1992-home",

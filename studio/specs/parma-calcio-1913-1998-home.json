@@ -1,0 +1,365 @@
+{
+  "id": "parma-calcio-1913-1998-home",
+  "team": "Parma Calcio 1913",
+  "season": "1998-99",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f6cd1f"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1998-parma-hoops"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1998-jacquard",
+      "opacity": 0.12
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f6cd1f"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1998-parma-hoops-sleeves"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1998-jacquard",
+      "opacity": 0.12
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f6cd1f",
+      "at": [4],
+      "width": 8
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#17234f",
+      "at": [19.5],
+      "width": 25
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f6cd1f",
+      "at": [11.7],
+      "width": 3.6
+    }
+  ],
+  "collar": {
+    "color": "#17234f",
+    "trims": [
+      {
+        "from": 0.815,
+        "to": 0.865,
+        "color": "#f6cd1f"
+      },
+      {
+        "from": 0.9,
+        "to": 1,
+        "color": "#f6cd1f"
+      }
+    ],
+    "stand": {
+      "color": "#17234f"
+    },
+    "placket": "#f6cd1f",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c3a98",
+            "path": "M420 190H590V263H420Z"
+          },
+          {
+            "type": "line",
+            "color": "#274a98",
+            "width": 3.6,
+            "path": "M420 262H590"
+          },
+          {
+            "type": "line",
+            "color": "#34599f",
+            "width": 3.6,
+            "path": "M420 265.5H590"
+          },
+          {
+            "type": "line",
+            "color": "#4f7cc0",
+            "width": 3.8,
+            "path": "M420 269.2H590"
+          },
+          {
+            "type": "line",
+            "color": "#7ba4d8",
+            "width": 4,
+            "path": "M420 273.2H590"
+          },
+          {
+            "type": "line",
+            "color": "#fbfcff",
+            "width": 2,
+            "path": "M420 276.2H590"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6cd1f",
+            "path": "M437 222L462 215L503 262L562 196L571 222L505 306Z"
+          },
+          {
+            "type": "line",
+            "color": "#a57c0c",
+            "width": 1.2,
+            "path": "M503 262V285"
+          },
+          {
+            "type": "shape",
+            "color": "#17234f",
+            "path": "M428.2 211.1L505.0 306.0L518.3 289.1L444.5 197.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6cd1f",
+            "path": "M436.7 204.2L511.9 297.2L513.5 295.2L438.6 202.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6cd1f",
+            "path": "M440.4 201.3L514.9 293.4L518.3 289.1L444.5 197.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17234f",
+            "path": "M579.6 211.0L505.0 306.0L491.4 289.3L563.1 198.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6cd1f",
+            "path": "M571.1 204.2L498.0 297.3L496.3 295.3L569.1 202.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6cd1f",
+            "path": "M567.3 201.3L494.9 293.5L491.4 289.3L563.1 198.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#b58c14",
+            "width": 1.5,
+            "path": "M462 215L503 262L562 196"
+          },
+          {
+            "type": "line",
+            "color": "#b9921c",
+            "width": 1.1,
+            "path": "M428 222L505 317.25L580 222"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f6cd1f",
+            "width": 13,
+            "path": "M425 152L445 150.500L503 152L560 150.500L577 152"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/lotto-1998-word",
+            "x": 447,
+            "y": 152.5,
+            "width": 26
+          },
+          {
+            "piece": "makers/lotto-1998-word",
+            "x": 475,
+            "y": 153.4,
+            "width": 26
+          },
+          {
+            "piece": "makers/lotto-1998-word",
+            "x": 503,
+            "y": 153.8,
+            "width": 26
+          },
+          {
+            "piece": "makers/lotto-1998-word",
+            "x": 531,
+            "y": 153.4,
+            "width": 26
+          },
+          {
+            "piece": "makers/lotto-1998-word",
+            "x": 559,
+            "y": 152.6,
+            "width": 26
+          },
+          {
+            "piece": "makers/lotto-1998-parma-label",
+            "x": 501,
+            "y": 186,
+            "width": 53
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6cd1f",
+            "path": "M440 158L450 151L503 207L553 146L565 158L503 243Z"
+          },
+          {
+            "type": "line",
+            "color": "#a57c0c",
+            "width": 1.2,
+            "path": "M503 207V225"
+          },
+          {
+            "type": "shape",
+            "color": "#17234f",
+            "path": "M431.7 146.8L503.0 243.0L514.1 227.8L446.1 136.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6cd1f",
+            "path": "M439.2 141.2L508.8 235.1L510.1 233.2L440.9 139.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6cd1f",
+            "path": "M442.4 138.8L511.3 231.6L514.1 227.8L446.1 136.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17234f",
+            "path": "M573.3 146.7L503.0 243.0L491.8 227.8L558.7 136.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6cd1f",
+            "path": "M565.7 141.2L497.2 235.1L495.8 233.3L563.9 139.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6cd1f",
+            "path": "M562.4 138.8L494.6 231.7L491.8 227.8L558.7 136.1Z"
+          },
+          {
+            "type": "line",
+            "color": "#b58c14",
+            "width": 1.5,
+            "path": "M450 151L503 207L553 146"
+          },
+          {
+            "type": "line",
+            "color": "#b9921c",
+            "width": 1.1,
+            "path": "M432 158L503 253.0L573 158"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f6cd1f",
+            "width": 13,
+            "path": "M425 99L446 107.500L470 112L503 113.500L530 112L545 108L566 99"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/lotto-1998-word",
+            "x": 446,
+            "y": 109.5,
+            "width": 26
+          },
+          {
+            "piece": "makers/lotto-1998-word",
+            "x": 472,
+            "y": 114,
+            "width": 26
+          },
+          {
+            "piece": "makers/lotto-1998-word",
+            "x": 500,
+            "y": 115.5,
+            "width": 26
+          },
+          {
+            "piece": "makers/lotto-1998-word",
+            "x": 528,
+            "y": 114,
+            "width": 26
+          },
+          {
+            "piece": "makers/lotto-1998-word",
+            "x": 553,
+            "y": 107.5,
+            "width": 26
+          },
+          {
+            "piece": "makers/lotto-1998-parma-label",
+            "x": 499,
+            "y": 140,
+            "width": 46
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e9e7da",
+  "pieces": [
+    {
+      "piece": "makers/lotto-1998",
+      "x": 375,
+      "y": 217,
+      "width": 97
+    },
+    {
+      "piece": "crests/parma-1995",
+      "x": 607,
+      "y": 220,
+      "width": 50
+    },
+    {
+      "piece": "sponsors/parmalat-1998",
+      "x": 490,
+      "y": 310,
+      "width": 268
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/p/parma/old-parma-football-shirt-s8843.html"],
+  "differences": [],
+  "notes": [
+    "The badge of the league on the sleeve of some long-sleeved shirts in the photos is left out.",
+    "Photo 12 is another version, with plain bands and no light edges: not followed.",
+    "The light slivers inside the blue bands and the jacquard fall a little differently on every shirt; they follow photos 1 and 2.",
+    "The strip of the back hem that shows under the front in the main photo is not in the template."
+  ]
+}

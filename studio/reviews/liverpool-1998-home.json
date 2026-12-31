@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "third174-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1475152adfd5d56e",
+    "photo": "6909cec5e79a3535",
+    "shirt": "Liverpool 1998-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth175-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1475152adfd5d56e",
+    "photo": "6909cec5e79a3535",
+    "shirt": "Liverpool 1998-00 home",
+    "found": [
+      "Sleeve cuffs: the real white cuff is about 0.055-0.06 of the body width (main photo and photo 10); the generated one is about 0.08, clearly wider (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first177-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "04dc0ac5a379b985",
+    "photo": "6909cec5e79a3535",
+    "shirt": "Liverpool 1998-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second178-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "04dc0ac5a379b985",
+    "photo": "6909cec5e79a3535",
+    "shirt": "Liverpool 1998-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,345 @@
+{
+  "id": "racing-club-2001-home",
+  "team": "Racing Club",
+  "season": "2001-02",
+  "kind": "home",
+  "status": "approved",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#36a0d8"
+    },
+    {
+      "type": "shape",
+      "color": "#3088c4",
+      "path": "M180 250H252V800H180Z"
+    },
+    {
+      "type": "line",
+      "color": "#2b7cb4",
+      "width": 1.2,
+      "path": "M252 250V800"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#f3f3f2",
+      "bars": [
+        [273, 58],
+        [399, 58],
+        [526, 58],
+        [650, 58]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#36a0d8",
+      "path": "M252 0H790V302H252Z"
+    },
+    {
+      "type": "shape",
+      "color": "#3088c4",
+      "path": "M723 250H800V800H723Z"
+    },
+    {
+      "type": "line",
+      "color": "#2b7cb4",
+      "width": 1.2,
+      "path": "M723 250V800"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/racing-club-2001-front-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/racing-club-2001-front-3d"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1f2347",
+          "path": "M441 52C400 78 348 110 320 158C297 200 286 250 272 286C261 312 236 330 203 340L-450 336V-10H441Z"
+        },
+        {
+          "type": "line",
+          "color": "#353a68",
+          "width": 1.3,
+          "path": "M190 244.4L286.8 242.0M190 250.4L285.4 248.0M190 256.4L284.3 254.0M190 262.4L283.3 260.0M190 268.4L281.0 266.0M190 274.4L278.0 272.0M190 280.4L275.0 278.0M190 286.4L272.0 284.0M190 292.4L268.2 290.0M190 298.4L264.0 296.0M190 304.4L259.8 302.0M190 310.4L254.7 308.0M190 316.4L247.7 314.0M190 322.4L240.8 320.0M190 328.4L232.8 326.0M190 334.4L219.6 332.0"
+        },
+        {
+          "type": "line",
+          "color": "#c5247f",
+          "width": 3.4,
+          "path": "M441 52C400 78 348 110 320 158C297 200 286 250 272 286C261 312 236 330 203 340"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1f2347",
+          "path": "M441 52C400 78 348 110 320 158C297 200 286 250 272 286C261 312 236 330 203 340L-450 336V-10H441Z"
+        },
+        {
+          "type": "line",
+          "color": "#353a68",
+          "width": 1.3,
+          "path": "M190 244.4L286.8 242.0M190 250.4L285.4 248.0M190 256.4L284.3 254.0M190 262.4L283.3 260.0M190 268.4L281.0 266.0M190 274.4L278.0 272.0M190 280.4L275.0 278.0M190 286.4L272.0 284.0M190 292.4L268.2 290.0M190 298.4L264.0 296.0M190 304.4L259.8 302.0M190 310.4L254.7 308.0M190 316.4L247.7 314.0M190 322.4L240.8 320.0M190 328.4L232.8 326.0M190 334.4L219.6 332.0"
+        },
+        {
+          "type": "line",
+          "color": "#c5247f",
+          "width": 3.4,
+          "path": "M441 52C400 78 348 110 320 158C297 200 286 250 272 286C261 312 236 330 203 340"
+        }
+      ],
+      "mirrored": true
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#36a0d8"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f3f2",
+          "path": "M-20.1 62.3L206.0 20.0L221.2 103.6L-4.8 146.0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f3f2",
+          "path": "M2.1 184.3L228.2 142.0L235.4 181.4L9.3 223.7Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1f2347",
+          "path": "M182 60L182 85C172 112 152 134 137 152C118 176 106 190 98 206C84 226 66 236 38 238L20 460H460V60Z"
+        },
+        {
+          "type": "line",
+          "color": "#353a68",
+          "width": 1.3,
+          "path": "M24 252L330 238M24 258L330 244M24 264L330 250M24 270L330 256M24 276L330 262M24 282L330 268M24 288L330 274M24 294L330 280M24 300L330 286M24 306L330 292M24 312L330 298M24 318L330 304M24 324L330 310M24 330L330 316M24 336L330 322M24 342L330 328M24 348L330 334M24 354L330 340M24 360L330 346M24 366L330 352M24 372L330 358M24 378L330 364M24 384L330 370M24 390L330 376M24 396L330 382M24 402L330 388M24 408L330 394M24 414L330 400M24 420L330 406M24 426L330 412M24 432L330 418M24 438L330 424"
+        },
+        {
+          "type": "line",
+          "color": "#e02b4c",
+          "width": 3.6,
+          "path": "M182 60L182 85C172 112 152 134 137 152C118 176 106 190 98 206C84 226 66 236 38 238"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#36a0d8"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f3f2",
+          "path": "M-20.1 62.3L206.0 20.0L221.2 103.6L-4.8 146.0Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f3f2",
+          "path": "M2.1 184.3L228.2 142.0L235.4 181.4L9.3 223.7Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1f2347",
+          "path": "M182 60L182 85C172 112 152 134 137 152C118 176 106 190 98 206C84 226 66 236 38 238L20 460H460V60Z"
+        },
+        {
+          "type": "line",
+          "color": "#353a68",
+          "width": 1.3,
+          "path": "M24 252L330 238M24 258L330 244M24 264L330 250M24 270L330 256M24 276L330 262M24 282L330 268M24 288L330 274M24 294L330 280M24 300L330 286M24 306L330 292M24 312L330 298M24 318L330 304M24 324L330 310M24 330L330 316M24 336L330 322M24 342L330 328M24 348L330 334M24 354L330 340M24 360L330 346M24 366L330 352M24 372L330 358M24 378L330 364M24 384L330 370M24 390L330 376M24 396L330 382M24 402L330 388M24 408L330 394M24 414L330 400M24 420L330 406M24 426L330 412M24 432L330 418M24 438L330 424"
+        },
+        {
+          "type": "line",
+          "color": "#e02b4c",
+          "width": 3.6,
+          "path": "M182 60L182 85C172 112 152 134 137 152C118 176 106 190 98 206C84 226 66 236 38 238"
+        }
+      ],
+      "mirrored": true
+    }
+  ],
+  "collar": {
+    "color": "#1f2347",
+    "trims": [
+      {
+        "from": 0.64,
+        "to": 0.86,
+        "color": "#3f86cf"
+      },
+      {
+        "from": 0.86,
+        "to": 1.01,
+        "color": "#f3f3f2"
+      }
+    ],
+    "stand": {
+      "color": "#1f2347",
+      "trims": [
+        {
+          "from": 0.75,
+          "to": 1.01,
+          "color": "#f3f3f2"
+        }
+      ]
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "stand", "collar"],
+        "pieces": [
+          {
+            "piece": "makers/topper-2001-racing-neck-photo",
+            "x": 501,
+            "y": 116,
+            "width": 210,
+            "height": 104
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "stand", "collar"],
+        "pieces": [
+          {
+            "piece": "makers/topper-2001-racing-neck-3d",
+            "x": 496,
+            "y": 108,
+            "width": 184,
+            "height": 72
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "pieces": [
+          {
+            "piece": "makers/topper-2001",
+            "x": 503,
+            "y": 257,
+            "width": 91,
+            "color": "#1f2347"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#c6cce2",
+  "pieces": [
+    {
+      "piece": "sponsors/racing-club-2001-word",
+      "x": 490,
+      "y": 278,
+      "width": 408,
+      "height": 43,
+      "color": "#f3f3f2"
+    },
+    {
+      "piece": "crests/racing-club-2001",
+      "x": 490,
+      "y": 341,
+      "width": 67,
+      "height": 75
+    },
+    {
+      "piece": "sponsors/sky-2001-racing",
+      "x": 239,
+      "y": 68,
+      "width": 63,
+      "rotate": 78.5
+    },
+    {
+      "piece": "sponsors/television-satelital-2001",
+      "x": 201,
+      "y": 73,
+      "width": 78,
+      "rotate": 78.5,
+      "color": "#f3f3f2"
+    },
+    {
+      "piece": "makers/topper-2001",
+      "x": 768,
+      "y": 83,
+      "width": 75,
+      "rotate": -78.5,
+      "color": "#f3f3f2"
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "sponsors/sky-2001-racing",
+      "x": 239,
+      "y": 68,
+      "width": 63,
+      "rotate": 78.5
+    },
+    {
+      "piece": "sponsors/television-satelital-2001",
+      "x": 201,
+      "y": 73,
+      "width": 78,
+      "rotate": 78.5,
+      "color": "#f3f3f2"
+    },
+    {
+      "piece": "makers/topper-2001",
+      "x": 768,
+      "y": 83,
+      "width": 75,
+      "rotate": -78.5,
+      "color": "#f3f3f2"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/racing-club/old-racing-club-football-shirt-s7995.html",
+    "https://www.oldfootballshirts.com/en/teams/r/racing-club/old-racing-club-football-shirt-s1703.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Photos: oldfootballshirts.com. The main one (705 px wide) is the shirt laid flat; .3 and .4 show the same model on a stand, .5 the back. The site has no larger photo of it.",
+    "First worn late in 2001: another shirt of the same maker and sponsor was still used on 17 August 2001, and this one was worn for the Apertura title of 27 December 2001. The site calls it Special 2001.",
+    "The smiley, the Campeon 2001 crest and the front number on photo .4 belong to the shirts of the title celebration, so they are left out.",
+    "The V of the template is deeper than the real one, so maker, name, crest and sponsor are a little closer together than on the shirt. Their widths are the measured ones.",
+    "The real hem is rounded, with side vents and a longer back that shows under the front. The template has a straight hem.",
+    "SKY and TOPPER on the shoulders go over the edge: the front only shows part of each, as on the photo.",
+    "The small print of the neck label cannot be read on any photo; only the maker and a size letter are drawn. The inside is light grey-blue on the photo.",
+    "The maker on the chest is drawn over the 3D picture and not on the flat artwork: the two halves of that template overlap a little in the middle and repeated a sliver of the first P."
+  ]
+}

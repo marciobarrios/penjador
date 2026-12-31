@@ -1,0 +1,254 @@
+{
+  "id": "england-1996-home",
+  "team": "England",
+  "season": "1996",
+  "kind": "home",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f6f7f9"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1995-england"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f3f4f6"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#d3d6db",
+      "start": 1,
+      "every": 4,
+      "width": 1.5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c3c7ce",
+      "at": [20],
+      "width": 1.1
+    }
+  ],
+  "collar": {
+    "color": "#1a2042",
+    "buttoned": true,
+    "trims": [
+      {
+        "from": 0.7,
+        "to": 0.88,
+        "color": "#f6f7f9"
+      },
+      {
+        "from": 0.88,
+        "to": 1.01,
+        "color": "#1f8fae"
+      }
+    ],
+    "stand": {
+      "color": "#1a2042"
+    },
+    "placket": "#f6f7f9"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-ajax-label",
+            "x": 503,
+            "y": 168,
+            "width": 44
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f7f9",
+            "path": "M425.0 200.0L585.0 200.0L585.0 330.0L425.0 330.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1995-england",
+            "x": 494.5,
+            "y": 500,
+            "width": 1875
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9ebef",
+            "path": "M470.0 180.0L538.0 180.0L520.0 214.0L505.0 247.0L486.0 211.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f8fae",
+            "path": "M432.0 164.0L488.0 212.0L502.5 247.0L505.0 252.0L440.0 214.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f8fae",
+            "path": "M574.0 164.0L518.0 213.0L506.5 247.0L505.0 252.0L566.0 214.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a2042",
+            "path": "M446.0 212.0L505.0 252.0L486.0 268.0L446.0 219.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f9fb",
+            "path": "M440.0 207.0L506.0 250.0L503.0 254.0L440.0 212.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a2042",
+            "path": "M562.0 214.0L486.0 270.0L503.0 302.0L562.0 217.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f9fb",
+            "path": "M566.0 209.0L505.0 250.5L484.0 266.0L486.5 270.5L507.5 254.5L566.0 213.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9bec8",
+            "width": 0.8,
+            "path": "M486.5 270.5L507.5 254.5L566.0 213.5"
+          },
+          {
+            "type": "line",
+            "color": "#c9cdd5",
+            "width": 1,
+            "path": "M446.0 219.0L503.0 303.0L562.0 217.0"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-ajax-label",
+            "x": 500,
+            "y": 121,
+            "width": 40
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f7f9",
+            "path": "M431.5 147.1L580.3 147.1L580.3 269.3L431.5 269.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1995-england",
+            "x": 501.4,
+            "y": 418.5,
+            "width": 1759
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9ebef",
+            "path": "M473.3 128.3L536.5 128.3L519.8 160.3L505.9 191.3L488.2 157.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f8fae",
+            "path": "M438.0 113.3L490.1 158.4L503.5 191.3L505.9 196.0L445.4 160.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f8fae",
+            "path": "M570.0 113.3L518.0 159.3L507.3 191.3L505.9 196.0L562.6 160.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a2042",
+            "path": "M451.0 158.4L505.9 196.0L488.2 211.0L451.0 165.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f9fb",
+            "path": "M445.4 153.7L506.8 194.1L504.0 197.9L445.4 158.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a2042",
+            "path": "M558.9 160.3L488.2 212.9L504.0 243.0L558.9 163.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f9fb",
+            "path": "M562.6 155.6L505.9 194.6L486.3 209.2L488.7 213.4L508.2 198.3L562.6 159.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9bec8",
+            "width": 0.8,
+            "path": "M488.7 213.4L508.2 198.3L562.6 159.8"
+          },
+          {
+            "type": "line",
+            "color": "#c9cdd5",
+            "width": 1,
+            "path": "M451.0 165.0L504.0 243.9L558.9 163.1"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#eceef1",
+  "pieces": [
+    {
+      "piece": "makers/umbro-word-1997",
+      "x": 496,
+      "y": 235,
+      "width": 108,
+      "color": "#1a2042"
+    },
+    {
+      "piece": "crests/england-1995",
+      "x": 496,
+      "y": 306,
+      "width": 75
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/e/england/old-england-football-shirt-s149.html"],
+  "notes": [
+    "The page dates the shirt 1995-1996: it is the one of Euro 96, and there is no other home shirt of 1996 there.",
+    "The badges of Euro 96, the names, the numbers and the words of the match with the Netherlands are left out: only some of the shirts have them."
+  ],
+  "status": "approved",
+  "differences": []
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g36-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "08787f33d1fd9c03",
+    "photo": "290fc7f07d94437c",
+    "shirt": "S.L. Benfica 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second103-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "08787f33d1fd9c03",
+    "photo": "290fc7f07d94437c",
+    "shirt": "S.L. Benfica 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

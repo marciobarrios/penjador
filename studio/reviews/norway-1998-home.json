@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first140-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c4bdd89d57129f96",
+    "photo": "7e05d399fd9d2f1d",
+    "shirt": "Norway 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first142-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c4bdd89d57129f96",
+    "photo": "7e05d399fd9d2f1d",
+    "shirt": "Norway 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

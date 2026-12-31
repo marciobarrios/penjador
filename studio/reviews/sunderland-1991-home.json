@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "p1b-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ccfff2f4b14a0631",
+    "photo": "db9a675fc5c757c1",
+    "shirt": "Sunderland 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second1-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ccfff2f4b14a0631",
+    "photo": "db9a675fc5c757c1",
+    "shirt": "Sunderland 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

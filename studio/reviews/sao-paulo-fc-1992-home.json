@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "fourth180-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1c429e4e1f471d7f",
+    "photo": "45e6b91e3a4b600e",
+    "shirt": "São Paulo FC 1992 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first182-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1c429e4e1f471d7f",
+    "photo": "45e6b91e3a4b600e",
+    "shirt": "São Paulo FC 1992 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

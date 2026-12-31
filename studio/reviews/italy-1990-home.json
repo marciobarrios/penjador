@@ -1,0 +1,70 @@
+[
+  {
+    "reviewer": "g37-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4133ec4ca027b307",
+    "photo": "95e7252a949a4a73",
+    "shirt": "Italy 1990 home",
+    "found": [
+      "Collar trim (both pictures): the real trim is a thin three-line edge on each leaf (all three lines about 0.18 of the crest diameter in the main photo and photo 2); in photo and 3d it is a broad band about 0.3 of the crest diameter, taking a much bigger part of the leaf.",
+      "Cuff stripes (both pictures): on the real ribbed cuffs (main photo) red-white-green are narrow lines, about 0.2 of the crest diameter; in photo and 3d they are about 1.5 times broader.",
+      "Crest stars (both pictures): photo 2, the sharpest close view, shows three six-pointed stars (six thin rays) beside ITALIA; photo and 3d draw ordinary five-pointed stars."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first119-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "56be314a49a9874c",
+    "photo": "95e7252a949a4a73",
+    "shirt": "Italy 1990 home",
+    "found": [
+      "cloth: real is a glossy satin polyester with a strong sheen in all three photos; photo and 3d are a flat matte jersey (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second120-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "56be314a49a9874c",
+    "photo": "95e7252a949a4a73",
+    "shirt": "Italy 1990 home",
+    "found": [
+      "collar tape at the shoulder (3d): real tape is three thin even lines all the way; in 3d the top end of each collar tape turns into a wider white square tab that sticks out of the collar edge"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second124-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "56be314a49a9874c",
+    "photo": "95e7252a949a4a73",
+    "shirt": "Italy 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first127-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "56be314a49a9874c",
+    "photo": "95e7252a949a4a73",
+    "shirt": "Italy 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

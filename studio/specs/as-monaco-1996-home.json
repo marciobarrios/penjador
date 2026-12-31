@@ -1,0 +1,500 @@
+{
+  "id": "as-monaco-1996-home",
+  "team": "AS Monaco",
+  "season": "1996-97",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#cf1f2a"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1996-monaco",
+      "color": "#7d0c14",
+      "opacity": 0.2
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#f4f5f7",
+      "bars": [
+        [-450, 761],
+        [664, 761],
+        [321, 8],
+        [646, 8]
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f4f5f7",
+          "path": "M329 173L480 480L646 780V800H329Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f4f5f7",
+          "path": "M329 173L646 780V800H329Z"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#cf1f2a",
+      "bars": [
+        [311, 10],
+        [654, 10]
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 761
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1996-monaco",
+          "color": "#7f8798",
+          "opacity": 0.17
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 664,
+        "width": 761
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1996-monaco",
+          "color": "#7f8798",
+          "opacity": 0.17
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1996-monaco-triangle",
+      "color": "#7f8798",
+      "opacity": 0.17
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#cf1f2a"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1996-monaco",
+      "color": "#7d0c14",
+      "opacity": 0.2
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#a5141e",
+          "path": "M39.7 104.0L43.7 109.0L47.1 116.9L50.3 125.4L53.4 134.0L56.3 142.6L59.0 151.2L61.5 159.8L63.9 168.4L66.2 176.9L68.3 185.5L70.3 194.0L72.2 202.4L73.8 210.8L75.4 219.2L76.7 227.5L78.0 235.7L79.1 244.0L80.1 252.2L81.0 260.4L81.9 268.7L82.7 277.0L83.5 285.4L84.3 293.8L85.2 301.9L86.0 309.5L87.0 314.8L89.7 318.9L91.2 319.0L88.2 315.0L87.1 309.5L86.3 301.9L85.4 293.8L84.6 285.3L83.8 276.9L83.0 268.5L82.1 260.3L81.1 252.1L80.1 243.8L79.0 235.6L77.7 227.3L76.3 219.0L74.8 210.7L73.1 202.2L71.2 193.8L69.2 185.3L67.1 176.7L64.8 168.1L62.4 159.5L59.8 150.9L57.1 142.3L54.2 133.7L51.1 125.1L47.8 116.6L44.4 108.7L40.1 103.4ZM932.0 104.6L930.0 112.6L927.3 120.8L924.5 129.5L921.7 138.1L919.0 146.7L916.5 155.2L914.1 163.7L911.9 172.1L909.7 180.5L907.8 188.9L906.0 197.1L904.3 205.4L902.9 213.7L901.6 221.9L900.4 230.2L899.3 238.4L898.3 246.6L897.4 254.8L896.5 262.9L895.8 271.0L895.0 279.2L894.3 287.4L893.4 295.6L892.4 303.5L891.4 311.0L890.3 316.7L888.2 320.5L886.9 321.2L889.3 316.8L890.3 311.0L891.4 303.5L892.3 295.6L893.2 287.4L894.0 279.1L894.7 270.9L895.5 262.8L896.4 254.6L897.3 246.5L898.3 238.3L899.4 230.0L900.6 221.7L902.0 213.5L903.4 205.2L905.1 197.0L906.9 188.7L908.8 180.3L911.0 171.9L913.3 163.4L915.7 155.0L918.2 146.4L920.9 137.9L923.7 129.2L926.6 120.5L929.3 112.3L931.4 104.2Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#a5141e",
+          "path": "M45.6 88.5L47.8 104.7L49.0 112.9L50.1 121.2L51.3 129.6L52.2 137.5L53.1 145.4L54.4 154.1L56.0 163.3L57.8 172.3L59.3 180.6L60.7 188.5L62.1 196.3L63.6 204.0L65.0 211.6L66.3 219.1L67.6 226.8L69.2 234.8L71.1 242.9L73.0 251.1L74.8 259.5L76.8 267.7L78.8 275.6L81.1 283.3L83.5 291.4L86.0 299.8L88.6 308.5L93.8 326.2L94.9 326.2L89.6 308.5L87.0 299.8L84.4 291.5L82.0 283.3L79.8 275.6L77.7 267.7L75.7 259.5L73.9 251.2L72.0 242.9L70.1 234.8L68.5 226.8L67.1 219.1L65.8 211.7L64.4 204.1L62.9 196.4L61.5 188.6L60.2 180.7L58.6 172.5L56.8 163.6L55.2 154.3L53.9 145.6L52.9 137.6L52.0 129.7L50.8 121.3L49.7 113.0L48.5 104.8L46.3 88.6ZM930.1 85.5L928.4 103.4L927.5 112.4L926.6 121.7L925.5 131.8L924.3 141.7L923.1 150.5L921.7 158.8L920.3 167.0L918.9 174.9L917.4 182.8L915.8 190.9L913.9 199.1L912.1 207.3L910.3 215.2L908.6 223.1L907.0 231.1L905.4 239.0L903.7 246.7L901.8 254.3L899.8 262.2L897.7 270.3L895.6 278.2L893.3 286.1L890.8 294.7L888.3 303.5L885.7 312.7L880.7 331.3L879.5 331.1L884.6 312.5L887.2 303.4L889.9 294.6L892.3 286.1L894.6 278.2L896.8 270.3L898.9 262.3L900.9 254.4L902.8 246.7L904.5 239.1L906.1 231.2L907.7 223.2L909.4 215.4L911.2 207.4L913.0 199.2L914.9 191.0L916.5 182.9L918.0 175.0L919.5 167.1L921.0 158.9L922.3 150.6L923.5 141.9L924.7 132.1L925.8 122.2L926.7 112.9L927.6 103.8L929.3 85.9Z"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f4f5f7",
+      "at": [6, 23, 40],
+      "width": 8.5
+    }
+  ],
+  "collar": {
+    "color": "#f6f7f9",
+    "trims": [
+      {
+        "from": 0.06,
+        "to": 0.078,
+        "color": "#e1e4e9"
+      },
+      {
+        "from": 0.13,
+        "to": 0.148,
+        "color": "#e1e4e9"
+      },
+      {
+        "from": 0.2,
+        "to": 0.218,
+        "color": "#e1e4e9"
+      },
+      {
+        "from": 0.27,
+        "to": 0.288,
+        "color": "#e1e4e9"
+      },
+      {
+        "from": 0.34,
+        "to": 0.358,
+        "color": "#e1e4e9"
+      },
+      {
+        "from": 0.41,
+        "to": 0.428,
+        "color": "#e1e4e9"
+      },
+      {
+        "from": 0.48,
+        "to": 0.498,
+        "color": "#e1e4e9"
+      },
+      {
+        "from": 0.55,
+        "to": 0.568,
+        "color": "#e1e4e9"
+      },
+      {
+        "from": 0.6,
+        "to": 0.68,
+        "color": "#cf1f2a"
+      },
+      {
+        "from": 0.77,
+        "to": 0.85,
+        "color": "#cf1f2a"
+      },
+      {
+        "from": 0.93,
+        "to": 1.01,
+        "color": "#cf1f2a"
+      }
+    ],
+    "stand": {
+      "color": "#eff1f4"
+    },
+    "placket": "#cf1f2a",
+    "buttoned": true
+  },
+  "inside": "#e9959d",
+  "pieces": [
+    {
+      "piece": "crests/monaco-1996",
+      "x": 597,
+      "y": 178,
+      "width": 64
+    },
+    {
+      "piece": "sponsors/eurest-1996",
+      "x": 489,
+      "y": 262,
+      "width": 308,
+      "color": "#2b3037",
+      "outline": {
+        "color": "#f6f3f2",
+        "width": 3
+      }
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1f2a",
+            "path": "M425 85H580V313H425Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9959d",
+            "path": "M425 85H580V187H576Q525 199 504 205L500 205Q481 199 440 187H425Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d1868d",
+            "path": "M425 85H580V187H576Q525 199 504 205L500 205Q481 199 440 187H425Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1997-bayern-label",
+            "x": 503,
+            "y": 175,
+            "width": 22
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d8252f",
+            "path": "M490 201.5L500 205H504L517 201.5V288H490Z"
+          },
+          {
+            "type": "line",
+            "color": "#8a0f18",
+            "width": 2,
+            "path": "M440 187Q481 199 500 205L504 205Q525 199 576 187"
+          },
+          {
+            "type": "line",
+            "color": "#8a0f18",
+            "width": 1.9,
+            "path": "M490 202.5V288"
+          },
+          {
+            "type": "line",
+            "color": "#8a0f18",
+            "width": 1.5,
+            "path": "M517 202.5V288"
+          },
+          {
+            "type": "line",
+            "color": "#8a0f18",
+            "width": 1.5,
+            "path": "M490 288H517"
+          },
+          {
+            "type": "line",
+            "color": "#b01822",
+            "width": 0.8,
+            "path": "M490 283H517"
+          },
+          {
+            "type": "line",
+            "color": "#8a0f18",
+            "width": 1.1,
+            "path": "M507 216H514"
+          },
+          {
+            "type": "shape",
+            "color": "#7d0d15",
+            "path": "M497.6 216.6A5.4 5.4 0 1 1 508.4 216.6A5.4 5.4 0 1 1 497.6 216.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c22a33",
+            "path": "M498.4 216.0A4.6 4.6 0 1 1 507.6 216.0A4.6 4.6 0 1 1 498.4 216.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9434c",
+            "path": "M499.9 215.7A3.1 3.1 0 1 1 506.1 215.7A3.1 3.1 0 1 1 499.9 215.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d0a11",
+            "path": "M501.1 214.5A0.75 0.75 0 1 1 502.6 214.5A0.75 0.75 0 1 1 501.1 214.5ZM501.1 216.9A0.75 0.75 0 1 1 502.6 216.9A0.75 0.75 0 1 1 501.1 216.9ZM503.4 214.5A0.75 0.75 0 1 1 504.9 214.5A0.75 0.75 0 1 1 503.4 214.5ZM503.4 216.9A0.75 0.75 0 1 1 504.9 216.9A0.75 0.75 0 1 1 503.4 216.9Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#dde1e7",
+            "width": 1.3,
+            "path": "M415 90V158M420 90V158M425 90V158M430 90V158M435 90V158M440 90V158M445 90V158M450 90V158M455 90V158M460 90V158M465 90V158M470 90V158M475 90V158M480 90V158M485 90V158M490 90V158M495 90V158M500 90V158M505 90V158M510 90V158M515 90V158M520 90V158M525 90V158M530 90V158M535 90V158M540 90V158M545 90V158M550 90V158M555 90V158M560 90V158M565 90V158M570 90V158M575 90V158M580 90V158M585 90V158"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-word",
+            "x": 500,
+            "y": 301,
+            "width": 82,
+            "color": "#f6f3f2"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1f2a",
+            "path": "M425 24.5H580V244H425Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9959d",
+            "path": "M425 24.5H580V128H562Q521 138.5 500 144.5L496 144.5Q477 138.5 436 128H425Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d1868d",
+            "path": "M425 24.5H580V128H562Q521 138.5 500 144.5L496 144.5Q477 138.5 436 128H425Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1997-bayern-label",
+            "x": 499,
+            "y": 125,
+            "width": 18
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d8252f",
+            "path": "M486 141.0L496 144.5H500L513 141.0V219H486Z"
+          },
+          {
+            "type": "line",
+            "color": "#8a0f18",
+            "width": 2,
+            "path": "M436 128Q477 138.5 496 144.5L500 144.5Q521 138.5 562 128"
+          },
+          {
+            "type": "line",
+            "color": "#8a0f18",
+            "width": 1.9,
+            "path": "M486 142.0V219"
+          },
+          {
+            "type": "line",
+            "color": "#8a0f18",
+            "width": 1.5,
+            "path": "M513 142.0V219"
+          },
+          {
+            "type": "line",
+            "color": "#8a0f18",
+            "width": 1.5,
+            "path": "M486 219H513"
+          },
+          {
+            "type": "line",
+            "color": "#b01822",
+            "width": 0.8,
+            "path": "M486 214H513"
+          },
+          {
+            "type": "line",
+            "color": "#8a0f18",
+            "width": 1.1,
+            "path": "M503 155.5H510"
+          },
+          {
+            "type": "shape",
+            "color": "#7d0d15",
+            "path": "M493.6 156.1A5.4 5.4 0 1 1 504.4 156.1A5.4 5.4 0 1 1 493.6 156.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c22a33",
+            "path": "M494.4 155.5A4.6 4.6 0 1 1 503.6 155.5A4.6 4.6 0 1 1 494.4 155.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9434c",
+            "path": "M495.9 155.2A3.1 3.1 0 1 1 502.1 155.2A3.1 3.1 0 1 1 495.9 155.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#6d0a11",
+            "path": "M497.1 154.0A0.75 0.75 0 1 1 498.6 154.0A0.75 0.75 0 1 1 497.1 154.0ZM497.1 156.4A0.75 0.75 0 1 1 498.6 156.4A0.75 0.75 0 1 1 497.1 156.4ZM499.4 154.0A0.75 0.75 0 1 1 500.9 154.0A0.75 0.75 0 1 1 499.4 154.0ZM499.4 156.4A0.75 0.75 0 1 1 500.9 156.4A0.75 0.75 0 1 1 499.4 156.4Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#dde1e7",
+            "width": 1.3,
+            "path": "M415 40V112M420 40V112M425 40V112M430 40V112M435 40V112M440 40V112M445 40V112M450 40V112M455 40V112M460 40V112M465 40V112M470 40V112M475 40V112M480 40V112M485 40V112M490 40V112M495 40V112M500 40V112M505 40V112M510 40V112M515 40V112M520 40V112M525 40V112M530 40V112M535 40V112M540 40V112M545 40V112M550 40V112M555 40V112M560 40V112M565 40V112M570 40V112M575 40V112M580 40V112M585 40V112"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-word",
+            "x": 504,
+            "y": 232,
+            "width": 78,
+            "color": "#f6f3f2"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/m/monaco/old-monaco-football-shirt-s15550.html",
+    "https://www.oldfootballshirts.com/en/teams/m/monaco/old-monaco-football-shirt-s6321.html",
+    "https://www.oldfootballshirts.com/en/teams/m/monaco/old-monaco-football-shirt-s26691.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The main photo is the 1996-97 shirt with the Eurest sponsor. The other flat photos are of the same shirt without a sponsor or with that of 1997-98 (Continental Edison): they were used for the lines, the crest, the collar and the fabric, not for the sponsor.",
+    "The flags of the label inside the neck are too small to read in the photos.",
+    "In the main photo the shirt is worn by a mannequin and the ends of the collar meet over the button. The collar of the template stays open, so the red front rises between its ends to a small V, as in the photos of the shirt laid flat."
+  ]
+}

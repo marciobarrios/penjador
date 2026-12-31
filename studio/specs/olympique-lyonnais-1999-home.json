@@ -3,7 +3,7 @@
   "team": "Olympique Lyonnais",
   "season": "1999-00",
   "kind": "home",
-  "status": "draft",
+  "status": "approved",
   "cut": "polo",
   "body": [
     {
@@ -489,8 +489,8 @@
     {
       "piece": "crests/olympique-lyonnais-1999-hem",
       "x": 297,
-      "y": 706,
-      "width": 29
+      "y": 702,
+      "width": 45
     }
   ],
   "sources": [
@@ -500,6 +500,6 @@
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
     "The sponsor is a thin print: its dark letters take the colour of the red and blue bands below them, as in the photo.",
-    "The words on the badge near the hem and on the label inside the neck cannot be read in the photo, so they are left out."
+    "The words on the label inside the neck cannot be read in the photo, so they are left out. Those of the badge near the hem are too small to read there: they are the ones of the crest."
   ]
 }

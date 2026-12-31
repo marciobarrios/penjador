@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "first166-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e9d79ea44432106a",
+    "photo": "d7c7e8f306ef97cc",
+    "shirt": "Arsenal 1999-00 home",
+    "found": [
+      "Navy of side stripes, V insert and cuff edges: real is a very dark, muted navy that reads almost black (main photo about rgb 34,38,56; also photos 3, 9, 7); generated is a clearly bluer, saturated royal navy (about 39,47,96). Photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second168-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e9d79ea44432106a",
+    "photo": "d7c7e8f306ef97cc",
+    "shirt": "Arsenal 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth170-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9b77cad7e3f43440",
+    "photo": "d7c7e8f306ef97cc",
+    "shirt": "Arsenal 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fifth171-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9b77cad7e3f43440",
+    "photo": "d7c7e8f306ef97cc",
+    "shirt": "Arsenal 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

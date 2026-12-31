@@ -1,0 +1,441 @@
+{
+  "id": "south-africa-1998-home",
+  "team": "South Africa",
+  "season": "1998",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f3f2f0"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1998-south-africa-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1998-south-africa-3d"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f3f2f0"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1998-south-africa-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/kappa-1998-south-africa-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f3f2f0",
+      "at": [25],
+      "width": 13.2
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#12804b",
+      "at": [17],
+      "width": 3.4
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#25252a",
+      "at": [2],
+      "width": 27
+    }
+  ],
+  "collar": {
+    "color": "#12804b",
+    "stand": {
+      "color": "#12804b"
+    },
+    "placket": "#25252a",
+    "buttoned": true
+  },
+  "inside": "#eeedeb",
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#25252a",
+            "path": "M370 195L455 201L470 201L470 250L370 250Z"
+          },
+          {
+            "type": "shape",
+            "color": "#25252a",
+            "path": "M640 193L552 203L540 203L540 250L640 250Z"
+          },
+          {
+            "type": "line",
+            "color": "#4a4a52",
+            "width": 0.6,
+            "path": "M386 233L395 235.5L462 212.5"
+          },
+          {
+            "type": "line",
+            "color": "#4a4a52",
+            "width": 0.6,
+            "path": "M630 231L622 233L560 218.5"
+          },
+          {
+            "type": "line",
+            "color": "#0b5c35",
+            "width": 0.7,
+            "path": "M380 195L455 201"
+          },
+          {
+            "type": "line",
+            "color": "#0b5c35",
+            "width": 0.7,
+            "path": "M632 193.5L552 203"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#25252a",
+            "path": "M440 190H566V222L549 226L540.500 379H466L456 226H440Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eeedeb",
+            "path": "M425 140V200H578V140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eeedeb",
+            "path": "M445 198H553L541 233L517 256L503 306L491 256L473 236L465 215Z"
+          },
+          {
+            "type": "shape",
+            "color": "#12804b",
+            "path": "M469 228H543L541 233L517 256L503 306L491 256L473 236Z"
+          },
+          {
+            "type": "line",
+            "color": "#0b5c35",
+            "width": 0.8,
+            "path": "M470 228L542 228"
+          },
+          {
+            "type": "line",
+            "color": "#4d4d55",
+            "width": 0.6,
+            "path": "M468 235L488 258L503 311L520 258L545 233"
+          },
+          {
+            "type": "line",
+            "color": "#4d4d55",
+            "width": 0.6,
+            "path": "M468.5 376.5L538.5 376.5"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d4d3d1",
+            "path": "M484 163L535.5 163L535.5 201L484 201Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1998-jamaica-label",
+            "x": 508,
+            "y": 180,
+            "width": 49
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b1b20",
+            "path": "M420 138H580V160Q500 163 420 160Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 446,
+            "y": 153.5,
+            "width": 24,
+            "color": "#d9d9de",
+            "rotate": 2
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 488,
+            "y": 154.5,
+            "width": 24,
+            "color": "#d9d9de",
+            "rotate": 0
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 530,
+            "y": 154.5,
+            "width": 24,
+            "color": "#d9d9de",
+            "rotate": 0
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 570,
+            "y": 153.5,
+            "width": 24,
+            "color": "#d9d9de",
+            "rotate": -2
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "pieces": [
+          {
+            "piece": "crests/south-africa-1998-protea",
+            "x": 503,
+            "y": 343,
+            "width": 55
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#25252a",
+            "path": "M384 145L445 120L462 150L462 190L384 190Z"
+          },
+          {
+            "type": "shape",
+            "color": "#25252a",
+            "path": "M612 137.5L554 114L538 140L538 190L612 190Z"
+          },
+          {
+            "type": "line",
+            "color": "#4a4a52",
+            "width": 0.6,
+            "path": "M396 172L407 176L450 155"
+          },
+          {
+            "type": "line",
+            "color": "#4a4a52",
+            "width": 0.6,
+            "path": "M600 166L592 171L549 152.5"
+          },
+          {
+            "type": "line",
+            "color": "#0b5c35",
+            "width": 0.7,
+            "path": "M384 145L445 120"
+          },
+          {
+            "type": "line",
+            "color": "#0b5c35",
+            "width": 0.7,
+            "path": "M612 137.5L554 114"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#25252a",
+            "path": "M436 120H566V152L548 158L540 308H465L455 158H436Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eeedeb",
+            "path": "M425 80V132H575V80Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eeedeb",
+            "path": "M433 118L444 136L469 168L490 188L502 238L515 188L530 168L546 138L552 118Z"
+          },
+          {
+            "type": "shape",
+            "color": "#12804b",
+            "path": "M463 160H534L530 168L515 188L502 238L490 188L469 168Z"
+          },
+          {
+            "type": "line",
+            "color": "#0b5c35",
+            "width": 0.8,
+            "path": "M463 160L535 160"
+          },
+          {
+            "type": "line",
+            "color": "#4d4d55",
+            "width": 0.6,
+            "path": "M464 167L487 190L502 243L518 190L534 167"
+          },
+          {
+            "type": "line",
+            "color": "#4d4d55",
+            "width": 0.6,
+            "path": "M467.5 305.5L537.5 305.5"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d4d3d1",
+            "path": "M478 115L525 115L525 154L478 154Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1998-jamaica-label",
+            "x": 500,
+            "y": 134.5,
+            "width": 45
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b1b20",
+            "path": "M418 90L432 106Q500 130 558 104L568 88V80H418Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 446,
+            "y": 108,
+            "width": 20,
+            "color": "#d9d9de",
+            "rotate": 14
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 481,
+            "y": 113.8,
+            "width": 20,
+            "color": "#d9d9de",
+            "rotate": 5
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 518,
+            "y": 113.8,
+            "width": 20,
+            "color": "#d9d9de",
+            "rotate": -5
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 551,
+            "y": 107,
+            "width": 20,
+            "color": "#d9d9de",
+            "rotate": -14
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "pieces": [
+          {
+            "piece": "crests/south-africa-1998-protea",
+            "x": 502,
+            "y": 273,
+            "width": 53
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/kappa-omini-1997",
+      "x": 393,
+      "y": 235,
+      "width": 60,
+      "color": "#0f9a55",
+      "outline": {
+        "color": "#1c2a24",
+        "width": 1.1
+      }
+    },
+    {
+      "piece": "crests/south-africa-1998-safa",
+      "x": 601,
+      "y": 249,
+      "width": 55
+    },
+    {
+      "piece": "crests/south-africa-1998-patch",
+      "x": 635.5,
+      "y": 684,
+      "width": 64
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/s/south-africa/old-south-africa-football-shirt-s24169.html",
+    "https://www.oldfootballshirts.com/en/teams/s/south-africa/old-south-africa-football-shirt-s56884.html",
+    "https://en.wikipedia.org/wiki/File:South_African_Football_Association_logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "The main photo is of the shirt on a hanger, whose folds hide part of the front: the bars were measured on the closer photo of another one laid flat (1124 pixels wide), and their number and the end at the hem on the main one.",
+    "One of the other photos (on a cork wall) is another version of the same season: no protea, a small round emblem, white cuffs with a thin green and black edge and the stripes of the sleeve one place lower. It was only used for the shape of the bars.",
+    "The back is longer than the front and shows below the hem with a tape that says Kappa: the template has no such tail.",
+    "The template has a sewn-in sleeve: a faint seam of its own is seen beside the black piping of the raglan sleeve."
+  ]
+}

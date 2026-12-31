@@ -1,0 +1,228 @@
+{
+  "id": "leeds-united-1992-home",
+  "team": "Leeds United",
+  "kind": "home",
+  "status": "approved",
+  "season": "1992-93",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f6f6f8"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/admiral-1992-leeds",
+      "color": "#a9adbd",
+      "opacity": 0.31
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f6f6f8"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/admiral-1992-leeds-sleeves",
+      "color": "#a9adbd",
+      "opacity": 0.31
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f7f7f9",
+      "at": [7],
+      "width": 22
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d3d5dc",
+      "at": [15],
+      "width": 0.9
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/admiral-1992-leeds-tape-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/admiral-1992-leeds-tape"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#22357c",
+    "trims": [
+      {
+        "from": 0.76,
+        "to": 0.83,
+        "color": "#e0bb35"
+      },
+      {
+        "from": 0.83,
+        "to": 1.01,
+        "color": "#f8f8f6"
+      }
+    ],
+    "stand": {
+      "color": "#f4f4f4"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c3c7d2",
+            "width": 1.2,
+            "path": "M428 124L445 120L500 118.500L555 118.500L573 122"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/admiral-1992-label",
+            "x": 496,
+            "y": 140,
+            "width": 44
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f1f2",
+            "path": "M411 76H432V126L436 137L441 152L425 133L418 117L413 104L411.2 90ZM585 76H568V122L567 134L562 151L572 136L577.5 122L581.500 108L584.5 92Z"
+          },
+          {
+            "type": "line",
+            "color": "#f8f8f6",
+            "width": 5.4,
+            "path": "M409.6 77L408.6 90L410.6 104L415.6 117.500L422.6 133.72L431.72 147.96"
+          },
+          {
+            "type": "line",
+            "color": "#e0bb35",
+            "width": 1.8,
+            "path": "M406 77L405 90L407 104L412 117.500L419 134.8L428.3 149.4"
+          },
+          {
+            "type": "line",
+            "color": "#f8f8f6",
+            "width": 5.4,
+            "path": "M586.4 77L587.1999999999999 92L583.9 108L579.9 122L573.9 136.72L567.28 147.96"
+          },
+          {
+            "type": "line",
+            "color": "#e0bb35",
+            "width": 1.8,
+            "path": "M590 77L590.8 92L587.5 108L583.5 122L577.5 137.8L570.7 149.4"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f8f6",
+            "path": "M500 221L503 226L478 248L472 243.500Z"
+          },
+          {
+            "type": "line",
+            "color": "#e0bb35",
+            "width": 1.7,
+            "path": "M504 226.500L478.500 249"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f1f2",
+            "path": "M429.500 84H450V122L445.500 116L433 97ZM570.500 84H550V122L554.500 116L567 97Z"
+          },
+          {
+            "type": "line",
+            "color": "#e0bb35",
+            "width": 1.4,
+            "path": "M431.2 97.500L427.8 84M567.8 98.500L571.2 84"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/admiral-1992-label",
+            "x": 499,
+            "y": 134,
+            "width": 38
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f8f6",
+            "path": "M500 190.500L503.500 196L480 222L474 216Z"
+          },
+          {
+            "type": "line",
+            "color": "#e0bb35",
+            "width": 1.6,
+            "path": "M504.300 196.500L481 222.500"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#f0f0f3",
+  "pieces": [
+    {
+      "piece": "makers/admiral-1992",
+      "x": 372,
+      "y": 256,
+      "width": 52
+    },
+    {
+      "piece": "crests/leeds-united-1992",
+      "x": 618,
+      "y": 256,
+      "width": 79
+    },
+    {
+      "piece": "sponsors/admiral-sportswear-1992",
+      "x": 490,
+      "y": 345,
+      "width": 266
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/l/leeds-united/old-leeds-united-football-shirt-s1200.html"],
+  "differences": [],
+  "notes": [
+    "The weave with LEEDS and roses is measured on photos 6, 7 and 3. The light hides it on part of every shirt; here it is seen evenly and softly.",
+    "The rings of the tape are on the side of the body on both sleeves, and the distance between discs is that of photos 6 and 10. The drawing inside the discs is some 20 pixels wide in the best photos: its rings and spokes can be told, no more.",
+    "The size printed on the label of the neck changes from shirt to shirt and is only hinted at."
+  ]
+}

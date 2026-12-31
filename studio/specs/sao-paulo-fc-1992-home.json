@@ -1,0 +1,244 @@
+{
+  "id": "sao-paulo-fc-1992-home",
+  "team": "São Paulo FC",
+  "season": "1992",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fafafa"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#d9202f",
+      "bars": [[305, 66]]
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#19181c",
+      "bars": [[389.5, 63]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fafafa"
+    }
+  ],
+  "collar": {
+    "color": "#fafafa",
+    "trims": [
+      {
+        "from": 0.69,
+        "to": 0.77,
+        "color": "#19181c"
+      },
+      {
+        "from": 0.81,
+        "to": 1.01,
+        "color": "#c11d2b"
+      }
+    ],
+    "stand": {
+      "color": "#f4f4f4"
+    },
+    "placket": "#fafafa",
+    "buttoned": true
+  },
+  "inside": "#e9e9e8",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/penalty-1992-sao-paulo-label",
+            "x": 498,
+            "y": 167,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c4c4c6",
+            "width": 1.3,
+            "path": "M562 224L505 272"
+          },
+          {
+            "type": "line",
+            "color": "#dadadc",
+            "width": 1.2,
+            "path": "M503 277H532"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f3f2",
+            "path": "M549 220L562 225L520 275L507 270Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9202f",
+            "path": "M549.5 220.2L551.6 221.0L509.6 271.0L507.5 270.2ZM558.2 223.5L560.3 224.3L518.3 274.3L516.2 273.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19181c",
+            "path": "M553.9 221.9L555.9 222.7L513.9 272.7L511.9 271.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f3f2",
+            "path": "M466 219L491 207L536 272L510 284Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9202f",
+            "path": "M466.5 218.8L468.5 217.8L518.5 289.8L516.5 290.8ZM474.8 214.8L476.8 213.8L526.8 285.8L524.8 286.8ZM483.2 210.8L485.2 209.8L535.2 281.8L533.2 282.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19181c",
+            "path": "M470.7 216.8L472.7 215.8L522.7 287.8L520.7 288.8ZM479.0 212.8L481.0 211.8L531.0 283.8L529.0 284.8ZM487.3 208.8L489.3 207.8L539.3 279.8L537.3 280.8Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/penalty-1992-sao-paulo-label",
+            "x": 497,
+            "y": 122,
+            "width": 33
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c4c4c6",
+            "width": 1.3,
+            "path": "M548 158L503 217"
+          },
+          {
+            "type": "line",
+            "color": "#dadadc",
+            "width": 1.2,
+            "path": "M502 222H529"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#fafafa",
+            "width": 9,
+            "path": "M441 156L488 226"
+          },
+          {
+            "type": "line",
+            "color": "#fafafa",
+            "width": 5,
+            "path": "M557 160L522 217"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f3f2",
+            "path": "M536 146L548 152L518 210L506 204Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9202f",
+            "path": "M536.5 146.2L538.4 147.2L508.4 205.2L506.5 204.2ZM544.5 150.2L546.4 151.2L516.4 209.2L514.5 208.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19181c",
+            "path": "M540.5 148.2L542.4 149.2L512.4 207.2L510.5 206.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f3f2",
+            "path": "M452 143L476 131L528 205L504 217Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9202f",
+            "path": "M452.5 142.8L454.4 141.8L506.4 215.8L504.5 216.8ZM460.5 138.8L462.4 137.8L514.4 211.8L512.5 212.8ZM468.5 134.8L470.4 133.8L522.4 207.8L520.5 208.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19181c",
+            "path": "M456.5 140.8L458.4 139.8L510.4 213.8L508.5 214.8ZM464.5 136.8L466.4 135.8L518.4 209.8L516.5 210.8ZM472.5 132.8L474.4 131.8L526.4 205.8L524.5 206.8Z"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "crests/sao-paulo-1992",
+      "x": 488,
+      "y": 369,
+      "width": 106
+    },
+    {
+      "piece": "makers/penalty-1992",
+      "x": 339,
+      "y": 226,
+      "width": 87,
+      "color": "#19181c"
+    },
+    {
+      "piece": "sponsors/ibf-formularios-1992",
+      "x": 629,
+      "y": 257,
+      "width": 171,
+      "color": "#19181c"
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/fpf-champion-1991-sao-paulo",
+      "x": 838,
+      "y": 142,
+      "width": 70,
+      "height": 60,
+      "rotate": -79.4
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/s/sao-paulo/old-sao-paulo-football-shirt-s5477.html"],
+  "differences": [],
+  "notes": [
+    "Written from nine photos of the shirt with this collar, front and back. The page dates it 1992 to 1993. The one of 1991 on the same site has a plain collar and no striped facing, so this one starts in 1992.",
+    "The main photo and the others are of shirts of different sizes, with the same print. The sizes of the crest, the maker and the sponsor follow the main photo.",
+    "The badge on the sleeve is the one of the champion of the state of Sao Paulo. Its small letters cannot be read in the photos: CAMPEAO comes from the same badge of 1996, and the year 1991 is the title before this season.",
+    "The words of the label inside the neck cannot be read in the photos, so only their shape is drawn.",
+    "The panel of the sponsor and the number of the back show through the cloth in some photos. They are not drawn."
+  ]
+}

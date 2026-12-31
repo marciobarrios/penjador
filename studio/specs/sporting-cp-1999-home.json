@@ -1,0 +1,364 @@
+{
+  "id": "sporting-cp-1999-home",
+  "team": "Sporting CP",
+  "season": "1999-00",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7f7f5"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#14181a",
+          "bars": [
+            [31.2, 50.6],
+            [128.2, 50.6],
+            [225.2, 50.6],
+            [322.2, 50.6],
+            [419.2, 50.6]
+          ]
+        },
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#1b6a45",
+          "bars": [
+            [33, 47],
+            [130, 47],
+            [227, 47],
+            [324, 47],
+            [421, 47]
+          ]
+        },
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#14181a",
+          "bars": [
+            [512.2, 46.1],
+            [599.2, 46.1],
+            [686.2, 46.1]
+          ]
+        },
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#1b6a45",
+          "bars": [
+            [514, 42.5],
+            [601, 42.5],
+            [688, 42.5]
+          ]
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/reebok-1999-sporting-script-photo",
+          "opacity": 0.3
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/reebok-1999-sporting-hydromove-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#14181a",
+          "bars": [
+            [31.2, 50.6],
+            [128.2, 50.6],
+            [225.2, 50.6],
+            [322.2, 50.6],
+            [419.2, 50.6],
+            [516.2, 50.6],
+            [613.2, 50.6],
+            [710.2, 50.6]
+          ]
+        },
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#1b6a45",
+          "bars": [
+            [33, 47],
+            [130, 47],
+            [227, 47],
+            [324, 47],
+            [421, 47],
+            [518, 47],
+            [615, 47],
+            [712, 47]
+          ]
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/reebok-1999-sporting-script-3d",
+          "opacity": 0.3
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/reebok-1999-sporting-hydromove-3d"
+        }
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#f7f7f5",
+      "path": "M369.5 300H613V490H369.5Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7f7f5"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#14181a",
+      "at": [57, 146],
+      "width": 50.6
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1b6a45",
+      "at": [57, 146],
+      "width": 47
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/reebok-1999-sporting-script-sleeves",
+      "opacity": 0.3
+    },
+    {
+      "type": "shape",
+      "color": "#f7f7f5",
+      "path": "M755 50L858 78L850 172L752 154Z"
+    }
+  ],
+  "collar": {
+    "color": "#14181a",
+    "placket": "#f7f7f5",
+    "buttoned": true,
+    "stand": {
+      "color": "#14181a"
+    },
+    "trims": [
+      {
+        "from": 0.52,
+        "to": 0.86,
+        "color": "#1d6d47"
+      },
+      {
+        "from": 0.86,
+        "to": 1.02,
+        "color": "#f4f4f2"
+      }
+    ]
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f5",
+            "path": "M400 225H610V330H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#14181a",
+            "path": "M400 230H610V279.500H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b6a45",
+            "path": "M400 231.500H610V278H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e4e7e6",
+            "path": "M400 130H610V212H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#bcd2c8",
+            "path": "M400 212H610V330H400Z"
+          },
+          {
+            "type": "line",
+            "color": "#8ea69b",
+            "width": 1,
+            "path": "M400 212H610"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e4e7e6",
+            "path": "M429 185H581V212H429Z"
+          },
+          {
+            "type": "shape",
+            "color": "#bcd2c8",
+            "path": "M429 212L505 287L581 212Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#bcd2c8",
+            "path": "M490 255H520L505 275Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#14181a",
+            "path": "M413 206L444 206L505 272L566 206L597 206L505 308Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "crests/sporting-cp-1999-label",
+            "x": 500,
+            "y": 174,
+            "width": 43
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e4e7e6",
+            "path": "M400 60H600V270H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#bcd2c8",
+            "path": "M400 160H600V270H400Z"
+          },
+          {
+            "type": "line",
+            "color": "#8ea69b",
+            "width": 1,
+            "path": "M400 160H600"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#bcd2c8",
+            "path": "M430 160L499 218L570 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#14181a",
+            "path": "M405 140L436 140L499 206L562 140L593 140L499 240Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "crests/sporting-cp-1999-label",
+            "x": 497,
+            "y": 130,
+            "width": 40
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e4e7e6",
+  "pieces": [
+    {
+      "piece": "makers/reebok-1999-word",
+      "x": 378,
+      "y": 203,
+      "width": 84
+    },
+    {
+      "piece": "crests/sporting-cp-1999",
+      "x": 627,
+      "y": 190,
+      "width": 73
+    },
+    {
+      "piece": "sponsors/portugal-telecom-1999",
+      "x": 490,
+      "y": 394,
+      "width": 188
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "makers/reebok",
+      "x": 143,
+      "y": 176,
+      "width": 54,
+      "rotate": 80,
+      "color": "#15171c"
+    },
+    {
+      "piece": "sponsors/portugal-telecom-1999",
+      "x": 818,
+      "y": 125,
+      "width": 58,
+      "rotate": -80
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/s/sporting-club/old-sporting-club-football-shirt-s2183.html",
+    "https://www.oldfootballshirts.com/en/teams/s/sporting-club/old-sporting-club-football-shirt-s21611.html",
+    "https://commons.wikimedia.org/wiki/File:Sporting_Clube_de_Portugal.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "The page of 1999-2000 has only one photo, cut above the hem. What is below comes from photos of the same shirt on the page of 2000-01, when it was still worn.",
+    "The hoops, the size of the crest and the distance to the sponsor follow the 1999-2000 photo. The bigger shirts of 2000-01 have one hoop less above the sponsor, wider hoops and a smaller crest for their width.",
+    "The shield of Portugal on the left sleeve, in the photos of both pages, is the badge of the champions and is left out, as in the other shirts.",
+    "The Hydromove print near the hem comes from the photos of 2000-01, because the 1999-2000 photo is cut above it.",
+    "The sleeves carry the mark of the maker on the right one and the sponsor on the left one, over the white that cuts the hoop, as in all the photos.",
+    "The words and vectors woven in the green hoops are faint in the 1999-2000 photo; their spacing comes from the photos of 2000-01.",
+    "The photos show two layouts: the main photo has one more green hoop between the Reebok word and the PT squares than the full photos 2 and 3. The drawing follows the main photo on purpose."
+  ]
+}

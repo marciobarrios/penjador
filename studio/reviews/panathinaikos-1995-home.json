@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "second188-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b6b1ce8b29c11de5",
+    "photo": "594f30f52dc46350",
+    "shirt": "Panathinaikos 1995-96 home",
+    "found": [
+      "Collar trim (both): on the real shirt the edge line of the white collar is near-black on a dark bottle-green band (main photo, third and fourth photos); ours has a navy blue line with a lighter, body-coloured green. Make the line black/very dark green and the band dark green."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth190-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d15e52f91ae2af7e",
+    "photo": "594f30f52dc46350",
+    "shirt": "Panathinaikos 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first192-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d15e52f91ae2af7e",
+    "photo": "594f30f52dc46350",
+    "shirt": "Panathinaikos 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

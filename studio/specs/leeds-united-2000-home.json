@@ -1,0 +1,356 @@
+{
+  "id": "leeds-united-2000-home",
+  "team": "Leeds United",
+  "kind": "home",
+  "status": "approved",
+  "season": "2000-02",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f8f8f8"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-2000-leeds-mesh",
+      "color": "#aeb3be",
+      "opacity": 0.42
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-2000-leeds-seams",
+      "color": "#c3c6cd",
+      "opacity": 0.9
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f8f8f8"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-2000-leeds-mesh",
+      "color": "#aeb3be",
+      "opacity": 0.42
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-2000-leeds-seams",
+      "color": "#c3c6cd",
+      "opacity": 0.9
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d3d5da",
+      "at": [21],
+      "width": 0.9
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#eebc2c",
+      "at": [7],
+      "width": 4
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#2c4d9f",
+      "at": [-3],
+      "width": 16
+    }
+  ],
+  "collar": {
+    "color": "#f8f8f8",
+    "trims": [
+      {
+        "from": -0.1,
+        "to": 0.05,
+        "color": "#d5d7dc"
+      },
+      {
+        "from": 0.76,
+        "to": 0.88,
+        "color": "#eebc2c"
+      },
+      {
+        "from": 0.88,
+        "to": 1.01,
+        "color": "#2c4d9f"
+      }
+    ],
+    "stand": {
+      "color": "#f3f3f4",
+      "trims": [
+        {
+          "from": 0.84,
+          "to": 1,
+          "color": "#2c4d9f"
+        }
+      ]
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2c4d9f",
+            "width": 9.5,
+            "path": "M424 123L445 121.5L500 121L555 121L577 122"
+          },
+          {
+            "type": "line",
+            "color": "#3a5378",
+            "width": 3,
+            "path": "M424 123L445 121.5L500 121L555 121L577 122"
+          },
+          {
+            "type": "line",
+            "color": "#c9c06e",
+            "width": 1,
+            "path": "M424 121.1L445 119.6L500 119.1L555 119.1L577 120.1"
+          },
+          {
+            "type": "line",
+            "color": "#c9c06e",
+            "width": 1,
+            "path": "M424 124.9L445 123.4L500 122.9L555 122.9L577 123.9"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/nike-2000-leeds-label",
+            "x": 500,
+            "y": 147,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f1f2",
+            "path": "M411 76H432V126L436 137L441 152L425 133L418 117L413 104L411.2 90ZM585 76H568V122L567 134L562 151L572 136L577.5 122L581.500 108L584.5 92Z"
+          },
+          {
+            "type": "line",
+            "color": "#2c4d9f",
+            "width": 5,
+            "path": "M409 79L420 82L433 86.500"
+          },
+          {
+            "type": "line",
+            "color": "#2c4d9f",
+            "width": 5,
+            "path": "M587 77.500L576 80.500L565 85"
+          },
+          {
+            "type": "line",
+            "color": "#2c4d9f",
+            "width": 3.6,
+            "path": "M410.4 77L409.4 90L411.4 104L416.4 117.500L423.4 133.48L432.48 147.64"
+          },
+          {
+            "type": "line",
+            "color": "#eebc2c",
+            "width": 3.6,
+            "path": "M406.8 77L405.8 90L407.8 104L412.8 117.500L419.8 134.56L429.06 149.08"
+          },
+          {
+            "type": "line",
+            "color": "#2c4d9f",
+            "width": 3.6,
+            "path": "M585.6 77L586.4 92L583.1 108L579.1 122L573.1 136.48L566.52 147.64"
+          },
+          {
+            "type": "line",
+            "color": "#eebc2c",
+            "width": 3.6,
+            "path": "M589.2 77L590 92L586.7 108L582.7 122L576.7 137.56L569.94 149.08"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2c4d9f",
+            "width": 9.5,
+            "path": "M419 125L425 123.5L446 121.5"
+          },
+          {
+            "type": "line",
+            "color": "#3a5378",
+            "width": 3,
+            "path": "M419 125L425 123.5L446 121.5"
+          },
+          {
+            "type": "line",
+            "color": "#c9c06e",
+            "width": 1,
+            "path": "M419 123.1L425 121.6L446 119.6"
+          },
+          {
+            "type": "line",
+            "color": "#c9c06e",
+            "width": 1,
+            "path": "M419 126.9L425 125.4L446 123.4"
+          },
+          {
+            "type": "line",
+            "color": "#2c4d9f",
+            "width": 9.5,
+            "path": "M553 121L563 121.5L574 122.5L577 123"
+          },
+          {
+            "type": "line",
+            "color": "#3a5378",
+            "width": 3,
+            "path": "M553 121L563 121.5L574 122.5L577 123"
+          },
+          {
+            "type": "line",
+            "color": "#c9c06e",
+            "width": 1,
+            "path": "M553 119.1L563 119.6L574 120.6L577 121.1"
+          },
+          {
+            "type": "line",
+            "color": "#c9c06e",
+            "width": 1,
+            "path": "M553 122.9L563 123.4L574 124.4L577 124.9"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cfd1d6",
+            "width": 0.9,
+            "path": "M500 232L501 262"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f1f2",
+            "path": "M429.500 84H450V112L444 108L434.500 95ZM570.500 84H550V112L556 108L565.500 95Z"
+          },
+          {
+            "type": "line",
+            "color": "#2c4d9f",
+            "width": 8,
+            "path": "M430 85L434 88.500L442 92L451 94.200M570 85L566 88.500L558 92L549 94.200"
+          },
+          {
+            "type": "line",
+            "color": "#2c4d9f",
+            "width": 2.4,
+            "path": "M433.8 97.500L430.2 84M565.2 98.500L568.8 84"
+          },
+          {
+            "type": "line",
+            "color": "#eebc2c",
+            "width": 2.4,
+            "path": "M431.2 97.500L427.6 84M567.8 98.500L571.4 84"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2c4d9f",
+            "width": 9.5,
+            "path": "M440 111L460 114L480 116L500 116.5L520 116L540 114L560 111"
+          },
+          {
+            "type": "line",
+            "color": "#3a5378",
+            "width": 3,
+            "path": "M440 111L460 114L480 116L500 116.5L520 116L540 114L560 111"
+          },
+          {
+            "type": "line",
+            "color": "#c9c06e",
+            "width": 1,
+            "path": "M440 109.1L460 112.1L480 114.1L500 114.6L520 114.1L540 112.1L560 109.1"
+          },
+          {
+            "type": "line",
+            "color": "#c9c06e",
+            "width": 1,
+            "path": "M440 112.9L460 115.9L480 117.9L500 118.4L520 117.9L540 115.9L560 112.9"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-2000-leeds-label",
+            "x": 500,
+            "y": 140,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cfd1d6",
+            "width": 0.9,
+            "path": "M500 202V227"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#f1f1f2",
+  "pieces": [
+    {
+      "piece": "makers/nike",
+      "x": 366,
+      "y": 252,
+      "width": 56,
+      "color": "#2c4d9f"
+    },
+    {
+      "piece": "crests/leeds-united-1998",
+      "x": 616,
+      "y": 262,
+      "width": 80
+    },
+    {
+      "piece": "sponsors/strongbow-2000",
+      "x": 489,
+      "y": 368,
+      "width": 290
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/l/leeds-united/old-leeds-united-football-shirt-s1087.html"],
+  "differences": [],
+  "notes": [
+    "The label of the neck is the black woven one with a red square, as in photos 1 and 6. Photos 4, 13, 14, 16 and 22 have a grey print there instead, with DRI-FIT below. DRI-FIT near the end of a sleeve is also left out: photo 1 does not show it.",
+    "The mesh between the two seams goes on down the sleeve and narrows until it meets the seam under the arm. Photo 14, a long-sleeved shirt laid flat, shows it whole; the end of a short sleeve cuts it before that.",
+    "The seams of the real shirt go from the neck to the armpit and along the sleeve. The templates also have a seam at the shoulder, which cannot be taken away.",
+    "The hem of the real shirt is rounded and longer at the back. The templates have a straight one.",
+    "The small print of the label is not readable in any photo.",
+    "Names, numbers, signatures and the embroidery of a charity match are left out."
+  ]
+}

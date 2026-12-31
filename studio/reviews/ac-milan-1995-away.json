@@ -1,0 +1,54 @@
+[
+  {
+    "reviewer": "g3-first",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5b8839b45295ef50",
+    "photo": "cc9a60c0690949d6",
+    "shirt": "AC Milan 1995-96 away",
+    "found": [
+      "Sleeve cuffs: each real cuff is two-colour, half red and half black, red on the viewer's left part and black on the viewer's right part (.7, .13, .14; a second colour also shows at the cuff edges in the main photo); generated has a solid red left cuff and a solid black right cuff (photo and 3d)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g34-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5b8839b45295ef50",
+    "photo": "cc9a60c0690949d6",
+    "shirt": "AC Milan 1995-96 away",
+    "found": [
+      "sleeve cuffs: real bands are two-coloured, the wearer right one red with a thin black edge at the rim, the wearer left one black with a thin red edge; photo and 3d draw a plain solid red band and a plain solid black band with no second colour (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix3-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4f3f87af0c94a902",
+    "photo": "cc9a60c0690949d6",
+    "shirt": "AC Milan 1995-96 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second7-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4f3f87af0c94a902",
+    "photo": "cc9a60c0690949d6",
+    "shirt": "AC Milan 1995-96 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first125-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "bfdcc28624bbddf5",
+    "photo": "d39bd3344ae0e4a7",
+    "shirt": "Portugal 2000-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second126-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "bfdcc28624bbddf5",
+    "photo": "d39bd3344ae0e4a7",
+    "shirt": "Portugal 2000-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,465 @@
+{
+  "id": "fc-barcelona-1997-away",
+  "team": "FC Barcelona",
+  "season": "1997-98",
+  "kind": "away",
+  "status": "approved",
+  "cut": "crew",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f58316"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#2f2f9f",
+      "at": [29],
+      "width": 80
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f58316",
+      "at": [-1],
+      "width": 80
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1f2233",
+      "at": [-7],
+      "width": 80
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "makers/kappa-omini-side",
+      "color": "#f4f2ee",
+      "at": 17,
+      "width": 15,
+      "every": 64,
+      "starts": [24, 55]
+    },
+    {
+      "type": "shape",
+      "color": "#e27a14",
+      "path": "M347 395A143 168 0 1 1 633 395A143 168 0 1 1 347 395Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f58316",
+      "path": "M429 60H551V810H429Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1f2233",
+      "path": "M400 125L429 100V810H400ZM580 125L551 100V810H580Z"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#2f2f9f",
+      "bars": [[435.5, 109]]
+    },
+    {
+      "type": "line",
+      "color": "#d9690c",
+      "width": 1.2,
+      "path": "M440 88L400 124C355 166 318 202 290 240C264 276 246 306 232 340M540 88L580 124C625 166 660 202 688 240C714 276 732 306 746 340"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#d9690c",
+          "width": 0.9,
+          "path": "M200 721H790"
+        },
+        {
+          "type": "line",
+          "color": "#8585cf",
+          "width": 0.7,
+          "path": "M436 721H544"
+        },
+        {
+          "type": "shape",
+          "color": "#e87a12",
+          "path": "M200 744H790V804H200Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1f2233",
+          "path": "M392 744H572V804H392Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f58316",
+          "path": "M421 744H543V804H421Z"
+        },
+        {
+          "type": "shape",
+          "color": "#2f2f9f",
+          "path": "M427.5 744H536.5V804H427.5Z"
+        },
+        {
+          "type": "shape",
+          "color": "#15161f",
+          "path": "M200 744H262L224 749V804H200Z"
+        },
+        {
+          "type": "shape",
+          "color": "#15161f",
+          "path": "M761 744H795V804H765Z"
+        },
+        {
+          "type": "line",
+          "color": "#7a3d0a",
+          "width": 1.6,
+          "path": "M200 744H790"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#d9690c",
+          "width": 0.9,
+          "path": "M200 726H790"
+        },
+        {
+          "type": "line",
+          "color": "#8585cf",
+          "width": 0.7,
+          "path": "M436 726H544"
+        },
+        {
+          "type": "shape",
+          "color": "#e87a12",
+          "path": "M200 750H790V810H200Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1f2233",
+          "path": "M392 750H572V810H392Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f58316",
+          "path": "M421 750H543V810H421Z"
+        },
+        {
+          "type": "shape",
+          "color": "#2f2f9f",
+          "path": "M427.5 750H536.5V810H427.5Z"
+        },
+        {
+          "type": "shape",
+          "color": "#15161f",
+          "path": "M200 750H262L224 755V810H200Z"
+        },
+        {
+          "type": "shape",
+          "color": "#15161f",
+          "path": "M761 750H795V810H765Z"
+        },
+        {
+          "type": "line",
+          "color": "#7a3d0a",
+          "width": 1.6,
+          "path": "M200 750H790"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f58316"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#2f2f9f",
+      "at": [29],
+      "width": 80
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f58316",
+      "at": [-1],
+      "width": 80
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1f2233",
+      "at": [-7],
+      "width": 80
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "makers/kappa-omini-side",
+      "color": "#f4f2ee",
+      "at": 17,
+      "width": 15,
+      "every": 64,
+      "starts": [24, 55]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c3202f",
+      "at": [9],
+      "width": 30
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#2f2f9f",
+      "at": [12],
+      "width": 5
+    }
+  ],
+  "collar": {
+    "color": "#2f2f9f",
+    "trims": [
+      {
+        "from": -0.1,
+        "to": 0.45,
+        "color": "#c3202f"
+      }
+    ],
+    "stand": {
+      "color": "#2f2f9f"
+    }
+  },
+  "inside": "#e6cfa2",
+  "pieces": [
+    {
+      "piece": "makers/kappa-1994",
+      "x": 362,
+      "y": 250,
+      "width": 54,
+      "color": "#fbfaf6",
+      "outline": {
+        "color": "#23264a",
+        "width": 0.9
+      }
+    },
+    {
+      "piece": "crests/barcelona-1997",
+      "x": 607,
+      "y": 248,
+      "width": 52
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 217,
+      "y": 758,
+      "width": 13,
+      "rotate": -90,
+      "color": "#eceae4"
+    },
+    {
+      "piece": "makers/kappa-word-1997",
+      "x": 767,
+      "y": 758,
+      "width": 13,
+      "rotate": 90,
+      "color": "#eceae4"
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["stand"],
+        "pieces": [
+          {
+            "piece": "crests/barcelona-1997-collar",
+            "x": 500,
+            "y": 136.5,
+            "width": 104,
+            "color": "#a3264a"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1997-label",
+            "x": 500,
+            "y": 172,
+            "width": 38
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a3050",
+            "path": "M426 143C450 147.500 480 149 500 149C520 149 550 147.500 574 143V152.500C550 157 520 159 500 159C480 159 450 157 426 152.500Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 449,
+            "y": 152,
+            "width": 17,
+            "rotate": 3,
+            "color": "#eceae4"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 477,
+            "y": 154,
+            "width": 17,
+            "rotate": 1.5,
+            "color": "#eceae4"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 505,
+            "y": 154.2,
+            "width": 17,
+            "rotate": 0,
+            "color": "#eceae4"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 533,
+            "y": 153.3,
+            "width": 17,
+            "rotate": -2,
+            "color": "#eceae4"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 559,
+            "y": 150.8,
+            "width": 17,
+            "rotate": -5,
+            "color": "#eceae4"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "pieces": [
+          {
+            "piece": "crests/barcelona-1997-script",
+            "x": 500,
+            "y": 288,
+            "width": 58
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2f2f9f",
+            "path": "M427 96H456V113H434L427 105ZM546 80H575L577 91L564 103H546Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3202f",
+            "width": 2.4,
+            "path": "M504 153.600H522"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "pieces": [
+          {
+            "piece": "crests/barcelona-1997-collar",
+            "x": 500,
+            "y": 104.5,
+            "width": 94,
+            "color": "#a3264a"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1997-label",
+            "x": 500,
+            "y": 133.5,
+            "width": 30
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a3050",
+            "path": "M440 113C460 116 480 117 500 116.600C520 116.300 540 114.500 556 111V118.500C540 122 520 123.800 500 124.200C480 124.500 460 123.500 440 120.500Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 461,
+            "y": 118.6,
+            "width": 17,
+            "rotate": 2,
+            "color": "#eceae4"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 486,
+            "y": 120.6,
+            "width": 17,
+            "rotate": 1,
+            "color": "#eceae4"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 511,
+            "y": 120.2,
+            "width": 17,
+            "rotate": -1,
+            "color": "#eceae4"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 535,
+            "y": 117.6,
+            "width": 17,
+            "rotate": -4,
+            "color": "#eceae4"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "pieces": [
+          {
+            "piece": "crests/barcelona-1997-script",
+            "x": 504,
+            "y": 212,
+            "width": 58
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s2619.html"],
+  "differences": [],
+  "notes": [
+    "Its page has photos of 13 shirts. The page has another away shirt of the same season (s12776), a polo with blue sides: this is the one with the stripes and the word Barca on the chest.",
+    "The real shirt has raglan sleeves. The template joins them at the armhole, so the raglan seam is drawn on the body.",
+    "The back is longer than the front and shows under it, with black Kappa tape at the slits, as in the first photo. It is drawn on the cloth, because the template has one straight outline: the slits are not cut out of it.",
+    "No photo shows the label whole: its small print is left out.",
+    "Two photos show a large oval, a little darker than the orange, printed behind the stripes. In the others it cannot be seen, so it is drawn faint."
+  ]
+}

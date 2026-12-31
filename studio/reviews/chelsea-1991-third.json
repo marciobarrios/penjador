@@ -1,0 +1,68 @@
+[
+  {
+    "reviewer": "g12-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dc43130093a7a224",
+    "photo": "ef37770ec22f0c1b",
+    "shirt": "Chelsea 1991-93 third",
+    "found": [
+      "Sleeves: real has a large complete hatched triangle lying inside each sleeve next to the blue chevron (photo 1 right sleeve, photo .3 and .4); generated shows only a narrow half-triangle pushed to the outer edge and cut off by the sleeve outline. Make it wider and move it fully onto the sleeve (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix6-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ef37770ec22f0c1b",
+    "photo": "ef37770ec22f0c1b",
+    "shirt": "Chelsea 1991-93 third",
+    "found": [
+      "Crest lion head: real shows a lion face in profile with a muzzle jutting out to the viewer's left, an open mouth and eye; generated head is a squarish red shape with a flat left side and only a couple of dark marks, so it does not read as a face (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix16-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b419b52431b94511",
+    "photo": "ef37770ec22f0c1b",
+    "shirt": "Chelsea 1991-93 third",
+    "found": [
+      "Sleeve at the viewer right: in the main photo the hatched triangle sits on the body side of the blue band (band runs above/outside it, near the cuff); in the generated shirt the band is a mirrored chevron and the triangle is outside it, towards the cuff (photo and 3d). The long-sleeved version (ref 3) shows its triangles differently, so check against the main photo."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second28-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b419b52431b94511",
+    "photo": "ef37770ec22f0c1b",
+    "shirt": "Chelsea 1991-93 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second38-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b419b52431b94511",
+    "photo": "ef37770ec22f0c1b",
+    "shirt": "Chelsea 1991-93 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

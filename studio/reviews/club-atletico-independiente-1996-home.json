@@ -1,0 +1,41 @@
+[
+  {
+    "reviewer": "second193-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "eacd2cd06d196975",
+    "photo": "a86e019b6d80bab2",
+    "shirt": "Club Atlético Independiente 1996-97 home",
+    "found": [
+      "collar (3d): the real white stand collar is split at the front, its two ends stopping in separate points with a V opening showing the pink lining above the laces (main photo, .2, .4, .6); in 3d the collar is one closed round band across the front, with no split",
+      "collar (photo): the real front split is a clear V between two pointed white collar ends; ours is a continuous round ribbed ring with only a pale translucent wedge laid over its front and a small pale tab hanging below onto the placket, so the two pointed ends are not there"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "sixth197-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "db5661568e1ebd8f",
+    "photo": "a86e019b6d80bab2",
+    "shirt": "Club Atlético Independiente 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "eighth199-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "db5661568e1ebd8f",
+    "photo": "a86e019b6d80bab2",
+    "shirt": "Club Atlético Independiente 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

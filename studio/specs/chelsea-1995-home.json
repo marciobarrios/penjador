@@ -1,0 +1,256 @@
+{
+  "id": "chelsea-1995-home",
+  "team": "Chelsea",
+  "season": "1995-97",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#2348bf"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1995-chelsea-home"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#2348bf"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1995-chelsea-home-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1a37a4",
+      "at": [16],
+      "width": 1.1
+    }
+  ],
+  "collar": {
+    "buttoned": true,
+    "color": "#1c39a6",
+    "trims": [
+      {
+        "from": 0.9,
+        "to": 1.01,
+        "color": "#efc93e"
+      }
+    ],
+    "stand": {
+      "color": "#1c39a6"
+    },
+    "placket": "#2348bf"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2348bf",
+            "path": "M436 205L505 268L574 205L574 340L436 340Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f4f8",
+            "path": "M428 206L446 206C464 220 484 246 497 266L519 278L519 336L491 336L491 284C478 262 450 232 428 216Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f4f8",
+            "path": "M582 204L564 204C546 222 524 244 505 268L491 292L491 336L519 336L519 290C532 268 556 238 582 218Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9bdcb",
+            "width": 1.2,
+            "path": "M505 268L491 288M491 284L491 336L519 336L519 290"
+          },
+          {
+            "type": "line",
+            "color": "#cdd0da",
+            "width": 0.8,
+            "path": "M556 216C540 230 522 250 508 272M495 330L515 330"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a2350",
+            "path": "M499.6 290A5.4 5.4 0 1 1 510.4 290A5.4 5.4 0 1 1 499.6 290Z"
+          },
+          {
+            "type": "shape",
+            "color": "#54407f",
+            "path": "M501.4 290A3.6 3.6 0 1 1 508.6 290A3.6 3.6 0 1 1 501.4 290Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2a2350",
+            "path": "M503.4 290A1.6 1.6 0 1 1 506.6 290A1.6 1.6 0 1 1 503.4 290Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-ajax-label",
+            "x": 502,
+            "y": 173,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c39a6",
+            "path": "M420 136L584 136L580 149L540 151L500 152L445 150.5L424 151Z"
+          },
+          {
+            "type": "line",
+            "color": "#142c86",
+            "width": 2,
+            "path": "M424 151.5L445 151L500 152.5L540 151.5L580 149.5"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c39a6",
+            "path": "M420 62H427.5V86H420ZM561 58H568V82H561Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2348bf",
+            "path": "M440.5 141.5L508.1 202.0L575.7 141.5L575.7 271.1L440.5 271.1Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f4f8",
+            "path": "M432.6 142.5L450.3 142.5C467.9 155.9 487.5 180.9 500.3 200.1L521.8 211.6L521.8 267.3L494.4 267.3L494.4 217.3C481.6 196.2 454.2 167.4 432.6 152.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f4f8",
+            "path": "M583.6 140.5L565.9 140.5C548.3 157.8 526.7 178.9 508.1 202.0L494.4 225.0L494.4 267.3L521.8 267.3L521.8 223.1C534.6 202.0 558.1 173.2 583.6 154.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9bdcb",
+            "width": 1.2,
+            "path": "M508.1 202.0L494.4 221.2M494.4 217.3L494.4 267.3L521.8 267.3L521.8 223.1"
+          },
+          {
+            "type": "line",
+            "color": "#cdd0da",
+            "width": 0.8,
+            "path": "M558.1 152.1C542.4 165.5 524.8 184.7 511.0 205.8M498.3 261.5L517.9 261.5"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a2350",
+            "path": "M502.8 223.1A5.4 5.4 0 1 1 513.4 223.1A5.4 5.4 0 1 1 502.8 223.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#54407f",
+            "path": "M504.6 223.1A3.6 3.6 0 1 1 511.6 223.1A3.6 3.6 0 1 1 504.6 223.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2a2350",
+            "path": "M506.5 223.1A1.6 1.6 0 1 1 509.7 223.1A1.6 1.6 0 1 1 506.5 223.1Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1994-ajax-label",
+            "x": 499.2,
+            "y": 127.8,
+            "width": 41.4
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#142c86",
+            "width": 2,
+            "path": "M427 96.5L446 103.5L470 107.8L502 109L530 107L546 102.5L561 95.5"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#1f41b0",
+  "pieces": [
+    {
+      "piece": "makers/umbro-1994-embroidered",
+      "x": 366,
+      "y": 252,
+      "width": 62,
+      "color": "#efc93e"
+    },
+    {
+      "piece": "crests/chelsea-1995",
+      "x": 621,
+      "y": 248,
+      "width": 97
+    },
+    {
+      "piece": "sponsors/coors-1995",
+      "x": 494,
+      "y": 367,
+      "width": 286
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/c/chelsea/old-chelsea-football-shirt-s2139.html"],
+  "differences": [],
+  "notes": [
+    "The badges of the league and of the FA Cup on the sleeves, and the words of the 1997 final over the crest, are left out: only some of the shirts have them.",
+    "The big crest woven in the cloth is darker or lighter than the rest depending on the light: it is drawn darker, as in most of the photos."
+  ]
+}

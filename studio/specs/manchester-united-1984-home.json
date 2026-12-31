@@ -1,0 +1,279 @@
+{
+  "id": "manchester-united-1984-home",
+  "team": "Manchester United",
+  "season": "1984-86",
+  "kind": "home",
+  "status": "approved",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#d1121b"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#17171b",
+          "at": [-3],
+          "width": 9
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#17171b",
+          "at": [6],
+          "width": 11
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#fbfbfa",
+              "path": "M288 40L292 60C302 95 305 150 302 190C296 232 276 276 205 322L150 322L150 40Z"
+            },
+            {
+              "type": "line",
+              "color": "#17171b",
+              "width": 5.5,
+              "path": "M288 40L292 60C302 95 305 150 302 190C296 232 276 276 205 322"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#fbfbfa",
+              "path": "M288 40L292 60C302 95 305 150 302 190C296 232 276 276 205 322L150 322L150 40Z"
+            },
+            {
+              "type": "line",
+              "color": "#17171b",
+              "width": 5.5,
+              "path": "M288 40L292 60C302 95 305 150 302 190C296 232 276 276 205 322"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#fbfbfa",
+              "path": "M254 40L256 60C264 95 266 150 264 190C257 232 238 276 160 322L150 322L150 40Z"
+            },
+            {
+              "type": "line",
+              "color": "#17171b",
+              "width": 5.5,
+              "path": "M254 40L256 60C264 95 266 150 264 190C257 232 238 276 160 322"
+            },
+            {
+              "type": "shape",
+              "color": "#d1121b",
+              "path": "M150 0H218.4V94L216 104V340H150Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#fbfbfa",
+              "path": "M254 40L256 60C264 95 266 150 264 190C257 232 238 276 160 322L150 322L150 40Z"
+            },
+            {
+              "type": "line",
+              "color": "#17171b",
+              "width": 5.5,
+              "path": "M254 40L256 60C264 95 266 150 264 190C257 232 238 276 160 322"
+            },
+            {
+              "type": "shape",
+              "color": "#d1121b",
+              "path": "M150 0H218.4V94L216 104V340H150Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#d1121b"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbfbfa",
+      "at": [0],
+      "width": 9
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbfbfa",
+      "at": [19.5],
+      "width": 4
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#17171b",
+      "at": [27],
+      "width": 11
+    }
+  ],
+  "collar": {
+    "color": "#d3141d",
+    "trims": [
+      {
+        "from": -0.1,
+        "to": 0.36,
+        "color": "#17171b"
+      },
+      {
+        "from": 0.36,
+        "to": 0.46,
+        "color": "#fbfbfa"
+      },
+      {
+        "from": 0.87,
+        "to": 1.1,
+        "color": "#fbfbfa"
+      }
+    ],
+    "stand": {
+      "color": "#f3f3f1"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f5",
+            "path": "M418 74H428V121H425.5L421.5 105ZM584 72H574V121H576.5L580.5 105Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f5",
+            "path": "M420 108L582 108L577 121C562 124.5 545 126.5 530 127C510 127.8 490 127.8 470 127C455 126.500 440 125 427 122Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1984-label",
+            "x": 501,
+            "y": 141,
+            "width": 33
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f5",
+            "path": "M431 84H445V117H448.5ZM567 84H554V115H551.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1984-label",
+            "x": 500,
+            "y": 133,
+            "width": 30
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#b90f17",
+  "pieces": [
+    {
+      "piece": "crests/manchester-united-1990",
+      "x": 492.2,
+      "y": 255,
+      "width": 80
+    },
+    {
+      "piece": "sponsors/sharp",
+      "x": 490,
+      "y": 331,
+      "width": 316,
+      "color": "#fbfbfa"
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "makers/adidas-trefoil-word",
+      "x": 106,
+      "y": 127,
+      "width": 47,
+      "color": "#fbfbfa",
+      "rotate": 79.5
+    },
+    {
+      "piece": "makers/adidas-trefoil-word",
+      "x": 869,
+      "y": 127,
+      "width": 47,
+      "color": "#fbfbfa",
+      "rotate": -79.5
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/m/manchester-united/old-manchester-united-football-shirt-s2876.html",
+    "https://www.oldfootballshirts.com/en/teams/m/manchester-united/old-manchester-united-football-shirt-s34891.html",
+    "https://www.oldfootballshirts.com/en/teams/m/manchester-united/old-manchester-united-football-shirt-s67528.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of three pages of the same shirt, worn from 1984 to 1986.",
+    "One of the shirts, the one of page 67528, has the sponsor in narrower letters, and those of page 34891 have none. The one drawn is the most common."
+  ]
+}

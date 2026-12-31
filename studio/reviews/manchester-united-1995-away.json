@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "first153-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "538797f725be6ba7",
+    "photo": "fabb7bc5aef9075c",
+    "shirt": "Manchester United 1995-96 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second154-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "538797f725be6ba7",
+    "photo": "fabb7bc5aef9075c",
+    "shirt": "Manchester United 1995-96 away",
+    "found": [
+      "Crest, top of the central shield: on the real badge the ship is gold/yellow with black lines on a white ground (photo 2); in the generated crest the ground is pale grey-blue and the ship dull grey (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third155-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "206519b01aba2446",
+    "photo": "fabb7bc5aef9075c",
+    "shirt": "Manchester United 1995-96 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth156-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "206519b01aba2446",
+    "photo": "fabb7bc5aef9075c",
+    "shirt": "Manchester United 1995-96 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

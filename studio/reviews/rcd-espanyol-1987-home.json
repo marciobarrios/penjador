@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "g14-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b30e6d88b2618389",
+    "photo": "732fdb5b375d155e",
+    "shirt": "RCD Espanyol 1987-89 home",
+    "found": [
+      "Body stripes at the side edges (photo and 3d): the real front has a white strip outside each outer blue stripe (main photo hem, left to right: white, blue, white, blue, white, blue, thin white; white side strips also in photo 2). Ours run blue right to both side seams (blue, white, blue, white, blue), so the white side panels are missing."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix62-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a519a54af241c7e8",
+    "photo": "732fdb5b375d155e",
+    "shirt": "RCD Espanyol 1987-89 home",
+    "found": [
+      "Sleeve and shoulder tape: the real logos are small (about 0.55-0.6 of the crest's width) and about six run from collar to cuff on each side (.jpg; .2 shows the same small repeat); in photo and 3d they are about 0.9 of the crest's width, with only three to four per side. Make them smaller and more numerous."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second76-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d576c1cc4ac753e3",
+    "photo": "732fdb5b375d155e",
+    "shirt": "RCD Espanyol 1987-89 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix69-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d576c1cc4ac753e3",
+    "photo": "732fdb5b375d155e",
+    "shirt": "RCD Espanyol 1987-89 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second80-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d576c1cc4ac753e3",
+    "photo": "732fdb5b375d155e",
+    "shirt": "RCD Espanyol 1987-89 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

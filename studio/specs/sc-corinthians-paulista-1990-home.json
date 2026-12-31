@@ -1,0 +1,285 @@
+{
+  "id": "sc-corinthians-paulista-1990-home",
+  "team": "SC Corinthians Paulista",
+  "season": "1990",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f8f8f9"
+    },
+    {
+      "type": "line",
+      "color": "#cfd1d6",
+      "width": 0.9,
+      "path": "M200 753H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f8f8f9"
+    },
+    {
+      "type": "line",
+      "color": "#b7bac2",
+      "width": 1.2,
+      "path": "M52 237L215 220M923 237L760 220"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfd1d6",
+      "at": [25],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#17181b",
+    "stand": {
+      "color": "#17181b"
+    },
+    "placket": "#f8f8f9",
+    "buttoned": true
+  },
+  "inside": "#ebe9e6",
+  "pieces": [
+    {
+      "piece": "makers/finta-1990",
+      "x": 373,
+      "y": 234,
+      "width": 71
+    },
+    {
+      "piece": "crests/corinthians-1990",
+      "x": 634,
+      "y": 265,
+      "width": 122
+    },
+    {
+      "piece": "sponsors/kalunga-1990",
+      "x": 486,
+      "y": 438,
+      "width": 421
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/c/corinthians/old-corinthians-football-shirt-s31340.html",
+    "https://en.wikipedia.org/wiki/File:Sport_Club_Corinthians_Paulista_crest.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "The page of the shirt dates it 1990-92, and 1990 is its first year. The later Finta shirt, with a striped collar and woven waves, is another one.",
+    "The grey shapes inside the neck are the sponsor of the back, which shows through the cloth in the photos.",
+    "The heights of the logo, the crest and the sponsor are a compromise between the two templates, whose bodies have different lengths.",
+    "The collar is that of the template, whose leaves are a little wider than the real ones."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "patterns/kalunga-1990-show-through",
+            "x": 500,
+            "y": 237,
+            "width": 400
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#fbfafa",
+            "width": 4,
+            "path": "M400 148.5H600"
+          },
+          {
+            "type": "line",
+            "color": "#55565a",
+            "width": 0.7,
+            "path": "M430 150.5H570"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/finta-1990-label",
+            "x": 501,
+            "y": 176.5,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e4e1",
+            "path": "M380 80H620V222H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e4e1",
+            "path": "M444 152.5H566V221H444Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f8f9",
+            "path": "M380 221H620V382H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f3f4",
+            "path": "M458 221H567L510 322Z"
+          },
+          {
+            "type": "line",
+            "color": "#dfe0e4",
+            "width": 0.9,
+            "path": "M463.0 222V234.8M467.9 222V244.0M472.9 222V253.2M477.8 222V262.4M482.8 222V271.5M487.7 222V280.7M492.7 222V289.9M497.6 222V299.1M502.6 222V308.3M507.5 222V317.5M512.5 222V317.4M517.5 222V308.2M522.4 222V299.0M527.4 222V289.8M532.3 222V280.6M537.3 222V271.5M542.2 222V262.3M547.2 222V253.1M552.1 222V243.9M557.1 222V234.7M562.0 222V225.5"
+          },
+          {
+            "type": "line",
+            "color": "#c4c6cc",
+            "width": 1,
+            "path": "M458 221L510 322L567 221"
+          },
+          {
+            "type": "line",
+            "color": "#fdfdfd",
+            "width": 1.2,
+            "path": "M456.5 221L510 324.5L568.5 221"
+          },
+          {
+            "type": "line",
+            "color": "#b9b6b4",
+            "width": 1,
+            "path": "M458 220.5H567"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "patterns/kalunga-1990-show-through",
+            "x": 500,
+            "y": 186,
+            "width": 400
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#fbfafa",
+            "width": 4,
+            "path": "M400 106H600"
+          },
+          {
+            "type": "line",
+            "color": "#55565a",
+            "width": 0.7,
+            "path": "M430 108H570"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/finta-1990-label",
+            "x": 499,
+            "y": 134,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e4e1",
+            "path": "M380 80H620V159H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e4e1",
+            "path": "M435 110H546V158H435Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f8f9",
+            "path": "M380 158H620V312H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f3f4",
+            "path": "M449 158H547L498 252Z"
+          },
+          {
+            "type": "line",
+            "color": "#dfe0e4",
+            "width": 0.9,
+            "path": "M453.5 159V166.5M457.9 159V175.1M462.4 159V183.6M466.8 159V192.2M471.3 159V200.7M475.7 159V209.3M480.2 159V217.8M484.6 159V226.4M489.1 159V234.9M493.5 159V243.5M498.0 159V252.0M502.5 159V243.5M506.9 159V234.9M511.4 159V226.4M515.8 159V217.8M520.3 159V209.3M524.7 159V200.7M529.2 159V192.2M533.6 159V183.6M538.1 159V175.1M542.5 159V166.5"
+          },
+          {
+            "type": "line",
+            "color": "#c4c6cc",
+            "width": 1,
+            "path": "M449 158L498 252L547 158"
+          },
+          {
+            "type": "line",
+            "color": "#fdfdfd",
+            "width": 1.2,
+            "path": "M447.5 158L498 254.5L548.5 158"
+          },
+          {
+            "type": "line",
+            "color": "#b9b6b4",
+            "width": 1,
+            "path": "M449 157.5H547"
+          }
+        ]
+      }
+    ]
+  }
+}

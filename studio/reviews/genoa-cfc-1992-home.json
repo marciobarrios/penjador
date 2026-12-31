@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first187-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "55c844e00ca775b4",
+    "photo": "1050eed7d1a21283",
+    "shirt": "Genoa CFC 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third189-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "55c844e00ca775b4",
+    "photo": "1050eed7d1a21283",
+    "shirt": "Genoa CFC 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

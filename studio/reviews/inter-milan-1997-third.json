@@ -1,0 +1,55 @@
+[
+  {
+    "reviewer": "g34-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "16ae1ba5d9ae2d6f",
+    "photo": "2c113bddc320215a",
+    "shirt": "Inter Milan 1997-98 third",
+    "found": [
+      "large tonal watermark, monogram: real has a tall stem with long bars reaching left, an F/C to the right, and long vertical strokes continuing into the lower half of the rings (seen on .3, .7 and main); photo and 3d draw a small compact IF glyph with two short crossbars, and the lower letters are only stubs mostly lost in the black hoop (both)",
+      "crest: real crest has a gold outer ring with a dark/brown inner line around the gold centre; photo and 3d add a clearly light blue-grey ring (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4d5d1097f3b3df00",
+    "photo": "2c113bddc320215a",
+    "shirt": "Inter Milan 1997-98 third",
+    "found": [
+      "Torso shadow print (photo and 3d): the real shirt has a large tonal geometric overlay with straight diagonal edges across the hoops below the crest, under Pirelli and behind/around the roundel: two diagonals spreading down from under the sponsor and two crossing from the flanks toward the lower centre (clearest in inter-milan-1997-third.7.jpg with the contrast raised; faint or lost in the glare of .3/.4). The generated pictures show only horizontal hoops there, the roundel and its round cap."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix23-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4d5d1097f3b3df00",
+    "photo": "2c113bddc320215a",
+    "shirt": "Inter Milan 1997-98 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second33-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4d5d1097f3b3df00",
+    "photo": "2c113bddc320215a",
+    "shirt": "Inter Milan 1997-98 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

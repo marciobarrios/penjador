@@ -1,0 +1,69 @@
+[
+  {
+    "reviewer": "g11-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7e7b8e064bc8c474",
+    "photo": "3e343c9048819fcc",
+    "shirt": "Real Madrid 1997-98 home",
+    "found": [
+      "Side panels: the real panels are plain glossy white satin with no stripes (ripples only); both pictures (photo, 3d) paint regular near-horizontal grey/white striped bands down each side panel. Render them as a smooth satin sheen without the stripe pattern."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix51-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2f28d908742e2875",
+    "photo": "3e343c9048819fcc",
+    "shirt": "Real Madrid 1997-98 home",
+    "found": [
+      "Side panels (photo and 3d): the real shirt has a clearly visible wide glossy satin band with slanted wavy streaks running down each side of the front to the hem, standing out from the matte dotted mesh (references 8 and 13 show it best). The generated ones show only thin seam lines on flat matte white, so the panels practically disappear. Draw the two satin bands with their sheen and streaks.",
+      "Sleeve paws (photo and 3d): the white paw on each purple triangle is about 25% too small. Against the width of the Teka logo, the real paw is about 0.27-0.30 and the generated one about 0.21; on the real sleeve it fills most of the triangle's width."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix57-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5a76addd647eb004",
+    "photo": "3e343c9048819fcc",
+    "shirt": "Real Madrid 1997-98 home",
+    "found": [
+      "Placket below the collar: the real one shows only a narrow violet sliver at the left of the white flap (about a fifth of the KELME width or less), with the button sitting on the flap's left edge right against the violet (main photo, .4, .2); ours has a wide violet wedge (about a third of the KELME width) and the button well inside the white flap, apart from the violet. Both photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix63-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "de4a88a12ce4741a",
+    "photo": "3e343c9048819fcc",
+    "shirt": "Real Madrid 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix64-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "de4a88a12ce4741a",
+    "photo": "3e343c9048819fcc",
+    "shirt": "Real Madrid 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

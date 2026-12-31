@@ -1,0 +1,90 @@
+[
+  {
+    "reviewer": "g36-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d948f06eb4a3976c",
+    "photo": "56c20c94328f7adc",
+    "shirt": "Argentina 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second108-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f4b7690a8bf8881e",
+    "photo": "56c20c94328f7adc",
+    "shirt": "Argentina 1998-99 home",
+    "found": [
+      "Small flag at the side (viewer's right, low chest): real has a tall gold monogram over the middle of the flag, filling about two thirds of its width and about half its height (photos 1 and 3); generated has only a tiny gold dot, a few pixels wide, so the flag reads as almost plain (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix107-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f4b7690a8bf8881e",
+    "photo": "56c20c94328f7adc",
+    "shirt": "Argentina 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second115-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6e3438e094520c3b",
+    "photo": "56c20c94328f7adc",
+    "shirt": "Argentina 1998-99 home",
+    "found": [
+      "Side panels, both sides (photo and 3d): under each arm the real shirt has, outward from the body, a broad white panel, a sky blue stripe, a white stripe about as wide, and an outer sky blue stripe: two clear blue side stripes running down to the hem (main photo and flat photos). The generated shirt has one blue band and only a thin white pinline with a sliver of blue at the very edge, so the outer side stripe and the white stripe between them are almost missing. Make the white gap and the outer blue stripe about as wide as the inner blue stripe."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix114-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6e3438e094520c3b",
+    "photo": "56c20c94328f7adc",
+    "shirt": "Argentina 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first117-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "eed14eb5876627c9",
+    "photo": "56c20c94328f7adc",
+    "shirt": "Argentina 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second118-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "eed14eb5876627c9",
+    "photo": "56c20c94328f7adc",
+    "shirt": "Argentina 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

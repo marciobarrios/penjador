@@ -1,0 +1,93 @@
+[
+  {
+    "reviewer": "first158-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e8b49874e170979f",
+    "photo": "19d9f69376a524bf",
+    "shirt": "AS Roma 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second161-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e8b49874e170979f",
+    "photo": "19d9f69376a524bf",
+    "shirt": "AS Roma 1994-95 home",
+    "found": [
+      "Collar laces (photo and 3d): on the real shirt the twisted cord goes into the eyelets and the lower cross runs down into the bottom bar as one lacing. In both pictures the cord is in loose pieces: the diagonals and the bottom bar end beside the eyelets with a visible gap, and the bottom bar floats apart from the rest."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third163-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4b867874dacbf842",
+    "photo": "19d9f69376a524bf",
+    "shirt": "AS Roma 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth164-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4b867874dacbf842",
+    "photo": "19d9f69376a524bf",
+    "shirt": "AS Roma 1994-95 home",
+    "found": [
+      "Placket, tab under the laces: the real shirt has a solid orange tab with the Asics spiral on it just under the upper cords (clear in photos 2 and 3 of the references); the generated one has only three thin orange strokes that read as a stray mark, with no tab shape or sign (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fifth165-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b1c4923ba7448146",
+    "photo": "19d9f69376a524bf",
+    "shirt": "AS Roma 1994-95 home",
+    "found": [
+      "Collar ribbon (photo and 3d): on the real ribbon (backs of photos 1 and 2) wolf and asics swirl each sit between two 'asroma' words (asroma, swirl, asroma, wolf, asroma...); the generated ribbon on both sides of the collar has the wolf and the swirl next to each other between two words (asroma, wolf, swirl, asroma).",
+      "Laces (photo and 3d): the real cord runs on continuously from the second crossing to the bottom bar, with a visible twisted orange crossing in that stretch (photos 1 and 3); the generated lacing breaks there, leaving only one short loose end and a thin dark line, so the lower lacing looks undone."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third169-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6371ef1a9f7d3c0a",
+    "photo": "19d9f69376a524bf",
+    "shirt": "AS Roma 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fifth171-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6371ef1a9f7d3c0a",
+    "photo": "19d9f69376a524bf",
+    "shirt": "AS Roma 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

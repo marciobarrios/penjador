@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "fifth176-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "defe88ac20774ff4",
+    "photo": "82fd3a0fe469bc11",
+    "shirt": "Costa Rica 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third179-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "defe88ac20774ff4",
+    "photo": "82fd3a0fe469bc11",
+    "shirt": "Costa Rica 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

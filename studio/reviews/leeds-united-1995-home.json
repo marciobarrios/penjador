@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g21-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6cc173b7805e034f",
+    "photo": "0851bc979fc03206",
+    "shirt": "Leeds United 1995-96 home",
+    "found": [
+      "Collar: the real one is a high stand-up ribbed mock-turtleneck with a narrow neck opening; the generated one is a low crew neckband with a wide opening (both photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix84-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2d24a5cfa93d1e10",
+    "photo": "0851bc979fc03206",
+    "shirt": "Leeds United 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second90-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2d24a5cfa93d1e10",
+    "photo": "0851bc979fc03206",
+    "shirt": "Leeds United 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "first187-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fb368eda978eeee8",
+    "photo": "6673a30ff2acd334",
+    "shirt": "1. FC Kaiserslautern 1996-97 home",
+    "found": [
+      "Front print scale, photo and 3d: everything on the chest is about 13-15% too big for the body width. Real (body about 710 px wide): Crunchips 0.44 of body width, adidas 0.145, crest 0.089, stripe panel lower tips 0.52 apart, woven motif repeat about 0.15. Photo: Crunchips 0.51, adidas 0.165, crest 0.105, tips 0.59, repeat 0.17; 3d: Crunchips 0.50. Scale the sponsor, adidas, crest, woven tag, shoulder panels and weave down together by about 0.87 (the sizes look matched to body length, but the real shirt is boxier)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third189-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fb368eda978eeee8",
+    "photo": "6673a30ff2acd334",
+    "shirt": "1. FC Kaiserslautern 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fifth191-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fb368eda978eeee8",
+    "photo": "6673a30ff2acd334",
+    "shirt": "1. FC Kaiserslautern 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

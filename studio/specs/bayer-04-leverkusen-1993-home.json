@@ -1,0 +1,209 @@
+{
+  "id": "bayer-04-leverkusen-1993-home",
+  "team": "Bayer 04 Leverkusen",
+  "season": "1993-94",
+  "kind": "home",
+  "status": "approved",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#d5201f"
+    },
+    {
+      "type": "shape",
+      "color": "#faf7f7",
+      "path": "M68.1 -303.8L424.0 204.0L365.0 245.3L9.2 -262.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#faf7f7",
+      "path": "M-9.9 -239.8L346.0 268.0L287.0 309.3L-68.8 -198.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#faf7f7",
+      "path": "M-88.9 -177.8L267.0 330.0L208.0 371.3L-147.8 -136.5Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#d5201f"
+    },
+    {
+      "type": "shape",
+      "color": "#faf7f7",
+      "path": "M68.1 -303.8L424.0 204.0L365.0 245.3L9.2 -262.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#faf7f7",
+      "path": "M-9.9 -239.8L346.0 268.0L287.0 309.3L-68.8 -198.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#faf7f7",
+      "path": "M-88.9 -177.8L267.0 330.0L208.0 371.3L-147.8 -136.5Z"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8d1111",
+      "at": [17],
+      "width": 0.9,
+      "opacity": 0.6
+    }
+  ],
+  "collar": {
+    "color": "#cb1d1d",
+    "stand": {
+      "color": "#cb1d1d"
+    }
+  },
+  "inside": "#d5201f",
+  "pieces": [
+    {
+      "piece": "crests/bayer-04-leverkusen-1993",
+      "x": 644,
+      "y": 181,
+      "width": 90
+    },
+    {
+      "piece": "sponsors/talcid-1993",
+      "x": 490,
+      "y": 340,
+      "width": 298
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["body", "collar"],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-1993-leverkusen-collar-photo",
+            "x": 499.28571428571433,
+            "y": 190.0,
+            "width": 320.0
+          }
+        ]
+      },
+      {
+        "on": ["body", "collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8d1111",
+            "width": 1.2,
+            "path": "M361 108L363.6 114.9L366.1 121.8L368.7 128.7L371.3 135.5L374 142L376.7 148.2L379.3 154.1L382.1 160L385.3 165.9L389 172L393.4 178.5L398.4 185.4L403.7 192.2L409.3 198.9L415 205L420.9 210.5L427 215.6L433.4 220.4L439.7 225.1L446 230"
+          },
+          {
+            "type": "line",
+            "color": "#8d1111",
+            "width": 1.2,
+            "path": "M640 108L637.4 114.9L634.9 121.8L632.3 128.7L629.7 135.5L627 142L624.3 148.2L621.7 154.1L618.9 160L615.7 165.9L612 172L607.6 178.5L602.6 185.4L597.3 192.2L591.7 198.9L586 205L580.1 210.5L574 215.6L567.6 220.4L561.3 225.1L555 230"
+          },
+          {
+            "type": "line",
+            "color": "#941212",
+            "width": 1.2,
+            "path": "M446 230L471 287L530 287L555 230"
+          },
+          {
+            "type": "line",
+            "color": "#7c0e0e",
+            "width": 1.5,
+            "path": "M446 230L450.7 228.6L455.5 227.3L460.2 226.1L465 225.1L469.7 224.2L474.4 223.4L479.2 222.8L483.9 222.3L488.7 221.9L493.4 221.6L498.1 221.5L502.9 221.5L507.6 221.6L512.3 221.9L517.1 222.3L521.8 222.8L526.6 223.4L531.3 224.2L536 225.1L540.8 226.1L545.5 227.3L550.3 228.6L555 230"
+          },
+          {
+            "type": "line",
+            "color": "#e8514b",
+            "width": 0.7,
+            "path": "M450.7 230.1L455.5 228.8L460.2 227.6L465 226.6L469.7 225.7L474.4 224.9L479.2 224.3L483.9 223.8L488.7 223.4L493.4 223.1L498.1 223L502.9 223L507.6 223.1L512.3 223.4L517.1 223.8L521.8 224.3L526.6 224.9L531.3 225.7L536 226.6L540.8 227.6L545.5 228.8L550.3 230.1"
+          }
+        ]
+      },
+      {
+        "on": ["body", "collar"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-equipment-1991",
+            "x": 500,
+            "y": 259,
+            "width": 47,
+            "color": "#f6e4e2"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["body", "collar"],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-1993-leverkusen-collar-3d",
+            "x": 499.28571428571433,
+            "y": 190.0,
+            "width": 320.0
+          }
+        ]
+      },
+      {
+        "on": ["body", "collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8d1111",
+            "width": 1.2,
+            "path": "M365 95L367.8 101L370.5 107L373.2 113L376 119L379 125L382.1 131L385.2 137.1L388.6 143.1L392.1 149.1L396 155L400.3 160.9L404.9 166.7L409.8 172.5L414.8 177.9L420 183L425.3 187.5L430.9 191.6L436.6 195.4L442.3 199.1L448 203"
+          },
+          {
+            "type": "line",
+            "color": "#8d1111",
+            "width": 1.2,
+            "path": "M636 95L633.2 101L630.5 107L627.8 113L625 119L622 125L618.9 131L615.8 137.1L612.4 143.1L608.9 149.1L605 155L600.7 160.9L596.1 166.7L591.2 172.5L586.2 177.9L581 183L575.7 187.5L570.1 191.6L564.4 195.4L558.7 199.1L553 203"
+          },
+          {
+            "type": "line",
+            "color": "#941212",
+            "width": 1.2,
+            "path": "M448 203L473 257L528 257L553 203"
+          },
+          {
+            "type": "line",
+            "color": "#7c0e0e",
+            "width": 1.5,
+            "path": "M448 203L452.6 201.8L457.1 200.6L461.7 199.6L466.3 198.7L470.8 197.9L475.4 197.2L480 196.6L484.5 196.2L489.1 195.9L493.7 195.6L498.2 195.5L502.8 195.5L507.3 195.6L511.9 195.9L516.5 196.2L521 196.6L525.6 197.2L530.2 197.9L534.7 198.7L539.3 199.6L543.9 200.6L548.4 201.8L553 203"
+          },
+          {
+            "type": "line",
+            "color": "#e8514b",
+            "width": 0.7,
+            "path": "M452.6 203.3L457.1 202.1L461.7 201.1L466.3 200.2L470.8 199.4L475.4 198.7L480 198.1L484.5 197.7L489.1 197.4L493.7 197.1L498.2 197L502.8 197L507.3 197.1L511.9 197.4L516.5 197.7L521 198.1L525.6 198.7L530.2 199.4L534.7 200.2L539.3 201.1L543.9 202.1L548.4 203.3"
+          }
+        ]
+      },
+      {
+        "on": ["body", "collar"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-equipment-1991",
+            "x": 500,
+            "y": 231,
+            "width": 46,
+            "color": "#f6e4e2"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/b/bayer-04-leverkusen/old-bayer-04-leverkusen-football-shirt-s25767.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of two match shirts on one page: one with long sleeves, the main photo, and one with short sleeves, which gives the sleeves.",
+    "On the short-sleeved shirt the line under the chameleon has worn off to grey; it is white, as in the main photo.",
+    "The label inside the neck is not seen in any photo, because of the dummies."
+  ]
+}

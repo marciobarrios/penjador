@@ -1,0 +1,68 @@
+[
+  {
+    "reviewer": "g6-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "bcc20ec4d5b0e43f",
+    "photo": "7e84ba13ffe94eba",
+    "shirt": "AS Roma 2000-01 home",
+    "found": [
+      "Collar (photo and 3d): the real one (.3, .11, .15) is a smooth, unribbed orange stand-up mock neck, a tall flat band that rises around the neck and is seamed with dark twin stitching. Generated is a rounded crew collar with coarse knit ribbing (on the back half in the photo, all round in the 3d). Make it a taller smooth stand-up band with no ribs."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix12-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ac602801b5095268",
+    "photo": "7e84ba13ffe94eba",
+    "shirt": "AS Roma 2000-01 home",
+    "found": [
+      "Sleeve Kappa logos (photo and 3d): on the real shirt they keep the proportions of the chest logo and are nearly as large (about 0.9 of its width); the generated ones are clearly narrower than the chest logo, squashed (width/height about 1.5 against 1.9) and only about 0.7 of its width. Widen them to the chest logo proportions."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g7-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1f1cbeaac385b3c9",
+    "photo": "7e84ba13ffe94eba",
+    "shirt": "AS Roma 2000-01 home",
+    "found": [
+      "Collar: the real orange stand collar is plain (stitching only along its edges); the generated one has straight dark red lines crossing the orange band inside the neck opening, two vertical and two near-horizontal (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix31-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1f1cbeaac385b3c9",
+    "photo": "7e84ba13ffe94eba",
+    "shirt": "AS Roma 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second40-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1f1cbeaac385b3c9",
+    "photo": "7e84ba13ffe94eba",
+    "shirt": "AS Roma 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

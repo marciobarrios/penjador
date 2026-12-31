@@ -1,0 +1,227 @@
+{
+  "id": "fc-barcelona-1998-home",
+  "team": "FC Barcelona",
+  "season": "1998-99",
+  "kind": "home",
+  "status": "approved",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#b7152d"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#21458f",
+      "bars": [
+        [280, 130.5],
+        [569.5, 130.5]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#2a1a45",
+      "bars": [
+        [279.6, 0.8],
+        [410.1, 0.8],
+        [569.1, 0.8],
+        [699.6, 0.8]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#5b1238",
+      "bars": [[765, 0.8]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#b7152d"
+    },
+    {
+      "type": "shape",
+      "color": "#21458f",
+      "path": "M330 172L205 195L53 243L-450 402V500H330Z"
+    },
+    {
+      "type": "shape",
+      "color": "#21458f",
+      "path": "M645 172L770 195L922 243L1425 402V500H645Z"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a45",
+      "width": 0.9,
+      "path": "M330 172L205 195L53 243"
+    },
+    {
+      "type": "line",
+      "color": "#2a1a45",
+      "width": 0.9,
+      "path": "M645 172L770 195L922 243"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8c0d20",
+      "at": [28.2],
+      "width": 1
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#a80f27",
+      "at": [21],
+      "width": 14
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#15233f",
+      "at": [6],
+      "width": 24
+    }
+  ],
+  "collar": {
+    "color": "#15233f",
+    "trims": [
+      {
+        "from": -0.1,
+        "to": 0.3,
+        "color": "#a80f27"
+      }
+    ],
+    "stand": {
+      "color": "#15233f",
+      "trims": [
+        {
+          "from": 0.06,
+          "to": 0.12,
+          "color": "#a80f27"
+        },
+        {
+          "from": 0.2,
+          "to": 0.26,
+          "color": "#a80f27"
+        }
+      ]
+    }
+  },
+  "inside": "#efe6ea",
+  "pieces": [
+    {
+      "piece": "crests/barcelona-1998",
+      "x": 490,
+      "y": 270,
+      "width": 73
+    },
+    {
+      "piece": "makers/nike",
+      "x": 490,
+      "y": 345,
+      "width": 52,
+      "color": "#ecca62",
+      "outline": {
+        "color": "#1b2350",
+        "width": 1.6
+      }
+    },
+    {
+      "piece": "makers/nike-team-size-label-1998",
+      "x": 658,
+      "y": 695,
+      "width": 78
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#15233f",
+            "path": "M380 70H436V101L424 99L413 103L409 110L398 106L392 100Z"
+          },
+          {
+            "type": "shape",
+            "color": "#15233f",
+            "path": "M620 70H564V101L576 99L587 103L591 110L602 106L608 100Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-print-1998",
+            "x": 500,
+            "y": 152,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#080d1c",
+            "width": 0.9,
+            "path": "M500 220V248"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#15233f",
+            "path": "M417.5 84H448V108H436L424 104Z"
+          },
+          {
+            "type": "shape",
+            "color": "#15233f",
+            "path": "M582.5 84H552V108H564L576 104Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-print-1998",
+            "x": 500,
+            "y": 140,
+            "width": 37
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#080d1c",
+            "width": 0.9,
+            "path": "M500 194V217"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/b/barcelona/old-barcelona-football-shirt-s1278.html"],
+  "differences": [],
+  "notes": [
+    "Main photo: number 1, short sleeves and laid flat. The crest was read in photo 25 and the label of the hem in photo 48.",
+    "It is the shirt with the V-neck. The page also has photos of the version with a collar and the badge of the centenary, which is another shirt.",
+    "The badge of the league on the sleeve and the word Barca that some shirts have there are left out.",
+    "The label of the hem has two versions, and its size changes from shirt to shirt: it is the L of photo 1. The Nike Fit label of other shirts is not in photo 1.",
+    "The small print inside the neck is not readable in any photo: its lines are approximate.",
+    "The hem of the real shirt is curved and longer at the back, and a small tag sticks out of one side. The template has a straight hem."
+  ]
+}

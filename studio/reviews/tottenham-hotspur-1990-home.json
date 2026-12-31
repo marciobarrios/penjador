@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "p4c-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9cf9527b31aebc4f",
+    "photo": "74f99d1329b78cec",
+    "shirt": "Tottenham Hotspur 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second6-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9cf9527b31aebc4f",
+    "photo": "74f99d1329b78cec",
+    "shirt": "Tottenham Hotspur 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g9-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c609fd3f068851f9",
+    "photo": "78aa62353ed3df3c",
+    "shirt": "FC Barcelona 1989-90 home",
+    "found": [
+      "Crest, St George cross (top left quarter): on the real badge the two upper white squares are as tall as the lower ones or taller, so the upper arm of the cross is full length; in the generated one the upper white squares are only about two thirds as tall as the lower ones and the top-left one is shaved by the curved black border, so the cross still looks cut at the top (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix44-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d82de63e0bdb23ab",
+    "photo": "78aa62353ed3df3c",
+    "shirt": "FC Barcelona 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second52-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d82de63e0bdb23ab",
+    "photo": "78aa62353ed3df3c",
+    "shirt": "FC Barcelona 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

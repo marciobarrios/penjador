@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first187-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d1818bcd70e51744",
+    "photo": "4328535f0622c5f0",
+    "shirt": "Torino 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third189-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d1818bcd70e51744",
+    "photo": "4328535f0622c5f0",
+    "shirt": "Torino 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,395 @@
+{
+  "id": "sheffield-wednesday-1993-home",
+  "team": "Sheffield Wednesday",
+  "season": "1993-94",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5f6f8"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1993-sheffield-wednesday-owls"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#1b3397",
+      "bars": [
+        [150, 99.5],
+        [316.5, 71],
+        [454.5, 71],
+        [592.5, 71],
+        [730.5, 95]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1993-sheffield-wednesday-words",
+      "opacity": 0.38
+    },
+    {
+      "type": "line",
+      "color": "#c3cbe0",
+      "width": 0.8,
+      "path": "M200 757H790M200 760.500H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5f6f8"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1993-sheffield-wednesday-owls"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1b3397",
+      "at": [51],
+      "width": 62
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1b3397",
+      "at": [177],
+      "width": 64
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#dfe6f5",
+      "at": [26.9, 33.8, 40.7, 47.6, 54.4, 61.3, 68.2, 75.1, 152.1, 159.2, 166.3, 173.4, 180.6, 187.7, 194.8, 201.9],
+      "width": 1.3
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#e8bb1c",
+      "at": [28],
+      "width": 3.6
+    }
+  ],
+  "collar": {
+    "color": "#f3f1ea",
+    "trims": [
+      {
+        "from": 0.93,
+        "to": 1.2,
+        "color": "#e8bb1c"
+      }
+    ],
+    "stand": {
+      "color": "#eceae3"
+    },
+    "placket": "#1b3397",
+    "buttoned": true
+  },
+  "inside": "#e3e8ee",
+  "pieces": [
+    {
+      "piece": "makers/puma-1995",
+      "x": 352,
+      "y": 240,
+      "width": 57,
+      "color": "#f5f6f8"
+    },
+    {
+      "piece": "crests/sheffield-wednesday-1993",
+      "x": 626,
+      "y": 237,
+      "width": 58
+    },
+    {
+      "piece": "sponsors/sanderson-1993-badge",
+      "x": 490,
+      "y": 316,
+      "width": 71
+    },
+    {
+      "piece": "sponsors/sanderson-1993",
+      "x": 489,
+      "y": 391,
+      "width": 320
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/s/sheffield-wednesday/old-sheffield-wednesday-football-shirt-s1603.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Main photo: the first of page s1603, a whole shirt on a hanger. Measured and traced mostly on extra 28526 of the page (laid flat and close) and extra 5354 (sleeves laid flat). The shirt was worn in 1993-94 and 1994-95.",
+    "The Premier League patches on the sleeves of the main photo are only on some shirts; most of the ones on the page have none, so they are not drawn.",
+    "The woven owls, the word PUMA and the bars are traced from the photos at their size against the body. They are faint in the cloth, and fall in another place on each shirt.",
+    "The faint line under the logo of the label cannot be read on any photo, so it is a row of marks. The size on the label is the S of extra 28526.",
+    "The crest is drawn by hand from extra 28526, and the sponsor traced from it, with the uneven edge of its stitching.",
+    "The collar of the template is wider and shorter than the real one; its leaves are brought together over the buttons as in the photos."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a9c3de",
+            "path": "M463 130H531V330H463Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/puma-1993-sheffield-wednesday-label",
+            "x": 501,
+            "y": 176,
+            "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f6f8",
+            "path": "M400 217H600V330H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f6f8",
+            "path": "M400 130H600V330H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b3397",
+            "path": "M461.200 130H530.600V330H461.200Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/puma-1993-sheffield-wednesday-words",
+            "x": 493.8,
+            "y": 495,
+            "width": 1800,
+            "height": 784,
+            "color": "#152882"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b3397",
+            "path": "M461.200 214H530.600V280H461.200Z"
+          },
+          {
+            "type": "line",
+            "color": "#eef0f4",
+            "width": 2.4,
+            "path": "M491 216V277"
+          },
+          {
+            "type": "line",
+            "color": "#0f2068",
+            "width": 0.8,
+            "path": "M492.600 216V277.500H529"
+          },
+          {
+            "type": "shape",
+            "color": "#0f2068",
+            "path": "M496.3 229A5.2 5.2 0 0 1 506.7 229A5.2 5.2 0 0 1 496.3 229Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f3ee",
+            "path": "M496.9 228A4.6 4.6 0 0 1 506.1 228A4.6 4.6 0 0 1 496.9 228Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c9c6",
+            "width": 0.7,
+            "path": "M498.4 228A3.1 3.1 0 0 1 504.6 228A3.1 3.1 0 0 1 498.4 228Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0f2068",
+            "path": "M496.3 264A5.2 5.2 0 0 1 506.7 264A5.2 5.2 0 0 1 496.3 264Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f3ee",
+            "path": "M496.9 263A4.6 4.6 0 0 1 506.1 263A4.6 4.6 0 0 1 496.9 263Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c9c6",
+            "width": 0.7,
+            "path": "M498.4 263A3.1 3.1 0 0 1 504.6 263A3.1 3.1 0 0 1 498.4 263Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f1ea",
+            "path": "M432 160L420 170L446 224L505 218L505 212C482 203 455 184 432 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efede6",
+            "path": "M573 160L590 180L572 226L505 218L505 212C530 203 553 184 573 160Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfccc2",
+            "width": 0.9,
+            "path": "M432 160C455 184 482 203 505 212C530 203 553 184 573 160M505 212V218"
+          },
+          {
+            "type": "line",
+            "color": "#b9bdc9",
+            "width": 1,
+            "path": "M446 224.500L505 218.500L572 226.500"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a9c3de",
+            "path": "M467 60H533V300H467Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/puma-1993-sheffield-wednesday-label",
+            "x": 499,
+            "y": 128,
+            "width": 29
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f6f8",
+            "path": "M400 154H600V300H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5f6f8",
+            "path": "M400 80H600V300H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b3397",
+            "path": "M466.300 150H536L537.500 290H469.800Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/puma-1993-sheffield-wednesday-words",
+            "x": 503.4,
+            "y": 418.7,
+            "width": 1733,
+            "height": 747,
+            "color": "#152882"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b3397",
+            "path": "M466.500 150H535.500L536.300 226H468.400Z"
+          },
+          {
+            "type": "line",
+            "color": "#eef0f4",
+            "width": 2.3,
+            "path": "M496 152V211"
+          },
+          {
+            "type": "line",
+            "color": "#0f2068",
+            "width": 0.8,
+            "path": "M497.600 152V211.500H535"
+          },
+          {
+            "type": "shape",
+            "color": "#0f2068",
+            "path": "M501.5 165A5.0 5.0 0 0 1 511.5 165A5.0 5.0 0 0 1 501.5 165Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f3ee",
+            "path": "M502.1 164A4.4 4.4 0 0 1 510.9 164A4.4 4.4 0 0 1 502.1 164Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c9c6",
+            "width": 0.7,
+            "path": "M503.6 164A2.9 2.9 0 0 1 509.4 164A2.9 2.9 0 0 1 503.6 164Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0f2068",
+            "path": "M501.5 199A5.0 5.0 0 0 1 511.5 199A5.0 5.0 0 0 1 501.5 199Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f3ee",
+            "path": "M502.1 198A4.4 4.4 0 0 1 510.9 198A4.4 4.4 0 0 1 502.1 198Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c9c6",
+            "width": 0.7,
+            "path": "M503.6 198A2.9 2.9 0 0 1 509.4 198A2.9 2.9 0 0 1 503.6 198Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f1ea",
+            "path": "M428 94L420 110L440 161L500 155L500 149C478 141 452 124 428 94Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efede6",
+            "path": "M562 98L575 110L556 160L500 155L500 149C522 141 543 124 562 98Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfccc2",
+            "width": 0.9,
+            "path": "M432 100C455 124 478 141 500 149C522 141 543 124 562 98M500 149V155"
+          },
+          {
+            "type": "line",
+            "color": "#b9bdc9",
+            "width": 1,
+            "path": "M440 161.500L500 155.500L556 160.500"
+          }
+        ]
+      }
+    ]
+  }
+}

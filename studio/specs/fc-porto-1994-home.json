@@ -56,8 +56,8 @@
     {
       "type": "shoulder-lines",
       "color": "#1f2f9c",
-      "at": [18, 47, 76],
-      "width": 16.5
+      "at": [14, 41, 68],
+      "width": 13.5
     },
     {
       "type": "group",
@@ -139,8 +139,8 @@
     },
     {
       "piece": "makers/registered-mark",
-      "x": 393.5,
-      "y": 221,
+      "x": 385,
+      "y": 223,
       "width": 7,
       "color": "#8f9fe0"
     },
@@ -159,14 +159,19 @@
   ],
   "sources": [
     "https://en.wikipedia.org/w/index.php?title=1994%E2%80%9395_FC_Porto_season&oldid=1388524804",
-    "https://footballthrift.shop/en/fc-porto-football-shirt-1994-95-home-xl/"
+    "https://footballthrift.shop/en/fc-porto-football-shirt-1994-95-home-xl/",
+    "https://www.oldfootballshirts.com/en/teams/p/porto/old-porto-football-shirt-s16194.html",
+    "https://www.oldfootballshirts.com/en/teams/p/porto/old-porto-football-shirt-s52874.html",
+    "https://commons.wikimedia.org/wiki/File:Kit_left_arm_porto9091h.png"
   ],
   "differences": [],
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with photos of the shirt.",
     "The stripes of the sleeves and the inside of the neck are seen better in the second source.",
     "The label inside the neck comes from the second source: the small print and the size are only hinted at.",
-    "The collars of both templates end in a point below the straight seam of the panel at the neck. Their colour stops at the seam, as in the photo, but a faint V of light and shadow of the template still shows on the white panel."
+    "The collars of both templates end in a point below the straight seam of the panel at the neck. Their colour stops at the seam, as in the photo, and a picture for each template (patterns/porto-1994-neck-panel) evens out the light and shadow of that point on the white panel. White cannot be made lighter than the shadow of the template, so the 3D one keeps a soft shade under the seam, without the shape of a V.",
+    "The small logo is placed by its height in the panel of the neck, 44% of the way down as measured on the photo. The chest of both templates is shorter than the real one, so the crest starts nearer to the neck and the logo is less clearly above it.",
+    "Sleeves: the main photo shows one blue stripe between white because the sleeve at the right hangs folded, with a crease beside the white line, and the one at the left is turned with its blue underside to the front. That the other two stripes are in the fold is deduced from the home shirt of 1995-97 (sources s16194 and s52874), of the same fabric and sleeve, which looks the same when it hangs folded and shows three stripes from the side: gaps as wide as the stripes, then white some six stripes wide, then a blue underside. Their widths were measured on it and on the main photo. On the real shirt the middle stripe runs along the top of the arm, so flat from the front only one and a half would show: here the three are turned to the front."
   ],
   "neck": {
     "photo": [
@@ -223,6 +228,18 @@
             "color": "#cfd1d9",
             "width": 1.1,
             "path": "M420.500 227H576.500"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "pieces": [
+          {
+            "piece": "patterns/porto-1994-neck-panel-photo",
+            "x": 500,
+            "y": 262.939453125,
+            "width": 190.4296875,
+            "height": 70.80078125
           }
         ]
       },
@@ -290,21 +307,21 @@
           {
             "piece": "makers/adidas-trefoil-word",
             "x": 500,
-            "y": 142.0,
-            "width": 20.0,
+            "y": 142,
+            "width": 20,
             "color": "#a5a9ae"
           }
         ]
       },
       {
-        "on": ["body"],
+        "on": ["collar", "body"],
         "layers": [],
         "pieces": [
           {
-            "piece": "makers/adidas-three-bars",
+            "piece": "makers/adidas-1994-porto-neck-bars",
             "x": 500,
-            "y": 282,
-            "width": 31,
+            "y": 260.5,
+            "width": 34,
             "color": "#4a6f9c"
           }
         ]
@@ -373,6 +390,18 @@
         ]
       },
       {
+        "on": ["collar", "body"],
+        "pieces": [
+          {
+            "piece": "patterns/porto-1994-neck-panel-3d",
+            "x": 500,
+            "y": 233.33333333333334,
+            "width": 190.66666666666666,
+            "height": 69.33333333333333
+          }
+        ]
+      },
+      {
         "on": ["inside"],
         "layers": [
           {
@@ -437,20 +466,20 @@
             "piece": "makers/adidas-trefoil-word",
             "x": 500,
             "y": 130.2,
-            "width": 16.0,
+            "width": 16,
             "color": "#a5a9ae"
           }
         ]
       },
       {
-        "on": ["body"],
+        "on": ["collar", "body"],
         "layers": [],
         "pieces": [
           {
-            "piece": "makers/adidas-three-bars",
-            "x": 501,
-            "y": 246,
-            "width": 30,
+            "piece": "makers/adidas-1994-porto-neck-bars",
+            "x": 500.5,
+            "y": 228.5,
+            "width": 33,
             "color": "#4a6f9c"
           }
         ]

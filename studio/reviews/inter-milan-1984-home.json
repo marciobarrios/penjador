@@ -1,0 +1,30 @@
+[
+  {
+    "reviewer": "p4c-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "afa46422447b002b",
+    "photo": "5c2f03ecf4521e3e",
+    "shirt": "Inter Milan 1984-85 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [
+      "Sleeve shield patch (biscione with star): both photos show it only edge-on, so its shape and design cannot be checked."
+    ],
+    "isRequestDone": true
+  },
+  {
+    "reviewer": "second6-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "afa46422447b002b",
+    "photo": "5c2f03ecf4521e3e",
+    "shirt": "Inter Milan 1984-85 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [
+      "Sleeve club patch (serpent shield): the photos show it only edge-on, so its shape and colours cannot be checked."
+    ],
+    "isRequestDone": true
+  }
+]

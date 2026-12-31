@@ -1,0 +1,79 @@
+[
+  {
+    "reviewer": "p4a-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fbb62cbc3612677a",
+    "photo": "686f7a9546dec173",
+    "shirt": "Juventus FC 1995-96 third",
+    "found": [
+      "sleeves (3d): real shoulder star has one clean V notch between its two lower points; in the 3d picture, on both sleeves, the white edge bends twice (a flat segment and a kink) so the star shape is distorted (photo is correct)",
+      "sleeves (3d): at the top of the outer star point, on both sleeves, the white outline breaks off in a short stub with unoutlined yellow jutting past it; the real outline runs unbroken"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix7-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cf10b16abf3bab98",
+    "photo": "686f7a9546dec173",
+    "shirt": "Juventus FC 1995-96 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third10-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cf10b16abf3bab98",
+    "photo": "686f7a9546dec173",
+    "shirt": "Juventus FC 1995-96 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix24-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1cbd2ef13c25032f",
+    "photo": "686f7a9546dec173",
+    "shirt": "Juventus FC 1995-96 third",
+    "found": [
+      "Sleeve/shoulder stars, photo and 3d: the white border around the yellow star shape is a hairline; on the real shirt (main photo .4 and .8) it is a clearly visible white band about twice as wide. Widen it on both sleeves."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix36-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "137549c6bee8326a",
+    "photo": "686f7a9546dec173",
+    "shirt": "Juventus FC 1995-96 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second33-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "137549c6bee8326a",
+    "photo": "686f7a9546dec173",
+    "shirt": "Juventus FC 1995-96 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

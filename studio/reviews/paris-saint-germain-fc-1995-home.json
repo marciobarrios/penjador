@@ -1,0 +1,68 @@
+[
+  {
+    "reviewer": "g30-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7a1af6a39420d153",
+    "photo": "844816790e9484a8",
+    "shirt": "Paris Saint-Germain FC 1995-96 home",
+    "found": [
+      "Right-hand sleeve flower patch (photo and 3d): real is a round patch (circle, as wide as tall on the flat shirt); generated is squashed into a narrow tilted oval, about half as wide as long.",
+      "Right-hand sleeve flower patch colour (photo and 3d): real flower petals are royal blue, close to the shirt blue (photos .2, .7, .8); generated petals are a very dark, almost black navy."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second108-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "de97c8e178b344dc",
+    "photo": "844816790e9484a8",
+    "shirt": "Paris Saint-Germain FC 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix107-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "de97c8e178b344dc",
+    "photo": "844816790e9484a8",
+    "shirt": "Paris Saint-Germain FC 1995-96 home",
+    "found": [
+      "PSG sleeve patch: real is about 0.18-0.19 of the width of the OPEL word (photos 1, 2 and 7) and clearly wider than tall (about 1.2:1); generated is about 0.15 of it and nearly square (photo and 3d).",
+      "Collar point: real red stripe on the overlapping arm runs straight to the bottom of the V; generated has a visible step/jog in it where the arms cross, and the other arm's red ends in a blunt stub (mainly photo, smaller in 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first117-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "180b1ef49475d11d",
+    "photo": "844816790e9484a8",
+    "shirt": "Paris Saint-Germain FC 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second118-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "180b1ef49475d11d",
+    "photo": "844816790e9484a8",
+    "shirt": "Paris Saint-Germain FC 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

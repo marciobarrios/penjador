@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "g34-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fb2b58957d0edec2",
+    "photo": "669d44cb9083b4d2",
+    "shirt": "Brazil 1982 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix114-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fb2b58957d0edec2",
+    "photo": "669d44cb9083b4d2",
+    "shirt": "Brazil 1982 home",
+    "found": [
+      "Crest stars: on the real shirt the three green stars are large (each about 1/5 of the shield's width, clearly visible in photo 1 and photo 5); the generated stars are small (about 1/8 of the shield's width). Enlarge all three by about 1.4 to 1.5 times (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first117-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c0d3c91c5ad32016",
+    "photo": "669d44cb9083b4d2",
+    "shirt": "Brazil 1982 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second118-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c0d3c91c5ad32016",
+    "photo": "669d44cb9083b4d2",
+    "shirt": "Brazil 1982 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

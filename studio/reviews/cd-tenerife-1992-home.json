@@ -1,0 +1,57 @@
+[
+  {
+    "reviewer": "fifth191-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9d1065014726efe6",
+    "photo": "ce9430706e011a8c",
+    "shirt": "CD Tenerife 1992-93 home",
+    "found": [
+      "Sleeve seam at viewer's left (photo only): real, the second blue stripe (the one passing left of PUMA) runs on solid from the shoulder over the sleeve seam. In the photo render a large pointed white wedge cuts into it at the seam, so it looks broken in two pieces that do not line up. Join the sleeve part and the body part as in the 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third194-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ec53a0b6ef7f0702",
+    "photo": "ce9430706e011a8c",
+    "shirt": "CD Tenerife 1992-93 home",
+    "found": [
+      "Woven pattern (photo and 3d): the real pumas lie nearly level (body tilted about 10-15 degrees) and are long, roughly a tenth or more of the body width; generated pumas are tilted about 35-40 degrees with legs pointing down and are clearly smaller (about two thirds of the length). Compare the lower back photo.",
+      "Collar colour (photo and 3d): real collar is a paler, greyer medium blue, visibly lighter than the stripes in both real photos; generated collar is a dark blue close to the stripe colour.",
+      "Second stripe at the shoulder (photo and 3d): real keeps the same broad width, edges parallel, up to the shoulder; generated narrows markedly towards the top, to about half to two thirds of its lower width.",
+      "Sleeve band, viewer's left (photo and 3d): on the real sleeve the blue band stays clear of the cuff, with a white and dotted margin along its whole length; generated band runs into the cuff at the underarm side, the margin tapering to nothing or nearly so."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "seventh198-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f1b8bd1e275c7f20",
+    "photo": "ce9430706e011a8c",
+    "shirt": "CD Tenerife 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "ninth200-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f1b8bd1e275c7f20",
+    "photo": "ce9430706e011a8c",
+    "shirt": "CD Tenerife 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

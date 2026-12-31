@@ -1,0 +1,69 @@
+[
+  {
+    "reviewer": "g10-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3666509488a6d619",
+    "photo": "28f9d1a87869f8bd",
+    "shirt": "FC Barcelona 1999-00 home",
+    "found": [
+      "Centenary sleeve badge (viewer's right sleeve): the real round badge shows whole with '1899 crest 1999'; ours is placed so high/outward that the sleeve outline cuts it off: in photo only '1899 crest 19' is readable and about a quarter of the circle is missing, in 3d the upper right of the rim is clipped. Move it down and inward (both, mostly photo)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g13-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b5e4cc78dd053bab",
+    "photo": "28f9d1a87869f8bd",
+    "shirt": "FC Barcelona 1999-00 home",
+    "found": [
+      "Neck opening (photo and 3d): the real collar points nearly meet and below them is a short narrow placket slit with two straight vertical navy strips with red lines (see reference .7, main, .24); the generated has a wide open V with striped bands running diagonally down to a point and the collar points set far apart.",
+      "Side seam (photo and 3d): the real has a small black woven tab with white squares sticking out of the viewer's right side seam near the hem (main and .31); the generated has none."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second56-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b5e79dcca1a95f72",
+    "photo": "28f9d1a87869f8bd",
+    "shirt": "FC Barcelona 1999-00 home",
+    "found": [
+      "Crest (photo and 3d): the real embroidered shield has a saturated yellow-gold border and F.C.B. band (photos 5 and 19); the generated one is a pale beige-cream, and the ball is a dull orange-tan instead of yellow."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix64-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f849e3b2505d24a9",
+    "photo": "28f9d1a87869f8bd",
+    "shirt": "FC Barcelona 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second67-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f849e3b2505d24a9",
+    "photo": "28f9d1a87869f8bd",
+    "shirt": "FC Barcelona 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

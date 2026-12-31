@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g11-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7a74d3a09a577f29",
+    "photo": "26016be5f66f48bd",
+    "shirt": "Real Madrid 2001-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second50-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7a74d3a09a577f29",
+    "photo": "26016be5f66f48bd",
+    "shirt": "Real Madrid 2001-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

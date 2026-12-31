@@ -1,0 +1,41 @@
+[
+  {
+    "reviewer": "g24-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d885de31e97e4722",
+    "photo": "d3a6932e7eb1709d",
+    "shirt": "Rangers 1996-97 home",
+    "found": [
+      "Side stripes, photo: on the viewer's left the red stripe and the white and blue beside it have a jagged, torn notch at about x=345-370, y=480-580 (of 1400), where the stripes meet the sleeve seam: blue spikes cut into the white and red. The real stripes are straight clean lines. The 3d is clean.",
+      "Sleeve print, photo and 3d: the tonal RFC monograms on both sleeves stand upside down (top points to the cuff). Turning the left sleeve so it hangs, the monogram only reads right after a further 180 degrees; on the real sleeves (photos 10 and 12) it stands upright with its top to the shoulder."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g29-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b7a6e28a5213907c",
+    "photo": "d3a6932e7eb1709d",
+    "shirt": "Rangers 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second94-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b7a6e28a5213907c",
+    "photo": "d3a6932e7eb1709d",
+    "shirt": "Rangers 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

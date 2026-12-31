@@ -1,0 +1,277 @@
+{
+  "id": "afc-ajax-1998-home",
+  "team": "AFC Ajax",
+  "season": "1998-99",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f4f5f4"
+    },
+    {
+      "type": "shape",
+      "color": "#dc1c2e",
+      "path": "M312 0L317 80L325 170L332 270L336 420L339 800L641 800L644 420L648 270L655 170L663 80L668 0Z"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1998-ajax-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1998-ajax-3d"
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1998-ajax-mesh"
+    },
+    {
+      "type": "line",
+      "color": "#d9dcda",
+      "width": 0.9,
+      "path": "M200 757H339M641 757H790"
+    },
+    {
+      "type": "line",
+      "color": "#e8707a",
+      "width": 0.9,
+      "path": "M339 757H641"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f4f5f4"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1998-ajax-mesh"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#b5182a",
+      "at": [21],
+      "width": 32
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f4f5f4",
+      "at": [2],
+      "width": 7
+    }
+  ],
+  "collar": {
+    "color": "#f8f7f4",
+    "trims": [
+      {
+        "from": 0.8,
+        "to": 0.88,
+        "color": "#b5182a"
+      }
+    ],
+    "placket": "#dc1c2e",
+    "stand": {
+      "color": "#f0efec"
+    },
+    "buttoned": true
+  },
+  "inside": "#ee8f9b",
+  "pieces": [
+    {
+      "piece": "crests/ajax-1990",
+      "x": 485,
+      "y": 309,
+      "width": 94
+    },
+    {
+      "piece": "makers/umbro-1998-ajax-patch",
+      "x": 348,
+      "y": 250,
+      "width": 149,
+      "rotate": -1
+    },
+    {
+      "piece": "sponsors/abn-amro",
+      "x": 610,
+      "y": 388,
+      "width": 306,
+      "height": 49,
+      "rotate": 90,
+      "color": "#f6f3f1"
+    },
+    {
+      "piece": "makers/umbro-1998-ajax-side-tag",
+      "x": 766,
+      "y": 655,
+      "width": 16
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/1998%E2%80%9399_AFC_Ajax_season"],
+  "differences": [],
+  "notes": [
+    "Main photo: extra 37503 of the page of the shirt, hung flat and the only one that shows the label. The others are of shirts on a mannequin.",
+    "The crest is smaller against the shirt in the main photo than on the mannequins, whose shirts are of other sizes. The sizes here are those of the main photo.",
+    "The dark motif of the red cloth (the word AJAX twice, bent round an almond, in three columns) is traced from the back of extra 37503, putting together its 21 repetitions; its place, and that of the two large crests where it stops, comes from the front.",
+    "The small scales of the cloth are drawn at their size, but simplified.",
+    "The collar of the template is shorter than the real one, and its leaves are brought together over the neck as in the photos.",
+    "The shirt of the main photo is longer than the template, so the word of the sponsor ends a little nearer to the hem here."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0efec",
+            "path": "M420 140H584V146L577 149.5L560 153L530 156.5L500 157.5L480 157L450 154.5L428 150Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1998-ajax-label",
+            "x": 502,
+            "y": 174,
+            "width": 50
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d31a2b",
+            "path": "M428 221L505 214L583 221L505 301Z"
+          },
+          {
+            "type": "line",
+            "color": "#a3121f",
+            "width": 1,
+            "path": "M505 222L520 262M470 226L505 276M540 226L512 268"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f7f4",
+            "path": "M428 222L505 302L583 222L571.0 216.8L505 280.2L440.0 216.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcdc8",
+            "width": 0.8,
+            "path": "M505 302V281"
+          },
+          {
+            "type": "line",
+            "color": "#a3121f",
+            "width": 0.7,
+            "path": "M443 219L505 281L567 219"
+          },
+          {
+            "type": "shape",
+            "color": "#a3121f",
+            "path": "M445 224L505 222L577 228L575 224L505 216L450 220Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f7f4",
+            "path": "M432 160L420 170L446 224L505 217L505 212C482 203 455 184 432 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eeece8",
+            "path": "M573 160L590 180L572 226L505 217L505 212C530 203 553 184 573 160Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcdc8",
+            "width": 0.9,
+            "path": "M432 160C455 184 482 203 505 212C530 203 553 184 573 160M505 212V217"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1998-ajax-label",
+            "x": 500,
+            "y": 128,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d31a2b",
+            "path": "M433 159L500 151L567 156L500 240Z"
+          },
+          {
+            "type": "line",
+            "color": "#a3121f",
+            "width": 1,
+            "path": "M500 163L513 198M468 164L500 212M532 164L507 204"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f7f4",
+            "path": "M433 160L500 241L567 157L555.8 152.1L500 220.7L444.2 155.1Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcdc8",
+            "width": 0.8,
+            "path": "M500 241V221"
+          },
+          {
+            "type": "line",
+            "color": "#a3121f",
+            "width": 0.7,
+            "path": "M446 157L500 221L555 154"
+          },
+          {
+            "type": "shape",
+            "color": "#a3121f",
+            "path": "M446 163L500 159L556 162L554 157L500 153L448 158Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f7f4",
+            "path": "M428 94L420 110L440 161L500 154L500 149C478 141 452 124 428 94Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f1efeb",
+            "path": "M562 98L575 110L556 160L500 154L500 149C522 141 543 124 562 98Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcdc8",
+            "width": 0.9,
+            "path": "M432 100C455 124 478 141 500 149C522 141 543 124 562 98M500 149V154"
+          }
+        ]
+      }
+    ]
+  }
+}

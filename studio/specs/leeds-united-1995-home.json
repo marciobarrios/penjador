@@ -1,0 +1,165 @@
+{
+  "id": "leeds-united-1995-home",
+  "team": "Leeds United",
+  "kind": "home",
+  "status": "approved",
+  "season": "1995-96",
+  "cut": "mock",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f6f6f3"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/asics-1994-blackburn-mesh",
+      "color": "#b9bcc4",
+      "opacity": 0.22
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f6f6f3"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/asics-1994-blackburn-mesh",
+      "color": "#b9bcc4",
+      "opacity": 0.22
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfd0d2",
+      "at": [17],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f6f6f2",
+    "stand": {
+      "color": "#f1f1ec"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfa",
+            "path": "M479 158H519V190H479Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/asics",
+            "x": 499,
+            "y": 168.5,
+            "width": 27,
+            "color": "#4f9bd0"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d9d9d6",
+            "width": 1,
+            "path": "M387.5 134.0L387.8 144.9L388.8 154.7L390.4 164.1L392.6 173.1L395.4 181.7L398.8 189.9L402.9 197.7L407.5 205.1L412.6 212.0L418.2 218.4L424.4 224.3L431.0 229.7L438.0 234.4L445.5 238.6L453.4 242.2L461.6 245.2L470.2 247.5L479.1 249.2L488.6 250.2L499.0 250.5L509.4 250.2L518.9 249.2L527.8 247.5L536.4 245.2L544.6 242.2L552.5 238.6L560.0 234.4L567.0 229.7L573.6 224.3L579.8 218.4L585.4 212.0L590.5 205.1L595.1 197.7L599.2 189.9L602.6 181.7L605.4 173.1L607.6 164.1L609.2 154.7L610.2 144.9L610.5 134.0"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfa",
+            "path": "M482 108H517V130H482Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/asics",
+            "x": 499,
+            "y": 118,
+            "width": 24,
+            "color": "#4f9bd0"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d9d9d6",
+            "width": 1,
+            "path": "M398.5 100.6L398.8 108.3L399.7 115.2L401.1 121.7L403.1 127.9L405.7 133.8L408.8 139.4L412.5 144.7L416.7 149.6L421.3 154.1L426.5 158.3L432.1 162.0L438.1 165.4L444.5 168.3L451.3 170.8L458.5 172.8L466.0 174.3L473.8 175.3L481.9 175.9L490.5 176.0L500.0 175.5L509.5 174.6L518.1 173.2L526.2 171.4L534.0 169.2L541.5 166.5L548.7 163.5L555.5 160.0L561.9 156.1L567.9 151.8L573.5 147.2L578.7 142.3L583.3 137.1L587.5 131.5L591.2 125.7L594.3 119.7L596.9 113.4L598.9 106.9L600.3 100.2L601.2 93.1L601.5 85.4"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#efefec",
+  "pieces": [
+    {
+      "piece": "crests/leeds-united-1995",
+      "x": 389,
+      "y": 201,
+      "width": 43
+    },
+    {
+      "piece": "makers/asics",
+      "x": 383,
+      "y": 249,
+      "width": 84,
+      "color": "#26407f"
+    },
+    {
+      "piece": "crests/leeds-united-1995-script",
+      "x": 602,
+      "y": 222,
+      "width": 78
+    },
+    {
+      "piece": "sponsors/thistle-hotels-1995",
+      "x": 490,
+      "y": 352,
+      "width": 290
+    },
+    {
+      "piece": "crests/leeds-united-1995-side-tag",
+      "x": 765,
+      "y": 458,
+      "width": 18
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/leeds-united-1995-sleeve-label",
+      "x": 50,
+      "y": 152,
+      "width": 42,
+      "rotate": 79.7
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/l/leeds-united/old-leeds-united-football-shirt-s77534.html",
+    "https://www.oldfootballshirts.com/en/teams/l/leeds-united/old-leeds-united-football-shirt-s1203.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The page calls one group of photos 1995-96 and the other 1996: it is the same shirt, worn in 1995-96.",
+    "The collar is high and stands up, so hardly any of the inside shows: of the label only the logo can be seen, much as in photo 14.",
+    "The tag of the side seam sticks out of the real shirt. The template has nothing outside the cloth, so it is drawn on the edge.",
+    "The label at the end of one sleeve is at the left of the picture, as in photo 19.",
+    "League badges, the embroidery of the 1996 cup final, names and numbers are left out."
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first121-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "42af2fbf30080ff2",
+    "photo": "db6ca42c5a6c279c",
+    "shirt": "Germany 1990 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second122-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "42af2fbf30080ff2",
+    "photo": "db6ca42c5a6c279c",
+    "shirt": "Germany 1990 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

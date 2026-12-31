@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first158-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9a836a89ee223dd8",
+    "photo": "0c06543f1c13b22d",
+    "shirt": "Inter Milan 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second161-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9a836a89ee223dd8",
+    "photo": "0c06543f1c13b22d",
+    "shirt": "Inter Milan 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

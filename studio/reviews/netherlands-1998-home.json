@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first121-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2f9a621a7c8a2a7e",
+    "photo": "f3f58993220aebce",
+    "shirt": "Netherlands 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second122-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2f9a621a7c8a2a7e",
+    "photo": "f3f58993220aebce",
+    "shirt": "Netherlands 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

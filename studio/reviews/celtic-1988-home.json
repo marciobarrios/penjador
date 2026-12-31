@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g24-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "13bd0f72ed1629ae",
+    "photo": "0442d03dcae651a1",
+    "shirt": "Celtic 1988-89 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second90-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "13bd0f72ed1629ae",
+    "photo": "0442d03dcae651a1",
+    "shirt": "Celtic 1988-89 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

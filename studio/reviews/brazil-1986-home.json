@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "first141-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "69977c3d1c9f3901",
+    "photo": "d87395bd06b7f6f8",
+    "shirt": "Brazil 1986 home",
+    "found": [
+      "Sleeve ends (photo and 3d): the real short sleeves end in a broad green ribbed cuff, about half the width of the TOPPER wordmark or more (photos .2, .8, .3); ours is a thinner band, about a third of the wordmark. Make the green cuff about 1.4 times wider."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second144-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a7ba7918a20992a2",
+    "photo": "d87395bd06b7f6f8",
+    "shirt": "Brazil 1986 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first145-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a7ba7918a20992a2",
+    "photo": "d87395bd06b7f6f8",
+    "shirt": "Brazil 1986 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

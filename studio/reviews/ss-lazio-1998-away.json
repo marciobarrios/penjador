@@ -1,0 +1,81 @@
+[
+  {
+    "reviewer": "g7-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9edbeb7f1195b5f2",
+    "photo": "e188bbb85d0e1eb2",
+    "shirt": "SS Lazio 1998-99 away",
+    "found": [
+      "Crest eagle: the real one has a defined head with beak in profile and feather detail on the wings; the generated one is a flat smooth gold silhouette with a round white blob where the head is (photo and 3d).",
+      "Collar stripes: the real white/light blue/white bands on the collar leaves have clean straight edges; the generated white lines are jagged and stair-stepped, spilling past the collar edge (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix41-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7a2383a4cb208208",
+    "photo": "e188bbb85d0e1eb2",
+    "shirt": "SS Lazio 1998-99 away",
+    "found": [
+      "Sleeve ends (photo and 3d): the real cuff ends in a broad black edge below the white / light blue / white stripes (about as wide as the stripes' white-plus-blue, see photos .jpg, .3, .4). Ours puts the white stripe at the very end of the sleeve, with the black edge almost missing in the photo and only a thin line in the 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix51-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ab8d60865ebdccb4",
+    "photo": "e188bbb85d0e1eb2",
+    "shirt": "SS Lazio 1998-99 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second56-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ab8d60865ebdccb4",
+    "photo": "e188bbb85d0e1eb2",
+    "shirt": "SS Lazio 1998-99 away",
+    "found": [
+      "Collar (photo): where the left collar flap meets the sky blue V the flap's lower edge is jagged, with a small notch and sliver of blue poking through; the real collar tip has a clean straight edge."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix64-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0922542df769795e",
+    "photo": "e188bbb85d0e1eb2",
+    "shirt": "SS Lazio 1998-99 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second67-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0922542df769795e",
+    "photo": "e188bbb85d0e1eb2",
+    "shirt": "SS Lazio 1998-99 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

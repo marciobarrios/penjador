@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "first145-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "14c968c96b34a6f8",
+    "photo": "2b9b722dc06396f4",
+    "shirt": "Argentina 1994 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second146-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "14c968c96b34a6f8",
+    "photo": "2b9b722dc06396f4",
+    "shirt": "Argentina 1994 away",
+    "found": [
+      "Placket (photo and 3d): the real placket is closed with the snaps together and a narrow straight flap ending in a rectangular tab (photos 1, 6, 12); the generated one is an open crossed V with two snaps far apart, one on each side, and a slanted trapezoid tab."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first149-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a70f2d9293de462e",
+    "photo": "2b9b722dc06396f4",
+    "shirt": "Argentina 1994 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second150-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a70f2d9293de462e",
+    "photo": "2b9b722dc06396f4",
+    "shirt": "Argentina 1994 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

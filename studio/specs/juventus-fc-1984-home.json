@@ -1,0 +1,208 @@
+{
+  "id": "juventus-fc-1984-home",
+  "team": "Juventus FC",
+  "season": "1984-85",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7f6f3"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#161618",
+      "bars": [
+        [231.5, 47],
+        [325.5, 47],
+        [419.5, 47],
+        [513.5, 47],
+        [607.5, 47],
+        [701.5, 47]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#161618",
+      "path": "M325.5 318H654.5V396H325.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#d9d8d4",
+      "width": 0.8,
+      "path": "M200 768H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7f6f3"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#161618",
+      "at": [2, 97, 192],
+      "width": 47
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f7f6f3",
+      "at": [8],
+      "width": 26
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfcecb",
+      "at": [21],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f7f6f3",
+    "stand": {
+      "color": "#f7f6f3"
+    },
+    "placket": "#f7f6f3"
+  },
+  "inside": "#161618",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9e7e3",
+            "path": "M473 120H532V300H473Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#161618",
+            "path": "M519.5 215H600V330H519.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M438 196L447.6 221Q462 255 473.5 288V311H519.5V309Q545 262 560 221L575 196Z"
+          },
+          {
+            "type": "shape",
+            "color": "#161618",
+            "path": "M434 120H574V180L505 282L434 180Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e9e7e3",
+            "path": "M473 119H532V242L505 282L473 236Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcdc8",
+            "width": 1,
+            "path": "M445 196L505 282L563 196"
+          },
+          {
+            "type": "line",
+            "color": "#cfcdc8",
+            "width": 1,
+            "path": "M505 282L488 310H520"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9e7e3",
+            "path": "M473 80H530V240H473Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f6f3",
+            "path": "M426 130L436 162Q466 196 482 236V245H526V236Q540 195 556 160L574 130Z"
+          },
+          {
+            "type": "shape",
+            "color": "#161618",
+            "path": "M422 80H578V120L501 218L422 120Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e9e7e3",
+            "path": "M473 79H530V181L501 218L473 183Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcdc8",
+            "width": 1,
+            "path": "M437 138L501 218L564 138"
+          },
+          {
+            "type": "line",
+            "color": "#cfcdc8",
+            "width": 1,
+            "path": "M501 218L483 244H525"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/kappa-omini",
+      "x": 399,
+      "y": 294,
+      "width": 68,
+      "color": "#141416",
+      "outline": {
+        "color": "#f4f3f0",
+        "width": 1.6
+      }
+    },
+    {
+      "piece": "crests/scudetto-stars-1984",
+      "x": 604,
+      "y": 275,
+      "width": 62
+    },
+    {
+      "piece": "sponsors/ariston-1984",
+      "x": 490,
+      "y": 357,
+      "width": 291,
+      "color": "#f6f5f2"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/j/juventus/old-juventus-football-shirt-s27261.html",
+    "https://www.oldfootballshirts.com/en/teams/j/juventus/old-juventus-football-shirt-s20021.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The shirt drawn is the league one, with Ariston, of photos 3 and 4 (556 and 547 pixels wide). The main photo is the largest of that season: the one of the European Cup final, equal but without a sponsor, as in all the European matches.",
+    "The short sleeves with their white ends come from photos 1 and 2: the shirt with the sponsor has long ones.",
+    "The word is sewn by hand and a little crooked on the real shirt; it is drawn straight.",
+    "No photo shows a label inside the neck, so none is drawn.",
+    "The template has a wider and shorter body than the narrow real shirt."
+  ]
+}

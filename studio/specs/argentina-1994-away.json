@@ -1,0 +1,433 @@
+{
+  "id": "argentina-1994-away",
+  "team": "Argentina",
+  "season": "1994",
+  "kind": "away",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#1e50bd"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-argentina-away-diamonds-photo"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-argentina-away-weave-photo",
+          "color": "#5f97ee",
+          "opacity": 0.24
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-argentina-away-diamonds-3d"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-argentina-away-weave",
+          "color": "#5f97ee",
+          "opacity": 0.24
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#15151b",
+      "at": [15, 33.5, 52],
+      "width": 11
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#163c96",
+      "bars": [[765, 1]]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1e50bd"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-argentina-away-diamonds-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-argentina-away-diamonds-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1994-argentina-away-weave-sleeves",
+      "color": "#5f97ee",
+      "opacity": 0.24
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#15151b",
+      "at": [15, 33.5, 52],
+      "width": 11
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#163c96",
+      "at": [20],
+      "width": 1,
+      "opacity": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#17161b",
+    "trims": [
+      {
+        "from": 0.8,
+        "to": 0.875,
+        "color": "#f3f3f0"
+      },
+      {
+        "from": 0.93,
+        "to": 1.01,
+        "color": "#3f74cf"
+      }
+    ],
+    "stand": {
+      "color": "#17161b"
+    },
+    "placket": "#1e50bd",
+    "buttoned": true
+  },
+  "inside": "#1c49ad",
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 494,
+      "y": 249,
+      "width": 81,
+      "color": "#fbfbfb"
+    },
+    {
+      "piece": "makers/registered-mark",
+      "x": 537,
+      "y": 239,
+      "width": 5.5,
+      "color": "#dfe6f5"
+    },
+    {
+      "piece": "crests/argentina-1994-away",
+      "x": 603,
+      "y": 261,
+      "width": 67
+    },
+    {
+      "piece": "makers/adidas-1994-argentina-away-label",
+      "x": 308,
+      "y": 655,
+      "width": 76,
+      "height": 51.5
+    },
+    {
+      "piece": "makers/adidas-1994-argentina-away-side-tag",
+      "x": 772,
+      "y": 640,
+      "width": 12
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1994-argentina-away-neck-label",
+            "x": 500,
+            "y": 169,
+            "width": 52
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c49ad",
+            "path": "M425.0 190.0L575.0 190.0L575.0 280.0L425.0 280.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1e50bd",
+            "path": "M425.0 190.0L425.0 340.0L575.0 340.0L575.0 203.0L505.0 268.5L498.0 221.0L462.0 217.0L462.0 190.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-1994-argentina-away-weave-photo",
+            "x": 493.5,
+            "y": 495.3,
+            "width": 1834.3,
+            "height": 783.7,
+            "color": "#2e61c9"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c49ad",
+            "path": "M498.0 150.0L498.0 222.0L505.0 268.5L574.0 203.0L574.0 150.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a5fcd",
+            "path": "M481.0 299.0L505.0 268.5L568.0 208.0L568.0 234.0L530.0 258.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#163c96",
+            "width": 1,
+            "path": "M481.0 299.0L530.0 258.0L568.0 234.0"
+          },
+          {
+            "type": "line",
+            "color": "#12307a",
+            "width": 1.5,
+            "path": "M481.0 299.0L505.0 268.5L574.0 202.5"
+          },
+          {
+            "type": "line",
+            "color": "#12307a",
+            "width": 1.1,
+            "path": "M462.0 218.0L498.0 221.0L505.0 268.5"
+          },
+          {
+            "type": "line",
+            "color": "#173d99",
+            "width": 0.8,
+            "path": "M472.0 221.0L480.0 296.0"
+          },
+          {
+            "type": "shape",
+            "color": "#2354c4",
+            "path": "M481.0 299.0L506.0 299.0L506.0 308.5L481.0 308.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#12307a",
+            "width": 1.1,
+            "path": "M481.0 299.0L506.0 299.0L506.0 308.5L481.0 308.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#12307a",
+            "path": "M475.80 231.00A4.2 4.2 0 1 0 484.20 231.00A4.2 4.2 0 1 0 475.80 231.00Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3f73d6",
+            "path": "M476.60 231.00A3.4 3.4 0 1 0 483.40 231.00A3.4 3.4 0 1 0 476.60 231.00Z"
+          },
+          {
+            "type": "shape",
+            "color": "#173a8c",
+            "path": "M478.70 231.00A1.3 1.3 0 1 0 481.30 231.00A1.3 1.3 0 1 0 478.70 231.00Z"
+          },
+          {
+            "type": "shape",
+            "color": "#12307a",
+            "path": "M542.80 238.00A4.2 4.2 0 1 0 551.20 238.00A4.2 4.2 0 1 0 542.80 238.00Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3f73d6",
+            "path": "M543.60 238.00A3.4 3.4 0 1 0 550.40 238.00A3.4 3.4 0 1 0 543.60 238.00Z"
+          },
+          {
+            "type": "shape",
+            "color": "#173a8c",
+            "path": "M545.70 238.00A1.3 1.3 0 1 0 548.30 238.00A1.3 1.3 0 1 0 545.70 238.00Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1994-argentina-away-neck-label",
+            "x": 500,
+            "y": 127,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c49ad",
+            "path": "M431.3 133.8L570.8 133.8L570.8 219.3L431.3 219.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1e50bd",
+            "path": "M431.3 133.8L431.3 276.3L570.8 276.3L570.8 146.1L505.7 208.4L499.2 163.2L465.7 159.4L465.7 133.8Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-1994-argentina-away-weave",
+            "x": 502.3,
+            "y": 418.6,
+            "width": 1758.9,
+            "height": 750.0,
+            "color": "#2e61c9"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c49ad",
+            "path": "M499.2 95.8L499.2 164.2L505.7 208.4L569.9 146.1L569.9 95.8Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a5fcd",
+            "path": "M483.4 237.3L505.7 208.4L564.3 150.9L564.3 175.6L529.0 198.4Z"
+          },
+          {
+            "type": "line",
+            "color": "#163c96",
+            "width": 1,
+            "path": "M483.4 237.3L529.0 198.4L564.3 175.6"
+          },
+          {
+            "type": "line",
+            "color": "#12307a",
+            "width": 1.5,
+            "path": "M483.4 237.3L505.7 208.4L569.9 145.7"
+          },
+          {
+            "type": "line",
+            "color": "#12307a",
+            "width": 1.1,
+            "path": "M465.7 160.4L499.2 163.2L505.7 208.4"
+          },
+          {
+            "type": "line",
+            "color": "#173d99",
+            "width": 0.8,
+            "path": "M475.0 163.2L482.5 234.5"
+          },
+          {
+            "type": "shape",
+            "color": "#2354c4",
+            "path": "M483.4 237.3L506.6 237.3L506.6 246.4L483.4 246.4Z"
+          },
+          {
+            "type": "line",
+            "color": "#12307a",
+            "width": 1.1,
+            "path": "M483.4 237.3L506.6 237.3L506.6 246.4L483.4 246.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#12307a",
+            "path": "M478.27 172.75A4.2 4.2 0 1 0 486.67 172.75A4.2 4.2 0 1 0 478.27 172.75Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3f73d6",
+            "path": "M479.07 172.75A3.4 3.4 0 1 0 485.87 172.75A3.4 3.4 0 1 0 479.07 172.75Z"
+          },
+          {
+            "type": "shape",
+            "color": "#173a8c",
+            "path": "M481.17 172.75A1.3 1.3 0 1 0 483.77 172.75A1.3 1.3 0 1 0 481.17 172.75Z"
+          },
+          {
+            "type": "shape",
+            "color": "#12307a",
+            "path": "M540.58 179.40A4.2 4.2 0 1 0 548.98 179.40A4.2 4.2 0 1 0 540.58 179.40Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3f73d6",
+            "path": "M541.38 179.40A3.4 3.4 0 1 0 548.18 179.40A3.4 3.4 0 1 0 541.38 179.40Z"
+          },
+          {
+            "type": "shape",
+            "color": "#173a8c",
+            "path": "M543.48 179.40A1.3 1.3 0 1 0 546.08 179.40A1.3 1.3 0 1 0 543.48 179.40Z"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/a/argentina/old-argentina-football-shirt-s4109.html"],
+  "notes": [
+    "Drawn from the shirt without a number of the main photo (label at the hem, silver neck label) and checked with the others. The numbers of the match shirts are left out.",
+    "The letters AFA woven in the cloth look lighter or darker than their ground with the light; they are drawn lighter, as in the main photo. Photos of match shirts show plain cloth.",
+    "The three black tapes of the shoulder are all drawn on the front; in the photos the fold leaves one of them on the back.",
+    "The small print of the neck label is not readable and is drawn as lines.",
+    "The blue goes from violet to bright blue with the light of each photo; it is drawn between them. The snaps of the open neck are drawn in blue.",
+    "The neck is drawn open, with the two snaps apart, as in the main photo and photos 2, 11 and 12. On the shirts of photos 6 and 9 it is closed."
+  ],
+  "status": "approved",
+  "differences": []
+}

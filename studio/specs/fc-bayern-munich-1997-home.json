@@ -1,0 +1,404 @@
+{
+  "id": "fc-bayern-munich-1997-home",
+  "team": "FC Bayern Munich",
+  "season": "1997-99",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#171826"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f5f4f0",
+      "at": [14, 35, 56],
+      "width": 10.5
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#c81a30",
+      "bars": [[350, 11]]
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#c81a30",
+      "bars": [[369, 88.5]]
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#c81a30",
+      "bars": [[465, 10.5]]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1997-bayern-lozenges",
+      "opacity": 0.04
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#0a0b16",
+          "width": 1.6,
+          "path": "M424 118C350 124 300 170 274 236C260 276 240 306 205 332"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#0a0b16",
+          "width": 1.6,
+          "path": "M424 118C350 124 300 170 274 236C260 276 240 306 205 332"
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#080914",
+      "width": 1,
+      "path": "M200 765H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#171826"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f5f4f0",
+      "at": [14, 35, 56],
+      "width": 10.5
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#171826",
+          "width": 131,
+          "path": "M67.43 -46.27L157.28 447.86"
+        },
+        {
+          "type": "line",
+          "color": "#c81a30",
+          "width": 9,
+          "path": "M34.97 -40.36L124.81 453.77"
+        },
+        {
+          "type": "line",
+          "color": "#c81a30",
+          "width": 69,
+          "path": "M81.21 -48.77L171.05 445.36"
+        },
+        {
+          "type": "line",
+          "color": "#c81a30",
+          "width": 9,
+          "path": "M127.45 -57.18L217.29 436.95"
+        },
+        {
+          "type": "only",
+          "picture": "3d",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#c81a30",
+              "path": "M55 94H71L67 113H58Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#171826",
+          "width": 131,
+          "path": "M67.43 -46.27L157.28 447.86"
+        },
+        {
+          "type": "line",
+          "color": "#c81a30",
+          "width": 9,
+          "path": "M34.97 -40.36L124.81 453.77"
+        },
+        {
+          "type": "line",
+          "color": "#c81a30",
+          "width": 69,
+          "path": "M81.21 -48.77L171.05 445.36"
+        },
+        {
+          "type": "line",
+          "color": "#c81a30",
+          "width": 9,
+          "path": "M127.45 -57.18L217.29 436.95"
+        },
+        {
+          "type": "only",
+          "picture": "3d",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#c81a30",
+              "path": "M55 94H71L67 113H58Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1997-bayern-lozenges",
+      "opacity": 0.04
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#080914",
+      "at": [15],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f5f4f0",
+    "buttoned": true,
+    "placket": "#b4bdce",
+    "stand": {
+      "color": "#f5f4f0"
+    },
+    "trims": [
+      {
+        "from": 0.6,
+        "to": 0.69,
+        "color": "#c81a30"
+      },
+      {
+        "from": 0.75,
+        "to": 0.84,
+        "color": "#c81a30"
+      },
+      {
+        "from": 0.905,
+        "to": 1.01,
+        "color": "#c81a30"
+      }
+    ]
+  },
+  "inside": "#b4bdce",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b4bdce",
+            "path": "M434.0 207.0H580.0L507.0 301.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171826",
+            "path": "M447 306.5H567V327H447Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1997-bayern-label",
+            "x": 507,
+            "y": 184,
+            "width": 25
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f5",
+            "path": "M465.0 258.0H549.0L507.0 305.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#c4c6cf",
+            "width": 1.1,
+            "path": "M467.0 258.0H547.0"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "crests/bayern-munich-1997-monogram",
+            "x": 507,
+            "y": 282,
+            "width": 23
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c81a30",
+            "path": "M419.0 207.0L434.0 207.0L507.0 301.0L580.0 207.0L595.0 207.0L529.0 307.0H485.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#7d0c1b",
+            "width": 0.9,
+            "path": "M507.0 301.0L503.0 307.0"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b4bdce",
+            "path": "M426.5 149.6H562.3L494.4 237.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#171826",
+            "path": "M434.4 242.1H554.4V262.6H434.4Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1997-bayern-label",
+            "x": 500,
+            "y": 142,
+            "width": 24
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f5",
+            "path": "M455.3 197.0H533.5L494.4 240.7Z"
+          },
+          {
+            "type": "line",
+            "color": "#c4c6cf",
+            "width": 1.1,
+            "path": "M457.2 197.0H531.6"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "crests/bayern-munich-1997-monogram",
+            "x": 494.4,
+            "y": 219.3,
+            "width": 21.4
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c81a30",
+            "path": "M412.6 149.6L426.5 149.6L494.4 237.0L562.3 149.6L576.2 149.6L514.9 242.6H473.9Z"
+          },
+          {
+            "type": "line",
+            "color": "#7d0c1b",
+            "width": 0.9,
+            "path": "M494.4 237.0L490.7 242.6"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 490,
+      "y": 247,
+      "width": 81,
+      "color": "#f5f4f0"
+    },
+    {
+      "piece": "crests/bayern-munich-1997",
+      "x": 600,
+      "y": 247,
+      "width": 75
+    },
+    {
+      "piece": "sponsors/opel-1995-emblem",
+      "x": 490,
+      "y": 331,
+      "width": 90,
+      "color": "#f5f4f0"
+    },
+    {
+      "piece": "sponsors/opel-1995",
+      "x": 490,
+      "y": 408,
+      "width": 270,
+      "height": 54,
+      "color": "#f5f4f0"
+    },
+    {
+      "piece": "crests/bayern-munich-1997-label",
+      "x": 277,
+      "y": 668,
+      "width": 45
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/b/bayern-munich/old-bayern-munich-football-shirt-s5209.html"],
+  "differences": [],
+  "notes": [
+    "The small lozenge tag sewn into the right side seam is left out: it sticks out of the outline of the shirt, where the templates cannot draw.",
+    "The versions with ASTRA and ZAFIRA under OPEL, and the league badges on the sleeves, are left out: most photos show the plain shirt.",
+    "The small writing of the labels is approximate: no photo is sharp enough to read it.",
+    "The crest is turned clockwise on some photos, lettering included (about 10 degrees on 1999 photo 4, 2 or 3 on the 1997 main photo): with its lettering level, the lozenges lean about 14.5 degrees, as drawn."
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "id": "senegal-2002-home",
+  "team": "Senegal",
+  "season": "2002",
+  "kind": "home",
+  "status": "approved",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f4f4f3"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#dcdce0",
+      "start": -450,
+      "every": 3,
+      "width": 1,
+      "opacity": 0.45
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/le-coq-sportif-2002-senegal-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/le-coq-sportif-2002-senegal-3d"
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#cfcfd2",
+      "width": 1,
+      "path": "M200 762H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f4f4f3"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#dcdce0",
+      "start": -450,
+      "every": 3,
+      "width": 1,
+      "opacity": 0.45
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/le-coq-sportif-2002-senegal-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/le-coq-sportif-2002-senegal-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c4122a",
+      "at": [20],
+      "width": 20
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f0930f",
+      "at": [8.4],
+      "width": 5.2
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1f8a4a",
+      "at": [-2],
+      "width": 16
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8d1020",
+      "at": [30],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#c4122a",
+    "trims": [
+      {
+        "from": 0.65,
+        "to": 0.83,
+        "color": "#f0930f"
+      },
+      {
+        "from": 0.83,
+        "to": 1.2,
+        "color": "#1f8a4a"
+      }
+    ],
+    "stand": {
+      "color": "#b51027",
+      "trims": [
+        {
+          "from": 0.62,
+          "to": 0.8,
+          "color": "#f0930f"
+        },
+        {
+          "from": 0.8,
+          "to": 1.1,
+          "color": "#1f8a4a"
+        }
+      ]
+    }
+  },
+  "inside": "#eeeef0",
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f0930f",
+            "width": 6.5,
+            "path": "M411 78L414.5 100L417.5 118L421.5 135"
+          },
+          {
+            "type": "line",
+            "color": "#1f8a4a",
+            "width": 7.5,
+            "path": "M418 78L421.5 100L424.5 118L428.5 135"
+          },
+          {
+            "type": "line",
+            "color": "#1f8a4a",
+            "width": 4,
+            "path": "M424.7 76L426.3 100L428 112"
+          },
+          {
+            "type": "line",
+            "color": "#f0930f",
+            "width": 6,
+            "path": "M588.5 76L586.3 98L583.2 116L576.8 138.5"
+          },
+          {
+            "type": "line",
+            "color": "#1f8a4a",
+            "width": 7.5,
+            "path": "M581.5 76L579.3 98L576.3 116L570.3 138.5"
+          },
+          {
+            "type": "line",
+            "color": "#1f8a4a",
+            "width": 2.5,
+            "path": "M577.2 76L575.6 98"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c4122a",
+            "path": "M482 252L478 248L512 221L540 202L520 232L500 266Z"
+          },
+          {
+            "type": "line",
+            "color": "#f0930f",
+            "width": 5.6,
+            "path": "M539.5 197.5L517 217.5L500 230.5L476 249"
+          },
+          {
+            "type": "line",
+            "color": "#1f8a4a",
+            "width": 6.4,
+            "path": "M538 193.5L513 212.5L497 225L470 245.5"
+          },
+          {
+            "type": "line",
+            "color": "#8a0c1c",
+            "width": 0.7,
+            "path": "M536 190.5L511 209.5L495 222L468 242.5"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dcdce0",
+            "path": "M481.5 118.48L515.0 118.48L515.0 148.18L481.5 148.18Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/le-coq-sportif-2002-senegal-label",
+            "x": 497,
+            "y": 133,
+            "width": 33
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f8a4a",
+            "path": "M428 84.5L443.5 91L443.5 96.2L430 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f0930f",
+            "path": "M430 91.5L443.5 96L443.5 100.5L432 97Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f8a4a",
+            "path": "M572 84.5L555.5 90.5L555.5 96.2L570 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f0930f",
+            "path": "M570 91.5L555.5 96L555.5 100.5L568 97Z"
+          },
+          {
+            "type": "line",
+            "color": "#f0930f",
+            "width": 5.6,
+            "path": "M421.5 80L430 96.5"
+          },
+          {
+            "type": "line",
+            "color": "#1f8a4a",
+            "width": 5.6,
+            "path": "M427 79L436.2 97"
+          },
+          {
+            "type": "line",
+            "color": "#f0930f",
+            "width": 5.6,
+            "path": "M577.5 80L568.5 97"
+          },
+          {
+            "type": "line",
+            "color": "#1f8a4a",
+            "width": 5.6,
+            "path": "M572 79L562.6 97"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c4122a",
+            "path": "M491 224L490 219L514 189L524 184L512 212L500 232Z"
+          },
+          {
+            "type": "line",
+            "color": "#f0930f",
+            "width": 5,
+            "path": "M525.5 171L515.8 186.6L488 221.5"
+          },
+          {
+            "type": "line",
+            "color": "#1f8a4a",
+            "width": 5.4,
+            "path": "M522.5 168.6L511.2 183L483 218.5"
+          },
+          {
+            "type": "line",
+            "color": "#8a0c1c",
+            "width": 0.7,
+            "path": "M520 167L509 181.2L480.7 216.8"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dcdce0",
+            "path": "M485.0 117.8L515.5 117.8L515.5 144.8L485.0 144.8Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/le-coq-sportif-2002-senegal-label",
+            "x": 499,
+            "y": 131,
+            "width": 30
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/le-coq-sportif-2002-senegal",
+      "x": 489,
+      "y": 256,
+      "width": 91
+    },
+    {
+      "piece": "crests/senegal-2002",
+      "x": 583,
+      "y": 253,
+      "width": 60
+    },
+    {
+      "piece": "makers/le-coq-sportif-2002-triatom",
+      "x": 262,
+      "y": 705,
+      "width": 49,
+      "rotate": -4
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/s/senegal/old-senegal-football-shirt-s38575.html"],
+  "differences": [],
+  "notes": [
+    "The main photo shows the shirt from above with the ends of the sleeves cut off; the cuffs and the ends of the green, gold and red panels are from the other two photos of the same page.",
+    "There were several versions of this shirt: this is the one with the words of the maker under its triangle, the TRIATOM patch and the red, gold and green neck, as in the main photo and in the one on a blue hanger. The one on tiles has the triangle alone, and those with a lion or a green neck are other shirts.",
+    "The label is folded or half hidden in every photo: its black cloth and its red disc with the white cockerel can be seen, and nothing below them.",
+    "The back is longer than the front and shows below the hem in the photos: the template has no such tail.",
+    "The collar of the template is wider and deeper than the real one, so its bands are drawn at the shares measured on the photos."
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "id": "river-plate-1996-home",
+  "team": "River Plate",
+  "season": "1996-97",
+  "kind": "home",
+  "status": "approved",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7f7f5"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#dd2027",
+          "path": "M153.2 646.4L213.2 587.2L217.9 582.1L223.2 577.0L228.3 572.0L233.4 567.0L238.4 562.0L243.4 556.9L248.4 551.8L253.5 546.7L258.6 541.7L263.7 536.6L268.8 531.6L274.0 526.6L279.2 521.6L284.4 516.6L289.6 511.6L294.8 506.6L299.9 501.6L305.1 496.6L310.2 491.5L315.3 486.5L320.4 481.4L325.5 476.0L330.5 470.3L335.7 464.7L340.8 459.1L345.9 453.5L351.0 447.9L356.1 442.3L361.3 436.6L366.4 431.0L371.4 425.4L376.6 419.8L381.7 414.2L386.8 408.5L391.9 402.9L397.0 397.3L402.2 391.6L407.2 386.0L412.3 380.4L417.5 374.7L422.6 369.1L427.7 363.5L432.7 357.9L437.9 352.3L443.0 346.6L448.1 341.0L453.2 335.4L458.3 329.7L463.4 324.1L468.5 318.5L473.6 312.9L478.8 307.3L483.9 301.7L489.0 296.1L494.1 290.4L499.2 284.8L504.3 279.2L509.4 273.5L514.5 267.9L519.6 262.3L524.7 256.7L529.8 251.1L534.9 245.4L540.0 239.7L545.1 234.0L550.2 228.3L555.3 222.7L560.4 217.1L565.6 211.5L570.7 206.0L575.8 200.5L581.0 195.0L586.0 189.5L591.2 183.9L596.2 178.3L601.3 172.6L606.3 167.0L611.4 161.3L616.5 155.6L621.6 149.8L626.6 144.1L631.6 138.4L636.6 132.8L641.7 127.2L646.8 121.6L652.0 116.0L657.2 110.3L662.3 104.7L667.5 99.1L672.6 93.5L677.8 87.9L682.9 82.2L688.1 76.5L693.3 70.8L698.5 65.0L703.6 59.7L773.6 -17.2L802.3 128.0L732.3 201.9L727.0 207.5L721.7 213.1L716.5 218.6L711.2 224.3L706.1 229.9L700.9 235.5L695.8 241.1L690.7 246.7L685.6 252.4L680.5 258.1L675.4 263.7L670.3 269.3L665.1 274.9L660.1 280.5L655.0 286.1L649.8 291.8L644.7 297.4L639.7 303.0L634.6 308.7L629.4 314.2L624.3 319.9L619.3 325.5L614.1 331.1L609.0 336.8L603.9 342.4L598.8 348.0L593.7 353.6L588.6 359.2L583.5 364.8L578.4 370.4L573.3 376.0L568.2 381.6L563.1 387.3L557.9 392.9L552.8 398.5L547.7 404.2L542.6 409.8L537.5 415.4L532.4 421.1L527.3 426.7L522.2 432.3L517.0 437.9L511.9 443.5L506.8 449.1L501.7 454.7L496.6 460.3L491.6 465.9L486.4 471.6L481.3 477.2L476.2 482.5L471.0 487.6L465.9 492.6L460.8 497.7L455.7 502.7L450.6 507.8L445.6 512.8L440.5 517.9L435.4 522.9L430.3 527.9L425.2 533.0L420.1 538.0L415.0 543.0L409.8 548.1L404.6 553.1L399.5 558.2L394.3 563.2L389.2 568.2L384.1 573.2L379.0 578.3L373.9 583.3L368.8 588.3L363.7 593.4L358.6 598.4L353.5 603.5L348.4 608.5L343.3 613.6L338.2 618.7L333.0 623.7L327.9 628.7L322.8 633.8L317.7 638.8L312.6 643.8L307.4 648.8L302.3 653.9L297.2 658.9L292.1 663.9L287.0 668.9L282.0 674.0L276.9 678.9L271.7 684.0L266.6 689.0L261.4 694.1L256.2 699.2L251.1 704.2L246.0 709.2L240.9 714.2L235.8 719.1L230.6 724.1L225.5 729.2L220.3 734.3L215.0 739.5L210.8 744.9L150.8 806.3Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#dd2027",
+          "path": "M143.2 644.7L203.2 587.7L209.1 582.0L215.5 576.2L221.5 570.3L227.0 564.5L232.6 558.8L238.3 553.1L243.7 547.4L249.0 541.7L254.4 535.8L259.9 530.1L265.4 524.5L270.9 518.7L276.4 512.8L281.9 507.1L287.5 501.4L293.0 495.8L298.4 490.1L303.8 484.3L309.3 478.7L314.8 472.9L320.3 467.1L325.7 461.4L331.1 455.7L336.6 449.8L342.2 444.1L347.6 438.2L353.0 432.5L358.5 426.9L364.1 421.2L369.7 415.5L375.1 409.9L380.6 404.0L386.0 398.3L391.5 392.9L397.2 387.2L402.7 381.4L408.0 375.6L413.5 370.1L419.0 364.3L424.5 358.3L430.1 352.7L435.7 347.0L441.0 341.3L446.4 335.6L452.1 329.8L457.5 324.1L462.8 318.4L468.3 312.7L474.0 307.0L479.4 301.1L484.7 295.5L490.1 289.8L495.8 284.0L501.4 278.3L506.9 272.7L512.3 266.9L517.8 261.2L523.3 255.4L528.7 249.8L534.2 244.1L539.6 238.3L545.3 232.4L550.9 226.6L556.5 220.9L562.3 215.1L568.1 209.2L573.8 203.2L579.4 197.3L585.0 191.4L590.7 185.6L596.4 179.8L602.0 173.9L607.5 168.2L613.2 162.5L618.6 156.7L623.9 150.8L629.3 144.9L635.0 139.3L640.4 133.5L645.9 127.5L651.5 121.5L657.3 115.7L662.8 110.0L668.1 104.1L673.6 98.1L679.2 92.1L684.7 86.3L690.4 80.2L696.1 73.7L768.9 -6.0L834.5 105.0L764.5 175.5L758.9 181.2L753.1 187.0L747.5 192.7L742.0 198.2L736.3 204.0L730.8 209.9L725.2 215.6L719.5 221.2L714.1 227.0L708.7 232.9L703.2 238.7L697.8 244.5L692.3 250.3L686.7 256.3L681.1 262.3L675.4 268.2L669.5 274.0L663.3 280.2L657.3 286.2L651.5 292.0L645.9 297.8L640.2 303.5L634.6 309.4L628.7 315.4L622.9 321.1L617.3 327.0L611.7 332.9L606.1 338.7L600.6 344.4L595.2 350.2L589.7 356.0L584.1 361.6L578.7 367.2L573.2 372.9L567.7 378.8L562.3 384.6L556.9 390.3L551.4 396.0L545.8 401.7L540.3 407.3L535.0 413.3L529.5 419.0L524.0 424.7L518.6 430.6L513.1 436.4L507.6 442.1L502.1 447.9L496.6 453.7L491.3 459.6L486.0 465.4L480.3 471.0L474.6 476.7L469.2 482.4L463.7 488.0L458.2 493.8L452.7 499.5L447.3 505.2L441.9 510.9L436.4 516.7L430.9 522.4L425.4 528.2L419.8 534.2L414.4 540.1L409.0 545.8L403.6 551.5L398.2 557.2L392.5 563.2L387.0 569.2L381.4 574.9L375.8 580.7L370.3 586.4L364.9 592.1L359.4 597.8L353.9 603.4L348.5 609.1L343.0 614.7L337.2 620.5L331.7 626.2L326.3 631.8L320.8 637.7L315.3 643.3L309.7 649.0L304.2 654.7L298.7 660.2L293.2 666.0L287.7 671.8L282.1 677.3L276.6 683.0L271.1 688.8L265.6 694.4L260.1 700.1L254.5 705.9L248.8 711.5L243.1 717.1L237.6 722.8L232.1 728.6L226.8 734.4L221.2 740.2L215.0 746.0L208.4 751.8L148.4 809.3Z"
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1996-river-plate"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7f7f5"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1996-river-plate-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#dd2027",
+      "at": [42, 68, 94],
+      "width": 17.5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d5d5d3",
+      "at": [4],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f4f1e6",
+    "stand": {
+      "color": "#f4f1e6"
+    },
+    "placket": "#f7f7f5",
+    "trims": [
+      {
+        "from": 0.93,
+        "to": 1.1,
+        "color": "#cf2630"
+      },
+      {
+        "from": 0.81,
+        "to": 0.87,
+        "color": "#1b1b20"
+      },
+      {
+        "from": 0.69,
+        "to": 0.75,
+        "color": "#cf2630"
+      }
+    ],
+    "buttoned": true
+  },
+  "inside": "#dfdfde",
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 492,
+      "y": 222,
+      "width": 88,
+      "color": "#15161b"
+    },
+    {
+      "piece": "crests/river-plate-1996",
+      "x": 633,
+      "y": 223,
+      "width": 80
+    },
+    {
+      "piece": "sponsors/quilmes-1996",
+      "x": 484,
+      "y": 346,
+      "width": 286,
+      "color": "#111216",
+      "outline": {
+        "color": "#f7f7f5",
+        "width": 4.6
+      }
+    },
+    {
+      "piece": "crests/river-plate-1996-side-tag",
+      "x": 764.5,
+      "y": 580,
+      "width": 18
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/river-plate-1996-sleeve-label",
+      "x": 181,
+      "y": 99,
+      "width": 36,
+      "rotate": 79
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f5",
+            "path": "M416 207H456L462 221Q496 236 501 246L503 268V308H416Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f7f5",
+            "path": "M605 207H565L559 221Q512 236 506 246L503 268V308H605Z"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M469 221V322"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M475 221V322"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M485 221V322"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M495 221V322"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M501.5 221V322"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M511.5 221V322"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M521.5 221V322"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M528 221V322"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M538 221V322"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-1996-river-plate-motif",
+            "x": 495.7,
+            "y": 247.9,
+            "width": 76
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfdfde",
+            "path": "M462 221Q496 236 501 246L503 268L506 246Q512 236 559 221Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfdfde",
+            "path": "M416 131H605V221.4H416Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-river-plate-label",
+            "x": 499,
+            "y": 170,
+            "width": 28
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a3a3a6",
+            "width": 1.1,
+            "path": "M462 221Q496 236 501 246L503 268L506 246Q512 236 559 221"
+          },
+          {
+            "type": "line",
+            "color": "#c9c9c8",
+            "width": 0.8,
+            "path": "M467 237V282H539V237"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f5",
+            "path": "M422 147H462L468 161Q495 187 500 197L502 219V259H422Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f7f5",
+            "path": "M580 147H540L534 161Q511 187 505 197L502 219V259H580Z"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M468 161V270"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M474 161V270"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M484 161V270"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M494 161V270"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M500.5 161V270"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M510.5 161V270"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M520.5 161V270"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M527 161V270"
+          },
+          {
+            "type": "line",
+            "color": "#e6e6e8",
+            "width": 1.2,
+            "path": "M537 161V270"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "pieces": [
+          {
+            "piece": "patterns/adidas-1996-river-plate-motif",
+            "x": 495.1,
+            "y": 197.7,
+            "width": 72
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfdfde",
+            "path": "M468 161Q495 187 500 197L502 219L505 197Q511 187 534 161Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfdfde",
+            "path": "M422 71H580V161.4H422Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-river-plate-label",
+            "x": 500,
+            "y": 130,
+            "width": 25
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a3a3a6",
+            "width": 1.1,
+            "path": "M468 161Q495 187 500 197L502 219L505 197Q511 187 534 161"
+          },
+          {
+            "type": "line",
+            "color": "#c9c9c8",
+            "width": 0.8,
+            "path": "M466 177V230H538V177"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/river-plate/old-river-plate-football-shirt-s1708.html",
+    "https://www.oldfootballshirts.com/en/teams/r/river-plate/old-river-plate-football-shirt-s44515.html",
+    "https://commons.wikimedia.org/wiki/File:Quilmes_Logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "The main photo is one of the examples on the page of 1996-97, 1500 pixels wide and with short sleeves. The first photo of that page has long ones.",
+    "On the right of the picture the print of the sleeve is upside down, and on the left it is upright, as in the main photo.",
+    "The label on the sleeve goes over the shoulder in the main photo. Its drawing comes from two other photos of the same page.",
+    "The label at the side seam sticks out of the real shirt, folded, so that only half of the round monogram shows. The outline of the template cannot change, so here it lies whole on the cloth, against the seam, a little larger than the real one, with all of the monogram.",
+    "The small print of the labels cannot be read in any photo.",
+    "The neck has no button in any photo: it is a short slit in a sewn panel, with one shield of the print cut by it. The grey dot inside the neck in photo 3, and the grey bars in photos 5 and 7, are the sponsor of the front showing through from behind, reversed; they are not drawn.",
+    "The sash is straight, at the angle of the two photos where the shirt lies flat (the main one and 7). Where it bends in the others, the shirt hangs or is worn."
+  ]
+}

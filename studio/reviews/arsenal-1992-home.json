@@ -1,0 +1,55 @@
+[
+  {
+    "reviewer": "g18-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "252b228d29315fad",
+    "photo": "ca71b39357144bca",
+    "shirt": "Arsenal 1992-94 home",
+    "found": [
+      "Crest cannon: the real one has a large, complete, round spoked wheel; ours shows only a small half wheel covered by the trail (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix78-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0b76e09d6a218d2f",
+    "photo": "ca71b39357144bca",
+    "shirt": "Arsenal 1992-94 home",
+    "found": [
+      "collar: the real V ends in a flat one-piece trapezoid insert, the trim arms stopping at its straight horizontal top edge; ours has the collar arms crossing / meeting in a pointed V above the adidas EQUIPMENT logo (photo and 3d)",
+      "sleeve ends: real short sleeves finish in a wide ribbed white cuff band (photos 2, 5, 9); ours end in a plain stitched hem with no ribbed cuff (photo and 3d)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix86-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5effd6074e967cf7",
+    "photo": "ca71b39357144bca",
+    "shirt": "Arsenal 1992-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second92-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5effd6074e967cf7",
+    "photo": "ca71b39357144bca",
+    "shirt": "Arsenal 1992-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

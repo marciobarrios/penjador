@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g35-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0caaf2c0b246d6ec",
+    "photo": "d54992cdbeec455a",
+    "shirt": "Brazil 1994 home",
+    "found": [
+      "Collar, 'CBF' on the right band of the V: on the real shirt (main, photo 2, photo 3) it sits about half way down the band, between the collar leaf and the crossover, and its letters take much of the band width. In photo and 3d it is high up, right under the collar leaf, and smaller. Move it down and make it a bit larger."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix114-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "643cb78bc700df39",
+    "photo": "d54992cdbeec455a",
+    "shirt": "Brazil 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second115-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "643cb78bc700df39",
+    "photo": "d54992cdbeec455a",
+    "shirt": "Brazil 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "reviewer": "g30-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6cc72a710c880d44",
+    "photo": "8b3d74cb38d43c0c",
+    "shirt": "Olympique de Marseille 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix99-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6cc72a710c880d44",
+    "photo": "8b3d74cb38d43c0c",
+    "shirt": "Olympique de Marseille 1992-93 home",
+    "found": [
+      "collar (3d): the real one is a wide flat white collar band with a clearly visible outer edge, the blue/red pair running nearer its inner side and a broad white margin outside them; in the 3d the outer edge is at most a very faint seam, so it reads as two lines on the edge of a narrow V neck with no collar around them. The photo picture has the wide collar.",
+      "maker (both): the black adidas Equipment logo on the panel under the V is too small. On the main photo it is about 1/6 of the width of 'Panasonic' (55 px against 334 px); in the photo and 3d pictures it is about 1/7.5 (some 50 px against 365-380 px), about 20% smaller."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second102-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6cc72a710c880d44",
+    "photo": "8b3d74cb38d43c0c",
+    "shirt": "Olympique de Marseille 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g34-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b21fc2c0741ae46e",
+    "photo": "8b3d74cb38d43c0c",
+    "shirt": "Olympique de Marseille 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second108-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b21fc2c0741ae46e",
+    "photo": "8b3d74cb38d43c0c",
+    "shirt": "Olympique de Marseille 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

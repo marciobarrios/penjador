@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "big30-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c9f18376aa416c6d",
+    "photo": "8ede9776e77e54e5",
+    "shirt": "AS Roma 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second38-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c9f18376aa416c6d",
+    "photo": "8ede9776e77e54e5",
+    "shirt": "AS Roma 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
