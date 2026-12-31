@@ -31,8 +31,8 @@
     {
       "type": "shoulder-lines",
       "color": "#1e2126",
-      "at": [60, 159],
-      "width": 50
+      "at": [60, 164],
+      "width": 62
     }
   ],
   "collar": {
@@ -150,8 +150,9 @@
   ],
   "differences": [],
   "notes": [
-    "Both photos show the shirt with long sleeves: it is drawn with short ones. Their stripes run along the sleeve with the width and the gaps of the photo, and the black band at the end is the cuff of the long sleeve.",
+    "Both photos show the shirt with long sleeves: it is drawn with short ones. Their stripes run along the sleeve with the width and the gaps of the photo, and the black band at the end is the cuff of the long sleeve. No photo shows a short sleeve, so how deep its band would be is not known: it has the usual depth of a short sleeve and not the one of the long cuff.",
     "The shirt widens towards the hem, where a strip of white shows outside the last black stripes. The template is straight, so that strip is thinner.",
-    "The neck label is folded in the photo and nothing on it can be read: it is drawn plain."
+    "The neck label is folded in the photo and nothing on it can be read: it is drawn plain.",
+    "The V of the 3D template is ribbed; the real one is smooth, as in the photo picture."
   ]
 }

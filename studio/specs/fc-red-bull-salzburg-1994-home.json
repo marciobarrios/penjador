@@ -114,7 +114,7 @@
     },
     {
       "type": "cuff-lines",
-      "color": "#c6c9d0",
+      "color": "#eceef1",
       "at": [14, 22],
       "width": 0.9
     }
@@ -300,8 +300,8 @@
       "piece": "crests/champions-league-1994-star",
       "x": 842,
       "y": 141,
-      "width": 86,
-      "height": 55,
+      "width": 97,
+      "height": 62,
       "rotate": -56
     }
   ],
