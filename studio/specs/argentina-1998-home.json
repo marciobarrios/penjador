@@ -22,10 +22,10 @@
             [461, 72],
             [324, 73],
             [597, 73],
-            [224, 22],
-            [748, 22],
-            [197, 23],
-            [774, 23]
+            [242, 15],
+            [732, 15],
+            [190, 37],
+            [762, 37]
           ]
         }
       ]
@@ -42,10 +42,10 @@
             [451, 72],
             [314, 73],
             [587, 73],
-            [214, 22],
-            [738, 22],
-            [187, 23],
-            [764, 23]
+            [239, 15],
+            [720, 15],
+            [187, 37],
+            [750, 37]
           ]
         }
       ]
@@ -520,7 +520,8 @@
     "Where the badge falls on the stripes changes from one shirt to another; it follows the main photo.",
     "The flags under the maker's label inside the neck are hidden in the main photo and are not drawn.",
     "The letters in the small flag at the side cannot be read well; they are drawn as the monogram AFA.",
-    "The three stripes of the shoulder are all drawn on the front; laid flat, the shirt leaves one of them on the back. The bands of the sleeve go a little lower to make room."
+    "The three stripes of the shoulder are all drawn on the front; laid flat, the shirt leaves one of them on the back. The bands of the sleeve go a little lower to make room.",
+    "The template shows less of the sides than the shirt laid flat. The white side panel and the blue stripes beside it are drawn narrower than on the photo, so that every stripe is seen down to the hem."
   ],
   "differences": []
 }
