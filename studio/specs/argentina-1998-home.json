@@ -76,19 +76,19 @@
         {
           "type": "shoulder-lines",
           "color": "#6bb6e8",
-          "at": [85],
-          "width": 62
+          "at": [107],
+          "width": 52
         },
         {
           "type": "shoulder-lines",
           "color": "#6bb6e8",
-          "at": [175],
-          "width": 24
+          "at": [186],
+          "width": 22
         },
         {
           "type": "shoulder-lines",
           "color": "#6bb6e8",
-          "at": [222],
+          "at": [232],
           "width": 46
         },
         {
@@ -103,19 +103,19 @@
         {
           "type": "shoulder-lines",
           "color": "#b8964a",
-          "at": [139],
+          "at": [151],
           "width": 1.7
         },
         {
           "type": "shoulder-lines",
           "color": "#14161f",
-          "at": [4, 22],
+          "at": [19, 37, 55],
           "width": 11.5
         },
         {
           "type": "shoulder-lines",
           "color": "#6aa9dc",
-          "at": [4, 22],
+          "at": [19, 37, 55],
           "width": 8.3
         }
       ]
@@ -131,19 +131,19 @@
         {
           "type": "shoulder-lines",
           "color": "#6bb6e8",
-          "at": [85],
-          "width": 62
+          "at": [107],
+          "width": 52
         },
         {
           "type": "shoulder-lines",
           "color": "#6bb6e8",
-          "at": [175],
-          "width": 24
+          "at": [186],
+          "width": 22
         },
         {
           "type": "shoulder-lines",
           "color": "#6bb6e8",
-          "at": [222],
+          "at": [232],
           "width": 46
         },
         {
@@ -158,19 +158,19 @@
         {
           "type": "shoulder-lines",
           "color": "#b8964a",
-          "at": [139],
+          "at": [151],
           "width": 1.7
         },
         {
           "type": "shoulder-lines",
           "color": "#14161f",
-          "at": [4, 22],
+          "at": [19, 37, 55],
           "width": 11.5
         },
         {
           "type": "shoulder-lines",
           "color": "#6aa9dc",
-          "at": [4, 22],
+          "at": [19, 37, 55],
           "width": 8.3
         }
       ],
@@ -190,19 +190,19 @@
     {
       "type": "shoulder-lines",
       "color": "#6bb6e8",
-      "at": [85],
-      "width": 62
+      "at": [107],
+      "width": 52
     },
     {
       "type": "shoulder-lines",
       "color": "#6bb6e8",
-      "at": [175],
-      "width": 24
+      "at": [186],
+      "width": 22
     },
     {
       "type": "shoulder-lines",
       "color": "#6bb6e8",
-      "at": [222],
+      "at": [232],
       "width": 46
     },
     {
@@ -217,19 +217,19 @@
     {
       "type": "shoulder-lines",
       "color": "#b8964a",
-      "at": [139],
+      "at": [151],
       "width": 1.7
     },
     {
       "type": "shoulder-lines",
       "color": "#14161f",
-      "at": [4, 22],
+      "at": [19, 37, 55],
       "width": 11.5
     },
     {
       "type": "shoulder-lines",
       "color": "#6aa9dc",
-      "at": [4, 22],
+      "at": [19, 37, 55],
       "width": 8.3
     },
     {
@@ -519,7 +519,8 @@
     "The stripes of the sleeve and of the side meet at the raglan seam. The templates have set-in sleeves, so near the armpit they meet a little lower than in the photo.",
     "Where the badge falls on the stripes changes from one shirt to another; it follows the main photo.",
     "The flags under the maker's label inside the neck are hidden in the main photo and are not drawn.",
-    "The letters in the small flag at the side cannot be read well; they are drawn as the monogram AFA."
+    "The letters in the small flag at the side cannot be read well; they are drawn as the monogram AFA.",
+    "The three stripes of the shoulder are all drawn on the front; laid flat, the shirt leaves one of them on the back. The bands of the sleeve go a little lower to make room."
   ],
   "differences": []
 }

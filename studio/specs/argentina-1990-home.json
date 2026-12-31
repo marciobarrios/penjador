@@ -31,8 +31,8 @@
     {
       "type": "shoulder-lines",
       "color": "#8dbbe0",
-      "at": [0, 26],
-      "width": 14
+      "at": [15, 38, 61],
+      "width": 11.5
     },
     {
       "type": "cuff-lines",
@@ -130,7 +130,7 @@
   "notes": [
     "Drawn from the photo of the shirt as worn in the World Cup, with two blue lines in the neck and the badge sewn straight on the cloth. The page of 1990 - 1991, the second source, was only used for the letters and leaves of the badge and the three stripes of the sleeve; its shirts have a plain neck and a badge on a blue ground.",
     "The label inside the neck is folded over in the photo and only its grey back shows, so it has no words.",
-    "The third stripe of the sleeve is on the back of it. The hem of the sleeves is folded in the photo.",
+    "The three stripes of the sleeve are all drawn on its front; in the photos the fold leaves one of them on the back. The hem of the sleeves is folded in the photo.",
     "The number of the back is not drawn, as only the front is."
   ],
   "differences": []

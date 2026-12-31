@@ -108,6 +108,26 @@
       "color": "#1a2b86",
       "at": [23],
       "width": 1
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1995-psg-patches-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1995-psg-patches-3d"
+        }
+      ]
     }
   ],
   "collar": {
@@ -281,21 +301,6 @@
       "x": 303,
       "y": 692,
       "width": 69
-    }
-  ],
-  "sleevePieces": [
-    {
-      "piece": "crests/paris-saint-germain-1995-patch",
-      "x": 102,
-      "y": 146,
-      "width": 50,
-      "rotate": 79.7
-    },
-    {
-      "piece": "crests/paris-saint-germain-1995-flower",
-      "x": 878,
-      "y": 134,
-      "width": 46
     }
   ],
   "sources": [
