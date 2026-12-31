@@ -21,6 +21,8 @@ The app shows one of the two. `DEFAULT_TECHNIQUE` in `src/lib/drawing.ts` says w
 | `bun run studio keep [shirts]`    | Keeps how they look now in `baseline/`                                                        |
 | `bun run studio approve <shirts>` | Keeps them and marks them approved. Only after a person has looked at both pictures           |
 | `bun run studio push [shirts]`    | Takes the pictures and the photos of the real shirts to the admin of the web, to decide there |
+| `bun run studio version [shirts]` | The version of the pictures of each shirt, to write in its reviews                            |
+| `bun run studio approve-reviewed` | Approves on the web the shirts that two independent reviews found nothing in                  |
 | `bun run studio pull [shirts]`    | Writes in the specs what was decided there, and says what has to change                       |
 | `bun run studio queue`            | What was chosen in the admin to draw next, with the photos that their owners lend             |
 | `bun run studio uses <piece>`     | Which shirts have a piece                                                                     |
@@ -50,6 +52,21 @@ decide. A decision is about the pictures that were seen: if they look different 
 
 Once approved, everybody sees the picture in the default technique, in every entry of the catalogue of that club and kind
 between the years of the spec. `push` prints it when the catalogue does not have the team.
+
+### Approved without a person
+
+`approve-reviewed` approves a shirt that is waiting on the web only when all of this holds:
+
+- `differences` is empty and `check` passes.
+- The last two reviews in `reviews/<id>.json` are of these very pictures, by different reviewers who did not draw it,
+  and both are clean. Reviewers get every photo and both pictures, and are not told what was corrected. They count
+  stripes and bands, and check their order and the way a sash goes.
+- The main photo is at least 600 pixels wide and of that very season and kind, and nothing that matters was guessed.
+- When a person had asked for changes, both reviewers say that they were done.
+
+It says what stops each of the others, which wait for a person. `approval.ts` explains the fields of a review. In the
+admin these shirts have their own label and filter, and a person can take the decision back: the same pictures are never
+approved like that again. Then `pull`, as always.
 
 ## What to draw next
 
@@ -87,7 +104,7 @@ not a difference to correct: it goes to `notes`, with the reason, and the person
 
 ## How it gets better
 
-No model is trained. What is learnt stays in files, and nothing changes without a person agreeing to it:
+No model is trained. What is learnt stays in files, and nothing changes without a review:
 
 - **Pieces.** Correct a crest once in `library/`, and `build` makes again every shirt that has it, and only those.
 - **Baseline.** `check` then shows what else changed, so that improving one shirt does not spoil another.
@@ -158,7 +175,7 @@ All 50 were then corrected by hand with a photo of each. Their notes say so, and
 3. Add the pieces that are missing to `library/`, as SVG with a tight `viewBox`. One-colour logos are painted by the
    spec, so any colour does. Patterns use the canvas of the artwork, `-450 0 1875 800`. Text needs the fonts Liberation,
    Nimbus and C059, or the pictures will differ from one computer to another.
-4. `build`, look at both pictures, `keep`. A person approves.
+4. `build`, look at both pictures, `keep`. Then the review loop.
 
 ## Where details may come from
 

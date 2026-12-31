@@ -1,6 +1,6 @@
 import "server-only";
 import type { KitKind } from "@/lib/domain";
-import type { DrawingPhoto, DrawingStatus } from "@/lib/drawing";
+import type { DrawingFilter, DrawingPhoto, DrawingStatus } from "@/lib/drawing";
 import { query, queryOne } from "../db";
 
 export type DrawingSummary = {
@@ -11,6 +11,8 @@ export type DrawingSummary = {
   version: string;
   photos: Array<DrawingPhoto>;
   status: DrawingStatus;
+  /** Approved by the studio after two independent reviews, and not by a person. */
+  isAutomatic: boolean;
 };
 export type DrawingDetail = DrawingSummary & {
   notes: Array<string>;
@@ -24,19 +26,32 @@ export type DrawingDetail = DrawingSummary & {
   nextPending: string | null;
 };
 
-const SUMMARY = "id, team, season, kind, version, photos, status";
+const AUTOMATIC = "(status = 'approved' and decided_by is null and automatic_version is not distinct from version)";
+const SUMMARY = `id, team, season, kind, version, photos, status, ${AUTOMATIC} as "isAutomatic"`;
 /** Alphabetical, so that they stay where they were while they are being decided. */
 const ORDER = "order by team, season, id";
 
-export async function listDrawings(status: DrawingStatus | "all"): Promise<Array<DrawingSummary>> {
-  return query<DrawingSummary>(`select ${SUMMARY} from drawings where $1 = 'all' or status = $1 ${ORDER}`, [status]);
+export async function listDrawings(filter: DrawingFilter): Promise<Array<DrawingSummary>> {
+  return query<DrawingSummary>(
+    `select ${SUMMARY} from drawings
+     where $1 = 'all' or status = $1 or ($1 = 'automatic' and ${AUTOMATIC}) ${ORDER}`,
+    [filter],
+  );
 }
 
-export async function countDrawings(): Promise<Record<DrawingStatus, number>> {
-  const rows = await query<{ status: DrawingStatus; count: number }>(
-    "select status, count(*)::int as count from drawings group by status",
+export async function countDrawings(): Promise<Record<Exclude<DrawingFilter, "all">, number>> {
+  const rows = await query<{ status: DrawingStatus; count: number; automatic: number }>(
+    `select status, count(*)::int as count, (count(*) filter (where ${AUTOMATIC}))::int as automatic
+     from drawings group by status`,
   );
-  return { pending: 0, changes: 0, approved: 0, ...Object.fromEntries(rows.map((row) => [row.status, row.count])) };
+  const automatic = rows.reduce((sum, row) => sum + row.automatic, 0);
+  return {
+    pending: 0,
+    changes: 0,
+    approved: 0,
+    automatic,
+    ...Object.fromEntries(rows.map((row) => [row.status, row.count])),
+  };
 }
 
 export async function getDrawing(id: string): Promise<DrawingDetail | null> {

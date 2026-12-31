@@ -567,6 +567,28 @@ test.describe("admin invites", () => {
   });
 });
 
+test("what the studio approved by itself says so, and a person can take it back", async ({ page }) => {
+  const boss = await signInAsAdmin(page, "Superadmin Automatic");
+  await sql("update profiles set role = 'superadmin' where user_id = $1", [boss.id]);
+  const [automatic, chosen] = [await addDrawing(), await addDrawing()];
+  await sql("update drawings set status = 'approved', automatic_version = version, decided_at = now() where id = $1", [
+    automatic.id,
+  ]);
+  await sql("update drawings set status = 'approved', decided_by = $2, decided_at = now() where id = $1", [
+    chosen.id,
+    boss.id,
+  ]);
+  await page.goto("/admin/drawings?status=automatic");
+  await expect(page.getByRole("link", { name: new RegExp(chosen.team) })).toHaveCount(0);
+  await page.getByRole("link", { name: new RegExp(`${automatic.team}.*Approved automatically`) }).click();
+  await page.getByRole("button", { name: "Undo the decision" }).click();
+  await expect(page.getByText("To review")).toBeVisible();
+  // What stops the studio from approving the same pictures again.
+  expect(await sql("select status, automatic_version from drawings where id = $1", [automatic.id])).toEqual([
+    { status: "pending", automatic_version: "0123456789abcdef" },
+  ]);
+});
+
 test("a shirt nobody has drawn is asked for in the queue, and its owner hears when it is ready", async ({
   page,
   browser,

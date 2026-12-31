@@ -37,7 +37,7 @@ export default async function DrawingPage({ params }: PageProps<"/admin/drawings
         description={
           <span className="flex flex-wrap items-center gap-2">
             {drawing.season} · {kinds(drawing.kind)}
-            <DrawingStatusBadge status={status} />
+            <DrawingStatusBadge isAutomatic={drawing.isAutomatic} status={status} />
             {decidedAt !== null && t("decidedOn", { date: format.dateTime(decidedAt, { dateStyle: "medium" }) })}
           </span>
         }

@@ -40,7 +40,7 @@ Next.js 16 differs from what you may remember: read the page you need in `node_m
 - **Recognising a shirt.** `identify.ts` reads the photo, checks it against the catalogue, and `match-shirt.ts` compares it with pictures of that club's shirts: ours, and those listed in oldfootballshirts.com. Only when none is the same it searches the web, with what was read and never with the photo. The form says where the season comes from (`Source`).
 - **oldfootballshirts.com**: one page for each club, asked for when somebody adds a shirt of it and kept 90 days. Its photos are fetched to compare and never stored or shown.
 - **Football Kit Archive** is linked to, never fetched. Neither are Classic Football Shirts, Vintage Football Shirts and Cult Kits.
-- **Pictures of the studio.** Everybody sees the approved ones, in the technique of `DEFAULT_TECHNIQUE` (`src/lib/drawing.ts`). `kit_drawings` says which entry each one is of. The person's own photo always goes first.
+- **Pictures of the studio.** A superadmin approves them, or `studio approve-reviewed` after two clean independent reviews (`automatic_version`); taking that back is final for those pictures. Everybody sees the approved ones, in the technique of `DEFAULT_TECHNIQUE` (`src/lib/drawing.ts`). `kit_drawings` says which entry each one is of. The person's own photo always goes first.
 - Do not log or commit secrets, emails or sign-in codes.
 
 ## Design

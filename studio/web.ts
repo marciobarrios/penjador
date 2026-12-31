@@ -5,6 +5,7 @@ import { clubKey, normalize } from "../src/lib/normalize.ts";
 import { photoFile, pictureFile, yearsOf } from "../src/lib/drawing.ts";
 import type { DrawingPhoto, DrawingStatus } from "../src/lib/drawing.ts";
 import { deleteFile, getFile, putFile } from "../src/server/bucket.ts";
+import { obstaclesOf } from "./approval.ts";
 import { lookTheSame } from "./baseline.ts";
 import { inBatches, picture } from "./build.ts";
 import { readSpec, specFile } from "./files.ts";
@@ -130,6 +131,8 @@ export async function push(ids: ReadonlyArray<string>, log: (line: string) => vo
          values ($1, $2, $3, $4, $5, $6, $7, $8, $9, case when $9 = 'approved' then now() end, $11, $12, $13)
          on conflict (id) do update set team = $2, season = $3, kind = $4, version = $5, photos = $6, notes = $7,
            sources = $8, club_id = $11, first_year = $12, last_year = $13, updated_at = now(),
+           automatic_version = case when $10 and drawings.automatic_version = drawings.version then $5
+             else drawings.automatic_version end,
            status = case when $10 then drawings.status else 'pending' end,
            decided_by = case when $10 then drawings.decided_by end,
            decided_at = case when $10 then drawings.decided_at end`,
@@ -158,6 +161,41 @@ export async function push(ids: ReadonlyArray<string>, log: (line: string) => vo
       }
       log(`${id}: ${old === undefined ? "new" : old.version === version ? "same pictures" : "new version"}`);
     });
+  });
+}
+
+/**
+ * Approves on the web, without a person, the shirts that wait there and that two independent reviews found nothing in.
+ * One that a person took back stays for them while its pictures are the same.
+ */
+export async function approveReviewed(ids: ReadonlyArray<string>, log: (line: string) => void): Promise<void> {
+  await withDatabase(async (client) => {
+    const { rows } = await client.query<{ id: string; version: string; comment: string; is_taken_back: boolean }>(
+      `select id, version, comment, automatic_version is not distinct from version as is_taken_back
+       from drawings where id = any($1) and status = 'pending' order by id`,
+      [ids],
+    );
+    let approved = 0;
+    for (const { id, version, comment, is_taken_back: isTakenBack } of rows) {
+      const reasons = [
+        ...(isTakenBack ? ["a person took back its automatic approval"] : []),
+        ...(version === (await versionOf(id)) ? [] : ["the web has other pictures: push first"]),
+        ...(await obstaclesOf(id, version, comment)),
+      ];
+      if (reasons.length > 0) {
+        log(`${id}: left for a person: ${reasons.join("; ")}`);
+        continue;
+      }
+      // Somebody may have decided meanwhile.
+      const { rowCount } = await client.query(
+        `update drawings set status = 'approved', automatic_version = version, decided_by = null, decided_at = now()
+         where id = $1 and version = $2 and status = 'pending' and comment = $3`,
+        [id, version, comment],
+      );
+      approved += rowCount ?? 0;
+      log(`${id}: ${rowCount === 1 ? "approved" : "decided by somebody meanwhile"}`);
+    }
+    log(`${approved} of ${rows.length} approved`);
   });
 }
 

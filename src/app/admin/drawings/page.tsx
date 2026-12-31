@@ -8,7 +8,7 @@ import { EmptyState } from "@/components/app/empty-state";
 import { PageHeader } from "@/components/app/page-header";
 import { Button } from "@/components/ui/button";
 import { choiceParam } from "@/lib/admin-params";
-import { DRAWING_STATUSES, drawingUrl, photoFile, pictureFile } from "@/lib/drawing";
+import { DRAWING_FILTERS, drawingUrl, photoFile, pictureFile } from "@/lib/drawing";
 import { countDrawings, listDrawings } from "@/server/admin/drawings";
 import { adminMetadata } from "@/server/admin/guard";
 import { requireSuperadmin } from "@/server/session";
@@ -17,7 +17,7 @@ export const generateMetadata = (): Promise<Metadata> => adminMetadata("drawings
 
 export default async function DrawingsPage({ searchParams }: PageProps<"/admin/drawings">) {
   await requireSuperadmin();
-  const status = choiceParam(await searchParams, "status", ["all", ...DRAWING_STATUSES], "all");
+  const status = choiceParam(await searchParams, "status", DRAWING_FILTERS, "all");
   const [t, kinds, drawings, counts] = await Promise.all([
     getTranslations("admin.drawings"),
     getTranslations("common.kind"),
@@ -44,10 +44,10 @@ export default async function DrawingsPage({ searchParams }: PageProps<"/admin/d
         <SelectFilter
           label={t("filter")}
           name="status"
-          options={[
-            { value: "all", label: t("all") },
-            ...DRAWING_STATUSES.map((value) => ({ value, label: `${t(`status.${value}`)} (${counts[value]})` })),
-          ]}
+          options={DRAWING_FILTERS.map((value) => ({
+            value,
+            label: value === "all" ? t("all") : `${t(`status.${value}`)} (${counts[value]})`,
+          }))}
         />
         <p className="text-muted-foreground tabular-nums">
           {t("progress", { approved: counts.approved, total })}
@@ -99,7 +99,7 @@ export default async function DrawingsPage({ searchParams }: PageProps<"/admin/d
                         {drawing.season} · {kinds(drawing.kind)}
                       </span>
                     </span>
-                    <DrawingStatusBadge status={drawing.status} />
+                    <DrawingStatusBadge isAutomatic={drawing.isAutomatic} status={drawing.status} />
                   </span>
                 </Link>
               </li>

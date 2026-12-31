@@ -414,7 +414,8 @@
     "status": {
       "pending": "To review",
       "changes": "Changes asked for",
-      "approved": "Approved"
+      "approved": "Approved",
+      "automatic": "Approved automatically"
     },
     "emptyTitle": "Nothing here",
     "emptyDescription": "The studio puts them here with “bun run studio push”.",
