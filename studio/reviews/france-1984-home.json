@@ -1,0 +1,56 @@
+[
+  {
+    "reviewer": "p1a-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "17481c7e12a55ed6",
+    "photo": "c0dc0154a5f2c2a7",
+    "shirt": "France 1984-86 home",
+    "found": [
+      "Collar V: real neckline is a single clean V of ribbed band whose ends cross once at the bottom. The photo render shows an open-placket look, with a second V/notch and seam lines running below the neckline (photo; 3d is a plain V, fine)."
+    ],
+    "isRightShirt": true,
+    "guessed": [
+      "Printed text of the neck label (too small to read in the photos)"
+    ],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix5-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c0dc0154a5f2c2a7",
+    "photo": "c0dc0154a5f2c2a7",
+    "shirt": "France 1984-86 home",
+    "found": [
+      "Sleeve stripes at the shoulder seam (3d): real stripes run unbroken from shoulder to cuff with even, narrow white edges; in the 3d the sleeve part does not line up with the shoulder part: the red stripe jumps down at the seam and a wide white patch (about two stripes wide) appears above it, clearest on the right-hand sleeve of the picture."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix23-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2caf25fb95308aba",
+    "photo": "c0dc0154a5f2c2a7",
+    "shirt": "France 1984-86 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second33-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2caf25fb95308aba",
+    "photo": "c0dc0154a5f2c2a7",
+    "shirt": "France 1984-86 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

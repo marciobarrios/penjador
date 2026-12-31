@@ -37,5 +37,43 @@
     "isRightShirt": true,
     "guessed": [],
     "isRequestDone": null
+  },
+  {
+    "reviewer": "fix24-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1cbd2ef13c25032f",
+    "photo": "686f7a9546dec173",
+    "shirt": "Juventus FC 1995-96 third",
+    "found": [
+      "Sleeve/shoulder stars, photo and 3d: the white border around the yellow star shape is a hairline; on the real shirt (main photo .4 and .8) it is a clearly visible white band about twice as wide. Widen it on both sleeves."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix36-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "137549c6bee8326a",
+    "photo": "686f7a9546dec173",
+    "shirt": "Juventus FC 1995-96 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second33-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "137549c6bee8326a",
+    "photo": "686f7a9546dec173",
+    "shirt": "Juventus FC 1995-96 third",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
   }
 ]
