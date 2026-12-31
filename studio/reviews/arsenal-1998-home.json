@@ -62,5 +62,43 @@
     "isRightShirt": true,
     "guessed": [],
     "isRequestDone": null
+  },
+  {
+    "reviewer": "first167-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f0bf504565d4c0ed",
+    "photo": "d90c7a998c8e2b5f",
+    "shirt": "Arsenal 1998-99 home",
+    "found": [
+      "Crest, lettering THE GUNNERS: white (white-silver thread) on the real shirt (arsenal-1998-home.jpg, .4.jpg), gold/tan in the generated crest (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second168-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "01172dbb8ed58691",
+    "photo": "d90c7a998c8e2b5f",
+    "shirt": "Arsenal 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fourth170-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "01172dbb8ed58691",
+    "photo": "d90c7a998c8e2b5f",
+    "shirt": "Arsenal 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
   }
 ]
