@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g16-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "203f202bd03cb604",
+    "photo": "95e07cd10d2fac2e",
+    "shirt": "Manchester United 1998-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second60-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "203f202bd03cb604",
+    "photo": "95e07cd10d2fac2e",
+    "shirt": "Manchester United 1998-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

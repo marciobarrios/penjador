@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g16-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "231a3628bdd524ef",
+    "photo": "146437c95748cdeb",
+    "shirt": "Liverpool 1989-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second60-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "231a3628bdd524ef",
+    "photo": "146437c95748cdeb",
+    "shirt": "Liverpool 1989-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

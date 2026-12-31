@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "g16-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7d6032df6aef308a",
+    "photo": "cef70dd1842e99af",
+    "shirt": "Liverpool 1985-86 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second60-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7d6032df6aef308a",
+    "photo": "cef70dd1842e99af",
+    "shirt": "Liverpool 1985-86 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
