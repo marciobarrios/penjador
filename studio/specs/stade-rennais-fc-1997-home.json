@@ -174,13 +174,33 @@
       "at": [13, 16.5],
       "width": 0.9,
       "opacity": 0.5
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/lnf-1997-rennes-sleeve-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/lnf-1997-rennes-sleeve-3d"
+        }
+      ]
     }
   ],
   "collar": {
     "color": "#f3f1f5",
     "trims": [
       {
-        "from": 0.57,
+        "from": 0.6,
         "to": 0.71,
         "color": "#cf1a28"
       },
@@ -498,16 +518,6 @@
       "height": 150
     }
   ],
-  "sleevePieces": [
-    {
-      "piece": "crests/lnf-1997-rennes-sleeve",
-      "x": 93,
-      "y": 146,
-      "width": 68,
-      "height": 60,
-      "rotate": 79.4
-    }
-  ],
   "sources": [
     "https://www.oldfootballshirts.com/en/teams/r/rennes/old-rennes-football-shirt-s82309.html",
     "https://en.wikipedia.org/wiki/Stade_Rennais_FC"
@@ -516,7 +526,7 @@
   "notes": [
     "The only shirt of the season in the page is a match shirt on a hanger. The number and the name of the player are on the back and are left out. The hem is out of the picture, so the white bands go on down to it as they come.",
     "The front of the photo turns away at both sides, and the last letter of the sponsor is half hidden by a fold; the T is drawn whole.",
-    "The sleeves of the real shirt hang and are longer than those of the templates. The change from red to black and the badge keep their place between the shoulder and the cuff, and the badge is a little smaller so that it fits on the black.",
+    "The sleeves of the real shirt hang and are longer than those of the templates. The change from red to black and the badge keep their place between the shoulder and the cuff. The badge is 0.17 of the chest high in the main photo and 0.16 here, so that it fits on the black; its width is measured with its ball round, because the photo sees it turned to the side.",
     "The tape of the shoulders lies on the fold in the real shirt. It is moved down so that it is seen whole, with a little red cloth above it.",
     "The crest is the woven patch of the shirt, with the octagon of the crest of Wikipedia. The small print of the label of the neck cannot be read and is drawn as marks."
   ],

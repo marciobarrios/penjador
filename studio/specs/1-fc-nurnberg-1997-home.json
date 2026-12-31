@@ -159,86 +159,168 @@
       ]
     },
     {
-      "type": "group",
-      "clip": {
-        "x": -450,
-        "width": 937
-      },
+      "type": "only",
+      "picture": "photo",
       "layers": [
         {
-          "type": "pinstripes",
-          "direction": "vertical",
-          "color": "#7d0716",
-          "start": -449,
-          "every": 24,
-          "width": 2.2,
-          "opacity": 0.29
+          "type": "group",
+          "clip": {
+            "x": -450,
+            "width": 937
+          },
+          "layers": [
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#7d0716",
+              "start": 1.0,
+              "every": 28.0,
+              "width": 2.6,
+              "opacity": 0.29
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#7d0716",
+              "start": 6.4,
+              "every": 28.0,
+              "width": 2.6,
+              "opacity": 0.29
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#7d0716",
+              "start": 11.7,
+              "every": 28.0,
+              "width": 2.6,
+              "opacity": 0.29
+            }
+          ]
         },
         {
-          "type": "pinstripes",
-          "direction": "vertical",
-          "color": "#7d0716",
-          "start": -444.4,
-          "every": 24,
-          "width": 2.2,
-          "opacity": 0.29
+          "type": "group",
+          "clip": {
+            "x": 487,
+            "width": 938
+          },
+          "layers": [
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#3b3c44",
+              "start": 1.0,
+              "every": 28.1,
+              "width": 2.6,
+              "opacity": 0.45
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#3b3c44",
+              "start": 6.4,
+              "every": 28.1,
+              "width": 2.6,
+              "opacity": 0.45
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#3b3c44",
+              "start": 11.8,
+              "every": 28.1,
+              "width": 2.6,
+              "opacity": 0.45
+            }
+          ]
         },
         {
-          "type": "pinstripes",
-          "direction": "vertical",
-          "color": "#7d0716",
-          "start": -439.8,
-          "every": 24,
-          "width": 2.2,
-          "opacity": 0.29
+          "type": "pattern",
+          "piece": "patterns/adidas-1997-nurnberg-sleeves-photo"
         }
       ]
     },
     {
-      "type": "group",
-      "clip": {
-        "x": 487,
-        "width": 938
-      },
+      "type": "only",
+      "picture": "3d",
       "layers": [
         {
-          "type": "pinstripes",
-          "direction": "vertical",
-          "color": "#3b3c44",
-          "start": -449,
-          "every": 24,
-          "width": 2.2,
-          "opacity": 0.45
+          "type": "group",
+          "clip": {
+            "x": -450,
+            "width": 937
+          },
+          "layers": [
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#7d0716",
+              "start": 1.0,
+              "every": 32.3,
+              "width": 3.0,
+              "opacity": 0.29
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#7d0716",
+              "start": 7.2,
+              "every": 32.3,
+              "width": 3.0,
+              "opacity": 0.29
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#7d0716",
+              "start": 13.4,
+              "every": 32.3,
+              "width": 3.0,
+              "opacity": 0.29
+            }
+          ]
         },
         {
-          "type": "pinstripes",
-          "direction": "vertical",
-          "color": "#3b3c44",
-          "start": -444.4,
-          "every": 24,
-          "width": 2.2,
-          "opacity": 0.45
+          "type": "group",
+          "clip": {
+            "x": 487,
+            "width": 938
+          },
+          "layers": [
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#3b3c44",
+              "start": 1.0,
+              "every": 32.6,
+              "width": 3.0,
+              "opacity": 0.45
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#3b3c44",
+              "start": 7.2,
+              "every": 32.6,
+              "width": 3.0,
+              "opacity": 0.45
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#3b3c44",
+              "start": 13.5,
+              "every": 32.6,
+              "width": 3.0,
+              "opacity": 0.45
+            }
+          ]
         },
         {
-          "type": "pinstripes",
-          "direction": "vertical",
-          "color": "#3b3c44",
-          "start": -439.8,
-          "every": 24,
-          "width": 2.2,
-          "opacity": 0.45
+          "type": "pattern",
+          "piece": "patterns/adidas-1997-nurnberg-sleeves-3d"
         }
       ]
-    },
-    {
-      "type": "pattern",
-      "piece": "patterns/adidas-1997-nurnberg-sleeve-red",
-      "opacity": 0.55
-    },
-    {
-      "type": "pattern",
-      "piece": "patterns/adidas-1997-nurnberg-sleeve-black",
-      "opacity": 0.5
     },
     {
       "type": "group",
@@ -348,6 +430,7 @@
     "Photo 3 is the shirt of the next season, the same with another sponsor (VIAG Interkom). It is only used for the cloth and the collar.",
     "The sponsor and the crests are larger or smaller against the chest from one size of shirt to another (the sponsor is 39% of the chest in the main photo and 47% or more in the others): they are drawn near the main photo.",
     "The red of the main photo is pinker because of the flash: the one of photos 2, 4 and 8 is used.",
-    "The large tonal crest goes higher or lower in each copy, because the cloth was cut from a roll. The small ones that some copies have at the side seam of the body are left out."
+    "The large tonal crest goes higher or lower in each copy, because the cloth was cut from a roll. The small ones that some copies have at the side seam of the body are left out.",
+    "The cloth of the sleeves has its thin stripes along the sleeve, and the small crests turn with them: a row with the top towards the shoulder and the next one towards the cuff (photo 8, and the main photo enlarged)."
   ]
 }
