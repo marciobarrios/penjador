@@ -228,35 +228,13 @@
       },
       {
         "on": ["inside", "placket", "body"],
-        "layers": [
+        "layers": [],
+        "pieces": [
           {
-            "type": "shape",
-            "color": "#931022",
-            "path": "M487.2 265.0L510.4 265.0L512.4 297.6L491.2 297.6Z"
-          },
-          {
-            "type": "line",
-            "color": "#f2702a",
-            "width": 1.6,
-            "path": "M488.6 267.0L509.7 267.0"
-          },
-          {
-            "type": "line",
-            "color": "#f2702a",
-            "width": 1.6,
-            "path": "M488.8 273.3L509.0 273.3"
-          },
-          {
-            "type": "line",
-            "color": "#f2702a",
-            "width": 1.4,
-            "path": "M509.3 264.0L509.7 271.9"
-          },
-          {
-            "type": "line",
-            "color": "#f2702a",
-            "width": 2.6,
-            "path": "M492.2 295.7L511.9 295.1"
+            "piece": "makers/asics-1994-roma-tab",
+            "x": 505,
+            "y": 276,
+            "width": 34
           }
         ]
       },
@@ -697,35 +675,13 @@
       },
       {
         "on": ["inside", "placket", "body"],
-        "layers": [
+        "layers": [],
+        "pieces": [
           {
-            "type": "shape",
-            "color": "#931022",
-            "path": "M483.6 211.0L506.3 211.0L508.3 238.5L487.4 238.5Z"
-          },
-          {
-            "type": "line",
-            "color": "#f2702a",
-            "width": 1.6,
-            "path": "M484.9 212.7L505.6 212.7"
-          },
-          {
-            "type": "line",
-            "color": "#f2702a",
-            "width": 1.6,
-            "path": "M485.1 218.0L504.9 218.0"
-          },
-          {
-            "type": "line",
-            "color": "#f2702a",
-            "width": 1.4,
-            "path": "M505.3 210.2L505.6 216.9"
-          },
-          {
-            "type": "line",
-            "color": "#f2702a",
-            "width": 2.6,
-            "path": "M488.4 236.8L507.8 236.3"
+            "piece": "makers/asics-1994-roma-tab",
+            "x": 501.3,
+            "y": 221,
+            "width": 34
           }
         ]
       },
@@ -1068,7 +1024,7 @@
     "Drawn from photo 1 of these references (the crest, the sponsor, the laces and the woven pattern are traced or measured on it), with the shoulders of photo 3, where they lie flat.",
     "The woven pattern is a net with footballs, and between them the words of Asics and the wolf of the club, every second one upside down. On the body it is placed as on photo 1. On the sleeves the photos only show parts of the net: there it follows the length of the sleeve, and where each ball falls is approximate.",
     "The ribbon of the collar starts at a different point on each shirt; it is as on photo 1. In photo 2 the ribbon of the shoulder seems to go on over the sleeve; photos 1 and 3 have plain sleeves, which are drawn.",
-    "The laces are tied as on photo 1, where most of the cord between an eyelet and the visible end is hidden and dark. In photos 2 and 3 they are looser, and an orange tab with the sign of Asics shows under them.",
+    "The laces are tied as on photo 1, where most of the cord between an eyelet and the visible end is hidden and dark. The orange tab with the sign of Asics under them is folded on photo 1, so it is drawn from photos 2 and 3.",
     "The red goes from scarlet on photo 1 to crimson on photos 2 and 3: a red in between is drawn.",
     "The small print of the label inside the neck cannot be read; it is drawn as lines."
   ]
