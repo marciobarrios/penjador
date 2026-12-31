@@ -1,0 +1,193 @@
+{
+  "id": "afc-ajax-1988-home",
+  "team": "AFC Ajax",
+  "season": "1988-89",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f3f0e8"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#d4272b",
+      "bars": [[334, 312]]
+    },
+    {
+      "type": "line",
+      "color": "#f0a8a0",
+      "width": 0.9,
+      "path": "M334 762H646"
+    },
+    {
+      "type": "line",
+      "color": "#d8d3c6",
+      "width": 0.9,
+      "path": "M200 762H334M646 762H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f3f0e8"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d3cec1",
+      "at": [31],
+      "width": 1.6
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d4272b",
+      "at": [8],
+      "width": 40
+    }
+  ],
+  "collar": {
+    "color": "#d4272b",
+    "stand": {
+      "color": "#d4272b"
+    },
+    "placket": "#d4272b",
+    "buttoned": true
+  },
+  "inside": "#e58f8c",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d4272b",
+            "path": "M417 210H597V339H417Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e58f8c",
+            "path": "M569 190C560 222 534.9 235 507 235C479.1 235 454 222 445 190V182H569Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f0e8",
+            "path": "M430 190C440 232 472.4 249 507 249C541.6 249 574 232 584 190L569 190C560 222 534.9 235 507 235C479.1 235 454 222 445 190Z"
+          },
+          {
+            "type": "line",
+            "color": "#d8d2c5",
+            "width": 0.9,
+            "path": "M437.7 190C447.2 226.3 475.8 241.3 507 241.3C538.2 241.3 566.8 226.3 576.3 190"
+          },
+          {
+            "type": "line",
+            "color": "#a81a20",
+            "width": 0.8,
+            "path": "M430 190C440 232 472.4 249 507 249C541.6 249 574 232 584 190"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1988-label",
+            "x": 502,
+            "y": 172,
+            "width": 47,
+            "height": 29
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d4272b",
+            "path": "M409 150H589V277H409Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e58f8c",
+            "path": "M559 130C550 161 526.0 174 499 174C472.0 174 448 161 439 130V122H559Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f0e8",
+            "path": "M425 130C435 170 465.7 187 499 187C532.3 187 563 170 573 130L559 130C550 161 526.0 174 499 174C472.0 174 448 161 439 130Z"
+          },
+          {
+            "type": "line",
+            "color": "#d8d2c5",
+            "width": 0.9,
+            "path": "M432.1 130C441.6 164.8 468.9 179.8 499 179.8C529.1 179.8 556.4 164.8 565.9 130"
+          },
+          {
+            "type": "line",
+            "color": "#a81a20",
+            "width": 0.8,
+            "path": "M425 130C435 170 465.7 187 499 187C532.3 187 563 170 573 130"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1988-label",
+            "x": 498,
+            "y": 129,
+            "width": 42,
+            "height": 26
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/kappa-1986",
+      "x": 393,
+      "y": 230,
+      "width": 74,
+      "color": "#f7f5f0"
+    },
+    {
+      "piece": "crests/ajax-1986",
+      "x": 641,
+      "y": 219,
+      "width": 82
+    },
+    {
+      "piece": "sponsors/tdk-1986",
+      "x": 490,
+      "y": 318,
+      "width": 259,
+      "color": "#f7f5f0"
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/a/ajax/old-ajax-football-shirt-s5252.html"],
+  "differences": [],
+  "notes": [
+    "The page dates it 1987 - 1989. Another page of the site shows an Umbro shirt as 1988 - 1990, but Wikipedia has Kappa until 1989, and the site's own third shirt of 1988 - 1989 is by Kappa, so this is the shirt of 1988-89.",
+    "The ends of the sleeves differ from shirt to shirt in the photos: a red band with a white edge (the main photo), plain white, or a thin red edge. The main photo is followed.",
+    "In the main photo the shirt is on a mannequin, which hides the sides of the body: the red band looks wider there than it is. Its width comes from the two shirts photographed flat.",
+    "The label comes from the shirt photographed on a hanger. Only the logo and the word can be read there; its small print is that of the label of the same maker and years on another shirt."
+  ]
+}
