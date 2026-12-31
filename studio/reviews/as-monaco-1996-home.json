@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "g31-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "71688db3360a58cb",
+    "photo": "81f13a55b50cb668",
+    "shirt": "AS Monaco 1996-97 home",
+    "found": [
+      "Collar/placket (photo and 3d): the real polo has a clearly visible red placket rising between the collar ends, which meet over its red button; ours has a round scooped neck edge with a wide pink opening and only a button and a barely visible placket below it, so it reads as an open round neck under a collar."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix110-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e75a99513471e8be",
+    "photo": "81f13a55b50cb668",
+    "shirt": "AS Monaco 1996-97 home",
+    "found": [
+      "Crest crown: real (photos 7, 6, main) is a dense Monaco crown with several arches close together, pearl beading and a solid jewelled band under the cross; generated is a simplified outline of four thin open loops and one central bar with red showing through, visibly emptier at 3x (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second111-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e75a99513471e8be",
+    "photo": "81f13a55b50cb668",
+    "shirt": "AS Monaco 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second113-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b05bdd0e7f06ad6f",
+    "photo": "81f13a55b50cb668",
+    "shirt": "AS Monaco 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix112-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b05bdd0e7f06ad6f",
+    "photo": "81f13a55b50cb668",
+    "shirt": "AS Monaco 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
