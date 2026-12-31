@@ -1,0 +1,58 @@
+[
+  {
+    "reviewer": "g37-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f1c69c8ef64202a1",
+    "photo": "819517dc0efb1c81",
+    "shirt": "Italy 1994 home",
+    "found": [
+      "Button placket (both pictures): the real shirt has a straight placket below the collar, a narrow vertical tab closing with two snaps and ending in a stitched rectangle (photo 2 closed, photo 4 and the main photo open); photo and 3d show only an open V with crossing or rolled edges and a snap on each side, with no placket strip or rectangular end.",
+      "Collar triangles (both pictures): on the real collar the triangles sit in separate groups of three (green, white, red) with a clear gap between groups, about twice the spacing inside a group; in photo and 3d they run almost evenly spaced and read as one continuous row."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first119-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3115ff298b9e99f7",
+    "photo": "819517dc0efb1c81",
+    "shirt": "Italy 1994 home",
+    "found": [
+      "crest: the disc above the shield is a light azure in every photo, clearly paler than the shirt; photo and 3d draw it a dark royal blue almost like the shirt body (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second120-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3115ff298b9e99f7",
+    "photo": "819517dc0efb1c81",
+    "shirt": "Italy 1994 home",
+    "found": [
+      "crest circle: real (main photo, photos 2 and 4) is a bright light blue clearly lighter than the shirt; in photo and 3d it is a dark royal blue, almost the colour of the cloth",
+      "crest stars: real (main photo, photos 2 and 3) are white/silver on the blue band (only photo 4 looks gold); in photo and 3d they are dull gold"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second122-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b37fea533786b90a",
+    "photo": "819517dc0efb1c81",
+    "shirt": "Italy 1994 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
