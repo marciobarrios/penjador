@@ -1,0 +1,108 @@
+[
+  {
+    "reviewer": "g7-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3cf7aaf0676be4cd",
+    "photo": "ddfd278ed8c9ddfb",
+    "shirt": "Parma Calcio 1913 1995-96 home",
+    "found": [
+      "Sleeve pattern: the real yellow bands are sharp angular zigzag chevrons with straight arms and pointed V tips (photos 1, 5, 7); the generated ones are smooth rounded waves/arcs, on both sleeves (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix41-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0d1116627e324fa1",
+    "photo": "ddfd278ed8c9ddfb",
+    "shirt": "Parma Calcio 1913 1995-96 home",
+    "found": [
+      "Sleeves (photo, and mostly 3d): the real yellow bands on the short sleeves are angular zigzags, with sharp V bends one after another down each band, on both sleeves (photos .5 and .7; the long-sleeve photo .jpg shows the same chevrons down the arm). Ours are single smooth rounded arcs; the photo has no V bend at all and the 3d only a few points at the top edge of the sleeve."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix51-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cb8f85a4a77b1c03",
+    "photo": "ddfd278ed8c9ddfb",
+    "shirt": "Parma Calcio 1913 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second56-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cb8f85a4a77b1c03",
+    "photo": "ddfd278ed8c9ddfb",
+    "shirt": "Parma Calcio 1913 1995-96 home",
+    "found": [
+      "Sleeve ends (photo and 3d): the real short sleeve finishes in a broad blue cuff, about as deep as the yellow band above it (photos 5 and 7); the generated sleeves end in only a thin blue edge, roughly half that depth."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second60-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cb8f85a4a77b1c03",
+    "photo": "ddfd278ed8c9ddfb",
+    "shirt": "Parma Calcio 1913 1995-96 home",
+    "found": [
+      "Shoulder print: on the real shirt the yellow and speckled blue bands next to the collar, on both shoulders, are wide smooth arcs (see main photo, .3 and .4). In the generated pictures (photo and 3d) they break into sharp V-shaped kinks and pointed blue wedges close to the collar. Draw the inner bands as smooth curves and keep the sharp chevrons further down the sleeve."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix71-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "664fc9adfbcde09d",
+    "photo": "ddfd278ed8c9ddfb",
+    "shirt": "Parma Calcio 1913 1995-96 home",
+    "found": [
+      "Sleeve print near the sleeve end: on the front of the real flat short sleeve the yellow stripes are smooth rounded curves (parma-calcio-1913-1995-home.3.jpg and .6.jpg); generated has sharp zigzag arrow points (two or three kinks per stripe) in the two stripes nearest the cuff, on both sleeves, photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix79-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5013c45789e3cc67",
+    "photo": "ddfd278ed8c9ddfb",
+    "shirt": "Parma Calcio 1913 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second82-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5013c45789e3cc67",
+    "photo": "ddfd278ed8c9ddfb",
+    "shirt": "Parma Calcio 1913 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
