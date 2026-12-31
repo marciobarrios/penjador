@@ -1,0 +1,265 @@
+{
+  "id": "santos-fc-1997-home",
+  "team": "Santos FC",
+  "season": "1997",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fafafa"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#1d1a1d",
+          "width": 2.6,
+          "path": "M392 60C350 90 296 168 270 235C258 268 234 312 196 352"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#1d1a1d",
+          "width": 2.6,
+          "path": "M392 60C350 90 296 168 270 235C258 268 234 312 196 352"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f4f3f3"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1997-santos-mesh-sleeves"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#1d1a1d",
+          "width": 2.6,
+          "path": "M392 60C350 90 296 168 270 235C258 268 234 312 196 352"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "line",
+          "color": "#1d1a1d",
+          "width": 2.6,
+          "path": "M392 60C350 90 296 168 270 235C258 268 234 312 196 352"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#fafafa",
+    "trims": [
+      {
+        "from": 0.74,
+        "to": 1.01,
+        "color": "#141216"
+      }
+    ],
+    "stand": {
+      "color": "#f2f2f2"
+    },
+    "placket": "#fafafa"
+  },
+  "inside": "#ececec",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfe0e0",
+            "path": "M487 183H513V193H487Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f6f2",
+            "path": "M488 193H524V216H488Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1997-label",
+            "x": 500,
+            "y": 170,
+            "width": 33,
+            "height": 17
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#26272a",
+            "path": "M556.5 195.8L519.7 240.1L505.9 263.1L504.6 276.3L487.8 305.9L488.5 309.8L520.4 312.4L543.4 269.7L565.7 240.1L585.4 225.4L585.4 195.8Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#55565a",
+            "path": "M458.5 227.7A4 4 0 1 0 466.5 227.7A4 4 0 1 0 458.5 227.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141416",
+            "path": "M543 247A4 4 0 1 0 551 247A4 4 0 1 0 543 247Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfe0e0",
+            "path": "M486 137H512V147H486Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f6f2",
+            "path": "M487 147H523V170H487Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1997-label",
+            "x": 499,
+            "y": 125,
+            "width": 32,
+            "height": 16.5
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#26272a",
+            "width": 4,
+            "path": "M551 163L519 217"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#26272a",
+            "path": "M536.1 150.7L513.1 183.6L501.0 213.1L492.8 227.9L487.5 249.9L520.4 250.9L549.3 208.2L577.2 167.1L565.7 150.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#55565a",
+            "path": "M455.5 171A3.8 3.8 0 1 0 463.1 171A3.8 3.8 0 1 0 455.5 171Z"
+          },
+          {
+            "type": "shape",
+            "color": "#141416",
+            "path": "M541 183A3.8 3.8 0 1 0 548.6 183A3.8 3.8 0 1 0 541 183Z"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/umbro-1999",
+      "x": 369,
+      "y": 252,
+      "width": 71,
+      "color": "#1d1a1d"
+    },
+    {
+      "piece": "crests/santos-1997-patch",
+      "x": 594,
+      "y": 262,
+      "width": 81
+    },
+    {
+      "piece": "sponsors/santos-fc-words-1997",
+      "x": 488,
+      "y": 255,
+      "width": 44,
+      "color": "#1d1a1d"
+    },
+    {
+      "piece": "sponsors/saude-unicor-1997",
+      "x": 474,
+      "y": 345,
+      "width": 292,
+      "color": "#1d1a1d"
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "sponsors/saude-unicor-1997",
+      "x": 89,
+      "y": 103,
+      "width": 76,
+      "rotate": 79.7,
+      "color": "#1d1a1d"
+    },
+    {
+      "piece": "sponsors/saude-unicor-1997",
+      "x": 886,
+      "y": 103,
+      "width": 76,
+      "rotate": -79.7,
+      "color": "#1d1a1d"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/s/santos/old-santos-football-shirt-s60171.html",
+    "https://www.oldfootballshirts.com/en/teams/s/santos/old-santos-football-shirt-s9717.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Written from four photos of two shirts, front and back: one dated 1997 and the other 1998 by their pages.",
+    "The crest is traced from the photos of the shirt. The ball is blurred there, so its seams are simplified.",
+    "The sponsor is also on both sleeves, across the top fold, so only half of it is seen on each, as in the main photo.",
+    "The sponsor waves in the photos because of the folds. It is drawn straight, as its line is on the back.",
+    "The template has no raglan sleeves. The black piping is drawn where it goes on the shirt, and the seam of the template is still seen beside it.",
+    "The two white labels under the blue one cannot be read in the photo and are drawn without words. The number of the back shows through the cloth and is not drawn."
+  ]
+}
