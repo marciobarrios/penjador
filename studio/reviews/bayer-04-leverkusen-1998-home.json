@@ -22,5 +22,29 @@
     "isRightShirt": true,
     "guessed": [],
     "isRequestDone": null
+  },
+  {
+    "reviewer": "fix112-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e30998e03bf02617",
+    "photo": "dec99124130b7adc",
+    "shirt": "Bayer 04 Leverkusen 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second113-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e30998e03bf02617",
+    "photo": "dec99124130b7adc",
+    "shirt": "Bayer 04 Leverkusen 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
   }
 ]

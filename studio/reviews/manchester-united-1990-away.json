@@ -36,5 +36,29 @@
     "isRightShirt": true,
     "guessed": [],
     "isRequestDone": null
+  },
+  {
+    "reviewer": "second113-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d4fbdd71486b40e8",
+    "photo": "2e46789f823463ac",
+    "shirt": "Manchester United 1990-92 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix112-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d4fbdd71486b40e8",
+    "photo": "2e46789f823463ac",
+    "shirt": "Manchester United 1990-92 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
   }
 ]
