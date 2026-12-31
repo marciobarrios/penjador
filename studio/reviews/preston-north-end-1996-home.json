@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next274-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0ffb712a750f590d",
+    "photo": "fc1effd41b84d119",
+    "shirt": "Preston North End 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next276-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0ffb712a750f590d",
+    "photo": "fc1effd41b84d119",
+    "shirt": "Preston North End 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
