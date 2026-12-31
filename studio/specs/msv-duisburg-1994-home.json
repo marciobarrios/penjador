@@ -1,0 +1,316 @@
+{
+  "id": "msv-duisburg-1994-home",
+  "team": "MSV Duisburg",
+  "season": "1994-95",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Diadora",
+    "sponsor": "Götzen",
+    "colors": ["blue", "white"],
+    "pattern": "hoops"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f4f2ee"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#233f97",
+          "bars": [
+            [180, 82],
+            [352, 95],
+            [535.5, 88.5],
+            [715, 200]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#233f97",
+          "bars": [
+            [180, 86],
+            [353, 85.5],
+            [526.5, 92.5],
+            [713, 200]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/diadora-1994-duisburg-shoulders"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#233f97"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/diadora-1994-duisburg-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#2a4fa3",
+      "at": [9],
+      "width": 26
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1a2f78",
+      "at": [22],
+      "width": 1
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f4f2ee",
+          "at": [8.5],
+          "width": 3.4
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#16265f",
+          "at": [0.3999999999999999],
+          "width": 12.8
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f4f2ee",
+          "at": [8.5],
+          "width": 3.4
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#16265f",
+          "at": [0.3999999999999999],
+          "width": 12.8
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#274a9f",
+    "trims": [
+      {
+        "from": 0.79,
+        "to": 0.89,
+        "color": "#f4f2ee"
+      },
+      {
+        "from": 0.89,
+        "to": 1.1,
+        "color": "#18285f"
+      }
+    ],
+    "stand": {
+      "color": "#274a9f"
+    },
+    "placket": "#f4f2ee"
+  },
+  "inside": "#ebe8e3",
+  "pieces": [
+    {
+      "piece": "makers/diadora-1994-duisburg",
+      "x": 388,
+      "y": 236,
+      "width": 90
+    },
+    {
+      "piece": "crests/msv-duisburg-1994",
+      "x": 607,
+      "y": 221.5,
+      "width": 80
+    },
+    {
+      "piece": "sponsors/gotzen-1994-duisburg",
+      "x": 495,
+      "y": 308,
+      "width": 295,
+      "height": 70
+    },
+    {
+      "piece": "makers/diadora-1996-rapid-side-tag",
+      "x": 769,
+      "y": 590,
+      "width": 9.5,
+      "height": 52
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/m/msv-duisburg/old-msv-duisburg-football-shirt-s4917.html",
+    "https://de.wikipedia.org/wiki/Datei:Msv_duisburg_(2017).svg"
+  ],
+  "differences": [],
+  "notes": [
+    "The photos show long sleeves; they are drawn short. The band of triangles is where it is on the long ones, and the end (ribbed blue with a white line and a dark edge) is copied from the end of the long sleeve: no photo of the short ones was found.",
+    "The real shirt is longer than the template: every hoop is about 10% narrower than in the photo so that all of them fit, and the crest is a little smaller (0.14 of the chest instead of 0.15) to stay inside its hoop.",
+    "The small words of the ring of the crest are read from the bigger crest of the 1997-98 shirt (page 27848), which is the same; in the main photo they are blurred.",
+    "The page gives 1994 to 1997 for this shirt; the first season is used."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/diadora-1994-label",
+            "x": 503,
+            "y": 155,
+            "width": 40
+          }
+        ],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1d3585",
+            "width": 7,
+            "path": "M464 215L505 273L563 199"
+          },
+          {
+            "type": "shape",
+            "color": "#1d3585",
+            "path": "M494 258L505 280L516 258L505 270Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#233f97",
+            "path": "M440 280.4H580V330H440Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1d3585",
+            "path": "M459 205L466 217L505 272L503 283L478 247L455 217Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1d3585",
+            "path": "M563 197L505 272L503 283L512 279L574 217L574 197Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8d7a66",
+            "path": "M551.9 220A4.6 4.6 0 1 0 561.1 220A4.6 4.6 0 1 0 551.9 220Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cdbba4",
+            "path": "M553.1 220A3.4 3.4 0 1 0 559.9 220A3.4 3.4 0 1 0 553.1 220Z"
+          },
+          {
+            "type": "shape",
+            "color": "#5d4d3f",
+            "path": "M555.3 220A1.2 1.2 0 1 0 557.7 220A1.2 1.2 0 1 0 555.3 220Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1d3585",
+            "path": "M496 258.5L505 284L514 258.5Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/diadora-1994-label",
+            "x": 499,
+            "y": 120,
+            "width": 38
+          }
+        ],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1d3585",
+            "width": 5,
+            "path": "M452 160L501 219L547 148"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1d3585",
+            "path": "M430 110H570V240H430Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1d3585",
+            "path": "M547 148L501 219L508 219L564 168L570 160L570 148Z"
+          },
+          {
+            "type": "line",
+            "color": "#1d3585",
+            "width": 5,
+            "path": "M546 172L556 155"
+          },
+          {
+            "type": "shape",
+            "color": "#8d7a66",
+            "path": "M540.4 164A4.6 4.6 0 1 0 549.6 164A4.6 4.6 0 1 0 540.4 164Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cdbba4",
+            "path": "M541.6 164A3.4 3.4 0 1 0 548.4 164A3.4 3.4 0 1 0 541.6 164Z"
+          },
+          {
+            "type": "shape",
+            "color": "#5d4d3f",
+            "path": "M543.8 164A1.2 1.2 0 1 0 546.2 164A1.2 1.2 0 1 0 543.8 164Z"
+          }
+        ]
+      }
+    ]
+  }
+}

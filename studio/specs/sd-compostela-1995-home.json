@@ -1,0 +1,222 @@
+{
+  "id": "sd-compostela-1995-home",
+  "team": "SD Compostela",
+  "season": "1995-96",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Zico",
+    "sponsor": "Escuris",
+    "colors": ["white", "skyblue"],
+    "pattern": "halves"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f6f5f6"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/zico-1995-compostela-body"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f6f5f6"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/zico-1995-compostela-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#a9b7c4",
+      "at": [17],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f4f2f3",
+    "stand": {
+      "color": "#f4f2f3"
+    },
+    "placket": "#93c8e4"
+  },
+  "inside": "#e6e3e4",
+  "pieces": [
+    {
+      "piece": "makers/zico-1995-compostela",
+      "x": 362,
+      "y": 290,
+      "width": 46
+    },
+    {
+      "piece": "crests/sd-compostela-1995",
+      "x": 617,
+      "y": 270,
+      "width": 67,
+      "height": 121
+    },
+    {
+      "piece": "sponsors/escuris-1995-compostela",
+      "x": 477,
+      "y": 432,
+      "width": 350
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/lfp-1995-compostela-sleeve",
+      "x": 148,
+      "y": 114,
+      "width": 60,
+      "rotate": 79
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/s/sd-compostela/old-sd-compostela-football-shirt-s36455.html",
+    "https://www.oldfootballshirts.com/en/teams/s/sd-compostela/old-sd-compostela-football-shirt-s34309.html",
+    "https://www.oldfootballshirts.com/en/teams/s/sd-compostela/old-sd-compostela-football-shirt-s68600.html",
+    "https://en.wikipedia.org/wiki/File:SD_Compostela_logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "In the main photo a fold down the middle hides the r of the sponsor and part of the chest: the letters, and the sizes of what is on the chest, come from the photo of the 1994-95 entry (page 34309), which is the same shirt.",
+    "The words and swooshes in the blue are read from the 1994-96 shirt without a sponsor (page 68600), which has the same cloth; in the main photo they are very faint. How often they repeat is approximate, and so is the shine of the small swooshes.",
+    "The badge of the league is only on the sleeve where the main photo shows it, the blue one.",
+    "The real shirt is longer than the template, so the crest, the maker and the sponsor are a little closer to the neck."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/zico-1995-compostela-neck-label",
+            "x": 504,
+            "y": 170,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d3e8f3",
+            "width": 1.3,
+            "path": "M443 200L489 309M449 200L493 300M455 200L497 292M461 200L501 284M467 200L505 280M560 190L489 312M568 190L497 312M576 190L505 312M584 190L513 312M592 190L521 312M600 190L529 312"
+          },
+          {
+            "type": "line",
+            "color": "#f2f5f7",
+            "width": 2.2,
+            "path": "M564 196L503 275L488 304"
+          },
+          {
+            "type": "shape",
+            "color": "#b9b0b8",
+            "path": "M460.4 231A4.6 4.6 0 1 0 469.6 231A4.6 4.6 0 1 0 460.4 231Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3eef1",
+            "path": "M461.5 231A3.5 3.5 0 1 0 468.5 231A3.5 3.5 0 1 0 461.5 231Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "makers/zico-1995-compostela-collar",
+            "x": 405,
+            "y": 192,
+            "width": 46,
+            "rotate": 72
+          },
+          {
+            "piece": "makers/zico-1995-compostela-collar",
+            "x": 610.5,
+            "y": 187,
+            "width": 46,
+            "rotate": -50
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/zico-1995-compostela-neck-label",
+            "x": 500,
+            "y": 125,
+            "width": 44
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#93c8e4",
+            "path": "M455 150L502 219L502 240L428 172L428 150Z"
+          },
+          {
+            "type": "line",
+            "color": "#d3e8f3",
+            "width": 1.3,
+            "path": "M432 170L500 236M439 168L501 230M446 166L501 224M452 162L502 220"
+          },
+          {
+            "type": "shape",
+            "color": "#b9b0b8",
+            "path": "M450.4 172A4.6 4.6 0 1 0 459.6 172A4.6 4.6 0 1 0 450.4 172Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3eef1",
+            "path": "M451.5 172A3.5 3.5 0 1 0 458.5 172A3.5 3.5 0 1 0 451.5 172Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f2f5f7",
+            "width": 2.2,
+            "path": "M548 150L502 218"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "makers/zico-1995-compostela-collar",
+            "x": 408,
+            "y": 146,
+            "width": 46,
+            "rotate": 68
+          },
+          {
+            "piece": "makers/zico-1995-compostela-collar",
+            "x": 590.5,
+            "y": 139,
+            "width": 46,
+            "rotate": -50
+          }
+        ]
+      }
+    ]
+  }
+}
