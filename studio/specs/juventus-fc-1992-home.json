@@ -1,0 +1,221 @@
+{
+  "id": "juventus-fc-1992-home",
+  "team": "Juventus FC",
+  "season": "1992-93",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7f8f9"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#141415",
+      "bars": [
+        [175, 42],
+        [259, 42],
+        [343, 42],
+        [427, 42],
+        [511, 42],
+        [595, 42],
+        [679, 42],
+        [763, 42]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#141415",
+      "path": "M323 276H657V356H323Z"
+    },
+    {
+      "type": "line",
+      "color": "#d5d8dc",
+      "width": 0.8,
+      "path": "M200 755H790M200 762H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7f8f9"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#141415",
+      "at": [43, 127, 211],
+      "width": 42
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kappa-1992-juventus"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8b8d92",
+      "at": [22, 27],
+      "width": 0.8,
+      "opacity": 0.6
+    }
+  ],
+  "collar": {
+    "color": "#f7f8f9",
+    "stand": {
+      "color": "#f7f8f9"
+    }
+  },
+  "inside": "#f7f8f9",
+  "pieces": [
+    {
+      "piece": "sponsors/danone-1992",
+      "x": 491,
+      "y": 316,
+      "width": 312
+    },
+    {
+      "piece": "patterns/kappa-1992-juventus",
+      "x": 487.5,
+      "y": 400,
+      "width": 1875
+    },
+    {
+      "piece": "makers/kappa-omini",
+      "x": 411,
+      "y": 236,
+      "width": 53,
+      "color": "#148a4d",
+      "outline": {
+        "color": "#0d3b22",
+        "width": 0.5
+      }
+    },
+    {
+      "piece": "crests/juventus-stars",
+      "x": 571,
+      "y": 236,
+      "width": 50
+    }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/1992%E2%80%9393_Juventus_FC_season"],
+  "differences": [],
+  "notes": [
+    "Main photo: 44267 of the page of the shirt, short sleeves and laid flat. The shirt was worn in 1992-93 and 1993-94.",
+    "The woven motif (chains of small diamonds, a lone diamond, the two figures of Kappa and a small oval crest, one row upright and the next upside down) is drawn from the back of the second photo of the mannequin, the only one where all of it is seen. Its size against the stripes comes from the shirts laid flat.",
+    "The body of the template is wide at the shoulders, so there is a white stripe between the last black one and the sleeve seam. On the real shirt that black stripe reaches the seam above the armpit and the white one only shows below it.",
+    "The leaves of the collar belong to the template and are a little closer together than the real ones.",
+    "One photo of the page shows a shirt with a white edge on the sleeves and no sponsor, and others have long sleeves. The drawing follows the short-sleeved shirt with the sponsor, whose sleeves have no band at the end.",
+    "The small patch over the label with the size is left out."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#999da3",
+            "path": "M434 140H476V280H434Z"
+          },
+          {
+            "type": "shape",
+            "color": "#999da3",
+            "path": "M517 140H559V280H517Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f8f9",
+            "path": "M420 140H584V146L577 149.5L560 153L530 156.5L500 157.5L480 157L450 154.5L428 150Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1992-juventus-label",
+            "x": 499,
+            "y": 174,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#141415",
+            "path": "M517 215H558V320H517Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f8f9",
+            "path": "M558 215H575V320H558Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f8f9",
+            "path": "M476 215H517V320H476Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f8f9",
+            "path": "M440 205L448 224L476 287H517L560 226L566 205Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9ccd1",
+            "width": 0.9,
+            "path": "M505 275L488 296L504 311L519 285"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#999da3",
+            "path": "M438 90H480V240H438Z"
+          },
+          {
+            "type": "shape",
+            "color": "#999da3",
+            "path": "M523 90H565V240H523Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f8f9",
+            "path": "M436 80H570V96L550 103L530 108L500 110.5L470 108L450 104L436 99Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1992-juventus-label",
+            "x": 501.5,
+            "y": 127,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c9ccd1",
+            "width": 0.9,
+            "path": "M491 225L501 237L513 226L524 210"
+          }
+        ]
+      }
+    ]
+  }
+}
