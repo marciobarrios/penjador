@@ -1,0 +1,285 @@
+{
+  "id": "germany-1994-home",
+  "team": "Germany",
+  "season": "1994-96",
+  "kind": "home",
+  "status": "draft",
+  "cut": "v",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7f6f2"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1994-germany-monograms",
+      "opacity": 0.34
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-germany-diamonds",
+          "moved": {
+            "from": [0, 0],
+            "to": [6.5, 0],
+            "rotate": 0
+          }
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1994-germany-diamonds"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7f6f2"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1994-germany-monograms",
+      "opacity": 0.34
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1994-germany-diamonds"
+    }
+  ],
+  "collar": {
+    "color": "#cf1b2a",
+    "trims": [
+      {
+        "from": 0,
+        "to": 0.5,
+        "color": "#cf1b2a"
+      },
+      {
+        "from": 0.5,
+        "to": 1,
+        "color": "#f6a81c"
+      }
+    ],
+    "stand": {
+      "color": "#17171c",
+      "trims": [
+        {
+          "from": 0.66,
+          "to": 1,
+          "color": "#f6a81c"
+        }
+      ]
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17171c",
+            "path": "M362 95L364 112L374 137L388 166L410 200L440 240L560 240L590 200L612 166L626 137L636 112L638 95Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6a81c",
+            "path": "M440 240H560V275H440Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17171c",
+            "path": "M480.5 239.5H519.5V261C508 254 492 254 480.5 261Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cf1b2a",
+            "width": 13,
+            "path": "M407 74C402 95 402 122 409 149"
+          },
+          {
+            "type": "line",
+            "color": "#cf1b2a",
+            "width": 13,
+            "path": "M593 74C598 95 598 122 591 149"
+          },
+          {
+            "type": "line",
+            "color": "#f6a81c",
+            "width": 14,
+            "path": "M421 74C418 100 423 130 436 156"
+          },
+          {
+            "type": "line",
+            "color": "#f6a81c",
+            "width": 14,
+            "path": "M579 74C582 100 577 130 564 156"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/germany-1994-monogram",
+            "x": 424,
+            "y": 168,
+            "width": 13,
+            "color": "#f4f1ee"
+          },
+          {
+            "piece": "crests/germany-1994-monogram",
+            "x": 576,
+            "y": 168,
+            "width": 13,
+            "color": "#f4f1ee"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1995-liverpool-label",
+            "x": 500,
+            "y": 152,
+            "width": 32
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17171c",
+            "path": "M388 80L402 122L422 162L446 199L454 208L546 208L554 199L578 162L598 122L612 80Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6a81c",
+            "path": "M440 208H560V240H440Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17171c",
+            "path": "M480.5 207.5H519.5V226C508 219.5 492 219.5 480.5 226Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6a81c",
+            "path": "M418.5 80H447V96L425 97ZM581.5 80H553V96L575 97Z"
+          },
+          {
+            "type": "line",
+            "color": "#f6a81c",
+            "width": 7.5,
+            "path": "M434 86L455 128"
+          },
+          {
+            "type": "line",
+            "color": "#f6a81c",
+            "width": 7.5,
+            "path": "M566 86L545 128"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/germany-1994-monogram",
+            "x": 446,
+            "y": 147,
+            "width": 9,
+            "color": "#f4f1ee"
+          },
+          {
+            "piece": "crests/germany-1994-monogram",
+            "x": 554,
+            "y": 147,
+            "width": 9,
+            "color": "#f4f1ee"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1995-liverpool-label",
+            "x": 500,
+            "y": 142,
+            "width": 25
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#ecebe6",
+  "pieces": [
+    {
+      "piece": "makers/adidas-word",
+      "x": 379,
+      "y": 391,
+      "width": 94,
+      "color": "#17171c"
+    },
+    {
+      "piece": "crests/germany-1994",
+      "x": 605,
+      "y": 386,
+      "width": 83
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/germany-1994-monogram",
+      "x": 97,
+      "y": 158,
+      "width": 25,
+      "rotate": 80
+    },
+    {
+      "piece": "crests/germany-1994-monogram",
+      "x": 878,
+      "y": 158,
+      "width": 25,
+      "rotate": -80
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/g/germany/old-germany-football-shirt-s2610.html"],
+  "differences": [],
+  "notes": [
+    "The badges and numbers that some of the photos show were added to those shirts and are not drawn.",
+    "The DFB monogram woven into the cloth is very faint on the photos and is drawn slightly stronger so that it can be seen.",
+    "The small text of the neck label cannot be read on the photos and is only suggested.",
+    "The photos show no more of the sleeves than hanging or folded ones; they are drawn open and flat."
+  ]
+}
