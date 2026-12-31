@@ -1,0 +1,82 @@
+[
+  {
+    "reviewer": "first204-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3d9fd720dce648d1",
+    "photo": "66359702b66166a7",
+    "shirt": "Austria 1990-92 home",
+    "found": [
+      "Neck label: the real Puma label is white, as white as the shirt, with black PUMA; generated is a clearly grey rectangle (both pictures). Minor.",
+      "Catalogue: pattern is \"solid\", but seen from afar the shirt is white with a fan of black stripes (rays) over most of the front; \"stripes\" is the closest value (spec, not the pictures; judgement call)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next209-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2fdc04ce9da68cd5",
+    "photo": "66359702b66166a7",
+    "shirt": "Austria 1990-92 home",
+    "found": [
+      "Sleeve bands (3d): the black band is about 0.077 of chest wide against about 0.054 on the real shirt, roughly 40% too wide (the photo picture, about 0.06, is close)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next215-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c6ac2229238cc581",
+    "photo": "66359702b66166a7",
+    "shirt": "Austria 1990-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next218-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c6ac2229238cc581",
+    "photo": "66359702b66166a7",
+    "shirt": "Austria 1990-92 home",
+    "found": [
+      "collar, photo and 3d: the real V neck ends above the crest (its bottom is about 0.045 of the chest higher than the top of the shield, level with the word PUMA); in the photo picture it comes down to the top of the shield and in 3D slightly below it, so the black V is clearly deeper.",
+      "sleeve ends, photo: the real black cuff band is about 0.055-0.065 of the chest wide; in the photo picture it is about 0.075-0.08, visibly heavier (3D is close)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next222-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "98c191f8570fb496",
+    "photo": "66359702b66166a7",
+    "shirt": "Austria 1990-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next226-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "98c191f8570fb496",
+    "photo": "66359702b66166a7",
+    "shirt": "Austria 1990-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
