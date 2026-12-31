@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "fifth181-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "130d1006b5a25388",
+    "photo": "5e02d3a2cbf36333",
+    "shirt": "SC Corinthians Paulista 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second183-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "130d1006b5a25388",
+    "photo": "5e02d3a2cbf36333",
+    "shirt": "SC Corinthians Paulista 1990 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

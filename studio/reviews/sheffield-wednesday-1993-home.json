@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "fifth181-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0e31bb94d9f95744",
+    "photo": "901631a27f31ab73",
+    "shirt": "Sheffield Wednesday 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second183-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0e31bb94d9f95744",
+    "photo": "901631a27f31ab73",
+    "shirt": "Sheffield Wednesday 1993-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
