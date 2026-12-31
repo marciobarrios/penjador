@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "next256-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f3e884a52c7b30e4",
+    "photo": "36ffc6103da966c3",
+    "shirt": "SBV Vitesse 1997-98 home",
+    "found": [
+      "Yellow cloth that closes the V neck (photo and 3d): on the real shirt (both reference photos) its two yellow flaps cross, so its upper edge makes a V with a visible overlap seam, in both pictures it is a flat yellow panel with a straight horizontal upper edge."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next259-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e5fb7a04f45721a4",
+    "photo": "36ffc6103da966c3",
+    "shirt": "SBV Vitesse 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next262-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e5fb7a04f45721a4",
+    "photo": "36ffc6103da966c3",
+    "shirt": "SBV Vitesse 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
