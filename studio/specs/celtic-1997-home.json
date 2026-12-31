@@ -55,6 +55,26 @@
           }
         }
       ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1997-celtic-tape-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1997-celtic-tape-3d"
+        }
+      ]
     }
   ],
   "collar": {
