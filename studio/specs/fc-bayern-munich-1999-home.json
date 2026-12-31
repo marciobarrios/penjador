@@ -67,7 +67,7 @@
       "type": "shoulder-lines",
       "color": "#a8283f",
       "at": [14, 34, 54],
-      "width": 13.0
+      "width": 13
     },
     {
       "type": "shoulder-lines",
@@ -155,7 +155,7 @@
       "type": "shoulder-lines",
       "color": "#a8283f",
       "at": [14, 34, 54],
-      "width": 13.0
+      "width": 13
     },
     {
       "type": "shoulder-lines",
@@ -374,6 +374,7 @@
   "notes": [
     "The small tag sewn into the right side seam is left out: it sticks out of the outline of the shirt, where the templates cannot draw.",
     "The rounded hem with its navy binding is drawn inside the straight outline of the templates, so the red of the longer back shows at both corners.",
-    "The league and Champions League badges of some shirts are left out: the main photo has none."
+    "The league and Champions League badges of some shirts are left out: the main photo has none.",
+    "The crest is turned clockwise on some photos, lettering included (about 10 degrees on 1999 photo 4, 2 or 3 on the 1997 main photo): with its lettering level, the lozenges lean about 14.5 degrees, as drawn."
   ]
 }
