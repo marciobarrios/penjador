@@ -1,0 +1,44 @@
+[
+  {
+    "reviewer": "g29-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2beb312719071a4c",
+    "photo": "6d3833414e6d1e41",
+    "shirt": "Olympique de Marseille 1990-91 home",
+    "found": [
+      "Sleeve blue design (photo and 3d): real = a half-oval (lens) blue panel along the armhole, from the shoulder to the armpit, plus one broad blue band that starts at that panel and crosses the sleeve about at right angles to it, joined to it like a T (main photo front view; .2 and .4 the same). Generated = two separate fanned blue stripes running almost parallel to the armhole from the top edge to the underarm, with a full white wedge between them, so the band never joins the panel. Draw the lens panel and the band joined to it, crossing the sleeve.",
+      "Crest (photo and 3d): the real OM monogram has heavy, wide M strokes of similar weight on both sides; ours are clearly thinner, the right-hand leg especially is a thin sliver, so the crest reads lighter than the real one. Thicken the letter strokes."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix99-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6656b0f859a23ed0",
+    "photo": "6d3833414e6d1e41",
+    "shirt": "Olympique de Marseille 1990-91 home",
+    "found": [
+      "sleeve design (both, both sleeves): the real one is built of straight-edged blue shapes: a narrow vertical blue strip that runs down the armhole seam from the shoulder to a rounded tip near the armpit, plus two straight blue bands that cross the sleeve like rings (parallel to the cuff), separated by a white band of similar width, ending square against the strip (photos 1-4). The photo and 3d pictures instead have two curved swooshes that merge into a V at the armpit around a pointed leaf-shaped white area: no straight bands, no square corners and no separate armhole strip.",
+      "collar colour (both): the real collar is white like the body, with a red and a blue line (photos 2-4; the cream cast of the main photo is its warm light, which tints the cuffs too). The photo and 3d pictures have an ivory/cream collar that stands out against the white body, and the red line is an orange-brick red."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second97-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "50f148154b840d18",
+    "photo": "6d3833414e6d1e41",
+    "shirt": "Olympique de Marseille 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
