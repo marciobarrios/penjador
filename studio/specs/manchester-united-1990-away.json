@@ -40,7 +40,7 @@
     },
     {
       "type": "shoulder-lines",
-      "color": "#2b2f7e",
+      "color": "#262e6a",
       "at": [-16, 5.5],
       "width": 11.5
     },
@@ -53,38 +53,22 @@
   ],
   "sleeves": [
     {
-      "type": "group",
-      "clip": {
-        "x": -450,
-        "width": 940
-      },
+      "type": "only",
+      "picture": "photo",
       "layers": [
         {
           "type": "pattern",
-          "piece": "patterns/adidas-1990-snowflake",
-          "moved": {
-            "from": [490, 232],
-            "to": [148, 206],
-            "rotate": 79
-          }
+          "piece": "patterns/adidas-1990-snowflake-sleeves-photo"
         }
       ]
     },
     {
-      "type": "group",
-      "clip": {
-        "x": 490,
-        "width": 935
-      },
+      "type": "only",
+      "picture": "3d",
       "layers": [
         {
           "type": "pattern",
-          "piece": "patterns/adidas-1990-snowflake",
-          "moved": {
-            "from": [490, 232],
-            "to": [827, 206],
-            "rotate": -79
-          }
+          "piece": "patterns/adidas-1990-snowflake-sleeves-3d"
         }
       ]
     },
@@ -102,7 +86,7 @@
     },
     {
       "type": "shoulder-lines",
-      "color": "#2b2f7e",
+      "color": "#262e6a",
       "at": [5.5],
       "width": 11.5
     },
@@ -121,7 +105,7 @@
         {
           "from": 0.8,
           "to": 1,
-          "color": "#2b2f7e"
+          "color": "#262e6a"
         }
       ]
     }
@@ -133,7 +117,7 @@
       "x": 396,
       "y": 247,
       "width": 51,
-      "color": "#c62a38"
+      "color": "#b92a3d"
     },
     {
       "piece": "crests/manchester-united-1990",
@@ -159,6 +143,7 @@
   "differences": [],
   "notes": [
     "The cloth is drawn from the main photo: one repeat was measured on it and drawn again, fade and speckle included. Where each star falls follows that photo; it changes a little from one shirt to another.",
+    "The print of the sleeves is turned a quarter of a turn from the body, square to the tape, as measured on the main photo and on photos 2 and 11. The sleeves of the template hang lower than in those photos, so its rows look flatter in the picture.",
     "The league patches of some photos are left out. In the main photo the trefoil has worn off, so its place, size and colour come from the others.",
     "The face of the devil and the smallest details of the badge (boots, ship) are too small in the photos to be exact.",
     "The small print of the label inside the neck cannot be read; it is drawn as lines."
@@ -230,24 +215,24 @@
           },
           {
             "type": "line",
-            "color": "#2b2f7e",
+            "color": "#262e6a",
             "width": 8,
             "path": "M422.0 78.0L421.8 81.6L421.6 85.3L421.4 89.0L421.3 92.6L421.2 96.4L421.1 100.1L421.1 103.9L421.2 107.7L421.4 111.6L421.7 115.5L422.1 119.5L422.6 123.6L423.2 127.8L424.0 132.0L425.8 138.0L428.5 144.8L432.1 152.4L436.5 160.5L441.5 169.1L447.0 178.1L453.1 187.4L459.5 196.8L466.2 206.3L473.0 215.8L480.0 225.1L487.0 234.1L493.8 242.8L500.5 251.0"
           },
           {
             "type": "line",
-            "color": "#2b2f7e",
+            "color": "#262e6a",
             "width": 8,
             "path": "M579.0 78.0L579.2 81.6L579.4 85.3L579.6 89.0L579.7 92.6L579.8 96.4L579.9 100.1L579.9 103.9L579.8 107.7L579.6 111.6L579.3 115.5L578.9 119.5L578.4 123.6L577.8 127.8L577.0 132.0L575.2 138.0L572.5 144.8L568.9 152.4L564.5 160.5L559.5 169.1L554.0 178.1L547.9 187.4L541.5 196.8L534.8 206.3L528.0 215.8L521.0 225.1L514.0 234.1L507.2 242.8L500.5 251.0"
           },
           {
             "type": "shape",
-            "color": "#2b2f7e",
+            "color": "#262e6a",
             "path": "M420.0 79.0L431.0 82.0L431.0 91.5L424.0 91.0Z"
           },
           {
             "type": "shape",
-            "color": "#2b2f7e",
+            "color": "#262e6a",
             "path": "M581.0 79.0L570.0 82.0L570.0 91.5L577.0 91.0Z"
           }
         ]
@@ -330,24 +315,24 @@
           },
           {
             "type": "line",
-            "color": "#2b2f7e",
+            "color": "#262e6a",
             "width": 7,
             "path": "M434.0 86.0L434.7 87.7L435.3 89.5L436.1 91.3L436.8 93.1L437.6 94.9L438.4 96.8L439.2 98.6L440.1 100.5L441.0 102.4L442.0 104.3L442.9 106.2L443.9 108.1L444.9 110.1L446.0 112.0L448.7 117.5L451.8 123.7L455.2 130.6L458.8 137.9L462.6 145.7L466.6 153.7L470.8 162.0L475.0 170.4L479.2 178.8L483.5 187.2L487.8 195.4L492.0 203.3L496.1 210.9L500.0 218.0"
           },
           {
             "type": "line",
-            "color": "#2b2f7e",
+            "color": "#262e6a",
             "width": 7,
             "path": "M566.0 86.0L565.3 87.7L564.7 89.5L563.9 91.3L563.2 93.1L562.4 94.9L561.6 96.8L560.8 98.6L559.9 100.5L559.0 102.4L558.0 104.3L557.1 106.2L556.1 108.1L555.1 110.1L554.0 112.0L551.3 117.5L548.2 123.7L544.8 130.6L541.2 137.9L537.4 145.7L533.4 153.7L529.2 162.0L525.0 170.4L520.8 178.8L516.5 187.2L512.2 195.4L508.0 203.3L503.9 210.9L500.0 218.0"
           },
           {
             "type": "shape",
-            "color": "#2b2f7e",
+            "color": "#262e6a",
             "path": "M434.0 88.0L446.0 90.0L446.0 97.6L440.0 97.0Z"
           },
           {
             "type": "shape",
-            "color": "#2b2f7e",
+            "color": "#262e6a",
             "path": "M566.0 88.0L554.0 90.0L554.0 97.6L560.0 97.0Z"
           }
         ]

@@ -15,9 +15,9 @@
       "direction": "vertical",
       "color": "#24298f",
       "bars": [
-        [200, 121],
-        [434, 113],
-        [660, 121]
+        [233, 103],
+        [439, 102],
+        [644, 103]
       ]
     },
     {
@@ -394,15 +394,15 @@
   "pieces": [
     {
       "piece": "makers/massana-1987",
-      "x": 366,
+      "x": 386,
       "y": 250,
-      "width": 56
+      "width": 54
     },
     {
       "piece": "crests/espanyol-1987",
-      "x": 606,
+      "x": 592.5,
       "y": 222,
-      "width": 86
+      "width": 82
     }
   ],
   "sources": ["https://www.oldfootballshirts.com/en/teams/e/espanyol/old-espanyol-football-shirt-s2286.html"],

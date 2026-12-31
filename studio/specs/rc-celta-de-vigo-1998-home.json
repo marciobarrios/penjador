@@ -32,10 +32,28 @@
           "opacity": 0.75
         },
         {
-          "type": "line",
-          "color": "#11131f",
-          "width": 3.4,
-          "path": "M72 203C100 214 160 238 226 262"
+          "type": "only",
+          "picture": "photo",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#11131f",
+              "width": 3.4,
+              "path": "M72 203C100 214 160 238 226 262"
+            }
+          ]
+        },
+        {
+          "type": "only",
+          "picture": "3d",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#11131f",
+              "width": 3.4,
+              "path": "M205 253.5C218 250 232 246 262 239.5"
+            }
+          ]
         }
       ]
     },
@@ -58,10 +76,28 @@
           "opacity": 0.75
         },
         {
-          "type": "line",
-          "color": "#11131f",
-          "width": 3.4,
-          "path": "M72 203C100 214 160 238 226 262"
+          "type": "only",
+          "picture": "photo",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#11131f",
+              "width": 3.4,
+              "path": "M72 203C100 214 160 238 226 262"
+            }
+          ]
+        },
+        {
+          "type": "only",
+          "picture": "3d",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#11131f",
+              "width": 3.4,
+              "path": "M170 262L205 253.5C218 250 232 246 262 239.5"
+            }
+          ]
         }
       ]
     },
@@ -95,7 +131,7 @@
       "type": "line",
       "color": "#11131f",
       "width": 3.4,
-      "path": "M909 201C875 213 815 236 749 262L699 281"
+      "path": "M909 201C875 213 815 236 749 262L680 288.2"
     },
     {
       "type": "cuff-lines",
