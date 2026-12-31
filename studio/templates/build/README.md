@@ -78,6 +78,13 @@ once, after `mitre.py`, on the cuts that need it:
 python calm.py ../data/3d-v ../data/3d-crew ../data/3d-grandad
 ```
 
+`loosen.py` makes from each cut with short sleeves another template whose sleeves end wide open, for the specs with
+`looseSleeves`. Run it last, also after `closed.py` and `mock.py`, when one of these templates changes:
+
+```sh
+for cut in v crew grandad polo mock; do python loosen.py ../data/3d-$cut ../data/3d-$cut-loose; done
+```
+
 The simulations in use: `crew` 2 -.02 .9, `v` 2 -.016 .7, `polo` 2 -.02 .8 and `long` 2 -.02 .6, all with 5 and 18 at the end.
 
 ## The high round neck

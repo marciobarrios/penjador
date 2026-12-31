@@ -152,6 +152,11 @@ export const specSchema = z.strictObject({
   /** Only a person who has looked at both pictures moves it to approved. */
   status: z.enum(["draft", "approved"]),
   cut: z.enum(CUTS),
+  /**
+   * The short sleeves of the 3D picture end open. Every new shirt has it. The ones drawn before 2027 do not, because
+   * their pictures were already reviewed with the first templates, whose sleeves close a little at the end.
+   */
+  looseSleeves: z.literal(true).optional(),
   body: z.array(layer).min(1),
   sleeves: z.array(layer).min(1),
   collar: z.strictObject({
