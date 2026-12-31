@@ -213,11 +213,30 @@
             "color": "#f3f4f5",
             "path": "M466.8 257.3L524.2 257.3L524.2 315.1L466.8 315.1Z"
           }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/reebok-1997-ifk-goteborg-lion",
+            "x": 503.7,
+            "y": 294.0,
+            "width": 40.5,
+            "color": "#e4e6ea"
+          }
         ]
       },
       {
         "on": ["inside", "placket", "body"],
         "layers": [
+          {
+            "type": "shape",
+            "color": "#1a48b0",
+            "path": "M458 243L479 271L464 271Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a48b0",
+            "path": "M540 243L519 271L534 271Z"
+          },
           {
             "type": "shape",
             "color": "#eceef0",
@@ -397,11 +416,30 @@
             "color": "#f3f4f5",
             "path": "M475.1 192.0L529.6 192.0L529.6 246.8L475.1 246.8Z"
           }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/reebok-1997-ifk-goteborg-lion",
+            "x": 506.6,
+            "y": 225.8,
+            "width": 38.4,
+            "color": "#e4e6ea"
+          }
         ]
       },
       {
         "on": ["inside", "placket", "body"],
         "layers": [
+          {
+            "type": "shape",
+            "color": "#1a48b0",
+            "path": "M461 178L481 205L466 205Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a48b0",
+            "path": "M541 178L521 205L536 205Z"
+          },
           {
             "type": "shape",
             "color": "#eceef0",
@@ -589,9 +627,9 @@
     "The sleeve logos lie on the outer side of the sleeve, half behind when the shirt is laid flat. Here they are whole, a little nearer the front, so that they can be read.",
     "The patch says SVENSKA SPEL: no photo shows the whole word, only its middle and its ends in turns.",
     "The first letters of the label near the hem are hidden by a cuff in the main photo: they repeat those of the label inside the neck.",
-    "The lions woven in the white stripes are very faint in the photos; how often they repeat was measured on the middle stripe.",
     "The collar of the template is wider open than the real one: its leaves were drawn longer towards the middle.",
     "The next season's shirt has the same design with red in the Reebok logo and a white rim on the collar.",
-    "The small shield at the left of the lion has three crowns, two over one. At the size of the pictures they are only a few points wide, as dark blots, and so they are in most photos."
+    "The small shield at the left of the lion has three crowns, two over one. At the size of the pictures they are only a few points wide, as dark blots, and so they are in most photos.",
+    "The lions woven in the white stripes are very faint. They stand in the same rows in every white stripe, 0.7 of a stripe wide and one every 2.05 stripes, measured on photos 1 and 2 and on the back in photo 3. None can be made out between the letters of ICA, so none is drawn there."
   ]
 }
