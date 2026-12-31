@@ -18,8 +18,14 @@
       "color": "#f6f7f9"
     },
     {
-      "type": "pattern",
-      "piece": "patterns/mizuno-1996-reading-hoops"
+      "type": "only",
+      "picture": "photo",
+      "layers": [{ "type": "pattern", "piece": "patterns/mizuno-1996-reading-hoops" }]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [{ "type": "pattern", "piece": "patterns/mizuno-1996-reading-hoops-3d" }]
     }
   ],
   "sleeves": [
@@ -28,8 +34,14 @@
       "color": "#f6f7f9"
     },
     {
-      "type": "pattern",
-      "piece": "patterns/mizuno-1996-reading-sleeve-hoops"
+      "type": "only",
+      "picture": "photo",
+      "layers": [{ "type": "pattern", "piece": "patterns/mizuno-1996-reading-sleeve-hoops" }]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [{ "type": "pattern", "piece": "patterns/mizuno-1996-reading-sleeve-hoops-3d" }]
     },
     {
       "type": "cuff-lines",
@@ -234,22 +246,23 @@
     {
       "piece": "makers/mizuno-1996-reading",
       "x": 386,
-      "y": 268,
+      "y": 274,
       "width": 62,
       "height": 50
     },
     {
       "piece": "crests/reading-1996",
       "x": 626,
-      "y": 276,
-      "width": 108
+      "y": 278.5,
+      "width": 108,
+      "height": 125
     },
     {
       "piece": "sponsors/auto-trader-1994-reading",
       "x": 498,
-      "y": 374.5,
-      "width": 292,
-      "height": 94
+      "y": 396,
+      "width": 300,
+      "height": 96
     }
   ],
   "sources": [
@@ -258,8 +271,8 @@
   ],
   "differences": [],
   "notes": [
-    "The real shirt is longer than the template: the hoops are narrower than in the photo (0.19 of the chest instead of 0.23) so that all of them fit.",
-    "The photo shows long sleeves. The hoops of the short sleeves follow the upper part of those, and their plain white end is a guess: no photo of the short sleeves was found.",
+    "The real shirt is longer than the template: not all its hoops fit at their size (0.23 of the chest). The one with the crest keeps 0.22, so that the crest fits in it as in the photo, where its tip also just passes the lower edge; the ones below get smaller little by little, down to 0.17-0.19, and the white hem is shorter.",
+    "The photo shows long sleeves. The hoops of the short sleeves follow the upper part of those, and their plain white end is a guess: no photo of the short sleeves was found. The first one bends and ends at the armhole just above the hoop with the crest, as in the main photo, so the sleeve is white beside that hoop.",
     "The letters of the sponsor come from the 1994-96 shirt (page 3722), which has the same print, because a fold breaks them in the main photo.",
     "The dashed blue edge of the back hem, seen below the front in the photo, is not drawn: the template has no back hem.",
     "The white lines are parallel and at right angles to the hoops, as on the real cloth. The fan in the photos is how the shirt hangs: the hoops fall towards the sides by the same angle that the lines lean (both about 9 degrees at the left of the third hoop), and where a hoop goes level again, at the right edge, its lines are vertical. The hoops of the templates are straight, so their lines are too."

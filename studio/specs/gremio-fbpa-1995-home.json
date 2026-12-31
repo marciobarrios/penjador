@@ -416,11 +416,11 @@
   "inside": "#b6c6dc",
   "pieces": [
     {
-      "piece": "makers/penalty-1992",
-      "x": 372,
-      "y": 247,
-      "width": 82,
-      "height": 52,
+      "piece": "makers/penalty-1995-gremio",
+      "x": 374,
+      "y": 246.5,
+      "width": 84,
+      "height": 57,
       "color": "#1a181d"
     },
     {
@@ -444,6 +444,7 @@
   ],
   "differences": [],
   "notes": [
+    "The mark of Penalty was traced from the main photo: its triangle is 1.09 times as wide as the word there and 1.16 in photo 3, and goes past the Y. The whole mark is 0.9 of the white patch wide.",
     "The main photo was taken in warm light, which turns the white to cream and the black to brown. Whites, black and light blue are corrected with the photos of page 4803.",
     "The signatures on the shirt of the main photo are left out.",
     "Photos 3 and 4 are of the same design with another collar (straight lines) and other sleeves; the drawing follows the main photo.",

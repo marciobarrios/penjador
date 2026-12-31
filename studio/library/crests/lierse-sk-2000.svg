@@ -3,4 +3,8 @@
 <path d="M118 514H354V752H166C140 676 124 600 118 514ZM354 752H542C500 870 440 970 354 1060Z" fill="#ead92a"/><path d="M354 752H166M354 752V1060M354 514V752H542" fill="none" stroke="#e6dfa0" stroke-width="7"/>
 <path d="M56 500H652" stroke="#e6dfa0" stroke-width="13"/>
 <text font-family="Liberation Sans, Arial" font-weight="700" font-size="86" fill="#e6dfa0" text-anchor="middle" x="354" y="440" textLength="520" lengthAdjust="spacingAndGlyphs">K. LIERSE S.K.</text>
-<g fill="none" stroke="#e6d85a" stroke-width="13"><path d="M262 318Q354 288 446 318M270 292Q354 262 438 292M262 300C240 270 226 230 236 212C262 190 300 200 312 264M446 300C468 270 482 230 472 212C446 190 408 200 396 264M354 262V176M312 264C308 210 330 180 354 176C378 180 400 210 396 264"/><path d="M354 90V170M330 112H378" stroke-width="12"/></g></svg>
+<path d="M266 294L254 226Q236 192 246 168Q262 140 302 147Q328 137 354 142Q380 137 406 147Q446 140 462 168Q472 192 454 226L442 294Q354 264 266 294Z" fill="#d9c94e"/>
+<g fill="#17130f"><path d="M268 194Q270 176 288 174L281 222Q268 210 268 194ZM313 168Q328 160 343 161L346 176L323 226L305 214Z"/><g transform="matrix(-1 0 0 1 708 0)"><path d="M268 194Q270 176 288 174L281 222Q268 210 268 194ZM313 168Q328 160 343 161L346 176L323 226L305 214Z"/></g></g>
+<g fill="none"><path d="M262 266Q354 236 446 266" stroke="#17130f" stroke-width="7"/><path d="M267 287Q354 258 441 287" stroke="#f0e7a6" stroke-width="10"/><path d="M252 172Q268 150 302 155M456 172Q440 150 406 155M322 152Q354 146 386 152" stroke="#f0e7a6" stroke-width="7"/></g>
+<g fill="#f0e7a6"><circle cx="298" cy="241" r="7"/><circle cx="326" cy="234" r="7"/><circle cx="354" cy="231" r="7"/><circle cx="382" cy="234" r="7"/><circle cx="410" cy="241" r="7"/><path d="M354 168L364 206H344Z"/></g>
+<circle cx="354" cy="124" r="13" fill="#d9c94e" stroke="#f0e7a6" stroke-width="5"/><path d="M354 80V110M340 93H368" fill="none" stroke="#f0e7a6" stroke-width="9"/></svg>
