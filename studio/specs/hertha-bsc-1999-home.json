@@ -1,0 +1,295 @@
+{
+  "id": "hertha-bsc-1999-home",
+  "team": "Hertha BSC",
+  "season": "1999-00",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Nike",
+    "sponsor": "Die Continentale",
+    "colors": ["blue", "white"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f6f6f4"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#2a45a6",
+      "bars": [[427, 126]]
+    },
+    {
+      "type": "shape",
+      "color": "#2a45a6",
+      "path": "M150 0L318 0L315 300L306 800L150 800Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2a45a6",
+      "path": "M662 0L800 0L800 800L674 800L665 300Z"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 150,
+        "width": 156
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-2000-mesh",
+          "opacity": 0.25
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 674,
+        "width": 130
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-2000-mesh",
+          "opacity": 0.25
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#dcdde4",
+      "width": 1,
+      "path": "M320.500 60L317.500 300L308.500 800M659.500 60L662.500 300L671.500 800"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f6f4",
+      "at": [18],
+      "width": 52
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f6f4",
+      "at": [-22],
+      "width": 50
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#d3d4da",
+      "at": [43.5],
+      "width": 1
+    },
+    {
+      "type": "line",
+      "color": "#8f9cd0",
+      "width": 0.9,
+      "path": "M200 766H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#2a45a6"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f6f4",
+      "at": [18],
+      "width": 54
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f6f4",
+      "at": [-22],
+      "width": 50
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#a9b2dc",
+      "at": [12],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#2a45a6",
+    "trims": [
+      {
+        "from": -0.1,
+        "to": 0.45,
+        "color": "#f6f6f4"
+      }
+    ],
+    "stand": {
+      "color": "#2a45a6"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a45a6",
+            "path": "M380 70H436V101L424 99L413 103L409 110L398 106L392 100Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2a45a6",
+            "path": "M620 70H564V101L576 99L587 103L591 110L602 106L608 100Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2a2f45",
+            "width": 7,
+            "path": "M430 121Q500 126 570 121"
+          },
+          {
+            "type": "line",
+            "color": "#dfe1e8",
+            "width": 1.6,
+            "path": "M430 121Q500 126 570 121"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-1999-hertha-label",
+            "x": 500,
+            "y": 150,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#182a78",
+            "width": 1.2,
+            "path": "M500 218V241"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2a45a6",
+            "path": "M423 80H448V103H436Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2a45a6",
+            "path": "M575 80H550V103H562Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2a2f45",
+            "width": 7,
+            "path": "M446 119Q500 123 552 119"
+          },
+          {
+            "type": "line",
+            "color": "#dfe1e8",
+            "width": 1.6,
+            "path": "M446 119Q500 123 552 119"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-1999-hertha-label",
+            "x": 499,
+            "y": 141,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#182a78",
+            "width": 1.2,
+            "path": "M500 193V212"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#eef0f3",
+  "pieces": [
+    {
+      "piece": "sponsors/die-continentale-1999-hertha",
+      "x": 481.4,
+      "y": 345.6,
+      "width": 309.9
+    },
+    {
+      "piece": "makers/nike",
+      "x": 390.1,
+      "y": 262.4,
+      "width": 46,
+      "color": "#2b47b0",
+      "outline": {
+        "color": "#141c3c",
+        "width": 0.7
+      }
+    },
+    {
+      "piece": "crests/hertha-bsc-1999",
+      "x": 600.9,
+      "y": 263.2,
+      "width": 63
+    },
+    {
+      "piece": "makers/nike-team-size-label-1998",
+      "x": 619,
+      "y": 702,
+      "width": 75
+    },
+    {
+      "piece": "makers/nike-1999-side-tag",
+      "x": 771,
+      "y": 600,
+      "width": 8
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/h/hertha/old-hertha-football-shirt-s2835.html",
+    "https://www.oldfootballshirts.com/en/teams/h/hertha/old-hertha-football-shirt-s9002.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of oldfootballshirts.com: the main one laid flat, and close-ups of the front and the crest of the same shirt.",
+    "The page also has a photo of a shirt of another season with a folded collar, which was left out. The one on a mannequin with no white shoulders is a simpler version of the shirt.",
+    "The hem of the real shirt is longer and round in the middle; the templates have a straight one.",
+    "The badge of the Bundesliga that one shirt has on the sleeve is left out."
+  ]
+}

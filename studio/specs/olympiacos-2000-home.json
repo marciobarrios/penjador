@@ -1,0 +1,331 @@
+{
+  "id": "olympiacos-2000-home",
+  "team": "Olympiacos",
+  "season": "2000-01",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Umbro",
+    "sponsor": "Siemens",
+    "colors": ["red", "white"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5f3f4"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#d3222c",
+      "bars": [
+        [213, 61.7],
+        [336.2, 61.7],
+        [459.2, 61.7],
+        [582.2, 61.7],
+        [705.2, 61.7]
+      ]
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#3a0a10",
+      "start": -446,
+      "every": 7.7,
+      "width": 1.1,
+      "opacity": 0.05
+    },
+    {
+      "type": "shape",
+      "color": "#f5f3f4",
+      "path": "M330 212.3H402V265.2H330Z"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-2000-olympiacos-front-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-2000-olympiacos-front-3d"
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#e9b9bd",
+      "width": 0.9,
+      "path": "M200 757H790M200 765H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5f3f4"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#d3222c",
+      "at": [31, 121],
+      "width": 45
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#3a0a10",
+      "start": 2,
+      "every": 7.7,
+      "width": 1.1,
+      "opacity": 0.05
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f5f3f4",
+      "at": [17],
+      "width": 37
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfcdd2",
+      "at": [36],
+      "width": 1
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c1202c",
+      "at": [13],
+      "width": 5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#17151a",
+      "at": [4],
+      "width": 13
+    }
+  ],
+  "collar": {
+    "color": "#f4f4f8",
+    "trims": [
+      {
+        "from": 0.68,
+        "to": 1.1,
+        "color": "#17151a"
+      },
+      {
+        "from": 0.58,
+        "to": 0.7,
+        "color": "#c1202c"
+      }
+    ],
+    "stand": {
+      "color": "#f4f4f8",
+      "trims": [
+        {
+          "from": 0.7,
+          "to": 1.1,
+          "color": "#17151a"
+        }
+      ]
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#efe9da",
+            "width": 10,
+            "path": "M430 122Q500 126 570 122"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-2000-olympiacos-label",
+            "x": 498,
+            "y": 150,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17151a",
+            "path": "M512.0 205.7L512.0 225.1L452.0 276.1L452.0 256.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c1202c",
+            "path": "M512.0 224.2L512.0 229.5L452.0 280.5L452.0 275.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f4f8",
+            "path": "M512.0 229.5L512.0 268.2L452.0 319.2L452.0 280.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c1202c",
+            "width": 4,
+            "path": "M409 88L413.500 101L416.500 113"
+          },
+          {
+            "type": "line",
+            "color": "#c1202c",
+            "width": 4,
+            "path": "M592 86L587.500 101L584.500 113"
+          },
+          {
+            "type": "shape",
+            "color": "#17151a",
+            "path": "M411 76L429 80V97L425 99L431 126L419 122L416 100L411 90Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17151a",
+            "path": "M590 75L572 78V93L576 96L571 125L582 122L585 100L590 88Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#efe9da",
+            "width": 10,
+            "path": "M448 120Q500 122 550 120"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-2000-olympiacos-label",
+            "x": 498,
+            "y": 141,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17151a",
+            "path": "M508.0 176.6L508.0 192.8L468.0 254.8L468.0 238.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c1202c",
+            "path": "M508.0 192.1L508.0 196.5L468.0 258.5L468.0 254.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f4f8",
+            "path": "M508.0 196.5L508.0 229.1L468.0 291.1L468.0 258.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c1202c",
+            "width": 4,
+            "path": "M423.500 86L428 94"
+          },
+          {
+            "type": "line",
+            "color": "#c1202c",
+            "width": 4,
+            "path": "M575 85L571 94"
+          },
+          {
+            "type": "shape",
+            "color": "#17151a",
+            "path": "M425 83L445 88V98L441 99L449 118L439 117L428 93Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17151a",
+            "path": "M574 81L554 88V97L558 99L550 118L560 117L571 93Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#f1eef0",
+  "pieces": [
+    {
+      "piece": "sponsors/siemens-mobile-phones-2000",
+      "x": 488.9,
+      "y": 435.6,
+      "width": 288.8
+    },
+    {
+      "piece": "makers/umbro-2000-olympiacos",
+      "x": 365.1,
+      "y": 238.4,
+      "width": 90,
+      "color": "#17151a"
+    },
+    {
+      "piece": "crests/olympiacos-2000",
+      "x": 613.3,
+      "y": 230.7,
+      "width": 73
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/olympiacos-2000-75-years",
+      "x": 830,
+      "y": 161,
+      "width": 108,
+      "height": 63,
+      "rotate": -79
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/o/olympiacos/old-olympiacos-football-shirt-s6434.html",
+    "https://commons.wikimedia.org/wiki/File:Siemens-logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of oldfootballshirts.com: five fronts and four backs of the shirt of the 75 years of the club. The page has other seasons apart.",
+    "The big faint badge of the 75 years, over the lower half, was drawn from its shadow in the main photo. In the 3D picture it is a little smaller, because that template is shorter.",
+    "The badge is on the middle stripe of the left sleeve, as on the main photo; laid flat, that stripe is at the very top of the sleeve.",
+    "The hem of the real shirt is longer and round in the middle; the templates have a straight one.",
+    "The small print of the label inside the neck cannot be read on any photo."
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": "borussia-dortmund-1992-home",
+  "team": "Borussia Dortmund",
+  "season": "1992-93",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Nike",
+    "sponsor": "Die Continentale",
+    "colors": ["yellow", "black"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#d6e84e"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1992-dortmund-jacquard-photo",
+          "opacity": 0.75
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1992-dortmund-print-photo"
+        },
+        {
+          "type": "line",
+          "color": "#a9bb35",
+          "width": 1.1,
+          "path": "M624.4 109.6L653.0 152.8L682.3 196.1L704.8 240.8L729.7 279.8L764.5 334.7"
+        },
+        {
+          "type": "line",
+          "color": "#a9bb35",
+          "width": 1.1,
+          "path": "M279.1 247.4L257.7 287.6L238.8 317.3L219.7 338.1"
+        },
+        {
+          "type": "line",
+          "color": "#a9bb35",
+          "width": 1.1,
+          "path": "M219.9 340.4L224.9 364.8L238.7 409.2"
+        },
+        {
+          "type": "line",
+          "color": "#a9bb35",
+          "width": 1.1,
+          "path": "M765.0 358.2L747.1 381.0L732.3 403.7"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1992-dortmund-jacquard",
+          "opacity": 0.75
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1992-dortmund-print-3d"
+        },
+        {
+          "type": "line",
+          "color": "#a9bb35",
+          "width": 1.1,
+          "path": "M610.6 112.9L646.3 154.1L683.9 195.8L713.1 238.4L743.6 276.5L778.1 330.4"
+        },
+        {
+          "type": "line",
+          "color": "#a9bb35",
+          "width": 1.1,
+          "path": "M261.1 246.5L236.8 284.7L216.0 313.2L196.4 334.6"
+        },
+        {
+          "type": "line",
+          "color": "#a9bb35",
+          "width": 1.1,
+          "path": "M196.6 337.0L203.4 359.8L224.9 402.1"
+        },
+        {
+          "type": "line",
+          "color": "#a9bb35",
+          "width": 1.1,
+          "path": "M775.9 355.7L755.4 379.5L737.8 402.7"
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#b3c53c",
+      "width": 1,
+      "path": "M200 765H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#d6e84e"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1992-dortmund-print-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1992-dortmund-print-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#77842f",
+      "at": [14, 19],
+      "width": 0.7
+    }
+  ],
+  "collar": {
+    "color": "#1f1d21",
+    "stand": {
+      "color": "#1f1d21"
+    },
+    "placket": "#e3e9e8",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "pieces": [
+          {
+            "piece": "patterns/nike-1992-dortmund-placket-photo",
+            "x": 503.5,
+            "y": 251,
+            "width": 169
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e3e9e8",
+            "path": "M419 129H588V187L498 307L419 189Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-1992-dortmund-label",
+            "x": 499,
+            "y": 177,
+            "width": 33
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f1d21",
+            "path": "M407 167L419 189Q453 255 498 313L498 283Q480 235 450 189L431 146L407 146Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f1d21",
+            "path": "M600 165L588 187Q554 253 498 313L475.6 280L498 283Q530 233 562 187L572 165Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a4e04c",
+            "width": 5.6,
+            "path": "M394.0 113.0L396.6 128.6M398.1 136.6L401.3 152.2M403.1 160.2L407.0 175.8M409.1 183.8L413.6 199.4M416.1 207.4L421.2 223.0"
+          },
+          {
+            "type": "line",
+            "color": "#a4e04c",
+            "width": 5.6,
+            "path": "M612.0 120.0L611.3 135.2M610.8 143.0L609.2 158.2M608.2 166.0L605.9 181.2M604.4 189.0L601.2 204.2M599.4 212.0L595.3 227.2"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d6e84e",
+            "path": "M424 67H578V310H424Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e3e9e8",
+            "path": "M424 67H578V125L502 244L424 127Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-1992-dortmund-label",
+            "x": 498,
+            "y": 133,
+            "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1f1d21",
+            "path": "M412 127L424 127Q458 193 502 250L502 222Q473 173 441 127L441 127Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1f1d21",
+            "path": "M590 103L578 125Q544 191 502 250L481.8 219L502 222Q520 171 552 125L562 103Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a4e04c",
+            "width": 5.6,
+            "path": "M398.0 68.0L401.1 81.2M402.9 88.0L406.6 101.2M408.7 108.0L413.1 121.2M415.5 128.0L420.5 141.2M423.3 148.0L428.9 161.2"
+          },
+          {
+            "type": "line",
+            "color": "#a4e04c",
+            "width": 5.6,
+            "path": "M592.0 62.0L590.9 75.6M590.0 82.6L587.8 96.2M586.4 103.2L583.1 116.8M581.2 123.8L576.9 137.4M574.4 144.4L569.0 158.0"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e3e9e8",
+  "pieces": [
+    {
+      "piece": "makers/nike-word",
+      "x": 407,
+      "y": 256,
+      "width": 70,
+      "color": "#1f1d21"
+    },
+    {
+      "piece": "sponsors/die-continentale-1992",
+      "x": 481,
+      "y": 336,
+      "width": 362,
+      "height": 138,
+      "color": "#2b282c"
+    },
+    {
+      "piece": "crests/borussia-dortmund-1989",
+      "x": 606,
+      "y": 256,
+      "width": 60
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/b/borussia-dortmund/old-borussia-dortmund-football-shirt-s5141.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of oldfootballshirts.com. The main one is laid flat, with short sleeves; two of the others have long ones.",
+    "The print of the sleeves and sides was traced dot by dot over the main photo, each side on its own, because they are not alike. The template is longer and its sleeves hang more, so it is stretched a little.",
+    "The leaves of the collar are those of the template: the real ones are smaller, with round corners. The match shirt of the last photos has no sponsor nor crest.",
+    "The faint weave of lozenges is only drawn on the front: on the yellow parts of the sleeves the photo hardly shows it.",
+    "The small print of the label inside the neck cannot be read on any photo."
+  ]
+}
