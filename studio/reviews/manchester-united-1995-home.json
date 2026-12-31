@@ -1,0 +1,43 @@
+[
+  {
+    "reviewer": "p3-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7baa87696670cfba",
+    "photo": "a508dc6c18ce3274",
+    "shirt": "Manchester United 1995-96 home",
+    "found": [
+      "Crest devil: real is a bright red devil in side-on pose with horns, tail and trident on the yellow shield (refs 1 and 14); generated is a dark maroon, front-facing, symmetrical cat-like silhouette that does not read as the red devil (photo and 3d).",
+      "Crest side roundels: real are two small footballs, one at each end of the name scrolls; generated are two five-pointed stars inside rings (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [
+      "fine lettering of the woven stadium print"
+    ],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second9-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dbc4c280dd7b8ef7",
+    "photo": "a508dc6c18ce3274",
+    "shirt": "Manchester United 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix5-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dbc4c280dd7b8ef7",
+    "photo": "a508dc6c18ce3274",
+    "shirt": "Manchester United 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

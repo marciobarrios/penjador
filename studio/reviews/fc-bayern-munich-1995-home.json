@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g12-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "82fea2a87b103393",
+    "photo": "2678b6d26d4d3b39",
+    "shirt": "FC Bayern Munich 1995-97 home",
+    "found": [
+      "Cloth: the real fabric has a tonal jacquard shadow pattern (rows of slanted diamonds/triangles alternating with blocks of vertical bars, clear in photo .4 in both red and blue stripes); generated shows only faint plain vertical pinstripes, no diamonds or blocks (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second13-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "23aa6f09073fa873",
+    "photo": "2678b6d26d4d3b39",
+    "shirt": "FC Bayern Munich 1995-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix6-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "23aa6f09073fa873",
+    "photo": "2678b6d26d4d3b39",
+    "shirt": "FC Bayern Munich 1995-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
