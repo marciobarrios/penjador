@@ -1,0 +1,407 @@
+{
+  "id": "aik-1995-home",
+  "team": "AIK Fotboll",
+  "season": "1995",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Puma",
+    "sponsor": null,
+    "colors": ["black", "yellow"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#1c1e23"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1995-aik",
+      "color": "#4a4e57",
+      "opacity": 0.12
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f6ca1f",
+          "path": "M460 0V72L430 81L223.6 137L43.7 190L-60 212V0Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f6ca1f",
+          "path": "M460 0V72L430 81L223.6 137L43.7 190L-60 212V0Z"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "makers/puma-1995-aik-tape",
+      "color": "#1b1a1c",
+      "at": 28,
+      "width": 37.1,
+      "every": 54,
+      "starts": [90, 14]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#3b3e46",
+          "width": 0.9,
+          "path": "M180 755.2L215 755.2L233 755.2L251 754.2L269 753.2L287 752.7L305 752.7L323 752.1L341 750.8L359 749.5L377 749.2L395 749.9L413 749.9L431 750.7L449 751.8L467 752.4L485 753.1L503 752.8L521 752.6L539 752.3L557 752.1L575 752.0L593 752.4L611 753.8L629 753.9L647 753.9L665 753.9L683 753.9L701 754.1L719 755.4L737 756.8L755 756.9L800 756.9"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#3b3e46",
+          "width": 0.9,
+          "path": "M180 750.3L215 750.3L233 751.5L251 751.7L269 752.8L287 753.7L305 754.4L323 755.8L341 756.2L359 756.7L377 758.5L395 758.6L413 759.0L431 760.4L449 761.1L467 761.7L485 762.0L503 761.5L521 759.8L539 758.8L557 758.2L575 757.5L593 757.6L611 758.4L629 758.5L647 757.2L665 756.1L683 755.8L701 754.2L719 752.9L737 752.4L755 751.1L800 751.1"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1c1e23"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1995-aik",
+      "color": "#4a4e57",
+      "opacity": 0.12
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f6ca1f",
+          "path": "M460 0V72L430 81L223.6 137L43.7 190L-60 212V0Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f6ca1f",
+          "path": "M460 0V72L430 81L223.6 137L43.7 190L-60 212V0Z"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "makers/puma-1995-aik-tape",
+      "color": "#1b1a1c",
+      "at": 28,
+      "width": 37.1,
+      "every": 41,
+      "starts": [198, 14]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#eab91f",
+          "at": [1],
+          "width": 60
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#a37f12",
+          "at": [31],
+          "width": 0.9
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#1b1a1c",
+          "at": [14],
+          "width": 4.4
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#eab91f",
+          "at": [-1],
+          "width": 60
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#a37f12",
+          "at": [29],
+          "width": 0.9
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#1b1a1c",
+          "at": [13.5],
+          "width": 4.2
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#eab91f",
+    "buttoned": true,
+    "trims": [
+      {
+        "from": 0.755,
+        "to": 0.83,
+        "color": "#1b1a1c"
+      }
+    ],
+    "stand": {
+      "color": "#d9a91c"
+    },
+    "placket": "#1c1e23"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1e23",
+            "path": "M472 180H540V292H472Z"
+          },
+          {
+            "type": "line",
+            "color": "#0e0f12",
+            "width": 1,
+            "path": "M486 236V336H526V236"
+          },
+          {
+            "type": "line",
+            "color": "#3a3d45",
+            "width": 0.8,
+            "path": "M486 331H526"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eab91f",
+            "path": "M420 160L440 190Q462 220 498 231L500 235.500Q460 241 393 239.500L447 215Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eab91f",
+            "path": "M592 160L574 190Q552 222 513 232L512 237Q560 241.500 626 238.500L563 215Z"
+          },
+          {
+            "type": "line",
+            "color": "#8f6e10",
+            "width": 0.9,
+            "path": "M440 190Q462 220 498 231L500 235.500Q460 241 394 239.500"
+          },
+          {
+            "type": "line",
+            "color": "#8f6e10",
+            "width": 0.9,
+            "path": "M574 190Q552 222 513 232L512 237Q560 241.500 625 238.500"
+          },
+          {
+            "type": "shape",
+            "color": "#e6c435",
+            "path": "M502 240A5 5 0 1 1 512 240A5 5 0 1 1 502 240Z"
+          },
+          {
+            "type": "line",
+            "color": "#7d6312",
+            "width": 0.7,
+            "path": "M505 240H509"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1995-aik-label",
+            "x": 503,
+            "y": 171,
+            "width": 46,
+            "height": 50
+          }
+        ]
+      },
+      {
+        "on": ["collar", "placket", "inside", "body"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1995-aik-cat",
+            "x": 441,
+            "y": 205,
+            "width": 25,
+            "rotate": 12,
+            "color": "#4a3a14"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1e23",
+            "path": "M468 123H534V235H468Z"
+          },
+          {
+            "type": "line",
+            "color": "#0e0f12",
+            "width": 1,
+            "path": "M482 179V276H520V179"
+          },
+          {
+            "type": "line",
+            "color": "#3a3d45",
+            "width": 0.8,
+            "path": "M482 271H520"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eab91f",
+            "path": "M425 95L440 128Q460 160 493 172L495 176.500Q455 183 405 181L452 158Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eab91f",
+            "path": "M563 95L556 128Q540 160 508 173L507 177.500Q550 181 594 175L553 158Z"
+          },
+          {
+            "type": "line",
+            "color": "#8f6e10",
+            "width": 0.9,
+            "path": "M440 128Q460 160 493 172L495 176.500Q455 183 405 181"
+          },
+          {
+            "type": "line",
+            "color": "#8f6e10",
+            "width": 0.9,
+            "path": "M556 128Q540 160 508 173L507 177.500Q550 181 594 175"
+          },
+          {
+            "type": "shape",
+            "color": "#e6c435",
+            "path": "M497.3 182.7A4.7 4.7 0 1 1 506.7 182.7A4.7 4.7 0 1 1 497.3 182.7Z"
+          },
+          {
+            "type": "line",
+            "color": "#7d6312",
+            "width": 0.7,
+            "path": "M500 182.7H504"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1995-aik-label",
+            "x": 500,
+            "y": 130,
+            "width": 42,
+            "height": 46
+          }
+        ]
+      },
+      {
+        "on": ["collar", "placket", "inside", "body"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1995-aik-cat",
+            "x": 441,
+            "y": 148,
+            "width": 24,
+            "rotate": 12,
+            "color": "#4a3a14"
+          }
+        ]
+      }
+    ]
+  },
+  "smoothed": {
+    "photo": [
+      [399, 211, 101, 50],
+      [512, 206, 108, 55]
+    ],
+    "3d": [
+      [411, 155, 84, 44],
+      [507, 155, 80, 44]
+    ]
+  },
+  "inside": "#1b1c20",
+  "pieces": [
+    {
+      "piece": "makers/puma-1997-metz",
+      "x": 347,
+      "y": 254,
+      "width": 79,
+      "color": "#efdc3f"
+    },
+    {
+      "piece": "crests/aik-1995",
+      "x": 611,
+      "y": 282,
+      "width": 69,
+      "height": 89
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/a/aik-fotboll/old-aik-fotboll-football-shirt-s69922.html",
+    "https://en.wikipedia.org/wiki/File:AIK_Fotboll_(shield).svg"
+  ],
+  "differences": [],
+  "notes": [
+    "One photo, hung on a hanger, 720 pixels wide.",
+    "The crest is the one of Wikipedia with the colours of the embroidered patch: pale lines, dark letters. The photo shows its shape, the sash and the date, but not the towers or the sun in detail.",
+    "The black pumas of the tape are traced from the photo. The sleeves of the template are shorter than the real ones, so the four of each sleeve are closer together and about a tenth smaller; there are seven on each side, as in the photo.",
+    "The tonal print of the fabric (groups of five lines, pumas and the word PUMA in slanted rows) was read by raising the contrast of the photo. Its spacing is measured; the small emblem before the word is not legible and is drawn as an oval.",
+    "The yellow tape has a faint tonal print too, which cannot be made out in the photo and is left out.",
+    "The flags and sizes of the neck label are not legible in the photo: they are those of other Puma labels of the time.",
+    "The thread hanging from the small puma of the collar is a flaw of that shirt and is not drawn."
+  ]
+}
