@@ -63,7 +63,7 @@
           "type": "line",
           "color": "#1a2350",
           "width": 2,
-          "path": "M52.1 102.4L62.1 168.5M56.0 101.8L65.2 162.4M60.0 101.2L68.4 156.3M63.9 100.6L71.5 150.2M67.9 100.1L74.6 144.1M71.8 99.5L77.7 138.0M75.8 98.9L80.8 131.9M79.7 98.3L83.9 125.8M83.7 97.7L87.0 119.7M87.6 97.1L90.1 113.6M91.6 96.5L93.3 107.5M95.5 95.9L96.4 101.4M922.9 102.4L912.9 168.5M919.0 101.8L909.8 162.4M915.0 101.2L906.6 156.3M911.1 100.6L903.5 150.2M907.1 100.1L900.4 144.1M903.2 99.5L897.3 138.0M899.2 98.9L894.2 131.9M895.3 98.3L891.1 125.8M891.3 97.7L888.0 119.7M887.4 97.1L884.9 113.6M883.4 96.5L881.7 107.5M879.5 95.9L878.6 101.4"
+          "path": "M52.1 102.4L65.0 187.1M56.0 101.8L67.9 180.0M59.9 101.2L70.8 172.9M63.9 100.6L73.8 165.7M67.8 100.0L76.7 158.6M71.7 99.4L79.7 151.5M75.6 98.8L82.6 144.4M79.6 98.2L85.5 137.3M83.5 97.6L88.5 130.2M87.4 97.0L91.4 123.0M91.4 96.4L94.4 115.9M95.3 95.8L97.3 108.8M99.2 95.2L100.2 101.7M922.9 102.4L910.0 187.1M919.0 101.8L907.1 180.0M915.1 101.2L904.2 172.9M911.1 100.6L901.2 165.7M907.2 100.0L898.3 158.6M903.3 99.4L895.3 151.5M899.4 98.8L892.4 144.4M895.4 98.2L889.5 137.3M891.5 97.6L886.5 130.2M887.6 97.0L883.6 123.0M883.6 96.4L880.6 115.9M879.7 95.8L877.7 108.8M875.8 95.2L874.8 101.7"
         }
       ]
     },
@@ -75,7 +75,7 @@
           "type": "line",
           "color": "#1a2350",
           "width": 1.7,
-          "path": "M72.6 85.3L76.9 166.8M75.9 85.1L79.7 157.6M79.2 84.9L82.5 148.3M82.5 84.7L85.3 139.1M85.7 84.5L88.1 129.8M89.0 84.3L90.9 120.6M92.3 84.1L93.7 111.3M95.5 83.9L96.5 102.0M98.8 83.7L99.3 92.8M902.4 85.3L898.1 166.8M899.1 85.1L895.3 157.6M895.8 84.9L892.5 148.3M892.5 84.7L889.7 139.1M889.3 84.5L886.9 129.8M886.0 84.3L884.1 120.6M882.7 84.1L881.3 111.3M879.5 83.9L878.5 102.0M876.2 83.7L875.7 92.8"
+          "path": "M71.7 85.5L72.6 186.4M75.0 85.2L75.9 176.1M78.3 85.0L79.1 165.7M81.7 84.7L82.3 155.4M85.0 84.5L85.5 145.0M88.3 84.2L88.8 134.7M91.6 84.0L92.0 124.3M94.9 83.7L95.2 114.0M98.2 83.5L98.4 103.7M101.6 83.2L101.7 93.3M903.3 85.5L902.4 186.4M900.0 85.2L899.1 176.1M896.7 85.0L895.9 165.7M893.3 84.7L892.7 155.4M890.0 84.5L889.5 145.0M886.7 84.2L886.2 134.7M883.4 84.0L883.0 124.3M880.1 83.7L879.8 114.0M876.8 83.5L876.6 103.7M873.4 83.2L873.3 93.3"
         }
       ]
     },
@@ -441,8 +441,8 @@
   "notes": [
     "Drawn from the four photos of its page. The first one is the short-sleeved shirt that is drawn here.",
     "One photo shows the shirt with long sleeves, blue cuffs, the badges of the Football League and the word umbro in small letters. None of that is on the short-sleeved shirt, so it is left out.",
-    "No photo shows a short sleeve flat. Where the blue band and the lined triangle cross the top of the sleeve is approximate, and the triangle goes on over the back.",
-    "In the 3D picture the lined triangle of the sleeve has 9 lines instead of 12 and sits further from the cuff, because the template bends thin lines next to the cuff.",
+    "The lined triangle lies across the top of the sleeve, half on the front and half on the back: on the sleeve laid flat in the first photo its lines run over the edge. The other photos show it whole because those sleeves are turned. So only its front half can be seen here. The exact place of the triangle and of the band is approximate.",
+    "In the 3D picture the lined triangle of the sleeve has fewer lines and sits further from the cuff, because the template bends thin lines next to the cuff.",
     "The small lines of the label are too small to read, so they are left as in the Umbro label of the same year."
   ]
 }

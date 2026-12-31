@@ -11,15 +11,6 @@
       "color": "#1e3c9e"
     },
     {
-      "type": "pinstripes",
-      "direction": "vertical",
-      "color": "#5f7fe0",
-      "start": 204,
-      "every": 10,
-      "width": 2.6,
-      "opacity": 0.07
-    },
-    {
       "type": "bars",
       "direction": "vertical",
       "color": "#d3202f",
@@ -59,6 +50,12 @@
       ]
     },
     {
+      "type": "pattern",
+      "piece": "patterns/adidas-1995-bayern",
+      "color": "#ffffff",
+      "opacity": 0.065
+    },
+    {
       "type": "shoulder-lines",
       "color": "#f6f5f2",
       "at": [-21, -1, 20],
@@ -77,15 +74,6 @@
       "color": "#1e3c9e"
     },
     {
-      "type": "pinstripes",
-      "direction": "sleeve",
-      "color": "#5f7fe0",
-      "start": 36,
-      "every": 10,
-      "width": 2.6,
-      "opacity": 0.07
-    },
-    {
       "type": "shoulder-lines",
       "color": "#d3202f",
       "at": [60, 176],
@@ -102,6 +90,12 @@
       "color": "#d3202f",
       "at": [60, 176],
       "width": 44.4
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1995-bayern-sleeves",
+      "color": "#ffffff",
+      "opacity": 0.065
     },
     {
       "type": "shoulder-lines",
@@ -493,8 +487,8 @@
   "differences": [],
   "notes": [
     "Its page has photos of more than 30 shirts, all alike. Some have the badge of the Bundesliga on a sleeve, which is left out.",
-    "The cloth has a faint woven pattern of upright bars. Its larger figure cannot be made out in any photo, so only the bars are drawn.",
     "The button and the opening of the neck are dark on dark in the photos: their exact edges are approximate.",
-    "The writing of the label is too small to read. Only the word adidas and the rows of flags are drawn."
+    "The writing of the label is too small to read. Only the word adidas and the rows of flags are drawn.",
+    "The weave, with blocks of upright bars and rows of slanted diamonds, is best seen in the fourth photo. Its exact repeat is approximate. It fades out towards the collar there, so it is left out just under the neck."
   ]
 }

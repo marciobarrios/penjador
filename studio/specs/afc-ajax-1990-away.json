@@ -18,7 +18,7 @@
       "type": "pattern",
       "piece": "patterns/umbro-1990-diamonds",
       "color": "#5b97f0",
-      "opacity": 0.16
+      "opacity": 0.045
     },
     {
       "type": "line",
@@ -40,7 +40,7 @@
       "type": "pattern",
       "piece": "patterns/umbro-1990-diamonds",
       "color": "#5b97f0",
-      "opacity": 0.16
+      "opacity": 0.045
     },
     {
       "type": "shape",

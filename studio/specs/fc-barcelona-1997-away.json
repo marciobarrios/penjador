@@ -39,6 +39,11 @@
     },
     {
       "type": "shape",
+      "color": "#e27a14",
+      "path": "M347 395A143 168 0 1 1 633 395A143 168 0 1 1 347 395Z"
+    },
+    {
+      "type": "shape",
       "color": "#f58316",
       "path": "M429 60H551V810H429Z"
     },
@@ -320,6 +325,7 @@
     "Its page has photos of 13 shirts. The page has another away shirt of the same season (s12776), a polo with blue sides: this is the one with the stripes and the word Barca on the chest.",
     "The real shirt has raglan sleeves. The template joins them at the armhole, so the raglan seam is drawn on the body.",
     "The back is a little longer than the front and its hem has a tape with the word Kappa, which the template cannot show.",
-    "No photo shows the label whole: its small print is left out."
+    "No photo shows the label whole: its small print is left out.",
+    "Two photos show a large oval, a little darker than the orange, printed behind the stripes. In the others it cannot be seen, so it is drawn faint."
   ]
 }
