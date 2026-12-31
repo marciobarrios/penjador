@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "next279-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a9075448bfa5cc01",
+    "photo": "cc700e4afffa3cdb",
+    "shirt": "FC Hansa Rostock 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next281-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a9075448bfa5cc01",
+    "photo": "cc700e4afffa3cdb",
+    "shirt": "FC Hansa Rostock 1999-00 home",
+    "found": [
+      "V neck (photo and 3d): the thin grey seam line of the overlap sticks out past the lower left edge of the white V band into the blue stripe; on the real shirt no line leaves the band. Trim it at the band edge."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next283-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "51c1b6e7d9f7a1a8",
+    "photo": "cc700e4afffa3cdb",
+    "shirt": "FC Hansa Rostock 1999-00 home",
+    "found": [
+      "catalogue: pattern says \"solid\", but the whole cloth is white with a broad blue vertical stripe down the middle of the body (about 0.28 of the width, neck to hem), so it is not a plain shirt; it should be \"stripes\" (spec catalogue, not the pictures)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next284-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "51c1b6e7d9f7a1a8",
+    "photo": "cc700e4afffa3cdb",
+    "shirt": "FC Hansa Rostock 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next286-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "51c1b6e7d9f7a1a8",
+    "photo": "cc700e4afffa3cdb",
+    "shirt": "FC Hansa Rostock 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
