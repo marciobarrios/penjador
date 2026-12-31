@@ -135,6 +135,11 @@
           {
             "type": "shape",
             "color": "#e0161f",
+            "path": "M400 80H600V107Q500 120 400 107Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e0161f",
             "path": "M400 131Q500 134 600 129V200H400Z"
           }
         ]
@@ -221,6 +226,11 @@
             "type": "shape",
             "color": "#f6f4f3",
             "path": "M400 30H600V130H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e0161f",
+            "path": "M400 30H600V62Q500 68 400 62Z"
           },
           {
             "type": "shape",
