@@ -29,7 +29,7 @@
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M398 388H267.5L273 800H405Z"
+          "path": "M398 388H289L290 800H404Z"
         },
         {
           "type": "shape",
@@ -39,7 +39,7 @@
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M580 388H710.5L705 800H573Z"
+          "path": "M580 388H689L688 800H574Z"
         }
       ]
     },
@@ -55,7 +55,7 @@
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M396.5 388H266.0L271.5 800H403.5Z"
+          "path": "M396.5 388H287.5L288.5 800H402.5Z"
         },
         {
           "type": "shape",
@@ -65,7 +65,7 @@
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M578.5 388H709.0L703.5 800H571.5Z"
+          "path": "M578.5 388H687.5L686.5 800H572.5Z"
         }
       ]
     },
@@ -185,7 +185,7 @@
       "piece": "crests/fc-groningen-1991",
       "x": 331,
       "y": 181,
-      "width": 103
+      "width": 112
     },
     {
       "piece": "makers/puma-1990-koln",
@@ -213,7 +213,8 @@
     "The stripe of the sleeve lies along its top edge and goes on behind: the front only shows about half of it.",
     "The hexagon of the crest was checked with the present logo in Commons; the ring, the words and the thinner gaps are those of the photos. The crest looks turned there because of the folds, and is drawn upright.",
     "The dummy hides the label inside the neck: it is not drawn.",
-    "No photo shows the shirt laid flat. The dummy hides part of its width, so the words and the green blocks were sized against each other: the words are about three times as wide as a block."
+    "No photo shows the shirt laid flat. The dummy hides part of its width, so the words and the green blocks were sized against each other: the words are about three times as wide as a block.",
+    "The lower stripes are a little narrower than the blocks of the shoulders and end level with the words of the sponsor, as in photos 1 and 2."
   ],
   "smoothed": {
     "photo": [
