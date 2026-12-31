@@ -1,0 +1,234 @@
+{
+  "id": "ac-milan-1988-home",
+  "team": "AC Milan",
+  "season": "1988-89",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#d81b22"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#1a1a1c",
+      "bars": [
+        [211, 62],
+        [335, 62],
+        [459, 62],
+        [583, 62],
+        [707, 62]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#d81b22",
+      "path": "M190 325H217V800H190Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#d81b22"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1a1a1c",
+      "at": [0, 124],
+      "width": 62
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1a1a1c",
+      "at": [3],
+      "width": 9
+    }
+  ],
+  "collar": {
+    "color": "#d81b22",
+    "trims": [
+      {
+        "from": 0.78,
+        "to": 1.01,
+        "color": "#1a1a1c"
+      }
+    ],
+    "stand": {
+      "color": "#d81b22"
+    },
+    "placket": "#d81b22"
+  },
+  "inside": "#f3bcc4",
+  "pieces": [
+    {
+      "piece": "makers/kappa-1988-embroidered",
+      "x": 367,
+      "y": 254,
+      "width": 61,
+      "color": "#f6f5f2"
+    },
+    {
+      "piece": "crests/scudetto-star-1988",
+      "x": 614,
+      "y": 247,
+      "width": 35
+    },
+    {
+      "piece": "sponsors/mediolanum-1988",
+      "x": 490,
+      "y": 303,
+      "width": 324,
+      "color": "#f8f8f6"
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b9bcc2",
+            "path": "M467 130H528V300H467Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1988-label",
+            "x": 498,
+            "y": 172,
+            "width": 54
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a1a1c",
+            "path": "M467 190H526V340H467Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3bcc4",
+            "path": "M440 190H572L552 218L505 285L458 218Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b9bcc2",
+            "path": "M467 190H528V258L505 285L467 232Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1a1a1c",
+            "width": 8,
+            "path": "M448 208L462 222Q482 254 505 284Q530 252 556 222L578 196"
+          },
+          {
+            "type": "line",
+            "color": "#34343a",
+            "width": 0.8,
+            "path": "M470 238L505 287L540 247"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b9bcc2",
+            "path": "M469 80H526V230H469Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-1988-label",
+            "x": 499,
+            "y": 124,
+            "width": 47
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1a1a1c",
+            "path": "M473 130H532V270H473Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d81b22",
+            "path": "M432 132L453 154L502 224L551 154L571 132V270H432Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1a1a1c",
+            "path": "M473 193.700L502 226L532 192V270H473Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3bcc4",
+            "path": "M430 130H571L502 226Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b9bcc2",
+            "path": "M469 130H526V192L502 226L469 180Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1a1a1c",
+            "width": 7.5,
+            "path": "M440 146L453 158Q478 192 502 224Q526 192 550 158L564 146"
+          },
+          {
+            "type": "line",
+            "color": "#34343a",
+            "width": 0.8,
+            "path": "M476 193L502 227L530 190"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/a/ac-milan/old-ac-milan-football-shirt-s5000.html"],
+  "differences": [],
+  "notes": [
+    "The page gives the season 1988-89, Kappa and Mediolanum.",
+    "Drawn from the 13 photos of the page. The short sleeves, their stripes and their thin black edge come from photo 9; the crest, the sponsor and the neck from photos 5 and 6. Photos 7 and 8 are a framed shirt and add nothing.",
+    "The collar is cut from striped cloth, so each shirt has its stripes in another place. The one drawn is red with a black outer strip on both sides, as in photo 5."
+  ]
+}

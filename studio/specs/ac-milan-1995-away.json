@@ -1,0 +1,383 @@
+{
+  "id": "ac-milan-1995-away",
+  "team": "AC Milan",
+  "season": "1995-96",
+  "kind": "away",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fbfbfa"
+    },
+    {
+      "type": "shape",
+      "color": "#cf1322",
+      "path": "M446 0H485.5V248H446Z"
+    },
+    {
+      "type": "shape",
+      "color": "#19191b",
+      "path": "M496 0H535.5V248H496Z"
+    },
+    {
+      "type": "shape",
+      "color": "#cf1322",
+      "path": "M446 410H485.5V800H446Z"
+    },
+    {
+      "type": "shape",
+      "color": "#19191b",
+      "path": "M496 410H535.5V800H496Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1995-checks",
+      "color": "#8a8e98",
+      "opacity": 0.115
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#fbfbfa"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 937
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/lotto-1995-checks",
+          "color": "#8a8e98",
+          "opacity": 0.115,
+          "moved": {
+            "from": [212, 80],
+            "to": [212, 80],
+            "rotate": -10.6
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 487,
+        "width": 938
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/lotto-1995-checks",
+          "color": "#8a8e98",
+          "opacity": 0.115,
+          "moved": {
+            "from": [763, 80],
+            "to": [763, 80],
+            "rotate": 10.6
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 937
+      },
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#cf1322",
+          "at": [8],
+          "width": 18
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 487,
+        "width": 938
+      },
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#19191b",
+          "at": [8],
+          "width": 18
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d9dade",
+      "at": [18.5],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f4f3ed",
+    "stand": {
+      "color": "#f4f3ed"
+    },
+    "placket": "#fbfbfa",
+    "buttoned": true
+  },
+  "inside": "#f1f1f1",
+  "pieces": [
+    {
+      "piece": "makers/lotto-1993",
+      "x": 386,
+      "y": 200,
+      "width": 41,
+      "color": "#cc1f2b"
+    },
+    {
+      "piece": "crests/star-ac-milan-1995",
+      "x": 596,
+      "y": 196,
+      "width": 29
+    },
+    {
+      "piece": "sponsors/opel-1995-emblem",
+      "x": 490.5,
+      "y": 292,
+      "width": 93
+    },
+    {
+      "piece": "sponsors/opel-1995",
+      "x": 490.5,
+      "y": 372,
+      "width": 287
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eda7ae",
+            "path": "M453 70H492V300H453Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a4a7af",
+            "path": "M502 70H541V300H502Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/lotto-1993-milan-label",
+            "x": 498,
+            "y": 170,
+            "width": 54
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfa",
+            "path": "M400 100H600V340H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf1322",
+            "path": "M453 100H492V340H453Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19191b",
+            "path": "M502 100H541V340H502Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f4f3",
+            "path": "M450 200L464 216L505 269L564 223L575 203Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eda7ae",
+            "path": "M453 210.7L492 254.4V207.4L453 163.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a4a7af",
+            "path": "M502 271.3L541 241.4V194.4L502 224.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f3ed",
+            "path": "M450 200L464 216L517.2 278.0L505 294L442 233.6L424 206Z"
+          },
+          {
+            "type": "line",
+            "color": "#d2d0c8",
+            "width": 0.9,
+            "path": "M464 216L517.2 278.0M442 233.6L505 294"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f3ed",
+            "path": "M575 203L561 219L492.8 278.0L505 294L583 236.6L601 209Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcdc4",
+            "width": 1,
+            "path": "M561 219L492.8 278.0L505 294L583 236.6"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19191b",
+            "path": "M390.1 125.0L381.8 131.8L383.3 134.3L383.3 138.2L381.8 147.9L381.3 165.5L391.1 207.0L397.9 231.9L398.4 237.3L409.2 234.4L409.2 232.9L402.3 213.9L389.6 165.5L389.6 151.4L391.6 138.7L391.6 129.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf1322",
+            "path": "M617.7 128.9L616.2 134.8L616.2 160.2L614.7 174.3L613.8 177.2L610.4 208.0L606.0 231.0L606.4 233.4L615.2 235.4L617.7 235.4L619.1 224.6L623.5 171.4L624.5 168.5L625.0 148.9L626.5 137.2Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eda7ae",
+            "path": "M460 70H497V300H460Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a4a7af",
+            "path": "M506 70H543V300H506Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/lotto-1993-milan-label",
+            "x": 499,
+            "y": 124,
+            "width": 47
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfa",
+            "path": "M400 100H600V340H400Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf1322",
+            "path": "M460 100H497V340H460Z"
+          },
+          {
+            "type": "shape",
+            "color": "#19191b",
+            "path": "M506 100H543V340H506Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f4f3",
+            "path": "M437 140L451 156L502 212L554 161L565 141Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eda7ae",
+            "path": "M460 171.6L497 207.2V160.2L460 124.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a4a7af",
+            "path": "M506 208.1L543 171.8V124.8L506 161.1Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f3ed",
+            "path": "M437 140L451 156L513.8 220.5L502 236L429 173.1L411 146Z"
+          },
+          {
+            "type": "line",
+            "color": "#d2d0c8",
+            "width": 0.9,
+            "path": "M451 156L513.8 220.5M429 173.1L502 236"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f3ed",
+            "path": "M565 141L551 157L490.2 220.5L502 236L573 174.1L591 147Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcdc4",
+            "width": 1,
+            "path": "M551 157L490.2 220.5L502 236L573 174.1"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#19191b",
+            "path": "M390.0 78.0L384.7 84.7L387.3 86.7L386.0 109.3L408.0 178.7L416.0 175.3L393.3 110.0L392.0 103.3L392.0 80.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf1322",
+            "path": "M599.3 72.7L597.3 74.7L598.7 89.3L598.0 104.7L580.7 170.7L588.7 173.3L605.3 103.3L603.3 88.7L604.0 76.7Z"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/a/ac-milan/old-ac-milan-football-shirt-s4684.html"],
+  "differences": [],
+  "notes": [
+    "The page puts this shirt in 1995-97, with Opel. The maker, Lotto, is read on the shirts.",
+    "Two versions are on the page. The one drawn has the star over the club's crest and nothing on the sleeves (photos 1, 5, 8 and 10); its owner dates photo 1 in 1995-96. The other, with the champions' shield and patches on the sleeves (photos 3, 6, 7, 11 to 16), is said to be of 1996-97 by most owners. One of them dates photo 16 in 1995-96.",
+    "The main photo of the page is photo 16 here: photo 1 is the best one of the version drawn.",
+    "The end of each sleeve is half red and half black, and which half falls in front depends on how it is laid down. It is drawn as in photo 1: red on the left of the picture and black on the right.",
+    "The checks of the cloth are drawn for this project after photos 1 and 14: they grow and shrink in waves as there, but not each one in its place."
+  ]
+}

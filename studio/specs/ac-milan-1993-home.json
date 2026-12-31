@@ -1,0 +1,243 @@
+{
+  "id": "ac-milan-1993-home",
+  "team": "AC Milan",
+  "season": "1993-94",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#cd151f"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#19181c",
+      "bars": [
+        [247, 54],
+        [355, 54],
+        [463, 54],
+        [571, 54],
+        [679, 54]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1993-milan",
+      "opacity": 0.6
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#cd151f"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#19181c",
+      "at": [0, 108, 216],
+      "width": 54
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1993-milan-sleeves",
+      "opacity": 0.6
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#121114",
+      "at": [12],
+      "width": 25
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d3202b",
+      "at": [1.5],
+      "width": 5
+    }
+  ],
+  "collar": {
+    "color": "#121114",
+    "trims": [
+      {
+        "from": 0.88,
+        "to": 0.96,
+        "color": "#d3202b"
+      }
+    ],
+    "stand": {
+      "color": "#121114"
+    },
+    "placket": "#121114"
+  },
+  "inside": "#f0a9b0",
+  "pieces": [
+    {
+      "piece": "makers/lotto-1993",
+      "x": 382,
+      "y": 251,
+      "width": 46,
+      "color": "#f6f6f4"
+    },
+    {
+      "piece": "crests/star-scudetto-1993",
+      "x": 598,
+      "y": 243,
+      "width": 49
+    },
+    {
+      "piece": "sponsors/motta-1993",
+      "x": 490,
+      "y": 331,
+      "width": 288,
+      "color": "#f8f8f6"
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a9adb5",
+            "path": "M471 130H524V300H471Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/lotto-1993-milan-label",
+            "x": 498,
+            "y": 170,
+            "width": 56
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0a9b0",
+            "path": "M440 190H584L562 217L505 284L460 218Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a9adb5",
+            "path": "M471 190H524V262L505 284L471 235Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#121114",
+            "path": "M446 206L462 218L509 281L528 297L509 317Q478 280 452 236L438 214Z"
+          },
+          {
+            "type": "line",
+            "color": "#d3202b",
+            "width": 4.5,
+            "path": "M446 203L463 219L511 284"
+          },
+          {
+            "type": "shape",
+            "color": "#121114",
+            "path": "M582 196L564 214L496 294L509 317Q540 282 566 240L588 206Z"
+          },
+          {
+            "type": "line",
+            "color": "#d3202b",
+            "width": 4.5,
+            "path": "M584 192L563 215L497 295"
+          },
+          {
+            "type": "line",
+            "color": "#2b2a30",
+            "width": 0.8,
+            "path": "M509 317Q540 282 566 240M509 317Q478 280 452 236"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a9adb5",
+            "path": "M473 80H522V230H473Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/lotto-1993-milan-label",
+            "x": 499,
+            "y": 134,
+            "width": 49
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0a9b0",
+            "path": "M430 130H571L502 222Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a9adb5",
+            "path": "M473 130H522V194L502 222L473 184Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#121114",
+            "path": "M436 142L453 156L506 222L522 237L505 255Q474 218 449 176L430 148Z"
+          },
+          {
+            "type": "line",
+            "color": "#d3202b",
+            "width": 4.2,
+            "path": "M436 140L453 156L508 225"
+          },
+          {
+            "type": "shape",
+            "color": "#121114",
+            "path": "M571 138L551 156L493 233L505 255Q534 220 557 178L576 146Z"
+          },
+          {
+            "type": "line",
+            "color": "#d3202b",
+            "width": 4.2,
+            "path": "M573 134L551 157L494 234"
+          },
+          {
+            "type": "line",
+            "color": "#2b2a30",
+            "width": 0.8,
+            "path": "M505 255Q534 220 557 178M505 255Q474 218 449 176"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": ["https://www.oldfootballshirts.com/en/teams/a/ac-milan/old-ac-milan-football-shirt-s6017.html"],
+  "differences": [],
+  "notes": [
+    "The page gives the season 1993-94 and Motta. The maker, Lotto, is read on the shirts.",
+    "Drawn from the 22 photos of the page. The stripes, the crest and the sleeves come from photos 9 and 21, the tonal print and the sponsor from 14 and 15, the neck and its label from 22.",
+    "The shirts were sold with the star alone (photos 8, 10, 12, 14 and 16) or with the star over the champions' shield (1, 3, 4, 5, 6, 9, 11, 18, 19 and 21). The second one is drawn: it is the one of the main photo.",
+    "The tonal print is redrawn from the lower half of photo 14, where it is clear, and that part is repeated above. The real print does not repeat so soon."
+  ]
+}
