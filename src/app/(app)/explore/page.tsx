@@ -13,7 +13,7 @@ import { Button } from "@/components/ui/button";
 import { decodeCursor } from "@/lib/cursor";
 import { exploreHref, first, isFiltered, parseFilters } from "@/lib/explore";
 import { readSearch } from "@/lib/search";
-import { searchKits } from "@/server/catalog";
+import { kitsOfTheDay, searchKits } from "@/server/catalog";
 import { searchClubs } from "@/server/clubs";
 import { filterOptions, recentShirts, searchPeople } from "@/server/feed";
 import { getViewer } from "@/server/session";
@@ -22,23 +22,46 @@ export async function generateMetadata(): Promise<Metadata> {
   return { title: (await getTranslations("explore"))("title") };
 }
 
+/** Kits shown at first, and how many more each time. */
+const KITS = 24;
+
 export default async function ExplorePage({ searchParams }: PageProps<"/explore">) {
   const params = await searchParams;
   const filters = parseFilters(params);
   const cursor = decodeCursor(first(params.cursor));
   const viewer = await getViewer();
   const viewerId = viewer?.id ?? null;
-  // Clubs, collectors and kits answer a search. Further pages are only about shirts.
+  // Clubs and collectors answer a search. Further pages are only about shirts.
   const isSearch = filters.q !== "" && cursor === null;
-  const [t, options, page, clubs, people, kits] = await Promise.all([
+  const hasFilters = isFiltered(filters);
+  const shown = Math.min(Math.max(Number.parseInt(first(params.kits), 10) || KITS, KITS), 480);
+  const [t, options, page, clubs, people, foundKits] = await Promise.all([
     getTranslations("explore"),
     filterOptions(),
     recentShirts(viewerId, filters, cursor),
     isSearch ? searchClubs(readSearch(filters.q).words.join(" "), 6) : [],
     isSearch ? searchPeople(filters.q, viewerId) : [],
-    isSearch ? searchKits(filters, viewerId) : [],
+    // One more, to know whether there are.
+    cursor === null ? (hasFilters ? searchKits(filters, viewerId, shown + 1) : kitsOfTheDay(viewerId, shown + 1)) : [],
   ]);
+  const kits = foundKits.slice(0, shown);
+  const more = new URL(exploreHref(filters), "http://localhost");
+  more.searchParams.set("kits", String(shown + KITS));
   const hasFound = clubs.length > 0 || people.length > 0 || kits.length > 0;
+
+  // What people have goes first, unless something was asked for.
+  const catalogue = kits.length > 0 && (
+    <Section title={hasFilters ? t("kits") : t("catalogue")}>
+      <KitCards kits={kits} />
+      {foundKits.length > shown && (
+        <div className="flex justify-center pt-4">
+          <Button render={<Link href={`/explore${more.search}`} scroll={false} />} variant="outline">
+            {t("moreKits")}
+          </Button>
+        </div>
+      )}
+    </Section>
+  );
 
   return (
     <div className="mx-auto flex w-full max-w-7xl flex-col gap-8 px-4 pt-4 sm:px-6">
@@ -47,7 +70,7 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explore"
         <ExploreControls filters={filters} options={options} />
         <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
           <ColorFilter filters={filters} />
-          {isFiltered(filters) && (
+          {hasFilters && (
             <Button render={<Link href="/explore" />} size="sm" variant="ghost">
               {t("filters.clear")}
             </Button>
@@ -72,15 +95,11 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explore"
           <PeopleList people={people} />
         </Section>
       )}
-      {kits.length > 0 && (
-        <Section title={t("kits")}>
-          <KitCards kits={kits} />
-        </Section>
-      )}
+      {hasFilters && catalogue}
       {(page.shirts.length > 0 || !hasFound) && (
-        <Section title={isFiltered(filters) ? t("shirts") : t("recent")}>
+        <Section title={hasFilters ? t("shirts") : t("recent")}>
           {page.shirts.length === 0 ? (
-            isFiltered(filters) ? (
+            hasFilters ? (
               <EmptyState description={t("emptyBody")} icon={SearchXIcon} title={t("emptyTitle")} />
             ) : (
               <EmptyState description={t("emptyAll")} icon={ShirtIcon} title={t("emptyTitle")} />
@@ -104,6 +123,7 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explore"
           )}
         </Section>
       )}
+      {!hasFilters && catalogue}
     </div>
   );
 }

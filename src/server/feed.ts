@@ -88,7 +88,7 @@ export async function recentShirts(
 
 export type FilterOptions = { decades: Array<number>; makers: Array<string>; countries: Array<string> };
 
-/** Only values that lead somewhere: those of public shirts. */
+/** Only values that lead somewhere: those of the reviewed catalogue and of public shirts. */
 export async function filterOptions(): Promise<FilterOptions> {
   const row = await queryOne<{
     decades: Array<number> | null;
@@ -99,11 +99,11 @@ export async function filterOptions(): Promise<FilterOptions> {
        array_agg(distinct k.season_start / 10 * 10) as decades,
        array_agg(distinct k.maker) filter (where k.maker is not null) as makers,
        array_agg(distinct c.country) filter (where c.country is not null) as countries
-     from shirts s
-     join profiles p on p.user_id = s.owner_id
-     join kits k on k.id = s.kit_id
+     from kits k
      join clubs c on c.id = k.club_id
-     where ${PUBLIC_SHIRT} and s.state = 'owned'`,
+     where k.status = 'approved' or exists (
+       select 1 from shirts s join profiles p on p.user_id = s.owner_id
+       where s.kit_id = k.id and ${PUBLIC_SHIRT} and s.state = 'owned')`,
   );
   return { decades: row?.decades ?? [], makers: row?.makers ?? [], countries: row?.countries ?? [] };
 }
