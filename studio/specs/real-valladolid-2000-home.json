@@ -9,7 +9,7 @@
     "colors": ["white", "purple"],
     "pattern": "stripes"
   },
-  "status": "draft",
+  "status": "approved",
   "cut": "crew",
   "looseSleeves": true,
   "body": [

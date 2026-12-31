@@ -1,0 +1,55 @@
+[
+  {
+    "reviewer": "first217-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c0592bf86fce2e97",
+    "photo": "e6994eb462a66f3f",
+    "shirt": "Real Valladolid 2000-01 home",
+    "found": [
+      "LFP sleeve patch (both): real box is about 0.12 of the chest width (colour wheel about 0.07), ours about 0.19 (wheel 0.095), roughly 1.5 times too large.",
+      "Hem Kelme mark (photo): real sits about 0.11 of the chest width above the hem, ours about 0.26, floating well up the shirt; 3d is right."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next222-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4390f93763be24dc",
+    "photo": "e6994eb462a66f3f",
+    "shirt": "Real Valladolid 2000-01 home",
+    "found": [
+      "crest (photo and 3d): the real crest of photo 1 is about as tall as it is wide (0.098 wide x 0.101 high of the chest, crown to the foot of the laurel). The generated one has the same width but is about 0.117 high, mostly in a longer shield (real 0.047 x 0.058, ours 0.051 x 0.071). Squash it vertically by about 12-15%."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next226-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "31700bd37944de58",
+    "photo": "e6994eb462a66f3f",
+    "shirt": "Real Valladolid 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next229-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "31700bd37944de58",
+    "photo": "e6994eb462a66f3f",
+    "shirt": "Real Valladolid 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

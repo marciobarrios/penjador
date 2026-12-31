@@ -1,0 +1,41 @@
+[
+  {
+    "reviewer": "first220-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "69d790effafe2189",
+    "photo": "232f19d775c3a262",
+    "shirt": "Boavista 2000-01 home",
+    "found": [
+      "Shoulder/sleeve tape, photo and 3d, both sides: the real white pumas run ALONG the tape (their long axis is parallel to the tape and yellow line; see photo 8, where on the hanging sleeve each cat is elongated down the tape, and photo 1). Generated pumas are turned about 60-90 degrees and stand across the tape. Rotate them to lie along it, with the facing of each side taken from the photos.",
+      "Shoulder/sleeve tape, photo and 3d: the yellow line beside the black tape is too thin, about 0.022-0.025 of the sponsor width (about 0.2 of the black tape) against about 0.03-0.04 (0.3-0.4 of the black) in photos 1, 2 and 6. Make it about 1.5x thicker."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next226-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4d3324f87f15fbec",
+    "photo": "232f19d775c3a262",
+    "shirt": "Boavista 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next229-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4d3324f87f15fbec",
+    "photo": "232f19d775c3a262",
+    "shirt": "Boavista 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
