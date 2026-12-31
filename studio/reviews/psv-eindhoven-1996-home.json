@@ -1,0 +1,38 @@
+[
+  {
+    "reviewer": "g29-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "08dc403583c71037",
+    "photo": "11408b755e1391c9",
+    "shirt": "PSV Eindhoven 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second92-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "df8a83d4244a98f1",
+    "photo": "11408b755e1391c9",
+    "shirt": "PSV Eindhoven 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second97-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "df8a83d4244a98f1",
+    "photo": "11408b755e1391c9",
+    "shirt": "PSV Eindhoven 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

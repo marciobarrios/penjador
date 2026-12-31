@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g26-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ca73e577590af487",
+    "photo": "8cabddb43278c1ab",
+    "shirt": "SV Werder Bremen 1994-95 home",
+    "found": [
+      "Sleeve stripes (photo, also 3d; most visible on the viewer-left sleeve): the middle and lower green stripes have a visible step/jog and a bend about halfway, where they cross the sleeve seam, so their edges look broken; on the real shirt (.jpg, .2.jpg) each stripe is one clean continuous line."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix95-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3bab7189bb76c943",
+    "photo": "8cabddb43278c1ab",
+    "shirt": "SV Werder Bremen 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second97-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3bab7189bb76c943",
+    "photo": "8cabddb43278c1ab",
+    "shirt": "SV Werder Bremen 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
