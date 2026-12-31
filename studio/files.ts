@@ -19,8 +19,7 @@ export const OUT = at(".out");
 export const REFERENCES = at(".references");
 
 /** The name of the template a shirt uses. */
-export const templateName = (technique: Technique, spec: Pick<Spec, "cut" | "sleeveEnds">): string =>
-  `${technique}-${spec.cut}${technique === "photo" && spec.sleeveEnds === "open" ? "-open" : ""}`;
+export const templateName = (technique: Technique, spec: Pick<Spec, "cut">): string => `${technique}-${spec.cut}`;
 export const templateFolder = (name: string): string => at("templates", "data", name);
 export const pictureName = (id: string, technique: Technique): string => `${id}.${technique}.webp`;
 

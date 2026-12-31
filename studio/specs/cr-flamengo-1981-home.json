@@ -11,14 +11,42 @@
       "color": "#dd2027"
     },
     {
-      "type": "bars",
-      "direction": "horizontal",
-      "color": "#171717",
-      "bars": [
-        [0, 140],
-        [272, 160],
-        [592, 130]
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#171717",
+          "bars": [
+            [0, 124],
+            [294, 172],
+            [610, 121]
+          ]
+        }
       ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#171717",
+          "bars": [
+            [0, 124],
+            [290, 150],
+            [596, 135]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/flamengo-1981-mesh",
+      "color": "#f6e3dc",
+      "opacity": 0.3
     }
   ],
   "sleeves": [
@@ -27,33 +55,113 @@
       "color": "#dd2027"
     },
     {
-      "type": "cuff-lines",
+      "type": "shape",
       "color": "#171717",
-      "at": [66],
-      "width": 92
+      "path": "M-20 60H133L222 420H-20Z"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#171717",
+          "path": "M-20 60H133L222 420H-20Z"
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/flamengo-1981-mesh",
+      "color": "#f6e3dc",
+      "opacity": 0.3
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#dd2027",
+      "at": [14],
+      "width": 36
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8f1016",
+      "at": [14],
+      "width": 36,
+      "opacity": 0.6,
+      "dash": [1.3, 2.9]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8f1016",
+      "at": [32.5],
+      "width": 1,
+      "opacity": 0.6
     }
   ],
   "collar": {
     "color": "#dd2027"
   },
-  "inside": "#dd2027",
-  "cuffs": "#dd2027",
+  "inside": "#171717",
   "pieces": [
     {
-      "piece": "makers/adidas-trefoil-word",
-      "x": 352,
-      "y": 204,
-      "width": 50,
-      "color": "#fbfbfb"
+      "piece": "makers/adidas-trefoil-1981",
+      "x": 342,
+      "y": 200,
+      "width": 59,
+      "color": "#f5f1ea"
     },
     {
       "piece": "crests/flamengo-1981",
-      "x": 642,
-      "y": 206,
-      "width": 112
+      "x": 613,
+      "y": 214,
+      "width": 176
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=1981_CR_Flamengo_season&oldid=1388467000"],
   "differences": [],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "notes": [
+    "Corrected with three photos: two of one shirt on a mannequin, front and back, and a smaller one of another shirt of that year. The hoops do not start at the same height on both, so they are drawn between the two.",
+    "The cloth is an open knit and lets see what is under it. The holes are drawn as light dots, as in the main photo, where there is a white mannequin inside.",
+    "The cuffs are elastic and gather the sleeve in the photos. All the short sleeves of the catalogue are drawn open and flat, so only the ribs and the width of the cuff are drawn.",
+    "The photos are of mannequins, so nobody sees the inside of the neck: it has the colours of the outside of the back, and no label is drawn.",
+    "On the shirt the two ends of the neck meet in a straight seam. The photo template has them lying one over the other, and its fold still shows at the point."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dd2027",
+            "path": "M400 207H600V260H400Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/flamengo-1981-mesh",
+            "x": 500,
+            "y": 384,
+            "width": 1800,
+            "color": "#3d3d3f"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "patterns/flamengo-1981-mesh",
+            "x": 500,
+            "y": 384,
+            "width": 1800,
+            "color": "#3d3d3f"
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 """Takes the small steps out of the outline of a photo template: at the hem, and where the cuffs meet the sleeves.
 
-    python tidy.py ../data/photo-polo ../data/photo-polo-open ../data/photo-v ../data/photo-v-open
+    python tidy.py ../data/photo-polo ../data/photo-v ../data/photo-grandad
 
 Run it once, after `pack.py` and before `closed.py`. The neck keeps its own outline.
 It also gives to the body the scraps of sleeve that are left along its sides, below the armpits.

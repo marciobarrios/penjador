@@ -186,7 +186,7 @@
   "differences": [],
   "notes": [
     "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
-    "The photo picture has a button and a flap at the neck that the shirt does not have: they are part of the template, and its opening is plain."
+    "In the photo picture the folds of the flap of the template still show as soft creases below the V. The shirt has none."
   ],
   "neck": {
     "photo": [
@@ -264,27 +264,42 @@
         ]
       },
       {
-        "on": ["body", "placket", "collar", "inside"],
+        "on": ["body", "placket"],
         "layers": [
           {
             "type": "shape",
-            "color": "#fbfbfb",
-            "path": "M560 190L566 205L574 228L566 240L549 264L536 284L500 284L500 270Z"
-          }
-        ]
-      },
-      {
-        "on": ["placket"],
-        "layers": [
+            "color": "#d3202e",
+            "path": "M445.7 218L479.3 218L479.3 326L445.7 326Z"
+          },
           {
             "type": "shape",
             "color": "#fbfbfb",
-            "path": "M470 283L514 283L514 323L470 323Z"
+            "path": "M479.3 262L512.9 262L512.9 326L479.3 326Z"
           },
           {
             "type": "shape",
             "color": "#d3202e",
-            "path": "M513.6 283L553.6 283L553.6 323L513.6 323Z"
+            "path": "M512.9 218L546.4 218L546.4 326L512.9 326Z"
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M438 215L478.3 284L513.9 284L578 222L560 205L498.1 262L452 205Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M560 190L566 205L574 228L562 238L551 226L552 212Z"
           }
         ]
       },
@@ -294,18 +309,18 @@
           {
             "type": "shape",
             "color": "#d3202e",
-            "path": "M452 223.5L457.5 219.3L467.5 217L476.3 227.3L484.3 238.3L491.3 250.3L498.2 262L504.7 275.5L504.7 283L488 283L486 280L477 263L469 247L461 233Z"
+            "path": "M452 223.5L457.5 219.3L467.5 217L476.3 227.3L484.3 238.3L491.3 250.3L498.1 268L498.1 283.6L490.1 283.6L478 263L468 247L460 233Z"
           },
           {
             "type": "shape",
             "color": "#d3202e",
-            "path": "M548 217L537 232L526 247L515 261L504.7 275.5L504.7 283L517 283L531 264L542 249L553 234L563 221L556 217Z"
+            "path": "M548 217L537 232L526 247L514 259L498.1 268L498.1 283.6L506.1 283.6L528 264L541 249L553 234L563 221L556 217Z"
           },
           {
             "type": "line",
             "color": "#c9c5c4",
             "width": 0.9,
-            "path": "M476 283.6L536 283.6"
+            "path": "M478.3 284L513.9 284"
           }
         ]
       }

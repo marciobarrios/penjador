@@ -12,8 +12,8 @@
     },
     {
       "type": "shape",
-      "color": "#171717",
-      "path": "M150 40L840 40L840 172L150 172Z"
+      "color": "#131517",
+      "path": "M150 -10L840 -10L840 134L150 134Z"
     }
   ],
   "sleeves": [
@@ -29,26 +29,83 @@
     }
   ],
   "collar": {
-    "color": "#171717"
+    "color": "#0f1117"
   },
-  "inside": "#171717",
-  "cuffs": "#171717",
+  "inside": "#11172c",
+  "cuffs": "#14171b",
   "pieces": [
     {
       "piece": "makers/osca",
-      "x": 366,
+      "x": 368,
       "y": 250,
-      "width": 62,
-      "color": "#171717"
+      "width": 62
     },
     {
       "piece": "crests/fulham-1982",
-      "x": 622,
+      "x": 616,
       "y": 250,
       "width": 84
     }
   ],
-  "sources": ["https://en.wikipedia.org/w/index.php?title=1982%E2%80%9383_Fulham_F.C._season&oldid=1388497440"],
+  "sources": [
+    "https://en.wikipedia.org/w/index.php?title=1982%E2%80%9383_Fulham_F.C._season&oldid=1388497440",
+    "https://www.oldfootballshirts.com/en/teams/f/fulham/old-fulham-football-shirt-s78541.html"
+  ],
   "differences": [],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "notes": [
+    "Written from Wikipedia's kit drawing and corrected with a photo of the shirt.",
+    "There is one photo of the shirt. The words of the label inside the neck cannot be read in it; they are drawn as lines."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [],
+        "pieces": [
+          {
+            "piece": "makers/osca-1982-label",
+            "x": 500,
+            "y": 139,
+            "width": 30
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2c3140",
+            "width": 1.1,
+            "path": "M503 220L470 247"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [],
+        "pieces": [
+          {
+            "piece": "makers/osca-1982-label",
+            "x": 500,
+            "y": 129,
+            "width": 26
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#2c3140",
+            "width": 1.1,
+            "path": "M503.5 191.2L486 211.5"
+          }
+        ]
+      }
+    ]
+  }
 }

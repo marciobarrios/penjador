@@ -11,19 +11,28 @@
       "color": "#1f3f9e"
     },
     {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#0f2468",
+      "start": 194,
+      "every": 38,
+      "width": 1.1,
+      "opacity": 0.6
+    },
+    {
       "type": "group",
       "clip": "half",
       "layers": [
         {
           "type": "shape",
           "color": "#10163c",
-          "path": "M150 330L214 330C252 400 262 520 254 800H150Z"
+          "path": "M150 339L200 339C224 340 243 350 257 367C273 388 282 416 283 452C284 524 277 640 272 800H150Z"
         },
         {
           "type": "line",
           "color": "#fbfbfb",
-          "width": 4,
-          "path": "M208 322C252 400 262 520 254 800"
+          "width": 3.8,
+          "path": "M150 339L200 339C224 340 243 350 257 367C273 388 282 416 283 452C284 524 277 640 272 800"
         }
       ]
     },
@@ -35,13 +44,13 @@
         {
           "type": "shape",
           "color": "#10163c",
-          "path": "M150 330L214 330C252 400 262 520 254 800H150Z"
+          "path": "M150 339L200 339C224 340 243 350 257 367C273 388 282 416 283 452C284 524 277 640 272 800H150Z"
         },
         {
           "type": "line",
           "color": "#fbfbfb",
-          "width": 4,
-          "path": "M208 322C252 400 262 520 254 800"
+          "width": 3.8,
+          "path": "M150 339L200 339C224 340 243 350 257 367C273 388 282 416 283 452C284 524 277 640 272 800"
         }
       ]
     }
@@ -50,46 +59,255 @@
     {
       "type": "fill",
       "color": "#1f3f9e"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#0f2468",
+      "start": 20,
+      "every": 38,
+      "width": 1.1,
+      "opacity": 0.6
     }
   ],
   "collar": {
     "color": "#10163c",
     "trims": [
       {
-        "from": 0.22,
-        "to": 0.34,
-        "color": "#fbfbfb"
-      },
-      {
-        "from": 0.62,
-        "to": 0.7,
+        "from": 0.35,
+        "to": 0.5,
         "color": "#fbfbfb"
       }
-    ]
+    ],
+    "stand": {
+      "color": "#10163c"
+    }
   },
   "inside": "#1f3f9e",
   "pieces": [
     {
-      "piece": "makers/le-coq-sportif-triangle",
-      "x": 366,
-      "y": 258,
-      "width": 54,
-      "color": "#fbfbfb"
+      "piece": "makers/le-coq-sportif-2002",
+      "x": 374,
+      "y": 222,
+      "width": 73
     },
     {
       "piece": "crests/leicester-city-2002",
-      "x": 622,
-      "y": 258,
-      "width": 80
+      "x": 610,
+      "y": 222,
+      "width": 76
     },
     {
       "piece": "sponsors/lg-white",
       "x": 493,
       "y": 390,
-      "width": 245
+      "width": 262
     }
   ],
   "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Leicester_City_F.C._season&oldid=1388261790"],
   "differences": [],
-  "notes": ["Written from Wikipedia's kit drawing and corrected with a photo of the shirt."]
+  "notes": [
+    "The pattern of the cloth, one thin line every 38 units, was counted in photos 1 and 3: some 15 lines on the front.",
+    "The words above the triangle on the label inside the neck cannot be read in any photo, so they are not drawn. The label with the size is left out."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#10163c",
+            "path": "M395 76H432V112H395Z"
+          },
+          {
+            "type": "shape",
+            "color": "#10163c",
+            "path": "M605 76H568V112H605Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M403 114L403.200 106L401 98L398.500 92L397 84H405L406.500 93L409 102L409.800 107L409.600 114Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfb",
+            "path": "M597.500 114L597.300 106L599.500 98L602 92L603.500 84H595.500L594 93L591.500 102L591 107L591.200 114Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2f5bbd",
+            "path": "M424 110L450 114.500L475 116.700L500 117.300L525 116.700L550 114.500L578 109.500V119L550 124.500L525 127L500 127.700L475 127L450 124.500L424 120Z"
+          },
+          {
+            "type": "line",
+            "color": "#16295f",
+            "width": 0.7,
+            "path": "M424 120L450 124.500L475 127L500 127.700L525 127L550 124.500L578 119"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/leicester-city-2002-tape",
+            "x": 437,
+            "y": 117.3,
+            "width": 57,
+            "height": 5.7,
+            "rotate": 8
+          },
+          {
+            "piece": "crests/leicester-city-2002-tape",
+            "x": 500,
+            "y": 122.6,
+            "width": 57,
+            "height": 5.7,
+            "rotate": 0
+          },
+          {
+            "piece": "crests/leicester-city-2002-tape",
+            "x": 563,
+            "y": 117,
+            "width": 57,
+            "height": 5.7,
+            "rotate": -8
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0c1433",
+            "path": "M483.500 114H518V141H483.500Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/le-coq-sportif-2002-label",
+            "x": 500,
+            "y": 126.5,
+            "width": 33
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#070b22",
+            "width": 0.9,
+            "path": "M500 220V237.500M500 245.500V262"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#10163c",
+            "path": "M413 80H447V104H436L427 96H413Z"
+          },
+          {
+            "type": "shape",
+            "color": "#10163c",
+            "path": "M587 80H553V104H564L573 96H587Z"
+          },
+          {
+            "type": "line",
+            "color": "#fbfbfb",
+            "width": 3.4,
+            "path": "M424 98L418.500 83"
+          },
+          {
+            "type": "line",
+            "color": "#fbfbfb",
+            "width": 3.4,
+            "path": "M574 98L579.500 83"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2f5bbd",
+            "path": "M440 111L470 115L500 116L530 115L560 111V122.500L530 125.500L500 126.200L470 125.500L440 122.500Z"
+          },
+          {
+            "type": "line",
+            "color": "#16295f",
+            "width": 0.7,
+            "path": "M440 122.500L470 125.500L500 126.200L530 125.500L560 122.500"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "crests/leicester-city-2002-tape",
+            "x": 452,
+            "y": 119.3,
+            "width": 43,
+            "height": 4.3,
+            "rotate": 4
+          },
+          {
+            "piece": "crests/leicester-city-2002-tape",
+            "x": 500,
+            "y": 121.2,
+            "width": 43,
+            "height": 4.3,
+            "rotate": 0
+          },
+          {
+            "piece": "crests/leicester-city-2002-tape",
+            "x": 548,
+            "y": 119.3,
+            "width": 43,
+            "height": 4.3,
+            "rotate": -4
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0c1433",
+            "path": "M487 114H514.500V136H487Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/le-coq-sportif-2002-label",
+            "x": 500,
+            "y": 124.3,
+            "width": 26
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#070b22",
+            "width": 0.9,
+            "path": "M500 194V210.500M500 217V229"
+          }
+        ]
+      }
+    ]
+  }
 }

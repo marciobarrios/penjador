@@ -153,8 +153,8 @@ T = {
         hole=[(434, 175), (452, 215), (470, 245), (497, 284), (530, 250), (550, 215), (566, 175)],
     ),
 }
-# The same shirts with open sleeves. Only what differs from the gathered ones.
-T["polo-open"] = T["polo"] | dict(
+# These were photographed again, with open sleeves: what moved since the points above were marked.
+T["polo"] |= dict(
     S=[(244, 178), (761, 186)],
     A=[(230, 431), (771, 431)],
     sm=[(271, 300), (734, 300)],
@@ -178,7 +178,7 @@ T["polo-open"] = T["polo"] | dict(
         + [(885.5, 446), (860, 442)],
     ],
 )
-T["v-open"] = T["v"] | dict(
+T["v"] |= dict(
     S=[(232, 150), (765, 149)],
     A=[(230, 432), (767, 432)],
     sm=[(268, 300), (730, 300)],
@@ -188,7 +188,7 @@ T["v-open"] = T["v"] | dict(
     below=916,
     ends=[None, [(938, 311), (971, 336.5), (941, 367), (913, 397), (889, 427), (876.5, 443.5), (866.5, 457), (852, 454)]],
 )
-T["crew-open"] = T["crew"] | dict(
+T["crew"] |= dict(
     S=[(246, 177), (748, 180)],
     A=[(231, 450), (767, 448)],
     sm=[(275, 300), (722, 300)],
@@ -198,6 +198,13 @@ T["crew-open"] = T["crew"] | dict(
     body=(229, 768, 893),
     collar=[(395, 140), (405, 277), (590, 277), (604, 140), (604, 90), (395, 90)],
     hole=[(427, 150), (437, 180), (465, 206), (500, 214), (535, 207), (562, 180), (573, 150), (500, 158)],
+)
+T["grandad"] |= dict(
+    A=[(232, 422), (769, 418)],
+    sm=[(258, 320), (742, 320)],
+    C1=[(23, 299), (981, 292)],
+    C2=[(132, 451), (887, 441)],
+    cuff=[[(57, 273), (170, 434)], [(945, 268), (852, 430)]],
 )
 HERE = Path(__file__).parent
 WORK = HERE / ".work"
@@ -360,7 +367,7 @@ for k in sys.argv[1:] or T:
         sg = np.sign(nrm @ (np.array(C1, float) - c[0]))
         L = np.hypot(*d)
         tt = ((X - c[0][0]) * d[0] + (Y - c[0][1]) * d[1]) / L**2
-        bul = {"crew": 11, "v": 5, "polo": 9, "laces": 13, "grandad": 14, "long": 2}.get(k, 7) * 4 * tt * (1 - tt)
+        bul = {"laces": 13, "grandad": 0, "long": 2}.get(k, 7) * 4 * tt * (1 - tt)
         part[
             sl & ((((X - c[0][0]) * nrm[0] + (Y - c[0][1]) * nrm[1]) * sg / L) > -bul) & (Y > min(C1[1], c[0][1]) - 40)
         ] = 4

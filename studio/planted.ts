@@ -21,12 +21,15 @@ const without =
   (layers: Array<Layer>): Array<Layer> =>
     layers
       .filter((layer) => !types.includes(layer.type))
-      .map((layer) => (layer.type === "group" ? { ...layer, layers: without(...types)(layer.layers) } : layer));
+      .map((layer) =>
+        layer.type === "group" || layer.type === "only" ? { ...layer, layers: without(...types)(layer.layers) } : layer,
+      )
+      .filter((layer) => !("layers" in layer) || layer.layers.length > 0);
 const recolored =
   (from: string, to: string) =>
   (layers: Array<Layer>): Array<Layer> =>
     layers.map((layer) => {
-      if (layer.type === "group") {
+      if (layer.type === "group" || layer.type === "only") {
         return { ...layer, layers: recolored(from, to)(layer.layers) };
       }
       return layer.color === from ? { ...layer, color: to } : layer;

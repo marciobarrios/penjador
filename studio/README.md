@@ -64,7 +64,8 @@ not a difference to correct: it goes to `notes`, with the reason, and the person
 
 ## Necks and ends of sleeves
 
-- `sleeveEnds: "open"` is for sleeves that end in a flat hem. Without it the photo picture has ribbed cuffs.
+- Short sleeves end open and flat, in both pictures: hardly any of these shirts gathers them with elastic. `cuffs` is only
+  the colour of the band at the end.
 - The trims of a folded collar follow its long outer edge, as they are knitted. `collar.stand` is the back of the
   collar, seen through the neck, when it is not like the front.
 - `collar.buttoned` takes the folds of the open neck away from a polo, so that `neck` can draw it closed.

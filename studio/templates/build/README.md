@@ -7,6 +7,10 @@ Python needs `numpy scipy opencv-python-headless onnxruntime`. Blender is versio
 
 ## Photo
 
+The photographed shirts are longer than the artwork, so what is below y = 480 comes out taller: 1.36 times in `v`, 1.21 in
+`crew`, 1.11 in `polo` and 1.26 in `grandad`. Where it shows, a spec draws the pattern of each picture apart, with a layer
+of type `only`; the patterns ending in `-photo` are squeezed by that much.
+
 `sources/<cut>.jpg` is a photograph of a blank white shirt, made with an image model, so it belongs to nobody else.
 `photo.py` cuts it out and works out which point of the artwork each pixel shows, from a few points marked by hand in
 its table `T`.
@@ -19,7 +23,7 @@ python pack.py photo polo .work/photo-polo.npz ../data/photo-polo
 `tidy.py` takes the small steps out of the outline, once, after `pack.py`:
 
 ```sh
-python tidy.py ../data/photo-polo ../data/photo-polo-open ../data/photo-v ../data/photo-v-open
+python tidy.py ../data/photo-polo ../data/photo-v ../data/photo-grandad
 ```
 
 `placket.py` takes the short placket out of the light of the long-sleeved polo, once, after `pack.py`:
@@ -31,8 +35,11 @@ python placket.py ../data/photo-long
 `closed.py` then makes the light of the polos with the neck buttoned up, also for 3D: run it again after `pack.py`.
 
 ```sh
-python closed.py ../data/photo-polo ../data/photo-polo-open ../data/3d-polo
+python closed.py ../data/photo-polo ../data/3d-polo
 ```
+
+The tools also know `laces`, a collar tied with a cord. No shirt used it, and its photo had gathered sleeves, so it is not in
+`../data`: photograph it with open sleeves before bringing it back.
 
 ## 3D
 
@@ -56,12 +63,19 @@ python seams.py ../data/3d-laces
 
 The collar comes out of Blender with one end lying over the other and with thin gaps around it, and the left sleeve
 gathered at the end. `mitre.py` puts that right, cut by cut: the gaps are closed and both sides get the same sleeve; `v`
-gets a clean point, `crew` the front of the collar of `grandad`, `grandad` a plain, shorter and flat placket, `long` a clean
-point and ribbed cuffs, and the polos a level back of the collar. Run it once, after `seams.py` has been run on all of
+gets a clean point and no dark band around it, `crew` the front of the collar of `grandad`, `grandad` a plain, shorter and flat
+placket, `long` a clean point and ribbed cuffs, and the polos a level back of the collar. Run it once, after `seams.py` has been run on all of
 them, and with `crew` before `grandad`:
 
 ```sh
-python mitre.py ../data/3d-v ../data/3d-crew ../data/3d-grandad ../data/3d-long ../data/3d-polo ../data/3d-laces
+python mitre.py ../data/3d-v ../data/3d-crew ../data/3d-grandad ../data/3d-long ../data/3d-polo
+```
+
+`calm.py` evens out the lines along the edge of the sleeves, which came out ragged where the cloth turns away. Run it
+once, after `mitre.py`, on the cuts that need it:
+
+```sh
+python calm.py ../data/3d-v ../data/3d-crew ../data/3d-grandad
 ```
 
 The simulations in use: `crew` 2 -.02 .9, `v` 2 -.016 .7, `polo` 2 -.02 .8 and `long` 2 -.02 .6, all with 5 and 18 at the end.

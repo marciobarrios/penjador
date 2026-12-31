@@ -1,10 +1,10 @@
 /** What a shirt looks like, written down. One JSON file per shirt in studio/specs; everything else is drawn from it. */
 import { z } from "zod";
+import { TECHNIQUES } from "./settings.ts";
+import type { Technique } from "./settings.ts";
 
-export const CUTS = ["crew", "v", "polo", "laces", "grandad", "long"] as const;
+export const CUTS = ["crew", "v", "polo", "grandad", "long"] as const;
 export type Cut = (typeof CUTS)[number];
-/** Cuts that have a photograph with open sleeves too. In 3D the sleeves have no gathers, so one is enough. */
-export const OPEN_CUTS: ReadonlyArray<Cut> = ["crew", "v", "polo"];
 
 const color = z.string().regex(/^#[0-9a-f]{6}$/, "a colour such as #1d3a9b");
 /** A file of studio/library without its extension: crests/ajax-1990. */
@@ -93,7 +93,12 @@ const drawn = z.discriminatedUnion("type", [
 export type Layer =
   | z.infer<typeof drawn>
   /** Layers that only show on part of the shirt. `mirrored` turns the whole group over, to the wearer's left. */
-  | { type: "group"; clip: "half" | "yoke" | { x: number; width: number }; mirrored?: boolean; layers: Array<Layer> };
+  | { type: "group"; clip: "half" | "yoke" | { x: number; width: number }; mirrored?: boolean; layers: Array<Layer> }
+  /**
+   * Layers of one of the two pictures. The photographed shirts are longer, and their templates make what is below
+   * y = 480 taller (a third more in the V-neck, a fifth in the round neck). Slanted lines and hoops show it.
+   */
+  | { type: "only"; picture: Technique; layers: Array<Layer> };
 
 const layer: z.ZodType<Layer> = z.lazy(() =>
   z.union([
@@ -104,6 +109,7 @@ const layer: z.ZodType<Layer> = z.lazy(() =>
       mirrored: z.boolean().optional(),
       layers: z.array(layer).min(1),
     }),
+    z.strictObject({ type: z.literal("only"), picture: z.enum(TECHNIQUES), layers: z.array(layer).min(1) }),
   ]),
 );
 
@@ -145,8 +151,6 @@ export const specSchema = z.strictObject({
   /** Only a person who has looked at both pictures moves it to approved. */
   status: z.enum(["draft", "approved"]),
   cut: z.enum(CUTS),
-  /** How the sleeves end: gathered in a ribbed band unless it says that they are open, with a flat hem. */
-  sleeveEnds: z.literal("open").optional(),
   body: z.array(layer).min(1),
   sleeves: z.array(layer).min(1),
   collar: z.strictObject({
@@ -201,7 +205,7 @@ export type Spec = z.infer<typeof specSchema>;
 export function walk(layers: ReadonlyArray<Layer>, visit: (one: Layer) => void): void {
   for (const one of layers) {
     visit(one);
-    if (one.type === "group") {
+    if (one.type === "group" || one.type === "only") {
       walk(one.layers, visit);
     }
   }

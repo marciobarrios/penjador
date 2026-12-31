@@ -17,20 +17,17 @@ import sys
 import cv2
 import numpy as np
 
-FOLDED = {"polo", "polo-open", "laces"}  # collars whose free edge lies on the chest, so the share grows towards the body
+FOLDED = {"polo", "laces"}  # collars whose free edge lies on the chest, so the share grows towards the body
 # The placket of the photographs, on a canvas of 1000: the photographs do not tell it from the collar.
 PLACKET = {
     "laces": [(452, 212), (452, 235), (464, 420), (532, 420), (548, 235), (552, 212)],
-    "polo": [(446, 222), (484, 316), (531, 318), (549, 222)],
+    # The front edge at the right shows its inside up to the fold of the collar.
+    "polo": [(446, 222), (484, 316), (531, 318), (549, 224), (562, 224), (561, 196), (540, 222), (505, 270), (465, 219)],
 }
-# With open sleeves the front edge at the right shows its inside up to the fold of the collar.
-PLACKET["polo-open"] = [(446, 222), (484, 316), (531, 318), (549, 224), (562, 224), (561, 196), (540, 222), (505, 270)]
-PLACKET["polo-open"] += [(465, 219)]
 # The long outer edges of the two leaves of a folded collar, down to their points, and where the short front edges end.
 # A collar is knitted with its stripes along the outer edge, and the front edge cuts them.
 LEAVES = {
-    "polo": ([(376, 165), (393, 239)], [(632, 140), (625, 238)], [(562, 227), (442, 226)]),
-    "polo-open": ([(380, 175), (391, 241)], [(631, 175), (625, 238)], [(562, 224), (459, 219)]),
+    "polo": ([(380, 175), (391, 241)], [(631, 175), (625, 238)], [(562, 224), (459, 219)]),
 }
 
 

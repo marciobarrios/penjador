@@ -1,6 +1,6 @@
 """The light of a polo whose neck is buttoned up, from the open one.
 
-    python closed.py ../data/photo-polo-open ../data/3d-polo ...
+    python closed.py ../data/photo-polo ../data/3d-polo ...
 
 Writes closed.png beside shade.png: the same light without the folds and shadows of the opening, as if the cloth went on.
 """
@@ -17,7 +17,6 @@ OPENING = {
     "photo-polo": [(436, 231), (458, 221), (561, 225), (590, 233), (592, 262), (566, 300), (530, 321), (480, 321), (455, 290)],
     "3d-polo": [(441, 168), (453, 161), (544, 158), (568, 167), (556, 216), (520, 248), (494, 246), (470, 215)],
 }
-OPENING["photo-polo-open"] = OPENING["photo-polo"]
 
 
 def main(folder):

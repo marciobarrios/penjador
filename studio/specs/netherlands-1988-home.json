@@ -7,56 +7,349 @@
   "cut": "v",
   "body": [
     {
-      "type": "pattern",
-      "piece": "patterns/adidas-1988-geometric"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1988-geometric-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1988-geometric"
+        }
+      ]
     },
     {
       "type": "shoulder-lines",
-      "color": "#fbf7f0",
-      "at": [12, 29, 46],
-      "width": 9
+      "color": "#ee6a14",
+      "at": [16],
+      "width": 57
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbf9f5",
+      "at": [-6, 16, 38],
+      "width": 12.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbf9f5",
+      "at": [-16],
+      "width": 16
     }
   ],
   "sleeves": [
     {
-      "type": "pattern",
-      "piece": "patterns/adidas-1988-geometric"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "fill",
+              "color": "#ee6a14"
+            },
+            {
+              "type": "pattern",
+              "piece": "patterns/adidas-1988-geometric-sleeves-photo"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "fill",
+              "color": "#ee6a14"
+            },
+            {
+              "type": "pattern",
+              "piece": "patterns/adidas-1988-geometric-sleeves-photo"
+            }
+          ],
+          "mirrored": true
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "fill",
+              "color": "#ee6a14"
+            },
+            {
+              "type": "pattern",
+              "piece": "patterns/adidas-1988-geometric-sleeves-3d"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "fill",
+              "color": "#ee6a14"
+            },
+            {
+              "type": "pattern",
+              "piece": "patterns/adidas-1988-geometric-sleeves-3d"
+            }
+          ],
+          "mirrored": true
+        }
+      ]
     },
     {
       "type": "shoulder-lines",
-      "color": "#fbf7f0",
-      "at": [12, 29, 46],
-      "width": 9
+      "color": "#ee6a14",
+      "at": [16],
+      "width": 57
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbf9f5",
+      "at": [-6, 16, 38],
+      "width": 12.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fbf9f5",
+      "at": [-16],
+      "width": 16
     }
   ],
   "collar": {
-    "color": "#fbf7f0",
+    "color": "#fbf9f5",
     "trims": [
       {
-        "from": 0.72,
-        "to": 0.93,
+        "from": 0.6,
+        "to": 1,
         "color": "#ee6a14"
       }
-    ]
+    ],
+    "stand": {
+      "color": "#fbf9f5",
+      "trims": [
+        {
+          "from": 0.68,
+          "to": 1,
+          "color": "#ee6a14"
+        }
+      ]
+    }
   },
-  "inside": "#e8671a",
-  "cuffs": "#fbf7f0",
+  "inside": "#efd9cf",
   "pieces": [
     {
-      "piece": "makers/adidas-trefoil-word",
-      "x": 350,
-      "y": 278,
-      "width": 56,
-      "color": "#141414"
+      "piece": "makers/adidas-trefoil-word-1985",
+      "x": 325,
+      "y": 281,
+      "width": 45,
+      "color": "#1b1a1c"
     },
     {
       "piece": "crests/netherlands-knvb",
-      "x": 637.8,
-      "y": 273.3,
-      "width": 92.5
+      "x": 620,
+      "y": 315,
+      "width": 102
     }
   ],
-  "sources": ["https://museumofjerseys.com/"],
+  "sources": [
+    "https://museumofjerseys.com/",
+    "https://www.oldfootballshirts.com/en/teams/n/netherlands/old-netherlands-football-shirt-s413.html"
+  ],
   "differences": [],
-  "notes": []
+  "notes": [
+    "Drawn from the photos of the shirt on its page of oldfootballshirts.com. The first reference is a flat drawing of the chest: where they differ, the photos were followed (size of the crest and of the pattern, and the way it fades).",
+    "The shirt in the photo has number 10 on the back; the front has no number.",
+    "The small letters of the label inside the neck cannot be read in the photos; they are drawn as lines."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["stand", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbf9f5",
+            "path": "M415 74L585 74L585 114L576 120.5L570 122L430 122L425 120.5L415 114Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee6a14",
+            "path": "M415 70L585 70L585 91.5C562 94.5 532 98.5 500 98.5C468 98.5 440 97 415 93.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ee6a14",
+            "path": "M417 92L419 94C419.8 104 423.5 114.5 432 121.5L433 132L420 128Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee6a14",
+            "path": "M414.4 128C414.4 128 414.8 117.3 413.6 112C412.4 106.7 408.3 100.7 407 96C405.8 91.5 406 84 406 84L419 80C419 80 418.8 91 419 96C419.2 101 419.7 105.8 420.5 110C421.3 114.2 422.5 117.8 424 121C425.5 124.2 429.3 129 429.3 129L414.4 128Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee6a14",
+            "path": "M416.4 133C416.4 133 416.7 118.2 415.4 112C414.1 105.8 410 100.7 408.8 96C407.6 91.5 408 84 408 84L417 82C417 82 417 91.3 417.3 96C417.6 100.7 418 105.8 418.8 110C419.6 114.2 420.5 117.2 422.3 121C424.1 124.8 429.5 133 429.5 133L416.4 133Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee6a14",
+            "path": "M584 92L582 94C581.2 104 577.5 114.5 569 121.5L568 132L581 128Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee6a14",
+            "path": "M586.6 128C586.6 128 586.2 117.3 587.4 112C588.6 106.7 592.7 100.7 594 96C595.2 91.5 595 84 595 84L582 80C582 80 582.2 91 582 96C581.8 101 581.3 105.8 580.5 110C579.7 114.2 578.5 117.8 577 121C575.5 124.2 571.7 129 571.7 129L586.6 128Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee6a14",
+            "path": "M584.6 133C584.6 133 584.3 118.2 585.6 112C586.9 105.8 591 100.7 592.2 96C593.4 91.5 593 84 593 84L584 82C584 82 584 91.3 583.7 96C583.4 100.7 583 105.8 582.2 110C581.4 114.2 580.5 117.2 578.7 121C576.9 124.8 571.5 133 571.5 133L584.6 133Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbf9f5",
+            "path": "M499 221L507.4 230.8L530 258L498 275L466 250Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee6a14",
+            "path": "M500 217L510 227.6L479 253L467 243.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cdbfba",
+            "width": 1,
+            "path": "M436 122L456 150M456 128V150L478 124M456 150L440 168M544 128V150L522 124M544 150L560 168M544 150L566 124"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1985-label",
+            "x": 500,
+            "y": 151,
+            "width": 33
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#b44d0c",
+            "width": 1,
+            "path": "M502.5 219.4L470.5 245.6"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["stand", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbf9f5",
+            "path": "M432 90L568 90L553 115L447 115Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee6a14",
+            "path": "M421 80L579 80L571.2 93.5L566 97C560 98.5 530 102 500 102C470 102 440 98.5 434 97L425.3 93.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ee6a14",
+            "path": "M427.86 92.5L434.46 92.5L448.57 117.14L451.79 123.21L446.43 125Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee6a14",
+            "path": "M571.07 92.5L561.6 92.5L550.4 117.14L547.5 123.21L554.46 125Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fbf9f5",
+            "path": "M502 192.5L507 199.5L519 211L503 228L484 213Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ee6a14",
+            "path": "M500 188.5L508.3 198L493.5 216L483 207.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cdbfba",
+            "width": 1,
+            "path": "M448 118L464 140M464 120V140L480 120M464 140L456 150M536 120V140L520 120M536 140L552 118"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1985-label",
+            "x": 500,
+            "y": 137,
+            "width": 27
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#b44d0c",
+            "width": 1,
+            "path": "M503.5 191.2L486 211.5"
+          }
+        ]
+      }
+    ]
+  }
 }

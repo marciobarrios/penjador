@@ -11,15 +11,50 @@
       "color": "#f7c716"
     },
     {
-      "type": "pattern",
-      "piece": "patterns/adidas-bruised-banana",
-      "color": "#172547"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-bruised-banana-photo",
+          "color": "#172547"
+        }
+      ]
     },
     {
-      "type": "pattern",
-      "piece": "patterns/adidas-1991-afc-weave",
-      "color": "#fff0a0",
-      "opacity": 0.13
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-bruised-banana",
+          "color": "#172547"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1991-afc-weave-photo",
+          "color": "#fff0a0",
+          "opacity": 0.13
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1991-afc-weave",
+          "color": "#fff0a0",
+          "opacity": 0.13
+        }
+      ]
     },
     {
       "type": "group",
@@ -294,7 +329,6 @@
     "The cloth has a shiny weave with AFC, blocks of stripes and plain wedges; the photos show the motifs but not the whole repeat, so their exact places are approximate.",
     "The small print of the label inside the neck cannot be read in the photos; it is drawn as lines."
   ],
-  "sleeveEnds": "open",
   "neck": {
     "photo": [
       {
