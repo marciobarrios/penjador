@@ -1,0 +1,43 @@
+[
+  {
+    "reviewer": "g20-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f6183487a46a524d",
+    "photo": "a7ba6667a93effe6",
+    "shirt": "Tottenham Hotspur 1985-86 home",
+    "found": [
+      "Maker logo (photo and 3d): real 'hummel' plus bee is about half as wide as HOLSTEN; generated is only about 0.36 of HOLSTEN, clearly too small.",
+      "Pinstripes around maker and crest (photo and 3d): on the real shirt the diagonal pinstripes run close up to the logo and crest; generated has wide blank rectangular boxes cut out of the stripes, very visible around the crest.",
+      "Crest size (photo and 3d): real crest is about 0.20-0.22 of the HOLSTEN width; generated is about 0.24-0.25, somewhat too large.",
+      "Sleeve ends (photo and 3d): real sleeves end in a white ribbed cuff band with a clear seam; generated sleeves have no cuff band."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix79-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "86d7af6dca78770d",
+    "photo": "a7ba6667a93effe6",
+    "shirt": "Tottenham Hotspur 1985-86 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second82-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "86d7af6dca78770d",
+    "photo": "a7ba6667a93effe6",
+    "shirt": "Tottenham Hotspur 1985-86 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

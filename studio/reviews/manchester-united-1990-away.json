@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g15-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7385fe79ae515005",
+    "photo": "2e46789f823463ac",
+    "shirt": "Manchester United 1990-92 away",
+    "found": [
+      "Sleeve print angle (photo and 3d): measured against the shoulder tape, the real shirt's zigzag chains run from upper left to lower right at about 55-60 degrees on both sleeves; ours run much flatter, about 25-30 degrees, so on the viewer's left sleeve they read as near-horizontal rows. Rotate the print on each sleeve so it meets the tape as on the flat photos (main photo, .2, .11)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix62-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "05803897cc3e379a",
+    "photo": "2e46789f823463ac",
+    "shirt": "Manchester United 1990-92 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix69-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "05803897cc3e379a",
+    "photo": "2e46789f823463ac",
+    "shirt": "Manchester United 1990-92 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
