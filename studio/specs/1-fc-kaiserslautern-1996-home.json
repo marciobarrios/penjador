@@ -177,7 +177,8 @@
     "The line at the foot of the woven tag is too small to read in the photo; OFFICIAL LICENSED is the most likely reading.",
     "The neck label is blank in the photo (its print has worn off), so it is drawn blank.",
     "The collar is drawn buttoned, so the diagonal fold of the open placket in the photo is not drawn.",
-    "The template has wider shoulders than the real shirt, so the outer white edge of the shoulder panels is wider in order to reach the sleeve seam."
+    "The template has wider shoulders than the real shirt, so the outer white edge of the shoulder panels is wider in order to reach the sleeve seam.",
+    "On the main photo (1125 px wide) the body is 617 px wide below the sleeves, from x 228 to x 845. Against that, the sponsor is 0.51, the crest 0.10 and the lower tips of the shoulder panels 0.59 apart, as in the pictures."
   ],
   "neck": {
     "photo": [
