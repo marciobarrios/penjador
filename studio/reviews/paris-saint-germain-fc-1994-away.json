@@ -1,0 +1,28 @@
+[
+  {
+    "reviewer": "g12-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "25e284cd4fd495b2",
+    "photo": "f7827010571bcbe5",
+    "shirt": "Paris Saint-Germain FC 1994-95 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": ["shadow print exact lettering/star layout", "hem tag lettering"],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second5-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "25e284cd4fd495b2",
+    "photo": "f7827010571bcbe5",
+    "shirt": "Paris Saint-Germain FC 1994-95 away",
+    "found": [
+      "Sleeve sponsor (photo and 3d): the real Liptonic sits on a clearly visible off-white/cream rectangular patch (photo .2), like the SEAT and TOURTEL panels; in the generated pictures the lettering sits straight on the white sleeve with no visible rectangle."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

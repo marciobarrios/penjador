@@ -8,9 +8,7 @@
     "shirt": "Real Madrid 1989-90 home",
     "found": [],
     "isRightShirt": true,
-    "guessed": [
-      "inside neck label of this short-sleeved shirt (only a small label in ref 3, a long-sleeved one)"
-    ],
+    "guessed": ["inside neck label of this short-sleeved shirt (only a small label in ref 3, a long-sleeved one)"],
     "isRequestDone": null
   },
   {

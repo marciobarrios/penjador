@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "p2-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "28662067e68ae52d",
+    "photo": "8232d3a5d383d8c0",
+    "shirt": "FC Bayern Munich 1985-86 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second3-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "28662067e68ae52d",
+    "photo": "8232d3a5d383d8c0",
+    "shirt": "FC Bayern Munich 1985-86 home",
+    "found": [
+      "collar (both): the real white collar is an overlapped V-crew: round outside, but the band ends cross at the front so the neck opening comes to a clear V point (photos 1 and 3). The photo render and 3d draw a round opening with only a faint diagonal seam at the bottom."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "third10-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1ebac54c14a9ce4e",
+    "photo": "8232d3a5d383d8c0",
+    "shirt": "FC Bayern Munich 1985-86 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
