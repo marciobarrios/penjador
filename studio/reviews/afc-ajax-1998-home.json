@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first172-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5dfc983230d8a49a",
+    "photo": "8fca47040d4f6e40",
+    "shirt": "AFC Ajax 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second173-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5dfc983230d8a49a",
+    "photo": "8fca47040d4f6e40",
+    "shirt": "AFC Ajax 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
