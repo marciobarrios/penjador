@@ -211,24 +211,14 @@
         ]
       },
       {
-        "on": ["collar", "body"],
-        "layers": [
+        "on": ["inside", "stand", "collar"],
+        "pieces": [
           {
-            "type": "shape",
-            "color": "#e9c3c8",
-            "path": "M453.0 119.7L462.9 133.8L477.0 162.7L484.0 164.3L488.7 180.1L507.5 180.1L507.1 160.8L511.3 158.5L513.6 133.8L516.5 119.7Z"
-          },
-          {
-            "type": "line",
-            "color": "#d3a4ab",
-            "width": 1.1,
-            "path": "M488.7 179.6L507.5 179.6"
-          },
-          {
-            "type": "line",
-            "color": "#c9c6c8",
-            "width": 1.1,
-            "path": "M462.9 133.8L477.0 162.7M513.6 133.8L511.3 158.5"
+            "piece": "makers/adidas-1996-independiente-neck-3d",
+            "x": 501.333,
+            "y": 142,
+            "width": 192,
+            "height": 136
           }
         ]
       },
@@ -239,7 +229,7 @@
             "type": "line",
             "color": "#a8141f",
             "width": 1.5,
-            "path": "M501.2 180.8L503.5 273.6"
+            "path": "M501.2 173.8L503.5 266.6"
           }
         ]
       },
@@ -250,58 +240,46 @@
             "type": "line",
             "color": "#b3131f",
             "width": 5.4,
-            "path": "M498.8 191.8Q511.8 203.6 521.1 218.9M501.2 247.1Q509.4 255.3 517.6 264.0M480.0 218.9Q491.8 193.0 508.2 185.5M487.1 262.3Q495.3 245.9 504.7 237.7M477.7 184.8C454.2 190.7 433.0 205.9 401.3 211.1M524.7 183.6C532.9 207.1 532.9 247.1 501.6 286.6"
+            "path": "M498.8 184.8Q511.8 196.6 521.1 211.9M501.2 240.1Q509.4 248.3 517.6 257.0M480.0 211.9Q491.8 186.0 508.2 178.5M487.1 255.3Q495.3 238.9 504.7 230.7M477.7 177.8C454.2 183.7 433.0 198.9 401.3 204.1M524.7 176.6C532.9 200.1 532.9 240.1 501.6 279.6"
           },
           {
             "type": "shape",
             "color": "#b3131f",
-            "path": "M472.4 184.6a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM518.3 182.2a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM474.8 219.8a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM515.2 219.8a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM481.8 263.3a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM513.6 264.5a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0Z"
+            "path": "M472.4 177.6a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM518.3 175.2a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM474.8 212.8a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM515.2 212.8a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM481.8 256.3a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM513.6 257.5a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0Z"
           },
           {
             "type": "shape",
             "color": "#f3f2f0",
-            "path": "M471.5 183.1a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM517.3 180.8a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM473.9 218.4a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM514.3 218.4a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM480.9 261.9a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM512.6 263.1a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0Z"
+            "path": "M471.5 176.1a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM517.3 173.8a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM473.9 211.4a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM514.3 211.4a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM480.9 254.9a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0ZM512.6 256.1a5 4.60 0 1 0 10 0a5 4.60 0 1 0 -10 0Z"
           },
           {
             "type": "shape",
             "color": "#c9b9b9",
-            "path": "M474.6 183.1a1.9 1.75 0 1 0 3.8 0a1.9 1.75 0 1 0 -3.8 0ZM520.4 180.8a1.9 1.75 0 1 0 3.8 0a1.9 1.75 0 1 0 -3.8 0ZM477.0 218.4a1.9 1.75 0 1 0 3.8 0a1.9 1.75 0 1 0 -3.8 0ZM517.4 218.4a1.9 1.75 0 1 0 3.8 0a1.9 1.75 0 1 0 -3.8 0ZM484.0 261.9a1.9 1.75 0 1 0 3.8 0a1.9 1.75 0 1 0 -3.8 0ZM515.7 263.1a1.9 1.75 0 1 0 3.8 0a1.9 1.75 0 1 0 -3.8 0Z"
+            "path": "M474.6 176.1a1.9 1.75 0 1 0 3.8 0a1.9 1.75 0 1 0 -3.8 0ZM520.4 173.8a1.9 1.75 0 1 0 3.8 0a1.9 1.75 0 1 0 -3.8 0ZM477.0 211.4a1.9 1.75 0 1 0 3.8 0a1.9 1.75 0 1 0 -3.8 0ZM517.4 211.4a1.9 1.75 0 1 0 3.8 0a1.9 1.75 0 1 0 -3.8 0ZM484.0 254.9a1.9 1.75 0 1 0 3.8 0a1.9 1.75 0 1 0 -3.8 0ZM515.7 256.1a1.9 1.75 0 1 0 3.8 0a1.9 1.75 0 1 0 -3.8 0Z"
           },
           {
             "type": "line",
             "color": "#e6e1df",
             "width": 4.9,
-            "path": "M497.6 190.2Q510.6 201.9 520.0 217.2M500.0 245.4Q508.2 253.6 516.5 262.3"
+            "path": "M497.6 183.2Q510.6 194.9 520.0 210.2M500.0 238.4Q508.2 246.6 516.5 255.3"
           },
           {
             "type": "line",
             "color": "#f6f3f1",
             "width": 4.9,
-            "path": "M478.9 217.2Q490.6 191.4 507.1 183.9M485.9 260.7Q494.1 244.2 503.5 236.0M476.5 183.1C453.0 189.0 431.9 204.3 400.1 209.5M523.5 182.0C531.7 205.5 531.7 245.4 500.5 284.9"
+            "path": "M478.9 210.2Q490.6 184.4 507.1 176.9M485.9 253.7Q494.1 237.2 503.5 229.0M476.5 176.1C453.0 182.0 431.9 197.3 400.1 202.5M523.5 175.0C531.7 198.5 531.7 238.4 500.5 277.9"
           },
           {
             "type": "line",
             "color": "#e8c9a8",
             "width": 3,
-            "path": "M382.0 212.5L400.1 209.5"
+            "path": "M382.0 205.5L400.1 202.5"
           },
           {
             "type": "line",
             "color": "#f3f2f0",
             "width": 4,
-            "path": "M501.6 263.1L501.6 268.5"
-          }
-        ]
-      },
-      {
-        "on": ["inside"],
-        "pieces": [
-          {
-            "piece": "makers/adidas-1996-independiente-label",
-            "x": 490,
-            "y": 141,
-            "width": 60,
-            "rotate": -2
+            "path": "M501.6 256.1L501.6 261.5"
           }
         ]
       }
@@ -344,7 +322,7 @@
   "notes": [
     "Photos: oldfootballshirts.com. The main one (1500 px wide) is the shirt laid flat; .3 to .7 show the back, the crest, the labels and the cloth.",
     "The woven pattern (diamonds with a trefoil and hanging bars) is very faint on the front photos. It was traced from the photos of the back with more contrast, and its position on the front and on the sleeves is approximate.",
-    "The laces lie as on the main photo. The template has a round ribbed collar; the open front, the slit, the laces and the stitched flap are drawn over it, so the ribs do not disappear where the collar opens in the 3D picture.",
+    "The laces lie as on the main photo. The template has a closed round ribbed collar. In the photo picture the opening, the laces and the stitched flap are drawn over it; in the 3D picture the whole neck is drawn over it, with the label centred as on photo 3.",
     "The small print of the neck label cannot be read on any photo; it is drawn as plain lines.",
     "The photo cloth is overexposed, so the red is darker here than on the photo."
   ]
