@@ -427,6 +427,28 @@
             "width": 43
           }
         ]
+      },
+      {
+        "on": ["body", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f5f3",
+            "path": "M484 205H519V239L487 240Z"
+          },
+          {
+            "type": "line",
+            "color": "#a5a6a9",
+            "width": 1.4,
+            "path": "M519 207V239L487 240L485 218"
+          },
+          {
+            "type": "line",
+            "color": "#cfd0d2",
+            "width": 0.8,
+            "path": "M516 210V236.500L489 237.500"
+          }
+        ]
       }
     ]
   },

@@ -81,18 +81,18 @@
         {
           "type": "shape",
           "color": "#1c1b20",
-          "path": "M-41.6 55.9L57.8 37.8L67.7 91.9L-31.7 110.0ZM1016.6 55.9L917.2 37.8L907.3 91.9L1006.7 110.0Z"
+          "path": "M-41.6 55.9L49.9 39.2L59.8 93.3L-31.7 110.0ZM1016.6 55.9L925.1 39.2L915.2 93.3L1006.7 110.0Z"
         },
         {
           "type": "cuff-lines",
           "color": "#1c1b20",
-          "at": [5.5],
-          "width": 71
+          "at": [1.5],
+          "width": 63
         },
         {
           "type": "cuff-lines",
           "color": "#0c0b12",
-          "at": [41.0],
+          "at": [33.0],
           "width": 1.0
         }
       ]
@@ -280,6 +280,7 @@
     "The crest is the printed one of the main photo, with a thin dark edge. Match shirts have it sewn on, with a wide black edge. The eagle is the federal one of Commons, with the same drawing.",
     "The real sleeves are gathered a little where the black band starts. Here they end open and flat.",
     "The size and the small print of the label inside the neck cannot be read well. It is the Puma one of those years, white as in the main photo, with its small print only hinted at.",
-    "The folded collar of the template is wider than that of the real shirt, so the black V between its leaves is a little deeper."
+    "The folded collar of the template is wider than that of the real shirt, so the black V between its leaves is a little deeper.",
+    "The V of the real neck is a little shallower: each template has a neck of one size."
   ]
 }
