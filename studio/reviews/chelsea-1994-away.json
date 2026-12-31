@@ -1,0 +1,56 @@
+[
+  {
+    "reviewer": "g19-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2a0bad5ee8ebcf63",
+    "photo": "5e3cbb0af07d136d",
+    "shirt": "Chelsea 1994-96 away",
+    "found": [
+      "Sleeve cuff, viewer's left sleeve (photo only): the real navy cuff has a white line along its whole inner edge; in the photo picture only a short piece at the top of the line shows and the rest is missing (the right sleeve and the 3d are complete).",
+      "Fabric motif, grey areas (photo and 3d): the real grey cloth has a clearly visible tonal woven motif of pale slanted strokes forming a repeated pattern (see .5 and .7); ours is a plain random speckle.",
+      "Fabric motif, orange panels (photo and 3d): the real orange has a faint, dense tonal woven motif; ours has sparse, bright white groups of four parallel slashes that read as a printed decoration."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix74-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2075654c0a267469",
+    "photo": "5e3cbb0af07d136d",
+    "shirt": "Chelsea 1994-96 away",
+    "found": [
+      "Mesh net over the striped chest panel: the real one is a fine diamond net (about 55-60 diamonds across the panel, about 4 across each stripe, see main photo and photos .5 and .7); the generated one is clearly coarser and more open (about 34 across, about 2.5 per stripe), in both photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second76-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "15c5e68857d64bf7",
+    "photo": "5e3cbb0af07d136d",
+    "shirt": "Chelsea 1994-96 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second80-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "15c5e68857d64bf7",
+    "photo": "5e3cbb0af07d136d",
+    "shirt": "Chelsea 1994-96 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
