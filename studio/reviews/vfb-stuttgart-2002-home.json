@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "big30-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "21fe0a8f372b0619",
+    "photo": "9e07d16d14ed16bc",
+    "shirt": "VfB Stuttgart 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second38-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "21fe0a8f372b0619",
+    "photo": "9e07d16d14ed16bc",
+    "shirt": "VfB Stuttgart 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
