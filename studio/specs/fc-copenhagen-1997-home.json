@@ -1,0 +1,649 @@
+{
+  "id": "fc-copenhagen-1997-home",
+  "team": "F.C. Copenhagen",
+  "season": "1997-98",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Hummel",
+    "sponsor": "Kinnarps",
+    "colors": ["white", "navy", "blue"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f7f7f9"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/hummel-1997-copenhagen",
+      "color": "#a4aabb",
+      "opacity": 0.22
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M126.1 112.9L154 132L179.6 127.2L151.6 108.1L180.6 66.2L155 71Z"
+            },
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M171.3 104.5L199.2 123.6L224.8 118.8L196.9 99.7L225.8 57.8L200.2 62.6Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M126.1 112.9L154 132L179.6 127.2L151.6 108.1L180.6 66.2L155 71Z"
+            },
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M171.3 104.5L199.2 123.6L224.8 118.8L196.9 99.7L225.8 57.8L200.2 62.6Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M118.2 114.4L146.1 133.5L171.7 128.7L143.8 109.6L172.7 67.7L147.1 72.5Z"
+            },
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M160.5 106.5L188.4 125.6L214 120.8L186 101.7L215 59.8L189.4 64.6Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M118.2 114.4L146.1 133.5L171.7 128.7L143.8 109.6L172.7 67.7L147.1 72.5Z"
+            },
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M160.5 106.5L188.4 125.6L214 120.8L186 101.7L215 59.8L189.4 64.6Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f7f7f9"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/hummel-1997-copenhagen",
+          "color": "#a4aabb",
+          "opacity": 0.22,
+          "moved": {
+            "from": [437, 547],
+            "to": [120, 215],
+            "rotate": 79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/hummel-1997-copenhagen",
+          "color": "#a4aabb",
+          "opacity": 0.22,
+          "moved": {
+            "from": [437, 547],
+            "to": [855, 215],
+            "rotate": -79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M126.1 112.9L154 132L179.6 127.2L151.6 108.1L180.6 66.2L155 71Z"
+            },
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M171.3 104.5L199.2 123.6L224.8 118.8L196.9 99.7L225.8 57.8L200.2 62.6Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M126.1 112.9L154 132L179.6 127.2L151.6 108.1L180.6 66.2L155 71Z"
+            },
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M171.3 104.5L199.2 123.6L224.8 118.8L196.9 99.7L225.8 57.8L200.2 62.6Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M118.2 114.4L146.1 133.5L171.7 128.7L143.8 109.6L172.7 67.7L147.1 72.5Z"
+            },
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M160.5 106.5L188.4 125.6L214 120.8L186 101.7L215 59.8L189.4 64.6Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M118.2 114.4L146.1 133.5L171.7 128.7L143.8 109.6L172.7 67.7L147.1 72.5Z"
+            },
+            {
+              "type": "shape",
+              "color": "#14152a",
+              "path": "M160.5 106.5L188.4 125.6L214 120.8L186 101.7L215 59.8L189.4 64.6Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#141b33",
+              "path": "M54.9 38.3L115.7 372.9L149.2 366.8L88.3 32.2Z"
+            },
+            {
+              "type": "shape",
+              "color": "#0b3190",
+              "path": "M-130.1 72L-69.3 406.5L117.7 372.5L56.8 38Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#141b33",
+              "path": "M54.9 38.3L115.7 372.9L149.2 366.8L88.3 32.2Z"
+            },
+            {
+              "type": "shape",
+              "color": "#0b3190",
+              "path": "M-130.1 72L-69.3 406.5L117.7 372.5L56.8 38Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#141b33",
+              "path": "M41.1 40.8L101.9 375.4L127.5 370.7L66.7 36.2Z"
+            },
+            {
+              "type": "shape",
+              "color": "#0b3190",
+              "path": "M-130.1 72L-69.3 406.5L103.9 375L43.1 40.5Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#141b33",
+              "path": "M41.1 40.8L101.9 375.4L127.5 370.7L66.7 36.2Z"
+            },
+            {
+              "type": "shape",
+              "color": "#0b3190",
+              "path": "M-130.1 72L-69.3 406.5L103.9 375L43.1 40.5Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#141b33",
+    "trims": [
+      {
+        "from": 0.58,
+        "to": 0.81,
+        "color": "#0b3190"
+      },
+      {
+        "from": 0.81,
+        "to": 1.01,
+        "color": "#f1f1f3"
+      }
+    ],
+    "stand": {
+      "color": "#141b33",
+      "trims": [
+        {
+          "from": 0.91,
+          "to": 1.01,
+          "color": "#0b3190"
+        }
+      ]
+    },
+    "placket": "#f7f7f9",
+    "buttoned": true
+  },
+  "inside": "#e4e3e5",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#74777f",
+            "path": "M415 135H585V160Q500 166 415 159Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55575f",
+            "path": "M471 162L474 178L497 164Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55575f",
+            "path": "M518 163L520 170L530 169L528 162Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/hummel-word",
+            "x": 441,
+            "y": 155,
+            "width": 19,
+            "color": "#d5d7de"
+          },
+          {
+            "piece": "makers/hummel-word",
+            "x": 474,
+            "y": 157.5,
+            "width": 19,
+            "color": "#d5d7de"
+          },
+          {
+            "piece": "makers/hummel-word",
+            "x": 507,
+            "y": 158,
+            "width": 19,
+            "color": "#d5d7de"
+          },
+          {
+            "piece": "makers/hummel-word",
+            "x": 540,
+            "y": 156,
+            "width": 19,
+            "color": "#d5d7de"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f9",
+            "path": "M430 196H460L469 209V353H430Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/hummel-1997-copenhagen-placket-tape",
+            "x": 482,
+            "y": 281,
+            "width": 33,
+            "height": 144
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f9",
+            "path": "M480 353L484.5 272Q486 264 495 260.5L566 218H600V353Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f9",
+            "path": "M480 353L484.5 272Q486 264 495 260.5L566 218L560 240Q532 262 532 290V353Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9cbd3",
+            "width": 1.6,
+            "path": "M480 352L484.5 272Q486 264 495 260.5L566 218"
+          },
+          {
+            "type": "line",
+            "color": "#cfd1d8",
+            "width": 1.4,
+            "path": "M467 352.500H530"
+          },
+          {
+            "type": "shape",
+            "color": "#cfd1d8",
+            "path": "M491.4 277A6.6 6.6 0 1 0 504.6 277A6.6 6.6 0 1 0 491.4 277Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfc",
+            "path": "M492.6 277A5.4 5.4 0 1 0 503.4 277A5.4 5.4 0 1 0 492.6 277Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2b2c31",
+            "path": "M499 273L500.4 277L497.4 281L496.4 277Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cfd1d8",
+            "path": "M490.4 323A6.6 6.6 0 1 0 503.6 323A6.6 6.6 0 1 0 490.4 323Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfc",
+            "path": "M491.6 323A5.4 5.4 0 1 0 502.4 323A5.4 5.4 0 1 0 491.6 323Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2b2c31",
+            "path": "M498 319L499.4 323L496.4 327L495.4 323Z"
+          },
+          {
+            "type": "line",
+            "color": "#a9acb6",
+            "width": 1.6,
+            "path": "M546 243L549 234"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#74777f",
+            "path": "M410 80H590V116Q500 124 410 115Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55575f",
+            "path": "M471 120L474 135L496 122Z"
+          },
+          {
+            "type": "shape",
+            "color": "#55575f",
+            "path": "M517 121L519 128L529 127L527 120Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/hummel-word",
+            "x": 441,
+            "y": 112,
+            "width": 19,
+            "color": "#d5d7de"
+          },
+          {
+            "piece": "makers/hummel-word",
+            "x": 474,
+            "y": 115,
+            "width": 19,
+            "color": "#d5d7de"
+          },
+          {
+            "piece": "makers/hummel-word",
+            "x": 507,
+            "y": 115.5,
+            "width": 19,
+            "color": "#d5d7de"
+          },
+          {
+            "piece": "makers/hummel-word",
+            "x": 540,
+            "y": 114,
+            "width": 19,
+            "color": "#d5d7de"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f9",
+            "path": "M420 140H449L464 154V283H420Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/hummel-1997-copenhagen-placket-tape",
+            "x": 479,
+            "y": 218.5,
+            "width": 33,
+            "height": 129
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f9",
+            "path": "M476 283L481 206Q485 198 494 194L552 155H590V283Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f7f9",
+            "path": "M476 283L481 206Q485 198 494 194L552 155L552 180Q546 200 546 226V283Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9cbd3",
+            "width": 1.6,
+            "path": "M476 282L481 206Q485 198 494 194L552 155"
+          },
+          {
+            "type": "line",
+            "color": "#cfd1d8",
+            "width": 1.4,
+            "path": "M465 282.500H531"
+          },
+          {
+            "type": "shape",
+            "color": "#cfd1d8",
+            "path": "M491.4 211A6.6 6.6 0 1 0 504.6 211A6.6 6.6 0 1 0 491.4 211Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfc",
+            "path": "M492.6 211A5.4 5.4 0 1 0 503.4 211A5.4 5.4 0 1 0 492.6 211Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2b2c31",
+            "path": "M499 207L500.4 211L497.4 215L496.4 211Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cfd1d8",
+            "path": "M490.4 254A6.6 6.6 0 1 0 503.6 254A6.6 6.6 0 1 0 490.4 254Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfc",
+            "path": "M491.6 254A5.4 5.4 0 1 0 502.4 254A5.4 5.4 0 1 0 491.6 254Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2b2c31",
+            "path": "M498 250L499.4 254L496.4 258L495.4 254Z"
+          },
+          {
+            "type": "line",
+            "color": "#a9acb6",
+            "width": 1.6,
+            "path": "M536 180L539 171"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/hummel-word",
+      "x": 381,
+      "y": 217,
+      "width": 85,
+      "color": "#27499f"
+    },
+    {
+      "piece": "crests/fc-copenhagen-1997",
+      "x": 586,
+      "y": 224,
+      "width": 83
+    },
+    {
+      "piece": "sponsors/kinnarps-1997",
+      "x": 482,
+      "y": 340,
+      "width": 288,
+      "color": "#1b2b63"
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/k/kobenhavn/old-kobenhavn-football-shirt-s3322.html"],
+  "differences": [],
+  "notes": [
+    "Drawn from the two photos of its page, front and back, 800 pixels wide.",
+    "The white edge of the collar is seen whole in the photo of the back, where the collar stands up.",
+    "The crest starts from the drawing of the club's crest in Wikipedia, with the ring, the black letters and the shorter cuts of the mane of the shirt.",
+    "The K of the tape inside the placket is almost covered in the photo; its red square is seen and the letter follows from F and C.",
+    "The jacquard of crests and words is measured on both photos. It is a sheen of the cloth, so it is drawn faint."
+  ]
+}

@@ -7236,6 +7236,18 @@
       "label": "Barcelona Home football shirt 1999 - 2000"
     }
   ],
+  "fc-basel-1993-home": [
+    {
+      "file": "fc-basel-1993-home.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/basel-1893/old-basel-1893-football-shirt-s35405.html",
+      "label": "Basel 1893 Home football shirt 1993 - 1995"
+    },
+    {
+      "file": "fc-basel-1993-home.2.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/b/basel-1893/old-basel-1893-football-shirt-s35405.html",
+      "label": "Basel 1893 Home football shirt 1993 - 1995"
+    }
+  ],
   "fc-bayern-munich-1985-home": [
     {
       "file": "fc-bayern-munich-1985-home.jpg",
@@ -7480,6 +7492,18 @@
       "label": "Bayern Munich Home football shirt 1999 - 2001"
     }
   ],
+  "fc-copenhagen-1997-home": [
+    {
+      "file": "fc-copenhagen-1997-home.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/k/kobenhavn/old-kobenhavn-football-shirt-s3322.html",
+      "label": "København Home football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-copenhagen-1997-home.2.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/k/kobenhavn/old-kobenhavn-football-shirt-s3322.html",
+      "label": "København Home football shirt 1997 - 1998"
+    }
+  ],
   "fc-dynamo-kyiv-2001-home": [
     {
       "file": "fc-dynamo-kyiv-2001-home.jpg",
@@ -7522,6 +7546,23 @@
       "file": "fc-girondins-de-bordeaux-1998-home.4.jpg",
       "page": "https://www.oldfootballshirts.com/en/teams/b/bordeaux/old-bordeaux-football-shirt-s45171.html",
       "label": "Bordeaux Home football shirt 1997 - 1998"
+    }
+  ],
+  "fc-metz-1997-home": [
+    {
+      "file": "fc-metz-1997-home.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/m/metz/old-metz-football-shirt-s52577.html",
+      "label": "Metz Home football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-metz-1997-home.2.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/m/metz/old-metz-football-shirt-s52577.html",
+      "label": "Metz Home football shirt 1997 - 1998"
+    },
+    {
+      "file": "fc-metz-1997-home.3.jpg",
+      "page": "https://www.oldfootballshirts.com/en/teams/m/metz/old-metz-football-shirt-s41952.html",
+      "label": "Metz Home football shirt 1997 - 1998"
     }
   ],
   "fc-nantes-1994-home": [
