@@ -1,0 +1,385 @@
+{
+  "id": "borussia-dortmund-1996-home",
+  "team": "Borussia Dortmund",
+  "season": "1996-97",
+  "kind": "home",
+  "status": "draft",
+  "cut": "polo",
+  "body": [
+    {
+      "type": "fill",
+      "color": "#cdea2e"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1996-dortmund-print-photo",
+          "color": "#f0f8a0",
+          "opacity": 0.44
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1996-dortmund-stripes"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1996-dortmund-print-photo",
+          "color": "#aaa6b4",
+          "opacity": 0.1
+        },
+        {
+          "type": "pattern",
+          "piece": "makers/nike-1996-dortmund-hem-label-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1996-dortmund-print",
+          "color": "#f0f8a0",
+          "opacity": 0.44
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1996-dortmund-stripes"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1996-dortmund-print",
+          "color": "#aaa6b4",
+          "opacity": 0.1
+        },
+        {
+          "type": "pattern",
+          "piece": "makers/nike-1996-dortmund-hem-label"
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#e6f77c",
+      "width": 1.6,
+      "path": "M365.0 83.3L358.8 95.2L352.7 107.2L346.6 119.1L340.4 131.0L333.8 142.5L327.2 153.9L320.5 165.2L313.8 176.5L309.7 189.1L305.7 201.8L301.7 214.4L296.6 226.4L291.2 238.3L285.8 250.1L279.6 261.5L272.8 272.4L265.9 283.4L258.4 294.0L250.8 304.5L243.0 315.1L233.8 324.7L224.1 334.4L214.0 345.0"
+    },
+    {
+      "type": "line",
+      "color": "#e6f77c",
+      "width": 1.6,
+      "path": "M610.0 83.3L616.2 95.2L622.3 107.2L628.4 119.1L634.6 131.0L641.2 142.5L647.8 153.9L654.5 165.2L661.2 176.5L665.3 189.1L669.3 201.8L673.3 214.4L678.4 226.4L683.8 238.3L689.2 250.1L695.4 261.5L702.2 272.4L709.1 283.4L716.6 294.0L724.2 304.5L732.0 315.1L741.2 324.7L750.9 334.4L761.0 345.0"
+    },
+    {
+      "type": "line",
+      "color": "#aac728",
+      "width": 0.8,
+      "path": "M366.6 83.3L360.4 95.2L354.3 107.2L348.2 119.1L342.0 131.0L335.4 142.5L328.8 153.9L322.1 165.2L315.4 176.5L311.3 189.1L307.3 201.8L303.3 214.4L298.2 226.4L292.8 238.3L287.4 250.1L281.2 261.5L274.4 272.4L267.5 283.4L260.0 294.0L252.4 304.5L244.6 315.1L235.4 324.7L225.7 334.4L215.6 345.0"
+    },
+    {
+      "type": "line",
+      "color": "#aac728",
+      "width": 0.8,
+      "path": "M608.4 83.3L614.6 95.2L620.7 107.2L626.8 119.1L633.0 131.0L639.6 142.5L646.2 153.9L652.9 165.2L659.6 176.5L663.7 189.1L667.7 201.8L671.7 214.4L676.8 226.4L682.2 238.3L687.6 250.1L693.8 261.5L700.6 272.4L707.5 283.4L715.0 294.0L722.6 304.5L730.4 315.1L739.6 324.7L749.3 334.4L759.4 345.0"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#cdea2e"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-1996-dortmund-print",
+      "color": "#f0f8a0",
+      "opacity": 0.44
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-1996-dortmund-stripes"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-1996-dortmund-print",
+      "color": "#aaa6b4",
+      "opacity": 0.1
+    },
+    {
+      "type": "line",
+      "color": "#e6f77c",
+      "width": 1.6,
+      "path": "M365.0 83.3L358.8 95.2L352.7 107.2L346.6 119.1L340.4 131.0L333.8 142.5L327.2 153.9L320.5 165.2L313.8 176.5L309.7 189.1L305.7 201.8L301.7 214.4L296.6 226.4L291.2 238.3L285.8 250.1L279.6 261.5L272.8 272.4L265.9 283.4L258.4 294.0L250.8 304.5L243.0 315.1L233.8 324.7L224.1 334.4L214.0 345.0"
+    },
+    {
+      "type": "line",
+      "color": "#e6f77c",
+      "width": 1.6,
+      "path": "M610.0 83.3L616.2 95.2L622.3 107.2L628.4 119.1L634.6 131.0L641.2 142.5L647.8 153.9L654.5 165.2L661.2 176.5L665.3 189.1L669.3 201.8L673.3 214.4L678.4 226.4L683.8 238.3L689.2 250.1L695.4 261.5L702.2 272.4L709.1 283.4L716.6 294.0L724.2 304.5L732.0 315.1L741.2 324.7L750.9 334.4L761.0 345.0"
+    },
+    {
+      "type": "line",
+      "color": "#aac728",
+      "width": 0.8,
+      "path": "M366.6 83.3L360.4 95.2L354.3 107.2L348.2 119.1L342.0 131.0L335.4 142.5L328.8 153.9L322.1 165.2L315.4 176.5L311.3 189.1L307.3 201.8L303.3 214.4L298.2 226.4L292.8 238.3L287.4 250.1L281.2 261.5L274.4 272.4L267.5 283.4L260.0 294.0L252.4 304.5L244.6 315.1L235.4 324.7L225.7 334.4L215.6 345.0"
+    },
+    {
+      "type": "line",
+      "color": "#aac728",
+      "width": 0.8,
+      "path": "M608.4 83.3L614.6 95.2L620.7 107.2L626.8 119.1L633.0 131.0L639.6 142.5L646.2 153.9L652.9 165.2L659.6 176.5L663.7 189.1L667.7 201.8L671.7 214.4L676.8 226.4L682.2 238.3L687.6 250.1L693.8 261.5L700.6 272.4L707.5 283.4L715.0 294.0L722.6 304.5L730.4 315.1L739.6 324.7L749.3 334.4L759.4 345.0"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#a3ee25",
+      "at": [7],
+      "width": 16
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#1b191c",
+      "at": [19.5],
+      "width": 9.5
+    }
+  ],
+  "collar": {
+    "color": "#1b191c",
+    "trims": [
+      {
+        "from": 0.64,
+        "to": 0.83,
+        "color": "#a3ee25"
+      }
+    ],
+    "stand": {
+      "color": "#1b191c"
+    },
+    "placket": "#cdea2e"
+  },
+  "inside": "#dfe9d8",
+  "pieces": [
+    {
+      "piece": "patterns/nike-1996-dortmund-tag",
+      "x": 348.2,
+      "y": 139.5,
+      "width": 34,
+      "rotate": -61
+    },
+    {
+      "piece": "makers/nike",
+      "x": 419,
+      "y": 240,
+      "width": 56,
+      "color": "#1b191c"
+    },
+    {
+      "piece": "crests/borussia-dortmund-1996",
+      "x": 601.5,
+      "y": 221,
+      "width": 79
+    },
+    {
+      "piece": "sponsors/die-continentale-1994",
+      "x": 488,
+      "y": 370,
+      "width": 378,
+      "color": "#29262a"
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-1996-premier-label",
+            "x": 513.7,
+            "y": 188.7,
+            "width": 50
+          },
+          {
+            "piece": "makers/nike-1996-dortmund-tape-photo",
+            "x": 502.5,
+            "y": 124.17,
+            "width": 155
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "patterns/nike-1996-dortmund-neck-photo",
+            "x": 509.0,
+            "y": 266.415,
+            "width": 137.939,
+            "height": 100.83
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b191c",
+            "path": "M468.3 315.0L479.3 315.0L453.1 219.3L441.4 219.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b191c",
+            "path": "M538.7 315.0L549.7 315.0L575.9 222.0L565.3 222.0L563.9 222.6Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfe9d8",
+            "path": "M439.3 152.7L444.3 196.0L464.3 219.3L510.3 247.3L565.3 222.0L585.3 192.0L590.3 155.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b191c",
+            "path": "M401.7 60.0L601.7 60.0L601.7 90.7L401.7 90.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a9c51f",
+            "width": 0.9,
+            "path": "M467.7 315.0L550.3 315.0"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a4bd24",
+            "width": 1,
+            "path": "M464.3 219.3L510.3 247.3L565.3 222.0"
+          },
+          {
+            "type": "line",
+            "color": "#b3cd28",
+            "width": 0.8,
+            "path": "M510.3 247.3L485.7 261.3"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-1996-premier-label",
+            "x": 507.3,
+            "y": 150.7,
+            "width": 50
+          },
+          {
+            "piece": "makers/nike-1996-dortmund-tape-3d",
+            "x": 502.5,
+            "y": 124.17,
+            "width": 155
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "patterns/nike-1996-dortmund-neck-3d",
+            "x": 502.5,
+            "y": 201.0,
+            "width": 135.0,
+            "height": 94.0
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b191c",
+            "path": "M462.7 246.0L473.7 246.0L447.2 160.0L435.4 160.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b191c",
+            "path": "M531.7 246.0L542.7 246.0L571.1 156.0L559.4 156.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfe9d8",
+            "path": "M427.3 93.3L432.3 136.7L452.3 160.0L504.0 182.7L545.0 156.0L565.0 126.0L570.0 89.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b191c",
+            "path": "M401.7 60.0L601.7 60.0L601.7 90.7L401.7 90.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a9c51f",
+            "width": 0.9,
+            "path": "M462.0 246.0L543.3 246.0"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#a4bd24",
+            "width": 1,
+            "path": "M452.3 160.0L504.0 182.7L545.0 156.0"
+          },
+          {
+            "type": "line",
+            "color": "#b3cd28",
+            "width": 0.8,
+            "path": "M504.0 182.7L479.3 197.3"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/b/borussia-dortmund/old-borussia-dortmund-football-shirt-s2546.html",
+    "https://www.oldfootballshirts.com/en/teams/b/borussia-dortmund/old-borussia-dortmund-football-shirt-s58819.html",
+    "https://www.oldfootballshirts.com/en/teams/b/borussia-dortmund/old-borussia-dortmund-football-shirt-s72909.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the photos of oldfootballshirts.com. The main one is of 1996-97, laid flat, with short sleeves. It has a Bundesliga badge on the sleeve, which is left out: the black bar under it is drawn as in the other sleeve.",
+    "The back of the real shirt is longer than the front and shows below it. The templates have one hem, so it is not drawn.",
+    "The print of the cloth (crests, pairs of B, thin lines) is measured on a photo of the back. On the sleeves it is turned along the sleeve; which way up its crests go there is not clear in any photo.",
+    "The folds of the open neck of the templates still show a little in the yellow piece under the collar: they are in their light.",
+    "One of the photos has the sponsor 'Die Versicherung' and another has none. This is the version with 'Die Continentale'."
+  ]
+}
