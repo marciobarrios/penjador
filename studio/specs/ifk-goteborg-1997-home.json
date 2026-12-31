@@ -114,15 +114,15 @@
       "layers": [
         {
           "type": "cuff-lines",
-          "color": "#1c4193",
-          "at": [10],
-          "width": 28
+          "color": "#173a86",
+          "at": [12],
+          "width": 36
         },
         {
           "type": "cuff-lines",
           "color": "#f3f4f5",
           "at": [-6],
-          "width": 30
+          "width": 36
         }
       ]
     },
@@ -132,15 +132,15 @@
       "layers": [
         {
           "type": "cuff-lines",
-          "color": "#1c4193",
-          "at": [6],
-          "width": 26
+          "color": "#173a86",
+          "at": [9],
+          "width": 32
         },
         {
           "type": "cuff-lines",
           "color": "#f3f4f5",
           "at": [-6],
-          "width": 30
+          "width": 32
         }
       ]
     }
@@ -551,7 +551,7 @@
       "piece": "makers/reebok",
       "width": 112,
       "color": "#f2f3f5",
-      "x": 156,
+      "x": 162,
       "y": 142.6,
       "rotate": 79
     },
@@ -559,14 +559,14 @@
       "piece": "makers/reebok",
       "width": 112,
       "color": "#f2f3f5",
-      "x": 824,
+      "x": 818,
       "y": 142.6,
       "rotate": -79
     },
     {
       "piece": "sponsors/svenska-spel-1997-ifk-goteborg",
       "width": 102,
-      "x": 94,
+      "x": 105,
       "y": 153.1,
       "rotate": 79,
       "height": 60
@@ -574,7 +574,7 @@
     {
       "piece": "sponsors/volvo-1997-ifk-goteborg",
       "width": 106,
-      "x": 903.5,
+      "x": 884.5,
       "y": 156.0,
       "rotate": -79
     }
