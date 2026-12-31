@@ -1,0 +1,763 @@
+{
+  "id": "real-betis-2000-home",
+  "team": "Real Betis",
+  "season": "2000-01",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Kappa",
+    "sponsor": null,
+    "colors": ["green", "white"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#2c8a37"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#f6f6f4",
+      "bars": [
+        [161.75, 50.5],
+        [262.75, 50.5],
+        [363.75, 50.5],
+        [464.75, 50.5],
+        [565.75, 50.5],
+        [666.75, 50.5],
+        [767.75, 50.5]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#2c8a37",
+      "path": "M430.0 -40.0L430.0 62.0L415.0 76.9L214.0 124.9L67.0 150.0L-450.0 243.0L-450.0 -40.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6f6f4",
+      "path": "M415.0 76.9L214.0 124.9L67.0 150.0L-450.0 243.0L-450.0 265.4L71.0 171.6L214.0 161.7L363.8 140.3Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2c8a37",
+      "path": "M363.8 140.3L214.0 161.7L71.0 171.6L-450.0 265.4L-450.0 324.3L81.4 228.7L214.0 218.5L313.2 203.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6f6f4",
+      "path": "M313.2 203.5L214.0 218.5L81.4 228.7L-450.0 324.3L-450.0 371.1L89.6 273.9L214.0 271.8L262.8 266.7Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2c8a37",
+      "path": "M262.8 266.7L214.0 271.8L89.6 273.9L-450.0 371.1L-450.0 425.9L99.3 327.1L212.2 331.9Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6f6f4",
+      "path": "M212.2 331.9L99.3 327.1L-450.0 425.9L-450.0 500.0L186.0 500.0L186.0 372.0Z"
+    },
+    {
+      "type": "line",
+      "color": "#7d8f7f",
+      "width": 1.1,
+      "path": "M430.0 62.0L415.0 76.9L363.8 140.3L313.2 203.5L262.8 266.7L212.2 331.9L186.0 372.0"
+    },
+    {
+      "type": "line",
+      "color": "#a9cdab",
+      "width": 0.8,
+      "path": "M427.0 60.0L412.0 74.9L360.8 138.3L310.2 201.5L259.8 264.7L209.2 329.9L183.0 370.0"
+    },
+    {
+      "type": "shape",
+      "color": "#2c8a37",
+      "path": "M545.0 -40.0L545.0 62.0L560.0 76.9L761.0 124.9L908.0 150.0L1425.0 243.0L1425.0 -40.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6f6f4",
+      "path": "M560.0 76.9L761.0 124.9L908.0 150.0L1425.0 243.0L1425.0 265.4L904.0 171.6L761.0 161.7L611.2 140.3Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2c8a37",
+      "path": "M611.2 140.3L761.0 161.7L904.0 171.6L1425.0 265.4L1425.0 324.3L893.6 228.7L761.0 218.5L661.8 203.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6f6f4",
+      "path": "M661.8 203.5L761.0 218.5L893.6 228.7L1425.0 324.3L1425.0 371.1L885.4 273.9L761.0 271.8L712.2 266.7Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2c8a37",
+      "path": "M712.2 266.7L761.0 271.8L885.4 273.9L1425.0 371.1L1425.0 425.9L875.7 327.1L762.8 331.9Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6f6f4",
+      "path": "M762.8 331.9L875.7 327.1L1425.0 425.9L1425.0 500.0L789.0 500.0L789.0 372.0Z"
+    },
+    {
+      "type": "line",
+      "color": "#7d8f7f",
+      "width": 1.1,
+      "path": "M545.0 62.0L560.0 76.9L611.2 140.3L661.8 203.5L712.2 266.7L762.8 331.9L789.0 372.0"
+    },
+    {
+      "type": "line",
+      "color": "#a9cdab",
+      "width": 0.8,
+      "path": "M548.0 60.0L563.0 74.9L614.2 138.3L664.8 201.5L715.2 264.7L765.8 329.9L792.0 370.0"
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "makers/kappa-2000-betis-sleeve",
+      "color": "#f6f6f4",
+      "at": -3,
+      "width": 40,
+      "every": 66,
+      "starts": [60, 33]
+    },
+    {
+      "type": "line",
+      "color": "#8ba48d",
+      "width": 0.9,
+      "path": "M200 767H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#2c8a37"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#f6f6f4",
+      "bars": [
+        [161.75, 50.5],
+        [262.75, 50.5],
+        [363.75, 50.5],
+        [464.75, 50.5],
+        [565.75, 50.5],
+        [666.75, 50.5],
+        [767.75, 50.5]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#2c8a37",
+      "path": "M430.0 -40.0L430.0 62.0L415.0 76.9L214.0 124.9L67.0 150.0L-450.0 243.0L-450.0 -40.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6f6f4",
+      "path": "M415.0 76.9L214.0 124.9L67.0 150.0L-450.0 243.0L-450.0 265.4L71.0 171.6L214.0 161.7L363.8 140.3Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2c8a37",
+      "path": "M363.8 140.3L214.0 161.7L71.0 171.6L-450.0 265.4L-450.0 324.3L81.4 228.7L214.0 218.5L313.2 203.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6f6f4",
+      "path": "M313.2 203.5L214.0 218.5L81.4 228.7L-450.0 324.3L-450.0 371.1L89.6 273.9L214.0 271.8L262.8 266.7Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2c8a37",
+      "path": "M262.8 266.7L214.0 271.8L89.6 273.9L-450.0 371.1L-450.0 425.9L99.3 327.1L212.2 331.9Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6f6f4",
+      "path": "M212.2 331.9L99.3 327.1L-450.0 425.9L-450.0 500.0L186.0 500.0L186.0 372.0Z"
+    },
+    {
+      "type": "line",
+      "color": "#7d8f7f",
+      "width": 1.1,
+      "path": "M430.0 62.0L415.0 76.9L363.8 140.3L313.2 203.5L262.8 266.7L212.2 331.9L186.0 372.0"
+    },
+    {
+      "type": "line",
+      "color": "#a9cdab",
+      "width": 0.8,
+      "path": "M427.0 60.0L412.0 74.9L360.8 138.3L310.2 201.5L259.8 264.7L209.2 329.9L183.0 370.0"
+    },
+    {
+      "type": "shape",
+      "color": "#2c8a37",
+      "path": "M545.0 -40.0L545.0 62.0L560.0 76.9L761.0 124.9L908.0 150.0L1425.0 243.0L1425.0 -40.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6f6f4",
+      "path": "M560.0 76.9L761.0 124.9L908.0 150.0L1425.0 243.0L1425.0 265.4L904.0 171.6L761.0 161.7L611.2 140.3Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2c8a37",
+      "path": "M611.2 140.3L761.0 161.7L904.0 171.6L1425.0 265.4L1425.0 324.3L893.6 228.7L761.0 218.5L661.8 203.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6f6f4",
+      "path": "M661.8 203.5L761.0 218.5L893.6 228.7L1425.0 324.3L1425.0 371.1L885.4 273.9L761.0 271.8L712.2 266.7Z"
+    },
+    {
+      "type": "shape",
+      "color": "#2c8a37",
+      "path": "M712.2 266.7L761.0 271.8L885.4 273.9L1425.0 371.1L1425.0 425.9L875.7 327.1L762.8 331.9Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f6f6f4",
+      "path": "M762.8 331.9L875.7 327.1L1425.0 425.9L1425.0 500.0L789.0 500.0L789.0 372.0Z"
+    },
+    {
+      "type": "line",
+      "color": "#7d8f7f",
+      "width": 1.1,
+      "path": "M545.0 62.0L560.0 76.9L611.2 140.3L661.8 203.5L712.2 266.7L762.8 331.9L789.0 372.0"
+    },
+    {
+      "type": "line",
+      "color": "#a9cdab",
+      "width": 0.8,
+      "path": "M548.0 60.0L563.0 74.9L614.2 138.3L664.8 201.5L715.2 264.7L765.8 329.9L792.0 370.0"
+    },
+    {
+      "type": "shoulder-repeat",
+      "piece": "makers/kappa-2000-betis-sleeve",
+      "color": "#f6f6f4",
+      "at": -3,
+      "width": 40,
+      "every": 66,
+      "starts": [60, 33]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#0c7a34",
+          "path": "M-32.9 64.4L57.6 48.0L114.9 362.9L24.4 379.3Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f1f2f0",
+          "path": "M74.8 142.4L51.2 191.5L-7.8 202.2L4.0 267.2L63.0 256.4L87.3 211.3Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f6f6f4",
+          "path": "M-32.9 64.4L29.9 53.0L87.2 367.9L24.4 379.3Z"
+        },
+        {
+          "type": "shape",
+          "color": "#0c7a34",
+          "path": "M1007.9 64.4L917.4 48.0L860.1 362.9L950.6 379.3Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f1f2f0",
+          "path": "M900.2 142.4L923.8 191.5L982.8 202.2L971.0 267.2L912.0 256.4L887.6 211.3Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f6f6f4",
+          "path": "M1007.9 64.4L945.1 53.0L887.8 367.9L950.6 379.3Z"
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#4a6b50",
+          "at": [39],
+          "width": 1.2,
+          "opacity": 0.6
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#c3cac4",
+          "at": [11.9],
+          "width": 0.8
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#2c8a37",
+          "path": "M50.0 69.7L69.1 66.2L80.5 129.2L64.0 146.4Z"
+        },
+        {
+          "type": "shape",
+          "color": "#0c7a34",
+          "path": "M-29.7 63.9L49.9 49.4L107.2 364.3L27.5 378.8Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f1f2f0",
+          "path": "M67.1 143.8L47.3 192.2L-4.7 201.6L7.1 266.6L59.1 257.1L79.6 212.7Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f6f6f4",
+          "path": "M-29.7 63.9L25.5 53.8L82.8 368.7L27.5 378.8Z"
+        },
+        {
+          "type": "shape",
+          "color": "#2c8a37",
+          "path": "M925.0 69.7L905.9 66.2L894.5 129.2L911.0 146.4Z"
+        },
+        {
+          "type": "shape",
+          "color": "#0c7a34",
+          "path": "M1004.7 63.9L925.1 49.4L867.8 364.3L947.5 378.8Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f1f2f0",
+          "path": "M907.9 143.8L927.7 192.2L979.7 201.6L967.9 266.6L915.9 257.1L895.4 212.7Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f6f6f4",
+          "path": "M1004.7 63.9L949.5 53.8L892.2 368.7L947.5 378.8Z"
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#4a6b50",
+          "at": [31.2],
+          "width": 1.2,
+          "opacity": 0.6
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#c3cac4",
+          "at": [7.3],
+          "width": 0.8
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#0c7a34",
+    "trims": [
+      {
+        "from": 0.73,
+        "to": 1.01,
+        "color": "#f4f4f2"
+      }
+    ],
+    "placket": "#2c8a37",
+    "stand": {
+      "color": "#0c7a34"
+    },
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c5dcc8",
+            "path": "M380.0 90.0L472.0 90.0L472.0 330.0L380.0 330.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f1f3ef",
+            "path": "M472.0 90.0L520.9 90.0L520.9 330.0L472.0 330.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c5dcc8",
+            "path": "M520.9 90.0L640.0 90.0L640.0 330.0L520.9 330.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#151417",
+            "path": "M422 139Q460 143 500 143Q545 143 579 138L576 151.500Q545 156.500 500 156.500Q460 156.500 424 152.500Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 446,
+            "y": 149,
+            "width": 21,
+            "rotate": 3,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 482,
+            "y": 151,
+            "width": 21,
+            "rotate": 1,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 520,
+            "y": 151,
+            "width": 21,
+            "rotate": -1,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 556,
+            "y": 148.5,
+            "width": 21,
+            "rotate": -4,
+            "color": "#e6e5e3"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-2000-betis-label",
+            "x": 499,
+            "y": 176,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2c8a37",
+            "path": "M430.0 238.0L600.0 238.0L600.0 330.0L430.0 330.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f6f4",
+            "path": "M472.0 236.0L520.9 236.0L520.9 330.0L472.0 330.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2c8a37",
+            "path": "M430.0 205.0L456.0 205.0L466.0 222.0L472.0 246.0L430.0 246.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2c8a37",
+            "path": "M596.0 205.0L566.0 205.0L558.0 222.0L550.0 247.0L596.0 247.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#27803a",
+            "path": "M452.0 205.0L480.0 208.0L515.0 209.0L550.0 208.0L578.0 204.0L566.0 226.0L509.0 252.0L470.0 240.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#1a5f28",
+            "width": 1,
+            "path": "M458.0 205.5L480.0 208.0L515.0 209.0L550.0 208.0L572.0 205.0"
+          },
+          {
+            "type": "shape",
+            "color": "#1c5226",
+            "path": "M482.0 243.0L495.0 240.0L488.0 258.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2f8d3d",
+            "path": "M450.0 192.0L464.0 203.0L474.0 213.0L510.0 236.0L498.0 250.0L466.0 241.0L462.0 221.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#1a5f28",
+            "width": 1.1,
+            "path": "M464.0 203.0L474.0 213.0L510.0 236.0L498.0 250.0L466.0 241.0L462.0 221.0"
+          },
+          {
+            "type": "line",
+            "color": "#8fc098",
+            "width": 0.8,
+            "path": "M456.0 200.0L466.0 220.0L471.0 223.0"
+          },
+          {
+            "type": "shape",
+            "color": "#35963f",
+            "path": "M580.0 186.0L561.0 203.0L510.0 236.0L487.0 259.0L552.0 243.5L560.0 224.0L570.0 221.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#1a5f28",
+            "width": 1.1,
+            "path": "M561.0 203.0L510.0 236.0L487.0 259.0"
+          },
+          {
+            "type": "line",
+            "color": "#1a5f28",
+            "width": 1.1,
+            "path": "M552.0 243.5L560.0 224.0"
+          },
+          {
+            "type": "line",
+            "color": "#eef0ec",
+            "width": 1.8,
+            "path": "M487.5 260.3L522.0 251.5L552.0 244.8"
+          },
+          {
+            "type": "line",
+            "color": "#8d978f",
+            "width": 1,
+            "path": "M483.0 243.0L487.0 259.0L487.0 277.0"
+          },
+          {
+            "type": "line",
+            "color": "#aeb7b0",
+            "width": 1,
+            "path": "M487.0 276.0L514.0 276.0"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c5dcc8",
+            "path": "M380.0 90.0L477.8 90.0L477.8 330.0L380.0 330.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f1f3ef",
+            "path": "M477.8 90.0L528.8 90.0L528.8 330.0L477.8 330.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c5dcc8",
+            "path": "M528.8 90.0L640.0 90.0L640.0 330.0L528.8 330.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#151417",
+            "path": "M422 92Q455 106 500 107Q545 105.500 571 90L570 103Q545 117.500 500 118.500Q455 118 424 105Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 446,
+            "y": 107.5,
+            "width": 19,
+            "rotate": 14,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 480,
+            "y": 113,
+            "width": 19,
+            "rotate": 3,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 516,
+            "y": 112.8,
+            "width": 19,
+            "rotate": -3,
+            "color": "#e6e5e3"
+          },
+          {
+            "piece": "makers/kappa-word-1997",
+            "x": 549,
+            "y": 106.5,
+            "width": 19,
+            "rotate": -15,
+            "color": "#e6e5e3"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kappa-2000-betis-label",
+            "x": 498,
+            "y": 134.5,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2c8a37",
+            "path": "M425.1 178.3L578.1 178.3L578.1 257.4L425.1 257.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f6f6f4",
+            "path": "M477.8 176.6L528.8 176.6L528.8 330.0L477.8 330.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2c8a37",
+            "path": "M425.1 149.9L448.5 149.9L457.5 164.6L462.9 185.2L425.1 185.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2c8a37",
+            "path": "M574.5 149.9L547.5 149.9L540.3 164.6L533.1 186.1L574.5 186.1Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "inside", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#27803a",
+            "path": "M444.9 149.9L470.1 152.5L501.6 153.4L533.1 152.5L558.3 149.1L547.5 168.0L496.2 190.4L461.1 180.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#1a5f28",
+            "width": 1,
+            "path": "M450.3 150.4L470.1 152.5L501.6 153.4L533.1 152.5L552.9 149.9"
+          },
+          {
+            "type": "shape",
+            "color": "#1c5226",
+            "path": "M485.4 182.6L497.1 180.0L490.8 195.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2f8d3d",
+            "path": "M443.1 138.8L455.7 148.2L464.7 156.8L497.1 176.6L486.3 188.6L457.5 180.9L453.9 163.7Z"
+          },
+          {
+            "type": "line",
+            "color": "#1a5f28",
+            "width": 1.1,
+            "path": "M455.7 148.2L464.7 156.8L497.1 176.6L486.3 188.6L457.5 180.9L453.9 163.7"
+          },
+          {
+            "type": "line",
+            "color": "#8fc098",
+            "width": 0.8,
+            "path": "M448.5 145.6L457.5 162.8L462.0 165.4"
+          },
+          {
+            "type": "shape",
+            "color": "#35963f",
+            "path": "M560.1 133.6L543.0 148.2L497.1 176.6L489.9 196.4L534.9 183.1L542.1 166.3L551.1 163.7Z"
+          },
+          {
+            "type": "line",
+            "color": "#1a5f28",
+            "width": 1.1,
+            "path": "M543.0 148.2L497.1 176.6L489.9 196.4"
+          },
+          {
+            "type": "line",
+            "color": "#1a5f28",
+            "width": 1.1,
+            "path": "M534.9 183.1L542.1 166.3"
+          },
+          {
+            "type": "line",
+            "color": "#eef0ec",
+            "width": 1.8,
+            "path": "M490.3 197.5L507.9 189.9L534.9 184.2"
+          },
+          {
+            "type": "line",
+            "color": "#8d978f",
+            "width": 1,
+            "path": "M486.3 182.6L489.9 196.4L489.9 211.9"
+          },
+          {
+            "type": "line",
+            "color": "#aeb7b0",
+            "width": 1,
+            "path": "M489.9 211.0L514.2 211.0"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#dfe9e0",
+  "pieces": [
+    {
+      "piece": "makers/kappa-omini-1997",
+      "x": 390,
+      "y": 246,
+      "width": 66,
+      "color": "#17161b",
+      "outline": {
+        "color": "#f6f6f4",
+        "width": 1.4
+      }
+    },
+    {
+      "piece": "crests/real-betis-1994",
+      "x": 591,
+      "y": 252,
+      "width": 76
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/r/real-betis/old-real-betis-football-shirt-s4048.html"],
+  "differences": [],
+  "notes": [
+    "No sponsor: none of the five shirts in the photos has one.",
+    "The figures of the sleeves sit back to back over the fold of the shoulder, so from the front only one of each pair shows, as in photos 1 and 2.",
+    "The first white band of the sleeve gets narrower towards the cuff and the green one below it wider, as in photos 1 and 5. How much shows of each depends on how the sleeve is turned.",
+    "In the 3d picture the figure that the cuff cuts is left out: only a crumb of it would show.",
+    "The badge of the league on the sleeve is only on one of the shirts in the photos, a player's, so it is not drawn.",
+    "The turned-out ends of the neck are drawn open, as in photos 1 and 2. The label is that of photo 2; the size inside its box cannot be read.",
+    "Photo 5 is dark and only 426 pixels wide: it was used for how the stripes meet on the sleeves and at the edges."
+  ]
+}
