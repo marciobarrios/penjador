@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first141-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c79f18cbe1a504b9",
+    "photo": "402d7657bcdbe8ac",
+    "shirt": "Yugoslavia 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second144-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c79f18cbe1a504b9",
+    "photo": "402d7657bcdbe8ac",
+    "shirt": "Yugoslavia 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first141-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6192f983fd35589b",
+    "photo": "62e2fa420e318f9d",
+    "shirt": "Soviet Union 1988 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second144-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6192f983fd35589b",
+    "photo": "62e2fa420e318f9d",
+    "shirt": "Soviet Union 1988 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
