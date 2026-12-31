@@ -77,37 +77,84 @@
       "color": "#141519"
     },
     {
-      "type": "group",
-      "clip": "half",
+      "type": "only",
+      "picture": "photo",
       "layers": [
         {
-          "type": "shape",
-          "color": "#f6b71e",
-          "path": "M366 5V38.400L247 99L257.500 213L188 132L100 164L146 88L140 40Z"
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f6b71e",
+              "path": "M366 5V38.400L247 99L257.500 213L188 132L100 164L146 88L140 40Z"
+            },
+            {
+              "type": "line",
+              "color": "#f3f2ee",
+              "width": 3.2,
+              "path": "M371 36L247 99L257.500 213L188 132L100 164L150 84"
+            }
+          ]
         },
         {
-          "type": "line",
-          "color": "#f3f2ee",
-          "width": 3.2,
-          "path": "M371 36L247 99L257.500 213L188 132L100 164L150 84"
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f6b71e",
+              "path": "M366 5V38.400L247 99L257.500 213L188 132L100 164L146 88L140 40Z"
+            },
+            {
+              "type": "line",
+              "color": "#f3f2ee",
+              "width": 3.2,
+              "path": "M371 36L247 99L257.500 213L188 132L100 164L150 84"
+            }
+          ]
         }
       ]
     },
     {
-      "type": "group",
-      "clip": "half",
-      "mirrored": true,
+      "type": "only",
+      "picture": "3d",
       "layers": [
         {
-          "type": "shape",
-          "color": "#f6b71e",
-          "path": "M366 5V38.400L247 99L257.500 213L188 132L100 164L146 88L140 40Z"
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f6b71e",
+              "path": "M366 5V38.400L247 99L257.500 213L212 158.800L201.800 140L100 164L175 44L200 0Z"
+            },
+            {
+              "type": "line",
+              "color": "#f3f2ee",
+              "width": 3.2,
+              "path": "M371 36L247 99L257.500 213L212 158.800L201.800 140L100 164L175 44"
+            }
+          ]
         },
         {
-          "type": "line",
-          "color": "#f3f2ee",
-          "width": 3.2,
-          "path": "M371 36L247 99L257.500 213L188 132L100 164L150 84"
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#f6b71e",
+              "path": "M366 5V38.400L247 99L257.500 213L212 158.800L201.800 140L100 164L175 44L200 0Z"
+            },
+            {
+              "type": "line",
+              "color": "#f3f2ee",
+              "width": 3.2,
+              "path": "M371 36L247 99L257.500 213L212 158.800L201.800 140L100 164L175 44"
+            }
+          ]
         }
       ]
     },
@@ -479,6 +526,6 @@
     "That site has two third shirts of 1995-96: this one and another with a zebra across the front (old-juventus-football-shirt-s14841). The one with more photos is drawn.",
     "The shirt of photos 6 and 7 also has the Italian championship shield, the cup roundel and the name of Ravanelli. The others have none, so they are left out.",
     "The sleeves of the template are shorter than the real ones: the yellow star is a little narrower along the sleeve.",
-    "The shirt of photos 2 and 3 has long sleeves; short ones are drawn, as on the rest."
+    "The shirt of photos 3 and 4 has long sleeves; short ones are drawn, as on the rest."
   ]
 }

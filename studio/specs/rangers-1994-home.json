@@ -103,7 +103,23 @@
             "type": "shape",
             "color": "#1f3799",
             "path": "M566 112L575 122L576 142L571 165L560 184L600 215L611 201L606 170L608 128L590 116Z"
-          },
+          }
+        ]
+      },
+      {
+        "on": ["stand", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1994-rangers-collar-photo",
+            "x": 500,
+            "y": 149.902,
+            "width": 1000
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
           {
             "type": "line",
             "color": "#172775",
@@ -153,7 +169,23 @@
             "type": "shape",
             "color": "#1f3799",
             "path": "M584 80L572 86L560 102L545 123L582 168L602 146L600 100L588 86Z"
-          },
+          }
+        ]
+      },
+      {
+        "on": ["stand", "collar", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1994-rangers-collar-3d",
+            "x": 500,
+            "y": 150,
+            "width": 1000
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
           {
             "type": "line",
             "color": "#172775",
@@ -191,15 +223,8 @@
       }
     ]
   },
-  "inside": "#1f3799",
+  "inside": "#182b7c",
   "pieces": [
-    {
-      "piece": "makers/adidas-word-1994",
-      "x": 492,
-      "y": 161,
-      "width": 74,
-      "color": "#fbfbfb"
-    },
     {
       "piece": "crests/rangers-monogram",
       "x": 493,
@@ -225,6 +250,6 @@
     "The print is placed as on the shirt of photos 13 and 14. Each shirt was cut from another part of the cloth, so it falls elsewhere on others.",
     "Photo 9 is another shirt of those years, with vertical bands.",
     "League and sleeve badges are left out.",
-    "On the shirt the wide band of the neck is flat. The template has a narrower ribbed ring, whose edge still shows in the light as a line above the word adidas."
+    "On the shirt the neck is one wide smooth band. The template has a narrow ribbed ring, so the collar is painted with the light evened out to join the ring and the panel below it."
   ]
 }

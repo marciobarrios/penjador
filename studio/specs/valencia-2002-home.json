@@ -11,14 +11,13 @@
       "color": "#fbfbfb"
     },
     {
+      "type": "pattern",
+      "piece": "patterns/nike-2002-valencia-mesh"
+    },
+    {
       "type": "group",
       "clip": "half",
       "layers": [
-        {
-          "type": "shape",
-          "color": "#f3f5f5",
-          "path": "M196 540C205 542.67 229.5 547.17 250 556C270.5 564.83 307.5 586.83 319 593L332 680L350 800H150V540Z"
-        },
         {
           "type": "line",
           "color": "#cdd2d5",
@@ -44,11 +43,6 @@
       "clip": "half",
       "mirrored": true,
       "layers": [
-        {
-          "type": "shape",
-          "color": "#f3f5f5",
-          "path": "M196 540C205 542.67 229.5 547.17 250 556C270.5 564.83 307.5 586.83 319 593L332 680L350 800H150V540Z"
-        },
         {
           "type": "line",
           "color": "#cdd2d5",
@@ -268,7 +262,7 @@
   "sources": ["https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303_Valencia_CF_season&oldid=1388265178"],
   "differences": [],
   "notes": [
-    "The mesh of the side panels is drawn as a slightly greyer cloth with its seams.",
+    "The mesh of the lower side panels is drawn a little coarser than the real one, which is too fine to show at the size of the pictures.",
     "The badges of the league and the Champions League on the sleeve are left out.",
     "Of the print inside the neck only the logo, the box and the lines of text are drawn: its words are too small to read in the pictures."
   ]
