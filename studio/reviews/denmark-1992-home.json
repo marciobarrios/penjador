@@ -1,0 +1,54 @@
+[
+  {
+    "reviewer": "first129-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f0e596fc0a895887",
+    "photo": "a90eae1d11309b0a",
+    "shirt": "Denmark 1992-93 home",
+    "found": [
+      "Shoulder chevrons (photo and 3d): the real ones are long slanted parallelogram strips, much longer than wide, lying as arms of hummel chevrons along the top of the shoulder (denmark-1992-home.3, .4, .5); ours are two short, almost square red blocks per shoulder that do not read as chevrons."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second130-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "29bfb3df46f2df31",
+    "photo": "a90eae1d11309b0a",
+    "shirt": "Denmark 1992-93 home",
+    "found": [
+      "Sleeve stripes, inner ends (both sleeves, photo and 3d): on the real shirt (main photo) the white stripes end on a strongly slanted line, meeting the stripes at about 50-60 degrees, so they make a staircase with each stripe clearly longer than the one above it towards the underarm; in ours they end on a line about square to the stripes, so all have nearly the same length."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first135-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "598b3e880242ead5",
+    "photo": "a90eae1d11309b0a",
+    "shirt": "Denmark 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first137-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "598b3e880242ead5",
+    "photo": "a90eae1d11309b0a",
+    "shirt": "Denmark 1992-93 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

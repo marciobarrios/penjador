@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "first121-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "029249041ee8be3a",
+    "photo": "848d501e13de71cc",
+    "shirt": "Germany 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second122-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "029249041ee8be3a",
+    "photo": "848d501e13de71cc",
+    "shirt": "Germany 1996-98 home",
+    "found": [
+      "Cloth, tonal DFB triangle emblems: real (.2, .14) are sideways triangles (flat side vertical, point to the right, ▷, stacked three overlapping) and large, about twice as wide relative to the body as ours. Generated draws the small upright-crest form of the mark, leaning with its point downward, at about half the size. Both photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first133-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6f46c3c3edc2f905",
+    "photo": "848d501e13de71cc",
+    "shirt": "Germany 1996-98 home",
+    "found": [
+      "Collar front (photo and 3d): the real knit collar curves round in a U down into the top of the buttoned placket (photos .2, .4, main); ours has two straight sides ending in a sharp deep V with a white inner triangle, so it reads as a V-neck."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second134-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6f46c3c3edc2f905",
+    "photo": "848d501e13de71cc",
+    "shirt": "Germany 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first137-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6f46c3c3edc2f905",
+    "photo": "848d501e13de71cc",
+    "shirt": "Germany 1996-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

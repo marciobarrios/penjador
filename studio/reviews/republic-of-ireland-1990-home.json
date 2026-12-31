@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "first129-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b0ee90f85bb8007a",
+    "photo": "f157ccbf272b49c6",
+    "shirt": "Republic of Ireland 1990-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second132-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b0ee90f85bb8007a",
+    "photo": "f157ccbf272b49c6",
+    "shirt": "Republic of Ireland 1990-92 home",
+    "found": [
+      "collar: the real orange line along the back of the neck is a thin, even stripe; in the photo picture it is ragged, with a jagged spur/notch at its top-left corner and uneven stepped edges (photo)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first135-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7b1d6fcdaac0a6e4",
+    "photo": "f157ccbf272b49c6",
+    "shirt": "Republic of Ireland 1990-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first137-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7b1d6fcdaac0a6e4",
+    "photo": "f157ccbf272b49c6",
+    "shirt": "Republic of Ireland 1990-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
