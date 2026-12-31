@@ -99,8 +99,24 @@
       "opacity": 0.44
     },
     {
-      "type": "pattern",
-      "piece": "patterns/nike-1996-dortmund-stripes"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1996-dortmund-stripes-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1996-dortmund-stripes-sleeves-3d"
+        }
+      ]
     },
     {
       "type": "pattern",

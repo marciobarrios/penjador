@@ -45,8 +45,24 @@
       "path": "M613.2 80.0L621.4 103.7L630.6 127.8L641.0 152.6L653.6 176.8L667.8 201.1L682.7 226.1L698.2 251.4L714.1 276.7L730.1 301.5L745.9 324.9L761.0 345.0"
     },
     {
-      "type": "pattern",
-      "piece": "patterns/puma-1994-werder"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1994-werder-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-1994-werder-sleeves-3d"
+        }
+      ]
     },
     {
       "type": "cuff-lines",

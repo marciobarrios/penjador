@@ -66,14 +66,14 @@
     {
       "type": "shoulder-lines",
       "color": "#a8283f",
-      "at": [5, 25],
-      "width": 12.6
+      "at": [14, 34, 54],
+      "width": 13.0
     },
     {
       "type": "shoulder-lines",
       "color": "#f6f5f2",
-      "at": [-15, 5, 25],
-      "width": 10.4
+      "at": [14, 34, 54],
+      "width": 10.8
     },
     {
       "type": "group",
@@ -154,14 +154,14 @@
     {
       "type": "shoulder-lines",
       "color": "#a8283f",
-      "at": [5, 25],
-      "width": 12.6
+      "at": [14, 34, 54],
+      "width": 13.0
     },
     {
       "type": "shoulder-lines",
       "color": "#f6f5f2",
-      "at": [-15, 5, 25],
-      "width": 10.4
+      "at": [14, 34, 54],
+      "width": 10.8
     },
     {
       "type": "group",

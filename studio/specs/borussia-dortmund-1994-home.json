@@ -89,8 +89,24 @@
       "color": "#d0ec2a"
     },
     {
-      "type": "pattern",
-      "piece": "patterns/nike-1994-dortmund-yoke"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1994-dortmund-yoke-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1994-dortmund-yoke-sleeves-3d"
+        }
+      ]
     },
     {
       "type": "pattern",
@@ -456,7 +472,7 @@
   "differences": [],
   "notes": [
     "Drawn from the photos of oldfootballshirts.com. The main one is of 1994-95, laid flat, with short sleeves; several of the others have long ones.",
-    "The black pattern of the shoulders and sleeves is traced from a long-sleeved photo, brought to short sleeves and mirrored: small spikes may differ from one shirt to another.",
+    "The black bolts of the shoulders and sleeves are drawn one by one over the left sleeve of the main photo, and mirrored: on the right one the photo differs by some millimetres.",
     "The template of the photo is longer than the shirt, so there is more cloth under the sponsor than in the photo.",
     "In the 3D picture a faint V of the template's own collar still shows inside the neck: the template has it in its light.",
     "The badges that some players' shirts have on the sleeves are left out. The small label of the size, inside the neck, has lines instead of its words: no photo lets them be read."

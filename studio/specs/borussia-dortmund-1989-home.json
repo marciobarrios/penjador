@@ -22,8 +22,8 @@
     {
       "type": "shoulder-lines",
       "color": "#16151a",
-      "at": [-21, 0, 21],
-      "width": 11.5
+      "at": [14, 34.5, 55],
+      "width": 11
     },
     {
       "type": "line",
@@ -49,8 +49,8 @@
     {
       "type": "shoulder-lines",
       "color": "#16151a",
-      "at": [-21, 0, 21],
-      "width": 11.5
+      "at": [14, 34.5, 55],
+      "width": 11
     }
   ],
   "collar": {
