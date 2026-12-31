@@ -1,0 +1,138 @@
+[
+  {
+    "reviewer": "next227-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "efcb3629c8708edf",
+    "photo": "f5e585a0ee6dfc92",
+    "shirt": "Derby County 1998-99 home",
+    "found": [
+      "Jacquard (photo and 3d): on the real shirt every second row of rams is upside down (rotated 180 degrees: legs on top, horn curl at lower right; photo 2 below the sponsor). Ours draws those rows upright, only mirrored to face right. Rotate the alternate rows instead of mirroring them.",
+      "Shoulder and sleeve stripes (photo and 3d): the real shirt has two black stripes with a white one between them (photos 2, 3 and the back); ours shows only one black stripe with a white strip above it. Both whole stripes should be seen."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next228-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c17fd16864d95275",
+    "photo": "f5e585a0ee6dfc92",
+    "shirt": "Derby County 1998-99 home",
+    "found": [
+      "Shoulder and sleeve tape (photo and 3d): the real tape has three bands, black, white, black (photos 2, 3 and 5); ours shows only one whole black stripe with white beside it. Draw the second black stripe so black-white-black is seen whole on both shoulders. The spec notes call this intended because photos 1 and 4, laid flat, hide the second stripe, but the brief says shoulder stripes hidden by a fold must still be drawn.",
+      "Placket (photo and 3d): the real black button placket is about 0.14-0.15 of the EDS box width (photos 1 and 2), ours about 0.17-0.19, so it looks broad; its two buttons are also closer together (real about 0.17 of the box width apart, ours about 0.13)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next230-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "60b1149ee28a066f",
+    "photo": "f5e585a0ee6dfc92",
+    "shirt": "Derby County 1998-99 home",
+    "found": [
+      "Shoulder and sleeve tape (photo and 3d, both sides): the white middle stripe is too thin. On the real shirt the black, white and black stripes are about equally wide (photos 2 and 3; white about .075 of the EDS box width on photo 2, .05 on the main photo); ours has a white of about .036 between blacks of .058, so it reads as a thin line in a black band. Widen the white to about the width of a black stripe."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next233-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3a9c04c71b4e2b66",
+    "photo": "f5e585a0ee6dfc92",
+    "shirt": "Derby County 1998-99 home",
+    "found": [
+      "Crest (round ram badge): too small in both pictures. Its diameter is about 0.31 of the sponsor patch width (0.15 of the chest) in photo and 3d, which matches only the main photo, taken from near the hem, where the top is foreshortened. The straight-on photos show it bigger: 0.36 of the sponsor width on photo 2, 0.38 on photo 4, 0.44 on photo 3 (about 0.17-0.18 of the chest). The crest is as wide as the PUMA logo in ours, but clearly bigger than it on photos 2, 3 and 4. Make it about 15% bigger (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next235-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4b7016295d86fd6d",
+    "photo": "f5e585a0ee6dfc92",
+    "shirt": "Derby County 1998-99 home",
+    "found": [
+      "Collar and placket (photo and 3d): real (photos 1, 2 and 3) the black collar leaves come down onto the top of the black placket, with the top button right under them, so collar and placket are one unbroken black piece. Ours has the black placket floating on its own, its top notched and outlined, with a wide area of white cloth between it and both collar leaves. Bring the leaves down to meet the placket (or carry the placket up to them)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next237-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "149bdc3cd62a17ac",
+    "photo": "f5e585a0ee6dfc92",
+    "shirt": "Derby County 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next238-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "149bdc3cd62a17ac",
+    "photo": "f5e585a0ee6dfc92",
+    "shirt": "Derby County 1998-99 home",
+    "found": [
+      "Cloth (photo and 3d): the jacquard rams are printed as solid mid-light grey silhouettes that read clearly in the whole picture; on the real shirt they are a very faint tone-on-tone weave, barely darker than the white ground (photos 1, 2, 3). Lower the ram contrast to about that of the zigzags or less."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next240-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9cf9dc1eaf8b9541",
+    "photo": "f5e585a0ee6dfc92",
+    "shirt": "Derby County 1998-99 home",
+    "found": [
+      "Shoulder and sleeve tape (photo and 3d, both shoulders): the three bands black-white-black are about 30% too narrow. Real: each black band is about .043-.048 of the chest width in photos 2 and 3 (.035-.04 in the main photo) and the white one about .037-.04. Generated: each band is about .029, so the whole tape is about .087 against .12-.125 real. It also looks thin beside the cuff (.056-.058) and the Puma mark. Widen all three bands."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next242-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6a498ca9ec7472b6",
+    "photo": "f5e585a0ee6dfc92",
+    "shirt": "Derby County 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next243-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6a498ca9ec7472b6",
+    "photo": "f5e585a0ee6dfc92",
+    "shirt": "Derby County 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
