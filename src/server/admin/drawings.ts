@@ -26,22 +26,21 @@ export type DrawingDetail = DrawingSummary & {
   nextPending: string | null;
 };
 
-const AUTOMATIC = "(status = 'approved' and decided_by is null and automatic_version is not distinct from version)";
-const SUMMARY = `id, team, season, kind, version, photos, status, ${AUTOMATIC} as "isAutomatic"`;
+const SUMMARY = `id, team, season, kind, version, photos, status, is_automatic as "isAutomatic"`;
 /** Alphabetical, so that they stay where they were while they are being decided. */
 const ORDER = "order by team, season, id";
 
 export async function listDrawings(filter: DrawingFilter): Promise<Array<DrawingSummary>> {
   return query<DrawingSummary>(
     `select ${SUMMARY} from drawings
-     where $1 = 'all' or status = $1 or ($1 = 'automatic' and ${AUTOMATIC}) ${ORDER}`,
+     where $1 = 'all' or status = $1 or ($1 = 'automatic' and is_automatic) ${ORDER}`,
     [filter],
   );
 }
 
 export async function countDrawings(): Promise<Record<Exclude<DrawingFilter, "all">, number>> {
   const rows = await query<{ status: DrawingStatus; count: number; automatic: number }>(
-    `select status, count(*)::int as count, (count(*) filter (where ${AUTOMATIC}))::int as automatic
+    `select status, count(*)::int as count, (count(*) filter (where is_automatic))::int as automatic
      from drawings group by status`,
   );
   const automatic = rows.reduce((sum, row) => sum + row.automatic, 0);

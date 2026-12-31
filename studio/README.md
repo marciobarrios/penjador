@@ -21,7 +21,7 @@ The app shows one of the two. `DEFAULT_TECHNIQUE` in `src/lib/drawing.ts` says w
 | `bun run studio keep [shirts]`    | Keeps how they look now in `baseline/`                                                        |
 | `bun run studio approve <shirts>` | Keeps them and marks them approved. Only after a person has looked at both pictures           |
 | `bun run studio push [shirts]`    | Takes the pictures and the photos of the real shirts to the admin of the web, to decide there |
-| `bun run studio version [shirts]` | The version of the pictures of each shirt, to write in its reviews                            |
+| `bun run studio version [shirts]` | The version of the pictures and the main photo, to write in the reviews                       |
 | `bun run studio approve-reviewed` | Approves on the web the shirts that two independent reviews found nothing in                  |
 | `bun run studio pull [shirts]`    | Writes in the specs what was decided there, and says what has to change                       |
 | `bun run studio queue`            | What was chosen in the admin to draw next, with the photos that their owners lend             |
@@ -58,15 +58,15 @@ between the years of the spec. `push` prints it when the catalogue does not have
 `approve-reviewed` approves a shirt that is waiting on the web only when all of this holds:
 
 - `differences` is empty and `check` passes.
-- The last two reviews in `reviews/<id>.json` are of these very pictures, by different reviewers who did not draw it,
-  and both are clean. Reviewers get every photo and both pictures, and are not told what was corrected. They count
+- The last two reviews in `reviews/<id>.json` are of these very pictures, main photo and season, by different
+  reviewers, and both are clean. The files do not prove that the reviewers did not draw it: whoever asks for them does. Reviewers get every photo and both pictures, and are not told what was corrected. They count
   stripes and bands, and check their order and the way a sash goes.
 - The main photo is at least 600 pixels wide and of that very season and kind, and nothing that matters was guessed.
 - When a person had asked for changes, both reviewers say that they were done.
 
 It says what stops each of the others, which wait for a person. `approval.ts` explains the fields of a review. In the
-admin these shirts have their own label and filter, and a person can take the decision back: the same pictures are never
-approved like that again. Then `pull`, as always.
+admin these shirts have their own label and filter, and a person can take the decision back. Pictures that a person put
+back to wait are never approved like that. Then `pull`, as always.
 
 ## What to draw next
 

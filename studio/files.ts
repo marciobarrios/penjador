@@ -18,6 +18,15 @@ export const OUT = at(".out");
 /** Pictures of the real shirts, from other people. Not in git, and never published. */
 export const REFERENCES = at(".references");
 
+/** A short name made of some bytes. */
+export function hashOf(...parts: ReadonlyArray<Uint8Array>): string {
+  const hash = new Bun.CryptoHasher("sha256");
+  for (const part of parts) {
+    hash.update(part);
+  }
+  return hash.digest("hex").slice(0, 16);
+}
+
 /** The name of the template a shirt uses. */
 export const templateName = (technique: Technique, spec: Pick<Spec, "cut">): string => `${technique}-${spec.cut}`;
 export const templateFolder = (name: string): string => at("templates", "data", name);
