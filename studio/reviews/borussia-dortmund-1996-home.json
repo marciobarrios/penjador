@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g26-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "450e48c91fef0360",
+    "photo": "0cb1148b18b7d5c3",
+    "shirt": "Borussia Dortmund 1996-97 home",
+    "found": [
+      "Sleeve cuffs (photo and 3d, both sides): the real neon cuff is bordered by a continuous black line running along the whole sleeve end, between the sleeve and the neon rib (.2.jpg, .6.jpg, .4.jpg); ours has only a plain neon cuff, the yellow gaps between the sleeve bars run straight into it."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix95-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ed1b1f462354e39e",
+    "photo": "0cb1148b18b7d5c3",
+    "shirt": "Borussia Dortmund 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second97-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ed1b1f462354e39e",
+    "photo": "0cb1148b18b7d5c3",
+    "shirt": "Borussia Dortmund 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
