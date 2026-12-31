@@ -54,48 +54,48 @@
     {
       "type": "shape",
       "color": "#d3d2d3",
-      "path": "M200 737H790V746H200Z"
+      "path": "M200 732H790V741H200Z"
     },
     {
       "type": "shape",
       "color": "#55545a",
-      "path": "M223 737H269V746H223Z"
+      "path": "M223 732H269V741H223Z"
     },
     {
       "type": "shape",
       "color": "#55545a",
-      "path": "M320.5 737H367.5V746H320.5Z"
+      "path": "M320.5 732H367.5V741H320.5Z"
     },
     {
       "type": "shape",
       "color": "#55545a",
-      "path": "M417 737H464V746H417Z"
+      "path": "M417 732H464V741H417Z"
     },
     {
       "type": "shape",
       "color": "#55545a",
-      "path": "M516 737H563V746H516Z"
+      "path": "M516 732H563V741H516Z"
     },
     {
       "type": "shape",
       "color": "#55545a",
-      "path": "M612.5 737H659.5V746H612.5Z"
+      "path": "M612.5 732H659.5V741H612.5Z"
     },
     {
       "type": "shape",
       "color": "#55545a",
-      "path": "M711 737H757V746H711Z"
+      "path": "M711 732H757V741H711Z"
     },
     {
       "type": "line",
       "color": "#8b8a8d",
       "width": 1.4,
-      "path": "M200 737H790"
+      "path": "M200 732H790"
     },
     {
       "type": "shape",
       "color": "#0d0d0f",
-      "path": "M200 745H790V762H200Z"
+      "path": "M200 740.5H790V755.5H200Z"
     }
   ],
   "sleeves": [
@@ -480,85 +480,85 @@
     {
       "piece": "makers/kappa-word-1997",
       "x": 236,
-      "y": 753.5,
-      "width": 24,
+      "y": 748.2,
+      "width": 23,
       "color": "#e6e5e3"
     },
     {
       "piece": "makers/kappa-word-1997",
       "x": 282,
-      "y": 753.5,
-      "width": 24,
+      "y": 748.2,
+      "width": 23,
       "color": "#e6e5e3"
     },
     {
       "piece": "makers/kappa-word-1997",
       "x": 328,
-      "y": 753.5,
-      "width": 24,
+      "y": 748.2,
+      "width": 23,
       "color": "#e6e5e3"
     },
     {
       "piece": "makers/kappa-word-1997",
       "x": 374,
-      "y": 753.5,
-      "width": 24,
+      "y": 748.2,
+      "width": 23,
       "color": "#e6e5e3"
     },
     {
       "piece": "makers/kappa-word-1997",
       "x": 420,
-      "y": 753.5,
-      "width": 24,
+      "y": 748.2,
+      "width": 23,
       "color": "#e6e5e3"
     },
     {
       "piece": "makers/kappa-word-1997",
       "x": 466,
-      "y": 753.5,
-      "width": 24,
+      "y": 748.2,
+      "width": 23,
       "color": "#e6e5e3"
     },
     {
       "piece": "makers/kappa-word-1997",
       "x": 512,
-      "y": 753.5,
-      "width": 24,
+      "y": 748.2,
+      "width": 23,
       "color": "#e6e5e3"
     },
     {
       "piece": "makers/kappa-word-1997",
       "x": 558,
-      "y": 753.5,
-      "width": 24,
+      "y": 748.2,
+      "width": 23,
       "color": "#e6e5e3"
     },
     {
       "piece": "makers/kappa-word-1997",
       "x": 604,
-      "y": 753.5,
-      "width": 24,
+      "y": 748.2,
+      "width": 23,
       "color": "#e6e5e3"
     },
     {
       "piece": "makers/kappa-word-1997",
       "x": 650,
-      "y": 753.5,
-      "width": 24,
+      "y": 748.2,
+      "width": 23,
       "color": "#e6e5e3"
     },
     {
       "piece": "makers/kappa-word-1997",
       "x": 696,
-      "y": 753.5,
-      "width": 24,
+      "y": 748.2,
+      "width": 23,
       "color": "#e6e5e3"
     },
     {
       "piece": "makers/kappa-word-1997",
       "x": 742,
-      "y": 753.5,
-      "width": 24,
+      "y": 748.2,
+      "width": 23,
       "color": "#e6e5e3"
     }
   ],
