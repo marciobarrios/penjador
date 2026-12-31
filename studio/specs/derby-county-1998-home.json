@@ -26,19 +26,25 @@
     {
       "type": "shoulder-lines",
       "color": "#f6f6f7",
-      "at": [16],
-      "width": 46
+      "at": [19],
+      "width": 52
     },
     {
       "type": "shoulder-lines",
       "color": "#15151a",
-      "at": [27],
-      "width": 21
+      "at": [34.5],
+      "width": 18
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#15151a",
+      "at": [5],
+      "width": 18
     },
     {
       "type": "shoulder-lines",
       "color": "#cfcfd4",
-      "at": [39.5],
+      "at": [45.5],
       "width": 1
     }
   ],
@@ -85,19 +91,37 @@
     {
       "type": "shoulder-lines",
       "color": "#f6f6f7",
-      "at": [16],
-      "width": 46
+      "at": [19],
+      "width": 52
     },
     {
       "type": "shoulder-lines",
       "color": "#15151a",
-      "at": [27],
-      "width": 21
+      "at": [34.5],
+      "width": 18
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#15151a",
+          "at": [0],
+          "width": 28
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#15151a",
+      "at": [5],
+      "width": 18
     },
     {
       "type": "shoulder-lines",
       "color": "#cfcfd4",
-      "at": [39.5],
+      "at": [45.5],
       "width": 1
     },
     {
@@ -146,69 +170,69 @@
           {
             "type": "shape",
             "color": "#15151a",
-            "path": "M474 220.5L489 228L525 217L522 311L482 311Z"
+            "path": "M478 222.5L489 228L522 218L520 311L484 311Z"
           },
           {
             "type": "line",
             "color": "#3a3a44",
             "width": 0.9,
-            "path": "M476 222L486.5 310"
+            "path": "M480 224L488 310"
           },
           {
             "type": "line",
             "color": "#8f8f96",
             "width": 1,
-            "path": "M473 220L481.2 311.7L522.8 311.7L526 217"
+            "path": "M477 222L483.2 311.7L520.8 311.7L523 218"
           },
           {
             "type": "shape",
             "color": "#77777a",
-            "path": "M495.3 239.9A7.7 7.7 0 1 0 510.7 239.9A7.7 7.7 0 1 0 495.3 239.9Z"
+            "path": "M495.3 237.9A7.7 7.7 0 1 0 510.7 237.9A7.7 7.7 0 1 0 495.3 237.9Z"
           },
           {
             "type": "shape",
             "color": "#efeee6",
-            "path": "M495.8 239A7.2 7.2 0 1 0 510.2 239A7.2 7.2 0 1 0 495.8 239Z"
+            "path": "M495.8 237A7.2 7.2 0 1 0 510.2 237A7.2 7.2 0 1 0 495.8 237Z"
           },
           {
             "type": "shape",
             "color": "#d2d0c6",
-            "path": "M499.2 239A3.844 3.844 0 1 0 506.8 239A3.844 3.844 0 1 0 499.2 239Z"
+            "path": "M499.2 237A3.844 3.844 0 1 0 506.8 237A3.844 3.844 0 1 0 499.2 237Z"
           },
           {
             "type": "shape",
             "color": "#8d8b84",
-            "path": "M500.8 239A0.8 0.8 0 1 0 502.4 239A0.8 0.8 0 1 0 500.8 239Z"
+            "path": "M500.8 237A0.8 0.8 0 1 0 502.4 237A0.8 0.8 0 1 0 500.8 237Z"
           },
           {
             "type": "shape",
             "color": "#8d8b84",
-            "path": "M503.6 239A0.8 0.8 0 1 0 505.2 239A0.8 0.8 0 1 0 503.6 239Z"
+            "path": "M503.6 237A0.8 0.8 0 1 0 505.2 237A0.8 0.8 0 1 0 503.6 237Z"
           },
           {
             "type": "shape",
             "color": "#77777a",
-            "path": "M496.3 276.9A7.7 7.7 0 1 0 511.7 276.9A7.7 7.7 0 1 0 496.3 276.9Z"
+            "path": "M496.3 284.9A7.7 7.7 0 1 0 511.7 284.9A7.7 7.7 0 1 0 496.3 284.9Z"
           },
           {
             "type": "shape",
             "color": "#efeee6",
-            "path": "M496.8 276A7.2 7.2 0 1 0 511.2 276A7.2 7.2 0 1 0 496.8 276Z"
+            "path": "M496.8 284A7.2 7.2 0 1 0 511.2 284A7.2 7.2 0 1 0 496.8 284Z"
           },
           {
             "type": "shape",
             "color": "#d2d0c6",
-            "path": "M500.2 276A3.844 3.844 0 1 0 507.8 276A3.844 3.844 0 1 0 500.2 276Z"
+            "path": "M500.2 284A3.844 3.844 0 1 0 507.8 284A3.844 3.844 0 1 0 500.2 284Z"
           },
           {
             "type": "shape",
             "color": "#8d8b84",
-            "path": "M501.8 276A0.8 0.8 0 1 0 503.4 276A0.8 0.8 0 1 0 501.8 276Z"
+            "path": "M501.8 284A0.8 0.8 0 1 0 503.4 284A0.8 0.8 0 1 0 501.8 284Z"
           },
           {
             "type": "shape",
             "color": "#8d8b84",
-            "path": "M504.6 276A0.8 0.8 0 1 0 506.2 276A0.8 0.8 0 1 0 504.6 276Z"
+            "path": "M504.6 284A0.8 0.8 0 1 0 506.2 284A0.8 0.8 0 1 0 504.6 284Z"
           }
         ]
       },
@@ -262,69 +286,69 @@
           {
             "type": "shape",
             "color": "#15151a",
-            "path": "M474 165.5L489 173L525 162L522 252L482 252Z"
+            "path": "M478 167.5L489 173L522 163L520 252L484 252Z"
           },
           {
             "type": "line",
             "color": "#3a3a44",
             "width": 0.9,
-            "path": "M476 167L486.5 251"
+            "path": "M480 169L488 251"
           },
           {
             "type": "line",
             "color": "#8f8f96",
             "width": 1,
-            "path": "M473 165L481.2 252.7L522.8 252.7L526 162"
+            "path": "M477 167L483.2 252.7L520.8 252.7L523 163"
           },
           {
             "type": "shape",
             "color": "#77777a",
-            "path": "M495.3 184.9A7.7 7.7 0 1 0 510.7 184.9A7.7 7.7 0 1 0 495.3 184.9Z"
+            "path": "M495.3 182.9A7.7 7.7 0 1 0 510.7 182.9A7.7 7.7 0 1 0 495.3 182.9Z"
           },
           {
             "type": "shape",
             "color": "#efeee6",
-            "path": "M495.8 184A7.2 7.2 0 1 0 510.2 184A7.2 7.2 0 1 0 495.8 184Z"
+            "path": "M495.8 182A7.2 7.2 0 1 0 510.2 182A7.2 7.2 0 1 0 495.8 182Z"
           },
           {
             "type": "shape",
             "color": "#d2d0c6",
-            "path": "M499.2 184A3.844 3.844 0 1 0 506.8 184A3.844 3.844 0 1 0 499.2 184Z"
+            "path": "M499.2 182A3.844 3.844 0 1 0 506.8 182A3.844 3.844 0 1 0 499.2 182Z"
           },
           {
             "type": "shape",
             "color": "#8d8b84",
-            "path": "M500.8 184A0.8 0.8 0 1 0 502.4 184A0.8 0.8 0 1 0 500.8 184Z"
+            "path": "M500.8 182A0.8 0.8 0 1 0 502.4 182A0.8 0.8 0 1 0 500.8 182Z"
           },
           {
             "type": "shape",
             "color": "#8d8b84",
-            "path": "M503.6 184A0.8 0.8 0 1 0 505.2 184A0.8 0.8 0 1 0 503.6 184Z"
+            "path": "M503.6 182A0.8 0.8 0 1 0 505.2 182A0.8 0.8 0 1 0 503.6 182Z"
           },
           {
             "type": "shape",
             "color": "#77777a",
-            "path": "M496.3 218.9A7.7 7.7 0 1 0 511.7 218.9A7.7 7.7 0 1 0 496.3 218.9Z"
+            "path": "M496.3 227.9A7.7 7.7 0 1 0 511.7 227.9A7.7 7.7 0 1 0 496.3 227.9Z"
           },
           {
             "type": "shape",
             "color": "#efeee6",
-            "path": "M496.8 218A7.2 7.2 0 1 0 511.2 218A7.2 7.2 0 1 0 496.8 218Z"
+            "path": "M496.8 227A7.2 7.2 0 1 0 511.2 227A7.2 7.2 0 1 0 496.8 227Z"
           },
           {
             "type": "shape",
             "color": "#d2d0c6",
-            "path": "M500.2 218A3.844 3.844 0 1 0 507.8 218A3.844 3.844 0 1 0 500.2 218Z"
+            "path": "M500.2 227A3.844 3.844 0 1 0 507.8 227A3.844 3.844 0 1 0 500.2 227Z"
           },
           {
             "type": "shape",
             "color": "#8d8b84",
-            "path": "M501.8 218A0.8 0.8 0 1 0 503.4 218A0.8 0.8 0 1 0 501.8 218Z"
+            "path": "M501.8 227A0.8 0.8 0 1 0 503.4 227A0.8 0.8 0 1 0 501.8 227Z"
           },
           {
             "type": "shape",
             "color": "#8d8b84",
-            "path": "M504.6 218A0.8 0.8 0 1 0 506.2 218A0.8 0.8 0 1 0 504.6 218Z"
+            "path": "M504.6 227A0.8 0.8 0 1 0 506.2 227A0.8 0.8 0 1 0 504.6 227Z"
           }
         ]
       },
@@ -389,7 +413,7 @@
   "notes": [
     "Season: the shirt with Puma as sponsor is of 1997-98; the same shirt with EDS and the plain Puma mark is of 1998-99.",
     "The main photo is taken from near the hem, which makes the top look short, so the heights of the crest and the sponsor are between those of the main photo and the closer second one.",
-    "Not a finding: the tape of the shoulder is black, white and black, folded along its white middle. The main photo, laid flat, shows from the front only the white fold and the front black stripe, and both pictures follow it. The second stripe is seen only on sleeves that are twisted or hung (photos 2 and 3) and on the back.",
+    "The tape of the shoulder is black, white and black, folded along its middle. Laid flat, the main photo shows only the front black stripe; both are drawn here, moved to the front so that they are whole.",
     "The label in the neck is that of the third photo (size L); the one of the main photo cannot be read.",
     "The Premier League patches of the photos with a player's name are left out: they were added to some shirts, and the main photo has none.",
     "The jacquard of rams and zigzags is traced from the crest and measured on the photos; the photos of the 1997-98 shirt show it closer."
