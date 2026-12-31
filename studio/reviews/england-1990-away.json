@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "first123-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "63abb008ab0ee55d",
+    "photo": "51132a4891e35792",
+    "shirt": "England 1990-93 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second124-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "63abb008ab0ee55d",
+    "photo": "51132a4891e35792",
+    "shirt": "England 1990-93 away",
+    "found": [
+      "Crest roses: real are white Tudor roses with a thin red outline, yellow-green centre and small green leaves/points; generated are brick-red discs split by white spokes, no green, so they read as red wheels (photo and 3d; visible at 3x)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first133-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b6406b05f237cc28",
+    "photo": "51132a4891e35792",
+    "shirt": "England 1990-93 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second136-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b6406b05f237cc28",
+    "photo": "51132a4891e35792",
+    "shirt": "England 1990-93 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

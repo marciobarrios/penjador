@@ -39,5 +39,43 @@
     "isRightShirt": true,
     "guessed": [],
     "isRequestDone": null
+  },
+  {
+    "reviewer": "first123-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "82cf32077d072161",
+    "photo": "c0db2fafc74a5c88",
+    "shirt": "Italy 1982 home",
+    "found": [
+      "Maker wordmark, photo and 3d: real 'le coq sportif' is a heavy italic with rounded letters (clear slant in photos .2 and main); generated is an upright, narrower sans-serif. Use the slanted lettering."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first133-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "267b5aeab9324ea4",
+    "photo": "c0db2fafc74a5c88",
+    "shirt": "Italy 1982 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second136-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "267b5aeab9324ea4",
+    "photo": "c0db2fafc74a5c88",
+    "shirt": "Italy 1982 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
   }
 ]
