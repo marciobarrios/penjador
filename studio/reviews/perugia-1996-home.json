@@ -1,0 +1,70 @@
+[
+  {
+    "reviewer": "first201-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "50ea86e3022cdc4e",
+    "photo": "7063bd74b68eb558",
+    "shirt": "AC Perugia Calcio 1996-97 home",
+    "found": [
+      "Collar and V insert (photo and 3d): the real collar is about 0.34 of chest wide and the white V about 0.13 wide; the photo has about 0.50 and 0.18, the 3d about 0.43 and 0.17, so the white triangle and griffin look clearly bigger.",
+      "Griffin in the V (photo and 3d): the real one is a finely drawn red griffin with separate wing feathers, legs and tail; ours is a mostly solid red blob with the detail lost."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next209-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a021d3402c90014e",
+    "photo": "7063bd74b68eb558",
+    "shirt": "AC Perugia Calcio 1996-97 home",
+    "found": [
+      "Sleeve cuff bands (photo and 3d): on the real shirt the white band at the very end is about twice as wide as the upper white line (about 0.052 against 0.025 of chest, with the red between them 0.023); in the pictures the two whites are nearly equal (photo 0.045 and 0.038; 3d 0.053 and 0.048), so the upper white is much too wide.",
+      "Sleeve cuff overall (3d): the whole white-red-white cuff is about 0.13 of chest against 0.10 on the real shirt."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next215-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "940e675ca39295c6",
+    "photo": "7063bd74b68eb558",
+    "shirt": "AC Perugia Calcio 1996-97 home",
+    "found": [
+      "Crest, photo and 3d: inside the small '1905' shield the real badge has an upright rampant griffin (wings raised to the right, head at the left, legs and claws below), filling the red field. Ours is a rounded bird like a chick with a few loose dots. Redraw it as the griffin (the one already drawn on the collar insert has the right shape, in white here)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next218-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9e5eee3162dc98a2",
+    "photo": "7063bd74b68eb558",
+    "shirt": "AC Perugia Calcio 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next222-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9e5eee3162dc98a2",
+    "photo": "7063bd74b68eb558",
+    "shirt": "AC Perugia Calcio 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
