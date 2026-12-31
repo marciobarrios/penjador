@@ -1,0 +1,330 @@
+{
+  "id": "steaua-1999-home",
+  "team": "FCSB",
+  "season": "1999-00",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "Banca Comercială Română",
+    "colors": ["red", "blue"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c92336"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#5e0712",
+      "start": -448,
+      "every": 4,
+      "width": 1.1,
+      "opacity": 0.13
+    },
+    {
+      "type": "shape",
+      "color": "#20298f",
+      "path": "M230.0 262.0L232.2 262.3L235.3 262.6L239.0 263.1L242.9 263.7L246.7 264.7L250.0 266.0L252.9 267.6L255.8 269.5L258.5 271.6L261.1 274.2L263.6 277.3L266.0 281.0L268.3 285.3L270.4 290.0L272.4 295.2L274.4 301.0L276.2 307.6L278.0 315.0L279.7 323.4L281.4 332.9L283.0 343.1L284.5 353.7L285.8 364.4L287.0 375.0L288.0 385.4L288.7 395.7L289.4 406.2L289.9 417.0L290.4 428.2L291.0 440.0L291.6 453.4L292.2 468.5L292.8 484.1L293.3 498.7L293.7 511.1L294 520L298 800L150 800L150 262Z"
+    },
+    {
+      "type": "shape",
+      "color": "#cf2c40",
+      "path": "M227.0 314.0L228.2 315.6L230.0 317.8L232.1 320.4L234.2 323.3L236.3 326.6L238.0 330.0L239.5 333.7L240.8 337.8L242.1 342.2L243.2 346.7L244.2 351.4L245.0 356.0L245.6 360.4L245.9 364.5L246.2 368.7L246.3 373.3L246.4 378.6L246.5 385.0L246.6 392.4L246.7 400.5L246.8 409.3L246.8 418.9L246.9 429.1L247.0 440.0L247.1 452.8L247.3 467.8L247.5 483.4L247.7 498.3L247.9 511.0L248 520L250 800L225 800L223 520L223.0 506.2L223.0 486.5L222.9 463.4L222.9 439.6L222.9 417.6L223.0 400.0L223.1 386.8L223.2 375.9L223.4 366.8L223.6 358.9L223.8 351.9L224.0 345.0L224.3 338.4L224.7 332.6L225.1 327.6L225.4 323.3L225.8 319.7L226.0 317.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#20298f",
+      "path": "M745.0 262.0L742.8 262.3L739.7 262.6L736.0 263.1L732.1 263.7L728.3 264.7L725.0 266.0L722.1 267.6L719.2 269.5L716.5 271.6L713.9 274.2L711.4 277.3L709.0 281.0L706.7 285.3L704.6 290.0L702.6 295.2L700.6 301.0L698.8 307.6L697.0 315.0L695.3 323.4L693.6 332.9L692.0 343.1L690.5 353.7L689.2 364.4L688.0 375.0L687.0 385.4L686.3 395.7L685.6 406.2L685.1 417.0L684.6 428.2L684.0 440.0L683.4 453.4L682.8 468.5L682.2 484.1L681.7 498.7L681.3 511.1L681 520L677 800L825 800L825 262Z"
+    },
+    {
+      "type": "shape",
+      "color": "#cf2c40",
+      "path": "M748.0 314.0L746.8 315.6L745.0 317.8L742.9 320.4L740.8 323.3L738.7 326.6L737.0 330.0L735.5 333.7L734.2 337.8L732.9 342.2L731.8 346.7L730.8 351.4L730.0 356.0L729.4 360.4L729.1 364.5L728.8 368.7L728.7 373.3L728.6 378.6L728.5 385.0L728.4 392.4L728.3 400.5L728.2 409.3L728.2 418.9L728.1 429.1L728.0 440.0L727.9 452.8L727.7 467.8L727.5 483.4L727.3 498.3L727.1 511.0L727 520L725 800L750 800L752 520L752.0 506.2L752.0 486.5L752.1 463.4L752.1 439.6L752.1 417.6L752.0 400.0L751.9 386.8L751.8 375.9L751.6 366.8L751.4 358.9L751.2 351.9L751.0 345.0L750.7 338.4L750.3 332.6L749.9 327.6L749.6 323.3L749.2 319.7L749.0 317.0Z"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#20298f",
+      "at": [14, 31, 48],
+      "width": 10.5
+    },
+    {
+      "type": "line",
+      "color": "#a01a2b",
+      "width": 0.9,
+      "path": "M200 757H790"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/bcr-1999-steaua-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/bcr-1999-steaua-3d"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c92336"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#5e0712",
+      "start": -448,
+      "every": 4,
+      "width": 1.1,
+      "opacity": 0.13
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#20298f",
+          "path": "M300 266L236 266L47 210L-60 204L-60 420L300 420Z"
+        },
+        {
+          "type": "shape",
+          "color": "#20298f",
+          "path": "M675 266L739 266L928 210L1035 204L1035 420L675 420Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#20298f",
+          "path": "M300 272L236 272L47 210L-60 204L-60 420L300 420Z"
+        },
+        {
+          "type": "shape",
+          "color": "#20298f",
+          "path": "M675 272L739 272L928 210L1035 204L1035 420L675 420Z"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#20298f",
+      "at": [14, 31, 48],
+      "width": 10.5
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#c92336",
+          "at": [4],
+          "width": 46
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#20298f",
+          "at": [27],
+          "width": 3.4
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#c92336",
+          "at": [-4],
+          "width": 46
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#20298f",
+          "at": [19],
+          "width": 3.4
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#c92336",
+    "stand": {
+      "color": "#c02035"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#e78a95",
+            "width": 1.1,
+            "path": "M425 160Q501 162 577 160"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1999-label",
+            "x": 501,
+            "y": 150,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#20298f",
+            "path": "M386 99L387 113L391 136L396 148L402 160L414 183L424 195L440 212L458 230L473 242L488 254L500.5 265L500.5 237L480 221L466 207L453 195L441 181L430 163L423 148L418.5 132L417 113L417 82Z"
+          },
+          {
+            "type": "shape",
+            "color": "#20298f",
+            "path": "M615.0 99L614.0 113L610.0 136L605.0 148L599.0 160L587.0 183L577.0 195L561.0 212L543.0 230L528.0 242L513.0 254L500.5 265L500.5 237L521.0 221L535.0 207L548.0 195L560.0 181L571.0 163L578.0 148L582.5 132L584.0 113L584.0 82Z"
+          },
+          {
+            "type": "line",
+            "color": "#a81a2b",
+            "width": 1,
+            "path": "M417 82L417 113L418.5 132L423 148L430 163L441 181L453 195L466 207L480 221L500.5 237L521.0 221L535.0 207L548.0 195L560.0 181L571.0 163L578.0 148L582.5 132L584.0 113L584.0 82"
+          },
+          {
+            "type": "line",
+            "color": "#8f1524",
+            "width": 1.3,
+            "path": "M422.2 80.5L422.2 111.5L423.7 130.5L428.2 146.5L435.2 161.5L446.2 179.5L458.2 193.5L471.2 205.5L485.2 219.5L500.5 229L515.8 219.5L529.8 205.5L542.8 193.5L554.8 179.5L565.8 161.5L572.8 146.5L577.3 130.5L578.8 111.5L578.8 80.5"
+          },
+          {
+            "type": "line",
+            "color": "#171e70",
+            "width": 1.1,
+            "path": "M500.5 237L500.5 265"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#e78a95",
+            "width": 1.1,
+            "path": "M440 147Q499 149 560 147"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1999-label",
+            "x": 499,
+            "y": 139,
+            "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#20298f",
+            "path": "M414 86L415 100L424 120L435 138L445 156L456 174L467 189L481 204L490 216L499.5 229L499.5 199.5L487 184L476 172L464 155L454 138L445 124L437 106L433 86Z"
+          },
+          {
+            "type": "shape",
+            "color": "#20298f",
+            "path": "M585.0 86L584.0 100L575.0 120L564.0 138L554.0 156L543.0 174L532.0 189L518.0 204L509.0 216L499.5 229L499.5 199.5L512.0 184L523.0 172L535.0 155L545.0 138L554.0 124L562.0 106L566.0 86Z"
+          },
+          {
+            "type": "line",
+            "color": "#a81a2b",
+            "width": 1,
+            "path": "M433 86L437 106L445 124L454 138L464 155L476 172L487 184L499.5 199.5L512.0 184L523.0 172L535.0 155L545.0 138L554.0 124L562.0 106L566.0 86"
+          },
+          {
+            "type": "line",
+            "color": "#8f1524",
+            "width": 1.3,
+            "path": "M438.2 84.5L442.2 104.5L450.2 122.5L459.2 136.5L469.2 153.5L481.2 170.5L492.2 182.5L499.5 191.5L506.8 182.5L517.8 170.5L529.8 153.5L539.8 136.5L548.8 122.5L556.8 104.5L560.8 84.5"
+          },
+          {
+            "type": "line",
+            "color": "#171e70",
+            "width": 1.1,
+            "path": "M499.5 199.5L499.5 229"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#bd2236",
+  "pieces": [
+    {
+      "piece": "makers/adidas-bars",
+      "x": 490,
+      "y": 235,
+      "width": 50,
+      "color": "#f4f1ee"
+    },
+    {
+      "piece": "crests/gold-star-1998",
+      "x": 478.5,
+      "y": 284,
+      "width": 14
+    },
+    {
+      "piece": "crests/gold-star-1998",
+      "x": 502,
+      "y": 284,
+      "width": 14
+    },
+    {
+      "piece": "crests/steaua-1999",
+      "x": 490,
+      "y": 345,
+      "width": 66,
+      "height": 97
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/c/csa-steaua-bucure%C8%99ti/old-csa-steaua-bucure%C8%99ti-football-shirt-s84933.html",
+    "https://www.oldfootballshirts.com/en/teams/c/csa-steaua-bucure%C8%99ti/old-csa-steaua-bucure%C8%99ti-football-shirt-s9853.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The front of the main photo is a little stretched in height (its Adidas logo is 11% taller than on the other photos of the page of the same season), so the crest and the sponsor were drawn between both proportions.",
+    "The crest was drawn from a sharper photo of another shirt of the same season, without sponsor.",
+    "The sleeves are blue below, with no red stripe, as on the main photo and its back; the shirts without sponsor have a red stripe there.",
+    "The three stripes are a little lower than on the shirt laid flat, so that all of them are seen whole; there, one of them is behind the shoulder.",
+    "The sponsor is a sewn patch: its slightly crooked edges come from the photo.",
+    "Another blue and red striped home shirt is given for the same season on the site; the one drawn is the red one with side panels.",
+    "The page files the shirt under CSA Steaua; the catalogue calls the club FCSB."
+  ]
+}
