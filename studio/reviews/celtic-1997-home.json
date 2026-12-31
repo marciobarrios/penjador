@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "g24-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c7c8418863c41712",
+    "photo": "455cce9a9e396351",
+    "shirt": "Celtic 1997-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second90-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c7c8418863c41712",
+    "photo": "455cce9a9e396351",
+    "shirt": "Celtic 1997-99 home",
+    "found": [
+      "Sleeve cuff print: real band has wide Umbro double diamonds, stretched along the band (about twice as long as tall), only about 3 across the sleeve opening, with bold green edge lines; photo and 3d have small almost square concentric diamonds, about twice as many, with three thin rings and thin edge lines (both)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix93-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "95740efdf44c737a",
+    "photo": "455cce9a9e396351",
+    "shirt": "Celtic 1997-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second94-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "95740efdf44c737a",
+    "photo": "455cce9a9e396351",
+    "shirt": "Celtic 1997-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
