@@ -463,3 +463,23 @@ test("deleting an account leaves nothing behind", async ({ page, browser }) => {
   expect(await sql("select 1 from shirts where id = $1", [theirs])).toHaveLength(1);
   await otherPage.close();
 });
+
+test("Explore has shirts of the catalogue to look at, also by decade", async ({ page }) => {
+  const club = await addClub(`Vitrina ${crypto.randomUUID().slice(0, 6)}`);
+  await sql(
+    `insert into kits (slug, club_id, season_start, season_end, kind, maker, colors, status)
+     values ($1, $2, 1903, 1904, 'home', 'Acme', '{pink}', 'approved')`,
+    [club.slug, club.id],
+  );
+  await sql(
+    `insert into drawings (id, team, season, kind, version, status, club_id, first_year, last_year)
+     values ($1, $2, '1903-04', 'home', '0123456789abcdef', 'approved', $3, 1903, 1903)`,
+    [club.slug, club.name, club.id],
+  );
+  await page.goto("/explore");
+  const catalogue = page.locator("section", { has: page.getByRole("heading", { name: "From the catalogue" }) });
+  await expect(catalogue.getByRole("link").first()).toBeVisible();
+  await page.goto("/explore?decade=1900");
+  await expect(page.getByRole("link", { name: new RegExp(club.name) })).toBeVisible();
+  await expect(page.getByText("Nothing here")).toHaveCount(0);
+});

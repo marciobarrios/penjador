@@ -79,6 +79,24 @@ export async function searchKits(filters: Filters, viewerId: string | null, limi
   return rows.map((row) => toKit(row));
 }
 
+/**
+ * Shirts to look at when nobody has asked for anything: those with a picture, first one of each club and then the rest,
+ * in an order that changes every day.
+ */
+export async function kitsOfTheDay(viewerId: string | null, limit: number): Promise<Array<KitSummary>> {
+  const rows = await query<KitRow>(
+    `select ${KIT_COLUMNS} from kits k join clubs c on c.id = k.club_id
+     join (
+       select id, luck, row_number() over (partition by club_id order by luck) as turn
+       from (select id, club_id, md5(id::text || current_date::text) as luck from kits) shuffled
+       where exists (select 1 from kit_drawings where kit_id = shuffled.id and status = 'approved')
+     ) picked on picked.id = k.id
+     where ${VISIBLE_KIT} order by picked.turn, picked.luck limit $2`,
+    [viewerId, limit],
+  );
+  return rows.map((row) => toKit(row));
+}
+
 export type KitLookup = { kit: KitSummary } | { mergedInto: string } | null;
 
 /** A catalogue entry by its address. A merged one points to the entry it became. */
