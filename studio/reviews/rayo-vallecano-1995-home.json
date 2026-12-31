@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "first217-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e29ee12882f1c21b",
+    "photo": "9f59b613e8db59ac",
+    "shirt": "Rayo Vallecano 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second221-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e29ee12882f1c21b",
+    "photo": "9f59b613e8db59ac",
+    "shirt": "Rayo Vallecano 1995-96 home",
+    "found": [
+      "Upper red band, both pictures: on the real shirt the white stripe behind the crest comes out again below the crest and runs down-left to the lower edge of the red band (photo 3, also visible in the main photo). In photo and 3D the stripe exists only above the crest and the red below-left of the shield is solid."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next224-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1ab91a3ea242a8a3",
+    "photo": "9f59b613e8db59ac",
+    "shirt": "Rayo Vallecano 1995-96 home",
+    "found": [
+      "Sleeve at the viewer's right, large red J letters (3d): in the real shirt the two J's lie over the top edge of the sleeve and only their front half shows (a serif stub and the hook, about 0.03 of chest width deep, as on the other sleeve and in the photo picture); 3d shows them nearly whole (serif, stem and hook joined), about 0.06 deep."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next225-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7e79f157cf1309c5",
+    "photo": "9f59b613e8db59ac",
+    "shirt": "Rayo Vallecano 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next228-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7e79f157cf1309c5",
+    "photo": "9f59b613e8db59ac",
+    "shirt": "Rayo Vallecano 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

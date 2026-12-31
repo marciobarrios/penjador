@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next227-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "85110c9f4f1655bb",
+    "photo": "241f056955335820",
+    "shirt": "Trabzonspor 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next228-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "85110c9f4f1655bb",
+    "photo": "241f056955335820",
+    "shirt": "Trabzonspor 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
