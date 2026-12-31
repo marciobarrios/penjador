@@ -448,7 +448,7 @@ test("only a superadmin sees and decides on the generated shirts", async ({ page
   // `bun run studio push` leaves real ones in the dev database, with their files.
   const [real] = await sql<{ id: string; version: string; photo: string }>(
     `select id, version, (photos->0->>'name') || '-card.webp' as photo from drawings
-     where id not like 'e2e-%' and jsonb_array_length(photos) > 0 limit 1`,
+     where id not like 'e2e-%' and status <> 'approved' and jsonb_array_length(photos) > 0 order by id limit 1`,
   );
   const files = real === undefined ? [] : [`${real.id}/${real.version}/photo.webp`, `${real.id}/real/${real.photo}`];
   for (const file of files) {
@@ -565,4 +565,69 @@ test.describe("admin invites", () => {
     await expect(page.getByText(`user:${other.id}`).first()).toBeVisible();
     await otherPage.close();
   });
+});
+
+test("a shirt nobody has drawn is asked for in the queue, and its owner hears when it is ready", async ({
+  page,
+  browser,
+}) => {
+  const boss = await signInAsAdmin(page, "Superadmin Queue");
+  await sql("update profiles set role = 'superadmin' where user_id = $1", [boss.id]);
+  const ownerPage = await browser.newPage({ locale: "en-GB", extraHTTPHeaders: network() });
+  const owner = await signInAsMember(ownerPage);
+  const club = await addClub(`Queued ${unique()}`);
+  const kitId = await addKit(club.id, 1990);
+  await addShirt(owner.id, kitId);
+  // Several goalkeeper shirts can share a season, so they are never drawn.
+  await addShirt(owner.id, await addKit(club.id, 1990, "goalkeeper"));
+
+  await page.goto("/admin/drawings");
+  await page.getByRole("link", { name: "Queue" }).click();
+  const row = page.getByRole("row", { name: new RegExp(club.name) });
+  await expect(row).toHaveCount(1);
+  await row.getByRole("checkbox").click();
+  const choose = await actionOf(page, () => page.getByRole("button", { name: "Next batch" }).click());
+  await expect(row).toHaveCount(0);
+  await page.goto("/admin/drawings/queue?show=next");
+  await expect(row).toBeVisible();
+  expect(await sql("select decision from drawing_requests where kit_id = $1", [kitId])).toEqual([{ decision: "next" }]);
+  expect(await replay(ownerPage, choose)).toContain('"error":"forbidden"');
+  expect((await ownerPage.goto("/admin/drawings/queue"))?.status()).toBe(404);
+
+  // Once pushed it leaves the queue, but only what is approved is shown.
+  const { id } = await addDrawing();
+  await sql("update drawings set club_id = $2, first_year = 1990, last_year = 1991 where id = $1", [id, club.id]);
+  await page.reload();
+  await expect(row).toHaveCount(0);
+  const picture = ownerPage.locator(`main img[src^="/api/drawings/${id}/"]`);
+  await ownerPage.goto(`/clubs/${club.slug}`);
+  await expect(ownerPage.getByRole("heading", { level: 1 })).toContainText(club.name);
+  await expect(picture).toHaveCount(0);
+  await sql("update drawings set status = 'approved', decided_at = now() where id = $1", [id]);
+  await ownerPage.reload();
+  // In the entry of the catalogue, and in the shirt without a photo.
+  await expect(picture).toHaveCount(2);
+  await ownerPage.goto("/activity");
+  await expect(ownerPage.getByText(/illustration of a shirt of yours is ready/)).toHaveCount(1);
+  await ownerPage.close();
+});
+
+test("everybody can open an approved picture, and nothing else of the studio", async ({ request }) => {
+  const [real] = await sql<{ id: string; version: string; status: string; photo: string }>(
+    `select id, version, status, (photos->0->>'name') || '-card.webp' as photo from drawings
+     where id not like 'e2e-%' and jsonb_array_length(photos) > 0 order by id desc limit 1`,
+  );
+  test.skip(real === undefined, "This database has no pictures of the studio");
+  if (real === undefined) {
+    return;
+  }
+  const status = async (file: string) => (await request.get(`/api/drawings/${real.id}/${file}`)).status();
+  try {
+    await sql("update drawings set status = 'approved' where id = $1", [real.id]);
+    expect(await status(`${real.version}/photo-card.webp`)).toBe(200);
+    expect(await status(`${real.version}/3d.webp`)).toBe(404);
+    expect(await status(`real/${real.photo}`)).toBe(404);
+  } finally {
+    await sql("update drawings set status = $2 where id = $1", [real.id, real.status]);
+  }
 });

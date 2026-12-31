@@ -7,6 +7,7 @@
     "sourcesTitle": "Where the data comes from",
     "wikidata": "Teams and their details come from <link>Wikidata</link>, published under CC0.",
     "wikipedia": "Makers and sponsors by season come from <link>Wikipedia</link>, under CC BY-SA. Each team's page links to its source.",
+    "shirts": "To recognise the season of a shirt we compare it with the photos that collectors share on <link>Old Football Shirts</link>. We do not keep them, and when one is the same we link to its page.",
     "models": "The background is removed on our own server with two open models, <u2net>U-2-Net</u2net> and <isnet>IS-Net</isnet> (Apache 2.0).",
     "independentTitle": "Independent",
     "independent": "Penjador is not affiliated with any club, national team, brand or with Football Kit Archive. Names and brands belong to their owners. We link to Football Kit Archive so you can look a shirt up there; we take nothing from it."
@@ -29,13 +30,14 @@
     "see": {
       "public": "Public profiles, shirts and lists can be seen by anyone, signed in or not. Private ones only by you.",
       "price": "What you paid and when you bought a shirt are only shown to you.",
-      "team": "The people who run Penjador can access the data, private photos included, to keep the service working and to look into reports."
+      "team": "The people who run Penjador can access the data, private photos included, to keep the service working and to look into reports.",
+      "studio": "When, in a shirt's form, you let the studio look at its photos, whoever draws the catalogue's illustrations sees them, with the help of AI tools. They are not published, and you can turn it off at any time."
     },
     "whoTitle": "Who handles it for us",
     "who": {
       "vercel": "Vercel hosts the app, on servers in Frankfurt, keeps technical logs of requests and caches public photos.",
       "neon": "Neon stores the database and the photos, in Frankfurt, and runs the sign-in, including the email with your code.",
-      "ai": "When you add a shirt from a photo, that photo is sent through Vercel AI Gateway to the AI model that reads it: Google's Gemini or, if it fails, an OpenAI model. They may process it outside the European Union, under their own terms. If you prefer not to, add the shirt without a photo and attach it afterwards."
+      "ai": "When you add a shirt from a photo, that photo is sent through Vercel AI Gateway to the AI model that reads it: Google's Gemini or, if it fails, an OpenAI model. They may process it outside the European Union, under their own terms. The photo is also compared, by a Google model, with pictures of other shirts of the team. If none is the same, the team, maker, sponsor and colours that were read, but not the photo, are sent to Perplexity's search. If you prefer not to, add the shirt without a photo and attach it afterwards."
     },
     "cookiesTitle": "Cookies",
     "cookies": "Only the ones needed: one to keep you signed in and one to remember your language.",

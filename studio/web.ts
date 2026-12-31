@@ -1,7 +1,8 @@
 /** Takes the pictures and the photos of the real shirts to the admin of the web, and brings back what was decided. */
 import pg from "pg";
 import sharp from "sharp";
-import { photoFile, pictureFile } from "../src/lib/drawing.ts";
+import { clubKey, normalize } from "../src/lib/normalize.ts";
+import { photoFile, pictureFile, yearsOf } from "../src/lib/drawing.ts";
 import type { DrawingPhoto, DrawingStatus } from "../src/lib/drawing.ts";
 import { deleteFile, getFile, putFile } from "../src/server/bucket.ts";
 import { lookTheSame } from "./baseline.ts";
@@ -112,11 +113,23 @@ export async function push(ids: ReadonlyArray<string>, log: (line: string) => vo
       const notes = [...spec.differences, ...spec.notes].filter(
         (note) => !note.startsWith("Written from Wikipedia's kit drawing"),
       );
+      // Only by its exact name or alias: a wrong club would show this shirt as its own.
+      const clubs = await client.query<{ id: number }>(
+        `select id from clubs where ' | ' || search || ' | ' like any(array['% | ' || $1 || ' | %', '% | ' || $2 || ' | %'])
+         order by (' | ' || search || ' | ' like '% | ' || $1 || ' | %') desc, fame desc limit 1`,
+        [normalize(spec.team), clubKey(spec.team)],
+      );
+      const [club] = clubs.rows;
+      const { first, last } = yearsOf(spec.season);
+      if (club === undefined) {
+        log(`${id}: the catalogue has no ${spec.team}, so its shirts will not show this picture`);
+      }
       await client.query(
-        `insert into drawings (id, team, season, kind, version, photos, notes, sources, status, decided_at)
-         values ($1, $2, $3, $4, $5, $6, $7, $8, $9, case when $9 = 'approved' then now() end)
+        `insert into drawings (id, team, season, kind, version, photos, notes, sources, status, decided_at, club_id,
+           first_year, last_year)
+         values ($1, $2, $3, $4, $5, $6, $7, $8, $9, case when $9 = 'approved' then now() end, $11, $12, $13)
          on conflict (id) do update set team = $2, season = $3, kind = $4, version = $5, photos = $6, notes = $7,
-           sources = $8, updated_at = now(),
+           sources = $8, club_id = $11, first_year = $12, last_year = $13, updated_at = now(),
            status = case when $10 then drawings.status else 'pending' end,
            decided_by = case when $10 then drawings.decided_by end,
            decided_at = case when $10 then drawings.decided_at end`,
@@ -131,6 +144,9 @@ export async function push(ids: ReadonlyArray<string>, log: (line: string) => vo
           spec.sources,
           spec.status === "approved" ? "approved" : "pending",
           decided,
+          club?.id ?? null,
+          first,
+          last,
         ],
       );
       // Only now that nothing points to them.

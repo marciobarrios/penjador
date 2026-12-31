@@ -19,6 +19,9 @@ export const LOG_ACTIONS = [
   "drawing_approved",
   "drawing_changes",
   "drawing_pending",
+  "request_next",
+  "request_never",
+  "request_open",
 ] as const;
 export type LogAction = (typeof LOG_ACTIONS)[number];
 

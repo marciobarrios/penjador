@@ -52,6 +52,10 @@ test("a photo becomes a shirt that can be corrected and deleted", async ({ page,
             number: "10",
             longSleeves: true,
             check: { maker: "confirmed", sponsor: "unknown", season: "unknown", range: { start: 1995, end: 1999 } },
+            source: { from: "photos", url: "https://example.com/shirt", start: 1998, end: 1999 },
+            lookalikes: [
+              { club: { ...club, country: "ES", kind: "club" }, season: 1996, end: 1998, kind: "third", url: null },
+            ],
           },
         },
       },
@@ -63,11 +67,22 @@ test("a photo becomes a shirt that can be corrected and deleted", async ({ page,
     .setInputFiles({ name: "shirt.png", mimeType: "image/png", buffer: await photoOfAShirt() });
   await expect(page.locator('input[name="season"]')).toHaveValue("1998");
   await expect(page.locator('input[name="player"]')).toBeVisible();
+  // It says where the season comes from until the person changes it.
+  const source = page.locator('a[href="https://example.com/shirt"]');
+  await expect(source).toBeVisible();
+  await page.getByRole("button", { name: "1996-98 · Third" }).click();
+  await expect(page.locator('input[name="season"]')).toHaveValue("1996");
+  await expect(source).toHaveCount(0);
+  await page.locator('input[name="season"]').fill("1998");
+  await page.getByRole("switch", { name: /Let the studio look/ }).click();
   await page.locator('form button[type="submit"]').click();
   await page.waitForURL("**/shirt/*");
   await expect(page.getByRole("heading", { level: 1 })).toContainText(`${club.name} 1998-99`);
   await expect(page.getByText("Pinturas Lepanto")).toBeVisible();
   const url = page.url();
+  expect(await sql("select lends_photos from shirts where owner_id = $1", [member.id])).toEqual([
+    { lends_photos: true },
+  ]);
 
   // Visitors see it too, with its photo.
   const visitor = await browser.newPage({ locale: "en-GB" });

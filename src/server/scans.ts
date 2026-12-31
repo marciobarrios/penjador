@@ -1,9 +1,10 @@
 import "server-only";
 import { queryOne, transaction } from "./db";
-import type { Suggestion, Usage } from "./identify";
+import type { Suggestion } from "./identify";
+import type { Usage } from "./usage";
 
 export const SCANS_PER_DAY = 20;
-/** For everyone together: about $3. The free Gateway credit is $5 a month for the whole Vercel team. */
+/** For everyone together: between $4 and $5, more when the web is searched. The free Gateway credit is $5 a month for the whole Vercel team. */
 export const SCANS_PER_MONTH = Number(process.env.SCANS_PER_MONTH ?? 1000);
 
 type Taken = { ok: true; id: string } | { ok: false; error: "scan_day_limit" | "scan_month_limit" };

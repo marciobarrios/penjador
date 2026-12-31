@@ -31,13 +31,16 @@ Next.js 16 differs from what you may remember: read the page you need in `node_m
 
 ## Rules
 
-- **Privacy.** A private shirt, photo, list or profile looks to everyone else as if it did not exist: 404, never "forbidden", and it counts nowhere. Queries for shirts use `VISIBLE_SHIRT` from `src/server/shirts.ts`. What someone paid is only for them. What an admin hides (`hidden_at`) stays private until an admin allows it.
+- **Privacy.** A private shirt, photo, list or profile looks to everyone else as if it did not exist: 404, never "forbidden", and it counts nowhere, except in what only admins see. Queries for shirts use `VISIBLE_SHIRT` from `src/server/shirts.ts`. What someone paid is only for them. What an admin hides (`hidden_at`) stays private until an admin allows it.
 - **Superadmin.** Above the admins. They decide on the pictures of the studio, and nobody can change their account from the web: `scripts/set-superadmin.ts` does. For an admin who is not one, `/admin/drawings` does not exist.
-- **Photos of real shirts in the studio** belong to other people. They stay in the private bucket and in `studio/.references/`, which git ignores, and only superadmins see them. Never commit or publish them.
+- **Photos of real shirts in the studio** belong to other people. They stay in the private bucket and in `studio/.references/`, which git ignores, and only superadmins see them. Never commit or publish them. The photos that owners lend (`lends_photos`) are only looked at while drawing.
 - **SQL.** Parameters always, never text put together with values. Several writes that belong together go in `transaction`.
 - **The catalogue.** A kit is `pending` until an admin approves it. People's shirts point to a kit; correcting one that others use is for admins. The person is told what the entry kept (`SavedKit`).
 - **AI is a suggestion.** Its answer is never saved without the person seeing it. Trust comes from the cross-check with the catalogue, not from the model.
-- **Football Kit Archive** is linked to, never fetched.
+- **Recognising a shirt.** `identify.ts` reads the photo, checks it against the catalogue, and `match-shirt.ts` compares it with pictures of that club's shirts: ours, and those listed in oldfootballshirts.com. Only when none is the same it searches the web, with what was read and never with the photo. The form says where the season comes from (`Source`).
+- **oldfootballshirts.com**: one page for each club, asked for when somebody adds a shirt of it and kept 90 days. Its photos are fetched to compare and never stored or shown.
+- **Football Kit Archive** is linked to, never fetched. Neither are Classic Football Shirts, Vintage Football Shirts and Cult Kits.
+- **Pictures of the studio.** Everybody sees the approved ones, in the technique of `DEFAULT_TECHNIQUE` (`src/lib/drawing.ts`). `kit_drawings` says which entry each one is of. The person's own photo always goes first.
 - Do not log or commit secrets, emails or sign-in codes.
 
 ## Design

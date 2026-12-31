@@ -54,6 +54,7 @@
     "follow": "<who>{name}</who> ha començat a seguir-te",
     "like": "A <who>{name}</who> li agrada la teva samarreta: <what>{shirt}</what>",
     "shirt": "<who>{name}</who> ha penjat una samarreta: <what>{shirt}</what>",
+    "drawing": "Ja tenim la il·lustració d'una samarreta teva: <what>{shirt}</what>",
     "unread": "{count, plural, one {# novetat} other {# novetats}}",
     "emptyTitle": "Encara no hi ha res",
     "emptyBody": "Quan algú et segueixi o li agradi una samarreta, o qui segueixes en pengi una de nova, ho veuràs aquí.",

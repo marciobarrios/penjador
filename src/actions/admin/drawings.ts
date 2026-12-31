@@ -2,7 +2,10 @@
 
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
+import { seasonLabel } from "@/lib/domain";
 import type { KitKind } from "@/lib/domain";
+import { DRAWING_REQUESTS } from "@/lib/drawing";
+import type { DrawingRequest } from "@/lib/drawing";
 import type { Result } from "@/lib/result";
 import { refuse, superadminAction } from "@/server/admin/guard";
 
@@ -35,6 +38,39 @@ export async function decideDrawing(id: string, version: string, decision: Decis
       label: `${drawing.team} ${drawing.season}`,
       kind: drawing.kind,
     });
+    return null;
+  });
+  if (result.ok) {
+    revalidatePath("/admin", "layout");
+  }
+  return result;
+}
+
+/** Says which entries of the catalogue the studio draws next, which ones never, or takes that back. */
+export async function decideRequests(kitIds: Array<number>, decision: DrawingRequest): Promise<Result<null>> {
+  const schema = z.object({
+    kitIds: z.array(z.number().int().positive()).min(1).max(100),
+    decision: z.enum(DRAWING_REQUESTS),
+  });
+  const result = await superadminAction(schema, { kitIds, decision }, async (chosen, { db, admin, log }) => {
+    const { rows } = await db.query<{ id: number; name: string; start: number; end: number; kind: KitKind }>(
+      `select k.id, c.name, k.season_start as start, k.season_end as "end", k.kind
+       from kits k join clubs c on c.id = k.club_id where k.id = any($1) and k.status <> 'merged' order by k.id`,
+      [chosen.kitIds],
+    );
+    const ids = rows.map(({ id }) => id);
+    if (chosen.decision === "open") {
+      await db.query("delete from drawing_requests where kit_id = any($1)", [ids]);
+    } else {
+      await db.query(
+        `insert into drawing_requests (kit_id, decision, decided_by) select id, $2, $3 from unnest($1::int[]) as id
+         on conflict (kit_id) do update set decision = $2, decided_by = $3, decided_at = now()`,
+        [ids, chosen.decision, admin.id],
+      );
+    }
+    for (const { id, name, start, end, kind } of rows) {
+      await log(`request_${chosen.decision}`, `kit:${id}`, { label: `${name} ${seasonLabel(start, end)}`, kind });
+    }
     return null;
   });
   if (result.ok) {

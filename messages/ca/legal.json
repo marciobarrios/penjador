@@ -7,6 +7,7 @@
     "sourcesTitle": "D'on surten les dades",
     "wikidata": "Els equips i les seves dades surten de <link>Wikidata</link>, publicades amb llicència CC0.",
     "wikipedia": "Les marques i els patrocinadors de cada temporada surten de <link>Wikipedia</link>, amb llicència CC BY-SA. La pàgina de cada equip enllaça a la font.",
+    "shirts": "Per reconèixer la temporada d'una samarreta la comparem amb les fotos que els col·leccionistes comparteixen a <link>Old Football Shirts</link>. No les guardem, i quan una coincideix enllacem a la seva pàgina.",
     "models": "El fons es treu al nostre servidor amb dos models oberts, <u2net>U-2-Net</u2net> i <isnet>IS-Net</isnet> (Apache 2.0).",
     "independentTitle": "Independent",
     "independent": "Penjador no té cap relació amb cap club, selecció ni marca, ni amb Football Kit Archive. Els noms i les marques són dels seus titulars. Enllacem a Football Kit Archive perquè hi puguis consultar una samarreta; no en copiem res."
@@ -29,13 +30,14 @@
     "see": {
       "public": "Els perfils, samarretes i llistes públics els pot veure qualsevol, amb compte o sense. Els privats, només tu.",
       "price": "El que vas pagar i quan vas comprar una samarreta només se't mostra a tu.",
-      "team": "Qui administra Penjador pot accedir a les dades, incloses les fotos privades, per mantenir el servei i revisar denúncies."
+      "team": "Qui administra Penjador pot accedir a les dades, incloses les fotos privades, per mantenir el servei i revisar denúncies.",
+      "studio": "Quan, al formulari d'una samarreta, deixes que l'estudi en miri les fotos, les veu qui dibuixa les il·lustracions del catàleg, amb l'ajuda d'eines d'IA. No es publiquen i ho pots desactivar quan vulguis."
     },
     "whoTitle": "Qui ho tracta per nosaltres",
     "who": {
       "vercel": "Vercel allotja l'aplicació, en servidors de Frankfurt, guarda registres tècnics de les peticions i manté a la memòria cau les fotos públiques.",
       "neon": "Neon desa la base de dades i les fotos, a Frankfurt, i gestiona l'accés, inclòs el correu amb el teu codi.",
-      "ai": "Quan afegeixes una samarreta a partir d'una foto, la foto s'envia a través de Vercel AI Gateway al model d'IA que la llegeix: Gemini, de Google, o, si falla, un model d'OpenAI. La poden tractar fora de la Unió Europea, segons les seves condicions. Si prefereixes que no, afegeix la samarreta sense foto i puja-la després."
+      "ai": "Quan afegeixes una samarreta a partir d'una foto, la foto s'envia a través de Vercel AI Gateway al model d'IA que la llegeix: Gemini, de Google, o, si falla, un model d'OpenAI. La poden tractar fora de la Unió Europea, segons les seves condicions. La foto també es compara, amb un model de Google, amb imatges d'altres samarretes de l'equip. Si cap no coincideix, l'equip, la marca, el patrocinador i els colors llegits, però no la foto, s'envien al cercador de Perplexity. Si prefereixes que no, afegeix la samarreta sense foto i puja-la després."
     },
     "cookiesTitle": "Galetes",
     "cookies": "Només les necessàries: una per mantenir la sessió i una altra per recordar el teu idioma.",

@@ -46,7 +46,10 @@ export default async function KitPage({ params }: PageProps<"/kits/[slug]">) {
   const season = seasonLabel(kit.seasonStart, kit.seasonEnd);
   const path = `/kits/${kit.slug}`;
   const title = `${kit.club.name} ${season}`;
-  const photo = crowd.shirts.find((shirt) => shirt.photo !== null);
+  // The viewer's own photo, then the picture of the studio, then a photo of somebody else.
+  const withPhoto = crowd.shirts.filter((shirt) => shirt.photo !== null);
+  const own = withPhoto.find(({ id }) => crowd.mine.some((mine) => mine.id === id));
+  const photo = (own ?? (kit.drawing === null ? withPhoto[0] : undefined))?.photo ?? null;
   const owned = crowd.mine.find((shirt) => shirt.state === "owned");
   const wished = crowd.mine.find((shirt) => shirt.state === "wishlist");
   const addHref = (state: "owned" | "wishlist") => {
@@ -80,7 +83,7 @@ export default async function KitPage({ params }: PageProps<"/kits/[slug]">) {
     <div className="mx-auto flex w-full max-w-6xl flex-col gap-12 px-4 pt-4 sm:px-6">
       <div className="grid gap-10 lg:grid-cols-5">
         <div className="relative flex flex-col items-center lg:col-span-3">
-          {photo === undefined ? (
+          {photo === null && kit.drawing === null ? (
             <>
               <div aria-hidden="true" className="rail-tube absolute inset-x-0 top-3" />
               <div className="hang-in rail-single w-full">
@@ -88,7 +91,7 @@ export default async function KitPage({ params }: PageProps<"/kits/[slug]">) {
               </div>
             </>
           ) : (
-            <ShirtImage eager shirt={photo} size="full" />
+            <ShirtImage eager shirt={{ club: kit.club, kit, photo }} size="full" />
           )}
         </div>
         <div className="flex min-w-0 flex-col gap-6 lg:col-span-2 lg:pt-16">

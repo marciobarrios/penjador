@@ -30,7 +30,7 @@ export default async function PrivacyPage() {
         />
       </LegalSection>
       <LegalSection title={t("seeTitle")}>
-        <LegalList items={[t("see.public"), t("see.price"), t("see.team")]} />
+        <LegalList items={[t("see.public"), t("see.price"), t("see.team"), t("see.studio")]} />
       </LegalSection>
       <LegalSection title={t("whoTitle")}>
         <LegalList items={[t("who.vercel"), t("who.neon"), t("who.ai")]} />

@@ -2,7 +2,7 @@ import { z } from "zod";
 import { ok } from "@/lib/result";
 import { queryOne } from "@/server/db";
 import { failure, withViewer } from "@/server/http";
-import { readPhoto, toSuggestion } from "@/server/identify";
+import { identify } from "@/server/identify";
 import { failScan, finishScan, takeScan } from "@/server/scans";
 import { getPhoto } from "@/server/storage";
 
@@ -31,8 +31,7 @@ export const POST = (request: Request) =>
     }
     const started = Date.now();
     try {
-      const { reading, usage } = await readPhoto(photo);
-      const suggestion = await toSuggestion(reading);
+      const { suggestion, usage } = await identify(photo);
       await finishScan(taken.id, usage, Date.now() - started, suggestion);
       return Response.json(ok({ scanId: taken.id, suggestion }));
     } catch (error) {

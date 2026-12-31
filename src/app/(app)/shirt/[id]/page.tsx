@@ -80,7 +80,7 @@ export default async function ShirtPage({ params }: PageProps<"/shirt/[id]">) {
   return (
     <div className="mx-auto grid w-full max-w-6xl gap-10 px-4 pt-4 sm:px-6 lg:grid-cols-5">
       <div className="relative flex flex-col items-center lg:col-span-3">
-        {shirt.photo === null ? (
+        {shirt.photo === null && kit.drawing === null ? (
           <>
             <div aria-hidden="true" className="rail-tube absolute inset-x-0 top-3" />
             <div className="rail-single hang-in w-full">

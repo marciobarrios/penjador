@@ -1,7 +1,14 @@
 import { expect, test } from "bun:test";
 import { readdir } from "node:fs/promises";
 import path from "node:path";
-import { isDrawingFile, photoFile, pictureFile } from "../../src/lib/drawing";
+import {
+  DEFAULT_TECHNIQUE,
+  isDrawingFile,
+  photoFile,
+  pictureFile,
+  publicPicture,
+  yearsOf,
+} from "../../src/lib/drawing";
 import { readReferences } from "../../studio/references";
 
 const HASH = "0123456789abcdef";
@@ -24,6 +31,24 @@ test("the bucket only serves paths the studio could have made", () => {
   ]) {
     expect(isDrawingFile(wrong), wrong).toBe(false);
   }
+});
+
+test("only the pictures the app shows can be public, never a real photo", () => {
+  const drawing = { id: "ajax-1995-home", version: HASH };
+  for (const isSmall of [true, false]) {
+    expect(publicPicture(pictureFile(drawing.id, HASH, DEFAULT_TECHNIQUE, isSmall))).toEqual(drawing);
+    expect(publicPicture(photoFile(drawing.id, { name: HASH, extension: "webp" }, isSmall))).toBeNull();
+    const other = DEFAULT_TECHNIQUE === "photo" ? "3d" : "photo";
+    expect(publicPicture(pictureFile(drawing.id, HASH, other, isSmall))).toBeNull();
+  }
+  expect(publicPicture("")).toBeNull();
+});
+
+test("knows the seasons of a shirt", () => {
+  expect(yearsOf("1991-92")).toEqual({ first: 1991, last: 1991 });
+  expect(yearsOf("1992-95")).toEqual({ first: 1992, last: 1994 });
+  expect(yearsOf("1999-00")).toEqual({ first: 1999, last: 1999 });
+  expect(yearsOf("1970")).toEqual({ first: 1970, last: 1970 });
 });
 
 test("every shirt says which photos of the real one it was made from", async () => {

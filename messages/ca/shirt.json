@@ -10,7 +10,8 @@
     "view": {
       "label": "Vista",
       "rail": "Penjador",
-      "grid": "Graella"
+      "grid": "Graella",
+      "drawn": "Il·lustrada"
     },
     "owned": "Col·lecció",
     "wishlist": "Desitjades",
@@ -45,7 +46,7 @@
     "manual": "Sense foto",
     "manualHint": "Ideal per a les que vols tenir.",
     "cutting": "Retallant la samarreta…",
-    "reading": "Llegint l'escut, la marca i el patrocinador…",
+    "reading": "Llegint la samarreta i buscant-ne d'iguals…",
     "notShirt": "No hi veiem cap samarreta. Prova amb una altra foto o omple les dades a mà.",
     "ai": "Dades suggerides per IA. Revisa-les abans de desar.",
     "unknownTeam": "La IA hi llegeix «{team}», però no és al catàleg. Busca'l amb un altre nom.",
@@ -102,6 +103,8 @@
     "visibility": "Qui la pot veure",
     "more": "Més detalls",
     "photos": "Fotos",
+    "lendsPhotos": "Deixa que l'estudi miri aquestes fotos per dibuixar la samarreta",
+    "lendsPhotosHint": "Només les veu qui la dibuixa, amb ajuda d'IA. No es publiquen mai i ho pots desfer quan vulguis.",
     "addPhoto": "Afegeix una foto",
     "removePhoto": "Treu la foto",
     "useCutout": "Retalla el fons",
@@ -123,5 +126,12 @@
     "paid": "Preu",
     "bought": "Comprada",
     "photos": "Fotos"
+  },
+  "source": {
+    "catalogue": "Té el mateix disseny que una samarreta de {season} del nostre catàleg. Comprova-ho abans de desar.",
+    "photos": "Té el mateix disseny que <link>aquesta samarreta de {season}</link>, en fotos d'altres col·leccionistes. Fes-hi una ullada per comprovar-ho.",
+    "web": "No l'hem pogut reconèixer comparant-la amb fotos. La temporada surt d'una cerca al web, així que comprova-la, i també el tipus:",
+    "lookalikes": "També s'assembla a aquestes. Si és una d'elles, tria-la:",
+    "photo": "Foto"
   }
 }

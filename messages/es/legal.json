@@ -7,6 +7,7 @@
     "sourcesTitle": "De dónde salen los datos",
     "wikidata": "Los equipos y sus datos salen de <link>Wikidata</link>, publicados con licencia CC0.",
     "wikipedia": "Las marcas y los patrocinadores de cada temporada salen de <link>Wikipedia</link>, con licencia CC BY-SA. La página de cada equipo enlaza a su fuente.",
+    "shirts": "Para reconocer la temporada de una camiseta la comparamos con las fotos que los coleccionistas comparten en <link>Old Football Shirts</link>. No las guardamos, y cuando una coincide enlazamos a su página.",
     "models": "El fondo se quita en nuestro propio servidor con dos modelos abiertos, <u2net>U-2-Net</u2net> e <isnet>IS-Net</isnet> (Apache 2.0).",
     "independentTitle": "Independiente",
     "independent": "Penjador no tiene relación con ningún club, selección ni marca, ni con Football Kit Archive. Los nombres y las marcas son de sus titulares. Enlazamos a Football Kit Archive para que puedas consultar allí una camiseta; no copiamos nada."
@@ -29,13 +30,14 @@
     "see": {
       "public": "Los perfiles, camisetas y listas públicos los puede ver cualquiera, con o sin cuenta. Los privados, solo tú.",
       "price": "Lo que pagaste y cuándo compraste una camiseta solo se te muestra a ti.",
-      "team": "Quienes administran Penjador pueden acceder a los datos, incluidas las fotos privadas, para mantener el servicio y revisar denuncias."
+      "team": "Quienes administran Penjador pueden acceder a los datos, incluidas las fotos privadas, para mantener el servicio y revisar denuncias.",
+      "studio": "Cuando, en el formulario de una camiseta, dejas que el estudio mire sus fotos, las ve quien dibuja las ilustraciones del catálogo, con ayuda de herramientas de IA. No se publican y puedes desactivarlo cuando quieras."
     },
     "whoTitle": "Quién lo trata por nosotros",
     "who": {
       "vercel": "Vercel aloja la aplicación, en servidores de Fráncfort, guarda registros técnicos de las peticiones y mantiene en caché las fotos públicas.",
       "neon": "Neon guarda la base de datos y las fotos, en Fráncfort, y gestiona el acceso, incluido el correo con tu código.",
-      "ai": "Cuando añades una camiseta a partir de una foto, esa foto se envía a través de Vercel AI Gateway al modelo de IA que la lee: Gemini, de Google, o, si falla, un modelo de OpenAI. Pueden tratarla fuera de la Unión Europea, según sus propias condiciones. Si prefieres que no, añade la camiseta sin foto y súbela después."
+      "ai": "Cuando añades una camiseta a partir de una foto, esa foto se envía a través de Vercel AI Gateway al modelo de IA que la lee: Gemini, de Google, o, si falla, un modelo de OpenAI. Pueden tratarla fuera de la Unión Europea, según sus propias condiciones. La foto también se compara, con un modelo de Google, con imágenes de otras camisetas del equipo. Si ninguna coincide, el equipo, la marca, el patrocinador y los colores leídos, pero no la foto, se envían al buscador de Perplexity. Si prefieres que no, añade la camiseta sin foto y súbela después."
     },
     "cookiesTitle": "Cookies",
     "cookies": "Solo las necesarias: una para mantener la sesión y otra para recordar tu idioma.",

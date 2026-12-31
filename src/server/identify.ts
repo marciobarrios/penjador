@@ -1,18 +1,24 @@
 import "server-only";
 import { generateText, Output } from "ai";
 import { z } from "zod";
-import { checkAndSuggest, rulesOut } from "@/lib/cross-check";
+import { checkAndSuggest, crossCheck, rulesOut } from "@/lib/cross-check";
 import type { CrossCheck } from "@/lib/cross-check";
 import { COLOR_NAMES, KIT_KINDS, PATTERNS } from "@/lib/domain";
 import type { Color, KitKind, Pattern } from "@/lib/domain";
 import { canonicalMaker } from "@/lib/normalize";
 import { clubsWearing, periodsOf, searchClubs } from "./clubs";
 import type { Club } from "./clubs";
+import { matchShirt } from "./match-shirt";
+import type { Lookalike, Match, Source, Suspect } from "./match-shirt";
+import { addUsage, usageOf } from "./usage";
+import type { Usage } from "./usage";
 
 /** The newest Gemini Flash on the Gateway's free tier (checked in December 2026), at about $0.003 a photo. */
 const MODEL = process.env.SCAN_MODEL ?? "google/gemini-2.5-flash";
 /** Answers when the first one is busy: the free tier allows 5 requests a minute for each model. */
 const FALLBACK_MODEL = "openai/gpt-5-mini";
+/** The rest of the minute a request has is for `matchShirt`. */
+const READING_MS = 30_000;
 
 const readingSchema = z.object({
   isShirt: z.boolean().describe("Whether the photo shows a football shirt"),
@@ -28,7 +34,7 @@ const readingSchema = z.object({
   number: z.string().nullable(),
   longSleeves: z.boolean(),
 });
-type Reading = z.infer<typeof readingSchema>;
+export type Reading = z.infer<typeof readingSchema>;
 
 const instructions = `You identify football (soccer) shirts for collectors of vintage shirts.
 - First read what is on the shirt: crest, maker's logo, sponsor, lettering. Then name the team and the season they imply.
@@ -52,12 +58,14 @@ export type Suggestion = {
   number: string | null;
   longSleeves: boolean;
   check: CrossCheck;
+  /** Where the season and the kind come from. Null when it is only what the model read. */
+  source: Source | null;
+  /** Other shirts that look like it. */
+  lookalikes: Array<Lookalike>;
 };
 
-export type Usage = { model: string; inputTokens: number; outputTokens: number; costUsd: number };
-
-export async function readPhoto(photo: Uint8Array): Promise<{ reading: Reading; usage: Usage }> {
-  const { output, usage, response, providerMetadata } = await generateText({
+async function readPhoto(photo: Uint8Array): Promise<{ reading: Reading; usage: Usage }> {
+  const result = await generateText({
     model: MODEL,
     output: Output.object({ schema: readingSchema }),
     instructions,
@@ -72,21 +80,16 @@ export async function readPhoto(photo: Uint8Array): Promise<{ reading: Reading; 
     ],
     providerOptions: { gateway: { models: [FALLBACK_MODEL] } },
     maxRetries: 0,
-    abortSignal: AbortSignal.timeout(50_000),
+    abortSignal: AbortSignal.timeout(READING_MS),
   });
-  return {
-    reading: output,
-    usage: {
-      model: response.modelId,
-      inputTokens: usage.inputTokens ?? 0,
-      outputTokens: usage.outputTokens ?? 0,
-      costUsd: Number(providerMetadata?.gateway?.cost ?? 0),
-    },
-  };
+  return { reading: result.output, usage: usageOf(result) };
 }
 
-/** Turns what the model read into a suggestion, trusting the catalogue over the model's memory. */
-export async function toSuggestion(reading: Reading): Promise<Suggestion> {
+/**
+ * Turns what the model read into a suggestion, trusting the catalogue over the model's memory. The suspects are the
+ * clubs worth looking at more closely.
+ */
+async function toSuggestion(reading: Reading): Promise<{ suggestion: Suggestion; suspects: Array<Suspect> }> {
   const maker = reading.maker === null ? null : canonicalMaker(reading.maker);
   const { sponsor } = reading;
   const [found, wearing] = await Promise.all([
@@ -103,21 +106,74 @@ export async function toSuggestion(reading: Reading): Promise<Suggestion> {
   const club = isOnly ? only : named;
   const { check, season } = checkAndSuggest(isOnly ? await periodsOf(only.id) : namedPeriods, read);
   const others = [...wearing, ...found].filter(({ id }) => id !== club?.id);
+  // A club the catalogue agrees with needs no alternatives. Of the rest it may know nothing, and then the ones that
+  // did wear both brands are worth a look.
+  const isSure = check.maker === "confirmed" && check.sponsor === "confirmed";
+  const alternatives = isSure ? [] : wearing.filter(({ id }) => id !== club?.id).slice(0, 2);
+  const suspects = await Promise.all(
+    alternatives.map(async (other) => ({
+      club: pickClub(other),
+      range: checkAndSuggest(await periodsOf(other.id), read).check.range,
+    })),
+  );
   return {
-    isShirt: reading.isShirt,
-    club: club === null ? null : pickClub(club),
-    teamName: club === null ? reading.team : null,
-    otherClubs: [...new Map(others.map((other) => [other.id, pickClub(other)])).values()].slice(0, 3),
+    suggestion: {
+      isShirt: reading.isShirt,
+      club: club === null ? null : pickClub(club),
+      teamName: club === null ? reading.team : null,
+      otherClubs: [...new Map(others.map((other) => [other.id, pickClub(other)])).values()].slice(0, 3),
+      season,
+      kind: reading.kind === "unknown" ? null : reading.kind,
+      maker,
+      sponsor,
+      colors: reading.colors.slice(0, 3),
+      pattern: reading.pattern,
+      player: reading.player,
+      number: reading.number,
+      longSleeves: reading.longSleeves,
+      check,
+      source: null,
+      lookalikes: [],
+    },
+    suspects: club === null ? suspects : [{ club: pickClub(club), range: check.range }, ...suspects],
+  };
+}
+
+/** The suggestion with the season and the kind that were found, instead of the ones the model remembered. */
+async function withMatch(suggestion: Suggestion, match: Match): Promise<Suggestion> {
+  const { club: before, maker, sponsor, otherClubs } = suggestion;
+  const { club } = match;
+  const { season, kind, source } = match;
+  const check = crossCheck(club === null ? [] : await periodsOf(club.id), { season, maker, sponsor });
+  if (source.from === "web" && check.season === "conflict") {
+    // The years of the brands on the shirt are worth more than a search that did not see it.
+    return suggestion;
+  }
+  const others = [...(before === null ? [] : [before]), ...otherClubs].filter(({ id }) => id !== club?.id);
+  return {
+    ...suggestion,
+    club,
+    teamName: club === null ? suggestion.teamName : null,
+    otherClubs: others.slice(0, 3),
     season,
-    kind: reading.kind === "unknown" ? null : reading.kind,
-    maker,
-    sponsor,
-    colors: reading.colors.slice(0, 3),
-    pattern: reading.pattern,
-    player: reading.player,
-    number: reading.number,
-    longSleeves: reading.longSleeves,
-    check,
+    kind: kind ?? suggestion.kind,
+    // The years the catalogue has for the brands can be off by one: a picture is worth more.
+    check: check.season === "conflict" ? { ...check, season: "unknown" } : check,
+    source,
+  };
+}
+
+/** What the app can tell of the shirt in a photo. */
+export async function identify(photo: Uint8Array): Promise<{ suggestion: Suggestion; usage: Usage }> {
+  const { reading, usage } = await readPhoto(photo);
+  const { suggestion, suspects } = await toSuggestion(reading);
+  if (!reading.isShirt) {
+    return { suggestion, usage };
+  }
+  const { match, lookalikes, usages } = await matchShirt(photo, reading, { club: suggestion.club, suspects });
+  return {
+    suggestion: { ...(match === null ? suggestion : await withMatch(suggestion, match)), lookalikes },
+    usage: usages.reduce(addUsage, usage),
   };
 }
 

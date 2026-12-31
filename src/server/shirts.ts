@@ -1,6 +1,7 @@
 import "server-only";
 import { toColors, toPattern } from "@/lib/domain";
 import type { Condition, KitKind, PhotoKind, ShirtState, Version, Visibility } from "@/lib/domain";
+import type { KitDrawing } from "@/lib/drawing";
 import type { ShirtCard, ShirtDetail } from "@/lib/shirt";
 import { query, queryOne } from "./db";
 import { publicProfile } from "./visibility";
@@ -9,10 +10,14 @@ import { publicProfile } from "./visibility";
 export const VISIBLE_SHIRT = `(s.owner_id = $1
   or (s.visibility = 'public' and p.visibility = 'public' and p.suspended_at is null))`;
 
+/** The approved picture of a kit `k`, for queries that show it. The others are only for superadmins. */
+export const KIT_DRAWING = `(select jsonb_build_object('id', kd.id, 'version', kd.version) from kit_drawings kd
+  where kd.kit_id = k.id and kd.status = 'approved') as drawing`;
+
 /** Columns and joins that `toCard` reads. $1 is the viewer's id, or null for visitors. */
 export const CARD_COLUMNS = `s.id, s.state, s.visibility, s.player, s.number,
   c.name as club_name, c.slug as club_slug, c.country as club_country,
-  k.slug as kit_slug, k.season_start, k.season_end, k.kind, k.maker, k.sponsor, k.colors, k.pattern,
+  k.slug as kit_slug, k.season_start, k.season_end, k.kind, k.maker, k.sponsor, k.colors, k.pattern, ${KIT_DRAWING},
   p.username, p.display_name, f.photo,
   (select count(*)::int from likes l join profiles lp on lp.user_id = l.user_id
     where l.shirt_id = s.id and (l.user_id = $1 or ${publicProfile("lp")})) as likes,
@@ -45,6 +50,7 @@ export type CardRow = {
   sponsor: string | null;
   colors: Array<string>;
   pattern: string;
+  drawing: KitDrawing | null;
   username: string;
   display_name: string;
   photo: ShirtCard["photo"];
@@ -69,6 +75,7 @@ export function toCard(row: CardRow): ShirtCard {
       sponsor: row.sponsor,
       colors: toColors(row.colors),
       pattern: toPattern(row.pattern),
+      drawing: row.drawing,
     },
     photo: row.photo,
     owner: { username: row.username, displayName: row.display_name },
@@ -97,6 +104,7 @@ type DetailRow = CardRow & {
   condition: Condition | null;
   version: Version | null;
   long_sleeves: boolean;
+  lends_photos: boolean;
   label_code: string | null;
   notes: string;
   price_cents: number | null;
@@ -110,7 +118,7 @@ export async function getShirt(id: string, viewerId: string | null): Promise<Shi
   const [row, photos] = await Promise.all([
     queryOne<DetailRow>(
       `select ${CARD_COLUMNS}, s.owner_id, s.kit_id, k.club_id, k.status as kit_status, k.reference_url, s.size,
-         s.condition, s.version, s.long_sleeves, s.label_code, s.notes, s.price_cents, s.price_currency,
+         s.condition, s.version, s.long_sleeves, s.lends_photos, s.label_code, s.notes, s.price_cents, s.price_currency,
          s.bought_on::text, s.hidden_at is not null as is_hidden, s.created_at
        from shirts s ${CARD_JOINS} where s.id = $2 and ${VISIBLE_SHIRT}`,
       [viewerId, id],
@@ -143,6 +151,7 @@ export async function getShirt(id: string, viewerId: string | null): Promise<Shi
     condition: row.condition,
     version: row.version,
     longSleeves: row.long_sleeves,
+    lendsPhotos: row.owner_id === viewerId && row.lends_photos,
     labelCode: row.label_code,
     notes: row.notes,
     isHidden: row.is_hidden,

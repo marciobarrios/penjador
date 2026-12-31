@@ -10,7 +10,7 @@ spec (what the shirt looks like) + library (crests, logos, patterns)
   → two pictures, always both: "photo" and "3d"
 ```
 
-The app shows one of the two. `DEFAULT_TECHNIQUE` in `settings.ts` says which, and it is the only place to change it.
+The app shows one of the two. `DEFAULT_TECHNIQUE` in `src/lib/drawing.ts` says which, and it is the only place to change it.
 
 ## Commands
 
@@ -22,6 +22,7 @@ The app shows one of the two. `DEFAULT_TECHNIQUE` in `settings.ts` says which, a
 | `bun run studio approve <shirts>` | Keeps them and marks them approved. Only after a person has looked at both pictures           |
 | `bun run studio push [shirts]`    | Takes the pictures and the photos of the real shirts to the admin of the web, to decide there |
 | `bun run studio pull [shirts]`    | Writes in the specs what was decided there, and says what has to change                       |
+| `bun run studio queue`            | What was chosen in the admin to draw next, with the photos that their owners lend             |
 | `bun run studio uses <piece>`     | Which shirts have a piece                                                                     |
 | `bun run studio sheet [shirts]`   | One picture with all of them, `.out/sheet.webp`                                               |
 | `bun run studio differences`      | Which shirts still have something known to be wrong, and what                                 |
@@ -46,6 +47,18 @@ A superadmin compares and decides in `/admin/drawings`:
 `bun run studio` talks to the dev database, and `bun run studio:production` to the real one, which is where people
 decide. A decision is about the pictures that were seen: if they look different since, `pull` leaves it out and
 `push` asks for it again. A change that nobody would see keeps it.
+
+Once approved, everybody sees the picture in the default technique, in every entry of the catalogue of that club and kind
+between the years of the spec. `push` prints it when the catalogue does not have the team.
+
+## What to draw next
+
+`/admin/drawings/queue` lists the shirts that people have or want and that have no picture, the most asked for first.
+A superadmin chooses the next batch there, and `studio:production queue` prints it. A shirt leaves the queue when its
+picture is pushed, and its owners are told when it is approved.
+
+Owners can lend the photos of a shirt. `queue` leaves them in `.references/lent/`, only to look at while drawing. They can
+take them back at any time, so never add them to `references.json` nor copy them anywhere else.
 
 ## The review loop
 

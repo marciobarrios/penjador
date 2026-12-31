@@ -54,6 +54,7 @@
     "follow": "<who>{name}</who> ha empezado a seguirte",
     "like": "A <who>{name}</who> le gusta tu camiseta: <what>{shirt}</what>",
     "shirt": "<who>{name}</who> ha colgado una camiseta: <what>{shirt}</what>",
+    "drawing": "Ya tenemos la ilustración de una camiseta tuya: <what>{shirt}</what>",
     "unread": "{count, plural, one {# novedad} other {# novedades}}",
     "emptyTitle": "Todavía no hay nada",
     "emptyBody": "Cuando alguien te siga o le guste una camiseta, o quien sigues cuelgue una nueva, lo verás aquí.",

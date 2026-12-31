@@ -10,10 +10,13 @@ import { ShirtImage } from "./shirt-image";
 export function ShirtGrid({
   shirts,
   showOwner = false,
+  isDrawn = false,
   action,
 }: {
   shirts: ReadonlyArray<ShirtCard>;
   showOwner?: boolean;
+  /** Shows the picture of each shirt and not its photo. */
+  isDrawn?: boolean;
   /** Something else to do with each shirt, next to its heart. */
   action?: (shirt: ShirtCard) => ReactNode;
 }) {
@@ -27,6 +30,7 @@ export function ShirtGrid({
           >
             <ShirtImage
               className="aspect-4/5 w-full transition-transform duration-300 group-hover:-translate-y-1"
+              isDrawn={isDrawn}
               shirt={shirt}
             />
             <NeckLabel className="relative -mt-4" shirt={shirt} />

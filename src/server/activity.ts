@@ -6,7 +6,10 @@ import { PUBLIC_SHIRT, publicProfile } from "./visibility";
 const SHIRT = `c.name as club_name, k.season_start, k.season_end`;
 const KIT = `join kits k on k.id = s.kit_id join clubs c on c.id = k.club_id`;
 
-/** What happened to the person in $1: new followers, likes on their shirts, and shirts of people they follow. */
+/**
+ * What happened to the person in $1: new followers, likes on their shirts, shirts of people they follow, and new
+ * pictures of the shirts they have or want.
+ */
 const EVENTS = `
   select 'follow' as type, f.created_at as at, p.username, p.display_name, null::uuid as shirt_id,
     null as club_name, null::int as season_start, null::int as season_end
@@ -19,13 +22,17 @@ const EVENTS = `
   union all
   select 'shirt', s.created_at, p.username, p.display_name, s.id, ${SHIRT}
   from follows f join shirts s on s.owner_id = f.followed_id ${KIT} join profiles p on p.user_id = s.owner_id
-  where f.follower_id = $1 and s.state = 'owned' and s.created_at > f.created_at and ${PUBLIC_SHIRT}`;
+  where f.follower_id = $1 and s.state = 'owned' and s.created_at > f.created_at and ${PUBLIC_SHIRT}
+  union all
+  select 'drawing', kd.decided_at, null, null, s.id, ${SHIRT}
+  from shirts s ${KIT} join kit_drawings kd on kd.kit_id = k.id and kd.status = 'approved'
+  where s.owner_id = $1 and kd.decided_at > s.created_at`;
 
 type Row = {
   type: ActivityEvent["type"];
   at: Date;
-  username: string;
-  display_name: string;
+  username: string | null;
+  display_name: string | null;
   shirt_id: string | null;
   club_name: string | null;
   season_start: number | null;
@@ -44,7 +51,10 @@ export async function activityOf(userId: string): Promise<Array<ActivityEvent>> 
     type: row.type,
     at: row.at,
     isNew: row.is_new,
-    actor: { username: row.username, displayName: row.display_name },
+    actor:
+      row.username === null || row.display_name === null
+        ? null
+        : { username: row.username, displayName: row.display_name },
     shirt:
       row.shirt_id === null || row.club_name === null || row.season_start === null || row.season_end === null
         ? null

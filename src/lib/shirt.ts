@@ -1,4 +1,5 @@
 import type { Color, Condition, KitKind, Pattern, PhotoKind, ShirtState, Version, Visibility } from "./domain";
+import type { KitDrawing } from "./drawing";
 
 /** What a shirt needs to hang on a rail or in a grid. */
 export type ShirtCard = {
@@ -15,6 +16,8 @@ export type ShirtCard = {
     sponsor: string | null;
     colors: Array<Color>;
     pattern: Pattern;
+    /** The picture the studio made of it, once approved. */
+    drawing: KitDrawing | null;
   };
   player: string | null;
   number: string | null;
@@ -45,6 +48,8 @@ export type ShirtDetail = ShirtCard & {
   condition: Condition | null;
   version: Version | null;
   longSleeves: boolean;
+  /** The owner lets the studio draw the shirt from its photos. Always false for anybody else. */
+  lendsPhotos: boolean;
   labelCode: string | null;
   notes: string;
   photos: Array<ShirtPhoto>;
