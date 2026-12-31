@@ -1,0 +1,280 @@
+{
+  "id": "wimbledon-1996-home",
+  "team": "Wimbledon",
+  "season": "1996-97",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Lotto",
+    "sponsor": "Elonex",
+    "colors": ["navy", "yellow"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#0f2558"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#000000",
+      "start": 200,
+      "every": 3,
+      "width": 1,
+      "opacity": 0.06
+    },
+    {
+      "type": "line",
+      "color": "#0b1d4a",
+      "width": 1,
+      "path": "M200 757H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#0f2558"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#000000",
+      "start": 0,
+      "every": 3,
+      "width": 1,
+      "opacity": 0.06
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f0cf1a",
+          "at": [6],
+          "width": 38
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#0a1530",
+          "at": [29.5],
+          "width": 9
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#cdb648",
+          "at": [29.5],
+          "width": 4
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f0cf1a",
+          "at": [4],
+          "width": 32
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#0a1530",
+          "at": [24.5],
+          "width": 9
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#cdb648",
+          "at": [24.5],
+          "width": 4
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#0d1f4c",
+    "trims": [
+      {
+        "from": 0.705,
+        "to": 0.79,
+        "color": "#dcbc45"
+      },
+      {
+        "from": 0.84,
+        "to": 1.2,
+        "color": "#e6c53f"
+      }
+    ],
+    "stand": {
+      "color": "#0c1b42"
+    },
+    "placket": "#0d1f4c"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0d1f4c",
+            "path": "M452 220L478 285L534 285L560 220Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0c1c43",
+            "path": "M466 220L499 280L513 280L546 220Z"
+          },
+          {
+            "type": "line",
+            "color": "#0a1a44",
+            "width": 1.1,
+            "path": "M452 220L478 285L534 285L560 220"
+          },
+          {
+            "type": "shape",
+            "color": "#dcbc45",
+            "path": "M458.2 222L492 280L499 280L465.4 219Z"
+          },
+          {
+            "type": "shape",
+            "color": "#dcbc45",
+            "path": "M555.6 219L520 280L513 280L551.0 211Z"
+          },
+          {
+            "type": "line",
+            "color": "#0b1b46",
+            "width": 0.7,
+            "path": "M457 220L492 280"
+          },
+          {
+            "type": "line",
+            "color": "#0b1b46",
+            "width": 0.7,
+            "path": "M555 220L520 280"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/lotto-1996-croatia-label",
+            "x": 508,
+            "y": 171,
+            "width": 37
+          }
+        ],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfe3e4",
+            "path": "M528 149l11 -2l-1 5l-9 4z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0d1f4c",
+            "path": "M447.5 161L473.5 223L529.5 223L555.5 161Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0c1c43",
+            "path": "M463.5 161L494.5 218L508.5 218L539.5 161Z"
+          },
+          {
+            "type": "line",
+            "color": "#0a1a44",
+            "width": 1.1,
+            "path": "M447.5 161L473.5 223L529.5 223L555.5 161"
+          },
+          {
+            "type": "shape",
+            "color": "#dcbc45",
+            "path": "M455.7 163L487.5 218L494.5 218L463.0 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#dcbc45",
+            "path": "M549.1 160L515.5 218L508.5 218L544.4 152Z"
+          },
+          {
+            "type": "line",
+            "color": "#0b1b46",
+            "width": 0.7,
+            "path": "M454.5 161L487.5 218"
+          },
+          {
+            "type": "line",
+            "color": "#0b1b46",
+            "width": 0.7,
+            "path": "M548.5 161L515.5 218"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/lotto-1996-croatia-label",
+            "x": 503,
+            "y": 134,
+            "width": 37
+          }
+        ],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dfe3e4",
+            "path": "M523 112l11 -2l-1 5l-9 4z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#0c1c43",
+  "pieces": [
+    {
+      "piece": "makers/lotto-1993",
+      "x": 377,
+      "y": 216,
+      "width": 54,
+      "height": 52,
+      "color": "#f0cf1a"
+    },
+    {
+      "piece": "crests/wimbledon-1996",
+      "x": 615,
+      "y": 214,
+      "width": 92
+    },
+    {
+      "piece": "sponsors/elonex-1996-wimbledon",
+      "x": 491,
+      "y": 334,
+      "width": 269
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/a/afc-wimbledon/old-afc-wimbledon-football-shirt-s17366.html",
+    "https://en.wikipedia.org/wiki/File:Wimbledon_FC_crest.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "There is one photo of this shirt, laid flat, 1024 pixels wide, with short sleeves.",
+    "The site files the shirts of Wimbledon under AFC Wimbledon; this one is of the first club, as its crest says.",
+    "The crest is the one of Wikipedia, redrawn as it is embroidered: yellow lines and bricks on the navy cloth.",
+    "The logo of Lotto and the label of the neck (Calcio Italia) were already in the library and are the same as in the photo."
+  ]
+}
