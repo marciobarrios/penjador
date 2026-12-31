@@ -17,29 +17,29 @@
         {
           "type": "shape",
           "color": "#f3dc20",
-          "path": "M366 0L371 36L247 99L305 53L345 21.3L345 0Z"
+          "path": "M380 0L380 64L247 99L305 53L345 21.3L345 0Z"
         },
         {
           "type": "shape",
           "color": "#f3dc20",
-          "path": "M142 92L30 152L-60 207L-60 0L179.8 0L179.8 27.200000000000003Z"
+          "path": "M142 92L30 178L-60 226L-60 0L179.8 0L179.8 27.200000000000003Z"
         },
         {
           "type": "line",
           "color": "#f4f4f2",
-          "width": 3.6,
-          "path": "M371 36L247 99L257.5 213L188 132L100 164L179.8 27.200000000000003"
+          "width": 5.6,
+          "path": "M380 64L247 99L257.5 213L188 132L100 164L179.8 27.200000000000003"
         },
         {
           "type": "line",
           "color": "#f4f4f2",
-          "width": 3.6,
-          "path": "M142 92L30 152"
+          "width": 5.6,
+          "path": "M142 92L30 178"
         },
         {
           "type": "line",
           "color": "#f4f4f2",
-          "width": 3.6,
+          "width": 5.6,
           "path": "M345 21.3L247 99"
         }
       ]
@@ -52,29 +52,29 @@
         {
           "type": "shape",
           "color": "#f3dc20",
-          "path": "M366 0L371 36L247 99L305 53L345 21.3L345 0Z"
+          "path": "M380 0L380 64L247 99L305 53L345 21.3L345 0Z"
         },
         {
           "type": "shape",
           "color": "#f3dc20",
-          "path": "M142 92L30 152L-60 207L-60 0L179.8 0L179.8 27.200000000000003Z"
+          "path": "M142 92L30 178L-60 226L-60 0L179.8 0L179.8 27.200000000000003Z"
         },
         {
           "type": "line",
           "color": "#f4f4f2",
-          "width": 3.6,
-          "path": "M371 36L247 99L257.5 213L188 132L100 164L179.8 27.200000000000003"
+          "width": 5.6,
+          "path": "M380 64L247 99L257.5 213L188 132L100 164L179.8 27.200000000000003"
         },
         {
           "type": "line",
           "color": "#f4f4f2",
-          "width": 3.6,
-          "path": "M142 92L30 152"
+          "width": 5.6,
+          "path": "M142 92L30 178"
         },
         {
           "type": "line",
           "color": "#f4f4f2",
-          "width": 3.6,
+          "width": 5.6,
           "path": "M345 21.3L247 99"
         }
       ]
@@ -121,29 +121,29 @@
             {
               "type": "shape",
               "color": "#f3dc20",
-              "path": "M366 0L371 36L247 99L305 53L345 21.3L345 0Z"
+              "path": "M380 0L380 64L247 99L305 53L345 21.3L345 0Z"
             },
             {
               "type": "shape",
               "color": "#f3dc20",
-              "path": "M142 92L30 152L-60 207L-60 0L179.8 0L179.8 27.200000000000003Z"
+              "path": "M142 92L30 178L-60 226L-60 0L179.8 0L179.8 27.200000000000003Z"
             },
             {
               "type": "line",
               "color": "#f4f4f2",
-              "width": 3.6,
-              "path": "M371 36L247 99L257.5 213L188 132L100 164L179.8 27.200000000000003"
+              "width": 5.6,
+              "path": "M380 64L247 99L257.5 213L188 132L100 164L179.8 27.200000000000003"
             },
             {
               "type": "line",
               "color": "#f4f4f2",
-              "width": 3.6,
-              "path": "M142 92L30 152"
+              "width": 5.6,
+              "path": "M142 92L30 178"
             },
             {
               "type": "line",
               "color": "#f4f4f2",
-              "width": 3.6,
+              "width": 5.6,
               "path": "M345 21.3L247 99"
             }
           ]
@@ -156,29 +156,29 @@
             {
               "type": "shape",
               "color": "#f3dc20",
-              "path": "M366 0L371 36L247 99L305 53L345 21.3L345 0Z"
+              "path": "M380 0L380 64L247 99L305 53L345 21.3L345 0Z"
             },
             {
               "type": "shape",
               "color": "#f3dc20",
-              "path": "M142 92L30 152L-60 207L-60 0L179.8 0L179.8 27.200000000000003Z"
+              "path": "M142 92L30 178L-60 226L-60 0L179.8 0L179.8 27.200000000000003Z"
             },
             {
               "type": "line",
               "color": "#f4f4f2",
-              "width": 3.6,
-              "path": "M371 36L247 99L257.5 213L188 132L100 164L179.8 27.200000000000003"
+              "width": 5.6,
+              "path": "M380 64L247 99L257.5 213L188 132L100 164L179.8 27.200000000000003"
             },
             {
               "type": "line",
               "color": "#f4f4f2",
-              "width": 3.6,
-              "path": "M142 92L30 152"
+              "width": 5.6,
+              "path": "M142 92L30 178"
             },
             {
               "type": "line",
               "color": "#f4f4f2",
-              "width": 3.6,
+              "width": 5.6,
               "path": "M345 21.3L247 99"
             }
           ]
@@ -196,29 +196,29 @@
             {
               "type": "shape",
               "color": "#f3dc20",
-              "path": "M366 0L371 36L247 99L305 53L345 21.3L345 0Z"
+              "path": "M380 0L380 64L247 99L305 53L345 21.3L345 0Z"
             },
             {
               "type": "shape",
               "color": "#f3dc20",
-              "path": "M150 86L30 152L-60 207L-60 0L195.0 0L195.0 15.799999999999997Z"
+              "path": "M150 86L30 178L-60 226L-60 0L195.0 0L195.0 15.799999999999997Z"
             },
             {
               "type": "line",
               "color": "#f4f4f2",
-              "width": 3.6,
-              "path": "M371 36L247 99L257.5 213L212 157.5L201.8 140L100 164L195.0 15.799999999999997"
+              "width": 5.6,
+              "path": "M380 64L247 99L257.5 213L212 157.5L201.8 140L100 164L195.0 15.799999999999997"
             },
             {
               "type": "line",
               "color": "#f4f4f2",
-              "width": 3.6,
-              "path": "M150 86L30 152"
+              "width": 5.6,
+              "path": "M150 86L30 178"
             },
             {
               "type": "line",
               "color": "#f4f4f2",
-              "width": 3.6,
+              "width": 5.6,
               "path": "M345 21.3L247 99"
             }
           ]
@@ -231,29 +231,29 @@
             {
               "type": "shape",
               "color": "#f3dc20",
-              "path": "M366 0L371 36L247 99L305 53L345 21.3L345 0Z"
+              "path": "M380 0L380 64L247 99L305 53L345 21.3L345 0Z"
             },
             {
               "type": "shape",
               "color": "#f3dc20",
-              "path": "M150 86L30 152L-60 207L-60 0L195.0 0L195.0 15.799999999999997Z"
+              "path": "M150 86L30 178L-60 226L-60 0L195.0 0L195.0 15.799999999999997Z"
             },
             {
               "type": "line",
               "color": "#f4f4f2",
-              "width": 3.6,
-              "path": "M371 36L247 99L257.5 213L212 157.5L201.8 140L100 164L195.0 15.799999999999997"
+              "width": 5.6,
+              "path": "M380 64L247 99L257.5 213L212 157.5L201.8 140L100 164L195.0 15.799999999999997"
             },
             {
               "type": "line",
               "color": "#f4f4f2",
-              "width": 3.6,
-              "path": "M150 86L30 152"
+              "width": 5.6,
+              "path": "M150 86L30 178"
             },
             {
               "type": "line",
               "color": "#f4f4f2",
-              "width": 3.6,
+              "width": 5.6,
               "path": "M345 21.3L247 99"
             }
           ]
@@ -325,7 +325,8 @@
   "notes": [
     "Drawn from photos 1, 2 and 3 of the page. Photo 4 is another shirt on the same page, with another collar, mesh sides, the shield and the logo of Kappa without its word: it only helped to see how the star and the yellow band fit in a short sleeve.",
     "The shirt of photos 1 to 3 has long sleeves; short ones are drawn, with the colours of the real cuffs at their end.",
-    "Both the site and Wikipedia call it the third shirt of 1996-97."
+    "Both the site and Wikipedia call it the third shirt of 1996-97.",
+    "The star is blue inside, with only a white outline, and it breaks the yellow band: photos 1 and 3 show yellow from the collar to the star, blue inside the star, and yellow again from its outer point to the cuff."
   ],
   "collar": {
     "color": "#1a40c4",
