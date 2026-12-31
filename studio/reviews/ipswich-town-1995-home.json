@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next232-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "40a1b341871569cf",
+    "photo": "298cf4b76a32aaf4",
+    "shirt": "Ipswich Town 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next234-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "40a1b341871569cf",
+    "photo": "298cf4b76a32aaf4",
+    "shirt": "Ipswich Town 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
