@@ -1,0 +1,41 @@
+[
+  {
+    "reviewer": "g25-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5300490bb1faee99",
+    "photo": "1370d1c99e67a61b",
+    "shirt": "FC Bayern Munich 1997-99 home",
+    "found": [
+      "Shoulder stripes: the real shirt shows three equal white stripes from collar to sleeve panel on each shoulder; the generated ones show only two whole stripes, the third falls on/over the top edge of the outline (photo and 3d).",
+      "Sleeve ends: after the last red line the real sleeve has a wide navy hem band (about a quarter of the red panel's width); the generated sleeve has only a very narrow navy edge, so the red panel runs almost to the end (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix95-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "469d39580a0535ce",
+    "photo": "1370d1c99e67a61b",
+    "shirt": "FC Bayern Munich 1997-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second97-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "469d39580a0535ce",
+    "photo": "1370d1c99e67a61b",
+    "shirt": "FC Bayern Munich 1997-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

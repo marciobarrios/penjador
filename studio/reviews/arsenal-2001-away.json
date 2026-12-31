@@ -1,0 +1,104 @@
+[
+  {
+    "reviewer": "g19-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "aa2dafbe1c12d91c",
+    "photo": "a4b2fa2d6c7c7950",
+    "shirt": "Arsenal 2001-02 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix74-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c0c0033f0f626a84",
+    "photo": "a4b2fa2d6c7c7950",
+    "shirt": "Arsenal 2001-02 away",
+    "found": [
+      "Sponsor: SEGA is too small. On the real shirt it is about 1.2-1.4 times as wide as the distance between the swoosh centre and the crest centre (about 4.3 crest widths), starting left of the swoosh and ending at or past the crest centre; in photo and 3d it is about 1.0 times that distance (3.2 crest widths). Enlarge the word by about 20%, keeping its proportions and centre."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second68-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c0c0033f0f626a84",
+    "photo": "a4b2fa2d6c7c7950",
+    "shirt": "Arsenal 2001-02 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second76-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "56a2397920eaa258",
+    "photo": "a4b2fa2d6c7c7950",
+    "shirt": "Arsenal 2001-02 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second80-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "56a2397920eaa258",
+    "photo": "a4b2fa2d6c7c7950",
+    "shirt": "Arsenal 2001-02 away",
+    "found": [
+      "collar, navy insert under the V (both pictures): real one is wide only just under the neck and then pinches, between the two overlapping gold flaps, into a narrow spike-shaped slit down to the V point (main photo, .2, .5, .21); generated is a broad triangle with outward-bulging sides and no narrow slit."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix86-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "996bdf4e0b6220e7",
+    "photo": "a4b2fa2d6c7c7950",
+    "shirt": "Arsenal 2001-02 away",
+    "found": [
+      "Sleeve ends (photo and 3d): the real short sleeve has a narrow navy trim (.21, .7, .2, .14: about 5-9% of the SEGA logo width); ours is a deep navy cuff about 13% of the SEGA width, roughly 1.5-2 times too wide. Make the navy end band narrower."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix95-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8c359e5ac46ccb06",
+    "photo": "a4b2fa2d6c7c7950",
+    "shirt": "Arsenal 2001-02 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second92-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8c359e5ac46ccb06",
+    "photo": "a4b2fa2d6c7c7950",
+    "shirt": "Arsenal 2001-02 away",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g25-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c2057c2860003ca0",
+    "photo": "a6121d06c7248e31",
+    "shirt": "Borussia Dortmund 1989-90 home",
+    "found": [
+      "Shoulder/sleeve stripes: the real shirt has three black adidas stripes on each sleeve; the generated one shows only two, the third is lost on or beyond the top edge of the outline (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "fix95-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "df017818a3d6ad85",
+    "photo": "a6121d06c7248e31",
+    "shirt": "Borussia Dortmund 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second97-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "df017818a3d6ad85",
+    "photo": "a6121d06c7248e31",
+    "shirt": "Borussia Dortmund 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

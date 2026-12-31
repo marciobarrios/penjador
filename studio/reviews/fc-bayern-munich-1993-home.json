@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "g25-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8361000b660025a7",
+    "photo": "caa020f1d7c7bf71",
+    "shirt": "FC Bayern Munich 1993-95 home",
+    "found": [
+      "adidas maker logo: real has three whole bars; the generated one has a red notch bitten out of the top of a bar where the collar fold runs over it (third bar in the photo, second bar in 3d), visible at 3x enlargement (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "g29-deep1",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9c5c1cd9cc8fc656",
+    "photo": "caa020f1d7c7bf71",
+    "shirt": "FC Bayern Munich 1993-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second94-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9c5c1cd9cc8fc656",
+    "photo": "caa020f1d7c7bf71",
+    "shirt": "FC Bayern Munich 1993-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
