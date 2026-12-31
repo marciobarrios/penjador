@@ -549,26 +549,27 @@
   "sleevePieces": [
     {
       "piece": "makers/reebok",
-      "width": 86,
+      "width": 112,
       "color": "#f2f3f5",
-      "x": 148.3,
+      "x": 156,
       "y": 142.6,
       "rotate": 79
     },
     {
       "piece": "makers/reebok",
-      "width": 86,
+      "width": 112,
       "color": "#f2f3f5",
-      "x": 831.7,
+      "x": 824,
       "y": 142.6,
       "rotate": -79
     },
     {
       "piece": "sponsors/svenska-spel-1997-ifk-goteborg",
-      "width": 54,
-      "x": 92.2,
+      "width": 102,
+      "x": 94,
       "y": 153.1,
-      "rotate": 79
+      "rotate": 79,
+      "height": 60
     },
     {
       "piece": "sponsors/volvo-1997-ifk-goteborg",
