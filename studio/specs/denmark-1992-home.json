@@ -561,23 +561,7 @@
       },
       {
         "on": ["inside", "placket", "body"],
-        "pieces": [
-          {
-            "piece": "makers/adidas-word",
-            "x": 497,
-            "y": 312,
-            "width": 83,
-            "rotate": 0,
-            "color": "#17181c"
-          },
-          {
-            "piece": "makers/registered-mark",
-            "x": 541.0,
-            "y": 305,
-            "width": 5,
-            "color": "#3a3b40"
-          }
-        ]
+        "pieces": []
       }
     ],
     "3d": [
@@ -657,23 +641,7 @@
       },
       {
         "on": ["inside", "placket", "body"],
-        "pieces": [
-          {
-            "piece": "makers/adidas-word",
-            "x": 503.5,
-            "y": 243,
-            "width": 79,
-            "rotate": -1,
-            "color": "#17181c"
-          },
-          {
-            "piece": "makers/registered-mark",
-            "x": 545.5,
-            "y": 235.3,
-            "width": 5,
-            "color": "#3a3b40"
-          }
-        ]
+        "pieces": []
       }
     ]
   },
