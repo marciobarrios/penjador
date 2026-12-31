@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "second124-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "16b2ba6b9fab39fa",
+    "photo": "ecab50468e1d0a75",
+    "shirt": "France 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "first123-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "16b2ba6b9fab39fa",
+    "photo": "ecab50468e1d0a75",
+    "shirt": "France 1998 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

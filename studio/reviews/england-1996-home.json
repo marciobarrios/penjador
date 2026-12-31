@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first123-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1308d731b7903ebf",
+    "photo": "724d49c50e84b9d4",
+    "shirt": "England 1996 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second124-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1308d731b7903ebf",
+    "photo": "724d49c50e84b9d4",
+    "shirt": "England 1996 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
