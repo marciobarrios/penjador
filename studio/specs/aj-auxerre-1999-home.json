@@ -39,16 +39,34 @@
       "width": 13
     },
     {
-      "type": "line",
-      "color": "#2f3580",
-      "width": 5,
-      "path": "M424 132C345 155 288 188 257 242C240 272 226 312 212 350"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#2f3580",
+          "width": 5,
+          "path": "M424 132C345 155 288 188 257 242C240 272 228 312 219 350C215 368 212 386 209 404"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#2f3580",
+          "width": 5,
+          "path": "M424 132C345 155 288 188 257 242C240 272 231 312 223 350C219 368 213 388 201 410"
+        }
+      ]
     },
     {
       "type": "line",
       "color": "#2f3580",
       "width": 5,
-      "path": "M551.0 132 C630.0 155 687.0 188 718.0 242 C735.0 272 749.0 312 763.0 350"
+      "path": "M551.0 132 C630.0 155 687.0 188 718.0 242 C735.0 272 744.0 312 752.0 350 C756 368 762 388 779 410"
     }
   ],
   "sleeves": [
@@ -77,7 +95,7 @@
           "type": "line",
           "color": "#2f3580",
           "width": 5,
-          "path": "M421 132C342 155 285 188 254 242C237 272 223 312 209 350"
+          "path": "M421 132C342 155 285 188 254 242C237 272 225 312 216 350C212 368 209 386 206 404"
         }
       ]
     },
@@ -89,13 +107,13 @@
           "type": "line",
           "color": "#2f3580",
           "width": 5,
-          "path": "M424 132C345 155 288 188 257 242C240 272 226 312 212 350"
+          "path": "M424 132C345 155 288 188 257 242C240 272 231 312 223 350C219 368 213 388 201 410"
         },
         {
           "type": "line",
           "color": "#2f3580",
           "width": 5,
-          "path": "M551.0 132 C630.0 155 687.0 188 718.0 242 C735.0 272 749.0 312 763.0 350"
+          "path": "M551.0 132 C630.0 155 687.0 188 718.0 242 C735.0 272 744.0 312 752.0 350 C756 368 762 388 779 410"
         }
       ]
     }
@@ -287,8 +305,8 @@
     {
       "piece": "sponsors/playstation-1999-auxerre",
       "x": 490,
-      "y": 454,
-      "width": 440
+      "y": 459,
+      "width": 480
     }
   ],
   "sources": [
@@ -300,6 +318,7 @@
     "Drawn from the one photo of its page: the whole shirt on a dummy, seen a little from its left.",
     "The first letters of the sponsor go round the side of the dummy. The word is traced from the flat photo of another Auxerre shirt of 1998-2000 (second source), and has the same letters where both can be seen.",
     "The body of the dummy is narrower than the shirt laid flat, so the crest, the maker and the sponsor are a larger share of the width in the photo. They keep there the sizes they have against each other.",
-    "The neck of the dummy hides the inside of the collar: what label it has is not seen, and none is drawn."
+    "The neck of the dummy hides the inside of the collar: what label it has is not seen, and none is drawn.",
+    "The blue pipings end at the armpit, which on the dummy is level with the top of the sponsor. The armpit of the templates is higher, so the pipings run on to the side of the body below it."
   ]
 }

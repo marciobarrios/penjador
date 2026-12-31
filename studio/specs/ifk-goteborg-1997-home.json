@@ -20,7 +20,7 @@
     {
       "type": "pattern",
       "piece": "patterns/reebok-1997-ifk-goteborg-lions",
-      "opacity": 0.24
+      "opacity": 0.12
     },
     {
       "type": "bars",
@@ -103,6 +103,16 @@
       "type": "shape",
       "color": "#1a48b0",
       "path": "M680 262L714.0 266.0L716.7 267.1L720.2 268.6L724.5 270.4L729.3 272.4L734.6 274.3L740.0 276.0L745.6 277.7L751.6 279.4L757.9 281.1L764.7 282.6L772.0 284.0L780.0 285.0L788.6 285.7L797.8 286.1L807.5 286.3L817.8 286.3L828.6 286.2L840.0 286.0L853.1 285.6L868.1 284.9L883.8 284.1L898.5 283.2L911.1 282.5L920 282L1040 276L1040 420L680 420Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f3f4f5",
+      "path": "M300 308L262 310L200 315L120 322L60 328L60 420L300 420Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f3f4f5",
+      "path": "M680 308L718 310L780 315L860 322L920 328L920 420L680 420Z"
     },
     {
       "type": "pattern",
@@ -630,6 +640,8 @@
     "The collar of the template is wider open than the real one: its leaves were drawn longer towards the middle.",
     "The next season's shirt has the same design with red in the Reebok logo and a white rim on the collar.",
     "The small shield at the left of the lion has three crowns, two over one. At the size of the pictures they are only a few points wide, as dark blots, and so they are in most photos.",
-    "The lions woven in the white stripes are very faint. They stand in the same rows in every white stripe, 0.7 of a stripe wide and one every 2.05 stripes, measured on photos 1 and 2 and on the back in photo 3. None can be made out between the letters of ICA, so none is drawn there."
+    "The lions woven in the white stripes are very faint. They stand in the same rows in every white stripe, 0.7 of a stripe wide and one every 2.05 stripes, measured on photos 1 and 2 and on the back in photo 3. None can be made out between the letters of ICA, so none is drawn there.",
+    "The white bands of the short sleeves run along the sleeve, parallel to its middle, from the seam of the shoulder to the cuff (photos 2 and 4). They only look slanted there because the sleeves hang from a mannequin. The second white piece is along the seam under the arm, wider at the armpit.",
+    "The lions are 1 to 3% darker than the white around them in photos 1, 2 and 3, and are drawn about 3% darker."
   ]
 }
