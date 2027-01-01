@@ -2,6 +2,7 @@ import "server-only";
 import type { KitKind } from "@/lib/domain";
 import type { DrawingFilter, DrawingPhoto, DrawingStatus } from "@/lib/drawing";
 import { query, queryOne } from "../db";
+import { paged } from "./paging";
 
 export type DrawingSummary = {
   id: string;
@@ -30,12 +31,19 @@ const SUMMARY = `id, team, season, kind, version, photos, status, is_automatic a
 /** Alphabetical, so that they stay where they were while they are being decided. */
 const ORDER = "order by team, season, id";
 
-export async function listDrawings(filter: DrawingFilter): Promise<Array<DrawingSummary>> {
-  return query<DrawingSummary>(
+export async function listDrawings(filter: DrawingFilter, page: number) {
+  return paged<DrawingSummary>(
     `select ${SUMMARY} from drawings
      where $1 = 'all' or status = $1 or ($1 = 'automatic' and is_automatic) ${ORDER}`,
     [filter],
+    page,
   );
+}
+
+/** The one to start with, which may be on any page of the list. */
+export async function firstPendingDrawing(): Promise<string | null> {
+  const first = await queryOne<{ id: string }>(`select id from drawings where status = 'pending' ${ORDER} limit 1`);
+  return first?.id ?? null;
 }
 
 export async function countDrawings(): Promise<Record<Exclude<DrawingFilter, "all">, number>> {
