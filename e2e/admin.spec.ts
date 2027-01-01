@@ -393,8 +393,9 @@ test("private photos stay hidden from admins, and a report can hide a shirt", as
 
 // One after the other: suspending an admin revokes every unused admin invite, also the one the other test makes.
 /** A generated shirt with no files behind it: what matters here is who sees it and what they decide. */
+/** The list is alphabetical and has pages: the name puts it on the first one. */
 async function addDrawing(): Promise<{ id: string; team: string }> {
-  const [id, team] = [`e2e-${unique()}`, `Drawn ${unique()}`];
+  const [id, team] = [`e2e-${unique()}`, `0 Drawn ${unique()}`];
   await sql(
     `insert into drawings (id, team, season, kind, version, notes, sources)
      values ($1, $2, '1990', 'home', '0123456789abcdef', '{The collar is approximate}', '{https://example.com/shirt}')`,
@@ -588,6 +589,21 @@ test("what the studio approved by itself says so, and a person can take it back"
   expect(
     await sql("select status, is_automatic, automatic_version from drawings where id = $1", [automatic.id]),
   ).toEqual([{ status: "pending", is_automatic: false, automatic_version: "0123456789abcdef" }]);
+});
+
+test("Vercel keeps approved pictures for a week, and can be told to forget each one", async ({ request }) => {
+  // `bun run studio push` leaves real ones in the dev database, with their files.
+  const [real] = await sql<{ id: string; version: string }>(
+    "select id, version from drawings where id not like 'e2e-%' and status = 'approved' order by id limit 1",
+  );
+  test.skip(real === undefined, "No approved picture in the dev database");
+  const picture = await request.get(`/api/drawings/${real?.id}/${real?.version}/photo-card.webp`);
+  expect(picture.status()).toBe(200);
+  expect(picture.headers()).toMatchObject({
+    "cache-control": "private, max-age=86400",
+    "vercel-cdn-cache-control": "public, max-age=604800",
+    "vercel-cache-tag": `drawing-${real?.id}`,
+  });
 });
 
 test("an approved picture makes its shirts part of the catalogue, and changes nothing people said", async () => {

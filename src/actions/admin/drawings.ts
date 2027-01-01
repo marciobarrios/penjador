@@ -4,10 +4,11 @@ import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { seasonLabel } from "@/lib/domain";
 import type { KitKind } from "@/lib/domain";
-import { DRAWING_REQUESTS } from "@/lib/drawing";
+import { DRAWING_REQUESTS, drawingTag } from "@/lib/drawing";
 import type { DrawingRequest } from "@/lib/drawing";
 import type { Result } from "@/lib/result";
 import { refuse, superadminAction } from "@/server/admin/guard";
+import { forgetCachedPhotos } from "@/server/photos";
 
 const decisionSchema = z.discriminatedUnion("status", [
   z.object({ status: z.literal("approved") }),
@@ -42,6 +43,9 @@ export async function decideDrawing(id: string, version: string, decision: Decis
     return null;
   });
   if (result.ok) {
+    if (decision.status !== "approved") {
+      await forgetCachedPhotos(drawingTag(id));
+    }
     revalidatePath("/admin", "layout");
   }
   return result;
