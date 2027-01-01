@@ -1,0 +1,123 @@
+[
+  {
+    "reviewer": "next296-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2027-01-01",
+    "version": "1cc550f2e18b5995",
+    "photo": "5033244e6bf6d1b6",
+    "shirt": "FC St. Pauli 1997-98 home",
+    "found": [
+      "Hem patch: too narrow and stretched in the photo picture. Real width/height is about 0.65 (flat photo), generated 0.47. Widen it to about 0.22 of the sponsor width (now 0.17), height about 0.33 (photo).",
+      "Hem patch: too small in 3d. Proportion is right but width is 0.17 and height 0.26 of the sponsor width; real is 0.22 x 0.33. Enlarge about 25-30% (3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next298-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a3cb6149daf0bcdf",
+    "photo": "5033244e6bf6d1b6",
+    "shirt": "FC St. Pauli 1997-98 home",
+    "found": [
+      "Hem label (3d): on the real shirt (flat photo 5, also photos 1 and 2) there is a clear white gap between the last brown stripe and the top of the black PUMA hem label, about 0.14 of the chest (about the height of the label). In the 3d picture the label starts only about 0.025 of the chest under the last stripe and nearly touches it. Move the label down (the photo picture, with about 0.10, is close enough)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next303-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2027-01-01",
+    "version": "4565513d83d2bfd1",
+    "photo": "5033244e6bf6d1b6",
+    "shirt": "FC St. Pauli 1997-98 home",
+    "found": [
+      "Sponsor (photo and 3d): the Jack Daniel's lettering is too flat. Real width : height (top of the D to foot of WHISKEY) is about 2.0-2.05 on both front photos of the dummy; ours is about 2.35 in the photo picture and 2.4 in 3d. Make it about 15-18% taller at the same width. (The flat photo reads lower only because it is foreshortened: its round crest is 0.86 as tall as wide.)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next304-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "127cce72733fe900",
+    "photo": "5033244e6bf6d1b6",
+    "shirt": "FC St. Pauli 1997-98 home",
+    "found": [
+      "Puma logo (photo and 3d) is about 13% too big. On the shirt laid flat, word plus cat are 0.24 of the JACK DANIEL'S width (111 of 462 px); ours 0.27 (106 of 391 px in the photo picture). Make it about 0.88 of its present size, same centre."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next306-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0ffbc52b06511744",
+    "photo": "5033244e6bf6d1b6",
+    "shirt": "FC St. Pauli 1997-98 home",
+    "found": [
+      "Hem label (photo picture only): it sits too high. Laid flat, the real label's bottom is about 0.08 of the chest above the hem and its centre about 0.57 of the way from the lowest hoop to the hem (0.66 on the dummy side view); in the photo picture the bottom is about 0.13 of the chest above the hem and the centre only 0.46 of the way down. Move it down by about 30-40 px of the 1400 picture. The 3d one (0.54) is fine."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next308-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0048f16444c498bb",
+    "photo": "5033244e6bf6d1b6",
+    "shirt": "FC St. Pauli 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next310-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0048f16444c498bb",
+    "photo": "5033244e6bf6d1b6",
+    "shirt": "FC St. Pauli 1997-98 home",
+    "found": [
+      "Wide brown hoop (3d above all, slightly in photo): it is too shallow for the lettering. Real: the Jack Daniel's lettering (top of JACK DANIEL'S to foot of WHISKEY) takes 0.70-0.78 of the hoop's height (photos 1, 3, 5), with a clear brown margin above and below. 3d takes about 0.85 and photo about 0.83, with the top of the arch almost at the hoop's upper edge. Make the hoop about 10% taller in 3d (about 5% in photo), or reduce the lettering slightly."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next314-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6ff9357530e514aa",
+    "photo": "5033244e6bf6d1b6",
+    "shirt": "FC St. Pauli 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next315-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6ff9357530e514aa",
+    "photo": "5033244e6bf6d1b6",
+    "shirt": "FC St. Pauli 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
