@@ -24,22 +24,22 @@
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M396 0H266V236H396Z"
+          "path": "M396 0H266V226H396Z"
         },
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M398 388H289L290 800H404Z"
+          "path": "M398 408H289L290 800H404Z"
         },
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M582 0H712V236H582Z"
+          "path": "M582 0H712V226H582Z"
         },
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M580 388H689L688 800H574Z"
+          "path": "M580 408H689L688 800H574Z"
         }
       ]
     },
@@ -50,22 +50,22 @@
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M394.5 0H264.5V236H394.5Z"
+          "path": "M394.5 0H264.5V226H394.5Z"
         },
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M396.5 388H287.5L288.5 800H402.5Z"
+          "path": "M396.5 408H287.5L288.5 800H402.5Z"
         },
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M580.5 0H710.5V236H580.5Z"
+          "path": "M580.5 0H710.5V226H580.5Z"
         },
         {
           "type": "shape",
           "color": "#12854b",
-          "path": "M578.5 388H687.5L686.5 800H572.5Z"
+          "path": "M578.5 408H687.5L686.5 800H572.5Z"
         }
       ]
     },
@@ -184,20 +184,20 @@
     {
       "piece": "crests/fc-groningen-1991",
       "x": 331,
-      "y": 167,
+      "y": 159,
       "width": 112
     },
     {
       "piece": "makers/puma-1991-groningen",
       "x": 648,
-      "y": 180,
+      "y": 174,
       "width": 69,
       "color": "#f3f4f0"
     },
     {
       "piece": "sponsors/pioneer-1991-groningen",
       "x": 490,
-      "y": 308,
+      "y": 318,
       "width": 396,
       "height": 80.8
     }
