@@ -22,6 +22,17 @@
       "piece": "patterns/rasan-1997-logrones"
     },
     {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f3f4f7",
+          "path": "M230 96H241.5L247.5 108V120H236Z"
+        }
+      ]
+    },
+    {
       "type": "pinstripes",
       "direction": "vertical",
       "color": "#8a93a8",
@@ -43,8 +54,29 @@
       "color": "#f3f4f7"
     },
     {
-      "type": "pattern",
-      "piece": "patterns/rasan-1997-logrones-sleeves"
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/rasan-1997-logrones-sleeves"
+        },
+        {
+          "type": "shape",
+          "color": "#f3f4f7",
+          "path": "M248 198H259.5V207H248Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/rasan-1997-logrones-sleeves-3d"
+        }
+      ]
     },
     {
       "type": "pinstripes",
@@ -62,31 +94,31 @@
         {
           "type": "cuff-lines",
           "color": "#f3f4f7",
-          "at": [15.52],
-          "width": 31.05
+          "at": [19.2],
+          "width": 38.4
         },
         {
           "type": "cuff-lines",
           "color": "#14151d",
-          "at": [10.35],
-          "width": 20.7
+          "at": [12.1],
+          "width": 32.2
         },
         {
           "type": "cuff-lines",
           "color": "#c0141f",
-          "at": [15.75],
+          "at": [23.1],
           "width": 3.91
         },
         {
           "type": "cuff-lines",
           "color": "#f3f4f7",
-          "at": [21.39],
+          "at": [28.9],
           "width": 3.68
         },
         {
           "type": "cuff-lines",
           "color": "#262a42",
-          "at": [25.53],
+          "at": [33.1],
           "width": 4.6
         }
       ]
@@ -98,31 +130,31 @@
         {
           "type": "cuff-lines",
           "color": "#f3f4f7",
-          "at": [14.18],
-          "width": 28.35
+          "at": [15.1],
+          "width": 30.2
         },
         {
           "type": "cuff-lines",
           "color": "#14151d",
-          "at": [9.45],
-          "width": 18.9
+          "at": [8.3],
+          "width": 24.6
         },
         {
           "type": "cuff-lines",
           "color": "#c0141f",
-          "at": [14.38],
+          "at": [16.1],
           "width": 3.57
         },
         {
           "type": "cuff-lines",
           "color": "#f3f4f7",
-          "at": [19.53],
+          "at": [21.2],
           "width": 3.36
         },
         {
           "type": "cuff-lines",
           "color": "#262a42",
-          "at": [23.31],
+          "at": [25],
           "width": 4.2
         }
       ]
@@ -362,16 +394,6 @@
       "width": 233
     }
   ],
-  "sleevePieces": [
-    {
-      "piece": "crests/lfp-1997-logrones-sleeve",
-      "x": 104,
-      "y": 128,
-      "width": 50,
-      "height": 56,
-      "rotate": 79.4
-    }
-  ],
   "sources": [
     "https://www.oldfootballshirts.com/en/teams/c/cd-logrones/old-cd-logrones-football-shirt-s47872.html",
     "https://www.oldfootballshirts.com/en/teams/c/cd-logrones/old-cd-logrones-football-shirt-s36646.html",
@@ -380,9 +402,9 @@
   "differences": [],
   "notes": [
     "The photos show the shirt hanging and draped, so the crest, the maker's mark and the sponsor lean a few degrees there. They are drawn level.",
-    "The ornament under the words of the sponsor is the one above them, traced and mirrored.",
-    "The real sleeve is longer than the template's, so the sections of its outer stripe (red, white gap, red with the birds, league badge, red) are closer together here.",
-    "The league badge is only on the sleeve where the photos show it, and it is drawn whole although the main photo shows a part of it. On the other sleeve the stripe with the birds lies near the edge.",
+    "The ornaments of the sponsor are drawn from photos 1 and 2, and the lower one is the upper one mirrored. The words are traced from photo 1, turned level.",
+    "The real sleeve is longer than the template's. The cuff, the league badge and the red block with its two birds have their real size against the sponsor; the red between badge and cuff is shortened, and the red and the white gap above the birds are left out, for lack of room.",
+    "The league badge is only on the sleeve where the photos show it, and it is drawn whole although the photos show only a part of it, folded at the edge: its height and its round wheel, measured there, give its width. On the other sleeve the stripe with the birds lies near the edge.",
     "The second stripe of the sleeves is read from photo 2, a long-sleeved shirt of the same design.",
     "The letters and the shape of the crest are read also from the shirts of 1994-95 and 1996-97 (pages 32454 and 36646), which have the same one.",
     "The name and number that show through inside the neck are not drawn: they belong to one player's shirt.",
