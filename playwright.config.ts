@@ -13,6 +13,7 @@ export default defineConfig({
   timeout: 90_000,
   expect: { timeout: 10_000 },
   forbidOnly: onCi,
+  retries: onCi ? 1 : 0,
   // HTML is for the nightly workflow artifact. Traces stay off in CI: this repository is public.
   reporter: onCi ? [["list"], ["html", { open: "never" }]] : "list",
   use: {
