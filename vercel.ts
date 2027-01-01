@@ -7,4 +7,7 @@ export const config: VercelConfig = {
   buildCommand: "bun run build",
   // Frankfurt, next to the database.
   regions: ["fra1"],
+  // Hobby allows 100 deployments a day for the whole account, and a branch can get a push every few minutes.
+  // For a Preview of a branch, run `vercel deploy` from it.
+  git: { deploymentEnabled: { "**": false, main: true } },
 };
