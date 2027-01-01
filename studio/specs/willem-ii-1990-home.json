@@ -1,0 +1,229 @@
+{
+  "id": "willem-ii-1990-home",
+  "team": "Willem II",
+  "season": "1990-91",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Masita",
+    "sponsor": "DVA",
+    "colors": ["white", "red", "navy"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f3f2ec"
+    },
+    {
+      "type": "shape",
+      "color": "#d9261f",
+      "path": "M255.5 0H308.5V209H255.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#15225a",
+      "path": "M359.5 0H412.5V209H359.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d9261f",
+      "path": "M463.5 0H516.5V209H463.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#15225a",
+      "path": "M567.5 0H620.5V209H567.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d9261f",
+      "path": "M671.5 0H724.5V209H671.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f3f2ec",
+      "path": "M340 162.5H432V179H340Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d9261f",
+      "path": "M255.5 357H308.5V800H255.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#15225a",
+      "path": "M359.5 357H412.5V800H359.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d9261f",
+      "path": "M463.5 357H516.5V800H463.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#15225a",
+      "path": "M567.5 357H620.5V800H567.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#d9261f",
+      "path": "M671.5 357H724.5V800H671.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#15225a",
+      "path": "M100 370H213.5V800H100ZM767 370H880V800H767Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f3f2ec"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#15225a",
+          "at": [1],
+          "width": 32
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#d9261f",
+          "at": [92],
+          "width": 54
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#15225a",
+          "at": [201],
+          "width": 57
+        },
+        {
+          "type": "pattern",
+          "piece": "crests/willem-ii-1990-sleeve-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#15225a",
+          "at": [-6],
+          "width": 46
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#d9261f",
+          "at": [92],
+          "width": 59
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#15225a",
+          "at": [204],
+          "width": 60
+        },
+        {
+          "type": "pattern",
+          "piece": "crests/willem-ii-1990-sleeve-3d"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9cbd6",
+      "at": [21, 25],
+      "width": 0.8,
+      "opacity": 0.6
+    }
+  ],
+  "collar": {
+    "color": "#d9261f"
+  },
+  "inside": "#e6e6e3",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/masita-1990-label",
+            "x": 502,
+            "y": 135,
+            "width": 50
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8f1410",
+            "width": 1.1,
+            "path": "M499 219L479.5 241.5"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/masita-1990-label",
+            "x": 500,
+            "y": 134,
+            "width": 48
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#8f1410",
+            "width": 1.1,
+            "path": "M500.5 193L480.5 207"
+          }
+        ]
+      }
+    ]
+  },
+  "joined": true,
+  "pieces": [
+    {
+      "piece": "makers/masita-1990",
+      "x": 387,
+      "y": 170.8,
+      "width": 78,
+      "rotate": 1.4,
+      "color": "#15225a"
+    },
+    {
+      "piece": "sponsors/dva-1990-willem-ii",
+      "x": 490.5,
+      "y": 283.5,
+      "width": 329
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/w/willem-ii/old-willem-ii-football-shirt-s19824.html"],
+  "differences": [],
+  "notes": [
+    "Two photos of one shirt laid flat, front and back: the main one gives all the sizes. The page says 1990 to 1992; the first season is used.",
+    "The crest is printed on the top of the left sleeve, so that the front only shows half of it, with the start of the words. It is drawn from the front and the back photos, and from the same crest on the shirt of 1992 of the club. Each picture has its own version, stretched against the template.",
+    "The back of the real shirt has the word GIRAFFE printed, which shows through the neck in grey: it is left out.",
+    "The label of the neck is 73 pixels wide in the photo: its emblem is approximate."
+  ]
+}

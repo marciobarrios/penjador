@@ -1,0 +1,328 @@
+{
+  "id": "burnley-1995-home",
+  "team": "Burnley",
+  "season": "1995-96",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Mitre",
+    "sponsor": "Endsleigh",
+    "colors": ["maroon", "blue"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#7c1238"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/mitre-1995-burnley",
+      "color": "#3d0519",
+      "opacity": 0.28
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#435a9b"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mitre-1995-burnley-sleeves",
+          "color": "#2a3c78",
+          "opacity": 0.25,
+          "moved": {
+            "from": [485, 400],
+            "to": [125, 160],
+            "rotate": 79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mitre-1995-burnley-sleeves",
+          "color": "#2a3c78",
+          "opacity": 0.25,
+          "moved": {
+            "from": [485, 400],
+            "to": [850, 160],
+            "rotate": -79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#5f0e2a",
+          "at": [17.5],
+          "width": 42
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#d8932a",
+          "at": [41.2],
+          "width": 6
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#5f0e2a",
+          "at": [13],
+          "width": 30
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#d8932a",
+          "at": [30.5],
+          "width": 5
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#4c66a6",
+    "trims": [
+      {
+        "from": 0.21,
+        "to": 0.255,
+        "color": "#d3c25a"
+      },
+      {
+        "from": 0.255,
+        "to": 0.71,
+        "color": "#5f0e2a"
+      },
+      {
+        "from": 0.71,
+        "to": 0.755,
+        "color": "#d3c25a"
+      }
+    ],
+    "stand": {
+      "color": "#47609f"
+    },
+    "placket": "#7c1238",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d3b13f",
+            "width": 2.5,
+            "path": "M442.7 225.6L411.3 227.7L434.8 212.4M408.2 219.9L430.1 205.2L403.3 205.0M426.2 197.8L401.0 197.0L420.6 183.2M398.8 188.8L418.2 175.1L394.9 173.4M415.8 167.1L392.9 165.3L414.5 151.4M392.5 156.8L416.7 143.3L394.1 140.4M421.4 136.3L395.0 131.8L434.4 125.8M394.0 123.2L441.5 120.4L391.5 108.0"
+          },
+          {
+            "type": "line",
+            "color": "#c29a36",
+            "width": 1.5,
+            "path": "M434.8 228.2L411.3 227.7L427.6 214.5M441.8 223.6L418.8 225.3L436.0 214.3M415.3 217.8L430.1 205.2L409.5 203.2M407.6 218.2L423.5 207.1L404.0 207.2M420.0 199.6L401.0 197.0L414.8 184.8M425.5 196.2L407.0 195.2L421.4 185.3M404.7 187.1L418.2 175.1L400.6 171.8M398.3 187.0L412.4 176.7L395.4 175.7M410.1 168.7L392.9 165.3L408.5 153.0M415.3 165.3L398.6 163.7L414.0 153.8M398.4 155.2L416.7 143.3L401.4 139.4M392.5 154.8L410.4 144.7L393.8 142.7M414.1 137.3L395.0 131.8L423.5 125.2M422.8 134.9L403.9 131.6L432.5 127.2M405.0 123.9L441.5 120.4L406.8 109.9M393.7 121.5L428.3 119.1L391.9 110.2"
+          },
+          {
+            "type": "line",
+            "color": "#d3b13f",
+            "width": 2.5,
+            "path": "M569.5 227.2L602.9 226.5L575.2 212.8M604.6 218.1L578.1 205.0L607.2 202.4M580.6 197.0L608.4 193.8L584.4 181.7M609.6 185.2L586.3 173.5L611.8 169.2M588.2 165.3L612.6 160.6L588.3 149.1M612.9 151.8L586.0 141.1L612.9 135.0M581.2 134.0L614.0 126.6L568.7 122.8"
+          },
+          {
+            "type": "line",
+            "color": "#c29a36",
+            "width": 1.5,
+            "path": "M578.1 229.1L602.9 226.5L583.1 214.4M570.1 225.1L594.5 224.8L574.2 214.9M596.7 216.6L578.1 205.0L600.0 201.1M604.9 216.3L585.6 206.4L606.9 204.7M587.8 198.3L608.4 193.8L591.2 182.7M581.2 195.3L601.4 192.6L583.8 184.0M602.8 184.1L586.3 173.5L605.4 168.2M609.9 183.4L592.9 174.5L611.5 171.5M594.6 166.2L612.6 160.6L595.0 150.0M588.6 163.5L606.3 159.7L588.7 151.4M606.3 150.9L586.0 141.1L604.4 134.8M612.9 150.0L593.2 141.7L612.8 137.5M589.8 134.2L614.0 126.6L581.2 121.7M579.9 132.6L603.5 127.1L570.5 124.4"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/mitre-1995-burnley-label",
+            "x": 503,
+            "y": 166,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#5a0c26",
+            "path": "M462 216L506 304L560 203Z"
+          },
+          {
+            "type": "shape",
+            "color": "#4c66a6",
+            "path": "M462 216Q485.5 259.5 506 303L506 305L475 307.5Q460.0 259.8 441 212Z"
+          },
+          {
+            "type": "shape",
+            "color": "#4c66a6",
+            "path": "M560 203Q531.5 253.0 506 303L506 305L537 307.5Q554.5 260.8 576 214Z"
+          },
+          {
+            "type": "line",
+            "color": "#33477e",
+            "width": 0.8,
+            "path": "M458 216L502.4 297M564 203L509.6 297"
+          },
+          {
+            "type": "line",
+            "color": "#3c0819",
+            "width": 0.9,
+            "path": "M475 307.8L506 305.4L537 307.8"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#d3b13f",
+            "width": 2.5,
+            "path": "M439.6 166.8L416.7 168.8L434.1 152.4M414.0 160.9L430.9 144.7L408.9 146.1M427.9 136.9L406.2 138.2L422.6 122.1M403.4 130.4L419.8 114.2L398.3 115.5M417.1 106.4L395.9 107.4L412.6 91.2M394.5 98.9L410.9 83.0L403.1 91.2"
+          },
+          {
+            "type": "line",
+            "color": "#c29a36",
+            "width": 1.5,
+            "path": "M434.0 169.3L416.7 168.8L428.7 154.8M438.9 164.7L422.2 166.3L435.0 154.4M419.4 158.5L430.9 144.7L414.1 143.7M413.4 159.2L425.6 147.1L409.6 148.3M422.7 139.2L406.2 138.2L417.5 124.4M427.3 135.1L411.4 135.8L423.4 124.3M408.6 128.0L419.8 114.2L403.4 113.1M402.9 128.6L414.7 116.5L399.0 117.7M411.9 108.7L395.9 107.4L407.7 93.4M416.4 104.6L401.0 105.1L413.1 93.4M399.4 96.7L410.9 83.0L404.9 86.9M394.4 96.9L406.7 85.3L400.6 91.3"
+          },
+          {
+            "type": "line",
+            "color": "#d3b13f",
+            "width": 2.5,
+            "path": "M555.8 163.5L579.1 164.1L560.6 148.8M581.3 156.0L563.2 140.9L585.4 140.6M565.7 132.9L587.5 132.5L569.9 117.6M589.6 124.4L572.2 109.5L593.8 109.2M574.4 101.5L595.5 100.8L577.7 85.9M596.0 92.1L578.6 77.2L582.6 88.5"
+          },
+          {
+            "type": "line",
+            "color": "#c29a36",
+            "width": 1.5,
+            "path": "M561.6 165.6L579.1 164.1L566.2 150.9M556.4 161.3L573.4 162.0L559.9 151.0M575.8 153.9L563.2 140.9L580.0 138.6M581.8 154.3L568.6 142.9L584.8 142.9M571.0 134.8L587.5 132.5L575.2 119.6M566.2 131.0L582.2 130.5L569.3 119.9M584.4 122.4L572.2 109.5L588.5 107.2M590.1 122.6L577.5 111.5L593.2 111.5M579.7 103.5L595.5 100.8L582.6 87.7M574.8 99.6L590.3 98.9L577.4 88.2M591.0 90.3L578.6 77.2L581.6 83.2M595.5 90.1L582.0 80.3L585.0 88.6"
+          },
+          {
+            "type": "shape",
+            "color": "#47609f",
+            "path": "M413 46L434 112H447L431 46ZM573 42L561 108H550L556 42Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/mitre-1995-burnley-label",
+            "x": 497,
+            "y": 118,
+            "width": 35
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#5a0c26",
+            "path": "M449 150L501 241L552 150Z"
+          },
+          {
+            "type": "shape",
+            "color": "#4c66a6",
+            "path": "M449 150Q476.5 195.0 501 240L501 242L470 244.5Q454.0 197.2 434 150Z"
+          },
+          {
+            "type": "shape",
+            "color": "#4c66a6",
+            "path": "M552 150Q525.0 195.0 501 240L501 242L532 244.5Q548.0 197.2 568 150Z"
+          },
+          {
+            "type": "line",
+            "color": "#33477e",
+            "width": 0.8,
+            "path": "M445 150L497.4 234M556 150L504.6 234"
+          },
+          {
+            "type": "line",
+            "color": "#3c0819",
+            "width": 0.9,
+            "path": "M470 244.8L501 242.4L532 244.8"
+          }
+        ]
+      }
+    ]
+  },
+  "smoothed": {
+    "photo": [
+      [480, 200, 50, 34],
+      [452, 234, 102, 86]
+    ],
+    "3d": [
+      [480, 140, 42, 36],
+      [452, 176, 100, 74]
+    ]
+  },
+  "joined": true,
+  "inside": "#5a0c26",
+  "pieces": [
+    {
+      "piece": "makers/mitre-1995-burnley",
+      "x": 383,
+      "y": 259,
+      "width": 84
+    },
+    {
+      "piece": "crests/burnley-1995",
+      "x": 616,
+      "y": 261,
+      "width": 91.5
+    },
+    {
+      "piece": "sponsors/endsleigh-1995-burnley",
+      "x": 502,
+      "y": 354,
+      "width": 314,
+      "rotate": -0.6
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/b/burnley/old-burnley-football-shirt-s704.html"],
+  "differences": [],
+  "notes": [
+    "Two photos of one shirt laid flat, front and back: the main one gives the sizes and the colours, a little lightened because it was taken in dim light.",
+    "Tone-on-tone jacquard: the arms of the club very large, in outline, on the left half, and rows of small arms on the right half and the sleeves. It is redrawn from the photo with more contrast; the inner lines of the large arms cannot be read and are simplified.",
+    "The band of the collar has yellow triangles knitted in steps of a few threads: they are drawn as groups of three slanted lines.",
+    "The arms of the crest are traced from the photo, where they are 85 pixels wide: the smallest details (the bee, the marks on the blue chief) are approximate. The scroll reads BURNLEY FOOTBALL CLUB.",
+    "The neck of the template is a little wider than the real one."
+  ]
+}
