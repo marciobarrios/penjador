@@ -219,18 +219,21 @@ test("what the shared catalogue entry keeps is said, not swallowed", async ({ pa
   };
   await fill("Opel");
   await expect(page.getByText("It's on the rail")).toBeVisible();
+  const shirtUrl = page.url();
 
   // While nobody else uses the entry, whoever made it can correct all of it.
-  await page.goto(`${page.url()}/edit`);
+  await page.goto(`${shirtUrl}/edit`);
   await page.getByRole("switch", { name: "Single year" }).click();
   await page.locator('form button[type="submit"]').click();
   await expect(page.getByText("Changes saved")).toBeVisible();
+  // The toast appears before the redirect, so the shirt address is the one captured above.
+  await page.waitForURL(shirtUrl);
   const kit = () => sql("select sponsor, season_end from kits where club_id = $1", [club.id]);
   expect(await kit()).toEqual([{ sponsor: "Opel", season_end: 1992 }]);
 
   // Once reviewed, it keeps its data and says so.
   await sql("update kits set status = 'approved' where club_id = $1", [club.id]);
-  await page.goto(`${page.url()}/edit`);
+  await page.goto(`${shirtUrl}/edit`);
   await page.locator('input[name="sponsor"]').fill("Fly Emirates");
   await page.locator('form button[type="submit"]').click();
   await expect(page.getByText("Saved with the catalogue entry")).toBeVisible();

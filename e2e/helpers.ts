@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { expect } from "@playwright/test";
 import type { Page } from "@playwright/test";
 import pg from "pg";
+import { clubSearch } from "../src/lib/normalize";
 
 const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL, max: 2 });
 
@@ -31,9 +32,18 @@ export async function setCode(email: string): Promise<void> {
 
 /** Neon Auth only sends so many codes a minute, for all the tests together: when it refuses, asks again later. */
 export async function askForCode(page: Page): Promise<void> {
+  const code = page.locator('input[name="code"]');
+  // After a code is sent the form swaps to a disabled Sign in button, so retries must not click that.
+  const send = page
+    .locator("form")
+    .filter({ has: page.locator('input[name="email"]') })
+    .locator('button[type="submit"]');
   await expect(async () => {
-    await page.locator('button[type="submit"]').click({ timeout: 1000 });
-    await page.locator('input[name="code"]').waitFor({ timeout: 4000 });
+    if (await code.isVisible()) {
+      return;
+    }
+    await send.click();
+    await expect(code).toBeVisible();
   }).toPass({ intervals: [5000], timeout: 60_000 });
 }
 
@@ -68,8 +78,8 @@ export async function signInAsMember(page: Page, displayName = "Marta Puig"): Pr
 export async function addClub(name: string): Promise<{ id: number; name: string; slug: string }> {
   const slug = `e2e-${crypto.randomUUID().slice(0, 8)}`;
   const [club] = await sql<{ id: number }>(
-    "insert into clubs (slug, name, country, search) values ($1, $2, 'ES', lower($2)) returning id",
-    [slug, name],
+    "insert into clubs (slug, name, country, search) values ($1, $2, 'ES', $3) returning id",
+    [slug, name, clubSearch(name, [])],
   );
   if (club === undefined) {
     throw new Error("The club was not created");
