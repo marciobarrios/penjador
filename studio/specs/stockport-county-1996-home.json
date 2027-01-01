@@ -20,29 +20,29 @@
     {
       "type": "pinstripes",
       "direction": "vertical",
-      "color": "#1c3594",
+      "color": "#4167dd",
+      "start": -450.0,
+      "every": 26,
+      "width": 3.4,
+      "opacity": 0.5
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#4167dd",
       "start": -444.4,
-      "every": 21.4,
-      "width": 2.9,
-      "opacity": 0.35
+      "every": 26,
+      "width": 3.4,
+      "opacity": 0.5
     },
     {
       "type": "pinstripes",
       "direction": "vertical",
-      "color": "#1c3594",
+      "color": "#4167dd",
       "start": -438.8,
-      "every": 21.4,
-      "width": 2.9,
-      "opacity": 0.35
-    },
-    {
-      "type": "pinstripes",
-      "direction": "vertical",
-      "color": "#1c3594",
-      "start": -433.2,
-      "every": 21.4,
-      "width": 2.9,
-      "opacity": 0.35
+      "every": 26,
+      "width": 3.4,
+      "opacity": 0.5
     },
     {
       "type": "pattern",
@@ -63,29 +63,29 @@
     {
       "type": "pinstripes",
       "direction": "sleeve",
-      "color": "#1c3594",
-      "start": 5.6,
-      "every": 21.4,
-      "width": 2.9,
-      "opacity": 0.35
+      "color": "#4167dd",
+      "start": 4.0,
+      "every": 26,
+      "width": 3.4,
+      "opacity": 0.5
     },
     {
       "type": "pinstripes",
       "direction": "sleeve",
-      "color": "#1c3594",
-      "start": 11.2,
-      "every": 21.4,
-      "width": 2.9,
-      "opacity": 0.35
+      "color": "#4167dd",
+      "start": 9.6,
+      "every": 26,
+      "width": 3.4,
+      "opacity": 0.5
     },
     {
       "type": "pinstripes",
       "direction": "sleeve",
-      "color": "#1c3594",
-      "start": 16.8,
-      "every": 21.4,
-      "width": 2.9,
-      "opacity": 0.35
+      "color": "#4167dd",
+      "start": 15.2,
+      "every": 26,
+      "width": 3.4,
+      "opacity": 0.5
     },
     {
       "type": "shoulder-lines",
@@ -140,7 +140,8 @@
     "The collar is the white V of the photos, whose two ends cross at the foot with the one at the right of the picture on top. Laid flat (main photo) its outer edge is rounder and the opening wider and less deep than in the V of the templates; worn (photo 3) the neck falls deeper. The tip of the templates is rounded off as in the photos, and the rest of the shape is theirs.",
     "The band of the collar is not equally wide: on the main photo it is about 0.045 of the chest at the foot and 0.07 at the sides.",
     "The collar of the 3D template is ribbed and stands less at the back than the real one.",
-    "The spray of the stripes is traced from photo 2, which shows the one at the right of the picture from close up. The other two are made from the same tracing, because that photo cuts one and the crest covers the other."
+    "The spray of the stripes is traced from photo 2, which shows the one at the right of the picture from close up. The other two are made from the same tracing, because that photo cuts one and the crest covers the other.",
+    "The cloth shines in groups of three light lines. They are about 0.04 of the chest apart beside the stripes of photo 4 and 0.06 at the hem of the main photo, which is a smaller shirt: the drawing has 0.047."
   ],
   "neck": {
     "photo": [
