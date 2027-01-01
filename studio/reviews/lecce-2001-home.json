@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next311-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8880a791a84d1ed5",
+    "photo": "af201984ca2465aa",
+    "shirt": "US Lecce 2001-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next313-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8880a791a84d1ed5",
+    "photo": "af201984ca2465aa",
+    "shirt": "US Lecce 2001-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

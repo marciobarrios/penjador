@@ -9,7 +9,7 @@
     "colors": ["red", "yellow"],
     "pattern": "stripes"
   },
-  "status": "draft",
+  "status": "approved",
   "cut": "polo",
   "looseSleeves": true,
   "body": [
