@@ -1,0 +1,106 @@
+[
+  {
+    "reviewer": "next253-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2f91ab1fb2cf544d",
+    "photo": "90f8ff38d9979dde",
+    "shirt": "KRC Genk 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next254-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2f91ab1fb2cf544d",
+    "photo": "90f8ff38d9979dde",
+    "shirt": "KRC Genk 1997-98 home",
+    "found": [
+      "Sleeve print, hexagon motifs (photo and 3d, both sleeves, white-on-blue and blue-on-white): measured against the band lines, the real hexagons have a flat top and bottom edge parallel to the bands and points to the left and right along the band, so they are clearly longer along the band than high (about 0.067 x 0.05 of the chest, '< >' look). Ours are turned: points up and down, flat sides at the ends, narrower than high (about 0.053 x 0.055). Rotate the motif so its points lie along the band and lengthen it."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next256-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "71fa44cb1cb7fd2a",
+    "photo": "90f8ff38d9979dde",
+    "shirt": "KRC Genk 1997-98 home",
+    "found": [
+      "Tonal OLYMPIC logos woven on the body (photo and 3d): on the real shirt each one is tilted clockwise about 10-15 degrees (right end lower, clear on the lower body), in the pictures they are all perfectly level."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next259-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5d1d4608191bc792",
+    "photo": "90f8ff38d9979dde",
+    "shirt": "KRC Genk 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next262-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5d1d4608191bc792",
+    "photo": "90f8ff38d9979dde",
+    "shirt": "KRC Genk 1997-98 home",
+    "found": [
+      "Sponsors, photo and 3d: the gap between the Ford oval and NITTO is too small. Real: the blank between them is about 0.13 of chest width, more than the height of the Ford oval (about 0.09 even allowing for the longer XXL shirt), about one NITTO letter height. Generated: about 0.055 of chest, about half the oval height and under half a letter height. NITTO should sit lower (sizes of both are right)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next264-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b952b98ba9cba639",
+    "photo": "90f8ff38d9979dde",
+    "shirt": "KRC Genk 1997-98 home",
+    "found": [
+      "NITTO (both): about 10-12% too wide. On the real shirt it is about 0.53 of the chest width and 1.16 times the distance between the centres of maker and crest; in the pictures about 0.58 of the chest and 1.30 times that distance. Letter shapes are right."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next268-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4ecd33586a1362e2",
+    "photo": "90f8ff38d9979dde",
+    "shirt": "KRC Genk 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next270-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4ecd33586a1362e2",
+    "photo": "90f8ff38d9979dde",
+    "shirt": "KRC Genk 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

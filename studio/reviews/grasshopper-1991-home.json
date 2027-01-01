@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "next248-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "32e569d6356920c9",
+    "photo": "77f8b607618e957b",
+    "shirt": "Grasshopper Club Zürich 1991-92 home",
+    "found": [
+      "Crest, grasshopper (photo and 3d): in the real crest (photos 1, 3, 4 and 7) the insect is dark green with dense black/navy linework on head, thorax and wings and bold dark jointed legs. The generated one is a flat light lime-green shape with a few stripes and thin olive legs, much paler and simpler, so the crest reads differently at 3x. Darken the green and draw the body detail and the legs in dark navy/black."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next251-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "41be61ae2b8d7579",
+    "photo": "77f8b607618e957b",
+    "shirt": "Grasshopper Club Zürich 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next253-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "41be61ae2b8d7579",
+    "photo": "77f8b607618e957b",
+    "shirt": "Grasshopper Club Zürich 1991-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

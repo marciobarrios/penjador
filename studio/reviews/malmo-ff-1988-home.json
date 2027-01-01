@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next266-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4ad62ecd69de83b7",
+    "photo": "10545781d7af787d",
+    "shirt": "Malmö FF 1988-89 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next268-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4ad62ecd69de83b7",
+    "photo": "10545781d7af787d",
+    "shirt": "Malmö FF 1988-89 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

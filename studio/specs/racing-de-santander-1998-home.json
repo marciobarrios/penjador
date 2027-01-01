@@ -1,0 +1,428 @@
+{
+  "id": "racing-de-santander-1998-home",
+  "team": "Racing de Santander",
+  "season": "1998-99",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Austral",
+    "sponsor": "Cantabria",
+    "colors": ["white", "green", "black"],
+    "pattern": "solid"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f1f1f3"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/austral-1998-santander-mesh"
+    },
+    {
+      "type": "line",
+      "color": "#dcdde4",
+      "width": 10,
+      "path": "M196 172C232 174 262 196 281 224C300 252 309 290 311 345L311 800"
+    },
+    {
+      "type": "line",
+      "color": "#f1f1f3",
+      "width": 7,
+      "path": "M196 172C232 174 262 196 281 224C300 252 309 290 311 345L311 800"
+    },
+    {
+      "type": "line",
+      "color": "#1c7a4c",
+      "width": 3.6,
+      "path": "M196 172C232 174 262 196 281 224C300 252 309 290 311 345L311 800"
+    },
+    {
+      "type": "line",
+      "color": "#dcdde4",
+      "width": 10,
+      "path": "M786 166C752 176 722 196 703 224C686 250 679 290 680 345L675 800"
+    },
+    {
+      "type": "line",
+      "color": "#f1f1f3",
+      "width": 7,
+      "path": "M786 166C752 176 722 196 703 224C686 250 679 290 680 345L675 800"
+    },
+    {
+      "type": "line",
+      "color": "#1c7a4c",
+      "width": 3.6,
+      "path": "M786 166C752 176 722 196 703 224C686 250 679 290 680 345L675 800"
+    },
+    {
+      "type": "line",
+      "color": "#c9cad3",
+      "width": 1,
+      "path": "M200 757H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f1f1f3"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/austral-1998-santander-mesh"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#0f7a45",
+          "at": [5.25],
+          "width": 30.5
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#171b2b",
+          "at": [29.0],
+          "width": 17
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#c9cad3",
+          "at": [40.0],
+          "width": 0.9
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#0f7a45",
+          "at": [2.75],
+          "width": 25.5
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#171b2b",
+          "at": [21.75],
+          "width": 12.5
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#c9cad3",
+          "at": [30.5],
+          "width": 0.9
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#f2f2f4",
+    "trims": [
+      {
+        "from": 0.69,
+        "to": 0.86,
+        "color": "#171b2b"
+      },
+      {
+        "from": 0.86,
+        "to": 1.1,
+        "color": "#0f7a45"
+      }
+    ],
+    "stand": {
+      "color": "#ececf0"
+    },
+    "placket": "#f1f1f3",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#b9bac4",
+            "width": 1.5,
+            "path": "M400 163H600"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/austral-1998-label",
+            "x": 503,
+            "y": 176,
+            "width": 38,
+            "rotate": -6
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f1f3",
+            "path": "M380 228.500H430C440 226.500 456 224 501 220C536 222.500 556 225.500 580 230.500H640V340H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "pieces": [
+          {
+            "piece": "patterns/austral-1998-santander-mesh",
+            "x": 494.3,
+            "y": 495.0,
+            "width": 1832.2,
+            "height": 781.8
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "pieces": [
+          {
+            "piece": "crests/racing-de-santander-1998",
+            "x": 497.1,
+            "y": 345.5,
+            "width": 63.5
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c6c7d1",
+            "width": 1.2,
+            "path": "M491 220V285H522"
+          },
+          {
+            "type": "line",
+            "color": "#d3d4dc",
+            "width": 1,
+            "path": "M491 277H522V285"
+          },
+          {
+            "type": "line",
+            "color": "#c6c7d1",
+            "width": 2.2,
+            "path": "M430 229C440 227 456 224.500 501 220.500C536 223 556 226 580 231"
+          },
+          {
+            "type": "shape",
+            "color": "#f2f2f4",
+            "path": "M425 140C425 140 428 153.8 430 160C432 166.2 434.2 171.8 437 177C439.8 182.2 442.8 186.7 447 191C451.2 195.3 455.6 199.4 462 203C468.8 206.8 502 217 502 217L501 220.5C493 221 456.7 224 447 225.5C440.4 226.5 430 229 430 229L425 140Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f2f2f4",
+            "path": "M577 140C577 140 573.2 155.3 571 162C568.8 168.7 567 174.7 564 180C561 185.3 558 189.8 553 194C548 198.2 541.8 202.1 534 205.5C526.2 208.9 498 217 498 217L499 220.5C501 221 536.5 223.500 546 225C552.5 226 557.3 226.5 563 227.500C568.7 228.5 580 231 580 231L577 140Z"
+          },
+          {
+            "type": "line",
+            "color": "#b4b5c0",
+            "width": 1.2,
+            "path": "M499 220L510 213"
+          },
+          {
+            "type": "shape",
+            "color": "#12151f",
+            "path": "M485.6 229.5A5.4 5.4 0 1 0 496.4 229.5A5.4 5.4 0 1 0 485.6 229.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3d4256",
+            "path": "M488.8 228.5A2.2 2.2 0 1 0 493.2 228.5A2.2 2.2 0 1 0 488.8 228.5Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#b9bac4",
+            "width": 1.5,
+            "path": "M400 120H600"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/austral-1998-label",
+            "x": 503,
+            "y": 126,
+            "width": 38,
+            "rotate": -6
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f1f3",
+            "path": "M400 164H440C452 160 470 159.500 502 159.500C530 157.500 545 158 556 162.500H600V260H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "pieces": [
+          {
+            "piece": "patterns/austral-1998-santander-mesh",
+            "x": 505.5,
+            "y": 419.0,
+            "width": 1767.0,
+            "height": 752.3,
+            "rotate": -0.8
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "pieces": [
+          {
+            "piece": "crests/racing-de-santander-1998",
+            "x": 504.7,
+            "y": 275.1,
+            "width": 61.3,
+            "rotate": -1
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#c6c7d1",
+            "width": 1.2,
+            "path": "M491 160V222H522"
+          },
+          {
+            "type": "line",
+            "color": "#d3d4dc",
+            "width": 1,
+            "path": "M491 214H522V222"
+          },
+          {
+            "type": "line",
+            "color": "#c6c7d1",
+            "width": 2.2,
+            "path": "M440 164.500C452 160.500 470 160 502 160C530 158 545 158.500 556 163"
+          },
+          {
+            "type": "shape",
+            "color": "#f2f2f4",
+            "path": "M424 92C424 92 432.5 110.3 436 117C439.1 123 441.3 127.7 445 132C448.7 136.3 452.1 140.1 458 143C465.5 146.7 503 157 503 157L502 160C495 160 460.8 159.500 452.5 160.500C447.4 161 440 164.500 440 164.500L424 92Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f2f2f4",
+            "path": "M566 90C566 90 559.2 105.7 556 112C552.8 118.3 550.8 123 547 128C543.2 133 539.4 137.8 533 142C526.4 146.3 499 157 499 157L500 160C503 160 534.4 158 542.5 158.500C548 159 556 163 556 163L566 90Z"
+          },
+          {
+            "type": "line",
+            "color": "#b4b5c0",
+            "width": 1.2,
+            "path": "M499 160L510 153"
+          },
+          {
+            "type": "shape",
+            "color": "#12151f",
+            "path": "M485.6 169.5A5.4 5.4 0 1 0 496.4 169.5A5.4 5.4 0 1 0 485.6 169.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3d4256",
+            "path": "M488.8 168.5A2.2 2.2 0 1 0 493.2 168.5A2.2 2.2 0 1 0 488.8 168.5Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#dedee4",
+  "pieces": [
+    {
+      "piece": "crests/racing-de-santander-1998",
+      "x": 491,
+      "y": 247,
+      "width": 65
+    },
+    {
+      "piece": "makers/austral-1998",
+      "x": 583,
+      "y": 193,
+      "width": 48
+    },
+    {
+      "piece": "sponsors/cantabria-1998-santander-word",
+      "x": 496,
+      "y": 343,
+      "width": 278
+    },
+    {
+      "piece": "sponsors/cantabria-1998-santander-bison",
+      "x": 508,
+      "y": 419,
+      "width": 117
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "makers/austral-1998-word",
+      "x": 84.3,
+      "y": 98.8,
+      "width": 84,
+      "rotate": 79.4
+    },
+    {
+      "piece": "makers/austral-1998-word",
+      "x": 890.7,
+      "y": 98.8,
+      "width": 84,
+      "rotate": -79.4
+    },
+    {
+      "piece": "sponsors/cantabria-1998-santander-flag",
+      "x": 843.1,
+      "y": 86.8,
+      "width": 48,
+      "rotate": -79.4,
+      "height": 67
+    },
+    {
+      "piece": "crests/lfp-2002-sleeve",
+      "x": 128.8,
+      "y": 70.1,
+      "width": 48,
+      "rotate": 79.4
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/racing-santander/old-racing-santander-football-shirt-s23597.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The crown was traced from the photo, enlarged: a pale arch around it, a pale bar in the middle under the cross and two short pale ribs. Most of it is red, not gold, and its base is orange with dark lines; the jewels cannot be told apart.",
+    "The page has one photo of this shirt, laid flat with short sleeves. Other photos of the club on the same site (1996-97 and 1999-2000) have the same crest and the same mark of Austral, larger: their details were checked there.",
+    "The word on the chest and the bison of letters under it were traced from the photo of this shirt.",
+    "The marks on top of the sleeves go over the fold in the photo. At the right of the picture half a badge shows, white above and red below, which was taken for the flag of Cantabria; its hidden half is assumed the same.",
+    "At the left only the dark edge of a badge shows. It was drawn as the one of the league (LFP), which the shirt of 1999-2000 has in that place. The 3D picture shows more of the top of the sleeve, so more of these badges.",
+    "The cloth has a very fine weave. It is drawn faint, with its size approximate.",
+    "The small print of the neck label cannot be read."
+  ]
+}

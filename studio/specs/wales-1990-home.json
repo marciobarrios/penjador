@@ -1,0 +1,450 @@
+{
+  "id": "wales-1990-home",
+  "team": "Wales",
+  "season": "1990-92",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Umbro",
+    "sponsor": null,
+    "colors": ["red"],
+    "pattern": "solid"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#c4182c"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1990-wales"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c4182c"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 940
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1990-wales",
+          "moved": {
+            "from": [490, 400],
+            "to": [121, 200],
+            "rotate": 79.7
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1990-wales",
+          "moved": {
+            "from": [490, 400],
+            "to": [854, 200],
+            "rotate": -79.7
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8e0f1a",
+      "at": [19],
+      "width": 0.9,
+      "opacity": 0.6
+    }
+  ],
+  "collar": {
+    "color": "#b81b2d",
+    "stand": {
+      "color": "#b81b2d"
+    },
+    "placket": "#c4182c",
+    "buttoned": true
+  },
+  "inside": "#d9b9c4",
+  "pieces": [
+    {
+      "piece": "makers/umbro-1978",
+      "x": 363,
+      "y": 283,
+      "width": 66,
+      "color": "#f6eeee"
+    },
+    {
+      "piece": "crests/wales-1990",
+      "x": 615,
+      "y": 270,
+      "width": 87,
+      "height": 105
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "patterns/umbro-1990-wales-tape",
+      "x": 85.9,
+      "y": 206.1,
+      "width": 240,
+      "rotate": 79.7
+    },
+    {
+      "piece": "patterns/umbro-1990-wales-tape",
+      "x": 889.1,
+      "y": 206.1,
+      "width": 240,
+      "rotate": -79.7
+    }
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c4182c",
+            "path": "M430 190H580V330H430Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1990-wales",
+            "x": 493.5,
+            "y": 495.3,
+            "width": 1832,
+            "height": 783
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d9b9c4",
+            "path": "M400 60H600V222H562L518 211L502 207L486 211L440 222H400Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1990-england-label-white",
+            "x": 501,
+            "y": 168,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3e4e8",
+            "path": "M488.5 213L503 206L503 209L491 216L491 227L488.5 227Z"
+          },
+          {
+            "type": "line",
+            "color": "#7d0a1a",
+            "width": 1.5,
+            "path": "M489 215V330"
+          },
+          {
+            "type": "line",
+            "color": "#ecd0d6",
+            "width": 1.4,
+            "path": "M490.8 286Q492 296 490 308"
+          },
+          {
+            "type": "line",
+            "color": "#8f0c1d",
+            "width": 1.3,
+            "path": "M489 330H547"
+          },
+          {
+            "type": "line",
+            "color": "#e4495b",
+            "width": 0.7,
+            "path": "M490 331.5H547"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b81b2d",
+            "path": "M425 140L430 160C433 172 437 181 443 190C452 202 480 209 494 212L492 216C478 215 460 219 447 224L425 228Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b81b2d",
+            "path": "M577 140L572 162C569 174 567 184 561 194C552 204 524 209 509 212L511 216C526 215 545 219 562 224L580 228Z"
+          },
+          {
+            "type": "line",
+            "color": "#86101f",
+            "width": 1,
+            "path": "M447 224C460 219 478 215 492 216M562 224C545 219 526 215 511 216"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8d0f1f",
+            "path": "M497.4 226.6A4.6 4.6 0 1 0 506.6 226.6A4.6 4.6 0 1 0 497.4 226.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d5303f",
+            "path": "M498.0 226A3.9999999999999996 3.9999999999999996 0 1 0 506.0 226A3.9999999999999996 3.9999999999999996 0 1 0 498.0 226Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e65a66",
+            "path": "M499.3 225A1.6999999999999997 1.6999999999999997 0 1 0 502.7 225A1.6999999999999997 1.6999999999999997 0 1 0 499.3 225Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f2dfe5",
+            "width": 1.45,
+            "path": "M381.0 131.8L391.3 133.7M380.7 134.6L391.7 136.6M380.3 137.3L391.5 139.4M380.1 140.1L391.1 142.2M380.1 142.8L390.8 144.9M380.1 145.6L390.8 147.7M379.8 148.3L390.5 150.4M379.6 151.1L390.1 153.1M379.5 153.8L389.8 155.7M379.1 156.6L389.8 158.7M379.1 159.3L389.8 161.4M379.1 162.1L389.8 164.2M379.2 164.8L390.0 166.9M379.6 167.6L390.8 169.7M380.3 170.3L391.2 172.4M380.8 173.1L391.8 175.2M381.2 175.8L392.5 177.9M382.0 178.6L393.2 180.7M382.8 181.3L394.0 183.4M383.5 184.1L394.5 186.2M384.2 186.8L395.0 188.9M384.6 189.6L395.8 191.7M385.2 192.3L396.5 194.4M385.7 195.1L397.3 197.3M386.3 197.8L398.0 200.1M387.1 200.6L398.8 202.9M387.8 203.3L399.5 205.6M388.6 206.1L400.3 208.4M389.3 208.8L401.0 211.1M390.0 211.6L401.7 213.9M390.8 214.3L402.5 216.6M391.2 217.1L403.2 219.4M391.8 219.8L404.0 222.1M392.6 222.6L404.8 224.9M393.3 225.3L405.5 227.6M393.6 228.1L406.6 230.5M394.6 230.8L407.5 233.3M395.2 233.6L407.2 235.9M617.0 137.1L625.3 135.6M616.7 139.9L627.6 137.8M616.5 142.6L628.5 140.3M616.5 145.4L628.2 143.1M616.5 148.1L628.2 145.8M616.5 150.9L627.8 148.7M616.5 153.6L627.7 151.5M616.4 156.4L627.6 154.3M616.0 159.1L627.3 157.0M616.0 161.9L627.3 159.8M615.7 164.6L627.0 162.5M615.5 167.4L626.8 165.2M615.5 170.1L626.8 168.0M615.2 172.9L626.4 170.8M614.8 175.6L626.3 173.4M614.4 178.4L626.1 176.1M614.0 181.1L625.8 178.8M613.7 183.9L625.8 181.6M613.6 186.6L625.5 184.3M613.4 189.4L625.3 187.1M613.0 192.1L625.2 189.8M612.6 194.9L624.8 192.6M612.3 197.6L624.8 195.2M611.9 200.4L624.4 197.9M611.5 203.1L623.8 200.8M611.1 205.9L623.8 203.4M611.1 208.6L623.4 206.2M610.6 211.4L623.3 208.9M610.2 214.1L623.2 211.6M610.2 216.9L622.9 214.4M609.4 219.6L622.5 217.1M609.2 222.4L622.4 219.8M608.9 225.1L622.3 222.5M608.2 227.9L621.9 225.2M607.8 230.6L621.5 227.9M607.4 233.4L621.1 230.7"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#7d0c1b",
+            "path": "M391.9 226.5A4.6 4.6 0 1 0 401.1 226.5A4.6 4.6 0 1 0 391.9 226.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2b3b",
+            "path": "M392.5 226A4 4 0 1 0 400.5 226A4 4 0 1 0 392.5 226Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ec7480",
+            "path": "M394.2 225A1.3 1.3 0 1 0 396.8 225A1.3 1.3 0 1 0 394.2 225Z"
+          },
+          {
+            "type": "shape",
+            "color": "#7d0c1b",
+            "path": "M612.9 220.5A4.6 4.6 0 1 0 622.1 220.5A4.6 4.6 0 1 0 612.9 220.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2b3b",
+            "path": "M613.5 220A4 4 0 1 0 621.5 220A4 4 0 1 0 613.5 220Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ec7480",
+            "path": "M615.2 219A1.3 1.3 0 1 0 617.8 219A1.3 1.3 0 1 0 615.2 219Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c4182c",
+            "path": "M430 110H580V250H430Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1990-wales",
+            "x": 500,
+            "y": 415.3,
+            "width": 1764,
+            "height": 735
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d9b9c4",
+            "path": "M400 60H600V157H550L514 149L499 146L484 149L445 157H400Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1990-england-label-white",
+            "x": 499,
+            "y": 126,
+            "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3e4e8",
+            "path": "M487.5 152L502 145L502 148L490 155L490 166L487.5 166Z"
+          },
+          {
+            "type": "line",
+            "color": "#7d0a1a",
+            "width": 1.5,
+            "path": "M488 154V254"
+          },
+          {
+            "type": "line",
+            "color": "#ecd0d6",
+            "width": 1.4,
+            "path": "M489.8 210Q491 220 489 232"
+          },
+          {
+            "type": "line",
+            "color": "#8f0c1d",
+            "width": 1.3,
+            "path": "M488 254H546"
+          },
+          {
+            "type": "line",
+            "color": "#e4495b",
+            "width": 0.7,
+            "path": "M489 255.5H546"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b81b2d",
+            "path": "M425 90L430 100C433 112 438 124 446 133C456 142 480 147 493 149.500L491 153C478 153 464 155 452 161L432 165Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b81b2d",
+            "path": "M566 90L560 100C557 114 552 126 545 134C536 142 518 147 505 149.500L507 153C520 153 533 154 545 158L566 164Z"
+          },
+          {
+            "type": "line",
+            "color": "#86101f",
+            "width": 1,
+            "path": "M452 161C464 155 478 153 491 153M545 158C533 154 520 153 507 153"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8d0f1f",
+            "path": "M495.7 163.6A4.3 4.3 0 1 0 504.3 163.6A4.3 4.3 0 1 0 495.7 163.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d5303f",
+            "path": "M496.3 163A3.6999999999999997 3.6999999999999997 0 1 0 503.7 163A3.6999999999999997 3.6999999999999997 0 1 0 496.3 163Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e65a66",
+            "path": "M497.6 162A1.4 1.4 0 1 0 500.4 162A1.4 1.4 0 1 0 497.6 162Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f2dfe5",
+            "width": 1.3,
+            "path": "M385.7 82.9L393.0 84.3M384.1 85.4L393.0 87.1M383.7 87.9L392.6 89.6M383.7 90.4L392.3 92.0M383.8 92.9L392.3 94.5M384.7 95.4L392.3 96.8M384.7 97.9L392.3 99.4M384.4 100.4L392.3 102.0M384.4 102.9L392.4 104.5M384.4 105.4L392.9 107.0M384.4 107.9L393.0 109.5M384.4 110.4L393.5 112.2M384.5 112.9L394.4 114.9M385.0 115.4L395.0 117.4M386.0 117.9L395.9 119.9M387.0 120.4L396.6 122.3M387.8 122.9L397.2 124.7M388.4 125.4L398.3 127.4M389.3 127.9L399.3 129.9M390.3 130.4L400.3 132.4M391.2 132.9L401.2 134.9M391.7 135.4L401.7 137.4M392.7 137.9L402.7 139.9M393.7 140.4L403.7 142.4M394.8 142.9L404.7 144.9M395.7 145.4L405.7 147.4M396.3 147.9L406.2 149.9M397.1 150.4L406.7 152.3M397.9 152.9L407.4 154.8M398.5 155.4L408.4 157.4M399.5 157.9L409.4 159.9M400.1 160.4L410.0 162.4M400.8 162.9L410.8 164.9M401.8 165.4L411.8 167.4M402.3 167.9L412.8 169.9M403.2 170.4L413.4 172.4M404.0 172.9L414.2 174.9M404.5 175.4L414.7 177.3M405.4 177.9L412.9 179.3M597.0 84.5L606.3 82.7M597.5 87.0L606.3 85.4M597.7 89.5L605.9 87.9M597.9 92.0L605.6 90.5M598.3 94.5L605.7 93.1M598.3 97.0L606.2 95.4M598.3 99.5L606.7 97.9M598.3 102.0L607.0 100.4M598.2 104.5L607.0 102.9M597.8 107.0L607.0 105.2M597.3 109.5L606.6 107.7M596.8 112.0L606.1 110.2M596.2 114.5L605.5 112.7M595.2 117.0L605.1 115.0M594.6 119.5L604.6 117.5M594.1 122.0L604.1 120.0M593.6 124.5L603.5 122.5M592.5 127.0L602.5 125.0M591.9 129.5L601.9 127.5M591.4 132.0L601.4 130.0M590.8 134.5L600.8 132.5M589.9 137.0L599.8 135.0M589.3 139.5L599.2 137.5M588.7 142.0L598.7 140.0M588.2 144.5L598.2 142.5M587.8 147.0L597.7 145.0M587.2 149.5L597.2 147.5M586.4 152.0L596.4 150.0M585.6 154.5L595.5 152.5M585.0 157.0L595.0 155.0M584.5 159.5L594.5 157.5M584.0 162.0L594.0 160.0M583.4 164.5L593.5 162.5M582.3 167.0L593.0 165.0M581.9 169.5L592.5 167.5M581.4 172.0L592.0 170.0"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#7d0c1b",
+            "path": "M397.8 164.5A4.2 4.2 0 1 0 406.2 164.5A4.2 4.2 0 1 0 397.8 164.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2b3b",
+            "path": "M398.4 164A3.6 3.6 0 1 0 405.6 164A3.6 3.6 0 1 0 398.4 164Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ec7480",
+            "path": "M399.7 163A1.3 1.3 0 1 0 402.3 163A1.3 1.3 0 1 0 399.7 163Z"
+          },
+          {
+            "type": "shape",
+            "color": "#7d0c1b",
+            "path": "M587.3 160.5A4.2 4.2 0 1 0 595.7 160.5A4.2 4.2 0 1 0 587.3 160.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2b3b",
+            "path": "M587.9 160A3.6 3.6 0 1 0 595.1 160A3.6 3.6 0 1 0 587.9 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ec7480",
+            "path": "M589.2 159A1.3 1.3 0 1 0 591.8 159A1.3 1.3 0 1 0 589.2 159Z"
+          }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/w/wales/old-wales-football-shirt-s2812.html",
+    "https://www.oldfootballshirts.com/en/teams/w/wales/old-wales-football-shirt-s11235.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Main photo: a whole replica on a hanger, 1125 pixels wide; .2 is the same one closer and .3 is a match shirt with long sleeves, worn against Germany in 1991.",
+    "The crest is the printed one of the replica. Match shirts have it embroidered, with the same drawing. The dragon is traced from a close photo of the same printed badge on the next home shirt (.4), of another page, taller as in the main photo.",
+    "The print was drawn over the main photo. It repeats every 41 % of the width of the body, half a step lower each time. Its strongest shapes are where they are in the photo; the faint shards between them are approximate, because they change with the light.",
+    "The label is folded in every photo and cannot be read: the white Umbro one of those years is drawn.",
+    "The Umbro tape seen inside the neck of the match shirt is not on the replica and is left out.",
+    "The page dates it 1990-1991. The next home shirt, with the big dragon, is of 1992-94, so the season goes to 1992."
+  ]
+}

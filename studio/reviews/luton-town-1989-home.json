@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next299-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e93608d1ef870107",
+    "photo": "a00646301454d16b",
+    "shirt": "Luton Town 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next302-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e93608d1ef870107",
+    "photo": "a00646301454d16b",
+    "shirt": "Luton Town 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

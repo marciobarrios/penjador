@@ -1,0 +1,160 @@
+[
+  {
+    "reviewer": "first203-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "39ab18596ec93d3f",
+    "photo": "0df9373d3a97157b",
+    "shirt": "Hertha BSC 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second208-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "39ab18596ec93d3f",
+    "photo": "0df9373d3a97157b",
+    "shirt": "Hertha BSC 1999-00 home",
+    "found": [
+      "Crest: too small in both pictures (photo and 3d). On the real shirt the round patch is about 0.20 of the sponsor width (0.21 in the front close-up .3, 0.19-0.20 in photos 1, 2 and 7); in the photo render it is 0.177 and in 3d 0.171. Enlarge it by about 15%."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next211-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1e9144bd7b6e15b5",
+    "photo": "0df9373d3a97157b",
+    "shirt": "Hertha BSC 1999-00 home",
+    "found": [
+      "Crest (photo and 3d): the 'HerthaBSC' on the lower white half of the flag is set in a thin serif typeface; on the real patch (close-up, 4th photo) it is a bold rounded sans hand lettering, with taller letters filling the white half of the flag."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next213-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7c189e6a34715880",
+    "photo": "0df9373d3a97157b",
+    "shirt": "Hertha BSC 1999-00 home",
+    "found": [
+      "Collar, point of the V: the real one has a small raised hexagonal/diamond tab of blue rib sewn over the join of the two blue bands, above the white band (clear in photos 3 and 7); the generated one has only a thin vertical seam line, no tab (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next214-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cc1989ec310f34a9",
+    "photo": "0df9373d3a97157b",
+    "shirt": "Hertha BSC 1999-00 home",
+    "found": [
+      "Maker, both pictures: the real Nike swoosh is embroidered in dark navy with an almost black edge (main photo, photos 3, 7 and 8), clearly darker than the stripes; the generated one is a flat bright royal blue, the same as the stripes. Make it darker navy with a thin dark outline."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next216-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5af33351864e583c",
+    "photo": "0df9373d3a97157b",
+    "shirt": "Hertha BSC 1999-00 home",
+    "found": [
+      "Collar (both pictures, more in photo): the real V-neck is narrow, barely wider than the central blue stripe (about 1.1-1.2 stripe widths, about half the sponsor width); ours spreads well into the white stripes (photo about 1.8 stripe widths and 0.75 of sponsor width, 3d about 1.5 and 0.63). The V opening should be narrower."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next219-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5af33351864e583c",
+    "photo": "0df9373d3a97157b",
+    "shirt": "Hertha BSC 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second221-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5af33351864e583c",
+    "photo": "0df9373d3a97157b",
+    "shirt": "Hertha BSC 1999-00 home",
+    "found": [
+      "Collar, photo picture: near both shoulders the white band around the V stops short in a hard-edged step and the blue collar sticks out sideways as a flat ledge/wing (both sides, around the top of the V). On the real shirt (photo 3) the white band runs smoothly alongside the blue one up to the shoulder, as it does in the 3D picture."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next224-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0617cbe7ddfb008c",
+    "photo": "0df9373d3a97157b",
+    "shirt": "Hertha BSC 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next225-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0617cbe7ddfb008c",
+    "photo": "0df9373d3a97157b",
+    "shirt": "Hertha BSC 1999-00 home",
+    "found": [
+      "Sleeves (photo and 3d): the white stripe along the top of each sleeve is too narrow. Real: about 0.11-0.12 of the chest width, covering about 35-40% of the sleeve end (photos 8 and 1, both sleeves). Ours: about 0.07-0.09 of the chest, about 20% of the sleeve end. Widen it, keeping it joined to the shoulder."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next228-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5fad3b8d2962c924",
+    "photo": "0df9373d3a97157b",
+    "shirt": "Hertha BSC 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next230-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5fad3b8d2962c924",
+    "photo": "0df9373d3a97157b",
+    "shirt": "Hertha BSC 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

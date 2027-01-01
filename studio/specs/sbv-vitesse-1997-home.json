@@ -1,0 +1,431 @@
+{
+  "id": "sbv-vitesse-1997-home",
+  "team": "SBV Vitesse",
+  "season": "1997-98",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Lotto",
+    "sponsor": "NUON",
+    "colors": ["yellow", "black"],
+    "pattern": "stripes"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5d33c"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#17181f",
+      "bars": [
+        [246.5, 55],
+        [354.5, 55],
+        [462.5, 55],
+        [570.5, 55],
+        [678.5, 55]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#17181f",
+      "path": "M344.7 254.1H630.9V393.9H344.7Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f5d33c",
+      "path": "M346.9 256.2H490.0V391.8H346.9Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1997-vitesse",
+      "color": "#17181f",
+      "opacity": 0.15
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/lotto-1997-vitesse",
+      "color": "#d9d3b0",
+      "opacity": 0.085
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5d33c"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#17181f",
+      "at": [-6],
+      "width": 60
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#17181f",
+      "at": [92],
+      "width": 48
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#17181f",
+      "at": [205],
+      "width": 80
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/lotto-1997-vitesse",
+          "color": "#17181f",
+          "opacity": 0.15,
+          "moved": {
+            "from": [476, 400],
+            "to": [125, 160],
+            "rotate": 79.4
+          }
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/lotto-1997-vitesse",
+          "color": "#d9d3b0",
+          "opacity": 0.085,
+          "moved": {
+            "from": [476, 400],
+            "to": [125, 160],
+            "rotate": 79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/lotto-1997-vitesse",
+          "color": "#17181f",
+          "opacity": 0.15,
+          "moved": {
+            "from": [476, 400],
+            "to": [850, 160],
+            "rotate": -79.4
+          }
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/lotto-1997-vitesse",
+          "color": "#d9d3b0",
+          "opacity": 0.085,
+          "moved": {
+            "from": [476, 400],
+            "to": [850, 160],
+            "rotate": -79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#17181f",
+      "at": [13],
+      "width": 26
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#e9c15a",
+      "at": [4],
+      "width": 13
+    }
+  ],
+  "collar": {
+    "color": "#121116",
+    "trims": [
+      {
+        "from": 0.67,
+        "to": 0.765,
+        "color": "#e9c15a"
+      },
+      {
+        "from": 0.85,
+        "to": 1.03,
+        "color": "#e9c15a"
+      }
+    ],
+    "stand": {
+      "color": "#121116"
+    },
+    "placket": "#f5d33c",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8c979f",
+            "path": "M470 145H522V288H470Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/lotto-1996-croatia-label",
+            "x": 494,
+            "y": 173,
+            "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5d33c",
+            "path": "M451 248H541V312H451Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17181f",
+            "path": "M469 288H523V318H469Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efe6b4",
+            "path": "M426 151H566V232H426Z"
+          },
+          {
+            "type": "line",
+            "color": "#26272d",
+            "width": 4.1,
+            "path": "M488.2 296V311M497.2 296V311M506 296V311M514.9 296V311"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#efca38",
+            "path": "M435 203L455 206Q476 212 501 227Q526 212 549 206L565 212L518 288H474Z"
+          },
+          {
+            "type": "line",
+            "color": "#d9b52c",
+            "width": 4.5,
+            "path": "M501 227Q483 236 463 256"
+          },
+          {
+            "type": "line",
+            "color": "#a98f22",
+            "width": 1.5,
+            "path": "M501 227Q483 236 463 256"
+          },
+          {
+            "type": "line",
+            "color": "#b89b2a",
+            "width": 0.9,
+            "path": "M455 206Q476 212 501 227Q526 212 549 206"
+          },
+          {
+            "type": "shape",
+            "color": "#121116",
+            "path": "M429 208Q447.0 248.0 455 288H471Q463.0 248.0 445 208Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e9c15a",
+            "path": "M445 208Q463.0 248.0 471 288H481Q473.0 248.0 455 208Z"
+          },
+          {
+            "type": "shape",
+            "color": "#121116",
+            "path": "M575 208Q551.0 248.0 537 288H521Q535.0 248.0 559 208Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e9c15a",
+            "path": "M559 208Q535.0 248.0 521 288H511Q525.0 248.0 549 208Z"
+          },
+          {
+            "type": "line",
+            "color": "#a98f22",
+            "width": 0.8,
+            "path": "M423 211L450 293L469 292M523 292L542 293L581 211"
+          },
+          {
+            "type": "line",
+            "color": "#3a3b44",
+            "width": 0.8,
+            "path": "M469 292H523"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8c979f",
+            "path": "M477 100H529V220H477Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/lotto-1996-croatia-label",
+            "x": 501,
+            "y": 128,
+            "width": 31
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f5d33c",
+            "path": "M458 180H548V244H458Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17181f",
+            "path": "M475.5 220H530.5V250H475.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#efe6b4",
+            "path": "M433 92H573V172H433Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#efca38",
+            "path": "M432 143L452 146Q476 151 502 166Q526 151 547 146L563 152L525 220H481Z"
+          },
+          {
+            "type": "line",
+            "color": "#d9b52c",
+            "width": 4.5,
+            "path": "M502 166Q485 173 467 190"
+          },
+          {
+            "type": "line",
+            "color": "#a98f22",
+            "width": 1.5,
+            "path": "M502 166Q485 173 467 190"
+          },
+          {
+            "type": "line",
+            "color": "#b89b2a",
+            "width": 0.9,
+            "path": "M452 146Q476 151 502 166Q526 151 547 146"
+          },
+          {
+            "type": "shape",
+            "color": "#121116",
+            "path": "M426 149Q449.0 184.5 462 220H478Q465.0 184.5 442 149Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e9c15a",
+            "path": "M442 149Q465.0 184.5 478 220H488Q475.0 184.5 452 149Z"
+          },
+          {
+            "type": "shape",
+            "color": "#121116",
+            "path": "M573 149Q553.5 184.5 544 220H528Q537.5 184.5 557 149Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e9c15a",
+            "path": "M557 149Q537.5 184.5 528 220H518Q527.5 184.5 547 149Z"
+          },
+          {
+            "type": "line",
+            "color": "#a98f22",
+            "width": 0.8,
+            "path": "M420 152L457 225L475.5 224M530.5 224L549 225L579 152"
+          },
+          {
+            "type": "line",
+            "color": "#3a3b44",
+            "width": 0.8,
+            "path": "M475.5 224H530.5"
+          }
+        ]
+      },
+      {
+        "on": ["body", "placket", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1d24",
+            "path": "M485 220.3H495V228H485Z"
+          },
+          {
+            "type": "line",
+            "color": "#3a3b44",
+            "width": 0.8,
+            "path": "M485 224H495"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#efe6b4",
+  "pieces": [
+    {
+      "piece": "makers/lotto-1993",
+      "x": 391,
+      "y": 196,
+      "width": 40,
+      "color": "#f4f3ee"
+    },
+    {
+      "piece": "crests/vitesse-1997",
+      "x": 596,
+      "y": 197,
+      "width": 49
+    },
+    {
+      "piece": "sponsors/nuon-1997-vitesse",
+      "x": 486.2,
+      "y": 325.1,
+      "width": 256.0
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/v/vitesse-arnhem/old-vitesse-arnhem-football-shirt-s82476.html",
+    "https://www.oldfootballshirts.com/en/teams/v/vitesse-arnhem/old-vitesse-arnhem-football-shirt-s5188.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The main photo says 1997 to 1999 and the second one, a signed shirt, 1998-99: it is the same shirt. The first season is used. The second photo is flat and gives the sizes; the signatures are left out.",
+    "The collar folds over a black band with a yellow ribbed edge, and two flaps of yellow cloth that cross close the neck: their upper edge makes a shallow V, with the seam of the overlap going down to the left. The template has an open V there, so it is drawn over it.",
+    "The woven pattern is redrawn from both photos: circles with VITESSE, turned over in every second row, stripes, and columns between the circles whose tiny lettering cannot be read in the photos. They are drawn as VITESSE and stars.",
+    "The crest is the one of Wikipedia with the colours and the black edge of the shirt. The label of the neck is the Lotto one of those years, already in the library: in the photo it is only 20 pixels wide."
+  ],
+  "smoothed": {
+    "photo": [[440, 215, 125, 100]],
+    "3d": [[445, 150, 115, 95]]
+  }
+}

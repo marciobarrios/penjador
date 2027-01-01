@@ -1,0 +1,436 @@
+{
+  "id": "1-fc-nurnberg-1997-home",
+  "team": "1. FC Nürnberg",
+  "season": "1997-98",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "ARO",
+    "colors": ["red", "black", "white"],
+    "pattern": "solid"
+  },
+  "status": "approved",
+  "cut": "crew",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#cb142e"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#7d0716",
+      "start": -449,
+      "every": 24,
+      "width": 2.2,
+      "opacity": 0.29
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#7d0716",
+      "start": -444.4,
+      "every": 24,
+      "width": 2.2,
+      "opacity": 0.29
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#7d0716",
+      "start": -439.8,
+      "every": 24,
+      "width": 2.2,
+      "opacity": 0.29
+    },
+    {
+      "type": "shape",
+      "color": "#17171b",
+      "path": "M646.3 72.0L838.0 121.8L861.7 800.0L671.7 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M712.9 89.3L715.1 89.9L739.9 800.0L737.7 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M717.5 90.5L719.7 91.1L744.5 800.0L742.3 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M722.2 91.7L724.4 92.3L749.1 800.0L746.9 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M737.1 95.6L739.3 96.2L763.9 800.0L761.7 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M741.7 96.8L744.0 97.4L768.5 800.0L766.3 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M746.4 98.0L748.6 98.6L773.1 800.0L770.9 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M761.3 101.9L763.5 102.4L787.9 800.0L785.7 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M766.0 103.1L768.2 103.6L792.5 800.0L790.3 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M770.6 104.3L772.8 104.9L797.1 800.0L794.9 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M785.5 108.2L787.8 108.7L811.9 800.0L809.7 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M790.2 109.4L792.4 109.9L816.5 800.0L814.3 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M794.8 110.6L797.0 111.1L821.1 800.0L818.9 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M809.8 114.4L812.0 115.0L835.9 800.0L833.7 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M814.4 115.6L816.6 116.2L840.5 800.0L838.3 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#27272c",
+      "path": "M819.0 116.9L821.3 117.4L845.1 800.0L842.9 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f3f2ee",
+      "path": "M657.4 74.9L670.0 78.2L695.2 800.0L682.7 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f3f2ee",
+      "path": "M678.6 80.4L691.2 83.7L716.2 800.0L703.7 800.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f3f2ee",
+      "path": "M699.8 85.9L712.4 89.2L737.2 800.0L724.7 800.0Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#cb142e"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 487,
+        "width": 938
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#17171b"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "group",
+          "clip": {
+            "x": -450,
+            "width": 937
+          },
+          "layers": [
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#7d0716",
+              "start": 1.0,
+              "every": 28.0,
+              "width": 2.6,
+              "opacity": 0.29
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#7d0716",
+              "start": 6.4,
+              "every": 28.0,
+              "width": 2.6,
+              "opacity": 0.29
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#7d0716",
+              "start": 11.7,
+              "every": 28.0,
+              "width": 2.6,
+              "opacity": 0.29
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": {
+            "x": 487,
+            "width": 938
+          },
+          "layers": [
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#33343b",
+              "start": 1.0,
+              "every": 28.1,
+              "width": 2.6,
+              "opacity": 0.45
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#33343b",
+              "start": 6.4,
+              "every": 28.1,
+              "width": 2.6,
+              "opacity": 0.45
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#33343b",
+              "start": 11.8,
+              "every": 28.1,
+              "width": 2.6,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1997-nurnberg-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": {
+            "x": -450,
+            "width": 937
+          },
+          "layers": [
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#7d0716",
+              "start": 1.0,
+              "every": 32.3,
+              "width": 3.0,
+              "opacity": 0.29
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#7d0716",
+              "start": 7.2,
+              "every": 32.3,
+              "width": 3.0,
+              "opacity": 0.29
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#7d0716",
+              "start": 13.4,
+              "every": 32.3,
+              "width": 3.0,
+              "opacity": 0.29
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": {
+            "x": 487,
+            "width": 938
+          },
+          "layers": [
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#33343b",
+              "start": 1.0,
+              "every": 32.6,
+              "width": 3.0,
+              "opacity": 0.45
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#33343b",
+              "start": 7.2,
+              "every": 32.6,
+              "width": 3.0,
+              "opacity": 0.45
+            },
+            {
+              "type": "pinstripes",
+              "direction": "sleeve",
+              "color": "#33343b",
+              "start": 13.5,
+              "every": 32.6,
+              "width": 3.0,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1997-nurnberg-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": -450,
+        "width": 937
+      },
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#7d0716",
+          "at": [15],
+          "width": 1.1,
+          "opacity": 0.7
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 487,
+        "width": 938
+      },
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#4a4b52",
+          "at": [15],
+          "width": 1.1,
+          "opacity": 0.7
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#17171b",
+    "stand": {
+      "color": "#151519"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1997-nurnberg-label",
+            "x": 500,
+            "y": 175.3,
+            "width": 36
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1997-nurnberg-label",
+            "x": 500,
+            "y": 132.6,
+            "width": 26
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#b81229",
+  "pieces": [
+    {
+      "piece": "crests/1-fc-nurnberg-1997-tonal",
+      "x": 368,
+      "y": 246,
+      "width": 212
+    },
+    {
+      "piece": "makers/adidas-word-1995-newcastle",
+      "x": 490,
+      "y": 184,
+      "width": 86,
+      "color": "#f3f2ee"
+    },
+    {
+      "piece": "crests/1-fc-nurnberg-1997",
+      "x": 490,
+      "y": 250,
+      "width": 85
+    },
+    {
+      "piece": "sponsors/aro-1997-nurnberg",
+      "x": 503,
+      "y": 371,
+      "width": 238
+    },
+    {
+      "piece": "makers/adidas-1997-nurnberg-tag",
+      "x": 318,
+      "y": 672,
+      "width": 47,
+      "height": 44
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/n/nurnberg/old-nurnberg-football-shirt-s43779.html"],
+  "differences": [],
+  "notes": [
+    "Photo 3 is the shirt of the next season, the same with another sponsor (VIAG Interkom). It is only used for the cloth and the collar.",
+    "The sponsor and the crests are larger or smaller against the chest from one size of shirt to another (the sponsor is 39% of the chest in the main photo and 47% or more in the others): they are drawn near the main photo.",
+    "The red of the main photo is pinker because of the flash: the one of photos 2, 4 and 8 is used.",
+    "The large tonal crest goes higher or lower in each copy, because the cloth was cut from a roll. The small ones that some copies have at the side seam of the body are left out.",
+    "The cloth of the sleeves has its thin stripes along the sleeve, and the small crests turn with them: a row with the top towards the shoulder and the next one towards the cuff (photo 8, and the main photo enlarged)."
+  ]
+}

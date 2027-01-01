@@ -1,0 +1,81 @@
+[
+  {
+    "reviewer": "next236-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dde1170b1f3abd9e",
+    "photo": "9900a70d6005b517",
+    "shirt": "SK Rapid Wien 1996-97 home",
+    "found": [
+      "Collar, viewer's right leaf (photo and 3d): the green arrow motifs are turned the wrong way. On the real shirt their stems point down towards the collar tip and the two arms open up towards the shoulder (the band runs on around the neck, photos 1 and 7); the generated ones have stem up and arms down, like the left leaf. The left leaf is right.",
+      "Placket under the collar (photo and 3d): the real one is a long straight white placket with stitched side edges, one green button centred at its top and a closed stitched rectangle at the bottom, about level with the bottom of the DIADORA patch, with vertical green Diadora lettering and logo along it. The generated one is a short grey-outlined shape like a folded flap, ending well above, with the button off to the right and broken lettering reading 'ra do Dia'."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next242-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "5f442f9d75e16340",
+    "photo": "9900a70d6005b517",
+    "shirt": "SK Rapid Wien 1996-97 home",
+    "found": [
+      "sleeve shoulder tape on the viewer's left sleeve (photo and 3d): the repeated motif is mirrored. In the real shirt (photos 1 and 4, tape seen with its outer edge up) the longer arm of each chevron points down-left and the thin sliver leans like '/', the same as on the right sleeve; in ours the longer arm points down-right. The right sleeve is correct."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next244-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0a2f9e2eeb5bdcc3",
+    "photo": "9900a70d6005b517",
+    "shirt": "SK Rapid Wien 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next245-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0a2f9e2eeb5bdcc3",
+    "photo": "9900a70d6005b517",
+    "shirt": "SK Rapid Wien 1996-97 home",
+    "found": [
+      "Sleeve/shoulder tape motif (both): the real shirt repeats a leaf-like Y, two pointed blades that join a tapering stem (clear in photo 7); ours is an angular chevron of two blocky legs plus a separate small triangle, so the stem is detached and it reads as broken arrows. Redraw the motif as one joined Y with pointed leaves."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next248-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0475b3acf11a9b8f",
+    "photo": "9900a70d6005b517",
+    "shirt": "SK Rapid Wien 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next250-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0475b3acf11a9b8f",
+    "photo": "9900a70d6005b517",
+    "shirt": "SK Rapid Wien 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

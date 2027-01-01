@@ -1,0 +1,464 @@
+{
+  "id": "boavista-2000-home",
+  "team": "Boavista",
+  "season": "2000-01",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Puma",
+    "sponsor": "Montepio Geral",
+    "colors": ["white", "black"],
+    "pattern": "checks"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-2000-boavista-checks-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-2000-boavista-checks-3d"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-2000-boavista-checks-sleeves"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#17161b",
+          "at": [0],
+          "width": 86
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#eba91c",
+          "at": [47.1],
+          "width": 11.2
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/puma-2000-boavista-checks-sleeves"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#17161b",
+          "at": [0],
+          "width": 86
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#eba91c",
+          "at": [47.1],
+          "width": 11.2
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#8e8d96",
+      "width": 0.8
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-2000-boavista-checks-sleeves"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#17161b",
+      "at": [0],
+      "width": 86
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#eba91c",
+      "at": [47.1],
+      "width": 11.2
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#eba91c",
+          "path": "M222.5 130.8L21 168.2L21.7 171.8L186.5 141.2L222.5 131.8Z"
+        },
+        {
+          "type": "shape",
+          "color": "#eba91c",
+          "path": "M752.5 130.8L954 168.2L953.3 171.8L788.5 141.2L752.5 131.8Z"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#17161b",
+    "trims": [
+      {
+        "from": 0.515,
+        "to": 0.695,
+        "color": "#eba91c"
+      },
+      {
+        "from": 0.695,
+        "to": 0.835,
+        "color": "#f4f3f4"
+      },
+      {
+        "from": 0.915,
+        "to": 1.01,
+        "color": "#a88a24"
+      }
+    ],
+    "stand": {
+      "color": "#17161b"
+    },
+    "placket": "#17161b"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17161b",
+            "path": "M380 60H640V450H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e5e8",
+            "path": "M380 60H640V450H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-2000-boavista-neck-label",
+            "x": 501,
+            "y": 175,
+            "width": 62
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1a20",
+            "path": "M433 208Q503 211 573 208L573 420H433Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#121116",
+            "path": "M433.3 213L476 311L491 311L448.3 213Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eba91c",
+            "path": "M448.3 213L491 311L503 311L460.3 213Z"
+          },
+          {
+            "type": "shape",
+            "color": "#121116",
+            "path": "M575 205L515 311L530 311L590 205Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eba91c",
+            "path": "M563 205L503 311L515 311L575 205Z"
+          },
+          {
+            "type": "line",
+            "color": "#a8780f",
+            "width": 0.9,
+            "path": "M503 311.0L563.0 205.0"
+          },
+          {
+            "type": "line",
+            "color": "#07070a",
+            "width": 1.2,
+            "path": "M476 312H530"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/puma-cat",
+            "x": 502,
+            "y": 236,
+            "width": 44,
+            "color": "#eceaec"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17161b",
+            "path": "M419 66H427V84H419Z"
+          },
+          {
+            "type": "shape",
+            "color": "#17161b",
+            "path": "M563 69H569V79H563Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17161b",
+            "path": "M380 60H640V450H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e5e8",
+            "path": "M380 60H640V450H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-2000-boavista-neck-label",
+            "x": 499.5,
+            "y": 131.5,
+            "width": 52
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1a20",
+            "path": "M431 155Q501 158 571 155L571 420H431Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#121116",
+            "path": "M433.4 160L475 232.6L489.7 232.6L448.09999999999997 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eba91c",
+            "path": "M448.09999999999997 160L489.7 232.6L501 232.6L459.4 160Z"
+          },
+          {
+            "type": "shape",
+            "color": "#121116",
+            "path": "M558.5 149L512.3 232.6L527 232.6L573.2 149Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eba91c",
+            "path": "M547.2 149L501 232.6L512.3 232.6L558.5 149Z"
+          },
+          {
+            "type": "line",
+            "color": "#a8780f",
+            "width": 0.9,
+            "path": "M501 232.6L547.2 149.0"
+          },
+          {
+            "type": "line",
+            "color": "#07070a",
+            "width": 1.2,
+            "path": "M475 233.6H527"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/puma-cat",
+            "x": 500,
+            "y": 175,
+            "width": 38,
+            "color": "#eceaec"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e6e5e8",
+  "pieces": [
+    {
+      "piece": "makers/puma-cat",
+      "x": 251.9,
+      "y": 90.2,
+      "width": 37,
+      "rotate": 75.3,
+      "color": "#efedef"
+    },
+    {
+      "piece": "makers/puma-cat",
+      "x": 723.1,
+      "y": 90.2,
+      "width": 37,
+      "rotate": -75.3,
+      "color": "#efedef"
+    },
+    {
+      "piece": "makers/puma-cat",
+      "x": 310.9,
+      "y": 74.8,
+      "width": 37,
+      "rotate": 75.3,
+      "color": "#efedef"
+    },
+    {
+      "piece": "makers/puma-cat",
+      "x": 664.1,
+      "y": 74.8,
+      "width": 37,
+      "rotate": -75.3,
+      "color": "#efedef"
+    },
+    {
+      "piece": "makers/puma-cat",
+      "x": 341,
+      "y": 251,
+      "width": 58,
+      "color": "#d3203c"
+    },
+    {
+      "piece": "crests/boavista-2000",
+      "x": 636,
+      "y": 268,
+      "width": 49
+    },
+    {
+      "piece": "sponsors/montepio-geral-2000-boavista",
+      "x": 493,
+      "y": 338,
+      "width": 286,
+      "color": "#1c1d24"
+    },
+    {
+      "piece": "makers/puma-2000-boavista-label",
+      "x": 331,
+      "y": 691,
+      "width": 76,
+      "height": 38
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "makers/puma-cat",
+      "x": 53.3,
+      "y": 130.0,
+      "width": 37,
+      "rotate": 79.4,
+      "color": "#efedef"
+    },
+    {
+      "piece": "makers/puma-cat",
+      "x": 921.7,
+      "y": 130.0,
+      "width": 37,
+      "rotate": -79.4,
+      "color": "#efedef"
+    },
+    {
+      "piece": "makers/puma-cat",
+      "x": 112.3,
+      "y": 118.9,
+      "width": 37,
+      "rotate": 79.4,
+      "color": "#efedef"
+    },
+    {
+      "piece": "makers/puma-cat",
+      "x": 862.7,
+      "y": 118.9,
+      "width": 37,
+      "rotate": -79.4,
+      "color": "#efedef"
+    },
+    {
+      "piece": "makers/puma-cat",
+      "x": 171.3,
+      "y": 107.9,
+      "width": 37,
+      "rotate": 79.4,
+      "color": "#efedef"
+    },
+    {
+      "piece": "makers/puma-cat",
+      "x": 803.7,
+      "y": 107.9,
+      "width": 37,
+      "rotate": -79.4,
+      "color": "#efedef"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/b/boavista/old-boavista-football-shirt-s10237.html",
+    "https://www.oldfootballshirts.com/en/teams/b/boavista/old-boavista-football-shirt-s19933.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The body of the template is shorter than the real shirt. To keep its nine rows of checks they are a little lower than wide, and the last one is cut.",
+    "The badge of the league on a sleeve is left out: only the shirts of the players have it.",
+    "The tape of the shoulders goes over to the back in the real shirt, so that its second gold line is behind and is not seen here. It is drawn a little lower than in the photos, and its pumas smaller than the real ones, to show them whole: at their size the edge of the shoulder would cut them, as in photo 2.",
+    "The pumas lie across the tape, not along it: photos 3 and 7 show it, and in photos 4, 5, 6 and 8 they stand upright on the hanging sleeves. Their heads are towards the back on the sleeve at the left and towards the front on the one at the right.",
+    "The shine of the replica of photos 4 and 6, with a pattern woven in the cloth, is left out: the main photo and photo 2 have plain cloth."
+  ]
+}

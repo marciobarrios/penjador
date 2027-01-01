@@ -1,0 +1,67 @@
+[
+  {
+    "reviewer": "next271-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a02a8d8e2f52261a",
+    "photo": "a3b3d96d6102cfcc",
+    "shirt": "Colo-Colo 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next273-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a02a8d8e2f52261a",
+    "photo": "a3b3d96d6102cfcc",
+    "shirt": "Colo-Colo 1995-96 home",
+    "found": [
+      "Dark colour (sleeve and shoulder print, Nike logos on chest and collar, bar over crest): in photos 1, 2 and 3 it is a very dark maroon/wine (photo 2, neutral light: clearly reddish, and a different shirt from photo 1); only the small action picture looks black. Generated is a neutral black in both photo and 3d. Check the catalogue colours too (white, black).",
+      "Hem label (AUTHENTIC NIKE REPLICA): real is a wide rectangle, about 1.6:1 (about 0.147 x 0.095 of chest); generated is squarer, about 1.4:1 (photo about 0.16 x 0.117; 3d 0.14 x 0.094). Make it flatter in both."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next275-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a454eae7eb6e084d",
+    "photo": "a3b3d96d6102cfcc",
+    "shirt": "Colo-Colo 1995-96 home",
+    "found": [
+      "Crest head (photo and 3d): the real Colo Colo chief has a detailed profile (open eye and brow, hooked nose, mouth, chin) and long hair in separate strands with reddish-brown highlights that spreads wide behind the neck down to the red band; ours is a flat orange face with a closed-eye line and a narrow solid black hair shape. Redraw the head from the main photo."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next277-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ef9a064d0c1d246d",
+    "photo": "a3b3d96d6102cfcc",
+    "shirt": "Colo-Colo 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next279-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ef9a064d0c1d246d",
+    "photo": "a3b3d96d6102cfcc",
+    "shirt": "Colo-Colo 1995-96 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

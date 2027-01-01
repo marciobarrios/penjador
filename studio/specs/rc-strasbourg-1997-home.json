@@ -1,0 +1,232 @@
+{
+  "id": "rc-strasbourg-1997-home",
+  "team": "RC Strasbourg Alsace",
+  "season": "1997-98",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "Radiateur Adler",
+    "colors": ["skyblue", "white"],
+    "pattern": "hoops"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#86bce6"
+    },
+    {
+      "type": "bars",
+      "direction": "horizontal",
+      "color": "#f6f5f1",
+      "bars": [
+        [235.3, 43.9],
+        [337.4, 62.4],
+        [459.0, 79.2],
+        [593.2, 500]
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#86bce6",
+          "path": "M258.8 231.2L257.9 235.2L253.5 256.8L248.8 279.1L247.9 282.1L187.9 282.1L198.8 231.2Z"
+        },
+        {
+          "type": "shape",
+          "color": "#86bce6",
+          "path": "M734.0 231.1L734.8 235.1L737.9 256.5L743.3 278.4L744.1 281.4L804.1 281.4L794.0 231.1Z"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1c2333",
+      "at": [13, 37, 61],
+      "width": 15.1
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f5f1",
+      "at": [13, 37, 61],
+      "width": 12.5
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#86bce6"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#5f9ccb",
+      "at": [19],
+      "width": 1
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1c2333",
+      "at": [13, 37, 61],
+      "width": 15.1
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f6f5f1",
+      "at": [13, 37, 61],
+      "width": 12.5
+    }
+  ],
+  "collar": {
+    "color": "#86bce6",
+    "trims": [
+      {
+        "from": 0.65,
+        "to": 0.728,
+        "color": "#f6f5f1"
+      },
+      {
+        "from": 0.773,
+        "to": 0.851,
+        "color": "#f6f5f1"
+      },
+      {
+        "from": 0.905,
+        "to": 1.01,
+        "color": "#f6f5f1"
+      }
+    ],
+    "placket": "#86bce6",
+    "stand": {
+      "color": "#7fb4de"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1997-strasbourg-label",
+            "x": 512,
+            "y": 182,
+            "width": 33,
+            "rotate": -4
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-rangers-ribs-photo",
+            "x": 500,
+            "y": 150,
+            "width": 280,
+            "color": "#5f9acb"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-rangers-ribs-back-photo",
+            "x": 500,
+            "y": 150,
+            "width": 280,
+            "color": "#5f9acb"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-word",
+            "x": 500,
+            "y": 314,
+            "width": 86,
+            "color": "#10141f"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1997-strasbourg-label",
+            "x": 507,
+            "y": 135,
+            "width": 31,
+            "rotate": -4
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-rangers-ribs-3d",
+            "x": 500,
+            "y": 150,
+            "width": 280,
+            "color": "#5f9acb"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-rangers-ribs-back-3d",
+            "x": 500,
+            "y": 150,
+            "width": 280,
+            "color": "#5f9acb"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-word",
+            "x": 507,
+            "y": 244,
+            "width": 82,
+            "color": "#10141f"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e6e8ea",
+  "pieces": [
+    {
+      "piece": "crests/rc-strasbourg-1997",
+      "x": 632,
+      "y": 258.8,
+      "width": 70.5
+    },
+    {
+      "piece": "sponsors/radiateur-adler-1997-strasbourg",
+      "x": 490.0,
+      "y": 373.3,
+      "width": 314
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/s/strasbourg/old-strasbourg-football-shirt-s33262.html"],
+  "differences": [],
+  "notes": [
+    "The neck is drawn open, as in the main photo; another photo has it buttoned up, with one blue button under the collar.",
+    "Another photo of the same page has a different round crest and a patch of a second sponsor (Mise au Green) on the chest: a later version of the shirt. This one has the crest of the main photo.",
+    "The words of the crest and the neck label (its small print and the order of its flags) are too small to read well in the photos."
+  ]
+}

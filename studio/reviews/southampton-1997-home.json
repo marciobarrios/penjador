@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "next271-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9b2fac53272df9b3",
+    "photo": "1be84848511f22fb",
+    "shirt": "Southampton 1997-99 home",
+    "found": [
+      "Crest ball (both, photo and 3d): the real ball under the halo is a white football with a black centre pentagon and black patches round its rim (white dominates). Ours is mostly black with a white flower/star-shaped ring around a black centre, so it reads as a white star on a black ball. Redraw it: white ball, black centre pentagon, separate black patches at the edge, thin seams."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next273-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3d1d77e85f5f66e4",
+    "photo": "1be84848511f22fb",
+    "shirt": "Southampton 1997-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next275-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3d1d77e85f5f66e4",
+    "photo": "1be84848511f22fb",
+    "shirt": "Southampton 1997-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

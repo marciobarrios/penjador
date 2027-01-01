@@ -1,0 +1,106 @@
+{
+  "id": "fc-dynamo-kyiv-2001-home",
+  "team": "FC Dynamo Kyiv",
+  "season": "2001-02",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "Prominvestbank",
+    "colors": ["white", "navy"],
+    "pattern": "solid"
+  },
+  "status": "approved",
+  "cut": "crew",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f1f2ef"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f1f2ef"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#262860",
+          "path": "M7.6 130.4L118.1 109.7L120.4 126.6L10.8 147.1ZM13.2 159.9L122.2 139.5L124.5 156.3L16.3 176.6ZM18.7 189.4L126.2 169.2L128.5 186.1L21.8 206.1ZM967.4 130.4L856.9 109.7L854.6 126.6L964.2 147.1ZM961.8 159.9L852.8 139.5L850.5 156.3L958.7 176.6ZM956.3 189.4L848.8 169.2L846.5 186.1L953.2 206.1Z"
+        },
+        {
+          "type": "line",
+          "color": "#c6c9ca",
+          "width": 1.3,
+          "path": "M117.1 79.4L122.5 119.1L128.7 173.9L129.2 178.1L128.9 182.4L128.0 186.4L126.4 190.1L124.2 193.3L121.5 195.9L118.4 197.7L115.1 198.8L92.0 206.2L24.7 221.8M857.9 79.4L852.5 119.1L846.3 173.9L845.8 178.1L846.1 182.4L847.0 186.4L848.6 190.1L850.8 193.3L853.5 195.9L856.6 197.7L859.9 198.8L883.0 206.2L950.3 221.8"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#262860",
+          "path": "M7.4 129.4L118.0 108.7L120.6 128.1L11.0 148.6ZM13.5 161.9L122.4 141.5L125.1 160.8L17.1 181.0ZM19.6 194.3L126.9 174.2L129.5 193.6L23.2 213.5ZM967.6 129.4L857.0 108.7L854.4 128.1L964.0 148.6ZM961.5 161.9L852.6 141.5L849.9 160.8L957.9 181.0ZM955.4 194.3L848.1 174.2L845.5 193.6L951.8 213.5Z"
+        },
+        {
+          "type": "line",
+          "color": "#c6c9ca",
+          "width": 1.3,
+          "path": "M116.9 78.4L122.3 118.1L130.1 181.2L130.5 185.5L130.3 189.8L129.4 193.8L127.8 197.5L125.6 200.7L122.9 203.3L119.8 205.1L116.4 206.2L93.4 213.5L26.1 229.2M858.1 78.4L852.7 118.1L844.9 181.2L844.5 185.5L844.7 189.8L845.6 193.8L847.2 197.5L849.4 200.7L852.1 203.3L855.2 205.1L858.6 206.2L881.6 213.5L948.9 229.2"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9ccce",
+      "at": [15, 20],
+      "width": 0.9,
+      "opacity": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#262860",
+    "stand": {
+      "color": "#262860"
+    }
+  },
+  "inside": "#e6e8e6",
+  "pieces": [
+    {
+      "piece": "makers/adidas-bars",
+      "x": 348,
+      "y": 211,
+      "width": 68,
+      "color": "#262860"
+    },
+    {
+      "piece": "crests/dynamo-kyiv-2001",
+      "x": 637,
+      "y": 223,
+      "width": 134
+    },
+    {
+      "piece": "sponsors/prominvestbank-2001",
+      "x": 490,
+      "y": 336,
+      "width": 380
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/d/dynamo-kiev/old-dynamo-kiev-football-shirt-s30181.html"],
+  "differences": [],
+  "notes": [
+    "The page dates the shirt 2001-03. Photos 1 and 2 are a shirt with short sleeves, and photos 3 and 4 one of the Champions League with long sleeves, cuffs and patches, which are left out.",
+    "The three stripes go along the top of the lower half of each sleeve. On the dummies the folds hide one of them, so no photo shows the three whole; they are drawn on the front, where a shirt laid flat shows them, with the widths and gaps of the two that are seen.",
+    "The flash of photos 1 and 2 turns the navy into violet, and photo 3 shows it nearly black: the blue drawn is between both.",
+    "The rim of the crest is blue in photo 1 and pink in photo 3; it is drawn as in photo 1. The emblem of the bank is also that of photo 1, simpler than the one of photo 3.",
+    "The dummies are narrower than a shirt laid flat, so crest, maker and sponsor take up a little less of the chest than in the photos.",
+    "No photo shows the inside of the neck, so it has no lettering. The small tag of the side seam sticks out of the outline and is left out."
+  ]
+}

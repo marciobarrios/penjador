@@ -1,0 +1,286 @@
+{
+  "id": "austria-1990-home",
+  "team": "Austria",
+  "season": "1990-92",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Puma",
+    "sponsor": null,
+    "colors": ["white", "black"],
+    "pattern": "stripes"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f6f5f8"
+    },
+    {
+      "type": "shape",
+      "color": "#1c1b20",
+      "path": "M349.9 1.7L306.6 1.7L330.0 86.9L336.5 126.2L348.1 176.5L356.6 225.0L356.9 181.0L353.0 89.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1c1b20",
+      "path": "M442.0 25.3L424.2 25.3L414.9 80.3L412.6 100.8L411.8 108.6L409.5 122.3L409.2 138.0L405.6 150.8L390.9 187.5L370.5 231.3L337.5 312.0L354.8 278.5L373.4 239.4L404.1 182.0L412.9 162.4L415.4 153.2L417.0 142.7L421.1 132.2L425.2 114.9Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1c1b20",
+      "path": "M421.1 25.3L387.8 25.3L377.0 99.2L370.0 172.1L361.5 223.4L357.1 256.4L367.5 219.8L382.2 173.4L397.6 111.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1c1b20",
+      "path": "M461.4 56.8L448.2 56.8L432.5 131.2L428.1 145.9L421.9 159.7L418.0 172.8L412.6 185.4L370.8 259.3L357.1 286.3L342.9 311.2L312.1 371.0L298.4 395.1L262.2 464.8L232.5 519.0L220.5 544.2L212.6 558.1L180.2 621.2L180.8 640.1L220.2 560.4L226.4 546.3L250.1 503.3L280.9 445.4L304.6 399.0L320.8 370.4L337.7 336.6L358.7 298.4L365.1 284.7L416.2 191.7L420.6 182.8L425.8 168.4L429.9 160.5L437.9 139.0L439.2 132.8Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1c1b20",
+      "path": "M441.5 143.5L433.8 165.0L421.9 192.0L399.7 233.4L329.6 376.2L319.9 394.0L278.7 477.6L224.5 582.9L181.6 666.8L184.6 764.3L225.0 667.8L232.7 651.3L269.7 562.0L289.5 517.4L348.9 376.5L379.8 301.0L400.7 246.2L427.0 188.6L436.3 162.9Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1c1b20",
+      "path": "M425.8 212.4L417.8 232.9L401.8 279.2L373.7 371.2L327.7 508.5L293.1 610.5L254.6 721.0L240.9 763.2L231.1 803.6L319.3 803.6L323.3 760.1L347.7 636.4L375.6 492.0L398.3 367.5L414.4 268.8Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1c1b20",
+      "path": "M427.0 237.8L425.5 290.0L425.8 347.9L422.0 442.8L421.7 532.1L413.9 753.8L414.7 803.6L511.6 803.6L501.7 756.4L486.2 643.2L476.1 562.0L459.2 451.7L446.3 355.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1c1b20",
+      "path": "M440.7 272.9L449.0 299.7L462.1 337.4L477.5 389.8L515.0 508.8L554.2 644.3L582.6 740.4L602.7 803.6L690.0 803.6L618.7 647.4L543.1 483.4L537.2 469.2L497.5 388.2L468.8 327.2Z"
+    },
+    {
+      "type": "shape",
+      "color": "#1c1b20",
+      "path": "M477.9 327.2L512.9 389.6L547.4 449.3L555.1 461.1L560.5 472.4L598.3 537.3L692.0 710.3L722.4 765.8L739.2 803.6L793.7 803.6L758.9 758.3L758.5 756.2L748.6 738.9L687.3 638.8L652.9 586.1L636.3 559.4L585.9 485.2L568.1 457.4L557.1 442.5Z"
+    },
+    {
+      "type": "line",
+      "color": "#a9a6b0",
+      "width": 0.9,
+      "path": "M200 762H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f6f5f8"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1c1b20",
+          "path": "M-41.6 55.9L49.9 39.2L59.8 93.3L-31.7 110.0ZM1016.6 55.9L925.1 39.2L915.2 93.3L1006.7 110.0Z"
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#1c1b20",
+          "at": [1.5],
+          "width": 63
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#0c0b12",
+          "at": [33.0],
+          "width": 1.0
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1c1b20",
+          "path": "M-41.6 55.9L47.5 39.7L57.3 93.8L-31.7 110.0ZM1016.6 55.9L927.5 39.7L917.7 93.8L1006.7 110.0Z"
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#1c1b20",
+          "at": [0.25],
+          "width": 60.5
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#0c0b12",
+          "at": [30.5],
+          "width": 1.0
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#1c1b20",
+    "stand": {
+      "color": "#1c1b20"
+    },
+    "placket": "#eae7ea",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f5f8",
+            "path": "M419 129H588V373H419Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eae7ea",
+            "path": "M419 129H588V187L498 307L419 189Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1990-austria-label",
+            "x": 499,
+            "y": 172,
+            "width": 34
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1b20",
+            "path": "M407 167L419 189Q453 255 498 313L498 273Q477 235 445 189L435 167Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1c1b20",
+            "path": "M600 165L588 187Q554 253 498 313L475.6 277.8L498 273Q530 233 562 187L572 165Z"
+          },
+          {
+            "type": "line",
+            "color": "#08080a",
+            "width": 1.1,
+            "path": "M498 275V312"
+          },
+          {
+            "type": "line",
+            "color": "#08080a",
+            "width": 0.9,
+            "path": "M419 189Q453 255 498 313Q554 253 588 187"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f5f8",
+            "path": "M424 67H578V310H424Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eae7ea",
+            "path": "M424 67H578V125L502 244L424 127Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1990-austria-label",
+            "x": 498,
+            "y": 125,
+            "width": 32
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1c1b20",
+            "path": "M412 127L424 127Q458 193 502 250L502 214Q473 173 441 127L441 127Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1c1b20",
+            "path": "M590 103L578 125Q544 191 502 250L481.8 218.2L502 214Q520 171 552 125L562 103Z"
+          },
+          {
+            "type": "line",
+            "color": "#08080a",
+            "width": 1.1,
+            "path": "M502 216V249"
+          },
+          {
+            "type": "line",
+            "color": "#08080a",
+            "width": 0.9,
+            "path": "M424 127Q458 193 502 250Q544 191 578 125"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#eae7ea",
+  "pieces": [
+    {
+      "piece": "makers/puma-1990-koln",
+      "x": 628,
+      "y": 181,
+      "width": 60,
+      "color": "#24232c"
+    },
+    {
+      "piece": "crests/austria-1990",
+      "x": 625,
+      "y": 251,
+      "width": 66,
+      "height": 84
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/a/austria/old-austria-football-shirt-s30549.html",
+    "https://www.oldfootballshirts.com/en/teams/a/austria/old-austria-football-shirt-s46709.html",
+    "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Austria.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "Main photo: a short-sleeved shirt laid flat, 1255 pixels wide. The rays, the logo and the crest were measured on it. The others are of a match shirt with long sleeves, a second short-sleeved one and one of a friendly.",
+    "The match shirt of the last photo has a NEFF patch on the front, of one match. The other three have none, and it is left out.",
+    "The crest is the printed one of the main photo, with a thin dark edge. Match shirts have it sewn on, with a wide black edge. The eagle is the federal one of Commons, with the same drawing.",
+    "The real sleeves are gathered a little where the black band starts. Here they end open and flat.",
+    "The size and the small print of the label inside the neck cannot be read well. It is the Puma one of those years, white as in the main photo, with its small print only hinted at.",
+    "The folded collar of the template is wider than that of the real shirt, so the black V between its leaves is a little deeper.",
+    "The V of the real neck is a little shallower: each template has a neck of one size."
+  ]
+}

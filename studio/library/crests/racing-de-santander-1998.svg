@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 24 560 756"><defs><path id="t" d="M110 500A190 190 0 0 1 490 500" fill="none"/><path id="b" d="M64 500A236 236 0 0 0 536 500" fill="none"/></defs>
+<path d="M266 30H334V84Q440 98 496 190Q514 226 480 264L462 281.500A272 272 0 1 1 138 281.500L120 264Q86 226 104 190Q160 98 266 84Z" fill="#0f7a45"/>
+<path d="M290 40H310V56H324V74H310V90H290V74H276V56H290Z" fill="#8c9c52"/>
+<path d="M132 206Q160 118 300 106Q440 118 468 206Q466 222 452 228H148Q134 222 132 206Z" fill="#ecdfc8"/>
+<path d="M153 206Q180 140 300 126Q420 140 447 206Q450 224 424 256L414 292H186L176 256Q150 224 153 206Z" fill="#cc2a25"/>
+<path d="M222 143Q258 129 300 126Q342 129 378 143Q340 139 300 139Q260 139 222 143Z" fill="#4a1a1c"/>
+<path d="M176 256Q168 232 178 214Q200 200 222 222Q236 196 256 220Q278 190 300 214Q322 190 344 220Q364 196 378 222Q400 200 422 214Q432 232 424 256L422 300H178Z" fill="#dc7a34"/>
+<g fill="none" stroke-linecap="round"><path d="M222 136Q194 150 200 194M378 136Q406 150 400 194" stroke="#ecdfc8" stroke-width="12"/><path d="M262 146Q250 176 256 204M338 146Q350 176 344 204" stroke="#e39a4a" stroke-width="7"/><path d="M230 233Q300 221 370 233" stroke="#7a2a1c" stroke-width="6"/><path d="M180 262Q300 226 420 262" stroke="#e9bd58" stroke-width="7"/><path d="M182 276Q300 240 418 276" stroke="#a83a20" stroke-width="5"/></g>
+<path d="M288 76Q300 68 312 76V130Q300 150 288 130Z" fill="#f3eadb"/>
+<circle cx="300" cy="500" r="246" fill="#f2f1ee" stroke="#c49a4c" stroke-width="7"/><circle cx="300" cy="500" r="164" fill="#171c20" stroke="#c49a4c" stroke-width="9"/>
+<text font-family="Liberation Sans, Arial" font-weight="700" font-size="58" fill="#1a2040" text-anchor="middle" letter-spacing="2"><textPath href="#t" startOffset="50%">RACING</textPath></text><text font-family="Liberation Sans, Arial" font-weight="700" font-size="58" fill="#1a2040" text-anchor="middle"><textPath href="#t" startOffset="12%">REAL</textPath></text><text font-family="Liberation Sans, Arial" font-weight="700" font-size="58" fill="#1a2040" text-anchor="middle"><textPath href="#t" startOffset="88%">CLUB</textPath></text>
+<text font-family="Liberation Sans, Arial" font-weight="700" font-size="58" fill="#1a2040" text-anchor="middle" letter-spacing="1"><textPath href="#b" startOffset="50%">SANTANDER</textPath></text>
+<path d="M172 398Q230 350 300 342Q356 346 384 384Q398 362 412 386L436 496Q400 524 350 512Q276 520 190 542Q176 470 172 398Z" fill="#118a50"/><path d="M356 352Q330 400 346 440Q352 480 346 512" fill="none" stroke="#0c5232" stroke-width="7"/>
+<path d="M172 398Q206 372 240 374L246 440Q212 446 182 460Z" fill="#eef0ea"/><path d="M196 398V436M196 398Q222 394 220 408Q218 418 198 418L224 434M214 392Q236 390 232 410" fill="none" stroke="#22304a" stroke-width="6"/>
+<path d="M156 420Q176 540 226 624" fill="none" stroke="#c9a35a" stroke-width="7"/>
+<circle cx="286" cy="586" r="62" fill="#e4b93c" stroke="#8a6a20" stroke-width="4"/><path d="M258 552Q270 586 256 622M286 548V590Q290 612 312 608M316 552Q306 580 326 604" fill="none" stroke="#9a7622" stroke-width="5"/></svg>

@@ -1,0 +1,189 @@
+[
+  {
+    "reviewer": "first201-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3fcf95f92a6a5501",
+    "photo": "79158230d8acb013",
+    "shirt": "SSC Bari 1994-95 home",
+    "found": [
+      "Collar (mostly photo, also 3d): the real polo collar is small, about 0.30 of the chest width across; it is about 0.45 in the photo and 0.38 in 3d, with longer leaves that cover more of the top rows of the checks."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second205-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3fcf95f92a6a5501",
+    "photo": "79158230d8acb013",
+    "shirt": "SSC Bari 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next209-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3fcf95f92a6a5501",
+    "photo": "79158230d8acb013",
+    "shirt": "SSC Bari 1994-95 home",
+    "found": [
+      "Collar closure (photo and 3d): the real leaves meet at the bottom over the placket, and the white top of the placket overlap shows right under them; the generated leaves end well apart (gap about 0.12-0.15 of chest), with red checks running up to the neck opening between them and only a thin grey line for the placket."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next215-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6d32c1a5fcdae20b",
+    "photo": "79158230d8acb013",
+    "shirt": "SSC Bari 1994-95 home",
+    "found": [
+      "Collar, photo and 3d: the real collar's two leaves slope down and meet over the top of the placket (a rounded white V shape). Ours shows the leaves ending apart, with a flat-bottomed white patch under them crossed by thin grey lines in an X, which reads as stray lines and not as the two leaf ends. Draw the lower ends of the leaves as solid white shapes with their edge and shadow, meeting in a point, and remove the crossing lines."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next218-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "986e02468a18881b",
+    "photo": "79158230d8acb013",
+    "shirt": "SSC Bari 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next222-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "986e02468a18881b",
+    "photo": "79158230d8acb013",
+    "shirt": "SSC Bari 1994-95 home",
+    "found": [
+      "collar (photo and 3d): on the real shirt the two leaves come together over the placket and their lower edges rise in a diagonal towards the centre, so the red checks start higher in the middle. In both pictures the leaves stop well apart and are joined by a flat white bar with a straight horizontal lower edge and thin grey crossed lines, which covers the top row of checks and reads as an open collar with a white panel. Draw the rest of each leaf as a leaf (edge, shade) meeting at the placket, with the diagonal lower edge of the photo."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next226-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "453268c38bb094c6",
+    "photo": "79158230d8acb013",
+    "shirt": "SSC Bari 1994-95 home",
+    "found": [
+      "Collar / placket (photo and 3d): the real leaves meet cleanly over a white placket with no drawn lines; the generated ones have thin grey lines crossing in an X right under the neck label and a grey rectangular placket outline drawn over the red and white checks, which reads as a construction drawing at 3x. Remove the crossing strokes and the grey outline or render them as soft fabric edges."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next229-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f37746fb2d6200ef",
+    "photo": "79158230d8acb013",
+    "shirt": "SSC Bari 1994-95 home",
+    "found": [
+      "Yoke checks at the placket (clearly in 3d, a small step in photo too): in the real shirt the central column of red and white squares crosses the placket with clean, continuous curved edges. In the 3d picture the red square under the collar has a broken top edge, its right part standing higher than the rest like a notch, beside a white strip that cuts into the column; make the square boundaries continue straight through the placket."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next231-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ea7e895a6019f9b3",
+    "photo": "79158230d8acb013",
+    "shirt": "SSC Bari 1994-95 home",
+    "found": [
+      "collar, both (most in 3d): on the real one the two white leaves run down to the placket top and close there, over a visible placket top. Ours reads as open: the shaded leaves stop well apart, and the part drawn down to the middle is flat white with only two hairlines crossing in an X, with no placket top or edge above the first red checks. Give the drawn leaf ends the same shading and edge as the leaves, end them at the two sides of the placket, and draw the placket top and its sewn line from the collar.",
+      "catalogue: pattern is \"solid\"; from afar this shirt is known by its red and white checked yoke, so it should be \"checks\"."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next233-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "463a4c9106e9bbca",
+    "photo": "79158230d8acb013",
+    "shirt": "SSC Bari 1994-95 home",
+    "found": [
+      "Checks, centre column (the lowest red check under the placket and the column above it): in the real shirt it is as wide as its neighbours, about 0.14 of the Wuber wordmark width. In photo and 3d it is about 0.17, roughly 20-25% wider than the real one and than the checks beside it. Narrow it to 0.14 and keep the neighbouring columns at the same pitch."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next235-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dcd065c0ffe83670",
+    "photo": "79158230d8acb013",
+    "shirt": "SSC Bari 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next237-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dcd065c0ffe83670",
+    "photo": "79158230d8acb013",
+    "shirt": "SSC Bari 1994-95 home",
+    "found": [
+      "Collar (photo and 3d): on the real shirt the two leaves reach down and meet over the top of the placket, closing the collar with white above the first checks; in ours the leaves end wide apart and the drawn lower ends have no visible edge or shadow, so red checks and a narrow placket strip run up almost to the neck label. Give the extended leaf ends a clear outline/shading so both leaves visibly come together over the placket, covering the white top of the placket."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next238-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dcd065c0ffe83670",
+    "photo": "79158230d8acb013",
+    "shirt": "SSC Bari 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next240-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "dcd065c0ffe83670",
+    "photo": "79158230d8acb013",
+    "shirt": "SSC Bari 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

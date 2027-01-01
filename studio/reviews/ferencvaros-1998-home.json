@@ -1,0 +1,28 @@
+[
+  {
+    "reviewer": "next259-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "56a3b0944e74c667",
+    "photo": "66d12ff2c570f369",
+    "shirt": "Ferencvárosi TC 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next262-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "56a3b0944e74c667",
+    "photo": "66d12ff2c570f369",
+    "shirt": "Ferencvárosi TC 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [
+      "Crest white ring: burnt out in the only photo, so whether it carries lettering cannot be checked (ours is blank); the letters in the small shield are unreadable too."
+    ],
+    "isRequestDone": null
+  }
+]

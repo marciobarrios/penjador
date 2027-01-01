@@ -1,0 +1,418 @@
+{
+  "id": "dinamo-zagreb-1999-home",
+  "team": "GNK Dinamo Zagreb",
+  "season": "1999-00",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Umbro",
+    "sponsor": "Croatia osiguranje",
+    "colors": ["blue", "white", "red"],
+    "pattern": "solid"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#2146a6"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#122c78",
+      "start": -449,
+      "every": 3.6,
+      "width": 1.1,
+      "opacity": 0.32
+    },
+    {
+      "type": "line",
+      "color": "#cf2331",
+      "width": 5.6,
+      "path": "M400 64.0L381 75.0L330 102.5L275 131.5L222 159.0L200 171.0"
+    },
+    {
+      "type": "line",
+      "color": "#f1f0ea",
+      "width": 6.6,
+      "path": "M400 70.1L381 81.1L330 108.6L275 137.6L222 165.1L200 177.1"
+    },
+    {
+      "type": "line",
+      "color": "#cf2331",
+      "width": 5.6,
+      "path": "M575 64.0L594 75.0L645 102.5L700 131.5L753 159.0L775 171.0"
+    },
+    {
+      "type": "line",
+      "color": "#f1f0ea",
+      "width": 6.6,
+      "path": "M575 70.1L594 81.1L645 108.6L700 137.6L753 165.1L775 177.1"
+    },
+    {
+      "type": "line",
+      "color": "#1a3985",
+      "width": 0.9,
+      "path": "M200 757H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#2146a6"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#122c78",
+      "start": -449,
+      "every": 3.6,
+      "width": 1.1,
+      "opacity": 0.32
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f1f0ea",
+          "at": [21.75],
+          "width": 6.5
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#cf2331",
+          "at": [28.05],
+          "width": 6.5
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f1f0ea",
+          "at": [20.75],
+          "width": 5.5
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#cf2331",
+          "at": [26.05],
+          "width": 5.5
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#f1f0ea",
+    "trims": [
+      {
+        "from": 0.505,
+        "to": 0.905,
+        "color": "#1a2350"
+      }
+    ],
+    "stand": {
+      "color": "#f1f0ea",
+      "trims": [
+        {
+          "from": 0.09,
+          "to": 0.25,
+          "color": "#cf2331"
+        }
+      ]
+    },
+    "placket": "#2146a6",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1999-croatia-zagreb-label",
+            "x": 503,
+            "y": 173,
+            "width": 50
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2146a6",
+            "path": "M430 203H580V330H430Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f0ea",
+            "path": "M504 263L431.6 196H445.7L504 250L562.3 196H576.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2331",
+            "path": "M504 250L445.7 196H454.3L504 242L553.7 196H562.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#a9a49c",
+            "width": 0.5,
+            "path": "M500.7 259.9L504.0 256.6M507.3 259.9L504.0 256.6M497.3 256.8L504.0 250.1M510.7 256.8L504.0 250.1M494.0 253.7L504.0 243.7M514.0 253.7L504.0 243.7M490.6 250.6L501.5 239.7M517.4 250.6L506.5 239.7M487.3 247.5L498.2 236.6M520.7 247.5L509.8 236.6M483.9 244.4L494.8 233.5M524.1 244.4L513.2 233.5M480.6 241.3L491.5 230.4M527.4 241.3L516.5 230.4M477.2 238.2L488.1 227.3M530.8 238.2L519.9 227.3M473.9 235.1L484.8 224.2M534.1 235.1L523.2 224.2M470.5 232.0L481.4 221.1M537.5 232.0L526.6 221.1M467.2 228.9L478.1 218.0M540.8 228.9L529.9 218.0M463.8 225.8L474.7 214.9M544.2 225.8L533.3 214.9M460.5 222.7L471.4 211.8M547.5 222.7L536.6 211.8M457.1 219.6L468.0 208.7M550.9 219.6L540.0 208.7M453.8 216.5L464.7 205.6M554.2 216.5L543.3 205.6M450.4 213.4L461.4 202.5M557.6 213.4L546.6 202.5M447.1 210.3L458.0 199.4M560.9 210.3L550.0 199.4M443.7 207.2L454.7 196.3M564.3 207.2L553.3 196.3M440.4 204.1L451.3 193.2M567.6 204.1L556.7 193.2M437.0 201.0L448.0 190.1M571.0 201.0L560.0 190.1"
+          },
+          {
+            "type": "line",
+            "color": "#8d8880",
+            "width": 0.8,
+            "path": "M504 263V242"
+          },
+          {
+            "type": "line",
+            "color": "#173479",
+            "width": 1,
+            "path": "M431.6 196.6L504 263.6L576.4 196.6"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f0ea",
+            "path": "M436 168C444 184 462 197 504 206L499 209.5L462 219.5L446 222Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f1f0ea",
+            "path": "M574 168C566 184 547 197 504 206L509 209.5L562 223.5L575 224Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9b6ae",
+            "width": 0.9,
+            "path": "M504 206L499 209.5L462 220"
+          },
+          {
+            "type": "line",
+            "color": "#b9b6ae",
+            "width": 0.9,
+            "path": "M504 206L509 209.5L562 224"
+          },
+          {
+            "type": "line",
+            "color": "#c9c6be",
+            "width": 0.8,
+            "path": "M441 177C450 189 466 198 504 206C545 197 560 187 569 177"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1999-croatia-zagreb-collar-photo",
+            "x": 500,
+            "y": 500,
+            "width": 1000
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1998-diamond-word",
+            "x": 499,
+            "y": 297,
+            "width": 135,
+            "color": "#f3f4f3",
+            "outline": {
+              "color": "#b9cdea",
+              "width": 0.8
+            }
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f0ea",
+            "path": "M419 64H428V84H419ZM561 62H568.5V80H561Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1999-croatia-zagreb-label",
+            "x": 500,
+            "y": 127,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2146a6",
+            "path": "M430 143H580V270H430Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f0ea",
+            "path": "M501 197L433.0 134H446.4L501 184.6L555.6 134H569.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cf2331",
+            "path": "M501 184.6L446.4 134H454.6L501 177.0L547.4 134H555.6Z"
+          },
+          {
+            "type": "line",
+            "color": "#a9a49c",
+            "width": 0.5,
+            "path": "M497.7 193.9L501.0 190.6M504.3 193.9L501.0 190.6M494.3 190.8L501.0 184.1M507.7 190.8L501.0 184.1M491.0 187.7L501.0 177.7M511.0 187.7L501.0 177.7M487.6 184.6L498.0 174.2M514.4 184.6L504.0 174.2M484.3 181.5L494.7 171.1M517.7 181.5L507.3 171.1M480.9 178.4L491.3 168.0M521.1 178.4L510.7 168.0M477.6 175.3L488.0 164.9M524.4 175.3L514.0 164.9M474.2 172.2L484.6 161.8M527.8 172.2L517.4 161.8M470.9 169.1L481.3 158.7M531.1 169.1L520.7 158.7M467.5 166.0L477.9 155.6M534.5 166.0L524.1 155.6M464.2 162.9L474.6 152.5M537.8 162.9L527.4 152.5M460.8 159.8L471.2 149.4M541.2 159.8L530.8 149.4M457.5 156.7L467.9 146.3M544.5 156.7L534.1 146.3M454.1 153.6L464.5 143.2M547.9 153.6L537.5 143.2M450.8 150.5L461.2 140.1M551.2 150.5L540.8 140.1M447.4 147.4L457.8 137.0M554.6 147.4L544.2 137.0M444.1 144.3L454.5 133.9M557.9 144.3L547.5 133.9M440.7 141.2L451.1 130.8M561.3 141.2L550.9 130.8M437.4 138.1L447.8 127.7M564.6 138.1L554.2 127.7"
+          },
+          {
+            "type": "line",
+            "color": "#8d8880",
+            "width": 0.8,
+            "path": "M501 197V177.0"
+          },
+          {
+            "type": "line",
+            "color": "#173479",
+            "width": 1,
+            "path": "M433.0 134.6L501 197.6L569.0 134.6"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f0ea",
+            "path": "M434 112C440 126 458 138 500 146L495 149.5L451 161.500L425 172Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f1f0ea",
+            "path": "M562 105C555 126 542 138 500 146L505 149.5L543 159L570 168Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9b6ae",
+            "width": 0.9,
+            "path": "M500 146L495 149.5L451 161.500"
+          },
+          {
+            "type": "line",
+            "color": "#b9b6ae",
+            "width": 0.9,
+            "path": "M500 146L505 149.5L543 159"
+          },
+          {
+            "type": "line",
+            "color": "#c9c6be",
+            "width": 0.8,
+            "path": "M438 119C446 131 462 139 500 146C541 138 550 128 556 117"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "patterns/umbro-1999-croatia-zagreb-collar-3d",
+            "x": 500,
+            "y": 420,
+            "width": 1000
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1998-diamond-word",
+            "x": 505,
+            "y": 229,
+            "width": 129,
+            "color": "#f3f4f3",
+            "outline": {
+              "color": "#b9cdea",
+              "width": 0.8
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#1c3b8e",
+  "pieces": [
+    {
+      "piece": "crests/croatia-zagreb-1999",
+      "x": 491,
+      "y": 268,
+      "width": 78
+    },
+    {
+      "piece": "sponsors/croatia-osiguranje-1999",
+      "x": 491,
+      "y": 390,
+      "width": 150,
+      "color": "#f3f3f0",
+      "outline": {
+        "color": "#b9cdea",
+        "width": 1
+      }
+    },
+    {
+      "piece": "makers/umbro-1999-vapa-tech",
+      "x": 769,
+      "y": 636,
+      "width": 10,
+      "height": 44
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/d/dinamo-zagreb/old-dinamo-zagreb-football-shirt-s37249.html",
+    "https://www.oldfootballshirts.com/en/teams/d/dinamo-zagreb/old-dinamo-zagreb-football-shirt-s20106.html",
+    "https://en.wikipedia.org/wiki/Croatia_osiguranje"
+  ],
+  "differences": [],
+  "notes": [
+    "The club was called Croatia Zagreb until February 2000, and the crest is the one of that name. One of the photos has the same shirt with the later round crest of Dinamo.",
+    "The mark on the chest is that of Croatia osiguranje, an insurance company: two linked rings, without its name.",
+    "The long sleeves of one photo are drawn short, as in the others.",
+    "The photos go from a dull to a very bright blue. The colour is between them.",
+    "The small figure on the middle badge of the crest is a few light blue stitches in the photo of the crest, and it is drawn as such.",
+    "The two halves of the collar meet over the insert in the photos. The template leaves them apart, so the rest of each one is drawn."
+  ]
+}

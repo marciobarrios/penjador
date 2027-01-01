@@ -1,0 +1,344 @@
+{
+  "id": "reading-1996-home",
+  "team": "Reading",
+  "season": "1996-97",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Mizuno",
+    "sponsor": "Auto Trader",
+    "colors": ["blue", "white"],
+    "pattern": "hoops"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f6f7f9"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mizuno-1996-reading-hoops"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mizuno-1996-reading-hoops-3d"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f6f7f9"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mizuno-1996-reading-sleeve-hoops"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mizuno-1996-reading-sleeve-hoops-3d"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#b3b7c2",
+      "at": [15],
+      "width": 1
+    }
+  ],
+  "collar": {
+    "color": "#f8f5ee",
+    "buttoned": true,
+    "placket": "#f6f7f9",
+    "stand": {
+      "color": "#f8f5ee"
+    },
+    "trims": [
+      {
+        "color": "#c5281f",
+        "from": 0.3,
+        "to": 0.375
+      },
+      {
+        "color": "#0c2092",
+        "from": 0.375,
+        "to": 0.675
+      },
+      {
+        "color": "#c5281f",
+        "from": 0.675,
+        "to": 0.75
+      }
+    ]
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f5ee",
+            "path": "M417.0 213.6L505.0 312.0L593.0 213.6Z"
+          },
+          {
+            "type": "line",
+            "color": "#b3b7c2",
+            "width": 1.5,
+            "path": "M417.0 213.6L505.0 312.0L593.0 213.6"
+          },
+          {
+            "type": "shape",
+            "color": "#e9ecf1",
+            "path": "M417.0 220.1L505.0 265.0L593.0 220.1L593.0 190.0L417.0 190.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9ecf1",
+            "path": "M385.0 120.0L625.0 120.0L625.0 204.0L505.0 265.0L385.0 204.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#7aa3d6",
+            "path": "M385.0 120.0L625.0 120.0L625.0 205.0L385.0 205.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#c4d8ef",
+            "width": 1.3,
+            "path": "M385.0 125V205M392.3 125V205M399.6 125V205M406.9 125V205M414.2 125V205M421.5 125V205M428.8 125V205M436.1 125V205M443.4 125V205M450.7 125V205M458.0 125V205M465.3 125V205M472.6 125V205M479.9 125V205M487.2 125V205M494.5 125V205M501.8 125V205M509.1 125V205M516.4 125V205M523.7 125V205M531.0 125V205M538.3 125V205M545.6 125V205M552.9 125V205M560.2 125V205M567.5 125V205M574.8 125V205M582.1 125V205M589.4 125V205M596.7 125V205M604.0 125V205M611.3 125V205M618.6 125V205M625.9 125V205"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/mizuno-1996-reading-neck-label",
+            "x": 510,
+            "y": 178,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0c2092",
+            "path": "M417.0 220.1L505.0 265.0L505.0 277.8L417.0 232.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c5281f",
+            "path": "M417.0 232.4L505.0 277.3L505.0 281.8L417.0 236.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0c2092",
+            "path": "M593.0 220.1L476.1 279.7L484.0 288.5L593.0 232.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c5281f",
+            "path": "M593.0 232.4L483.7 288.2L486.5 291.3L593.0 236.9Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f5ee",
+            "path": "M411.8 158.3L410.6 145.7L410.9 133.7L412.7 118.7L416.6 97.7L428.6 94.7L428.6 144.2L420.5 152.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f8f5ee",
+            "path": "M592.4 158.3L593.6 145.7L593.9 133.7L592.4 118.7L589.4 106.7L582.5 93.2L572.6 93.2L572.6 144.2L585.5 153.2Z"
+          },
+          {
+            "type": "line",
+            "color": "#c5281f",
+            "width": 4.6,
+            "path": "M411.8 158.3L410.6 145.7L410.9 133.7L412.7 118.7L416.6 97.7"
+          },
+          {
+            "type": "line",
+            "color": "#c5281f",
+            "width": 4.6,
+            "path": "M592.4 158.3L593.6 145.7L593.9 133.7L592.4 118.7L589.4 106.7"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f5ee",
+            "path": "M421.0 166.8L499.0 238.3L577.0 166.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#b3b7c2",
+            "width": 1.5,
+            "path": "M421.0 166.8L499.0 238.3L577.0 166.8"
+          },
+          {
+            "type": "shape",
+            "color": "#e9ecf1",
+            "path": "M421.0 167.2L499.0 199.8L577.0 167.2L577.0 138.3L421.0 138.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9ecf1",
+            "path": "M379.0 80.9L619.0 80.9L619.0 149.8L499.0 199.8L379.0 149.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#7aa3d6",
+            "path": "M379.0 80.9L619.0 80.9L619.0 150.6L379.0 150.6Z"
+          },
+          {
+            "type": "line",
+            "color": "#c4d8ef",
+            "width": 1.3,
+            "path": "M379.0 84.98V150.57999999999998M386.3 84.98V150.57999999999998M393.6 84.98V150.57999999999998M400.9 84.98V150.57999999999998M408.2 84.98V150.57999999999998M415.5 84.98V150.57999999999998M422.8 84.98V150.57999999999998M430.1 84.98V150.57999999999998M437.4 84.98V150.57999999999998M444.7 84.98V150.57999999999998M452.0 84.98V150.57999999999998M459.3 84.98V150.57999999999998M466.6 84.98V150.57999999999998M473.9 84.98V150.57999999999998M481.2 84.98V150.57999999999998M488.5 84.98V150.57999999999998M495.8 84.98V150.57999999999998M503.1 84.98V150.57999999999998M510.4 84.98V150.57999999999998M517.7 84.98V150.57999999999998M525.0 84.98V150.57999999999998M532.3 84.98V150.57999999999998M539.6 84.98V150.57999999999998M546.9 84.98V150.57999999999998M554.2 84.98V150.57999999999998M561.5 84.98V150.57999999999998M568.8 84.98V150.57999999999998M576.1 84.98V150.57999999999998M583.4 84.98V150.57999999999998M590.7 84.98V150.57999999999998M598.0 84.98V150.57999999999998M605.3 84.98V150.57999999999998M612.6 84.98V150.57999999999998M619.9 84.98V150.57999999999998"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/mizuno-1996-reading-neck-label",
+            "x": 504,
+            "y": 131,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0c2092",
+            "path": "M421.0 167.2L499.0 199.8L499.0 211.4L421.0 178.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c5281f",
+            "path": "M421.0 178.3L499.0 210.9L499.0 214.8L421.0 182.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#0c2092",
+            "path": "M577.0 167.2L470.2 211.9L478.8 219.8L577.0 178.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c5281f",
+            "path": "M577.0 178.3L478.5 219.5L481.4 222.2L577.0 182.2Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f5ee",
+            "path": "M417.500 50H430V84H417.500ZM558 50H569.500V84H558Z"
+          }
+        ]
+      },
+      {
+        "on": ["body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#0c2092",
+            "path": "M609 92.5H612.4V99H609Z"
+          },
+          {
+            "type": "line",
+            "color": "#f6f7f9",
+            "width": 0.9,
+            "path": "M612.9 91V99"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e9ecf1",
+  "pieces": [
+    {
+      "piece": "makers/mizuno-1996-reading",
+      "x": 386,
+      "y": 274,
+      "width": 62,
+      "height": 50
+    },
+    {
+      "piece": "crests/reading-1996",
+      "x": 626,
+      "y": 278.5,
+      "width": 108,
+      "height": 125
+    },
+    {
+      "piece": "sponsors/auto-trader-1994-reading",
+      "x": 498,
+      "y": 396,
+      "width": 300,
+      "height": 96
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/reading/old-reading-football-shirt-s142.html",
+    "https://www.oldfootballshirts.com/en/teams/r/reading/old-reading-football-shirt-s3722.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The real shirt is longer than the template: not all its hoops fit at their size (0.23 of the chest). The one with the crest keeps 0.22, so that the crest fits in it as in the photo, where its tip also just passes the lower edge; the two below are 0.16, and the white hem 0.12 (0.18 in the photo), so that every hoop and the broad white hem are there in their order.",
+    "The photo shows long sleeves. The hoops of the short sleeves follow the upper part of those, and their plain white end is a guess: no photo of the short sleeves was found. The first one bends and ends at the armhole just above the hoop with the crest, as in the main photo, so the sleeve is white beside that hoop.",
+    "The letters of the sponsor come from the 1994-96 shirt (page 3722), which has the same print, because a fold breaks them in the main photo.",
+    "The dashed blue edge of the back hem, seen below the front in the photo, is not drawn: the template has no back hem.",
+    "The white lines are parallel and at right angles to the hoops, as on the real cloth. The fan in the photos is how the shirt hangs: the hoops fall towards the sides by the same angle that the lines lean (both about 9 degrees at the left of the third hoop), and where a hoop goes level again, at the right edge, its lines are vertical. The hoops of the templates are straight, so their lines are too.",
+    "The tape of the collar leaves has a white margin outside it, as in both photos (about a quarter of the leaf). Over the white cloth it is hard to tell from the shirt: look at it beside the blue hoop of the shoulders."
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "id": "barnsley-1997-home",
+  "team": "Barnsley",
+  "season": "1997-98",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Admiral",
+    "sponsor": "Ora",
+    "colors": ["red", "white"],
+    "pattern": "solid"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#cd121b"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/admiral-1997-barnsley"
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#cd121b"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/admiral-1997-barnsley-sleeves"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#cd121b"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/admiral-1997-barnsley-sleeves"
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#a10d15",
+      "width": 1.6
+    },
+    {
+      "type": "line",
+      "color": "#a10d15",
+      "width": 1.2,
+      "path": "M200 753H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#cd121b"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/admiral-1997-barnsley-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#a10d15",
+      "at": [13],
+      "width": 1.1
+    }
+  ],
+  "collar": {
+    "color": "#f3f3f2",
+    "placket": "#cd121b",
+    "stand": {
+      "color": "#e9e8e8"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/admiral-1997-barnsley-neck-label",
+            "x": 507,
+            "y": 173,
+            "width": 41
+          },
+          {
+            "piece": "makers/admiral-1997-barnsley-tape-photo",
+            "x": 501,
+            "y": 146,
+            "width": 162
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cd121b",
+            "path": "M411 240.9Q501 242.9 591 240.9V325H411Z"
+          },
+          {
+            "type": "line",
+            "color": "#a80d16",
+            "width": 1,
+            "path": "M411 240.9Q501 242.9 591 240.9"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a80d16",
+            "path": "M501.0 285.0L444.2 205.0L438.3 205.0L495.1 285.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f3f2",
+            "path": "M478.0 285.0L421.2 205.0L439.3 205.0L496.1 285.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c6c8",
+            "width": 0.7,
+            "path": "M478.0 285.0L421.2 205.0"
+          },
+          {
+            "type": "shape",
+            "color": "#a80d16",
+            "path": "M501.0 285.0L557.8 205.0L563.7 205.0L506.9 285.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f3f2",
+            "path": "M524.0 285.0L580.8 205.0L562.7 205.0L505.9 285.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c6c8",
+            "width": 0.7,
+            "path": "M524.0 285.0L580.8 205.0"
+          },
+          {
+            "type": "line",
+            "color": "#9c0c14",
+            "width": 1,
+            "path": "M475.0 285.5L527.0 285.5"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/admiral-1997-barnsley",
+            "x": 499,
+            "y": 319,
+            "width": 38.5,
+            "color": "#f4efef"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/admiral-1997-barnsley-neck-label",
+            "x": 501.5,
+            "y": 133,
+            "width": 38
+          },
+          {
+            "piece": "makers/admiral-1997-barnsley-tape-3d",
+            "x": 499,
+            "y": 100,
+            "width": 158
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cd121b",
+            "path": "M414.5 184.4Q504.5 186.4 594.5 184.4V266H414.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#a80d16",
+            "width": 1,
+            "path": "M414.5 184.4Q504.5 186.4 594.5 184.4"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a80d16",
+            "path": "M504.5 226.0L443.4 140.0L437.8 140.0L498.9 226.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f3f2",
+            "path": "M482.8 226.0L421.7 140.0L438.8 140.0L499.9 226.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c6c8",
+            "width": 0.7,
+            "path": "M482.8 226.0L421.7 140.0"
+          },
+          {
+            "type": "shape",
+            "color": "#a80d16",
+            "path": "M504.5 226.0L565.6 140.0L571.2 140.0L510.1 226.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f3f2",
+            "path": "M526.2 226.0L587.3 140.0L570.2 140.0L509.1 226.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c6c8",
+            "width": 0.7,
+            "path": "M526.2 226.0L587.3 140.0"
+          },
+          {
+            "type": "line",
+            "color": "#9c0c14",
+            "width": 1,
+            "path": "M480.0 226.5L529.0 226.5"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "pieces": [
+          {
+            "piece": "makers/admiral-1997-barnsley",
+            "x": 505.8,
+            "y": 250,
+            "width": 36.5,
+            "color": "#f4efef"
+          }
+        ]
+      }
+    ]
+  },
+  "smoothed": {
+    "photo": [[442, 287, 122, 30]],
+    "3d": [
+      [446, 160, 27, 80],
+      [452, 186, 104, 46]
+    ]
+  },
+  "inside": "#e3a3aa",
+  "pieces": [
+    {
+      "piece": "crests/barnsley-1997",
+      "x": 493,
+      "y": 296,
+      "width": 68
+    },
+    {
+      "piece": "sponsors/ora-1997-barnsley",
+      "x": 490,
+      "y": 398.5,
+      "width": 231.7
+    },
+    {
+      "piece": "makers/admiral-1997-barnsley-hem-label",
+      "x": 710,
+      "y": 688,
+      "width": 52
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/b/barnsley/old-barnsley-football-shirt-s6554.html"],
+  "differences": [],
+  "notes": [
+    "Compared with the front photos of the three shirts on the page of oldfootballshirts.com. Photos 4 and 5 are backs.",
+    "The Premier League patches on the sleeves of the main photo are left out: the other two shirts have none.",
+    "The large tonal Admiral marks cut by the sides are drawn from photo 3, where they are seen best. How strongly they and the knitted print show changes with the light of each photo.",
+    "The back is longer than the front, with vents at the sides, and its white inside is seen under the hem of the main photo: the templates do not have it.",
+    "The collar of the templates is wider than that of the shirt laid flat.",
+    "The thin red line of the back of the collar (photos 4 and 5) is a strip under the leaf, between it and the white band of the neck. It shows where the leaf is lifted (left side of photo 3); in the main photo and photo 2, where the leaves lie flat, they are plain white to their edge, as here."
+  ]
+}

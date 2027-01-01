@@ -1,0 +1,188 @@
+{
+  "id": "fc-st-gallen-1996-home",
+  "team": "FC St. Gallen",
+  "season": "1996-97",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "St. Galler Tagblatt",
+    "colors": ["green", "white"],
+    "pattern": "solid"
+  },
+  "status": "approved",
+  "cut": "crew",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#138488"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#3cc3c0",
+      "start": -445.0,
+      "every": 23.4,
+      "width": 2.7,
+      "opacity": 0.3
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#3cc3c0",
+      "start": -439.9,
+      "every": 23.4,
+      "width": 2.7,
+      "opacity": 0.3
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#3cc3c0",
+      "start": -434.8,
+      "every": 23.4,
+      "width": 2.7,
+      "opacity": 0.3
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1996-st-gallen",
+      "color": "#f1ecf0"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#cfc4cf",
+      "start": -445.0,
+      "every": 23.4,
+      "width": 2.7,
+      "opacity": 0.16
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#cfc4cf",
+      "start": -439.9,
+      "every": 23.4,
+      "width": 2.7,
+      "opacity": 0.16
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#cfc4cf",
+      "start": -434.8,
+      "every": 23.4,
+      "width": 2.7,
+      "opacity": 0.16
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#138488"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#3cc3c0",
+      "start": 6.0,
+      "every": 23.4,
+      "width": 2.7,
+      "opacity": 0.24
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#3cc3c0",
+      "start": 11.1,
+      "every": 23.4,
+      "width": 2.7,
+      "opacity": 0.24
+    },
+    {
+      "type": "pinstripes",
+      "direction": "sleeve",
+      "color": "#3cc3c0",
+      "start": 16.2,
+      "every": 23.4,
+      "width": 2.7,
+      "opacity": 0.24
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#0c6a70",
+      "at": [20],
+      "width": 1.2,
+      "opacity": 0.7
+    }
+  ],
+  "collar": {
+    "color": "#f1ecec"
+  },
+  "inside": "#c6d3d2",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-st-gallen-label",
+            "x": 500,
+            "y": 178,
+            "width": 30
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-st-gallen-label",
+            "x": 500,
+            "y": 138,
+            "width": 30
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/adidas-1995-trabzonspor-word",
+      "x": 490.5,
+      "y": 193.3,
+      "width": 65,
+      "color": "#137a78"
+    },
+    {
+      "piece": "crests/fc-st-gallen-1996",
+      "x": 567,
+      "y": 249.9,
+      "width": 67
+    },
+    {
+      "piece": "sponsors/st-galler-tagblatt-1996",
+      "x": 491.5,
+      "y": 346.3,
+      "width": 300
+    },
+    {
+      "piece": "sponsors/ltv-1996-st-gallen",
+      "x": 493,
+      "y": 419.4,
+      "width": 217
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/s/st.-gallen/old-st.-gallen-football-shirt-s76139.html"],
+  "differences": [],
+  "notes": [
+    "Two photos of one shirt laid flat, front and back; the main one gives all the sizes. The page says 1996 to 1997.",
+    "It had two sponsors: St. Galler Tagblatt, the newspaper, and LTV under it. Other years of the same shirt have Tagblatt and Kantonalbank instead.",
+    "The white stripes that dissolve are traced from the photo and straightened, because the cloth is pulled a little to the sides there.",
+    "The woven stripes look lighter or darker than the cloth depending on the light: they are drawn lighter, as in most of the photo.",
+    "The label of the neck is 45 pixels wide in the photo: its flags are approximate, and its foot is under the collar."
+  ]
+}

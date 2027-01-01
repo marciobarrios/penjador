@@ -1,0 +1,321 @@
+{
+  "id": "paok-2001-home",
+  "team": "PAOK",
+  "season": "2001-02",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": null,
+    "colors": ["black", "white"],
+    "pattern": "stripes"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f0eff1"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#1a161c",
+      "bars": [
+        [271, 85],
+        [441, 94],
+        [620, 85]
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1a161c",
+          "path": "M396 -10L386 134C345 155 300 200 275 262L150 273L150 -10Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f0eff1",
+          "path": "M267 262.7L275 262L269.5 275H267Z"
+        },
+        {
+          "type": "line",
+          "color": "#c9c7cc",
+          "width": 4.6,
+          "path": "M269 274C259 296 239 324 200 345"
+        },
+        {
+          "type": "line",
+          "color": "#fbfafb",
+          "width": 2.6,
+          "path": "M386 134C345 155 300 200 275 262C264 290 245 322 200 345"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1a161c",
+          "path": "M396 -10L386 134C345 155 300 200 275 262L150 273L150 -10Z"
+        },
+        {
+          "type": "shape",
+          "color": "#f0eff1",
+          "path": "M267 262.7L275 262L269.5 275H267Z"
+        },
+        {
+          "type": "line",
+          "color": "#c9c7cc",
+          "width": 4.6,
+          "path": "M269 274C259 296 239 324 200 345"
+        },
+        {
+          "type": "line",
+          "color": "#fbfafb",
+          "width": 2.6,
+          "path": "M386 134C345 155 300 200 275 262C264 290 245 322 200 345"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f0eff1",
+      "at": [13, 31, 49],
+      "width": 10.5
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#1a161c",
+          "width": 14,
+          "path": "M180 769.2L215 769.2L233 769.2L251 768.2L269 767.2L287 766.7L305 766.7L323 766.1L341 764.8L359 763.5L377 763.2L395 763.9L413 763.9L431 764.7L449 765.8L467 766.4L485 767.1L503 766.8L521 766.6L539 766.3L557 766.1L575 766.0L593 766.4L611 767.8L629 767.9L647 767.9L665 767.9L683 767.9L701 768.1L719 769.4L737 770.8L755 770.9L800 770.9"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#1a161c",
+          "width": 16,
+          "path": "M180 764.3L215 764.3L233 765.5L251 765.7L269 766.8L287 767.7L305 768.4L323 769.8L341 770.2L359 770.7L377 772.5L395 772.6L413 773.0L431 774.4L449 775.1L467 775.7L485 776.0L503 775.5L521 773.8L539 772.8L557 772.2L575 771.5L593 771.6L611 772.4L629 772.5L647 771.2L665 770.1L683 769.8L701 768.2L719 766.9L737 766.4L755 765.1L800 765.1"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#1a161c"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f0eff1",
+          "path": "M290 260.7L57 281L-60 291V460H290Z"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f0eff1",
+          "path": "M290 260.7L57 281L-60 291V460H290Z"
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f0eff1",
+      "at": [13, 31, 49],
+      "width": 10.5
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#77737c",
+      "at": [10, 16],
+      "width": 0.8,
+      "opacity": 0.7
+    }
+  ],
+  "collar": {
+    "color": "#17141a",
+    "trims": [
+      {
+        "from": 0.69,
+        "to": 0.755,
+        "color": "#ecebed"
+      }
+    ],
+    "stand": {
+      "color": "#17141a"
+    },
+    "placket": "#1a161c"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0eff1",
+            "path": "M540.5 254L576 212H590V320H540.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0eff1",
+            "path": "M498.6 258H513.4L510.2 339H501.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9b6be",
+            "width": 0.7,
+            "path": "M498.6 258H513.4"
+          },
+          {
+            "type": "line",
+            "color": "#4a434d",
+            "width": 0.9,
+            "path": "M494 268L496.500 344H515.500L518 268"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-2001-labels",
+            "x": 503,
+            "y": 168,
+            "width": 25
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0eff1",
+            "path": "M545.5 186L556 166H590V260H546.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1a161c",
+            "width": 5,
+            "path": "M455 174L490 222"
+          },
+          {
+            "type": "line",
+            "color": "#1a161c",
+            "width": 4,
+            "path": "M545 180L519 215"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f0eff1",
+            "path": "M494.3 205H508.7L505.7 285H497.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9b6be",
+            "width": 0.7,
+            "path": "M494.3 205H508.7"
+          },
+          {
+            "type": "line",
+            "color": "#4a434d",
+            "width": 0.9,
+            "path": "M490 214L492 289H511L513 214"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/adidas-2001-labels",
+            "x": 500,
+            "y": 124,
+            "width": 24
+          }
+        ]
+      }
+    ]
+  },
+  "smoothed": {
+    "photo": [[484, 258, 44, 58]],
+    "3d": [[480, 204, 42, 56]]
+  },
+  "inside": "#7f7482",
+  "pieces": [
+    {
+      "piece": "makers/adidas-bars",
+      "x": 406,
+      "y": 296,
+      "width": 56,
+      "color": "#1a161c"
+    },
+    {
+      "piece": "crests/paok-2001",
+      "x": 572,
+      "y": 303,
+      "width": 79
+    },
+    {
+      "piece": "makers/adidas-2001-paok-label",
+      "x": 352,
+      "y": 690,
+      "width": 111,
+      "height": 27.5
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/p/paok-fc/old-paok-fc-football-shirt-s23793.html"],
+  "differences": [],
+  "notes": [
+    "Main photo laid flat, 1024 pixels wide, with the first owner's tags on; the second is a close-up of the crest, the maker and the neck.",
+    "The crest is traced from the close-up, straightened over the main photo. The lettering at its top is redrawn with straight edges.",
+    "The template cuts the shoulder higher than the shirt laid flat, so the three stripes are a little lower than in the photo, at their measured widths and gaps.",
+    "The left sleeve is folded in the photo; it is drawn like the right one.",
+    "The back is longer than the front in the photo, and a small ClimaLite tag sticks out of the left side seam: the template can show neither.",
+    "The care label of the neck is folded over in the photo. It is drawn hanging straight, with the flags seen in the close-up.",
+    "The neck of the template is wider than the real one, so the slit with the white strip starts where the edges of the opening meet."
+  ]
+}

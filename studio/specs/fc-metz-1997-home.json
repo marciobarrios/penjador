@@ -1,0 +1,561 @@
+{
+  "id": "fc-metz-1997-home",
+  "team": "FC Metz",
+  "season": "1997-98",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Puma",
+    "sponsor": "Sollac",
+    "colors": ["maroon", "white", "yellow"],
+    "pattern": "solid"
+  },
+  "status": "approved",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#8f1a38"
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 80,
+        "width": 70
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#8c1936"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "vertical",
+          "color": "#4d0a1c",
+          "start": 81,
+          "every": 3.6,
+          "width": 1.3,
+          "opacity": 0.24
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 222,
+        "width": 70
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#8c1936"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "vertical",
+          "color": "#4d0a1c",
+          "start": 223,
+          "every": 3.6,
+          "width": 1.3,
+          "opacity": 0.24
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 364,
+        "width": 70
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#8c1936"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "vertical",
+          "color": "#4d0a1c",
+          "start": 365,
+          "every": 3.6,
+          "width": 1.3,
+          "opacity": 0.24
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 506,
+        "width": 70
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#8c1936"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "vertical",
+          "color": "#4d0a1c",
+          "start": 507,
+          "every": 3.6,
+          "width": 1.3,
+          "opacity": 0.24
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 648,
+        "width": 70
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#8c1936"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "vertical",
+          "color": "#4d0a1c",
+          "start": 649,
+          "every": 3.6,
+          "width": 1.3,
+          "opacity": 0.24
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 790,
+        "width": 70
+      },
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#8c1936"
+        },
+        {
+          "type": "pinstripes",
+          "direction": "vertical",
+          "color": "#4d0a1c",
+          "start": 791,
+          "every": 3.6,
+          "width": 1.3,
+          "opacity": 0.24
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#8f1a38"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#84162f",
+              "path": "M-130.1 72L-69.3 406.5L106.4 374.6L45.5 40Z"
+            },
+            {
+              "type": "shape",
+              "color": "#efb540",
+              "path": "M31.7 42.5L92.6 377.1L100 375.7L39.1 41.2Z"
+            },
+            {
+              "type": "shape",
+              "color": "#f4f3f2",
+              "path": "M-130.1 72L-69.3 406.5L86.2 378.2L25.3 43.7Z"
+            },
+            {
+              "type": "shape",
+              "color": "#5c0f23",
+              "path": "M45.5 40L106.4 374.6L107.4 374.4L46.5 39.8Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#84162f",
+              "path": "M-130.1 72L-69.3 406.5L106.4 374.6L45.5 40Z"
+            },
+            {
+              "type": "shape",
+              "color": "#efb540",
+              "path": "M31.7 42.5L92.6 377.1L100 375.7L39.1 41.2Z"
+            },
+            {
+              "type": "shape",
+              "color": "#f4f3f2",
+              "path": "M-130.1 72L-69.3 406.5L86.2 378.2L25.3 43.7Z"
+            },
+            {
+              "type": "shape",
+              "color": "#5c0f23",
+              "path": "M45.5 40L106.4 374.6L107.4 374.4L46.5 39.8Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#84162f",
+              "path": "M-130.1 72L-69.3 406.5L101.9 375.4L41.1 40.8Z"
+            },
+            {
+              "type": "shape",
+              "color": "#efb540",
+              "path": "M28.8 43.1L89.6 377.6L96 376.5L35.2 41.9Z"
+            },
+            {
+              "type": "shape",
+              "color": "#f4f3f2",
+              "path": "M-130.1 72L-69.3 406.5L84.7 378.5L23.9 44Z"
+            },
+            {
+              "type": "shape",
+              "color": "#5c0f23",
+              "path": "M41.1 40.8L101.9 375.4L102.9 375.2L42.1 40.6Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#84162f",
+              "path": "M-130.1 72L-69.3 406.5L101.9 375.4L41.1 40.8Z"
+            },
+            {
+              "type": "shape",
+              "color": "#efb540",
+              "path": "M28.8 43.1L89.6 377.6L96 376.5L35.2 41.9Z"
+            },
+            {
+              "type": "shape",
+              "color": "#f4f3f2",
+              "path": "M-130.1 72L-69.3 406.5L84.7 378.5L23.9 44Z"
+            },
+            {
+              "type": "shape",
+              "color": "#5c0f23",
+              "path": "M41.1 40.8L101.9 375.4L102.9 375.2L42.1 40.6Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#84162f",
+    "trims": [
+      {
+        "from": 0.27,
+        "to": 0.51,
+        "color": "#efb540"
+      },
+      {
+        "from": 0.76,
+        "to": 1.01,
+        "color": "#f4f3f2"
+      }
+    ],
+    "stand": {
+      "color": "#84162f",
+      "trims": [
+        {
+          "from": 0.3,
+          "to": 0.52,
+          "color": "#efb540"
+        },
+        {
+          "from": 0.78,
+          "to": 1.01,
+          "color": "#f4f3f2"
+        }
+      ]
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1995-label",
+            "x": 493,
+            "y": 136,
+            "width": 26
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8f1a38",
+            "path": "M433 205L567 205V270H433Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#5c0f23",
+            "width": 1.3,
+            "path": "M435 204Q500 207 565 204"
+          },
+          {
+            "type": "shape",
+            "color": "#3a0817",
+            "path": "M474.8 204H502.6L498.5 217.4L489.7 249.3L487.6 255.5L481.5 236.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e9e6e2",
+            "path": "M482.5 235.9L492.8 233.8L488.7 248.8L487.1 249.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9a08a",
+            "path": "M487.6 238L490.7 237.4L489.2 243.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8f1a38",
+            "path": "M501.5 202.9Q503.6 200.4 508.8 200.9L517 202.9V208.1H500Z"
+          },
+          {
+            "type": "line",
+            "color": "#5c0f23",
+            "width": 1.1,
+            "path": "M487.6 255.5H519.1"
+          },
+          {
+            "type": "line",
+            "color": "#6a1229",
+            "width": 1.1,
+            "path": "M474.8 205L481.5 236.9L487.6 256.5"
+          },
+          {
+            "type": "shape",
+            "color": "#77736f",
+            "path": "M483.2 217.9A5.2 5.2 0 1 0 493.6 217.9A5.2 5.2 0 1 0 483.2 217.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b9b5b0",
+            "path": "M484.3 217.9A4.1 4.1 0 1 0 492.5 217.9A4.1 4.1 0 1 0 484.3 217.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8a8681",
+            "path": "M486 217.9A2.4 2.4 0 1 0 490.8 217.9A2.4 2.4 0 1 0 486 217.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cfccc8",
+            "path": "M487.2 217.9A1.2 1.2 0 1 0 489.6 217.9A1.2 1.2 0 1 0 487.2 217.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c9c3c4",
+            "path": "M503.6 215.3A5.7 5.7 0 1 0 515 215.3A5.7 5.7 0 1 0 503.6 215.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f6f5",
+            "path": "M504.2 215A5.1 5.1 0 1 0 514.4 215A5.1 5.1 0 1 0 504.2 215Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/puma-1995-label",
+            "x": 495,
+            "y": 126,
+            "width": 22
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#8f1a38",
+            "path": "M452 171L548 171V230H452Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#5c0f23",
+            "width": 1.3,
+            "path": "M454 170Q500 173 546 170"
+          },
+          {
+            "type": "shape",
+            "color": "#3a0817",
+            "path": "M474.8 170H502.6L498.5 183.4L489.7 215.3L487.6 221.5L481.5 202.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e9e6e2",
+            "path": "M482.5 201.9L492.8 199.8L488.7 214.8L487.1 215.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9a08a",
+            "path": "M487.6 204L490.7 203.4L489.2 209.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8f1a38",
+            "path": "M501.5 168.9Q503.6 166.4 508.8 166.9L517 168.9V174.1H500Z"
+          },
+          {
+            "type": "line",
+            "color": "#5c0f23",
+            "width": 1.1,
+            "path": "M487.6 221.5H519.1"
+          },
+          {
+            "type": "line",
+            "color": "#6a1229",
+            "width": 1.1,
+            "path": "M474.8 171L481.5 202.9L487.6 222.5"
+          },
+          {
+            "type": "shape",
+            "color": "#77736f",
+            "path": "M483.2 183.9A5.2 5.2 0 1 0 493.6 183.9A5.2 5.2 0 1 0 483.2 183.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b9b5b0",
+            "path": "M484.3 183.9A4.1 4.1 0 1 0 492.5 183.9A4.1 4.1 0 1 0 484.3 183.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8a8681",
+            "path": "M486 183.9A2.4 2.4 0 1 0 490.8 183.9A2.4 2.4 0 1 0 486 183.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cfccc8",
+            "path": "M487.2 183.9A1.2 1.2 0 1 0 489.6 183.9A1.2 1.2 0 1 0 487.2 183.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c9c3c4",
+            "path": "M503.6 181.3A5.7 5.7 0 1 0 515 181.3A5.7 5.7 0 1 0 503.6 181.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f7f6f5",
+            "path": "M504.2 181A5.1 5.1 0 1 0 514.4 181A5.1 5.1 0 1 0 504.2 181Z"
+          }
+        ]
+      }
+    ]
+  },
+  "smoothed": {
+    "photo": [[432, 206, 136, 64]],
+    "3d": [[450, 172, 100, 58]]
+  },
+  "inside": "#6b1029",
+  "pieces": [
+    {
+      "piece": "makers/puma-1997-metz",
+      "x": 490,
+      "y": 237,
+      "width": 70,
+      "color": "#f4f3f2"
+    },
+    {
+      "piece": "crests/fc-metz-1997-cross",
+      "x": 607,
+      "y": 224,
+      "width": 39,
+      "height": 60.5,
+      "color": "#f4f3f2"
+    },
+    {
+      "piece": "sponsors/conseil-general-moselle-1997",
+      "x": 348,
+      "y": 242,
+      "width": 108,
+      "color": "#f4f3f2"
+    },
+    {
+      "piece": "sponsors/sollac-usinor-1997",
+      "x": 490,
+      "y": 345,
+      "width": 284,
+      "color": "#f4f3f2"
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/lnf-1997-metz-sleeve",
+      "x": 134,
+      "y": 97,
+      "width": 56,
+      "height": 61,
+      "rotate": 79.4
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/m/metz/old-metz-football-shirt-s52577.html",
+    "https://www.oldfootballshirts.com/en/teams/m/metz/old-metz-football-shirt-s41952.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the front and the back of a player's shirt on a mannequin, 1087 pixels wide. A mannequin hides the sides of the chest, so the sizes against the chest come from a small photo of another shirt of that season laid flat (photo 3).",
+    "Photo 3 is the shirt of another player, with MOSELLE in capitals under the maker and the badge of the league on the other sleeve. What is drawn is the shirt of the main photo.",
+    "The badge of the LNF goes over the top of the sleeve, so only its front half is seen, as in the main photo. Its two halves come from the front and the back photos.",
+    "A fold swallows part of the last two letters of USINOR in the photo. They are drawn whole, with the shapes of the same letters of the line.",
+    "The label inside the neck is hardly seen in photo 3: it is white and tall. The one drawn is Puma's label of those years.",
+    "The fine ribs of the cloth, in bands, are tone on tone and are drawn faint. A black tag sticks out of the side seam near the hem in photos 2 and 3; the template cannot draw outside the body.",
+    "The words CONSEIL GÉNÉRAL are set in a similar bold typeface; the script under them, and Sollac's mark, are traced from the photo and straightened."
+  ]
+}

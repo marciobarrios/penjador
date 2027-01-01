@@ -1,0 +1,207 @@
+[
+  {
+    "reviewer": "next239-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a10d977853fa721d",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [
+      "Sleeve at viewer's left, Svenska Spel patch (both): the real patch has a nearly square red field with its black frame (width about 0.92 of height) and a black text band about 1.6 times as wide as the frame, sticking out well on both sides. In ours the whole patch is squeezed sideways: field about 0.7 of height in the photo and 0.55 in 3d, text band only about 1.25 times the frame. The height is about right, so widen it.",
+      "Shoulders/sleeves, white Reebok vector (both): on the real shirt it is very large, at least 1.15 times as long as the front Reebok logo even with part of it hidden behind the sleeve (about twice the height of the Svenska Spel red field). In ours it is about 0.95 times the front logo in the photo and 0.85 in 3d. Make both sleeve vectors about 25% bigger."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next241-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "c302958ff59b519d",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [
+      "Sleeve at viewer's right, VOLVO, both pictures: the real word is about 0.16 of the chest width (main photo, about 0.39 of the ICA width; the short-sleeved photo .2 shows it at least as large); ours is about 0.11 (about 0.31 of ICA). Enlarge it by about 1.35."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next243-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "672002152413f20a",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [
+      "Sleeve ends (both, photo and 3d): the real short sleeve ends in a ribbed cuff clearly darker (navy) than the royal blue sleeve, about 0.055 of chest width, then a white rim about 0.035 of chest (ifk-goteborg-1997-home.2.jpg). Generated cuff band is almost the same blue as the sleeve, only a seam shows it, and it is about half as deep: band about 0.03 and rim 0.016 (photo) / 0.027 (3d). Make the band darker navy and deeper, and the white rim wider."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next246-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e55a6222982473f6",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [
+      "Maker (photo and 3d): in the real Reebok logo the K is a stem with two thick arms that meet it, outlined in white only around the letter; in the pictures white lines split the arms and leave them detached from the stem, so it reads as two chevrons beside a bar. Small.",
+      "Crest (photo and 3d): the small white shield at the left of the lion has three blue crowns (two over one) on the real shirt; the pictures show three dark rectangles with a white cross between them, like a flag. Draw crown shapes. Small."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next248-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "27767e57bd9e0203",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next250-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "27767e57bd9e0203",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [
+      "Crest, small white shield at the lion's left (both): the real one holds three crowns (two above, one below), each with a pointed crown outline, clear in photo 2. The generated one has three plain dark ovals, which read as a face or mask (two eyes and a mouth). Draw them as three crowns."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next252-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "877a5ef33319ec5a",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [
+      "Cloth, woven lions in the white stripes (photo and 3d): each lion is much too small. Real (photo 2 and the middle stripe of photo 1) it fills about 0.65-0.75 of the width of a white stripe and is broad and heavy; generated it is a slim figure of about 0.4 of the stripe width and about 0.6 of it in height, a little over half the real size. Its faintness is fine."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next255-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "bee6a6b6e98c4d9c",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [
+      "Short sleeves, white band (photo and 3d): on the real short-sleeve shirt (photos 2 and 4) the white bands cross the sleeve steeply, on the front running from the outer side near the shoulder down across to the inner side (about 30-40 degrees to the sleeve axis), with a second white piece lower down. Generated has one band running almost lengthwise along the lower half from the armpit seam to the cuff. Make it cross the sleeve diagonally.",
+      "Woven lions (photo and 3d): on the real shirt they are barely perceptible in the white stripes (photos 1 and 2); generated lions are plainly visible grey figures. Lighten them to about half their contrast."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next258-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b06c938f30e55802",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [
+      "Svenska Spel patch on the sleeve, photo and 3d: it is too large. Its red square is about 0.093 of the chest width, against 0.076-0.080 on the real shirts (main photo and photo 2), so the whole patch is about 15-20% too big. Make it smaller."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next261-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3238f20ce09b2bc3",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [
+      "Svenska Spel patch on the left sleeve too small (photo and 3d): on photo 1 the red square is about 0.22 of the ICA width (0.55 of the VOLVO width); in the pictures it is about 0.15 of ICA (0.37 of VOLVO). Enlarge the whole patch by about 1.35."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next263-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3238f20ce09b2bc3",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [
+      "Sleeve Reebok vectors: the real shirts have a small white (R) in a circle beside the large vector on the sleeves (main photo and photo 2); ours has no (R) on either sleeve (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next265-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "aa931d7facaf8f68",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next267-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "aa931d7facaf8f68",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [
+      "Crest (photo and 3d): the real blue shield field ends straight under the white I·F·K banner; in ours a pointed blue peak (a house-roof shape) rises into the banner above the lion's crown. Flatten the top of the field to follow the banner's lower edge."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next270-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1c937160eac8ae4d",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next272-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1c937160eac8ae4d",
+    "photo": "2b42336f7d57fcab",
+    "shirt": "IFK Göteborg 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

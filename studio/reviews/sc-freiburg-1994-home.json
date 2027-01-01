@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next274-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3c9f336b10bff786",
+    "photo": "6226d141116ca759",
+    "shirt": "SC Freiburg 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next276-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3c9f336b10bff786",
+    "photo": "6226d141116ca759",
+    "shirt": "SC Freiburg 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

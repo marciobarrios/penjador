@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "next285-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "998e4a89e361a9b9",
+    "photo": "6095cf43611d8707",
+    "shirt": "Racing de Santander 1998-99 home",
+    "found": [
+      "Crest crown (photo and 3d): the real one is a royal crown, with pale arches rising from a jewelled gold base to the orb and cross and red only in the gaps between them; ours is a solid red dome with rows of small white dots over a plain orange band, so it reads as a cap without arches."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next288-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8b6617f26ee43d10",
+    "photo": "6095cf43611d8707",
+    "shirt": "Racing de Santander 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next290-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8b6617f26ee43d10",
+    "photo": "6095cf43611d8707",
+    "shirt": "Racing de Santander 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

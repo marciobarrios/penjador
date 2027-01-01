@@ -1,0 +1,158 @@
+{
+  "id": "fk-partizan-1990-home",
+  "team": "FK Partizan",
+  "season": "1990-91",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Vocado",
+    "sponsor": "Aiwa",
+    "colors": ["black", "white"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f8f8f6"
+    },
+    {
+      "type": "shape",
+      "color": "#1e2126",
+      "path": "M195 -10H267.5V810H217.5L195 400ZM785 -10H712.5V810H762.5L785 400ZM316.5 -10H366.5V194.3H316.5ZM316.5 259.0H366.5V333.7H316.5ZM316.5 429.6H366.5V810H316.5ZM415.5 -10H465.5V333.7H415.5ZM415.5 429.6H465.5V810H415.5ZM514.5 -10H564.5V333.7H514.5ZM514.5 429.6H564.5V810H514.5ZM613.5 -10H663.5V184.4H613.5ZM613.5 289.4H663.5V333.7H613.5ZM613.5 429.6H663.5V810H613.5Z"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f8f8f6"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#1e2126",
+      "at": [60, 164],
+      "width": 62
+    }
+  ],
+  "collar": {
+    "color": "#f8f8f6",
+    "stand": {
+      "color": "#f1f1ef"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cdd3d9",
+            "path": "M425 90H478V260H425ZM521 90H575V260H521Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#9fa3a8",
+            "width": 1.4,
+            "path": "M500 218L480 240"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dcc8c2",
+            "path": "M481 118H519V125H481Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9a39d",
+            "width": 0.8,
+            "path": "M481 118H519V125H481Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cdd3d9",
+            "path": "M425 90H478V260H425ZM521 90H575V260H521Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#9fa3a8",
+            "width": 1.4,
+            "path": "M500 192L484 210"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#dcc8c2",
+            "path": "M481 117H519V124H481Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9a39d",
+            "width": 0.8,
+            "path": "M481 117H519V124H481Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#eceef0",
+  "cuffs": "#1e2126",
+  "pieces": [
+    {
+      "piece": "sponsors/aiwa-1990-partizan",
+      "x": 490,
+      "y": 381.6,
+      "width": 361,
+      "color": "#d92348"
+    },
+    {
+      "piece": "makers/vocado-1990",
+      "x": 351.8,
+      "y": 226.2,
+      "width": 84,
+      "color": "#1e2126"
+    },
+    {
+      "piece": "crests/partizan-1990",
+      "x": 623.2,
+      "y": 236.5,
+      "width": 74
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/p/partizan-belgrade/old-partizan-belgrade-football-shirt-s24590.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Both photos show the shirt with long sleeves: it is drawn with short ones. Their stripes run along the sleeve with the width and the gaps of the photo, and the black band at the end is the cuff of the long sleeve. No photo shows a short sleeve, so how deep its band would be is not known: it has the usual depth of a short sleeve and not the one of the long cuff.",
+    "The shirt widens towards the hem, where a strip of white shows outside the last black stripes. The template is straight, so that strip is thinner.",
+    "The neck label is folded in the photo and nothing on it can be read: it is drawn plain.",
+    "The V of the 3D template is ribbed; the real one is smooth, as in the photo picture."
+  ]
+}

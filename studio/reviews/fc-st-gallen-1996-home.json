@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next316-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0ebfed2f17dfbaed",
+    "photo": "1074c1e646ac186a",
+    "shirt": "FC St. Gallen 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next317-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0ebfed2f17dfbaed",
+    "photo": "1074c1e646ac186a",
+    "shirt": "FC St. Gallen 1996-97 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

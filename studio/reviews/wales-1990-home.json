@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first204-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "40f9353cad64a766",
+    "photo": "5ce395d4cc61b044",
+    "shirt": "Wales 1990-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second208-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "40f9353cad64a766",
+    "photo": "5ce395d4cc61b044",
+    "shirt": "Wales 1990-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

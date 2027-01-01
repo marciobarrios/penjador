@@ -1,0 +1,95 @@
+[
+  {
+    "reviewer": "first202-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "10c9a7e163fdc261",
+    "photo": "17a3a9267f80e724",
+    "shirt": "Juventus FC 1999-00 home",
+    "found": [
+      "neck (photo and 3d): behind the collar there is a flat black rectangle with hard square corners and a visible step/notch at its lower sides, taller than the black inside of the real neck (about 0.6 of a stripe pair against 0.4); it reads as a pasted block. It should follow the curve of the neck opening and be narrower, as in photo 1."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next209-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "2c0f4496215a3e67",
+    "photo": "17a3a9267f80e724",
+    "shirt": "Juventus FC 1999-00 home",
+    "found": [
+      "Sleeve stripes (mostly photo, slightly 3d): the two white stripes on each sleeve are much wider on the real shirt (about 0.076 and 0.064 of chest, clearly wider than the black gap between them) than in the photo picture (about 0.056 and 0.048, so the sleeve looks blacker).",
+      "Sleeve band Kappa figures (photo and 3d): on the real shirt laid flat each motif reads as one seated figure (legs, body, one head) wholly on the black band; the generated motifs are doubled, with a good part of the second figure showing, so they read as two-headed shapes."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next215-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3d6f1b8714c8eadf",
+    "photo": "17a3a9267f80e724",
+    "shirt": "Juventus FC 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next218-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3d6f1b8714c8eadf",
+    "photo": "17a3a9267f80e724",
+    "shirt": "Juventus FC 1999-00 home",
+    "found": [
+      "collar, 3d: the real shirt has a short white placket tab (with its stitched outline) running down below the point of the V; in 3D the two collar edges only meet in a point and the tab is lost on the white stripe. The photo picture shows it."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next222-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "312deadd39441d99",
+    "photo": "17a3a9267f80e724",
+    "shirt": "Juventus FC 1999-00 home",
+    "found": [
+      "hem tape (photo and 3d): in photo 1 the black band with 'Kappa' and the row of white and black blocks under it are about equally tall (each about 0.02 of the chest). In the pictures the black 'Kappa' band is taller (about 0.03) and the white blocks are cut to thin slivers (about 0.012). Make the text band lower and the white blocks as tall as it."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next226-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "85895ad3ca7f193b",
+    "photo": "17a3a9267f80e724",
+    "shirt": "Juventus FC 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next229-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "85895ad3ca7f193b",
+    "photo": "17a3a9267f80e724",
+    "shirt": "Juventus FC 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

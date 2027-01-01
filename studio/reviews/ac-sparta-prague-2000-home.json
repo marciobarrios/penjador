@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "next232-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "15d5a574ec91c9ef",
+    "photo": "3b04d57f2d1dc8f8",
+    "shirt": "AC Sparta Prague 2000-01 home",
+    "found": [
+      "Side stripes (photo and 3d): on the real shirt the black+white stripe pairs are clearly curved (photo 1: they bow outwards below the shoulders, come in at the waist and flare again at the hem; photo 4 the same; photo 3 they converge towards the hem, about 0.1 of the chest each side). Both pictures draw them as straight parallel vertical lines. Draw them with the curve of photos 1 and 4."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next234-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7bf422bb24e870c1",
+    "photo": "3b04d57f2d1dc8f8",
+    "shirt": "AC Sparta Prague 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next235-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7bf422bb24e870c1",
+    "photo": "3b04d57f2d1dc8f8",
+    "shirt": "AC Sparta Prague 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

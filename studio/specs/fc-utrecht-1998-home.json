@@ -1,0 +1,216 @@
+{
+  "id": "fc-utrecht-1998-home",
+  "team": "FC Utrecht",
+  "season": "1998-99",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Reebok",
+    "sponsor": "AMEV",
+    "colors": ["red", "white", "blue"],
+    "pattern": "solid"
+  },
+  "status": "approved",
+  "cut": "crew",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#cf1424"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/reebok-1998-utrecht-mesh"
+    },
+    {
+      "type": "line",
+      "color": "#a30d1c",
+      "width": 1.6,
+      "path": "M436 112L490 206L544 112"
+    },
+    {
+      "type": "line",
+      "color": "#de4550",
+      "width": 0.8,
+      "path": "M438.500 113L491.500 206M541.500 112L489 202"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f3f1ee",
+      "at": [4],
+      "width": 86
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#2a3a9c",
+      "at": [48.6],
+      "width": 3.6
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#cf1424"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f3f1ee",
+      "at": [4],
+      "width": 86
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#2a3a9c",
+      "at": [48.6],
+      "width": 3.6
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f3f1ee",
+          "at": [6.0],
+          "width": 52
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#c9c4c0",
+          "at": [32],
+          "width": 0.8
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#2a3a9c",
+          "at": [12],
+          "width": 7.6
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#a81d38",
+          "at": [12],
+          "width": 3.4
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f3f1ee",
+          "at": [5.0],
+          "width": 50
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#c9c4c0",
+          "at": [30],
+          "width": 0.8
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#2a3a9c",
+          "at": [11.5],
+          "width": 7.2
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#a81d38",
+          "at": [11.5],
+          "width": 3.2
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#f3f1ee",
+    "trims": [
+      {
+        "from": 0.57,
+        "to": 0.65,
+        "color": "#2a3a9c"
+      },
+      {
+        "from": 0.65,
+        "to": 0.76,
+        "color": "#a81d38"
+      },
+      {
+        "from": 0.76,
+        "to": 0.84,
+        "color": "#2a3a9c"
+      }
+    ],
+    "stand": {
+      "color": "#f3f1ee"
+    }
+  },
+  "inside": "#c9c5c1",
+  "pieces": [
+    {
+      "piece": "makers/reebok-1998-utrecht",
+      "x": 340,
+      "y": 242,
+      "width": 72
+    },
+    {
+      "piece": "crests/fc-utrecht-1998",
+      "x": 637,
+      "y": 248,
+      "width": 75,
+      "height": 89
+    },
+    {
+      "piece": "sponsors/amev-1998-utrecht",
+      "x": 491,
+      "y": 392,
+      "width": 385,
+      "height": 113
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/f/fc-utrecht/old-fc-utrecht-football-shirt-s12216.html",
+    "https://www.oldfootballshirts.com/en/teams/f/fc-utrecht/old-fc-utrecht-football-shirt-s24312.html",
+    "https://en.wikipedia.org/wiki/File:FC_Utrecht.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "There is only one photo of this shirt, on a mannequin that curves the chest: the sponsor, the crest and the maker look wider there (0.88 of what is seen for the sponsor) than on the cloth laid flat. Their size comes from the height of the letters and from the flat photo of the 1997-98 shirt, which has the same sponsor (page 24312, 0.62 of the chest); 0.68 is used.",
+    "The mannequin hides the inside of the neck, so its label is unknown (the template shows a blank one) and the back of the collar is plain.",
+    "The page gives 1998 to 2000 for this shirt; the first season is used."
+  ],
+  "neck": {
+    "photo": [],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f1ee",
+            "path": "M440.5 108.5L451 108.5L451 119Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f1ee",
+            "path": "M550.5 101.5L558.5 101.5L550.5 110.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#2a3a9c",
+            "width": 5.6,
+            "path": "M429.5 106.5L438 114"
+          },
+          {
+            "type": "line",
+            "color": "#a81d38",
+            "width": 2.4,
+            "path": "M429.5 106.5L439 115"
+          }
+        ]
+      }
+    ]
+  }
+}

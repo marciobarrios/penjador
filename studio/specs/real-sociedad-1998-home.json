@@ -1,0 +1,690 @@
+{
+  "id": "real-sociedad-1998-home",
+  "team": "Real Sociedad",
+  "season": "1998-99",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Astore",
+    "sponsor": "Krafft",
+    "colors": ["blue", "white"],
+    "pattern": "stripes"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f2f3f2"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#1b3172",
+          "bars": [
+            [308, 43],
+            [390, 43],
+            [472.5, 43],
+            [555, 43],
+            [637.5, 43],
+            [140, 125],
+            [723, 80]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#1b3172",
+          "bars": [
+            [302, 43],
+            [384, 43],
+            [466.5, 43],
+            [549, 43],
+            [631.5, 43],
+            [140, 119],
+            [717, 80]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#f2f3f2",
+      "path": "M376 250H437V297H376Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f2f3f2",
+      "path": "M352 323H628V491H352Z"
+    },
+    {
+      "type": "pinstripes",
+      "direction": "vertical",
+      "color": "#6a7690",
+      "start": 261,
+      "every": 3.2,
+      "width": 0.9,
+      "opacity": 0.13
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1d3e94",
+          "path": "M140 215H196C225 250 246 300 252 360V800H140V215Z"
+        },
+        {
+          "type": "line",
+          "color": "#16275c",
+          "width": 1,
+          "path": "M196 215C225 250 246 300 252 360V800"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1d3e94",
+          "path": "M140 215H196C225 250 246 300 252 360V800H140V215Z"
+        },
+        {
+          "type": "line",
+          "color": "#16275c",
+          "width": 1,
+          "path": "M196 215C225 250 246 300 252 360V800"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1b3172",
+          "path": "M430 104L400 112L222 158L43 186L-420 266V-10H430Z"
+        },
+        {
+          "type": "line",
+          "color": "#f2f3f2",
+          "width": 2.2,
+          "path": "M430 104L400 112L222 158L43 186L-420 266"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1b3172",
+          "path": "M430 104L400 112L222 158L43 186L-420 266V-10H430Z"
+        },
+        {
+          "type": "line",
+          "color": "#f2f3f2",
+          "width": 2.2,
+          "path": "M430 104L400 112L222 158L43 186L-420 266"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/astore-1998-real-sociedad-shoulders"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/astore-1998-real-sociedad-shoulders-3d"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f2f3f2"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1b3172",
+          "path": "M300 154L46 205L54 249L300 200Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1b3172",
+          "path": "M-450 128L46 205L54 249L-450 180Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1d3e94",
+          "path": "M300 248L60 280L-450 230V420H300Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1b3172",
+          "path": "M430 104L400 112L222 158L43 186L-420 266V-10H430Z"
+        },
+        {
+          "type": "line",
+          "color": "#f2f3f2",
+          "width": 2.2,
+          "path": "M430 104L400 112L222 158L43 186L-420 266"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#1b3172",
+          "path": "M300 154L46 205L54 249L300 200Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1b3172",
+          "path": "M-450 128L46 205L54 249L-450 180Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1d3e94",
+          "path": "M300 248L60 280L-450 230V420H300Z"
+        },
+        {
+          "type": "shape",
+          "color": "#1b3172",
+          "path": "M430 104L400 112L222 158L43 186L-420 266V-10H430Z"
+        },
+        {
+          "type": "line",
+          "color": "#f2f3f2",
+          "width": 2.2,
+          "path": "M430 104L400 112L222 158L43 186L-420 266"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/astore-1998-real-sociedad-shoulders"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/astore-1998-real-sociedad-shoulders-3d"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c5cbd4",
+      "at": [35.5],
+      "width": 0.9,
+      "opacity": 0.8
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f1f0eb",
+          "at": [12.5],
+          "width": 41
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#3f62a0",
+              "width": 12.6,
+              "path": "M27.6 94.0L33.0 123.7L39.9 142.9L46.1 162.2L51.4 181.7L55.4 201.4L58.6 221.3L61.0 241.3L62.4 261.5L63.9 281.7L65.8 301.8L71.2 331.5"
+            },
+            {
+              "type": "line",
+              "color": "#dfe6ee",
+              "width": 1.5,
+              "path": "M30.5 93.5L35.9 123.2L42.8 142.3L49.1 161.7L54.3 181.2L58.3 200.9L61.5 220.8L63.9 240.8L65.3 261.0L66.8 281.2L68.7 301.3L74.1 331.0"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "line",
+              "color": "#3f62a0",
+              "width": 12.6,
+              "path": "M29.2 93.7L34.6 123.4L39.6 142.9L45.0 162.4L50.4 181.9L54.6 201.6L57.7 221.5L59.7 241.6L61.3 261.7L63.2 281.8L65.6 301.8L71.0 331.5"
+            },
+            {
+              "type": "line",
+              "color": "#dfe6ee",
+              "width": 1.5,
+              "path": "M32.1 93.2L37.5 122.9L42.5 142.4L47.9 161.9L53.3 181.4L57.5 201.0L60.6 220.9L62.6 241.0L64.2 261.2L66.1 281.3L68.5 301.3L73.9 331.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f1f0eb",
+          "at": [11.5],
+          "width": 39
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "line",
+              "color": "#3f62a0",
+              "width": 12.6,
+              "path": "M29.5 93.6L34.9 123.3L37.5 143.3L40.6 163.2L44.3 183.0L48.1 202.8L51.8 222.5L55.3 242.4L58.9 262.2L62.5 281.9L66.1 301.8L71.5 331.5"
+            },
+            {
+              "type": "line",
+              "color": "#dfe6ee",
+              "width": 1.5,
+              "path": "M32.5 93.1L37.9 122.8L40.4 142.8L43.5 162.7L47.2 182.5L51.0 202.2L54.7 222.0L58.2 241.8L61.8 261.6L65.4 281.4L69.0 301.2L74.4 330.9"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "line",
+              "color": "#3f62a0",
+              "width": 12.6,
+              "path": "M29.2 93.7L34.6 123.4L36.7 143.5L39.3 163.4L42.4 183.3L46.1 203.1L50.2 222.8L54.2 242.6L57.9 262.3L61.1 282.2L64.4 302.1L69.8 331.8"
+            },
+            {
+              "type": "line",
+              "color": "#dfe6ee",
+              "width": 1.5,
+              "path": "M32.1 93.2L37.5 122.9L39.6 142.9L42.2 162.9L45.3 182.8L49.0 202.6L53.1 222.3L57.1 242.0L60.8 261.8L64.0 281.7L67.3 301.5L72.7 331.2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#f1f0eb",
+    "buttoned": true,
+    "placket": "#f2f3f2",
+    "stand": {
+      "color": "#efeee9"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#3f62a0",
+            "width": 16.4,
+            "path": "M364.5 68.2L397.1 267.3"
+          },
+          {
+            "type": "line",
+            "color": "#dfe6ee",
+            "width": 1.5,
+            "path": "M369.3 67.4L401.8 266.5"
+          },
+          {
+            "type": "line",
+            "color": "#3f62a0",
+            "width": 16.4,
+            "path": "M637.6 71.0L625.4 267.5"
+          },
+          {
+            "type": "line",
+            "color": "#dfe6ee",
+            "width": 1.5,
+            "path": "M632.8 70.7L620.6 267.2"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f2f3f2",
+            "path": "M398 130L608 130L608 335L398 335Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b3172",
+            "path": "M478.6 190H520.6V335H478.6Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9ebee",
+            "path": "M416 150L590 150L590 194L503 281L416 194Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2a5bb0",
+            "path": "M480 150L514 150L514 270L503 281L480 258Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2a5bb0",
+            "path": "M549 150L566 150L566 218L549 235Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f0eb",
+            "path": "M409 212L435 212L503 272L503 303Z"
+          },
+          {
+            "type": "line",
+            "color": "#3f62a0",
+            "width": 6.6,
+            "path": "M435 212.3L505 274.3"
+          },
+          {
+            "type": "line",
+            "color": "#dfe6ee",
+            "width": 1.5,
+            "path": "M435 212.3L505 274.3"
+          },
+          {
+            "type": "shape",
+            "color": "#f1f0eb",
+            "path": "M503 303L483.5 290L571 212L597 212Z"
+          },
+          {
+            "type": "line",
+            "color": "#3f62a0",
+            "width": 6.6,
+            "path": "M571.5 212.3L483.5 290.8"
+          },
+          {
+            "type": "line",
+            "color": "#dfe6ee",
+            "width": 1.5,
+            "path": "M571.5 212.3L483.5 290.8"
+          },
+          {
+            "type": "line",
+            "color": "#c3c7cc",
+            "width": 0.9,
+            "path": "M409 212L481 281.5"
+          },
+          {
+            "type": "line",
+            "color": "#c3c7cc",
+            "width": 0.9,
+            "path": "M597 212L526 280.7"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/astore-1998-real-sociedad-neck-tape",
+            "x": 500,
+            "y": 151,
+            "width": 146
+          },
+          {
+            "piece": "makers/astore-1998-real-sociedad-neck-label",
+            "x": 500,
+            "y": 186,
+            "width": 46
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#3f62a0",
+            "width": 16.4,
+            "path": "M365.6 26.1L410.0 210.6"
+          },
+          {
+            "type": "line",
+            "color": "#dfe6ee",
+            "width": 1.5,
+            "path": "M370.2 24.9L414.6 209.5"
+          },
+          {
+            "type": "line",
+            "color": "#3f62a0",
+            "width": 16.4,
+            "path": "M621.1 22.7L590.5 204.4"
+          },
+          {
+            "type": "line",
+            "color": "#dfe6ee",
+            "width": 1.5,
+            "path": "M616.4 21.9L585.8 203.6"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f2f3f2",
+            "path": "M400.2 71.9L601.8 71.9L601.8 268.7L400.2 268.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b3172",
+            "path": "M481 190H524V335H481Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9ebee",
+            "path": "M417.5 91.1L584.5 91.1L584.5 133.4L501.0 216.9L417.5 133.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2a5bb0",
+            "path": "M478.9 91.1L511.6 91.1L511.6 206.3L501.0 216.9L478.9 194.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2a5bb0",
+            "path": "M545.2 91.1L561.5 91.1L561.5 156.4L545.2 172.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f0eb",
+            "path": "M410.8 150.6L435.7 150.6L501.0 208.2L501.0 238.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#3f62a0",
+            "width": 6.3,
+            "path": "M435.7 150.9L502.9 210.4"
+          },
+          {
+            "type": "line",
+            "color": "#dfe6ee",
+            "width": 1.4,
+            "path": "M435.7 150.9L502.9 210.4"
+          },
+          {
+            "type": "shape",
+            "color": "#f1f0eb",
+            "path": "M501.0 238.0L482.3 225.5L566.3 150.6L591.2 150.6Z"
+          },
+          {
+            "type": "line",
+            "color": "#3f62a0",
+            "width": 6.3,
+            "path": "M566.8 150.9L482.3 226.3"
+          },
+          {
+            "type": "line",
+            "color": "#dfe6ee",
+            "width": 1.4,
+            "path": "M566.8 150.9L482.3 226.3"
+          },
+          {
+            "type": "line",
+            "color": "#c3c7cc",
+            "width": 0.9,
+            "path": "M410.8 150.6L479.9 217.4"
+          },
+          {
+            "type": "line",
+            "color": "#c3c7cc",
+            "width": 0.9,
+            "path": "M591.2 150.6L523.1 216.6"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/astore-1998-real-sociedad-neck-tape",
+            "x": 499,
+            "y": 111,
+            "width": 134
+          },
+          {
+            "piece": "makers/astore-1998-real-sociedad-neck-label",
+            "x": 497,
+            "y": 137,
+            "width": 43
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e9ebee",
+  "pieces": [
+    {
+      "piece": "makers/astore-1998-real-sociedad",
+      "x": 405,
+      "y": 272,
+      "width": 53,
+      "color": "#2850a4"
+    },
+    {
+      "piece": "crests/real-sociedad-1998",
+      "x": 570,
+      "y": 270,
+      "width": 63,
+      "height": 70
+    },
+    {
+      "piece": "sponsors/krafft-auto-1998",
+      "x": 489,
+      "y": 407,
+      "width": 274
+    },
+    {
+      "piece": "makers/astore-1998-real-sociedad-hem-label",
+      "x": 658,
+      "y": 690,
+      "width": 56
+    },
+    {
+      "piece": "makers/astore-1998-real-sociedad-side-tag",
+      "x": 716,
+      "y": 476,
+      "width": 14
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/real-sociedad/old-real-sociedad-football-shirt-s17185.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Worn in 1998-99 and 1999-2000: the page dates it 1998 - 2000 and the shirt is the same in all its photos. Compared with the front photos of 15 shirts there.",
+    "The back of the real shirt is longer than the front and shows its inside under the hem, with the bird of Astore between white lines. The template has a straight hem, so it cannot be shown.",
+    "The band of the shoulders folds over the top in the photos, which hides the end of some of the words and ovals. They are drawn whole, at the size measured, and set so that none is cut by the seam of the sleeve.",
+    "The badge of the league on a sleeve of some photos is left out, as in the other shirts. Some of the shirts have long sleeves; the main photo has short ones.",
+    "The side panels and the lower part of the sleeves are of a mesh of a brighter blue. Its holes are too small for these pictures."
+  ]
+}

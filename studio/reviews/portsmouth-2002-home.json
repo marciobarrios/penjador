@@ -1,0 +1,66 @@
+[
+  {
+    "reviewer": "next262-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4df90dcc2b06bd57",
+    "photo": "b95d29a91ad58559",
+    "shirt": "Portsmouth 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next264-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4df90dcc2b06bd57",
+    "photo": "b95d29a91ad58559",
+    "shirt": "Portsmouth 2002-03 home",
+    "found": [
+      "Sleeve band (photo): at the armhole seam the white band and its two red piping lines do not meet; the lines step sideways by a few pixels, visibly broken at 3x, on both sleeves. On the real shirt they run on smoothly (photos 6, 9, main); the 3d picture is continuous."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next267-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1a0a8138bf0525af",
+    "photo": "b95d29a91ad58559",
+    "shirt": "Portsmouth 2002-03 home",
+    "found": [
+      "Crest lettering (photo and 3d): the real scroll reads 'Portsmouth F.C.'; in ours the 'r' has the shape of a 't' so it reads 'Pottsmouth', and the full stop after the C is missing."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next270-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "96d97e7a1ce15b9e",
+    "photo": "b95d29a91ad58559",
+    "shirt": "Portsmouth 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next272-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "96d97e7a1ce15b9e",
+    "photo": "b95d29a91ad58559",
+    "shirt": "Portsmouth 2002-03 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

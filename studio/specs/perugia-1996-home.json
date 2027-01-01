@@ -1,0 +1,330 @@
+{
+  "id": "perugia-1996-home",
+  "team": "AC Perugia Calcio",
+  "season": "1996-97",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Galex",
+    "sponsor": "CEPU",
+    "colors": ["red", "white"],
+    "pattern": "solid"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#d3131b"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#a50e16",
+      "bars": [
+        [217, 30],
+        [303, 30],
+        [389, 30],
+        [475, 30],
+        [561, 30],
+        [647, 30],
+        [733, 30]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/galex-1996-perugia"
+    },
+    {
+      "type": "line",
+      "color": "#7d0a10",
+      "width": 0.9,
+      "path": "M200 749H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#d3131b"
+    },
+    {
+      "type": "shape",
+      "color": "#a50e16",
+      "path": "M-168.9 138.5L-164.0 165.1L328.0 75.6L323.1 49.0ZM1143.9 138.5L1139.0 165.1L647.0 75.6L651.9 49.0ZM-153.1 225.1L-148.3 251.6L343.7 162.1L338.9 135.6ZM1128.1 225.1L1123.3 251.6L631.3 162.1L636.1 135.6ZM-137.4 311.7L-132.5 338.2L359.5 248.7L354.6 222.2ZM1112.4 311.7L1107.5 338.2L615.5 248.7L620.4 222.2Z"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f7f4f1",
+          "path": "M-41.6 55.9L53.9 38.5L63.7 92.6L-31.7 110.0ZM1016.6 55.9L921.1 38.5L911.3 92.6L1006.7 110.0Z"
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#f7f4f1",
+          "at": [3.5],
+          "width": 67
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#f7f4f1",
+          "at": [56.0],
+          "width": 14
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f7f4f1",
+          "path": "M-41.6 55.9L43.5 40.4L53.4 94.5L-31.7 110.0ZM1016.6 55.9L931.5 40.4L921.6 94.5L1006.7 110.0Z"
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#f7f4f1",
+          "at": [-1.75],
+          "width": 56.5
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#f7f4f1",
+          "at": [43.25],
+          "width": 11.5
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#f7f4f1",
+    "trims": [
+      {
+        "from": 0.6,
+        "to": 0.79,
+        "color": "#cc1720"
+      }
+    ],
+    "buttoned": true,
+    "stand": {
+      "color": "#f7f4f1"
+    },
+    "placket": "#d3131b"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b5222f",
+            "path": "M444 190H580V220H444Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d3131b",
+            "path": "M406 217L446 218Q500 221 558 218L598 217V340H406Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a50e16",
+            "path": "M482 225H511.500V345H482Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f5f2",
+            "path": "M456 218Q500 221 561 218L504 295Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9bfbc",
+            "width": 1.2,
+            "path": "M456 218Q500 221 561 218"
+          },
+          {
+            "type": "line",
+            "color": "#ffffff",
+            "width": 1.6,
+            "path": "M456 220Q500 223 561 220"
+          },
+          {
+            "type": "line",
+            "color": "#8d0c13",
+            "width": 1.3,
+            "path": "M454 218L504 295L563 218"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "crests/perugia-1996-griffin",
+            "x": 505.5,
+            "y": 249.5,
+            "width": 43
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/galex-1996-perugia-label",
+            "x": 503,
+            "y": 163,
+            "width": 44
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b5222f",
+            "path": "M444 122H574V154H444Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d3131b",
+            "path": "M406 151L446 152Q500 155 552 152L592 151V272H406Z"
+          },
+          {
+            "type": "shape",
+            "color": "#a50e16",
+            "path": "M487.500 160L516.500 159L517.500 275H488.500Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f8f5f2",
+            "path": "M453 152Q500 155 546 152L499 228Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9bfbc",
+            "width": 1.2,
+            "path": "M453 152Q500 155 546 152"
+          },
+          {
+            "type": "line",
+            "color": "#ffffff",
+            "width": 1.6,
+            "path": "M453 154Q500 157 546 154"
+          },
+          {
+            "type": "line",
+            "color": "#8d0c13",
+            "width": 1.3,
+            "path": "M451 152L499 228L548 152"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f7f4f1",
+            "path": "M419 70H430V88H419ZM560 66H571V86H560Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "crests/perugia-1996-griffin",
+            "x": 500,
+            "y": 181.5,
+            "width": 39
+          }
+        ]
+      },
+      {
+        "on": ["inside", "stand"],
+        "pieces": [
+          {
+            "piece": "makers/galex-1996-perugia-label",
+            "x": 500,
+            "y": 118.5,
+            "width": 41
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#b5222f",
+  "pieces": [
+    {
+      "piece": "makers/galex-1996",
+      "x": 387,
+      "y": 242,
+      "width": 88,
+      "color": "#f7f4f1"
+    },
+    {
+      "piece": "crests/perugia-1996",
+      "x": 590,
+      "y": 240,
+      "width": 82,
+      "height": 82.8
+    },
+    {
+      "piece": "sponsors/cepu-1996-perugia",
+      "x": 493.5,
+      "y": 351,
+      "width": 200,
+      "color": "#fbf0ee"
+    },
+    {
+      "piece": "makers/registered-mark",
+      "x": 396,
+      "y": 317,
+      "width": 10,
+      "color": "#fbf0ee"
+    }
+  ],
+  "sleevePieces": [
+    {
+      "piece": "crests/lega-calcio-1996-perugia-sleeve",
+      "x": 163,
+      "y": 152,
+      "width": 61.8
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/p/perugia/old-perugia-football-shirt-s49634.html"],
+  "differences": [],
+  "notes": [
+    "The name and number of the player on the back show through the neck in the photo. They are left out, as the shirt is drawn without a number.",
+    "The Galex figures of the cloth shine only where the light falls: those that can be seen in the photo are drawn, where they are. The faintest ones near the shoulders are left out.",
+    "The sleeve patch of the league is half hidden in the photos. The one drawn is the same patch of that season as on other shirts. The template stretches it differently in each picture: it is slanted halfway the other way, so it is not perfectly round in either.",
+    "The folded collar of the template is wider than that of the real shirt (about 0.34 of the chest). The white V has to fill the space between its two leaves, so it is also wider than the real one: narrower, it would leave a gap beside them."
+  ]
+}

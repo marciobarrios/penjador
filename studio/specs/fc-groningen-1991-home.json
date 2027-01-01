@@ -1,0 +1,274 @@
+{
+  "id": "fc-groningen-1991-home",
+  "team": "FC Groningen",
+  "season": "1991-92",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Puma",
+    "sponsor": "Pioneer",
+    "colors": ["white", "green"],
+    "pattern": "stripes"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f4f4f2"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#12854b",
+          "path": "M396 0H266V226H396Z"
+        },
+        {
+          "type": "shape",
+          "color": "#12854b",
+          "path": "M398 408H289L290 800H404Z"
+        },
+        {
+          "type": "shape",
+          "color": "#12854b",
+          "path": "M582 0H712V226H582Z"
+        },
+        {
+          "type": "shape",
+          "color": "#12854b",
+          "path": "M580 408H689L688 800H574Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#12854b",
+          "path": "M394.5 0H264.5V226H394.5Z"
+        },
+        {
+          "type": "shape",
+          "color": "#12854b",
+          "path": "M396.5 408H287.5L288.5 800H402.5Z"
+        },
+        {
+          "type": "shape",
+          "color": "#12854b",
+          "path": "M580.5 0H710.5V226H580.5Z"
+        },
+        {
+          "type": "shape",
+          "color": "#12854b",
+          "path": "M578.5 408H687.5L686.5 800H572.5Z"
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#d5d8d6",
+      "width": 0.9,
+      "path": "M200 757H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f4f4f2"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#12854b",
+          "at": [18],
+          "width": 46
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#12854b",
+          "at": [6],
+          "width": 68
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#d5d8d6",
+      "at": [14],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#f7f7f5",
+    "stand": {
+      "color": "#f3f3f1"
+    },
+    "placket": "#f4f4f2"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f4f2",
+            "path": "M450 198L504 268L564 198L589 219L508 318L487 295L420 215Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfa",
+            "path": "M450 198L504 268L564 198L589 219L508 318L487 295L420 215Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3c4c4",
+            "width": 1.3,
+            "path": "M420 215L487 295M504 268L487 295L508 318L589 219"
+          },
+          {
+            "type": "line",
+            "color": "#dcdddd",
+            "width": 0.8,
+            "path": "M450 198L504 268L564 198"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f4f2",
+            "path": "M444 130L501.5 214L551 130L577 171L504.5 259L486 238L426 167Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fbfbfa",
+            "path": "M444 130L501.5 214L551 130L577 171L504.5 259L486 238L426 167Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3c4c4",
+            "width": 1.3,
+            "path": "M426 167L486 238M501.5 214L486 238L504.5 259L577 171"
+          },
+          {
+            "type": "line",
+            "color": "#dcdddd",
+            "width": 0.8,
+            "path": "M444 130L501.5 214L551 130"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e9e9e6",
+  "pieces": [
+    {
+      "piece": "crests/fc-groningen-1991",
+      "x": 331,
+      "y": 159,
+      "width": 112
+    },
+    {
+      "piece": "makers/puma-1991-groningen",
+      "x": 648,
+      "y": 174,
+      "width": 69,
+      "color": "#f3f4f0"
+    },
+    {
+      "piece": "sponsors/pioneer-1991-groningen",
+      "x": 490,
+      "y": 318,
+      "width": 396,
+      "height": 80.8
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/f/fc-groningen/old-fc-groningen-football-shirt-s22362.html",
+    "https://commons.wikimedia.org/wiki/File:FC_Groningen_logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from three photos: the front of a shirt on a dummy, 770 pixels wide, and the front and back of another one.",
+    "The dummy narrows and folds the cloth, so the green stripes seem to come together at the hem. They are drawn almost straight, as on the back.",
+    "The stripe of the sleeve lies along its top edge and goes on behind: the front only shows about half of it.",
+    "The hexagon of the crest was checked with the present logo in Commons; the ring, the words and the thinner gaps are those of the photos. The crest looks turned there because of the folds, and is drawn upright.",
+    "The dummy hides the label inside the neck: it is not drawn.",
+    "No photo shows the shirt laid flat. The dummy hides part of its width, so the words and the green blocks were sized against each other: the words are about three times as wide as a block.",
+    "The lower stripes are a little narrower than the blocks of the shoulders and end level with the words of the sponsor, as in photos 1 and 2."
+  ],
+  "smoothed": {
+    "photo": [
+      [455, 219, 17, 20],
+      [478, 301, 62, 22]
+    ],
+    "3d": [
+      [445.5, 162, 12, 8],
+      [544, 162, 12, 8],
+      [446.0, 168, 12, 6],
+      [540.5, 168, 12, 6],
+      [447.9, 171, 12, 6],
+      [539.0, 171, 12, 6],
+      [449.9, 174, 12, 6],
+      [537.5, 174, 12, 6],
+      [451.9, 177, 12, 6],
+      [536.0, 177, 12, 6],
+      [454.0, 180, 12, 6],
+      [534.6, 180, 12, 6],
+      [456.2, 183, 12, 6],
+      [533.2, 183, 12, 6],
+      [458.5, 186, 12, 6],
+      [531.9, 186, 12, 6],
+      [460.7, 189, 12, 6],
+      [530.4, 189, 12, 6],
+      [462.8, 192, 12, 6],
+      [528.6, 192, 12, 6],
+      [464.9, 195, 12, 6],
+      [526.8, 195, 12, 6],
+      [467.0, 198, 12, 6],
+      [525.0, 198, 12, 6],
+      [469.1, 201, 12, 6],
+      [522.6, 201, 12, 6],
+      [471.2, 204, 12, 6],
+      [520.2, 204, 12, 6],
+      [473.3, 207, 12, 6],
+      [517.8, 207, 12, 6],
+      [475.6, 210, 12, 6],
+      [515.4, 210, 12, 6],
+      [478.0, 213, 12, 6],
+      [513.0, 213, 12, 6],
+      [480.4, 216, 12, 6],
+      [510.6, 216, 12, 6],
+      [482.7, 219, 12, 6],
+      [508.2, 219, 12, 6],
+      [484.8, 222, 12, 6],
+      [506.0, 222, 12, 6],
+      [486.8, 225, 12, 6],
+      [503.8, 225, 12, 6],
+      [488.9, 228, 12, 6],
+      [501.5, 228, 12, 6],
+      [490.9, 231, 12, 6],
+      [499.2, 231, 12, 6],
+      [492, 220, 30, 24]
+    ]
+  }
+}

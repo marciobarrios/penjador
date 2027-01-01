@@ -1,0 +1,366 @@
+{
+  "id": "colo-colo-1995-home",
+  "team": "Colo-Colo",
+  "season": "1995-96",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Nike",
+    "sponsor": "Cristal",
+    "colors": ["white", "black"],
+    "pattern": "solid"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f3f2ee"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#eeece7",
+      "bars": [
+        [201.5, 67],
+        [330.5, 67],
+        [459.5, 67],
+        [588.5, 67],
+        [717.5, 67]
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#f3f2ee"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1995-colo-colo-sleeves"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "yoke",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#f3f2ee"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/nike-1995-colo-colo-sleeves"
+        }
+      ]
+    },
+    {
+      "type": "raglan-seam",
+      "color": "#cfccc2",
+      "width": 1.8
+    },
+    {
+      "type": "line",
+      "color": "#d3d0c6",
+      "width": 1.2,
+      "path": "M200 752H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f3f2ee"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/nike-1995-colo-colo-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8d8788",
+      "at": [14],
+      "width": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#f0eee7",
+    "placket": "#f3f2ee"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9e7e0",
+            "path": "M423.6 221.4Q502.0 213.6 580.4 221.4L580.4 309.6L423.6 309.6Z"
+          },
+          {
+            "type": "line",
+            "color": "#c4c0b4",
+            "width": 1.2,
+            "path": "M423.6 221.4Q502.0 213.6 580.4 221.4"
+          },
+          {
+            "type": "line",
+            "color": "#d6d3c9",
+            "width": 1,
+            "path": "M453.0 231.2Q502.0 238.1 551.0 231.2"
+          },
+          {
+            "type": "line",
+            "color": "#d6d3c9",
+            "width": 1,
+            "path": "M453.0 240.0Q502.0 246.9 551.0 240.0"
+          },
+          {
+            "type": "line",
+            "color": "#d6d3c9",
+            "width": 1,
+            "path": "M453.0 248.8Q502.0 255.7 551.0 248.8"
+          },
+          {
+            "type": "line",
+            "color": "#d6d3c9",
+            "width": 1,
+            "path": "M453.0 257.7Q502.0 264.5 551.0 257.7"
+          },
+          {
+            "type": "line",
+            "color": "#d6d3c9",
+            "width": 1,
+            "path": "M453.0 266.5Q502.0 273.3 551.0 266.5"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-1995-colo-colo-neck-label",
+            "x": 500,
+            "y": 174,
+            "width": 48
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f2ee",
+            "path": "M478.5 281.2L525.5 281.2L530.4 290.0L473.6 290.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3bfb3",
+            "width": 1,
+            "path": "M471.6 283.1L532.4 283.1"
+          },
+          {
+            "type": "line",
+            "color": "#c9c5ba",
+            "width": 0.9,
+            "path": "M472.6 283.1L472.6 291.0L531.4 291.0L531.4 283.1"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "makers/nike-word",
+            "x": 604,
+            "y": 191,
+            "width": 66,
+            "rotate": -79,
+            "color": "#3b3739"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9e7e0",
+            "path": "M430.5 164.2Q504.5 156.8 578.5 164.2L578.5 253.5L430.5 253.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#c4c0b4",
+            "width": 1.2,
+            "path": "M430.5 164.2Q504.5 156.8 578.5 164.2"
+          },
+          {
+            "type": "line",
+            "color": "#d6d3c9",
+            "width": 1,
+            "path": "M458.2 179.5Q504.5 186.0 550.8 179.5"
+          },
+          {
+            "type": "line",
+            "color": "#d6d3c9",
+            "width": 1,
+            "path": "M458.2 187.8Q504.5 194.3 550.8 187.8"
+          },
+          {
+            "type": "line",
+            "color": "#d6d3c9",
+            "width": 1,
+            "path": "M458.2 196.2Q504.5 202.6 550.8 196.2"
+          },
+          {
+            "type": "line",
+            "color": "#d6d3c9",
+            "width": 1,
+            "path": "M458.2 204.5Q504.5 210.9 550.8 204.5"
+          },
+          {
+            "type": "line",
+            "color": "#d6d3c9",
+            "width": 1,
+            "path": "M458.2 212.8Q504.5 219.3 550.8 212.8"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/nike-1995-colo-colo-neck-label",
+            "x": 500,
+            "y": 133.5,
+            "width": 45
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f2ee",
+            "path": "M498.0 225.8L443.4 149.0L424.9 149.0L482.3 231.3L498.0 231.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9b4a7",
+            "width": 1.2,
+            "path": "M498.0 225.8L443.4 149.0"
+          },
+          {
+            "type": "line",
+            "color": "#d9d6cc",
+            "width": 0.8,
+            "path": "M488.8 226.7L434.2 149.0"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f2ee",
+            "path": "M511.0 225.8L565.5 149.0L584.0 149.0L526.7 231.3L511.0 231.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9b4a7",
+            "width": 1.2,
+            "path": "M511.0 225.8L565.5 149.0"
+          },
+          {
+            "type": "line",
+            "color": "#d9d6cc",
+            "width": 0.8,
+            "path": "M520.2 226.7L574.8 149.0"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f2ee",
+            "path": "M482.3 226.7L526.7 226.7L531.3 235.0L477.7 235.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#c3bfb3",
+            "width": 1,
+            "path": "M475.8 228.5L533.2 228.5"
+          },
+          {
+            "type": "line",
+            "color": "#c9c5ba",
+            "width": 0.9,
+            "path": "M476.8 228.5L476.8 235.9L532.2 235.9L532.2 228.5"
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "makers/nike-word",
+            "x": 584,
+            "y": 134,
+            "width": 61,
+            "rotate": -79,
+            "color": "#3b3739"
+          }
+        ]
+      }
+    ]
+  },
+  "smoothed": {
+    "photo": [
+      [458, 221, 13, 13],
+      [448, 291, 108, 36]
+    ],
+    "3d": [
+      [446, 161, 104, 60],
+      [452, 186, 104, 62]
+    ]
+  },
+  "inside": "#e6e3db",
+  "pieces": [
+    {
+      "piece": "makers/nike-1995-colo-colo",
+      "x": 356,
+      "y": 290,
+      "width": 90,
+      "height": 70,
+      "color": "#1d181b"
+    },
+    {
+      "piece": "crests/colo-colo-1995",
+      "x": 633,
+      "y": 308,
+      "width": 84
+    },
+    {
+      "piece": "sponsors/cristal-1995-colo-colo",
+      "x": 490,
+      "y": 437,
+      "width": 253
+    },
+    {
+      "piece": "makers/nike-1995-psg-hem-label",
+      "x": 690,
+      "y": 672,
+      "width": 88,
+      "height": 55
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/c/colo-colo/old-colo-colo-football-shirt-s10681.html"],
+  "differences": [],
+  "notes": [
+    "Compared with the front photos of the page of oldfootballshirts.com. Photo 3 is the back of the shirt of the main photo and photo 4 a player of the time.",
+    "The main photo is of an aged shirt under warm light: its white looks cream and its black purple. The colours follow photos 2 and 4: the print is black, the colour of the club. Photo 2 has a reddish light too (the black squares of its background and its number turn wine red in places, while the ends of the sleeves are plain black), and photo 4 shows it black by daylight.",
+    "The real sleeves are longer than those of the templates: their print is drawn whole, from the collar to the end, so its bands are closer together along the sleeve.",
+    "The label over the hem follows the main photo. That of photo 2 is a small red one with a swoosh.",
+    "The satin stripes of the cloth are soft and change with the light: their widths are approximate."
+  ]
+}

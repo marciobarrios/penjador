@@ -1,0 +1,193 @@
+{
+  "id": "real-valladolid-2000-home",
+  "team": "Real Valladolid",
+  "season": "2000-01",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Kelme",
+    "sponsor": "Caja España",
+    "colors": ["white", "purple"],
+    "pattern": "stripes"
+  },
+  "status": "approved",
+  "cut": "crew",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5f5f2"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#182046",
+      "bars": [
+        [301, 79],
+        [451, 82],
+        [605, 79]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#5f2b90",
+      "bars": [
+        [305, 71],
+        [455, 74],
+        [609, 71]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kelme-2000-mesh",
+      "color": "#23233a",
+      "opacity": 0.07
+    },
+    {
+      "type": "line",
+      "color": "#c9c9cc",
+      "width": 0.9,
+      "path": "M190 762H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5f5f2"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kelme-2000-mesh",
+      "color": "#23233a",
+      "opacity": 0.07
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#c9c9cc",
+      "at": [16],
+      "width": 0.9
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/lfp-2000-valladolid-sleeve-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/lfp-2000-valladolid-sleeve-3d"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#182046",
+    "stand": {
+      "color": "#182046"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f5f5f2",
+            "width": 8.4,
+            "path": "M408 118V136C408 160 424 190 447 206C464 218 482 224 500 224C518 224 536 218 553 206C576 190 592 160 592 136V118"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kelme-2000-valladolid-label",
+            "x": 500,
+            "y": 172,
+            "width": 52
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f5f5f2",
+            "width": 6,
+            "path": "M419 100C432 113 448 126 463 135C478 144 488 150 502 150.5C516 150.5 526 147.5 534 142.5C546 134 553 127 559 120C566 111 571 103 578 90"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kelme-2000-valladolid-label",
+            "x": 500,
+            "y": 137,
+            "width": 42
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e6e4ea",
+  "pieces": [
+    {
+      "piece": "makers/kelme-2000-word",
+      "x": 382,
+      "y": 196,
+      "width": 78,
+      "height": 17.5,
+      "color": "#182046",
+      "outline": {
+        "color": "#f5f5f2",
+        "width": 2.4
+      }
+    },
+    {
+      "piece": "crests/real-valladolid-2000",
+      "x": 606,
+      "y": 190,
+      "width": 57
+    },
+    {
+      "piece": "sponsors/caja-espana-2000",
+      "x": 490,
+      "y": 303,
+      "width": 244
+    },
+    {
+      "piece": "makers/kelme-2000-hem-label",
+      "x": 298,
+      "y": 707,
+      "width": 29
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/r/real-valladolid/old-real-valladolid-football-shirt-s5810.html",
+    "https://www.oldfootballshirts.com/en/teams/r/real-valladolid/old-real-valladolid-football-shirt-s16117.html",
+    "https://www.oldfootballshirts.com/en/teams/r/real-valladolid/old-real-valladolid-football-shirt-s40199.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The photos are listed as 1999-2001. The name on the back (Cuauhtémoc Blanco) and the sticker in photo 4 are of 2000-01.",
+    "The real shirt is wider for its length than the template, so the neck of the template looks larger beside the stripes.",
+    "The league badge sits on the top of the sleeve and the main photo shows half of it: it is drawn whole.",
+    "A small mark on the other sleeve is seen in photo 4 only, too blurred to tell what it says: it is not drawn.",
+    "The crest was drawn looking also at the page of the 1996-97 shirt, where the same crest is larger. The number shows through the front in the photo and is left out."
+  ]
+}

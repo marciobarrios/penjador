@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "first220-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e643796510257b2c",
+    "photo": "116a36eb12dd663a",
+    "shirt": "Middlesbrough 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next222-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e643796510257b2c",
+    "photo": "116a36eb12dd663a",
+    "shirt": "Middlesbrough 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

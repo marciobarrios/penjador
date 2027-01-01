@@ -1,0 +1,255 @@
+{
+  "id": "preston-north-end-1996-home",
+  "team": "Preston North End",
+  "season": "1996-97",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Kit",
+    "sponsor": "Baxi",
+    "colors": ["white", "navy"],
+    "pattern": "sleeves"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f3f4f2"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/kit-1996-preston-mesh"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#161e36"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#eef0f0",
+          "at": [24.5],
+          "width": 10
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#0c1226",
+          "at": [42.5],
+          "width": 1.2
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#eef0f0",
+          "width": 10,
+          "path": "M34.1 21.8L96.7 366.2M940.9 21.8L878.3 366.2"
+        },
+        {
+          "type": "line",
+          "color": "#0c1226",
+          "width": 1.2,
+          "path": "M51.8 18.5L114.4 362.9M923.2 18.5L860.6 362.9"
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#161e36",
+    "trims": [
+      {
+        "from": 0.64,
+        "to": 0.865,
+        "color": "#eef0f0"
+      }
+    ],
+    "stand": {
+      "color": "#161e36"
+    },
+    "buttoned": true
+  },
+  "inside": "#e3e6e4",
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f4f2",
+            "path": "M415 160H595V335H415Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e7eae9",
+            "path": "M484.8 200H495.6V335H484.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e7eae9",
+            "path": "M507.5 200H518.3V335H507.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e3e6e4",
+            "path": "M415 110H595V200L505 253L415 200Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kit-1996-preston-neck-label",
+            "x": 503,
+            "y": 162,
+            "width": 50
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#161e36",
+            "path": "M450.0 200.0L505 245.0L560.0 200.0L582.5 227.6L505 291.0L427.5 227.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f4f2",
+            "path": "M440.8 211.3L505 263.9L569.2 211.3L573.5 216.5L505 272.6L436.5 216.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#0e1428",
+            "width": 0.8,
+            "path": "M505 245V263.9M505 272.6V291.0"
+          },
+          {
+            "type": "line",
+            "color": "#b9bdbd",
+            "width": 0.8,
+            "path": "M505 263.9V272.6"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f4f2",
+            "path": "M412.5 100H592.5V285H412.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e7eae9",
+            "path": "M484.8 140H495.6V285H484.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e7eae9",
+            "path": "M507.5 140H518.3V285H507.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e3e6e4",
+            "path": "M412.5 50H592.5V140L502.5 203L412.5 140Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/kit-1996-preston-neck-label",
+            "x": 500,
+            "y": 120,
+            "width": 49
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#161e36",
+            "path": "M436.0 140.0L502.5 195.0L569.0 140.0L591.1 166.7L502.5 240.0L413.9 166.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f4f2",
+            "path": "M426.9 151.0L502.5 213.4L578.1 151.0L582.3 156.0L502.5 222.0L422.7 156.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#0e1428",
+            "width": 0.8,
+            "path": "M502.5 195V213.4M502.5 222.0V240.0"
+          },
+          {
+            "type": "line",
+            "color": "#b9bdbd",
+            "width": 0.8,
+            "path": "M502.5 213.4V222.0"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/kit-1996-preston",
+      "x": 374,
+      "y": 220,
+      "width": 47,
+      "color": "#1a1e2c"
+    },
+    {
+      "piece": "crests/preston-north-end-1996",
+      "x": 618,
+      "y": 218,
+      "width": 74
+    },
+    {
+      "piece": "sponsors/baxi-1996",
+      "x": 494,
+      "y": 315,
+      "width": 239,
+      "color": "#1b2238"
+    },
+    {
+      "piece": "makers/kit-1996-preston-hem-label",
+      "x": 333.5,
+      "y": 631,
+      "width": 84
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/p/preston-north-end/old-preston-north-end-football-shirt-s1652.html",
+    "https://en.wikipedia.org/wiki/File:Preston_North_End_FC.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from three photos of two shirts of 1996-98. The main one is of a shirt laid flat; the third, without wear, shows the crest, the label of the neck and the sponsor better.",
+    "In the main photo the letters of the sponsor are stained by the glue behind them. The third photo has them in one dark navy, as drawn.",
+    "The pairs of vertical bands are open mesh in the same white. They show little in the photos, and are drawn faint.",
+    "The maker is the own label of the club, Kit by North End.",
+    "The lamb is that of the logo in Wikipedia, which is the same drawing, in the colours of this badge.",
+    "The smallest letters of the label at the hem are read from the photo as Official Teamwear and Registered Trade Marks."
+  ]
+}

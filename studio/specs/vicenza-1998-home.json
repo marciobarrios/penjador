@@ -1,0 +1,501 @@
+{
+  "id": "vicenza-1998-home",
+  "team": "LR Vicenza",
+  "season": "1998-99",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Biemme",
+    "sponsor": "Belfe",
+    "colors": ["red", "white"],
+    "pattern": "stripes"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#fafafa"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#e2152c",
+      "bars": [
+        [220, 107],
+        [653, 108]
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#e2152c",
+          "bars": [[440, 108]]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "vertical",
+          "color": "#e2152c",
+          "bars": [[434, 108]]
+        },
+        {
+          "type": "shape",
+          "color": "#e2152c",
+          "path": "M150 0H221V296L180 340H150Z"
+        },
+        {
+          "type": "shape",
+          "color": "#e2152c",
+          "path": "M830 0H760V296L796 340H830Z"
+        }
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#fafafa",
+      "path": "M430 285H550V379H430Z"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/biemme-1998-vicenza-mesh",
+      "opacity": 0.16
+    },
+    {
+      "type": "line",
+      "color": "#e58b95",
+      "width": 0.9,
+      "path": "M200 760H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#e2152c"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#fafafa",
+      "at": [101],
+      "width": 114
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#fafafa",
+              "path": "M214 40H275V150H240Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#fafafa",
+              "path": "M208 40H275V150H218Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "group",
+          "clip": "half",
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#fafafa",
+              "path": "M198 40H275V150H208Z"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "clip": "half",
+          "mirrored": true,
+          "layers": [
+            {
+              "type": "shape",
+              "color": "#fafafa",
+              "path": "M198 40H275V150H208Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#e2152c",
+      "at": [5],
+      "width": 48
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#fafafa",
+          "at": [19],
+          "width": 8.5
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#fafafa",
+          "at": [18],
+          "width": 6.8
+        }
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/biemme-1998-vicenza-mesh",
+      "opacity": 0.16
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#a80f20",
+      "at": [29],
+      "width": 0.8
+    }
+  ],
+  "collar": {
+    "color": "#e2152c",
+    "trims": [
+      {
+        "from": 0.72,
+        "to": 0.84,
+        "color": "#fafafa"
+      }
+    ],
+    "stand": {
+      "color": "#e2152c"
+    },
+    "placket": "#e2152c",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3dfe0",
+            "path": "M400 60H600V300H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e8d9b8",
+            "path": "M496 160H516V175H496Z"
+          },
+          {
+            "type": "line",
+            "color": "#b7a27c",
+            "width": 0.8,
+            "path": "M502 160V164H511V160"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e2152c",
+            "path": "M451 216H551V357H451Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M459 244L472 317L530 317L543 244L501 305Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ececec",
+            "path": "M460 208L542 208L542 222L501 305L460 222Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M494 208L542 208L542 222L501 305L496 295Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9bcc0",
+            "width": 1.2,
+            "path": "M494 216L496 296"
+          },
+          {
+            "type": "shape",
+            "color": "#e2152c",
+            "path": "M450 216L460 216L507 317L496 317Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e2152c",
+            "path": "M552 216L542 216L495 317L506 317Z"
+          },
+          {
+            "type": "line",
+            "color": "#a80f20",
+            "width": 0.8,
+            "path": "M542 216L495 317"
+          },
+          {
+            "type": "line",
+            "color": "#a80f20",
+            "width": 0.8,
+            "path": "M471 317.6L531 317.6"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e2152c",
+            "path": "M425 140L430 160C433 172 437 181 443 190C452 202 480 209 494 212L492 216C478 215 460 219 447 224L425 228Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e2152c",
+            "path": "M577 140L572 162C569 174 567 184 561 194C552 204 524 209 509 212L511 216C526 215 545 219 562 224L580 228Z"
+          },
+          {
+            "type": "line",
+            "color": "#9c0f1e",
+            "width": 1,
+            "path": "M447 224C460 219 478 215 492 216M562 224C545 219 526 215 511 216"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a9adb0",
+            "path": "M497.4 223.7A7 7 0 1 0 511.4 223.7A7 7 0 1 0 497.4 223.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f4f2",
+            "path": "M497.6 223A6.4 6.4 0 1 0 510.4 223A6.4 6.4 0 1 0 497.6 223Z"
+          },
+          {
+            "type": "line",
+            "color": "#d3d5d6",
+            "width": 0.7,
+            "path": "M499.4 223A4.6 4.6 0 1 0 508.6 223A4.6 4.6 0 1 0 499.4 223Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3dfe0",
+            "path": "M400 60H600V300H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e8d9b8",
+            "path": "M490 112H510V127H490Z"
+          },
+          {
+            "type": "line",
+            "color": "#b7a27c",
+            "width": 0.8,
+            "path": "M496 112V116H505V112"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e2152c",
+            "path": "M444 152H558V291H444Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M459 180L472 251L530 251L543 180L501 239Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ececec",
+            "path": "M460 144L542 144L542 158L501 239L460 158Z"
+          },
+          {
+            "type": "shape",
+            "color": "#fafafa",
+            "path": "M494 144L542 144L542 158L501 239L496 229Z"
+          },
+          {
+            "type": "line",
+            "color": "#b9bcc0",
+            "width": 1.2,
+            "path": "M494 152L496 230"
+          },
+          {
+            "type": "shape",
+            "color": "#e2152c",
+            "path": "M450 152L460 152L507 251L496 251Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e2152c",
+            "path": "M552 152L542 152L495 251L506 251Z"
+          },
+          {
+            "type": "line",
+            "color": "#a80f20",
+            "width": 0.8,
+            "path": "M542 152L495 251"
+          },
+          {
+            "type": "line",
+            "color": "#a80f20",
+            "width": 0.8,
+            "path": "M471 251.6L531 251.6"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e2152c",
+            "path": "M425 90L430 100C433 112 438 124 446 133C456 142 480 147 493 149.500L491 153C478 153 464 155 452 161L432 165Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e2152c",
+            "path": "M566 90L560 100C557 114 552 126 545 134C536 142 518 147 505 149.500L507 153C520 153 533 154 545 158L566 164Z"
+          },
+          {
+            "type": "line",
+            "color": "#9c0f1e",
+            "width": 1,
+            "path": "M452 161C464 155 478 153 491 153M545 158C533 154 520 153 507 153"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#a9adb0",
+            "path": "M497.4 159.7A7 7 0 1 0 511.4 159.7A7 7 0 1 0 497.4 159.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f4f2",
+            "path": "M497.6 159A6.4 6.4 0 1 0 510.4 159A6.4 6.4 0 1 0 497.6 159Z"
+          },
+          {
+            "type": "line",
+            "color": "#d3d5d6",
+            "width": 0.7,
+            "path": "M499.4 159A4.6 4.6 0 1 0 508.6 159A4.6 4.6 0 1 0 499.4 159Z"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#f3dfe0",
+  "pieces": [
+    {
+      "piece": "makers/biemme-1998",
+      "x": 391,
+      "y": 240,
+      "width": 44
+    },
+    {
+      "piece": "crests/vicenza-1998",
+      "x": 594,
+      "y": 240,
+      "width": 70
+    },
+    {
+      "piece": "sponsors/belfe-1998",
+      "x": 490,
+      "y": 331,
+      "width": 287
+    },
+    {
+      "piece": "makers/biemme-1998-vicenza-hem-label",
+      "x": 271,
+      "y": 706,
+      "width": 71
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/v/vicenza-virtus/old-vicenza-virtus-football-shirt-s88300.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from the only photo of its page, 1500 pixels wide, of a short-sleeved shirt without a number.",
+    "The size label inside the neck is half hidden under the collar in the photo: only the part that can be seen is drawn.",
+    "In the photo one leaf of the collar is lifted; it is drawn lying flat like the other one. The collar of the template opens a little wider than the real one, so the white inset is as wide as the red stripe allows.",
+    "The photo is overexposed, which makes the red look pinkish. It is drawn as the red of the darker parts."
+  ]
+}

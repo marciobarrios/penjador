@@ -1,0 +1,307 @@
+{
+  "id": "queens-park-rangers-1994-home",
+  "team": "Queens Park Rangers",
+  "season": "1994-95",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Clubhouse",
+    "sponsor": "Compaq",
+    "colors": ["blue", "white"],
+    "pattern": "hoops"
+  },
+  "status": "approved",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f3f3f1"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#202c88",
+          "bars": [
+            [0, 110],
+            [225, 115],
+            [457, 100],
+            [653, 97]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#202c88",
+          "bars": [
+            [0, 110],
+            [222, 115],
+            [451, 101],
+            [650, 100]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/clubhouse-1994-queens-park-rangers-photo",
+          "color": "#8488a6",
+          "opacity": 0.12
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/clubhouse-1994-queens-park-rangers-3d",
+          "color": "#8488a6",
+          "opacity": 0.12
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#202c88"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f3f3f1",
+          "path": "M112.8 66.3L131.7 106.8L149.4 146.2L166.9 185.8L185.3 226.9L205.9 270.5L229.7 318.0L257.9 370.5L355.2 343.3L323.3 293.7L296.5 249.8L273.5 210.4L253.3 174.2L234.7 140.0L216.5 106.7L197.7 72.9ZM872.3 62.8L852.5 104.1L834.0 144.0L815.7 183.7L796.7 224.6L775.8 268.2L752.1 315.7L724.5 368.6L648.9 333.0L676.3 284.1L699.9 240.9L720.7 202.1L739.8 166.3L758.2 132.1L777.0 98.2L797.3 63.1Z"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/clubhouse-1994-queens-park-rangers-sleeves-photo",
+          "color": "#8488a6",
+          "opacity": 0.12
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f3f3f1",
+          "path": "M113.3 42.8L124.8 89.3L137.5 133.1L151.8 174.9L168.1 215.6L186.8 256.1L208.2 297.1L232.7 339.4L342.5 325.4L310.6 284.3L282.7 245.0L258.3 206.5L237.1 168.2L218.7 129.1L202.7 88.5L188.8 45.6ZM862.2 41.1L850.6 88.3L837.6 132.8L822.9 175.2L806.1 216.6L786.8 257.6L764.7 299.1L739.4 342.0L628.6 328.2L661.2 286.8L689.9 247.1L714.9 208.3L736.7 169.5L755.6 130.0L772.0 88.9L786.3 45.3Z"
+        },
+        {
+          "type": "pattern",
+          "piece": "patterns/clubhouse-1994-queens-park-rangers-sleeves-3d",
+          "color": "#8488a6",
+          "opacity": 0.12
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8f97c4",
+      "at": [15.5, 19],
+      "width": 0.8,
+      "opacity": 0.7,
+      "dash": [3, 1.5]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#f3f3f1",
+      "at": [0],
+      "width": 14
+    }
+  ],
+  "collar": {
+    "color": "#1e2878",
+    "stand": {
+      "color": "#1b2468"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/clubhouse-1994-queens-park-rangers-label",
+            "x": 499,
+            "y": 138,
+            "width": 60
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f3f3f1",
+            "width": 7,
+            "path": "M420.0 82.0L434.5 84.8L449.1 87.1L463.6 88.7L478.2 89.9L492.7 90.4L507.3 90.4L521.8 89.9L536.4 88.7L550.9 87.1L565.5 84.8L580.0 82.0"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f3f3f1",
+            "width": 7,
+            "path": "M427.1 83.0L425.9 86.0L424.8 88.8L423.9 91.6L423.1 94.5L422.5 97.3L422.0 100.2L421.6 103.1L421.3 105.9L421.1 108.8L421.1 111.7L421.1 114.6L421.3 117.5L421.6 120.3L422.0 123.2L422.5 126.0L423.2 128.7L424.1 131.9L425.4 136.2L427.0 140.4L428.8 144.6L430.8 148.9L433.0 153.2L435.5 157.6L438.1 161.9L440.9 166.3L443.9 170.6L447.0 174.8L450.3 179.0L453.6 183.1L457.1 187.1L460.7 191.0L464.3 194.9L468.0 198.5L470.7 201.1L473.0 203.2L475.4 205.2L477.7 207.2L480.0 209.2L482.3 211.1L484.5 213.0L486.8 214.8L489.0 216.5L491.3 218.3L493.6 220.0L495.9 221.8"
+          },
+          {
+            "type": "line",
+            "color": "#b3264a",
+            "width": 2.3,
+            "path": "M416.4 78.6L415.1 81.8L413.9 85.1L412.8 88.3L411.9 91.6L411.2 95.0L410.5 98.3L410.0 101.7L409.7 105.0L409.5 108.4L409.5 111.7L409.5 115.1L409.8 118.4L410.1 121.8L410.6 125.1L411.2 128.3L411.9 131.5L413.0 135.3L414.4 139.9L416.2 144.6L418.2 149.3L420.4 154.0L422.8 158.7L425.5 163.4L428.3 168.1L431.3 172.7L434.4 177.3L437.8 181.8L441.2 186.2L444.8 190.6L448.5 194.8L452.2 199.0L456.0 203.0L460.0 206.8L462.8 209.6L465.3 211.8L467.7 214.0L470.1 216.0L472.5 218.1L474.9 220.0L477.2 222.0L479.5 223.8L481.9 225.7L484.2 227.5L486.6 229.3"
+          },
+          {
+            "type": "shape",
+            "color": "#1e2878",
+            "path": "M499.0 223.0L472.3 244.7L498.0 274.0L523.7 243.7Z"
+          },
+          {
+            "type": "line",
+            "color": "#f3f3f1",
+            "width": 7,
+            "path": "M569.9 83.0L571.6 87.1L572.9 91.0L574.0 94.9L574.8 98.9L575.4 102.9L575.8 106.9L576.0 110.9L575.9 114.9L575.6 118.8L575.1 122.8L574.3 126.7L573.4 130.4L571.6 136.2L569.3 142.0L566.6 147.9L563.4 153.9L559.8 159.9L555.8 165.9L551.4 171.8L546.8 177.7L541.9 183.4L536.8 188.9L531.5 194.2L526.2 199.3L522.7 202.3L518.9 205.5L515.0 208.9L510.9 212.3L506.5 215.8L501.9 219.5L497.0 223.5L491.7 227.7L486.0 232.2L479.9 236.9L473.2 242.1L466.0 247.6"
+          },
+          {
+            "type": "line",
+            "color": "#b3264a",
+            "width": 2.3,
+            "path": "M580.6 78.6L582.4 83.1L584.0 87.6L585.2 92.2L586.2 96.8L586.9 101.4L587.4 106.1L587.6 110.8L587.5 115.4L587.1 120.0L586.5 124.6L585.7 129.1L584.6 133.6L582.6 140.0L580.0 146.5L577.0 153.1L573.5 159.6L569.6 166.1L565.3 172.5L560.6 178.8L555.7 185.0L550.6 191.1L545.2 196.9L539.7 202.5L534.0 207.9L530.2 211.1L526.4 214.4L522.4 217.8L518.2 221.2L513.8 224.8L509.2 228.6L504.2 232.6L498.9 236.8L493.2 241.3L487.0 246.1L480.3 251.3L473.1 256.8"
+          },
+          {
+            "type": "line",
+            "color": "#8f90a0",
+            "width": 0.9,
+            "path": "M529.2 191.9L523.9 196.9L520.6 199.8L516.8 203.0L512.8 206.3L508.8 209.7L504.4 213.3L499.8 217.0L494.9 220.9L489.7 225.1L484.0 229.6L477.8 234.3L471.2 239.5L464.0 245.0"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/clubhouse-1994-queens-park-rangers-label",
+            "x": 499,
+            "y": 133,
+            "width": 48
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f3f3f1",
+            "width": 7,
+            "path": "M430.0 86.0L442.7 88.8L455.5 91.1L468.2 92.7L480.9 93.9L493.6 94.4L506.4 94.4L519.1 93.9L531.8 92.7L544.5 91.1L557.3 88.8L570.0 86.0"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f3f3f1",
+            "width": 7.4,
+            "path": "M421.9 73.8L422.8 75.2L423.7 76.5L424.5 77.9L425.4 79.3L426.3 80.6L427.2 82.0L428.1 83.4L429.0 84.8L429.9 86.2L430.8 87.6L431.6 89.1L432.5 90.6L433.4 92.1L434.3 93.6L435.1 95.2L436.0 96.9L437.2 99.5L438.9 103.2L440.4 106.5L441.9 109.7L443.4 112.8L444.8 115.7L446.3 118.5L447.7 121.2L449.1 123.8L450.5 126.3L451.9 128.7L453.3 131.1L454.6 133.4L456.0 135.6L457.4 137.9L458.7 140.0L460.0 142.1L461.6 144.6L463.4 147.3L465.5 150.2L467.8 153.4L470.3 156.7L472.9 160.1L475.7 163.7L478.6 167.4L481.7 171.2L484.8 175.1L488.1 179.1L491.5 183.1L494.9 187.2L498.4 191.3"
+          },
+          {
+            "type": "line",
+            "color": "#b3264a",
+            "width": 2.3,
+            "path": "M413.3 79.2L414.2 80.6L415.1 82.0L416.0 83.4L416.9 84.8L417.7 86.2L418.6 87.5L419.5 88.9L420.4 90.3L421.2 91.6L422.1 93.0L422.9 94.4L423.7 95.7L424.5 97.1L425.3 98.5L426.1 100.0L426.9 101.4L427.9 103.7L429.6 107.4L431.1 110.8L432.7 114.1L434.2 117.3L435.7 120.3L437.2 123.2L438.7 126.0L440.2 128.8L441.6 131.3L443.1 133.8L444.5 136.3L445.9 138.7L447.3 140.9L448.7 143.2L450.0 145.4L451.4 147.6L453.1 150.2L455.0 153.1L457.2 156.2L459.6 159.4L462.1 162.8L464.8 166.4L467.7 170.0L470.7 173.8L473.8 177.6L477.0 181.6L480.3 185.6L483.7 189.7L487.2 193.8L490.7 197.9"
+          },
+          {
+            "type": "shape",
+            "color": "#1e2878",
+            "path": "M501.0 194.5L478.5 212.0L500.0 240.0L521.5 211.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#f3f3f1",
+            "width": 7.4,
+            "path": "M578.1 73.8L576.9 75.7L575.7 77.6L574.4 79.5L573.2 81.4L572.0 83.3L570.7 85.2L569.5 87.2L568.3 89.2L567.1 91.3L565.9 93.4L564.7 95.5L563.4 98.1L561.1 103.3L559.0 107.9L556.9 112.2L554.9 116.3L552.9 120.1L550.9 123.7L549.0 127.2L547.1 130.5L545.2 133.7L543.3 136.8L541.4 139.8L539.7 142.7L537.2 146.4L534.4 150.5L530.9 155.1L527.0 160.2L522.5 165.9L517.4 172.2L511.7 179.1L505.3 186.7L498.3 195.0L490.6 204.0L482.3 213.8L473.1 224.4"
+          },
+          {
+            "type": "line",
+            "color": "#b3264a",
+            "width": 2.3,
+            "path": "M586.7 79.2L585.5 81.2L584.2 83.1L583.0 85.0L581.8 86.9L580.6 88.8L579.4 90.7L578.2 92.6L577.0 94.5L575.9 96.4L574.8 98.3L573.7 100.3L572.6 102.4L570.4 107.5L568.2 112.2L566.1 116.7L564.0 120.9L561.9 124.9L559.9 128.7L557.9 132.2L555.9 135.6L553.9 138.9L552.0 142.1L550.1 145.2L548.2 148.2L545.7 152.1L542.6 156.4L539.1 161.2L535.0 166.5L530.4 172.3L525.3 178.7L519.5 185.7L513.1 193.3L506.1 201.6L498.4 210.6L490.0 220.4L480.9 231.0"
+          },
+          {
+            "type": "line",
+            "color": "#8f90a0",
+            "width": 0.9,
+            "path": "M538.5 138.0L536.7 140.8L534.3 144.4L531.5 148.4L528.2 153.0L524.2 158.1L519.7 163.7L514.7 170.0L509.0 176.9L502.6 184.5L495.7 192.7L488.0 201.7L479.6 211.5L470.5 222.1"
+          }
+        ]
+      }
+    ]
+  },
+  "smoothed": {
+    "photo": [[478, 236, 44, 36]],
+    "3d": []
+  },
+  "inside": "#d9dbe3",
+  "pieces": [
+    {
+      "piece": "crests/queens-park-rangers-1994",
+      "x": 662,
+      "y": 281,
+      "width": 83
+    },
+    {
+      "piece": "makers/clubhouse-1994-queens-park-rangers",
+      "x": 333,
+      "y": 284,
+      "width": 96
+    },
+    {
+      "piece": "sponsors/compaq-1994-queens-park-rangers",
+      "x": 491,
+      "y": 397,
+      "width": 350
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/q/queens-park-rangers/old-queens-park-rangers-football-shirt-s41476.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Hoops: on the flat shirt of photo 2 each is about 0.27 of the chest, but the shirts of the templates are shorter for their width: with all the hoops of the real one, in order and even, they come to 0.17-0.23. The sponsor is made smaller with them, so that it fills its white hoop as in photo 2 (letters 0.44 of the hoop). It is 0.62 of the chest: 0.75 on the flat photo 2 and about 0.58 on the larger shirt of photo 3.",
+    "The hoops of the sleeves are as high as those of the body in each picture (0.20 of the chest in the photo, 0.19 in 3D), measured from the end of the sleeve, where the main photo has a whole blue hoop with a thin white edge. The sleeves of the template are only about two hoops long: the end blue one and a white one fit; of the next blue one only the tip at the shoulder shows in the photo, and nothing in 3D. The real sleeve is longer and shows that blue one and part of another white one above it.",
+    "The tonal crests of the sleeves stand on their hoops, turned with the sleeve, as in photo 2: the cloth is the same as that of the body.",
+    "The end of the short sleeves changes with the size: blue with a thin white edge in the main photo, white in photo 3. It is drawn like the main one.",
+    "The maker and the crest are those of photos 1, 2 and 4: patches of a lighter blue. The signed shirt of photo 3 has them embroidered in white straight on the cloth.",
+    "The blue is much lighter in photos 1 and 4, taken with a flash, than in the others: it is drawn in between.",
+    "The Premier League patches on the sleeves of photo 3 are left out: only some copies carry them."
+  ]
+}

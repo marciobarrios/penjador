@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next276-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "db3afd71a8741a9a",
+    "photo": "daad99fb3fbd9bc4",
+    "shirt": "CR Vasco da Gama 1999 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next277-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "db3afd71a8741a9a",
+    "photo": "daad99fb3fbd9bc4",
+    "shirt": "CR Vasco da Gama 1999 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

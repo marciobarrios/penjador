@@ -1,0 +1,354 @@
+{
+  "id": "sc-freiburg-1994-home",
+  "team": "SC Freiburg",
+  "season": "1994-95",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Uhlsport",
+    "sponsor": "Zehnder",
+    "colors": ["red", "black"],
+    "pattern": "stripes"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#cf1a36"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#15161d",
+      "bars": [
+        [309, 73.5],
+        [452, 73],
+        [593.5, 72.5]
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#cf1a36",
+          "path": "M190 280H800V523H190Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#cf1a36",
+          "path": "M190 280H800V533H190Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#15161d",
+          "path": "M235.500 240V810H100V240ZM740 240V810H900V240Z"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#15161d",
+          "path": "M190 258C216 276 235.500 304 235.500 345V810H100V258ZM785 258C759 276 740 304 740 345V810H900V258Z"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#cf1a36"
+    },
+    {
+      "type": "shape",
+      "color": "#15161d",
+      "path": "M272.3 7.7L-71.1 71.7L-61.8 128.1L291.1 97.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#15161d",
+      "path": "M308.1 178.0L-55.2 168.7L-42.7 242.8L326.0 262.5Z"
+    },
+    {
+      "type": "shape",
+      "color": "#15161d",
+      "path": "M702.7 7.7L1046.1 71.7L1036.8 128.1L683.9 97.0Z"
+    },
+    {
+      "type": "shape",
+      "color": "#15161d",
+      "path": "M666.9 178.0L1030.2 168.7L1017.7 242.8L649.0 262.5Z"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#7d5560",
+      "at": [24, 28],
+      "width": 0.8,
+      "opacity": 0.5
+    }
+  ],
+  "collar": {
+    "color": "#cf1a36",
+    "trims": [
+      {
+        "from": -0.1,
+        "to": 0.45,
+        "color": "#15161d"
+      }
+    ],
+    "stand": {
+      "color": "#15161d"
+    },
+    "buttoned": true
+  },
+  "inside": "#b3a6b8",
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1a36",
+            "path": "M425 175.8H585V327H425Z"
+          },
+          {
+            "type": "shape",
+            "color": "#15161d",
+            "path": "M459 205.8H531V327H459Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b3a6b8",
+            "path": "M425 115.80000000000001H585V205.8L505 279L425 205.8Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#58454b",
+            "path": "M529 130L515 276H625V130Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cdc8da",
+            "path": "M480 188H492V266H480ZM504 194H516V204H504ZM503 209H515V276H503Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#111218",
+            "path": "M440 212L461 214L471 229L440 226ZM556 206.500L563 190H574V228H540Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cf1a36",
+            "width": 7,
+            "path": "M425 103L513 108L577 100"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "inside"],
+        "pieces": [
+          {
+            "piece": "makers/uhlsport-1994-freiburg-label",
+            "x": 488,
+            "y": 131,
+            "width": 44
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#111218",
+            "path": "M452.5 205.8L505 267L557.5 205.8L582.2 227.0L505 317L427.8 227.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#050508",
+            "width": 1.1,
+            "path": "M427.8 227.0L505 317L582.2 227.0"
+          },
+          {
+            "type": "line",
+            "color": "#3a3b46",
+            "width": 0.8,
+            "path": "M452.5 205.8L505 267L557.5 205.8"
+          },
+          {
+            "type": "line",
+            "color": "#3c3d49",
+            "width": 1,
+            "path": "M505 267L483.6 292.0"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1a36",
+            "path": "M422.5 95.5H582.5V273H422.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#15161d",
+            "path": "M466 125.5H535V273H466Z"
+          },
+          {
+            "type": "shape",
+            "color": "#b3a6b8",
+            "path": "M422.5 35.5H582.5V125.5L502.5 225L422.5 125.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#58454b",
+            "path": "M526 88L512 234H622V88Z"
+          },
+          {
+            "type": "shape",
+            "color": "#cdc8da",
+            "path": "M477 146H489V224H477ZM501 152H513V162H501ZM500 167H512V234H500Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#15161d",
+            "path": "M420 58H429V86H420ZM560 58H571V86H560Z"
+          }
+        ]
+      },
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#cf1a36",
+            "width": 7,
+            "path": "M423 52L500 54.500L561 47.500"
+          }
+        ]
+      },
+      {
+        "on": ["stand", "inside"],
+        "pieces": [
+          {
+            "piece": "makers/uhlsport-1994-freiburg-label",
+            "x": 486,
+            "y": 88,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#111218",
+            "path": "M436.2 125.5L502.5 213L568.8 125.5L592.4 143.4L502.5 262L412.6 143.4Z"
+          },
+          {
+            "type": "line",
+            "color": "#050508",
+            "width": 1.1,
+            "path": "M412.6 143.4L502.5 262L592.4 143.4"
+          },
+          {
+            "type": "line",
+            "color": "#3a3b46",
+            "width": 0.8,
+            "path": "M436.2 125.5L502.5 213L568.8 125.5"
+          },
+          {
+            "type": "line",
+            "color": "#3c3d49",
+            "width": 1,
+            "path": "M502.5 213L483.9 237.5"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/uhlsport-1994-freiburg",
+      "x": 346,
+      "y": 195,
+      "width": 60
+    },
+    {
+      "piece": "crests/sc-freiburg-1994",
+      "x": 629,
+      "y": 199,
+      "width": 63,
+      "height": 84
+    },
+    {
+      "piece": "sponsors/zehnder-1994",
+      "x": 489,
+      "y": 407,
+      "width": 346,
+      "height": 210,
+      "color": "#f1f0f8"
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/f/freiburg/old-freiburg-football-shirt-s24521.html",
+    "https://en.wikipedia.org/wiki/File:SC_Freiburg_logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "Drawn from five photos of three shirts of 1994-95; the main one is of a shirt laid flat.",
+    "The upper black stripe of each sleeve runs along the fold: in the main photo it shows at the left and stays behind at the right. The photo of the back has it at both sides.",
+    "The strip of black near the lower edge of the sleeves in the photo is of their back, turned over, and is not drawn.",
+    "The small print of the label inside the neck cannot be read and is drawn as lines. Behind it, the inside of the back shows part of the word Freiburg.",
+    "The word Wärmekörper is drawn with the closest free typeface."
+  ]
+}

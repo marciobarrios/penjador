@@ -1,0 +1,53 @@
+[
+  {
+    "reviewer": "next279-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a559f7c59d9bf77a",
+    "photo": "d4fd32646f8a7ae1",
+    "shirt": "Real Sociedad 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next281-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a559f7c59d9bf77a",
+    "photo": "d4fd32646f8a7ae1",
+    "shirt": "Real Sociedad 1998-99 home",
+    "found": [
+      "Right shoulder band, photo: the sleeve seam cuts the first letter of one ASTORE (the A has lost its left leg, at about x 1035, y 345 of the 1400 px picture). On the real shirt the word reads whole. Move the motifs so none crosses the seam.",
+      "Right shoulder band, 3d: the last letter E of one ASTORE is cut by the seam at the top of the band (it reads ASTORF with a stray hook, at about x 1045, y 180). Move the word clear of the seam."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next283-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6b8c14717ca8d815",
+    "photo": "d4fd32646f8a7ae1",
+    "shirt": "Real Sociedad 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next284-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "6b8c14717ca8d815",
+    "photo": "d4fd32646f8a7ae1",
+    "shirt": "Real Sociedad 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

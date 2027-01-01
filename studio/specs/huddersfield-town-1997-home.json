@@ -1,0 +1,352 @@
+{
+  "id": "huddersfield-town-1997-home",
+  "team": "Huddersfield Town",
+  "season": "1997-98",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Pony",
+    "sponsor": "Panasonic",
+    "colors": ["blue", "white", "navy"],
+    "pattern": "stripes"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f3f3f7"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#2d86d3",
+      "bars": [
+        [150, 97.8],
+        [317.0, 69.2],
+        [455.4, 69.2],
+        [593.8, 69.2],
+        [732.2, 120]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/pony-1997-huddersfield-mesh"
+    },
+    {
+      "type": "line",
+      "color": "#c8cede",
+      "width": 1,
+      "path": "M200 757H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f3f3f7"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#2d86d3",
+      "at": [-31],
+      "width": 90
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#2d86d3",
+      "at": [113.0],
+      "width": 66
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/pony-1997-huddersfield-mesh"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#cfd6e4",
+      "at": [15],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#1b1f3a",
+    "stand": {
+      "color": "#181b33"
+    },
+    "placket": "#f3f3f7"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f3f7",
+            "path": "M380.00 90.00L640.00 90.00L640.00 345.00L380.00 345.00Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2d86d3",
+            "path": "M461.25 90.00L528.97 90.00L528.97 345.00L461.25 345.00Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9ecf3",
+            "path": "M380.00 60.00L461.25 60.00L461.25 330.00L380.00 330.00Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e9ecf3",
+            "path": "M528.97 60.00L640.00 60.00L640.00 330.00L528.97 330.00Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f4f7",
+            "path": "M414.28 194.08L505.00 296.00L505.00 285.00L439.00 165.00Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f4f7",
+            "path": "M593.74 198.08L505.00 296.00L505.00 285.00L583.00 142.50Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c3d9ef",
+            "path": "M461.25 205.45L505.00 285.00L528.97 241.21L528.97 195.00L461.25 195.00Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9ccd6",
+            "width": 0.8,
+            "path": "M439.00 165.00L505.00 285.00L583.00 142.50"
+          },
+          {
+            "type": "line",
+            "color": "#8fa9c9",
+            "width": 0.9,
+            "path": "M414.28 194.08L505.00 296.00L593.74 198.08"
+          },
+          {
+            "type": "line",
+            "color": "#dfe8f5",
+            "width": 0.8,
+            "path": "M411.28 197.08L505.00 300.50L596.74 201.08"
+          },
+          {
+            "type": "line",
+            "color": "#e8b9c8",
+            "width": 1.2,
+            "path": "M499.00 286.00L511.00 286.00"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/pony-1997-huddersfield-neck-label",
+            "x": 500,
+            "y": 176,
+            "width": 58,
+            "rotate": -1
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2b7fcf",
+            "path": "M388.11 249.00L474.26 221.54L469.40 206.29L383.25 233.76Z"
+          },
+          {
+            "type": "line",
+            "color": "#1a5fae",
+            "width": 0.7,
+            "path": "M383.25 233.76L469.40 206.29"
+          },
+          {
+            "type": "shape",
+            "color": "#2b7fcf",
+            "path": "M629.64 248.11L548.62 220.26L553.82 205.13L634.84 232.98Z"
+          },
+          {
+            "type": "line",
+            "color": "#1a5fae",
+            "width": 0.7,
+            "path": "M634.84 232.98L553.82 205.13"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f3f7",
+            "path": "M380.00 90.00L640.00 90.00L640.00 345.00L380.00 345.00Z"
+          },
+          {
+            "type": "shape",
+            "color": "#2d86d3",
+            "path": "M476.37 90.00L541.39 90.00L541.39 345.00L476.37 345.00Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9ecf3",
+            "path": "M380.00 60.00L476.37 60.00L476.37 330.00L380.00 330.00Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e9ecf3",
+            "path": "M541.39 60.00L640.00 60.00L640.00 330.00L541.39 330.00Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f4f4f7",
+            "path": "M421.48 134.60L501.00 241.00L501.00 230.00L444.00 104.00Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f4f4f7",
+            "path": "M577.50 137.98L501.00 241.00L501.00 230.00L568.50 95.00Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c3d9ef",
+            "path": "M476.37 175.54L501.00 230.00L541.39 149.21L541.39 136.00L476.37 136.00Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9ccd6",
+            "width": 0.8,
+            "path": "M444.00 104.00L501.00 230.00L568.50 95.00"
+          },
+          {
+            "type": "line",
+            "color": "#8fa9c9",
+            "width": 0.9,
+            "path": "M421.48 134.60L501.00 241.00L577.50 137.98"
+          },
+          {
+            "type": "line",
+            "color": "#dfe8f5",
+            "width": 0.8,
+            "path": "M418.48 137.60L501.00 245.50L580.50 140.98"
+          },
+          {
+            "type": "line",
+            "color": "#e8b9c8",
+            "width": 1.2,
+            "path": "M495.00 231.00L507.00 231.00"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/pony-1997-huddersfield-neck-label",
+            "x": 497,
+            "y": 133,
+            "width": 55,
+            "rotate": -1
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#2b7fcf",
+            "path": "M401.88 192.31L471.61 164.68L465.72 149.81L395.98 177.44Z"
+          },
+          {
+            "type": "line",
+            "color": "#1a5fae",
+            "width": 0.7,
+            "path": "M395.98 177.44L465.72 149.81"
+          },
+          {
+            "type": "shape",
+            "color": "#2b7fcf",
+            "path": "M593.34 189.57L533.10 160.82L539.99 146.38L600.23 175.13Z"
+          },
+          {
+            "type": "line",
+            "color": "#1a5fae",
+            "width": 0.7,
+            "path": "M600.23 175.13L539.99 146.38"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#c3d9ef",
+  "pieces": [
+    {
+      "piece": "makers/pony-1997-birmingham",
+      "x": 349,
+      "y": 196,
+      "width": 101,
+      "color": "#1b2147"
+    },
+    {
+      "piece": "crests/huddersfield-town-1997",
+      "x": 633,
+      "y": 199,
+      "width": 84,
+      "height": 122
+    },
+    {
+      "piece": "sponsors/panasonic-1997-huddersfield",
+      "x": 490,
+      "y": 352,
+      "width": 342,
+      "height": 67
+    },
+    {
+      "piece": "makers/pony-1997-huddersfield-hem-label",
+      "x": 689,
+      "y": 652,
+      "width": 114,
+      "height": 48,
+      "rotate": -3
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/h/huddersfield-town/old-huddersfield-town-football-shirt-s14.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Three examples of the same shirt were compared: one flat (800 pixels wide), one hanging, and one cropped at the sleeves but 1124 wide with a close-up of its crest. The crest, the badge at the hem and the neck are drawn from the last one.",
+    "The blue changes with the light of each photo, from cyan to a purer blue: the one drawn is between those of the two flat photos.",
+    "The collar of the template opens wider than the real one, so the white facings of the neck are a little further apart.",
+    "The real shirt is longer than the template: the badge at the hem keeps its share of the way down, not its distance to the sponsor."
+  ]
+}

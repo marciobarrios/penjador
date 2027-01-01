@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "next245-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a7e6b61fb7479e59",
+    "photo": "166e1e0b0f28d824",
+    "shirt": "RC Strasbourg Alsace 1997-98 home",
+    "found": [
+      "Crest size (both): on the real shirt the badge is about 0.21-0.23 of the sponsor width (about 0.115 of chest, photos 1 and 2); ours is about 0.19 (0.104 photo, under 0.10 in 3d). Enlarge the crest by about 15%, keeping its place."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next247-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "18e878375eb849de",
+    "photo": "166e1e0b0f28d824",
+    "shirt": "RC Strasbourg Alsace 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next249-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "18e878375eb849de",
+    "photo": "166e1e0b0f28d824",
+    "shirt": "RC Strasbourg Alsace 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

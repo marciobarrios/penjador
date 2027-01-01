@@ -1,0 +1,42 @@
+[
+  {
+    "reviewer": "next309-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3e3c640b9a181b47",
+    "photo": "9d81294d0c87eae3",
+    "shirt": "FC Red Bull Salzburg 1994-95 home",
+    "found": [
+      "Sleeve patch (3d): the real Champions League star is large (point radius about 0.08 of chest width, about 0.18 across its box in the main photo); in 3D it is clearly smaller (radius about 0.063, box 0.125), with its ball and lettering smaller too. Enlarge it about 1.25x. The photo picture (radius 0.075) is close; a very slight enlargement there would also do.",
+      "Sleeve ends (3d): the real hem is plain white with tone-on-tone stitching; in 3D two dark grey lines run round each sleeve end and read as thin stripes on the cuff. Make the stitching white/very faint.",
+      "Collar (3d): the real V collar is flat smooth satin cloth; in 3D it is a thick tube with a strong vertical ribbed knit texture. Draw it smooth (no rib)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next312-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2027-01-01",
+    "version": "7fb0df3aa13925d4",
+    "photo": "9d81294d0c87eae3",
+    "shirt": "FC Red Bull Salzburg 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next313-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7fb0df3aa13925d4",
+    "photo": "9d81294d0c87eae3",
+    "shirt": "FC Red Bull Salzburg 1994-95 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,333 @@
+{
+  "id": "sk-slavia-prague-2000-home",
+  "team": "SK Slavia Prague",
+  "season": "2000-01",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "Carrefour",
+    "colors": ["red", "white"],
+    "pattern": "halves"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f3f2f3"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#d9202a"
+        },
+        {
+          "type": "shoulder-lines",
+          "color": "#f3f2f3",
+          "at": [13, 29, 45],
+          "width": 9
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shoulder-lines",
+          "color": "#d9202a",
+          "at": [13, 29, 45],
+          "width": 9
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#f3f2f3"
+        },
+        {
+          "type": "only",
+          "picture": "photo",
+          "layers": [
+            {
+              "type": "cuff-lines",
+              "color": "#d9202a",
+              "at": [14],
+              "width": 46
+            }
+          ]
+        },
+        {
+          "type": "only",
+          "picture": "3d",
+          "layers": [
+            {
+              "type": "cuff-lines",
+              "color": "#d9202a",
+              "at": [7],
+              "width": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#d9202a"
+        },
+        {
+          "type": "only",
+          "picture": "photo",
+          "layers": [
+            {
+              "type": "cuff-lines",
+              "color": "#f3f2f3",
+              "at": [14],
+              "width": 46
+            }
+          ]
+        },
+        {
+          "type": "only",
+          "picture": "3d",
+          "layers": [
+            {
+              "type": "cuff-lines",
+              "color": "#f3f2f3",
+              "at": [7],
+              "width": 40
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#f3f2f3",
+    "otherHalf": "#d9202a",
+    "trims": [
+      {
+        "from": 0.84,
+        "to": 0.865,
+        "color": "#e6cbc9"
+      }
+    ],
+    "stand": {
+      "color": "#f3f2f3"
+    },
+    "placket": "#f3f2f3",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d9202a",
+            "path": "M498 0H700V300H498Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f2f3",
+            "path": "M419 129H588V373H419Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9202a",
+            "path": "M380 40H498V380H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d8585c",
+            "path": "M380 40H498V380H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e7e4e4",
+            "path": "M498 40H640V380H498Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f2f3",
+            "path": "M407 167L419 189Q453 255 498 313L498 273Q477 235 445 189L435 167Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9202a",
+            "path": "M600 165L588 187Q554 253 498 313L498 273Q530 233 562 187L572 165Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9202a",
+            "path": "M498 273L479.5 292L487.75 303.5L498 313L506 302L510 263Z"
+          },
+          {
+            "type": "line",
+            "color": "#8e1019",
+            "width": 1.1,
+            "path": "M498 273L479.5 292L498 313"
+          },
+          {
+            "type": "line",
+            "color": "#c9a5a5",
+            "width": 0.8,
+            "path": "M419 189Q453 255 498 313Q554 253 588 187"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d9202a",
+            "path": "M500 0H700V300H500Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f2f3",
+            "path": "M424 67H578V310H424Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9202a",
+            "path": "M380 40H500V380H380Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d8585c",
+            "path": "M380 40H500V380H380Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e7e4e4",
+            "path": "M500 40H640V380H500Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f3f2f3",
+            "path": "M412 127L424 127Q458 193 502 250L502 214Q473 173 441 127L441 127Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9202a",
+            "path": "M590 103L578 125Q544 191 502 250L502 214Q520 171 552 125L562 103Z"
+          },
+          {
+            "type": "shape",
+            "color": "#d9202a",
+            "path": "M502 214L483.5 231L491.75 241.5L502 250L510 239L514 204Z"
+          },
+          {
+            "type": "line",
+            "color": "#8e1019",
+            "width": 1.1,
+            "path": "M502 214L483.5 231L502 250"
+          },
+          {
+            "type": "line",
+            "color": "#c9a5a5",
+            "width": 0.8,
+            "path": "M424 127Q458 193 502 250Q544 191 578 125"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e7e4e4",
+  "pieces": [
+    {
+      "piece": "makers/adidas-word-1994-usa",
+      "x": 490,
+      "y": 252,
+      "width": 136,
+      "color": "#b0843a"
+    },
+    {
+      "piece": "makers/registered-mark",
+      "x": 562,
+      "y": 237,
+      "width": 11,
+      "color": "#8b7477"
+    },
+    {
+      "piece": "crests/sk-slavia-prague-2000",
+      "x": 646,
+      "y": 285,
+      "width": 175
+    },
+    {
+      "piece": "sponsors/carrefour-2000-slavia-emblem",
+      "x": 491,
+      "y": 426,
+      "width": 126
+    },
+    {
+      "piece": "sponsors/carrefour-2000-slavia",
+      "x": 490,
+      "y": 515,
+      "width": 378
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/s/slavia-praha/old-slavia-praha-football-shirt-s35573.html",
+    "https://www.oldfootballshirts.com/en/teams/s/slavia-praha/old-slavia-praha-football-shirt-s26314.html"
+  ],
+  "differences": [],
+  "notes": [
+    "The main photo is on a mannequin, which hides the sides and makes the shirt look narrower, so the sponsor, the star and the maker are a little smaller here, as shares of the chest, than on the photo.",
+    "The photo of the 1996-98 shirt, of the same cut, was only looked at to see the shoulder stripes and the crossing of the neck.",
+    "On the photo the three stripes of the shoulders fall over the top, where the front shows two of them; here they are moved down so that the three are whole.",
+    "No photo shows the inside of the neck: the two halves of the back are seen through it, and no label is drawn."
+  ]
+}

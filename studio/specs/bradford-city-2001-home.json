@@ -1,0 +1,432 @@
+{
+  "id": "bradford-city-2001-home",
+  "team": "Bradford City",
+  "season": "2001-02",
+  "kind": "home",
+  "catalogue": {
+    "maker": "BCFC Leisure",
+    "sponsor": "JCT600",
+    "colors": ["maroon", "yellow"],
+    "pattern": "stripes"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f5ab2a"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#821937",
+      "bars": [
+        [190, 91],
+        [363.4, 83.6],
+        [529.4, 83.6],
+        [693.6, 100]
+      ]
+    },
+    {
+      "type": "shape",
+      "color": "#f5ab2a",
+      "path": "M281.5 -10V244C274 268 268 290 260 306C250 323 232 336 205 344H150V-10Z"
+    },
+    {
+      "type": "shape",
+      "color": "#f5ab2a",
+      "path": "M699.5 -10V150C701 195 703 230 710 259C716 282 724 295 735 310C746 326 760 338 785 346H850V-10Z"
+    },
+    {
+      "type": "line",
+      "color": "#c98414",
+      "width": 1,
+      "path": "M281.5 244C282 210 281 175 284 143"
+    },
+    {
+      "type": "line",
+      "color": "#5c1230",
+      "width": 1,
+      "path": "M281.5 244C274 268 268 290 260 306C250 323 232 336 205 344M699.5 128V150C701 195 703 230 710 259C716 282 724 295 735 310C746 326 760 338 785 346"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f5ab2a",
+          "path": "M398 114L386 118L363 123L223 142L42 178L-60 200V-10H398Z"
+        },
+        {
+          "type": "line",
+          "color": "#17161a",
+          "width": 5,
+          "path": "M398 114L386 118L363 123L223 142L42 178L-60 200"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f5ab2a",
+          "path": "M398 114L386 118L363 123L223 142L42 178L-60 200V-10H398Z"
+        },
+        {
+          "type": "line",
+          "color": "#17161a",
+          "width": 5,
+          "path": "M398 114L386 118L363 123L223 142L42 178L-60 200"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#d9a08c",
+          "width": 0.9,
+          "path": "M180 756.2L215 756.2L233 756.2L251 755.2L269 754.2L287 753.7L305 753.7L323 753.1L341 751.8L359 750.5L377 750.2L395 750.9L413 750.9L431 751.7L449 752.8L467 753.4L485 754.1L503 753.8L521 753.6L539 753.3L557 753.1L575 753.0L593 753.4L611 754.8L629 754.9L647 754.9L665 754.9L683 754.9L701 755.1L719 756.4L737 757.8L755 757.9L800 757.9"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "line",
+          "color": "#d9a08c",
+          "width": 0.9,
+          "path": "M180 751.3L215 751.3L233 752.5L251 752.7L269 753.8L287 754.7L305 755.4L323 756.8L341 757.2L359 757.7L377 759.5L395 759.6L413 760.0L431 761.4L449 762.1L467 762.7L485 763.0L503 762.5L521 760.8L539 759.8L557 759.2L575 758.5L593 758.6L611 759.4L629 759.5L647 758.2L665 757.1L683 756.8L701 755.2L719 753.9L737 753.4L755 752.1L800 752.1"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f5ab2a"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f5ab2a",
+          "path": "M398 114L386 118L363 123L223 142L42 178L-60 200V-10H398Z"
+        },
+        {
+          "type": "line",
+          "color": "#17161a",
+          "width": 5,
+          "path": "M398 114L386 118L363 123L223 142L42 178L-60 200"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "mirrored": true,
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#f5ab2a",
+          "path": "M398 114L386 118L363 123L223 142L42 178L-60 200V-10H398Z"
+        },
+        {
+          "type": "line",
+          "color": "#17161a",
+          "width": 5,
+          "path": "M398 114L386 118L363 123L223 142L42 178L-60 200"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#fbd98c",
+      "at": [17, 22],
+      "width": 0.8,
+      "opacity": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#17161a",
+    "buttoned": true,
+    "trims": [
+      {
+        "from": 0.94,
+        "to": 1,
+        "color": "#7a1838"
+      }
+    ],
+    "stand": {
+      "color": "#1a191e"
+    },
+    "placket": "#f5ab2a"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#821937",
+            "path": "M534.4 180H600V340H534.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#821937",
+            "path": "M400 180H452.5V340H400Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "pieces": [
+          {
+            "piece": "crests/bradford-city-2001",
+            "x": 494.7,
+            "y": 335.8,
+            "width": 53.4,
+            "height": 64.4,
+            "rotate": 0.5
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17161a",
+            "path": "M438.0 214.0L464.0 242.0L505.0 285.0L543.0 244.0L569.0 214.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#2a2529",
+            "width": 0.8,
+            "path": "M450.0 228.0L464.0 242.0L505.0 285.0L543.0 244.0L557.0 230.0"
+          },
+          {
+            "type": "line",
+            "color": "#7a1838",
+            "width": 3.6,
+            "path": "M455.0 222.2L502.0 259.2"
+          },
+          {
+            "type": "line",
+            "color": "#17161a",
+            "width": 5.76,
+            "path": "M503.5 263.1L493 270.6"
+          },
+          {
+            "type": "line",
+            "color": "#7a1838",
+            "width": 3.6,
+            "path": "M555.0 225.2L489.5 267.2"
+          },
+          {
+            "type": "shape",
+            "color": "#f3dcae",
+            "path": "M455.0 220.0L502.0 257.0L555.0 223.0V130.0H455.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9a5cf",
+            "path": "M425.0 130.0H462.5V225.9L455.0 220.0H425.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c9a5cf",
+            "path": "M585.0 133.0H539V233.3L555.0 223.0H585.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1b1a1f",
+            "width": 15,
+            "path": "M424 149Q450 147.500 505 149Q550 148.500 580 145"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/bradford-city-2001-neck-label",
+            "x": 505,
+            "y": 177,
+            "width": 34
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#821937",
+            "path": "M539.5 120H600V260H540.5Z"
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "pieces": [
+          {
+            "piece": "crests/bradford-city-2001",
+            "x": 502.7,
+            "y": 266,
+            "width": 51.6,
+            "height": 62.6,
+            "rotate": -0.8
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#f5ab2a",
+            "width": 4.5,
+            "path": "M456.8 176.5L490 222"
+          },
+          {
+            "type": "line",
+            "color": "#f5ab2a",
+            "width": 4,
+            "path": "M541 184L519 215"
+          },
+          {
+            "type": "line",
+            "color": "#821937",
+            "width": 5,
+            "path": "M443 158L456.8 176.5"
+          },
+          {
+            "type": "line",
+            "color": "#821937",
+            "width": 5,
+            "path": "M555 158L540 184"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#17161a",
+            "path": "M436.3 151.3L461.0 177.9L501.0 222.0L538.0 179.8L562.7 151.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#2a2529",
+            "width": 0.8,
+            "path": "M447.7 164.6L461.0 177.9L501.0 222.0L538.0 179.8L551.3 166.5"
+          },
+          {
+            "type": "line",
+            "color": "#7a1838",
+            "width": 3.42,
+            "path": "M453.0 159.1L498.1 197.1"
+          },
+          {
+            "type": "line",
+            "color": "#17161a",
+            "width": 5.47,
+            "path": "M499.6 200.8L490 208.2"
+          },
+          {
+            "type": "line",
+            "color": "#7a1838",
+            "width": 3.42,
+            "path": "M549.0 161.9L487 204.8"
+          },
+          {
+            "type": "shape",
+            "color": "#f3dcae",
+            "path": "M453.0 157.0L498.1 195.0L549.0 159.8V67.0H453.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9a5cf",
+            "path": "M423.0 67.0H460.5V163.3L453.0 157.0H423.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#c9a5cf",
+            "path": "M579.0 69.8H534V170.2L549.0 159.8H579.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#1b1a1f",
+            "width": 14.2,
+            "path": "M425 97Q455 109 502 109.500Q545 108 568 94"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/bradford-city-2001-neck-label",
+            "x": 501,
+            "y": 137,
+            "width": 32
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#f3dcae",
+  "pieces": [
+    {
+      "piece": "sponsors/jct600-2001-bradford-city",
+      "x": 490.5,
+      "y": 346,
+      "width": 204
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/b/bradford-city/old-bradford-city-football-shirt-s1276.html",
+    "https://en.wikipedia.org/wiki/File:Bradford_City_AFC_crest.svg",
+    "https://en.wikipedia.org/wiki/Bradford_City_A.F.C."
+  ],
+  "differences": [],
+  "notes": [
+    "Main photo laid flat, 1500 pixels wide; the second one is the back. The page dates the shirt 2001 to 2003.",
+    "It has no maker's logo. The club made it itself: its own label is in the neck, and Wikipedia calls the maker BCFC Leisure.",
+    "The crest is the one of Wikipedia inside the shield of the patch, with the changes of the patch: no white outline around it, no grass, a wide white border inside the small shield, and a yellow ribbon with dark letters. The sponsor is drawn over the photo, with its stitched edge.",
+    "The sleeves of the photo lie at different heights: the maroon side of the wearer's left goes up to the black piping and the other ends lower. It is drawn like that.",
+    "The black piping meets the collar near its corner, as in the photo. The collar of the template comes further down the shoulder, so the piping is flatter there than on the real shirt.",
+    "The back is longer than the front and shows under the hem in the photo: the template cannot show it.",
+    "The small snags of the fabric are wear of that shirt and are not drawn."
+  ]
+}

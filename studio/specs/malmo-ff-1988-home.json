@@ -1,0 +1,232 @@
+{
+  "id": "malmo-ff-1988-home",
+  "team": "Malmö FF",
+  "season": "1988-89",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Puma",
+    "sponsor": "ICA",
+    "colors": ["skyblue", "white"],
+    "pattern": "solid"
+  },
+  "status": "approved",
+  "cut": "crew",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#8fbde2"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/puma-1988-malmo",
+      "color": "#b4d9f3",
+      "opacity": 0.52
+    },
+    {
+      "type": "line",
+      "color": "#79a6cc",
+      "width": 1,
+      "path": "M200 757H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#8fbde2"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f1f2f0",
+          "at": [11],
+          "width": 46
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#86aed6",
+          "at": [17.5],
+          "width": 9
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#9fb0bd",
+          "at": [34],
+          "width": 0.9
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#f1f2f0",
+          "at": [10],
+          "width": 42
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#86aed6",
+          "at": [15.5],
+          "width": 8.5
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#9fb0bd",
+          "at": [31],
+          "width": 0.9
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#f1f2f0",
+    "trims": [
+      {
+        "from": 0.37,
+        "to": 0.63,
+        "color": "#86aed6"
+      }
+    ],
+    "stand": {
+      "color": "#f1f2f0"
+    }
+  },
+  "inside": "#a9cbe6",
+  "pieces": [
+    {
+      "piece": "makers/puma-1990-uruguay",
+      "x": 364,
+      "y": 274,
+      "width": 72,
+      "height": 55,
+      "color": "#eef0ee"
+    },
+    {
+      "piece": "crests/malmo-ff-1988",
+      "x": 620,
+      "y": 262,
+      "width": 76
+    },
+    {
+      "piece": "sponsors/ica-1988-malmo",
+      "x": 490,
+      "y": 438,
+      "width": 348
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/m/malmo/old-malmo-football-shirt-s32125.html",
+    "https://en.wikipedia.org/wiki/File:Malmo_FF_logo.svg"
+  ],
+  "differences": [],
+  "notes": [
+    "There is one photo of this shirt, on a mannequin and 810 pixels wide. The sides of the chest turn away in it, so the widths of the sponsor, the crest and the maker come from their heights and their own proportions.",
+    "The mannequin hides the inside of the neck: the label is drawn blank in the photo picture, where the template has one, and left out in the 3D one.",
+    "The words of the fabric look lighter or darker than the cloth depending on the light; they are drawn lighter on the cloth and darker under the sponsor, as at the front of the photo. The sleeves have no words.",
+    "The crest is the one of Wikipedia in the navy of the shirt. ICA has the shape already in the library, checked against the photo, with the print of the fabric showing through.",
+    "The page of the site is called Malmo; the crest says Malmö FF.",
+    "The neck of the 3D template is shallower than the real one."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#eef0ee",
+            "path": "M473.0  159.0 L519.0  158.0 L518.0  179.0 L474.0  176.0 Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f2f0",
+            "path": "M390.0  176.0 L440.0  176.0 C460.0  193.0  484.0  202.0  508.0  207.0 C528.0  201.0  544.0  194.0  561.0  176.0 L610.0  176.0 L610.0  250.0 L390.0  250.0 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#86aed6",
+            "path": "M423.0  176.0 C440.0  201.0  471.0  213.0  503.0  218.0 L498.0  227.0 C464.0  222.0  433.0  208.0  415.0  176.0 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f1f2f0",
+            "path": "M561.0  176.0 C544.0  194.0  528.0  201.0  508.0  207.0 C498.0  216.0  490.0  227.0  484.0  248.0 L610.0  250.0 L610.0  176.0 Z"
+          },
+          {
+            "type": "shape",
+            "color": "#86aed6",
+            "path": "M576.0  176.0 C560.0  203.0  533.0  213.0  517.0  221.0 C507.0  227.0  501.0  236.0  497.0  248.0 L508.0  248.0 C511.0  240.0  518.0  233.0  529.0  227.0 C545.0  219.0  569.0  208.0  583.5  176.0 Z"
+          },
+          {
+            "type": "line",
+            "color": "#aab3b6",
+            "width": 1,
+            "path": "M508.0  207.0 C498.0  216.0  490.0  227.0  484.0  248.0 "
+          },
+          {
+            "type": "line",
+            "color": "#c6ccce",
+            "width": 0.8,
+            "path": "M440.0  176.0 C460.0  193.0  484.0  202.0  508.0  207.0 C528.0  201.0  544.0  194.0  561.0  176.0 "
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar", "stand"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f2f0",
+            "path": "M400.0  60.0 H600.0 V540.0 H400.0 Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f1f2f0",
+            "path": "M440.0  118.0 L456.0  118.0 C470.0  129.0  488.0  134.0  506.0  138.0 C520.0  133.0  535.0  129.0  548.0  118.0 L570.0  118.0 L530.0  170.0 L460.0  170.0 Z"
+          },
+          {
+            "type": "line",
+            "color": "#86aed6",
+            "width": 6.6,
+            "path": "M422.0  98.0 C430.0  118.0  458.0  138.0  496.0  148.5 "
+          },
+          {
+            "type": "shape",
+            "color": "#f1f2f0",
+            "path": "M548.0  118.0 C535.0  129.0  520.0  133.0  506.0  138.0 C498.0  143.0  493.0  153.0  489.0  168.0 L540.0  170.0 L580.0  118.0 Z"
+          },
+          {
+            "type": "line",
+            "color": "#86aed6",
+            "width": 6.6,
+            "path": "M578.0  86.0 C570.0  115.0  546.0  133.0  521.0  143.5 C509.0  149.5  503.0  157.0  500.0  168.0 "
+          },
+          {
+            "type": "line",
+            "color": "#aab3b6",
+            "width": 1,
+            "path": "M506.0  138.0 C498.0  143.0  493.0  153.0  489.0  168.0 "
+          }
+        ]
+      }
+    ]
+  }
+}

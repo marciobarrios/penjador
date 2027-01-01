@@ -1,0 +1,317 @@
+{
+  "id": "burnley-1995-home",
+  "team": "Burnley",
+  "season": "1995-96",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Mitre",
+    "sponsor": "Endsleigh",
+    "colors": ["maroon", "blue"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#7c1238"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/mitre-1995-burnley",
+      "color": "#3d0519",
+      "opacity": 0.28
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#435a9b"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mitre-1995-burnley-sleeves",
+          "color": "#2a3c78",
+          "opacity": 0.25,
+          "moved": {
+            "from": [485, 400],
+            "to": [125, 160],
+            "rotate": 79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/mitre-1995-burnley-sleeves",
+          "color": "#2a3c78",
+          "opacity": 0.25,
+          "moved": {
+            "from": [485, 400],
+            "to": [850, 160],
+            "rotate": -79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#5f0e2a",
+          "at": [17.5],
+          "width": 42
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#d8932a",
+          "at": [40.5],
+          "width": 4.6
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#5f0e2a",
+          "at": [13],
+          "width": 30
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#d8932a",
+          "at": [29.7],
+          "width": 3.7
+        }
+      ]
+    }
+  ],
+  "collar": {
+    "color": "#4c66a6",
+    "stand": {
+      "color": "#47609f"
+    },
+    "placket": "#7c1238",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "patterns/mitre-1995-burnley-collar-photo",
+            "x": 490,
+            "y": 140,
+            "width": 260
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e3e2",
+            "path": "M473.5 155.8L487.5 154.2V168L474.1 169.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#9a8fb0",
+            "width": 1.6,
+            "path": "M475.5 159.6L484.5 158.8M476.5 164L484.5 163.3"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/mitre-1995-burnley-label",
+            "x": 503,
+            "y": 166,
+            "width": 36
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#5a0c26",
+            "path": "M455 200H466L472 224H455ZM562 192H550L546 212H562Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#5a0c26",
+            "path": "M462 216L506 304L560 203Z"
+          },
+          {
+            "type": "shape",
+            "color": "#4c66a6",
+            "path": "M462 216Q485.5 259.5 506 303L506 305L475 307.5Q460.0 259.8 441 212Z"
+          },
+          {
+            "type": "shape",
+            "color": "#4c66a6",
+            "path": "M560 203Q531.5 253.0 506 303L506 305L537 307.5Q554.5 260.8 576 214Z"
+          },
+          {
+            "type": "line",
+            "color": "#33477e",
+            "width": 0.8,
+            "path": "M458 216L502.4 297M564 203L509.6 297"
+          },
+          {
+            "type": "line",
+            "color": "#3c0819",
+            "width": 0.9,
+            "path": "M475 307.8L506 305.4L537 307.8"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "patterns/mitre-1995-burnley-collar-3d",
+            "x": 490,
+            "y": 140,
+            "width": 260
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e3e2",
+            "path": "M467.5 108.8L481.5 107.2V121L468.1 122.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#9a8fb0",
+            "width": 1.6,
+            "path": "M469.5 112.6L478.5 111.8M470.5 117L478.5 116.3"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/mitre-1995-burnley-label",
+            "x": 497,
+            "y": 118,
+            "width": 35
+          }
+        ]
+      },
+      {
+        "on": ["placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#5a0c26",
+            "path": "M442 118H454L468 154H442ZM549 118H540L530 160H549Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#5a0c26",
+            "path": "M449 150L501 241L552 150Z"
+          },
+          {
+            "type": "shape",
+            "color": "#4c66a6",
+            "path": "M449 150Q476.5 195.0 501 240L501 242L470 244.5Q454.0 197.2 434 150Z"
+          },
+          {
+            "type": "shape",
+            "color": "#4c66a6",
+            "path": "M552 150Q525.0 195.0 501 240L501 242L532 244.5Q548.0 197.2 568 150Z"
+          },
+          {
+            "type": "line",
+            "color": "#33477e",
+            "width": 0.8,
+            "path": "M445 150L497.4 234M556 150L504.6 234"
+          },
+          {
+            "type": "line",
+            "color": "#3c0819",
+            "width": 0.9,
+            "path": "M470 244.8L501 242.4L532 244.8"
+          }
+        ]
+      }
+    ]
+  },
+  "smoothed": {
+    "photo": [
+      [480, 200, 50, 34],
+      [452, 234, 102, 86]
+    ],
+    "3d": [
+      [480, 140, 42, 36],
+      [452, 176, 100, 74]
+    ]
+  },
+  "joined": true,
+  "inside": "#5a0c26",
+  "pieces": [
+    {
+      "piece": "makers/mitre-1995-burnley",
+      "x": 383,
+      "y": 259,
+      "width": 84
+    },
+    {
+      "piece": "crests/burnley-1995",
+      "x": 616,
+      "y": 261,
+      "width": 91.5
+    },
+    {
+      "piece": "sponsors/endsleigh-1995-burnley",
+      "x": 502,
+      "y": 354,
+      "width": 314,
+      "rotate": -0.6
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/b/burnley/old-burnley-football-shirt-s704.html"],
+  "differences": [],
+  "notes": [
+    "Two photos of one shirt laid flat, front and back: the main one gives the sizes and the colours, a little lightened because it was taken in dim light.",
+    "Tone-on-tone jacquard: the arms of the club very large, in outline, on the left half, and rows of small arms on the right half and the sleeves. The large arms are traced from the main photo with its contrast raised: hand on a wreath, mantling, roses, lions, shield with the bee, scroll. What the maker's badge and the sponsor cover is left out, and the finest inner lines are simplified.",
+    "The scroll of the large arms has large letters in outline. Some can be read on the photo, others hardly, so the words are those of the same scroll on the crest and their spacing is approximate.",
+    "The band of the collar is measured on the main photo: about 0.4 of the width of the leaf, yellow triangles knitted in steps and dotted with darker thread, four whole ones to a leaf and the rest of others at its ends. It is drawn for each picture on its own, because the templates turn the top of the leaf in a different way.",
+    "The arms of the crest are traced from the photo, where they are 85 pixels wide: the smallest details (the bee, the marks on the blue chief) are approximate. The scroll reads BURNLEY FOOTBALL CLUB.",
+    "The neck of the template is a little wider than the real one, and its leaves are larger: the band keeps its share of the leaf."
+  ]
+}

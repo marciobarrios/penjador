@@ -1,0 +1,356 @@
+{
+  "id": "oldham-athletic-1996-home",
+  "team": "Oldham Athletic",
+  "season": "1996-98",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Pony",
+    "sponsor": "JD Sports",
+    "colors": ["red", "blue"],
+    "pattern": "hoops"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#15459f"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#c41c2c",
+          "bars": [
+            [99.8, 55.6],
+            [211.0, 55.6],
+            [322.2, 55.6],
+            [433.5, 54.4],
+            [537.6, 49.8],
+            [637.3, 49.8],
+            [736.9, 49.8]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "bars",
+          "direction": "horizontal",
+          "color": "#c41c2c",
+          "bars": [
+            [99.8, 55.6],
+            [211.0, 55.6],
+            [322.2, 55.6],
+            [433.4, 55.6],
+            [544.6, 55.6],
+            [655.8, 55.6],
+            [767.0, 55.6]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "line",
+      "color": "#7d1420",
+      "width": 0.9,
+      "path": "M190 762H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#c41c2c"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#15459f",
+          "at": [10.0],
+          "width": 60
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#15459f",
+          "at": [123.4, 234.6, 345.8],
+          "width": 55.6
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "cuff-lines",
+          "color": "#15459f",
+          "at": [7.0],
+          "width": 54
+        },
+        {
+          "type": "cuff-lines",
+          "color": "#15459f",
+          "at": [106.0, 202.0, 298.0],
+          "width": 48
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#0e3380",
+      "at": [17],
+      "width": 0.9
+    }
+  ],
+  "collar": {
+    "color": "#15459f",
+    "trims": [
+      {
+        "from": 0.79,
+        "to": 0.88,
+        "color": "#f0efeb"
+      }
+    ],
+    "stand": {
+      "color": "#134094"
+    },
+    "placket": "#15459f",
+    "buttoned": true
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c41c2c",
+            "path": "M400.0 115.7L614.3 115.7L614.3 255.7L400.0 255.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#15459f",
+            "path": "M400.0 255.7L614.3 255.7L614.3 334.3L400.0 334.3Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9b3b6",
+            "path": "M400.0 202.9L614.3 202.9L614.3 221.4L400.0 221.4Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/pony-1997-huddersfield-neck-label",
+            "x": 498.5714285714286,
+            "y": 171.42857142857144,
+            "width": 55.714285714285715
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d3cdd1",
+            "path": "M441.4 101.4L587.1 101.4L587.1 221.4L441.4 218.6Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c41c2c",
+            "path": "M434.3 218.6L594.3 221.4L594.3 255.7L434.3 255.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#15459f",
+            "path": "M434.3 255.7L594.3 255.7L594.3 320.0L434.3 320.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9b3b6",
+            "path": "M462.9 218.6L466.7 220.1L476.2 221.4L485.7 222.5L495.2 223.3L504.8 223.9L514.3 224.3L523.8 224.4L533.3 224.3L542.9 223.9L552.4 223.3L561.9 222.5L563.8 221.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#15459f",
+            "path": "M462.9 218.6L466.7 220.1L476.2 221.4L485.7 222.5L495.2 223.3L504.8 223.9L514.3 224.3L523.8 224.4L533.3 224.3L542.9 223.9L552.4 223.3L561.9 222.5L563.8 221.4L504.3 310.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f1f0ec",
+            "path": "M465.8 225.0L466.7 226.5L476.2 227.9L485.7 228.9L495.2 229.8L504.8 230.4L514.3 230.7L523.8 230.8L533.3 230.7L542.9 230.4L552.4 229.8L558.8 228.9L559.5 227.9L554.7 235.0L554.0 236.1L552.4 236.9L542.9 237.5L533.3 237.9L523.8 238.0L514.3 237.9L504.8 237.5L495.2 236.9L485.7 236.1L476.2 235.0L469.7 233.7L469.0 232.1Z"
+          },
+          {
+            "type": "line",
+            "color": "#0e3380",
+            "width": 0.9,
+            "path": "M462.9 218.6L504.3 310.0L565.7 221.4"
+          },
+          {
+            "type": "line",
+            "color": "#3a67bd",
+            "width": 0.7,
+            "path": "M460.0 222.9L504.3 315.0L568.6 225.7"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c41c2c",
+            "path": "M400.0 54.3L614.3 54.3L614.3 191.4L400.0 191.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#15459f",
+            "path": "M400.0 191.4L614.3 191.4L614.3 270.0L400.0 270.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9b3b6",
+            "path": "M400.0 145.0L614.3 145.0L614.3 158.6L400.0 158.6Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/pony-1997-huddersfield-neck-label",
+            "x": 494.28571428571433,
+            "y": 132.14285714285714,
+            "width": 52.85714285714286
+          }
+        ]
+      },
+      {
+        "on": ["placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d3cdd1",
+            "path": "M430.0 40.0L567.1 40.0L567.1 153.6L430.0 155.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c41c2c",
+            "path": "M422.9 155.7L574.3 153.6L574.3 191.4L422.9 193.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#15459f",
+            "path": "M422.9 193.6L574.3 191.4L574.3 255.7L422.9 255.7Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#c9b3b6",
+            "path": "M451.4 155.7L454.5 156.8L463.3 157.7L472.1 158.4L481.0 158.8L489.8 159.0L498.6 158.9L507.4 158.6L516.2 158.1L525.0 157.3L533.8 156.3L542.6 155.1L545.7 153.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#15459f",
+            "path": "M451.4 155.7L454.5 156.8L463.3 157.7L472.1 158.4L481.0 158.8L489.8 159.0L498.6 158.9L507.4 158.6L516.2 158.1L525.0 157.3L533.8 156.3L542.6 155.1L545.7 153.6L502.9 237.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f1f0ec",
+            "path": "M455.5 162.1L456.2 163.3L463.3 164.2L472.1 164.8L481.0 165.2L489.8 165.4L498.6 165.4L507.4 165.1L516.2 164.5L525.0 163.8L533.8 162.7L542.6 161.5L543.5 160.0L539.7 167.1L538.9 168.6L533.8 169.9L525.0 170.9L516.2 171.7L507.4 172.2L498.6 172.5L489.8 172.6L481.0 172.4L472.1 172.0L463.3 171.3L460.7 170.4L460.0 169.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#0e3380",
+            "width": 0.9,
+            "path": "M451.4 155.7L502.9 237.1L545.7 153.6"
+          },
+          {
+            "type": "line",
+            "color": "#3a67bd",
+            "width": 0.7,
+            "path": "M448.6 160.0L502.9 242.1L548.6 157.9"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#cdcdd3",
+  "pieces": [
+    {
+      "piece": "crests/oldham-athletic-1996",
+      "x": 606,
+      "y": 243,
+      "width": 89
+    },
+    {
+      "piece": "makers/pony-1997-birmingham",
+      "x": 378,
+      "y": 236,
+      "width": 80,
+      "color": "#eceae6"
+    },
+    {
+      "piece": "sponsors/jd-sports-1996-oldham",
+      "x": 488,
+      "y": 367,
+      "width": 168,
+      "height": 160
+    },
+    {
+      "piece": "makers/pony-1996-oldham-side-tag",
+      "x": 770,
+      "y": 520,
+      "width": 13,
+      "height": 41
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/o/oldham-athletic/old-oldham-athletic-football-shirt-s22846.html"
+  ],
+  "differences": [],
+  "notes": [
+    "Main photo: on a mannequin. The hoops, the sponsor and the crest were measured on the small photo of the same shirt laid flat (.2).",
+    "The sleeves end in part of a blue hoop, as in the main photo; those of the shirt laid flat end in a narrow red one, because each size is cut at another height of the hoops. The red hoop at the hem is also narrower or wider in each.",
+    "The words of the scroll of the crest cannot be read in these photos: they come from the crests of the club's shirts of 1993 and 1995 on the same site.",
+    "In the real shirt the woven PONY tag stands out of the side seam; the template cannot draw outside the cloth, so it lies on the edge."
+  ]
+}

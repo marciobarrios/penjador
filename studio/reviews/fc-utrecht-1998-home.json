@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next287-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0ede69f0074d485c",
+    "photo": "b41163f16d33b015",
+    "shirt": "FC Utrecht 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next289-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "0ede69f0074d485c",
+    "photo": "b41163f16d33b015",
+    "shirt": "FC Utrecht 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

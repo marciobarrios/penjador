@@ -1,0 +1,277 @@
+{
+  "id": "trabzonspor-1995-home",
+  "team": "Trabzonspor",
+  "season": "1995-96",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "Vestel",
+    "colors": ["maroon", "skyblue"],
+    "pattern": "stripes"
+  },
+  "status": "approved",
+  "cut": "v",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#5fade8"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#871a2c",
+      "bars": [
+        [247, 54],
+        [355, 54],
+        [463, 54],
+        [571, 54],
+        [679, 54]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#93cbf5",
+      "bars": [
+        [214, 1.7],
+        [217.4, 1.7],
+        [220.8, 1.7],
+        [224.2, 1.7],
+        [322, 1.7],
+        [325.4, 1.7],
+        [328.8, 1.7],
+        [332.2, 1.7],
+        [430, 1.7],
+        [433.4, 1.7],
+        [436.8, 1.7],
+        [440.2, 1.7],
+        [538, 1.7],
+        [541.4, 1.7],
+        [544.8, 1.7],
+        [548.2, 1.7],
+        [646, 1.7],
+        [649.4, 1.7],
+        [652.8, 1.7],
+        [656.2, 1.7],
+        [754, 1.7],
+        [757.4, 1.7],
+        [760.8, 1.7],
+        [764.2, 1.7]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#a5273f",
+      "bars": [
+        [268, 1.7],
+        [271.4, 1.7],
+        [274.8, 1.7],
+        [278.2, 1.7],
+        [376, 1.7],
+        [379.4, 1.7],
+        [382.8, 1.7],
+        [386.2, 1.7],
+        [484, 1.7],
+        [487.4, 1.7],
+        [490.8, 1.7],
+        [494.2, 1.7],
+        [592, 1.7],
+        [595.4, 1.7],
+        [598.8, 1.7],
+        [602.2, 1.7],
+        [700, 1.7],
+        [703.4, 1.7],
+        [706.8, 1.7],
+        [710.2, 1.7]
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#5fade8"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#871a2c",
+      "at": [47, 150],
+      "width": 54
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#93cbf5",
+      "at": [94, 97.4, 100.8, 104.2],
+      "width": 1.7
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#93cbf5",
+      "at": [9, 12.4],
+      "width": 1.7
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#a5273f",
+      "at": [42, 45.4, 48.8, 52.2],
+      "width": 1.7
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#a5273f",
+      "at": [145, 148.4, 151.8, 155.2],
+      "width": 1.7
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#4a3350",
+      "at": [20, 26],
+      "width": 1.1,
+      "opacity": 0.75
+    }
+  ],
+  "collar": {
+    "color": "#7d1a2c",
+    "trims": [
+      {
+        "from": 0.5,
+        "to": 1.1,
+        "color": "#4f96d8"
+      }
+    ],
+    "stand": {
+      "color": "#7d1a2c",
+      "trims": [
+        {
+          "from": 0.5,
+          "to": 1.1,
+          "color": "#4f96d8"
+        }
+      ]
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d79aac",
+            "path": "M464 60H536V300H464Z"
+          },
+          {
+            "type": "line",
+            "color": "#e6bcc8",
+            "width": 1.4,
+            "path": "M495 60V300M499 60V300M503 60V300"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1995-brugge-label",
+            "x": 500,
+            "y": 149,
+            "width": 42
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#5fade8",
+            "path": "M499.5 228L483.8 250.6L491.6 257.2L512 233Z"
+          },
+          {
+            "type": "line",
+            "color": "#3f6f9f",
+            "width": 1.1,
+            "path": "M499.5 229L483.8 250.6L491.6 257.2L500.5 246"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#d79aac",
+            "path": "M464 60H536V300H464Z"
+          },
+          {
+            "type": "line",
+            "color": "#e6bcc8",
+            "width": 1.4,
+            "path": "M495 60V300M499 60V300M503 60V300"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1995-brugge-label",
+            "x": 500,
+            "y": 134,
+            "width": 38
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body", "inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#5fade8",
+            "path": "M499.5 193L484.5 215L492 221.5L512 198Z"
+          },
+          {
+            "type": "line",
+            "color": "#3f6f9f",
+            "width": 1.1,
+            "path": "M499.5 194L484.5 215L492 221.5L500.5 211"
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#dbe6f1",
+  "pieces": [
+    {
+      "piece": "crests/turkey-flag-1995-trabzonspor",
+      "x": 382,
+      "y": 247,
+      "width": 73
+    },
+    {
+      "piece": "makers/adidas-1995-trabzonspor-word",
+      "x": 490,
+      "y": 242,
+      "width": 88,
+      "color": "#17161f"
+    },
+    {
+      "piece": "crests/trabzonspor-1995",
+      "x": 597,
+      "y": 250,
+      "width": 56
+    },
+    {
+      "piece": "sponsors/vestel-1995-trabzonspor",
+      "x": 490,
+      "y": 391,
+      "width": 309,
+      "height": 138
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/t/trabzonspor/old-trabzonspor-football-shirt-s39245.html"],
+  "differences": [],
+  "notes": [
+    "Both photos of the front agree on the stripes, the badges and the collar; the third photo is the back.",
+    "The Turkish flag at the right of the chest is on both shirts, so it is part of this shirt and not something added to one of them.",
+    "The label in the neck cannot be read in any photo: a plain Adidas label of 1995 is drawn at its size and place.",
+    "The shiny threads in the middle of each stripe are dashed in the photo; at this size they are drawn as thin lines."
+  ]
+}

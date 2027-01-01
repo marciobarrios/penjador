@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next252-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3d057d46af135ae9",
+    "photo": "e9ffdc2badd89c62",
+    "shirt": "Real Betis 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next254-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3d057d46af135ae9",
+    "photo": "e9ffdc2badd89c62",
+    "shirt": "Real Betis 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

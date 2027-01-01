@@ -1,0 +1,432 @@
+{
+  "id": "southampton-1997-home",
+  "team": "Southampton",
+  "season": "1997-99",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Pony",
+    "sponsor": "Sanderson",
+    "colors": ["red", "white", "black"],
+    "pattern": "stripes"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f3f3f1"
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#d6121b",
+      "bars": [
+        [280.5, 85],
+        [450.5, 85],
+        [620.5, 85]
+      ]
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/pony-1997-southampton"
+    },
+    {
+      "type": "line",
+      "color": "#d9b3b2",
+      "width": 1.1,
+      "path": "M200 756H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f3f3f1"
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#d6121b",
+      "at": [-8.0],
+      "width": 64
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#d6121b",
+      "at": [134.5],
+      "width": 75
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/pony-1997-southampton-sleeves"
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#e6b9b8",
+      "at": [13],
+      "width": 1.1
+    }
+  ],
+  "collar": {
+    "color": "#19191c",
+    "trims": [
+      {
+        "from": 0.7,
+        "to": 0.83,
+        "color": "#cf1822"
+      },
+      {
+        "from": 0.83,
+        "to": 0.885,
+        "color": "#f3eeec"
+      },
+      {
+        "from": 0.885,
+        "to": 1.2,
+        "color": "#cf1822"
+      }
+    ],
+    "stand": {
+      "color": "#19191c"
+    },
+    "placket": "#d6121b"
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9a9ab",
+            "path": "M457.9 108.8L540.2 108.8L540.2 295.0L457.9 295.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/pony-1997-southampton-neck-label",
+            "x": 515,
+            "y": 183,
+            "width": 61
+          },
+          {
+            "piece": "makers/pony-1997-southampton-tape-photo",
+            "x": 501,
+            "y": 148.75,
+            "width": 162
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b5141c",
+            "path": "M490.2 271.5L495.1 258.7L459.8 218.6L431.1 187.2L407.9 187.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f3f1",
+            "path": "M477.5 283.2L405.4 187.2L407.9 187.2L492.2 272.9L480.4 284.2Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M436.3 230.3L449.1 225.4"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M440.8 236.2L453.6 231.3"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M445.3 242.1L458.1 237.2"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M449.8 248.0L462.6 243.1"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M454.4 253.8L467.1 248.9"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M458.9 259.7L471.6 254.8"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M463.4 265.6L476.1 260.7"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M467.9 271.5L480.6 266.6"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M472.4 277.4L485.1 272.5"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M476.9 283.2L489.6 278.3"
+          },
+          {
+            "type": "line",
+            "color": "#b9b4b0",
+            "width": 0.8,
+            "path": "M477.5 283.2L405.4 187.2"
+          },
+          {
+            "type": "line",
+            "color": "#19191c",
+            "width": 4.9,
+            "path": "M493.2 272.0L408.9 186.2"
+          },
+          {
+            "type": "line",
+            "color": "#a51520",
+            "width": 1.47,
+            "path": "M490.4 274.5L406.1 188.8"
+          },
+          {
+            "type": "shape",
+            "color": "#d6121b",
+            "path": "M476.5 292.1L479.4 287.2L565.4 187.2L563.7 187.2L561.8 231.9L542.2 243.1L519.6 295.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#9c0d15",
+            "width": 1.1,
+            "path": "M561.8 231.9L542.2 243.1L519.6 295.0L476.5 293.0"
+          },
+          {
+            "type": "line",
+            "color": "#19191c",
+            "width": 4.312,
+            "path": "M479.4 285.2L586.9 162.7"
+          },
+          {
+            "type": "line",
+            "color": "#8e1019",
+            "width": 1.274,
+            "path": "M481.8 287.4L589.2 164.9"
+          },
+          {
+            "type": "line",
+            "color": "#f1e4e2",
+            "width": 1.8619999999999999,
+            "path": "M483.2 288.7L590.6 166.2"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9a9ab",
+            "path": "M463.8 55.2L541.5 55.2L541.5 231.0L463.8 231.0Z"
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/pony-1997-southampton-neck-label",
+            "x": 518,
+            "y": 137,
+            "width": 56
+          },
+          {
+            "piece": "makers/pony-1997-southampton-tape-3d",
+            "x": 499,
+            "y": 101.65,
+            "width": 158
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#b5141c",
+            "path": "M494.3 208.8L498.9 196.8L465.6 158.8L438.5 129.2L416.6 129.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#f3f3f1",
+            "path": "M482.3 219.9L414.3 129.2L416.6 129.2L496.2 210.2L485.1 220.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M443.4 169.9L455.5 165.3"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M447.7 175.5L459.7 170.9"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M452.0 181.1L464.0 176.4"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M456.2 186.6L468.2 182.0"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M460.5 192.2L472.5 187.5"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M464.7 197.7L476.8 193.1"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M469.0 203.2L481.0 198.6"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M473.2 208.8L485.3 204.2"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M477.5 214.3L489.5 209.7"
+          },
+          {
+            "type": "line",
+            "color": "#cfcac6",
+            "width": 0.8,
+            "path": "M481.7 219.9L493.8 215.3"
+          },
+          {
+            "type": "line",
+            "color": "#b9b4b0",
+            "width": 0.8,
+            "path": "M482.3 219.9L414.3 129.2"
+          },
+          {
+            "type": "line",
+            "color": "#19191c",
+            "width": 4.625,
+            "path": "M497.1 209.3L417.6 128.3"
+          },
+          {
+            "type": "line",
+            "color": "#a51520",
+            "width": 1.3875000000000002,
+            "path": "M494.5 211.7L415.0 130.7"
+          },
+          {
+            "type": "shape",
+            "color": "#d6121b",
+            "path": "M481.4 228.2L484.1 223.6L565.3 129.2L550.8 129.2L548.9 166.2L543.4 182.0L522.1 231.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#9c0d15",
+            "width": 1.1,
+            "path": "M548.9 166.2L543.4 182.0L522.1 231.0L481.4 229.2"
+          },
+          {
+            "type": "line",
+            "color": "#19191c",
+            "width": 4.07,
+            "path": "M484.1 221.8L585.5 106.1"
+          },
+          {
+            "type": "line",
+            "color": "#8e1019",
+            "width": 1.2025000000000001,
+            "path": "M486.4 223.8L587.8 108.2"
+          },
+          {
+            "type": "line",
+            "color": "#f1e4e2",
+            "width": 1.7575,
+            "path": "M487.7 225.1L589.1 109.5"
+          }
+        ]
+      }
+    ]
+  },
+  "smoothed": {
+    "photo": [[448, 298, 108, 34]],
+    "3d": [[470, 212, 62, 34]]
+  },
+  "inside": "#efe9e6",
+  "pieces": [
+    {
+      "piece": "makers/pony-1997-birmingham",
+      "x": 358,
+      "y": 204,
+      "width": 86,
+      "color": "#19191c"
+    },
+    {
+      "piece": "crests/southampton-1997",
+      "x": 623,
+      "y": 210,
+      "width": 86
+    },
+    {
+      "piece": "sponsors/sanderson-1997-southampton",
+      "x": 492,
+      "y": 340,
+      "width": 325
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/s/southampton/old-southampton-football-shirt-s3837.html"],
+  "differences": [],
+  "notes": [
+    "Compared with the front photos of the four shirts on the page of oldfootballshirts.com. Photo 6 is a back.",
+    "The main photo cuts the ends of the sleeves and the hem: the stripes of the sleeves and the length were taken from photo 2, whose sleeves are short and lie flat.",
+    "Photo 3 has long sleeves with black cuffs and Premier League patches, which only some copies carry: neither is drawn.",
+    "The oval patch of The Saints over the hem of photo 2 is left out: photos 1 and 3 have none. The small tag at the side is only seen in photo 3.",
+    "The words The Saints are knitted tone on tone in the red stripes. Their places on the sleeves are approximate: the photos show them only in part."
+  ]
+}

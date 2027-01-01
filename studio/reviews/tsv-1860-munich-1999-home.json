@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "first217-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4d051f3390aac548",
+    "photo": "1c363eca599080e2",
+    "shirt": "TSV 1860 Munich 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "second221-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4d051f3390aac548",
+    "photo": "1c363eca599080e2",
+    "shirt": "TSV 1860 Munich 1999-00 home",
+    "found": [
+      "Sponsor, both pictures: the word 'Touristik' under FTi is set in a clean, heavier sans italic; on the real shirt it is an informal hand-style lettering with thinner strokes, a rounded looped 'k' and uneven slant. Minor, seen on enlargement; FTi itself is right."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next224-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d16d541eea28a106",
+    "photo": "1c363eca599080e2",
+    "shirt": "TSV 1860 Munich 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next225-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d16d541eea28a106",
+    "photo": "1c363eca599080e2",
+    "shirt": "TSV 1860 Munich 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

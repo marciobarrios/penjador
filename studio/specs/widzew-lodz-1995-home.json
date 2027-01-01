@@ -1,0 +1,161 @@
+{
+  "id": "widzew-lodz-1995-home",
+  "team": "Widzew Łódź",
+  "season": "1995-96",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Adidas",
+    "sponsor": "Bakoma",
+    "colors": ["red", "white"],
+    "pattern": "solid"
+  },
+  "status": "draft",
+  "cut": "crew",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#bd1433"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/adidas-1995-widzew",
+      "color": "#e2506f",
+      "opacity": 0.27
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#f1eef4",
+      "at": [11, 24.5, 38],
+      "width": 8.5
+    },
+    {
+      "type": "line",
+      "color": "#8c0c22",
+      "width": 0.9,
+      "path": "M200 755H790M200 758H790"
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#bd1433"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1995-widzew",
+          "color": "#e2506f",
+          "opacity": 0.27,
+          "moved": {
+            "from": [476, 400],
+            "to": [125, 160],
+            "rotate": 79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/adidas-1995-widzew",
+          "color": "#e2506f",
+          "opacity": 0.27,
+          "moved": {
+            "from": [476, 400],
+            "to": [850, 160],
+            "rotate": -79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8c0c22",
+      "at": [15, 18],
+      "width": 0.9,
+      "opacity": 0.7
+    }
+  ],
+  "collar": {
+    "color": "#f0f0f5",
+    "stand": {
+      "color": "#e4e6f0"
+    }
+  },
+  "inside": "#a8102b",
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9e8f0",
+            "path": "M473 150H518V175H473Z"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e9e8f0",
+            "path": "M474 108H514V128H474Z"
+          }
+        ]
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "piece": "makers/adidas-word-1994",
+      "x": 490,
+      "y": 187,
+      "width": 84,
+      "color": "#f0e6ec",
+      "outline": {
+        "color": "#f0e6ec",
+        "width": 0.55
+      }
+    },
+    {
+      "piece": "crests/widzew-lodz-1995",
+      "x": 584,
+      "y": 234,
+      "width": 59
+    },
+    {
+      "piece": "sponsors/bakoma-1995-widzew",
+      "x": 490,
+      "y": 303,
+      "width": 379
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/w/widzew-lodz/old-widzew-lodz-football-shirt-s48477.html",
+    "https://www.oldfootballshirts.com/en/teams/w/widzew-lodz/old-widzew-lodz-football-shirt-s26789.html",
+    "https://www.oldfootballshirts.com/en/teams/w/widzew-lodz/old-widzew-lodz-football-shirt-s25707.html"
+  ],
+  "differences": [],
+  "notes": [
+    "There is one photo of this shirt, taken from above with a phone whose colours lean to magenta. Photos 2 (home 1997-98) and 3 (home 1994-95) are other shirts of the club, only used for what it does not let see: the word Bakoma, the weave of the cloth and the inside of the crest.",
+    "The red is the one between the main photo and the other shirts of the club.",
+    "The patch of the sponsor covers the bottom of the crest, as in the photo.",
+    "The photo shows whole only the first of the three stripes of each shoulder, which goes over the top; the three are drawn, and they end at the seam of the sleeve.",
+    "The label inside is blank: the photo only shows that there is a white one.",
+    "The collar of the 3D template is lower than the real one (4% of the chest and not 5.5%)."
+  ]
+}

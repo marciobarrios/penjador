@@ -1,0 +1,54 @@
+[
+  {
+    "reviewer": "next283-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "cff4d104dc623bb4",
+    "photo": "39a601d16f8e3b33",
+    "shirt": "FC Zürich 2000-01 home",
+    "found": [
+      "crest (both): the two gold lions do not read as lions, they look like two hooded figures seen from the front, with striped cloaks and two round feet. The real ones (main photo inset, photos 3 and 2) are rampant lions in profile facing the shield: head with open muzzle and mane, raised forelegs with claws, hind legs walking, and a tail, with clear gaps between the limbs. Redraw both as mirrored lions."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next286-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fe14a7f2ec75c489",
+    "photo": "39a601d16f8e3b33",
+    "shirt": "FC Zürich 2000-01 home",
+    "found": [
+      "Crest lions: the real ones are openwork heraldic lions built from interlaced/diagonal gold stitched strokes with white showing through, hugging the round badge on a white patch; the generated ones are solid pale-beige cartoon lions with manes, faces and paws (photo and 3d)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next289-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f2796e47b7fdf9c0",
+    "photo": "39a601d16f8e3b33",
+    "shirt": "FC Zürich 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next291-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f2796e47b7fdf9c0",
+    "photo": "39a601d16f8e3b33",
+    "shirt": "FC Zürich 2000-01 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

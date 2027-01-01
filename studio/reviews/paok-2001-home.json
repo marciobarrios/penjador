@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "next269-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1f65822f19beef73",
+    "photo": "70d7c912d639da75",
+    "shirt": "PAOK 2001-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next271-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "1f65822f19beef73",
+    "photo": "70d7c912d639da75",
+    "shirt": "PAOK 2001-02 home",
+    "found": [
+      "Underarm panels (both, photo and 3d): on the real shirt the black/white edge of the underarm panel starts exactly on the white chest piping, in a point. In both pictures the white panel's vertical edge rises a little past the piping on the body side, leaving a small square white tooth above the piping at each armpit. End the panel on the piping line."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next273-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a53fdf79d9cdf1e8",
+    "photo": "70d7c912d639da75",
+    "shirt": "PAOK 2001-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next275-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a53fdf79d9cdf1e8",
+    "photo": "70d7c912d639da75",
+    "shirt": "PAOK 2001-02 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

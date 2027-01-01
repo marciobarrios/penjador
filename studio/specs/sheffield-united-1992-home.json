@@ -1,0 +1,865 @@
+{
+  "id": "sheffield-united-1992-home",
+  "team": "Sheffield United",
+  "season": "1992-93",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Umbro",
+    "sponsor": "Arnold Laver",
+    "colors": ["red", "white", "black"],
+    "pattern": "stripes"
+  },
+  "status": "approved",
+  "cut": "crew",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#eeedf0"
+    },
+    {
+      "type": "pattern",
+      "piece": "patterns/umbro-1992-sheffield-united",
+      "opacity": 1
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#211e29",
+      "bars": [
+        [321.3, 72.6],
+        [453.7, 72.6],
+        [586.1, 72.6]
+      ]
+    },
+    {
+      "type": "bars",
+      "direction": "vertical",
+      "color": "#cf1b31",
+      "bars": [
+        [327.8, 59.5],
+        [460.2, 59.5],
+        [592.7, 59.5]
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#cf1b31",
+          "path": "M150 205L240 205L250.5 262Q258.1 318 258.1 430V800H150Z"
+        },
+        {
+          "type": "line",
+          "color": "#211e29",
+          "width": 6.5,
+          "path": "M240 205L250.5 262Q258.1 318 258.1 430V800"
+        },
+        {
+          "type": "shape",
+          "color": "#cf1b31",
+          "path": "M830 205L747 205L737 262Q721.9 326 721.9 430V800H830Z"
+        },
+        {
+          "type": "line",
+          "color": "#211e29",
+          "width": 6.5,
+          "path": "M747 205L737 262Q721.9 326 721.9 430V800"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "shape",
+          "color": "#cf1b31",
+          "path": "M150 205L187 205L205 258Q258.1 372 258.1 450V800H150Z"
+        },
+        {
+          "type": "line",
+          "color": "#211e29",
+          "width": 6.5,
+          "path": "M187 205L205 258Q258.1 372 258.1 450V800"
+        },
+        {
+          "type": "shape",
+          "color": "#cf1b31",
+          "path": "M830 205L787 205L769.5 258Q721.9 372 721.9 450V800H830Z"
+        },
+        {
+          "type": "line",
+          "color": "#211e29",
+          "width": 6.5,
+          "path": "M787 205L769.5 258Q721.9 372 721.9 450V800"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#eeedf0"
+    },
+    {
+      "type": "group",
+      "clip": "half",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1992-sheffield-united",
+          "opacity": 1,
+          "moved": {
+            "from": [476, 400],
+            "to": [125, 160],
+            "rotate": 79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "clip": {
+        "x": 490,
+        "width": 935
+      },
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/umbro-1992-sheffield-united",
+          "opacity": 1,
+          "moved": {
+            "from": [476, 400],
+            "to": [850, 160],
+            "rotate": -79.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#211e29",
+      "at": [36.4],
+      "width": 6.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#cf1b31",
+      "at": [69.6],
+      "width": 61
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#211e29",
+      "at": [102.8],
+      "width": 6.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#211e29",
+      "at": [168.8],
+      "width": 6.5
+    },
+    {
+      "type": "shoulder-lines",
+      "color": "#cf1b31",
+      "at": [243.5],
+      "width": 144
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#8d8a92",
+      "at": [17],
+      "width": 0.9,
+      "opacity": 0.55
+    }
+  ],
+  "collar": {
+    "color": "#cf1b31",
+    "stand": {
+      "color": "#c51a2f"
+    }
+  },
+  "inside": "#e9e4e9",
+  "pieces": [
+    {
+      "piece": "makers/umbro-1992-sheffield-united",
+      "x": 388,
+      "y": 258,
+      "width": 63
+    },
+    {
+      "piece": "crests/sheffield-united-1992",
+      "x": 607,
+      "y": 262,
+      "width": 94
+    },
+    {
+      "piece": "sponsors/laver-1992",
+      "x": 494,
+      "y": 386,
+      "width": 240
+    }
+  ],
+  "sources": [
+    "https://www.oldfootballshirts.com/en/teams/s/sheffield-united/old-sheffield-united-football-shirt-s7630.html",
+    "https://en.wikipedia.org/wiki/Sheffield_United_F.C."
+  ],
+  "differences": [],
+  "notes": [
+    "The page dates the shirt 1992-94. The sponsor is written Laver, for Arnold Laver.",
+    "The shirt of the main photo hangs from a hanger and its sides are folded back, so the number of stripes follows its hem: three red stripes, four white ones and a red one at each side, of which about 0.6 to 0.8 of a stripe shows. The widths of the stripes were measured there; the lettering, the crest, the maker and the laces against the stripes in the flat close-up of the second photo. In the main photo folds hide part of the stripes, so those pieces look larger there against the chest.",
+    "The neck of the real shirt is wider than those of the templates. The laced opening is drawn over a round neck.",
+    "The cloth has a woven zigzag of slabs that shows on the white stripes and hardly at all on the red ones; it is drawn on the white. Its mesh is too small to be drawn.",
+    "The badges and the back are not in these photos.",
+    "The dark edge of the red stripe at each side leans out under the arm and meets the sleeve seam at about 0.6 of the armhole, as in the main photo (0.67 at the left, 0.51 at the right). Each picture has its own path because their armholes are cut at different places."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e58a9c",
+            "path": "M415 137H487.4V258H415Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8e8a97",
+            "path": "M487.4 137H491.7V258H487.4Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1992-sheffield-united-label",
+            "x": 497,
+            "y": 176,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ece7eb",
+            "path": "M491.7 153H570V197H491.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e58a9c",
+            "path": "M431 155H487.4V197H431Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ece7eb",
+            "path": "M471 191H522.6V346H471Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e58a9c",
+            "path": "M471 137H487.4V260H471Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8e8a97",
+            "path": "M487.4 137H491.7V260H487.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b1a20",
+            "path": "M471 255H522.6V346H471Z"
+          },
+          {
+            "type": "line",
+            "color": "#b51d33",
+            "width": 2.6,
+            "path": "M471 263L522.6 265"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1992-sheffield-united-label",
+            "x": 497,
+            "y": 176,
+            "width": 46
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b1a20",
+            "path": "M471 255H522.6V346H471Z"
+          },
+          {
+            "type": "line",
+            "color": "#b51d33",
+            "width": 2.6,
+            "path": "M471 263L522.6 265"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#7d1022",
+            "width": 6.4,
+            "path": "M479 246.7L508.9 262.2"
+          },
+          {
+            "type": "line",
+            "color": "#a8162c",
+            "width": 4.4,
+            "path": "M479 246.7L508.9 262.2"
+          },
+          {
+            "type": "line",
+            "color": "#7d1022",
+            "width": 6.4,
+            "path": "M485.5 298.9L504.9 313.5"
+          },
+          {
+            "type": "line",
+            "color": "#a8162c",
+            "width": 4.4,
+            "path": "M485.5 298.9L504.9 313.5"
+          },
+          {
+            "type": "line",
+            "color": "#7d1022",
+            "width": 6.4,
+            "path": "M492.8 333.8L499.2 335.7"
+          },
+          {
+            "type": "line",
+            "color": "#a8162c",
+            "width": 4.4,
+            "path": "M492.8 333.8L499.2 335.7"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1b31",
+            "path": "M394 134C396 192 449 238 468.1 236V360H523.5V236C548 238 602 190 603 131L570 153C562 182 529.5 196 515.7 197L514 238L497.7 342L479.6 238L477 197C463.3 196 436 182 431 153Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#98142a",
+            "width": 1,
+            "path": "M394 134C396 192 449 238 468.1 236L479.6 238"
+          },
+          {
+            "type": "line",
+            "color": "#98142a",
+            "width": 1,
+            "path": "M603 131C602 190 548 238 523.5 236L514 238"
+          },
+          {
+            "type": "line",
+            "color": "#98142a",
+            "width": 0.9,
+            "path": "M431 153C436 182 463.3 196 477 197L479.6 238L497.7 342L514 238L515.7 197C529.5 196 562 182 570 153"
+          },
+          {
+            "type": "line",
+            "color": "#d8697a",
+            "width": 0.9,
+            "path": "M443.8 240.9L448.3 305.7L453.6 342"
+          },
+          {
+            "type": "line",
+            "color": "#d8697a",
+            "width": 0.9,
+            "path": "M541.3 240.9L534.8 320.2L530.4 390.4"
+          },
+          {
+            "type": "line",
+            "color": "#a5162c",
+            "width": 0.8,
+            "path": "M461.2 391.8L520.6 390.9"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M460.8 230.3A2.5 2.5 0 1 0 465.8 230.3A2.5 2.5 0 1 0 460.8 230.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M460.8 230.3A2.5 2.5 0 1 0 465.8 230.3A2.5 2.5 0 1 0 460.8 230.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M458.7 272.8A2.5 2.5 0 1 0 463.7 272.8A2.5 2.5 0 1 0 458.7 272.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M458.7 272.8A2.5 2.5 0 1 0 463.7 272.8A2.5 2.5 0 1 0 458.7 272.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M466.0 313.5A2.5 2.5 0 1 0 471.0 313.5A2.5 2.5 0 1 0 466.0 313.5Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M466.0 313.5A2.5 2.5 0 1 0 471.0 313.5A2.5 2.5 0 1 0 466.0 313.5Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M472.0 353.1A2.5 2.5 0 1 0 477.0 353.1A2.5 2.5 0 1 0 472.0 353.1Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M472.0 353.1A2.5 2.5 0 1 0 477.0 353.1A2.5 2.5 0 1 0 472.0 353.1Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M518.6 227.4A2.5 2.5 0 1 0 523.6 227.4A2.5 2.5 0 1 0 518.6 227.4Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M518.6 227.4A2.5 2.5 0 1 0 523.6 227.4A2.5 2.5 0 1 0 518.6 227.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M520.2 271.9A2.5 2.5 0 1 0 525.2 271.9A2.5 2.5 0 1 0 520.2 271.9Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M520.2 271.9A2.5 2.5 0 1 0 525.2 271.9A2.5 2.5 0 1 0 520.2 271.9Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M517.4 313.0A2.5 2.5 0 1 0 522.4 313.0A2.5 2.5 0 1 0 517.4 313.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M517.4 313.0A2.5 2.5 0 1 0 522.4 313.0A2.5 2.5 0 1 0 517.4 313.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M518.1 346.8A2.5 2.5 0 1 0 523.1 346.8A2.5 2.5 0 1 0 518.1 346.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M518.1 346.8A2.5 2.5 0 1 0 523.1 346.8A2.5 2.5 0 1 0 518.1 346.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#7d1022",
+            "width": 6.4,
+            "path": "M461.2 270.9Q459.2 264.6 469.3 274.8L489.5 289.3Q513.8 297 519.9 312"
+          },
+          {
+            "type": "line",
+            "color": "#cb2036",
+            "width": 4.4,
+            "path": "M461.2 270.9Q459.2 264.6 469.3 274.8L489.5 289.3Q513.8 297 519.9 312"
+          },
+          {
+            "type": "line",
+            "color": "#7d1022",
+            "width": 6.4,
+            "path": "M468.5 312.5Q471.4 300.9 491.6 293.1L525.9 287.3Q542.1 282.5 532.8 276.7L522.7 270.9"
+          },
+          {
+            "type": "line",
+            "color": "#cb2036",
+            "width": 4.4,
+            "path": "M468.5 312.5Q471.4 300.9 491.6 293.1L525.9 287.3Q542.1 282.5 532.8 276.7L522.7 270.9"
+          },
+          {
+            "type": "line",
+            "color": "#7d1022",
+            "width": 6.4,
+            "path": "M474.5 352.6Q497.6 348.3 520.6 346.8"
+          },
+          {
+            "type": "line",
+            "color": "#cb2036",
+            "width": 4.4,
+            "path": "M474.5 352.6Q497.6 348.3 520.6 346.8"
+          },
+          {
+            "type": "line",
+            "color": "#7d1022",
+            "width": 6.4,
+            "path": "M521.1 227.4L523 218.7"
+          },
+          {
+            "type": "line",
+            "color": "#cb2036",
+            "width": 4.4,
+            "path": "M521.1 227.4L523 218.7"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e58a9c",
+            "path": "M420 76H492.7V192H420Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8e8a97",
+            "path": "M492.7 76H497V192H492.7Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1992-sheffield-united-label",
+            "x": 502,
+            "y": 139,
+            "width": 40
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#ece7eb",
+            "path": "M497 120H549V136H497Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e58a9c",
+            "path": "M455 122H492.7V136H455Z"
+          },
+          {
+            "type": "shape",
+            "color": "#ece7eb",
+            "path": "M476.4 130H528V268H476.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#e58a9c",
+            "path": "M476.4 76H492.7V194H476.4Z"
+          },
+          {
+            "type": "shape",
+            "color": "#8e8a97",
+            "path": "M492.7 76H497V194H492.7Z"
+          },
+          {
+            "type": "shape",
+            "color": "#1b1a20",
+            "path": "M476.4 189H528V268H476.4Z"
+          },
+          {
+            "type": "line",
+            "color": "#b51d33",
+            "width": 2.6,
+            "path": "M476.4 197L528 199"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/umbro-1992-sheffield-united-label",
+            "x": 502,
+            "y": 139,
+            "width": 40
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#1b1a20",
+            "path": "M476.4 189H528V268H476.4Z"
+          },
+          {
+            "type": "line",
+            "color": "#b51d33",
+            "width": 2.6,
+            "path": "M476.4 197L528 199"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar", "body"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#7d1022",
+            "width": 6.059574468085107,
+            "path": "M485.3 179.7L513.7 193.4"
+          },
+          {
+            "type": "line",
+            "color": "#a8162c",
+            "width": 4.165957446808512,
+            "path": "M485.3 179.7L513.7 193.4"
+          },
+          {
+            "type": "line",
+            "color": "#7d1022",
+            "width": 6.059574468085107,
+            "path": "M491.4 225.9L509.8 238.8"
+          },
+          {
+            "type": "line",
+            "color": "#a8162c",
+            "width": 4.165957446808512,
+            "path": "M491.4 225.9L509.8 238.8"
+          },
+          {
+            "type": "line",
+            "color": "#7d1022",
+            "width": 6.059574468085107,
+            "path": "M498.4 256.7L504.5 258.4"
+          },
+          {
+            "type": "line",
+            "color": "#a8162c",
+            "width": 4.165957446808512,
+            "path": "M498.4 256.7L504.5 258.4"
+          }
+        ]
+      },
+      {
+        "on": ["inside", "collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#cf1b31",
+            "path": "M416 108C428 134 454 172 476 170V284H530.4V170C554.8 172 578 132 585 90L549 113C534.8 128 534.8 135 521.1 136L519.4 172L503 264L485 172L482.4 136C463 135 460 128 455 120Z"
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body", "inside"],
+        "layers": [
+          {
+            "type": "line",
+            "color": "#98142a",
+            "width": 1,
+            "path": "M416 108C428 134 454 172 476 170L485 172"
+          },
+          {
+            "type": "line",
+            "color": "#98142a",
+            "width": 1,
+            "path": "M585 90C578 132 554.8 172 530.4 170L519.4 172"
+          },
+          {
+            "type": "line",
+            "color": "#98142a",
+            "width": 0.9,
+            "path": "M455 120C460 128 463 135 482.4 136L485 172L503 264L519.4 172L521.1 136C534.8 135 534.8 128 549 113"
+          },
+          {
+            "type": "line",
+            "color": "#d8697a",
+            "width": 0.9,
+            "path": "M452 174.6L456.2 231.9L461.2 264"
+          },
+          {
+            "type": "line",
+            "color": "#d8697a",
+            "width": 0.9,
+            "path": "M544.3 174.6L538.1 244.7L533.9 306.8"
+          },
+          {
+            "type": "line",
+            "color": "#a5162c",
+            "width": 0.8,
+            "path": "M468.5 308.1L524.8 307.2"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M467.9 165.2A2.5 2.5 0 1 0 472.9 165.2A2.5 2.5 0 1 0 467.9 165.2Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M467.9 165.2A2.5 2.5 0 1 0 472.9 165.2A2.5 2.5 0 1 0 467.9 165.2Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M466.0 202.8A2.5 2.5 0 1 0 471.0 202.8A2.5 2.5 0 1 0 466.0 202.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M466.0 202.8A2.5 2.5 0 1 0 471.0 202.8A2.5 2.5 0 1 0 466.0 202.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M472.9 238.8A2.5 2.5 0 1 0 477.9 238.8A2.5 2.5 0 1 0 472.9 238.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M472.9 238.8A2.5 2.5 0 1 0 477.9 238.8A2.5 2.5 0 1 0 472.9 238.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M478.6 273.8A2.5 2.5 0 1 0 483.6 273.8A2.5 2.5 0 1 0 478.6 273.8Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M478.6 273.8A2.5 2.5 0 1 0 483.6 273.8A2.5 2.5 0 1 0 478.6 273.8Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M522.6 162.6A2.5 2.5 0 1 0 527.6 162.6A2.5 2.5 0 1 0 522.6 162.6Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M522.6 162.6A2.5 2.5 0 1 0 527.6 162.6A2.5 2.5 0 1 0 522.6 162.6Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M524.2 202.0A2.5 2.5 0 1 0 529.2 202.0A2.5 2.5 0 1 0 524.2 202.0Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M524.2 202.0A2.5 2.5 0 1 0 529.2 202.0A2.5 2.5 0 1 0 524.2 202.0Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M521.5 238.3A2.5 2.5 0 1 0 526.5 238.3A2.5 2.5 0 1 0 521.5 238.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M521.5 238.3A2.5 2.5 0 1 0 526.5 238.3A2.5 2.5 0 1 0 521.5 238.3Z"
+          },
+          {
+            "type": "shape",
+            "color": "#3a1a16",
+            "path": "M522.3 268.3A2.5 2.5 0 1 0 527.3 268.3A2.5 2.5 0 1 0 522.3 268.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9a24a",
+            "width": 1.5,
+            "path": "M522.3 268.3A2.5 2.5 0 1 0 527.3 268.3A2.5 2.5 0 1 0 522.3 268.3Z"
+          },
+          {
+            "type": "line",
+            "color": "#7d1022",
+            "width": 6.059574468085107,
+            "path": "M468.5 201.1Q466.6 195.5 476.1 204.5L495.3 217.4Q518.2 224.2 524 237.5"
+          },
+          {
+            "type": "line",
+            "color": "#cb2036",
+            "width": 4.165957446808512,
+            "path": "M468.5 201.1Q466.6 195.5 476.1 204.5L495.3 217.4Q518.2 224.2 524 237.5"
+          },
+          {
+            "type": "line",
+            "color": "#7d1022",
+            "width": 6.059574468085107,
+            "path": "M475.4 237.9Q478.1 227.6 497.2 220.8L529.7 215.6Q545 211.4 536.2 206.2L526.7 201.1"
+          },
+          {
+            "type": "line",
+            "color": "#cb2036",
+            "width": 4.165957446808512,
+            "path": "M475.4 237.9Q478.1 227.6 497.2 220.8L529.7 215.6Q545 211.4 536.2 206.2L526.7 201.1"
+          },
+          {
+            "type": "line",
+            "color": "#7d1022",
+            "width": 6.059574468085107,
+            "path": "M481.1 273.4Q502.9 269.6 524.8 268.3"
+          },
+          {
+            "type": "line",
+            "color": "#cb2036",
+            "width": 4.165957446808512,
+            "path": "M481.1 273.4Q502.9 269.6 524.8 268.3"
+          },
+          {
+            "type": "line",
+            "color": "#7d1022",
+            "width": 6.059574468085107,
+            "path": "M525.1 162.6L527 154.9"
+          },
+          {
+            "type": "line",
+            "color": "#cb2036",
+            "width": 4.165957446808512,
+            "path": "M525.1 162.6L527 154.9"
+          }
+        ]
+      }
+    ]
+  },
+  "smoothed": {
+    "photo": [
+      [438, 118, 130, 28],
+      [440, 158, 120, 56]
+    ],
+    "3d": [[430, 94, 140, 72]]
+  }
+}

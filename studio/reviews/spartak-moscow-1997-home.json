@@ -1,0 +1,106 @@
+[
+  {
+    "reviewer": "next236-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "ba051d3a3c662110",
+    "photo": "abfaac17179d7088",
+    "shirt": "Spartak Moscow 1997-98 home",
+    "found": [
+      "3d, both sleeves: the white stripes and their dark edges are broken by small jagged steps where they cross the armhole seam; on the real shirt each stripe is one continuous smooth curve."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next242-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fb0db1b25dac9453",
+    "photo": "abfaac17179d7088",
+    "shirt": "Spartak Moscow 1997-98 home",
+    "found": [
+      "collar, photo render: a darker V-shaped seam/crease (the tip of the template's V) shows in the red just under the straight bottom of the white collar; on the real shirt the cloth there is smooth, with no V. Faint but visible on enlargement."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next244-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f60fa4dbcadff9fc",
+    "photo": "abfaac17179d7088",
+    "shirt": "Spartak Moscow 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next245-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f60fa4dbcadff9fc",
+    "photo": "abfaac17179d7088",
+    "shirt": "Spartak Moscow 1997-98 home",
+    "found": [
+      "Collar trim (both): the chequered line of the V collar is, on the real shirt (photos 1 and 3), a dark black/white check that reads as a near-black band; ours is a pale silver-grey with white dots, so the collar trim looks much lighter. Make the check dark."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next247-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "96a9ba695f55a1f4",
+    "photo": "abfaac17179d7088",
+    "shirt": "Spartak Moscow 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next249-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "96a9ba695f55a1f4",
+    "photo": "abfaac17179d7088",
+    "shirt": "Spartak Moscow 1997-98 home",
+    "found": [
+      "Sleeve stripes (photo and 3d, both sleeves): the real sleeves carry their own white bands with a dark edge that run across the sleeve and meet the diagonal body stripes at the armhole in a V, clear in the main photo and in reference photos 2, 3 and 4. The generated sleeves have none: the body stripes only carry on diagonally and the lower part of the sleeve is plain red."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next252-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "96a9ba695f55a1f4",
+    "photo": "abfaac17179d7088",
+    "shirt": "Spartak Moscow 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next254-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "96a9ba695f55a1f4",
+    "photo": "abfaac17179d7088",
+    "shirt": "Spartak Moscow 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

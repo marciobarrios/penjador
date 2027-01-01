@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next251-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3bcb50b3cfa32afc",
+    "photo": "0bf87a64811142eb",
+    "shirt": "FC Metz 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next253-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "3bcb50b3cfa32afc",
+    "photo": "0bf87a64811142eb",
+    "shirt": "FC Metz 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

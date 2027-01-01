@@ -1,0 +1,118 @@
+[
+  {
+    "reviewer": "next276-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a7f2fb8c8f31c56d",
+    "photo": "60ed382f94254f46",
+    "shirt": "Dundee United 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next277-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a7f2fb8c8f31c56d",
+    "photo": "60ed382f94254f46",
+    "shirt": "Dundee United 1989-90 home",
+    "found": [
+      "Maker (photo and 3d): the real Asics wordmark under the stripes mark reads 'asics' with a dot over the i (clear in photo 2) and continuous letters. Ours has no dot and the a, s and c are cut by vertical stencil-like gaps, so it reads like 'dsıcs'. Draw the wordmark with its dot and joined strokes; it is also a little squatter than the real one (0.12 of the sponsor width high against 0.14-0.16)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next280-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4ddbb8475150a626",
+    "photo": "60ed382f94254f46",
+    "shirt": "Dundee United 1989-90 home",
+    "found": [
+      "Sponsor patch: the real BELHAVEN box is plain dark navy that ends directly on the orange cloth; ours has a thin light grey outline all round it (both)"
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next282-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "215dc79e9d445a57",
+    "photo": "60ed382f94254f46",
+    "shirt": "Dundee United 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next284-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "215dc79e9d445a57",
+    "photo": "60ed382f94254f46",
+    "shirt": "Dundee United 1989-90 home",
+    "found": [
+      "Shoulder panels, both pictures and worst in 3d: the white panel is too small. On the real shirt it is a long, broad white patch, as wide as or wider than the black band beside it, about 0.25 of the sponsor box across on each shoulder (main photo); the photo picture has about 0.17 and the 3d only about 0.11, a short sliver cut off by the sleeve seam."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next288-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e22f2c840e42198c",
+    "photo": "60ed382f94254f46",
+    "shirt": "Dundee United 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next290-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "e22f2c840e42198c",
+    "photo": "60ed382f94254f46",
+    "shirt": "Dundee United 1989-90 home",
+    "found": [
+      "Shoulder panels (photo and 3d): the white panel is too short. In the main photo and photo 4 it runs about 1.3-1.4 crest heights from the shoulder top down to the sleeve seam (about 0.35 of the sponsor width); in the photo picture it is about 0.9 crest heights (0.22 of the sponsor width) and in 3d about 1.05. The black band beside it is also a little thinner (0.25 of the crest height real, 0.20 generated). The spec notes call this a template limit, but it is visible at the shoulders."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next291-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "824f932268bde2a9",
+    "photo": "60ed382f94254f46",
+    "shirt": "Dundee United 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next293-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "824f932268bde2a9",
+    "photo": "60ed382f94254f46",
+    "shirt": "Dundee United 1989-90 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

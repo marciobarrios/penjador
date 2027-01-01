@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next299-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7e57768f58ee4998",
+    "photo": "8ea6fad18ead37a4",
+    "shirt": "Brescia Calcio 1992-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next302-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7e57768f58ee4998",
+    "photo": "8ea6fad18ead37a4",
+    "shirt": "Brescia Calcio 1992-94 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

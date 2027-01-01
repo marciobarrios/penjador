@@ -1,0 +1,72 @@
+[
+  {
+    "reviewer": "next279-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "4021dc22648efc58",
+    "photo": "69d8923aaeb9d31b",
+    "shirt": "Kilmarnock 1998-99 home",
+    "found": [
+      "Scale of the whole front, both pictures: on the mannequins the Sports Division patch covers more than half of the visible body (about 310 px of 505-570 in photo 2, more in the main photo); in ours it is only 0.35 of the chest width (photo 267/770, 3d the same). It should be about 0.45-0.50 (estimate, no flat photo).",
+      "Stripes, both pictures: ours have 9 bands of 0.115 of chest each (about 8.8 stripe widths across). The real stripes are wider against the body: about 7 across, 0.14 of chest each (photo 2: stripe about 92 px, body 505-570 px plus the sides). Widening them keeps the sponsor at 3 stripes and the crest at about 1, as on the real shirt. Keep a blue stripe in the centre.",
+      "Crest and Puma logo, both pictures: they follow the too small stripes (crest 0.10 of chest, Puma 0.09). Enlarge them with the sponsor, by the same factor of about 1.3 (crest about 0.13 wide by 0.19 high, Puma about 0.12).",
+      "Collar, both pictures: the white stripe in each blue collar leaf is about a quarter to a third of the leaf width on the real shirt (photo 2); ours is a thin line of about a sixth. Make it about 1.5 times wider."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next281-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d462e27635cc7e8d",
+    "photo": "69d8923aaeb9d31b",
+    "shirt": "Kilmarnock 1998-99 home",
+    "found": [
+      "Maker and crest (photo and 3d): both sit too close to the sponsor. From the crest centre down to the sponsor centre is about 0.63 of the sponsor width on the real shirt (photos 1-3) and 0.52 in ours; the gap under the shield is about 0.15-0.22 of the sponsor width against 0.10. PUMA is a little low too (0.55-0.67 against 0.50). Raise both about 25-30 px of the 1400 px picture, or lower the sponsor.",
+      "Lower side seam at the left of the picture (photo and 3d): the real shirt has a small dark tab a little above the hem, seen on both shirts photographed (photo 1 and photo 2); ours has nothing there."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next283-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "9aa7786f10ef57f6",
+    "photo": "69d8923aaeb9d31b",
+    "shirt": "Kilmarnock 1998-99 home",
+    "found": [
+      "crest (both): the two red squirrels are smooth, featureless red humps with a small head on top, standing apart from the ball. On the real badge (close-up .3, also main photo) they are darker brown-red squirrels seen in profile, facing inward, with ears, muzzle, forepaws gripping the ball, legs and a bushy tail with a clear notch between tail and body. Redraw them."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next285-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8c28040b013ef304",
+    "photo": "69d8923aaeb9d31b",
+    "shirt": "Kilmarnock 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next287-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8c28040b013ef304",
+    "photo": "69d8923aaeb9d31b",
+    "shirt": "Kilmarnock 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

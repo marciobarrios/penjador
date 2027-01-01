@@ -1,0 +1,52 @@
+[
+  {
+    "reviewer": "next292-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8db60b7139190fce",
+    "photo": "b1cf1840ed100eb2",
+    "shirt": "Hellas Verona 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next293-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8db60b7139190fce",
+    "photo": "b1cf1840ed100eb2",
+    "shirt": "Hellas Verona 1999-00 home",
+    "found": [
+      "Sleeve cuffs: on the real shirt the yellow plus navy cuff is narrow, about 0.062 of the chest width (about 0.4 of the crest width, 0.7 of the width of the three shoulder stripes). In photo and 3d it is about 0.085 of the chest (0.6 of the crest width, nearly as wide as the three stripes), roughly 35% too wide. Narrow both the yellow and the navy (both pictures)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next294-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8db60b7139190fce",
+    "photo": "b1cf1840ed100eb2",
+    "shirt": "Hellas Verona 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next297-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "8db60b7139190fce",
+    "photo": "b1cf1840ed100eb2",
+    "shirt": "Hellas Verona 1999-00 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

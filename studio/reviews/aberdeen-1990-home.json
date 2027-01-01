@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next241-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "450fb6db8c007c8b",
+    "photo": "a1d6177f00cab2ad",
+    "shirt": "Aberdeen 1990-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next243-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "450fb6db8c007c8b",
+    "photo": "a1d6177f00cab2ad",
+    "shirt": "Aberdeen 1990-92 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

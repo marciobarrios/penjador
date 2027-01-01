@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next255-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f7075d9bd531a1e9",
+    "photo": "28a92618f65a23b4",
+    "shirt": "Hajduk Split 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next257-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f7075d9bd531a1e9",
+    "photo": "28a92618f65a23b4",
+    "shirt": "Hajduk Split 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

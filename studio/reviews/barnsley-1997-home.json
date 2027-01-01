@@ -1,0 +1,54 @@
+[
+  {
+    "reviewer": "next271-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "7cdcbf61535fc289",
+    "photo": "3dcd3be1ca0ba59c",
+    "shirt": "Barnsley 1997-98 home",
+    "found": [
+      "Tonal circle behind the crest (both, photo and 3d): the real shirt has a large, slightly darker disc in the cloth centred on the crest, about .2 of the chest wide (visible around the shield in photos 2 and 3, faint arc in the others). Neither picture has it. Add it as a tonal circle under the crest."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next273-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "867bce56fd006702",
+    "photo": "3dcd3be1ca0ba59c",
+    "shirt": "Barnsley 1997-98 home",
+    "found": [
+      "Collar: the real white collar has a thin red line running near its outer edge (clear on the back in photos 4 and 5, and visible from the front on the shoulder side of both leaves in photo 3); generated collar is plain white in photo and 3d."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next275-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "867bce56fd006702",
+    "photo": "3dcd3be1ca0ba59c",
+    "shirt": "Barnsley 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next277-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "867bce56fd006702",
+    "photo": "3dcd3be1ca0ba59c",
+    "shirt": "Barnsley 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "reviewer": "next256-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d45948b0d122b34f",
+    "photo": "11abe03a2183d537",
+    "shirt": "Stade Rennais FC 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next257-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "d45948b0d122b34f",
+    "photo": "11abe03a2183d537",
+    "shirt": "Stade Rennais FC 1997-98 home",
+    "found": [
+      "Shoulder tape (photo and 3d): the small marks at the ends of the white chevron arms are, on the real shirt, TWO separate short bars ('=') with nothing joining them; ours draws an 'E' shape, THREE prongs joined by a spine. Both shoulders. Chevron direction, pitch and tape width are fine."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next260-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fcc33fbb8e970cf5",
+    "photo": "11abe03a2183d537",
+    "shirt": "Stade Rennais FC 1997-98 home",
+    "found": [
+      "LNF sleeve badge (photo and 3d): real patch is a tall portrait rectangle, about 0.11 wide x 0.17 high as a share of the chest (main photo); generated is nearly square and small, about 0.10 x 0.12. Make it taller (about 0.16), ball and letters in proportion."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next265-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "bbe53019728b4520",
+    "photo": "11abe03a2183d537",
+    "shirt": "Stade Rennais FC 1997-98 home",
+    "found": [
+      "Shoulder tapes, both sides (photo and 3d): on the real tape the upper and lower halves of the chevrons are offset by half a step, so along the middle line each white arm meets a black arm and the white pieces alternate between the two edges. The generated tape has whole white chevrons, with both arms joined at the point. Keep the direction (points towards the shoulder on both sides) and the small black marks at the outer ends, and shift one half by half a period."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next268-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b02b39f1358998c1",
+    "photo": "11abe03a2183d537",
+    "shirt": "Stade Rennais FC 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next270-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "b02b39f1358998c1",
+    "photo": "11abe03a2183d537",
+    "shirt": "Stade Rennais FC 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

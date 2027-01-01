@@ -1,0 +1,214 @@
+{
+  "id": "sk-rapid-wien-1996-home",
+  "team": "SK Rapid Wien",
+  "season": "1996-97",
+  "kind": "home",
+  "catalogue": {
+    "maker": "Diadora",
+    "sponsor": "Bank Austria",
+    "colors": ["green", "white"],
+    "pattern": "stripes"
+  },
+  "status": "approved",
+  "cut": "polo",
+  "looseSleeves": true,
+  "body": [
+    {
+      "type": "fill",
+      "color": "#f1f2f4"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/diadora-1996-rapid-body-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/diadora-1996-rapid-body-3d"
+        }
+      ]
+    }
+  ],
+  "sleeves": [
+    {
+      "type": "fill",
+      "color": "#f1f2f4"
+    },
+    {
+      "type": "only",
+      "picture": "photo",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/diadora-1996-rapid-sleeves-photo"
+        }
+      ]
+    },
+    {
+      "type": "only",
+      "picture": "3d",
+      "layers": [
+        {
+          "type": "pattern",
+          "piece": "patterns/diadora-1996-rapid-sleeves-3d"
+        }
+      ]
+    },
+    {
+      "type": "cuff-lines",
+      "color": "#7f8f88",
+      "at": [13],
+      "width": 0.8,
+      "opacity": 0.4
+    }
+  ],
+  "collar": {
+    "color": "#f6f6f5",
+    "buttoned": true,
+    "placket": "#f1f2f4",
+    "stand": {
+      "color": "#f6f6f5"
+    }
+  },
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside", "placket"],
+        "pieces": [
+          {
+            "piece": "patterns/diadora-1996-rapid-under-photo",
+            "x": 500,
+            "y": 500.0,
+            "width": 1000
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "patterns/diadora-1996-rapid-placket-photo",
+            "x": 500,
+            "y": 500.0,
+            "width": 1000
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "patterns/diadora-1996-rapid-collar-photo",
+            "x": 500,
+            "y": 500.0,
+            "width": 1000
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/diadora-1996-rapid-label",
+            "x": 495,
+            "y": 172,
+            "width": 31
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside", "placket"],
+        "pieces": [
+          {
+            "piece": "patterns/diadora-1996-rapid-under-3d",
+            "x": 500,
+            "y": 420.0,
+            "width": 1000
+          }
+        ]
+      },
+      {
+        "on": ["inside", "placket", "body"],
+        "pieces": [
+          {
+            "piece": "patterns/diadora-1996-rapid-placket-3d",
+            "x": 500,
+            "y": 420.0,
+            "width": 1000
+          }
+        ]
+      },
+      {
+        "on": ["collar"],
+        "pieces": [
+          {
+            "piece": "patterns/diadora-1996-rapid-collar-3d",
+            "x": 500,
+            "y": 420.0,
+            "width": 1000
+          }
+        ]
+      },
+      {
+        "on": ["inside"],
+        "pieces": [
+          {
+            "piece": "makers/diadora-1996-rapid-label",
+            "x": 496,
+            "y": 122,
+            "width": 30.38
+          }
+        ]
+      }
+    ]
+  },
+  "inside": "#e6e8ed",
+  "pieces": [
+    {
+      "piece": "sponsors/bank-austria-1996-rapid",
+      "x": 492.6,
+      "y": 333.4,
+      "width": 212.1
+    },
+    {
+      "piece": "makers/diadora-1996-rapid",
+      "x": 399.1,
+      "y": 199.5,
+      "width": 114.7
+    },
+    {
+      "piece": "crests/sk-rapid-wien-1996",
+      "x": 593.2,
+      "y": 194.4,
+      "width": 70.1
+    },
+    {
+      "piece": "makers/diadora-1996-rapid-side-tag",
+      "x": 768,
+      "y": 486.3,
+      "width": 9.5,
+      "height": 50
+    }
+  ],
+  "sources": ["https://www.oldfootballshirts.com/en/teams/s/sk-rapid-wien/old-sk-rapid-wien-football-shirt-s3835.html"],
+  "differences": [],
+  "notes": [
+    "The page of the photos gives this shirt to 1996-98. One of its sellers calls it 1994-95, but the site has another Diadora shirt for that season.",
+    "The main photo is of a match shirt of Ivanov: his name and number, printed on the back, are left out, and also the way they show through.",
+    "The jacquard of the white cloth (triangles with bars, and leaves) only shines in parts of the photos: it is simplified and its positions are approximate.",
+    "One photo has two more advertisements on the chest (geldverdienst.de and jobcafe.de), of some matches; they are not drawn.",
+    "The Y motifs of the sleeve tape lie across it, in two rows that point opposite ways. The top of the sleeve hides the second row but for the tips of its stems, as in the main photo. The tape is not mirrored: the longer blade is at the viewer's left on both sleeves.",
+    "The placket is drawn buttoned, as in the seventh photo, but with the printed strip beside it a little wider, so that its Diadora lettering can be read. The template leaves the collar more open than the real one."
+  ]
+}

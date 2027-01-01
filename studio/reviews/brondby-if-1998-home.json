@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next236-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "51097b266fa33a2c",
+    "photo": "09286cdae5529dad",
+    "shirt": "Brøndby IF 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next238-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "51097b266fa33a2c",
+    "photo": "09286cdae5529dad",
+    "shirt": "Brøndby IF 1998-99 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
