@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: "5 4 * * *"
   workflow_dispatch:
+  # Temporary: GitHub only allows workflow_dispatch after the file is on main.
+  push:
+    branches:
+      - ci/e2e-nightly
 
 permissions:
   contents: read
