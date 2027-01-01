@@ -14,23 +14,25 @@ The app shows one of the two. `DEFAULT_TECHNIQUE` in `src/lib/drawing.ts` says w
 
 ## Commands
 
-| Command                           | What it does                                                                                  |
-| --------------------------------- | --------------------------------------------------------------------------------------------- |
-| `bun run studio build [shirts]`   | Makes both pictures of the shirts whose spec, pieces or templates changed, in `.out/`         |
-| `bun run studio check [shirts]`   | Builds, and says which shirts no longer look as they did when they were kept                  |
-| `bun run studio keep [shirts]`    | Keeps how they look now in `baseline/`                                                        |
-| `bun run studio approve <shirts>` | Keeps them and marks them approved. Only after a person has looked at both pictures           |
-| `bun run studio push [shirts]`    | Takes the pictures and the photos of the real shirts to the admin of the web, to decide there |
-| `bun run studio version [shirts]` | The version of the pictures and the main photo, to write in the reviews                       |
-| `bun run studio approve-reviewed` | Approves on the web the shirts that two independent reviews found nothing in                  |
-| `bun run studio pull [shirts]`    | Writes in the specs what was decided there, and says what has to change                       |
-| `bun run studio queue`            | What was chosen in the admin to draw next, with the photos that their owners lend             |
-| `bun run studio uses <piece>`     | Which shirts have a piece                                                                     |
-| `bun run studio sheet [shirts]`   | One picture with all of them, `.out/sheet.webp`                                               |
-| `bun run studio differences`      | Which shirts still have something known to be wrong, and what                                 |
-| `bun run studio review [shirts]`  | A model compares each shirt with its photos in `.references/` and lists the differences       |
-| `bun run studio draft <number>`   | Writes drafts from Wikipedia: one season of each of the best known clubs. See below           |
-| `bun run studio trial [models]`   | Measures how many planted errors (`planted.ts`) the reviewer finds                            |
+| Command                                | What it does                                                                                  |
+| -------------------------------------- | --------------------------------------------------------------------------------------------- |
+| `bun run studio build [shirts]`        | Makes both pictures of the shirts whose spec, pieces or templates changed, in `.out/`         |
+| `bun run studio check [shirts]`        | Builds, and says which shirts no longer look as they did when they were kept                  |
+| `bun run studio keep [shirts]`         | Keeps how they look now in `baseline/`                                                        |
+| `bun run studio approve <shirts>`      | Keeps them and marks them approved. Only after a person has looked at both pictures           |
+| `bun run studio push [shirts]`         | Takes the pictures and the photos of the real shirts to the admin of the web, to decide there |
+| `bun run studio version [shirts]`      | The version of the pictures and the main photo, to write in the reviews                       |
+| `bun run studio record-review <shirt>` | Appends one review of that shirt, read as JSON from stdin, and formats the file               |
+| `bun run studio format-reviews`        | Rewrites every file in `reviews/` through the repo formatter                                  |
+| `bun run studio approve-reviewed`      | Approves on the web the shirts that two independent reviews found nothing in                  |
+| `bun run studio pull [shirts]`         | Writes in the specs what was decided there, and says what has to change                       |
+| `bun run studio queue`                 | What was chosen in the admin to draw next, with the photos that their owners lend             |
+| `bun run studio uses <piece>`          | Which shirts have a piece                                                                     |
+| `bun run studio sheet [shirts]`        | One picture with all of them, `.out/sheet.webp`                                               |
+| `bun run studio differences`           | Which shirts still have something known to be wrong, and what                                 |
+| `bun run studio review [shirts]`       | A model compares each shirt with its photos in `.references/` and lists the differences       |
+| `bun run studio draft <number>`        | Writes drafts from Wikipedia: one season of each of the best known clubs. See below           |
+| `bun run studio trial [models]`        | Measures how many planted errors (`planted.ts`) the reviewer finds                            |
 
 The first time, `bunx playwright install chromium`: a browser draws the SVG.
 
@@ -88,7 +90,9 @@ No shirt goes to a person with something known to be wrong. For each one:
 2. **Write what is wrong** in `differences`, one line each, and what the person said when they rejected it.
 3. **Correct it**, `build`, and look at both pictures enlarged: neck, crest, sponsor, sleeves.
 4. **Someone who did not draw it reviews it**: another agent or person, who gets the photos and the two pictures but not
-   the list of what was corrected. What they find goes to `differences`, and back to 3.
+   the list of what was corrected. What they find goes to `differences`, and back to 3. The review itself is appended
+   with `record-review`, which writes `reviews/<id>.json` in the format CI checks. `JSON.stringify` leaves a short
+   `found` or `guessed` list on several lines, and the formatter puts it on one.
 5. It ends when a review finds nothing that can be corrected and `differences` is empty. Then `push`.
 
 `push` does not take new pictures of a shirt with `differences`. What no photo shows, or what a template cannot do, is

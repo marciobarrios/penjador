@@ -10,6 +10,11 @@ export async function sql<T extends pg.QueryResultRow>(text: string, values: Arr
   return rows;
 }
 
+/** Closes the pool so a command-line clean-up can exit. */
+export async function closeSql(): Promise<void> {
+  await pool.end();
+}
+
 /** An address nobody receives mail at. */
 export const newEmail = () => `e2e-${crypto.randomUUID().slice(0, 8)}@example.com`;
 

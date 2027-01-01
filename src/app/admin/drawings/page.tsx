@@ -4,12 +4,13 @@ import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import { DrawingStatusBadge } from "@/components/admin/drawing-status";
 import { SelectFilter } from "@/components/admin/filters";
+import { Pager } from "@/components/admin/pager";
 import { EmptyState } from "@/components/app/empty-state";
 import { PageHeader } from "@/components/app/page-header";
 import { Button } from "@/components/ui/button";
-import { choiceParam } from "@/lib/admin-params";
+import { choiceParam, pageParam } from "@/lib/admin-params";
 import { DRAWING_FILTERS, drawingUrl, photoFile, pictureFile } from "@/lib/drawing";
-import { countDrawings, listDrawings } from "@/server/admin/drawings";
+import { countDrawings, firstPendingDrawing, listDrawings } from "@/server/admin/drawings";
 import { adminMetadata } from "@/server/admin/guard";
 import { requireSuperadmin } from "@/server/session";
 
@@ -17,15 +18,16 @@ export const generateMetadata = (): Promise<Metadata> => adminMetadata("drawings
 
 export default async function DrawingsPage({ searchParams }: PageProps<"/admin/drawings">) {
   await requireSuperadmin();
-  const status = choiceParam(await searchParams, "status", DRAWING_FILTERS, "all");
-  const [t, kinds, drawings, counts] = await Promise.all([
+  const params = await searchParams;
+  const status = choiceParam(params, "status", DRAWING_FILTERS, "all");
+  const [t, kinds, list, counts, first] = await Promise.all([
     getTranslations("admin.drawings"),
     getTranslations("common.kind"),
-    listDrawings(status),
+    listDrawings(status, pageParam(params)),
     countDrawings(),
+    firstPendingDrawing(),
   ]);
   const total = counts.pending + counts.changes + counts.approved;
-  const first = drawings.find((drawing) => drawing.status === "pending");
   return (
     <>
       <PageHeader description={t("description")} title={t("title")}>
@@ -33,8 +35,8 @@ export default async function DrawingsPage({ searchParams }: PageProps<"/admin/d
           <ListChecksIcon />
           {t("queue.open")}
         </Button>
-        {first !== undefined && (
-          <Button render={<Link href={`/admin/drawings/${first.id}`} />}>
+        {first !== null && (
+          <Button render={<Link href={`/admin/drawings/${first}`} />}>
             <ScaleIcon />
             {t("start")}
           </Button>
@@ -54,11 +56,11 @@ export default async function DrawingsPage({ searchParams }: PageProps<"/admin/d
           {total > 0 && counts.pending === 0 && ` · ${t("nothingPending")}`}
         </p>
       </div>
-      {drawings.length === 0 ? (
+      {list.rows.length === 0 ? (
         <EmptyState description={t("emptyDescription")} icon={ScaleIcon} title={t("emptyTitle")} />
       ) : (
         <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-          {drawings.map((drawing) => {
+          {list.rows.map((drawing) => {
             const [photo] = drawing.photos;
             return (
               <li key={drawing.id}>
@@ -107,6 +109,7 @@ export default async function DrawingsPage({ searchParams }: PageProps<"/admin/d
           })}
         </ul>
       )}
+      <Pager {...list} params={params} path="/admin/drawings" />
     </>
   );
 }

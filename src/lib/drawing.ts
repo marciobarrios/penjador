@@ -57,4 +57,7 @@ export function publicPicture(path: string): KitDrawing | null {
   return isShown && isDrawingFile(path) ? { id, version } : null;
 }
 
+/** What the public pictures of a shirt have in Vercel's cache, to take them out of it. */
+export const drawingTag = (id: string): string => `drawing-${id}`;
+
 export const drawingUrl = (path: string): string => `/api/drawings/${path}`;

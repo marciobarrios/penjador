@@ -1,6 +1,6 @@
-import { sql } from "./helpers";
+import { closeSql, sql } from "./helpers";
 
-/** Removes what the tests left in the database. A few tiny photos stay in the dev bucket. */
+/** Removes what the tests left in the database. A few tiny photos stay in the bucket. */
 export default async function cleanUp(): Promise<void> {
   // These only lose their person when an account goes, so they are removed first.
   await sql(`delete from reports where reporter_id in (
@@ -18,4 +18,12 @@ export default async function cleanUp(): Promise<void> {
   await sql("delete from kits where club_id in (select id from clubs where slug like 'e2e-%')");
   await sql("delete from clubs where slug like 'e2e-%'");
   await sql("delete from invites where note = 'e2e'");
+}
+
+if (import.meta.main) {
+  try {
+    await cleanUp();
+  } finally {
+    await closeSql();
+  }
 }

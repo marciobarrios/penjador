@@ -1,6 +1,6 @@
 /** bun run studio <command> [shirts]. See studio/README.md. */
 import path from "node:path";
-import { mainPhoto } from "./approval.ts";
+import { appendReview, formatReviews, mainPhoto, reviewSchema } from "./approval.ts";
 import { compare, keep } from "./baseline.ts";
 import { build, picture, sheet } from "./build.ts";
 import { OUT, readSpec, specFile, specIds } from "./files.ts";
@@ -20,6 +20,8 @@ const HELP = `bun run studio <command> [shirts, all if none is named]
   approve          keeps them and marks them approved: only after a person has looked at both pictures
   push             takes the pictures and the photos of the real shirts to the admin of the web, to decide there
   version          the version of the pictures and of the main photo of each shirt, to write in its reviews
+  record-review    appends one review of a shirt, read from stdin, and writes the file as the formatter wants it
+  format-reviews   rewrites every file in studio/reviews through the repo formatter
   approve-reviewed approves on the web the shirts that two independent reviews found nothing in
   pull             writes in the specs what was decided there, and says what has to change
   queue            what was chosen in the admin to draw next, with the photos that their owners lend
@@ -161,6 +163,20 @@ switch (command) {
       const [version, photo] = await Promise.all([versionOf(id), mainPhoto(id)]);
       console.log(`${id} ${version} ${photo?.name ?? "no-photo"}`);
     }
+    break;
+  }
+  case "record-review": {
+    const [id] = names;
+    if (id === undefined || names.length !== 1) {
+      throw new Error("Name the shirt whose review is on stdin");
+    }
+    await which([id]);
+    await appendReview(id, reviewSchema.parse(await Bun.stdin.json()));
+    console.log(`${id}: review recorded`);
+    break;
+  }
+  case "format-reviews": {
+    console.log(`Formatted ${await formatReviews()} review files`);
     break;
   }
   case "approve-reviewed": {
