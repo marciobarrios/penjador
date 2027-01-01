@@ -1,4 +1,5 @@
 /** When a shirt can be approved without a person: what the independent reviews of its pictures have to say. */
+import { readdir } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 import { z } from "zod";
@@ -6,7 +7,7 @@ import { hashOf, readSpec } from "./files.ts";
 import { readReferences, referencePath } from "./references.ts";
 import type { Spec } from "./spec.ts";
 
-const reviewSchema = z.strictObject({
+export const reviewSchema = z.strictObject({
   /** Who looked. Two reviews by the same one count as one. */
   reviewer: z.string().min(1),
   model: z.string().min(1),
@@ -32,12 +33,48 @@ export type Review = z.infer<typeof reviewSchema>;
 export const LEAST_WIDTH = 600;
 const NEEDED = 2;
 
-const REVIEWS = path.join(import.meta.dir, "reviews");
+const ROOT = path.join(import.meta.dir, "..");
+export const REVIEWS = path.join(import.meta.dir, "reviews");
+export const reviewsFile = (id: string): string => path.join(REVIEWS, `${id}.json`);
 
 /** The oldest one first. */
 export async function readReviews(id: string): Promise<Array<Review>> {
-  const file = Bun.file(path.join(REVIEWS, `${id}.json`));
+  const file = Bun.file(reviewsFile(id));
   return (await file.exists()) ? z.array(reviewSchema).parse(await file.json()) : [];
+}
+
+/** Runs the repo formatter so a written review matches `bun fmt --check`. */
+export async function formatFiles(files: ReadonlyArray<string>): Promise<void> {
+  if (files.length === 0) {
+    return;
+  }
+  const formatted = Bun.spawn(["bun", "fmt", ...files], { cwd: ROOT, stdout: "ignore", stderr: "pipe" });
+  const code = await formatted.exited;
+  if (code !== 0) {
+    throw new Error(`Could not format ${files.join(", ")}: ${await new Response(formatted.stderr).text()}`);
+  }
+}
+
+/** Writes the reviews of a shirt in the same format as the rest of the repo. */
+export async function writeReviews(id: string, reviews: ReadonlyArray<Review>): Promise<void> {
+  const parsed = z.array(reviewSchema).parse(reviews);
+  const file = reviewsFile(id);
+  await Bun.write(file, `${JSON.stringify(parsed, null, 2)}\n`);
+  await formatFiles([file]);
+}
+
+/** Adds one review at the end of the shirt's file. */
+export async function appendReview(id: string, review: Review): Promise<void> {
+  await writeReviews(id, [...(await readReviews(id)), reviewSchema.parse(review)]);
+}
+
+/** Rewrites every review file through the repo formatter. */
+export async function formatReviews(): Promise<number> {
+  const files = (await readdir(REVIEWS))
+    .filter((name) => name.endsWith(".json"))
+    .map((name) => path.join(REVIEWS, name));
+  await formatFiles(files);
+  return files.length;
 }
 
 /** What stops a shirt from being approved without a person. Nothing, when it can be. */
