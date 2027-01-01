@@ -10,7 +10,7 @@
     "pattern": "solid"
   },
   "status": "draft",
-  "cut": "mock",
+  "cut": "v",
   "looseSleeves": true,
   "body": [
     {
@@ -107,142 +107,26 @@
       "color": "#f6f4ee"
     }
   },
-  "neck": {
-    "photo": [
-      {
-        "on": ["inside", "collar"],
-        "layers": [
-          {
-            "type": "shape",
-            "color": "#2a48b4",
-            "path": "M458 159Q484 183 500 221Q516 183 542 159Z"
-          }
-        ]
-      },
-      {
-        "on": ["inside", "collar"],
-        "layers": [
-          {
-            "type": "shape",
-            "color": "#e4e2de",
-            "path": "M469 119H531V178L500 221L469 178Z"
-          }
-        ],
-        "pieces": [
-          {
-            "piece": "makers/adidas-1996-stockport-label",
-            "x": 500,
-            "y": 183,
-            "width": 40
-          }
-        ]
-      },
-      {
-        "on": ["collar"],
-        "layers": [
-          {
-            "type": "shape",
-            "color": "#f6f4ee",
-            "path": "M458 159Q484 183 500 221V253H434V159Z"
-          },
-          {
-            "type": "shape",
-            "color": "#f6f4ee",
-            "path": "M542 159Q516 183 500 221V253H566V159Z"
-          },
-          {
-            "type": "line",
-            "color": "#c9c4b8",
-            "width": 1.2,
-            "path": "M458 159Q484 183 500 221"
-          },
-          {
-            "type": "line",
-            "color": "#c9c4b8",
-            "width": 1.2,
-            "path": "M542 159Q516 183 500 221L474 244"
-          }
-        ]
-      }
-    ],
-    "3d": [
-      {
-        "on": ["inside", "collar"],
-        "layers": [
-          {
-            "type": "shape",
-            "color": "#2a48b4",
-            "path": "M458 100Q484 124 500 152Q516 124 542 100Z"
-          }
-        ]
-      },
-      {
-        "on": ["inside", "collar"],
-        "layers": [
-          {
-            "type": "shape",
-            "color": "#e4e2de",
-            "path": "M469 60H531V119L500 152L469 119Z"
-          }
-        ],
-        "pieces": [
-          {
-            "piece": "makers/adidas-1996-stockport-label",
-            "x": 500,
-            "y": 126,
-            "width": 40
-          }
-        ]
-      },
-      {
-        "on": ["collar"],
-        "layers": [
-          {
-            "type": "shape",
-            "color": "#f6f4ee",
-            "path": "M458 100Q484 124 500 152V179H434V100Z"
-          },
-          {
-            "type": "shape",
-            "color": "#f6f4ee",
-            "path": "M542 100Q516 124 500 152V179H566V100Z"
-          },
-          {
-            "type": "line",
-            "color": "#c9c4b8",
-            "width": 1.2,
-            "path": "M458 100Q484 124 500 152"
-          },
-          {
-            "type": "line",
-            "color": "#c9c4b8",
-            "width": 1.2,
-            "path": "M542 100Q516 124 500 152L474 170"
-          }
-        ]
-      }
-    ]
-  },
   "inside": "#2a48b4",
   "pieces": [
     {
       "piece": "makers/adidas-1996-stockport",
       "x": 491,
-      "y": 203,
+      "y": 227,
       "width": 63,
       "color": "#23409e"
     },
     {
       "piece": "crests/stockport-county-1996",
       "x": 490.5,
-      "y": 302,
+      "y": 326,
       "width": 101,
       "height": 118
     },
     {
       "piece": "sponsors/robinsons-best-bitter",
       "x": 492,
-      "y": 424,
+      "y": 448,
       "width": 269
     }
   ],
@@ -252,6 +136,114 @@
   ],
   "differences": [],
   "notes": [
-    "The letters of the sponsor are traced from the shirt of 1998-99 (page 17825), which has the same ones printed in blue on a white panel. Their sizes and place are those of this shirt."
-  ]
+    "The letters of the sponsor are traced from the shirt of 1998-99 (page 17825), which has the same ones printed in blue on a white panel. Their sizes and place are those of this shirt.",
+    "The collar is the white V of the photos, whose two ends cross at the foot with the one at the right of the picture on top. Laid flat (main photo) its outer edge is rounder and the opening wider and less deep than in the V of the templates; worn (photo 3) the neck falls deeper. The tip of the templates is rounded off as in the photos, and the rest of the shape is theirs.",
+    "The band of the collar is not equally wide: on the main photo it is about 0.045 of the chest at the foot and 0.07 at the sides.",
+    "The collar of the 3D template is ribbed and stands less at the back than the real one.",
+    "The spray of the stripes is traced from photo 2, which shows the one at the right of the picture from close up. The other two are made from the same tracing, because that photo cuts one and the crest covers the other."
+  ],
+  "neck": {
+    "photo": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e6e3",
+            "path": "M448 90H552V242H448Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eeedea",
+            "path": "M480 90H520V242H480Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-stockport-label",
+            "x": 500,
+            "y": 200,
+            "width": 40
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f4ee",
+            "path": "M429 201C447 226 464 247 500 247C532 247 540 234 550 216L500 222Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c4b8",
+            "width": 1.2,
+            "path": "M500 222L470 243"
+          },
+          {
+            "type": "line",
+            "color": "#d5d1c7",
+            "width": 1.0,
+            "path": "M466 239Q482 247 500 247Q516 247 528 240"
+          }
+        ]
+      }
+    ],
+    "3d": [
+      {
+        "on": ["inside"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#e6e6e3",
+            "path": "M450 90H554V213H450Z"
+          },
+          {
+            "type": "shape",
+            "color": "#eeedea",
+            "path": "M482 90H522V213H482Z"
+          }
+        ],
+        "pieces": [
+          {
+            "piece": "makers/adidas-1996-stockport-label",
+            "x": 502,
+            "y": 163,
+            "width": 40
+          }
+        ]
+      },
+      {
+        "on": ["collar", "body"],
+        "layers": [
+          {
+            "type": "shape",
+            "color": "#f6f4ee",
+            "path": "M456 175C470 196 482 218 502 218C522 218 531 198 539 185L502 193Z"
+          },
+          {
+            "type": "line",
+            "color": "#c9c4b8",
+            "width": 1.2,
+            "path": "M502 193L480 211"
+          },
+          {
+            "type": "line",
+            "color": "#d5d1c7",
+            "width": 1.0,
+            "path": "M486 213Q494 218 502 218Q510 218 518 213"
+          }
+        ]
+      }
+    ]
+  },
+  "smoothed": {
+    "photo": [
+      [491, 226, 22, 16],
+      [474, 247, 54, 36]
+    ],
+    "3d": [[476, 218, 54, 28]]
+  },
+  "joined": true
 }
