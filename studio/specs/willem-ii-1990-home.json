@@ -9,7 +9,7 @@
     "colors": ["white", "red", "navy"],
     "pattern": "stripes"
   },
-  "status": "draft",
+  "status": "approved",
   "cut": "v",
   "looseSleeves": true,
   "body": [

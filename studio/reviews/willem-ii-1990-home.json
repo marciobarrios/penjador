@@ -1,0 +1,26 @@
+[
+  {
+    "reviewer": "next316-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fbc24e9976dce356",
+    "photo": "2924e5e823c71664",
+    "shirt": "Willem II 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next317-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "fbc24e9976dce356",
+    "photo": "2924e5e823c71664",
+    "shirt": "Willem II 1990-91 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]

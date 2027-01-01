@@ -1,0 +1,43 @@
+[
+  {
+    "reviewer": "next311-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "f6c3cb274ab2c965",
+    "photo": "9ba6b3c459fa6fd6",
+    "shirt": "CD Logroñés 1997-98 home",
+    "found": [
+      "Sleeve cuffs: the real cuff ends in a WIDE black band, about 3 times as deep as each thin band above it (navy, white, red), about .025 of chest against .008 each (both sleeves of the main photo, about x=100 y=725-800 and x=850 y=850). Ours has the same order but the last black band is only about 1.3-1.5 times a thin one, so the whole cuff is narrower (both pictures, both sleeves). Widen the end black band.",
+      "League (LFP) sleeve patch too small: on the main photo it is .48 of the sponsor oval's height (photo 2 gives .47) and about .22 of its width; ours is .35 of the oval's height and .19 of its width (both pictures). Make it about 1.3 times taller, a little wider.",
+      "Sleeve band birds (viewer's left, above the patch): in the real red block the two white birds are spread, one near each end, centre to centre about .22 of the sponsor oval's width (about 5 bird heights); ours sit close together in the middle of the block, about .12 (both pictures).",
+      "Sponsor ornament above and below the words: the real one is an open knot of thin interlaced loops, with two small round loops on top of the upper one and a slim cross between the two big eyes. Ours has a solid spiky finial with two claws instead, and heavy filled centre (both pictures, above and mirrored below)."
+    ],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next316-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a95c2cbc9a929709",
+    "photo": "9ba6b3c459fa6fd6",
+    "shirt": "CD Logroñés 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  },
+  {
+    "reviewer": "next317-deep",
+    "model": "claude-sonnet-5-6",
+    "date": "2026-12-31",
+    "version": "a95c2cbc9a929709",
+    "photo": "9ba6b3c459fa6fd6",
+    "shirt": "CD Logroñés 1997-98 home",
+    "found": [],
+    "isRightShirt": true,
+    "guessed": [],
+    "isRequestDone": null
+  }
+]
